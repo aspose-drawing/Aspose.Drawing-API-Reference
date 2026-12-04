@@ -2,6 +2,10 @@
 title: Aspose.Drawing Produktfamilj
 additionalTitle: Aspose API-referenser
 type: docs
+layout: family
+family: drawing
+family_translated: [net]
+family_english: ["net/aspose.drawing.drawing2d", "net/aspose.drawing.drawing2d/graphicspath", "net/aspose.drawing.imaging", "net/aspose.drawing.imaging/imageattributes", "net/aspose.drawing.printing", "net/aspose.drawing/graphics"]
 url: /sv/
 keywords: "System.Drawing, 2D graphic library, Aspose.Drawing Features, documentation"
 description: "Få en introduktion till Aspose.Drawing för .NET, ett komplett 2D-grafiskt bibliotek för att bygga moderna, stationära, mobila, molnaktiverade, internetanslutna appar."

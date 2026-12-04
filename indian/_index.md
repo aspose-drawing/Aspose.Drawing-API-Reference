@@ -2,6 +2,10 @@
 title: Aspose.Drawing उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 type: docs
+layout: family
+family: drawing
+family_translated: [net]
+family_english: ["net/aspose.drawing.drawing2d", "net/aspose.drawing.drawing2d/graphicspath", "net/aspose.drawing.imaging", "net/aspose.drawing.imaging/imageattributes", "net/aspose.drawing.printing", "net/aspose.drawing/graphics"]
 url: /hi/
 keywords: "System.Drawing, 2D graphic library, Aspose.Drawing Features, documentation"
 description: ".NET के लिए Aspose.Drawing का परिचय प्राप्त करें, आधुनिक, डेस्कटॉप, मोबाइल, क्लाउड-सक्षम, इंटरनेट से जुड़े ऐप्स के निर्माण के लिए एक पूर्ण 2डी ग्राफिक लाइब्रेरी।"

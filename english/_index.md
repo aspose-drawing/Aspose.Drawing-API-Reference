@@ -2,6 +2,8 @@
 title: Aspose.Drawing Product Family
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: drawing
 url: /
 keywords: "System.Drawing, 2D graphic library, Aspose.Drawing Features, documentation"
 description: "Get an introduction to Aspose.Drawing, a complete 2D graphic library for building modern, desktop, mobile, cloud-enabled, internet-connected apps."

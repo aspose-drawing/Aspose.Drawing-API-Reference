@@ -2,6 +2,10 @@
 title: Семейство продуктов Aspose.Drawing
 additionalTitle: Ссылки на API Aspose
 type: docs
+layout: family
+family: drawing
+family_translated: [net]
+family_english: ["net/aspose.drawing.drawing2d", "net/aspose.drawing.drawing2d/graphicspath", "net/aspose.drawing.imaging", "net/aspose.drawing.imaging/imageattributes", "net/aspose.drawing.printing", "net/aspose.drawing/graphics"]
 url: /ru/
 keywords: "System.Drawing, 2D graphic library, Aspose.Drawing Features, documentation"
 description: "Познакомьтесь с Aspose.Drawing для .NET, полной библиотекой 2D-графики для создания современных настольных, мобильных, облачных и подключенных к Интернету приложений."

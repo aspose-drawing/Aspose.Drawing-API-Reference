@@ -2,6 +2,10 @@
 title: Aspose.Drawing Product Family
 additionalTitle: Aspose Referensi API
 type: docs
+layout: family
+family: drawing
+family_translated: [net]
+family_english: ["net/aspose.drawing.drawing2d", "net/aspose.drawing.drawing2d/graphicspath", "net/aspose.drawing.imaging", "net/aspose.drawing.imaging/imageattributes", "net/aspose.drawing.printing", "net/aspose.drawing/graphics"]
 url: /id/
 keywords: "System.Drawing, 2D graphic library, Aspose.Drawing Features, documentation"
 description: "Dapatkan pengantar Aspose.Drawing untuk .NET, pustaka grafik 2D lengkap untuk membuat aplikasi modern, desktop, seluler, berkemampuan cloud, dan terhubung ke internet."
