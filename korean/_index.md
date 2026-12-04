@@ -2,6 +2,10 @@
 title: Aspose.Drawing 제품군
 additionalTitle: Aspose API 참조
 type: docs
+layout: family
+family: drawing
+family_translated: [net]
+family_english: ["net/aspose.drawing.drawing2d", "net/aspose.drawing.drawing2d/graphicspath", "net/aspose.drawing.imaging", "net/aspose.drawing.imaging/imageattributes", "net/aspose.drawing.printing", "net/aspose.drawing/graphics"]
 url: /ko/
 keywords: "System.Drawing, 2D graphic library, Aspose.Drawing Features, documentation"
 description: "현대적인 데스크톱, 모바일, 클라우드 지원, 인터넷 연결 앱을 구축하기 위한 완전한 2D 그래픽 라이브러리인 Aspose.Drawing for .NET에 대한 소개를 받으십시오."
