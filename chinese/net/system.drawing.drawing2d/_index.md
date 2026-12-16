@@ -1,56 +1,55 @@
 ---
-title: System.Drawing.Drawing2D
-second_title: Aspose.Drawing for .NET API 参考
-description: 的Drawing2D命名空间提供高级二维和矢量图形功能
+title: "System.Drawing.Drawing2D"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "Drawing2D 命名空间提供高级的二维和矢量图形功能。"
 type: docs
 weight: 30
 url: /zh/net/system.drawing.drawing2d/
 ---
-的Drawing2D命名空间提供高级二维和矢量图形功能。
+Drawing2D 命名空间提供先进的二维和矢量图形功能。
 
-## 课程
+## 类
 
-| 班级 | 描述 |
+| 类 | 描述 |
 | --- | --- |
-| [AdjustableArrowCap](./adjustablearrowcap) | 表示可调节的箭头形线帽。这个类不能被继承。 |
-| [Blend](./blend) | 定义一个混合模式LinearGradientBrushobject. 这个类不能被继承. |
-| [ColorBlend](./colorblend) | 定义用于在多色渐变中插值颜色混合的颜色和位置数组。 这个类不能被继承。 |
-| [CustomLineCap](./customlinecap) | 封装了一个自定义的用户定义的线帽。 |
-| [GraphicsContainer](./graphicscontainer) | 表示一个图形容器的内部数据。 这个类在保存一个图形容器的状态时使用Graphics对象使用BeginContainer和EndContainer方法. 这个类不能被继承. |
-| [GraphicsPath](./graphicspath) | 表示一系列相连的直线和曲线。 |
-| [GraphicsPathIterator](./graphicspathiterator) | 提供遍历子路径的能力GraphicsPath并测试每个子路径中包含的形状类型。 这个类不能被继承。 |
-| [GraphicsState](./graphicsstate) | 表示一个状态[`Graphics`](../system.drawing/graphics)目的。该对象通过调用 Save 方法返回。这个类不能被继承。 |
-| [HatchBrush](./hatchbrush) | 定义一个带有阴影样式、前景色和背景色的矩形画笔。 这个类不能被继承。 |
-| [LinearGradientBrush](./lineargradientbrush) | 封装一个Brush具有线性渐变。这个类不能被继承。 |
-| [Matrix](./matrix) | 封装表示几何变换的 3×3 仿射矩阵。这个类不能被继承。 |
-| [NamespaceDoc](./namespacedoc) | 的Drawing2D命名空间提供高级二维和矢量图形功能。 |
-| [PathData](./pathdata) | 包含构成GraphicsPath目的。这个类不能被继承。 |
-| [PathGradientBrush](./pathgradientbrush) | 封装一个Brush填充 a 内部的对象GraphicsPath带有渐变的对象。 这个类不能被继承。 |
-| [RegionData](./regiondata) | 封装组成一个Region目的。这个类不能被继承。 |
+| [AdjustableArrowCap](./adjustablearrowcap/) | 表示可调节的箭头形线帽。此类不可被继承。 |
+| [Blend](./blend/) | 为 LinearGradientBrush 对象定义混合模式。此类不可被继承。 |
+| [ColorBlend](./colorblend/) | 定义用于在多色渐变中插值颜色混合的颜色和位置数组。此类不可被继承。 |
+| [CustomLineCap](./customlinecap/) | 封装自定义用户定义的线帽。 |
+| [GraphicsContainer](./graphicscontainer/) | 表示图形容器的内部数据。此类在使用 BeginContainer 和 EndContainer 方法保存 Graphics 对象的状态时使用。此类不可被继承。 |
+| [GraphicsPath](./graphicspath/) | 表示一系列相连的线段和曲线。 |
+| [GraphicsPathIterator](./graphicspathiterator/) | 提供遍历 GraphicsPath 中子路径并测试每个子路径中包含的形状类型的能力。此类不可被继承。 |
+| [GraphicsState](./graphicsstate/) | 表示 [`Graphics`](../system.drawing/graphics/) 对象的状态。此对象由对 Save 方法的调用返回。此类不可被继承。 |
+| [HatchBrush](./hatchbrush/) | 定义具有交叉线样式、前景色和背景色的矩形画刷。此类不可被继承。 |
+| [LinearGradientBrush](./lineargradientbrush/) | 封装具有线性渐变的 Brush。此类不可被继承。 |
+| [Matrix](./matrix/) | 封装表示几何变换的 3×3 仿射矩阵。此类不可被继承。 |
+| [PathData](./pathdata/) | 包含构成 GraphicsPath 对象的图形数据。此类不可被继承。 |
+| [PathGradientBrush](./pathgradientbrush/) | 封装一个 Brush 对象，用渐变填充 GraphicsPath 对象的内部。此类不可被继承。 |
+| [RegionData](./regiondata/) | 封装构成 Region 对象的数据。此类不可被继承。 |
 ## 枚举
 
 | 枚举 | 描述 |
 | --- | --- |
-| [CombineMode](./combinemode) | 指定如何组合不同的剪辑区域。 |
-| [CompositingMode](./compositingmode) | 指定源颜色与背景颜色的组合方式。 |
-| [CompositingQuality](./compositingquality) | 指定合成期间使用的质量级别。 |
-| [CoordinateSpace](./coordinatespace) | 指定评估坐标时使用的系统。 |
-| [DashCap](./dashcap) | 指定要在虚线中每个虚线的两端使用的图形形状的类型。 |
-| [DashStyle](./dashstyle) | 指定虚线的样式Pen对象. |
-| [FillMode](./fillmode) | 指定如何填充封闭路径的内部。 |
-| [FlushIntention](./flushintention) | 指定图形堆栈中的命令是立即终止（刷新） 还是尽快执行。 |
-| [HatchStyle](./hatchstyle) | 指定可用于的不同模式HatchBrush对象. |
-| [InterpolationMode](./interpolationmode) | InterpolationMode 枚举指定缩放或旋转图像时使用的算法。 |
-| [LinearGradientMode](./lineargradientmode) | 指定线性渐变的方向。 |
-| [LineCap](./linecap) | 指定 Pen 对象可以用来结束一行的可用帽样式。 |
-| [LineJoin](./linejoin) | 指定如何连接 GraphicsPath 对象中包含的图形（子路径）中的连续直线或曲线段。 |
-| [MatrixOrder](./matrixorder) | 指定矩阵变换操作的顺序。 |
-| [PathPointType](./pathpointtype) | 指定点的类型GraphicsPath对象. |
-| [PenAlignment](./penalignment) | 指定对齐方式Pen相对于理论的零宽度线的对象。 |
-| [PenType](./pentype) | 指定 Pen 对象用于填充线条的填充类型。 |
-| [PixelOffsetMode](./pixeloffsetmode) | 指定渲染过程中像素的偏移方式。 |
-| [SmoothingMode](./smoothingmode) | 指定是否对直线和曲线以及填充区域的边缘应用平滑（抗锯齿）。 |
-| [WarpMode](./warpmode) | 指定在Warp方法. |
-| [WrapMode](./wrapmode) | 指定当纹理或渐变小于填充区域时如何平铺。 |
+| [CombineMode](./combinemode/) | 指定如何组合不同的裁剪区域。 |
+| [CompositingMode](./compositingmode/) | 指定源颜色如何与背景颜色组合。 |
+| [CompositingQuality](./compositingquality/) | 指定合成过程中使用的质量级别。 |
+| [CoordinateSpace](./coordinatespace/) | 指定评估坐标时使用的系统。 |
+| [DashCap](./dashcap/) | 指定在虚线的每段破折号两端使用的图形形状类型。 |
+| [DashStyle](./dashstyle/) | 指定使用 Pen 对象绘制的虚线样式。 |
+| [FillMode](./fillmode/) | 指定封闭路径内部的填充方式。 |
+| [FlushIntention](./flushintention/) | 指定图形堆栈中的命令是立即终止（刷新）还是尽快执行。 |
+| [HatchStyle](./hatchstyle/) | 指定 HatchBrush 对象可用的不同图案。 |
+| [InterpolationMode](./interpolationmode/) | InterpolationMode 枚举指定在图像缩放或旋转时使用的算法。 |
+| [LinearGradientMode](./lineargradientmode/) | 指定线性渐变的方向。 |
+| [LineCap](./linecap/) | 指定 Pen 对象可用于线段结束的帽子样式。 |
+| [LineJoin](./linejoin/) | 指定如何连接 GraphicsPath 对象中图形（子路径）的连续直线或曲线段。 |
+| [MatrixOrder](./matrixorder/) | 指定矩阵变换操作的顺序。 |
+| [PathPointType](./pathpointtype/) | 指定 GraphicsPath 对象中点的类型。 |
+| [PenAlignment](./penalignment/) | 指定 Pen 对象相对于理论零宽线的对齐方式。 |
+| [PenType](./pentype/) | 指定 Pen 对象用于填充线条的填充类型。 |
+| [PixelOffsetMode](./pixeloffsetmode/) | 指定渲染过程中像素的偏移方式。 |
+| [SmoothingMode](./smoothingmode/) | 指定是否对线条、曲线以及填充区域的边缘应用平滑（抗锯齿）。 |
+| [WarpMode](./warpmode/) | 指定 Warp 方法中使用的扭曲变换类型。 |
+| [WrapMode](./wrapmode/) | 指定当纹理或渐变小于填充区域时的平铺方式。 |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
