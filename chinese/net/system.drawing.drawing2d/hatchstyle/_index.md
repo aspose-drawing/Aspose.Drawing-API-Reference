@@ -1,83 +1,83 @@
 ---
-title: HatchStyle
-second_title: Aspose.Drawing for .NET API 参考
-description: 指定可用于的不同模式HatchBrush对象.
+title: "枚举 HatchStyle"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "System.Drawing.Drawing2D.HatchStyle 枚举。指定 HatchBrush 对象可用的不同图案"
 type: docs
 weight: 300
 url: /zh/net/system.drawing.drawing2d/hatchstyle/
 ---
 ## HatchStyle enumeration
 
-指定可用于的不同模式HatchBrush对象.
+指定 HatchBrush 对象可用的不同图案。
 
 ```csharp
 public enum HatchStyle
 ```
 
-### 价值观
+### 值
 
-| 姓名 | 价值 | 描述 |
+| 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Horizontal | `0` | 水平线的图案。 |
-| Vertical | `1` | 垂直线条的图案。 |
-| ForwardDiagonal | `2` | 从左上角到右下角的对角线上的线条图案。 |
-| BackwardDiagonal | `3` | 从右上到左下的对角线上的线条图案。 |
-| Cross | `4` | 指定交叉的水平线和垂直线。 |
-| DiagonalCross | `5` | 交叉对角线的图案。 |
+| Horizontal | `0` | 水平线图案。 |
+| Vertical | `1` | 垂直线图案。 |
+| ForwardDiagonal | `2` | 从左上到右下的对角线图案。 |
+| BackwardDiagonal | `3` | 从右上到左下的对角线图案。 |
+| Cross | `4` | 指定交叉的水平和垂直线。 |
+| DiagonalCross | `5` | 交叉对角线图案。 |
 | Percent05 | `6` | 指定 5% 的填充。前景色与背景色的比例为 5:100。 |
 | Percent10 | `7` | 指定 10% 的填充。前景色与背景色的比例为 10:100。 |
-| Percent20 | `8` | 指定 20% 的阴影。前景色与背景色的比例为 20:100。 |
+| Percent20 | `8` | 指定 20% 的填充。前景色与背景色的比例为 20:100。 |
 | Percent25 | `9` | 指定 25% 的填充。前景色与背景色的比例为 25:100。 |
 | Percent30 | `10` | 指定 30% 的填充。前景色与背景色的比例为 30:100。 |
-| Percent40 | `11` | 指定 40% 的阴影。前景色与背景色的比例为 40:100。 |
-| Percent50 | `12` | 指定 50% 的填充。前景色与背景色的比例为 50:100。 |
-| Percent60 | `13` | 指定 60% 的阴影。前景色与背景色的比例为 60:100。 |
-| Percent70 | `14` | 指定 70% 的阴影。前景色与背景色的比例为 70:100。 |
-| Percent75 | `15` | 指定 75% 的阴影。前景色与背景色的比例为 75:100。 |
-| Percent80 | `16` | 指定 80% 的阴影。前景色与背景色的比例为 80:100。 |
-| Percent90 | `17` | 指定 90% 的填充。前景色与背景色的比例为 90:100。 |
-| LightDownwardDiagonal | `18` | 指定从顶部点到底部点向右倾斜的对角线，并且它们之间的距离小于 50%ForwardDiagonal，但没有抗锯齿。 |
-| LightUpwardDiagonal | `19` | 指定从顶部点到底部点向左倾斜的对角线，并且它们之间的距离小于 50%BackwardDiagonal，但它们没有抗锯齿。 |
-| DarkDownwardDiagonal | `20` | 指定从顶部到底部向右倾斜的对角线，它们之间的间距比 50% 更近，并且是宽度的两倍ForwardDiagonal.此填充图案没有抗锯齿。 |
-| DarkUpwardDiagonal | `21` | 指定从顶部到底部向左倾斜的对角线，它们之间的间距小于 50%BackwardDiagonal，并且是其宽度的两倍，但线条没有抗锯齿。 |
-| WideDownwardDiagonal | `22` | 指定从顶部到底部向右倾斜的对角线，与影线样式具有相同的间距ForwardDiagonal，并且是其宽度的三倍，但没有抗锯齿。 |
-| WideUpwardDiagonal | `23` | 指定从顶部到底部向左倾斜的对角线，与影线样式具有相同的间距BackwardDiagonal，并且是其宽度的三倍，但没有抗锯齿。 |
-| LightVertical | `24` | 指定间距小于 50% 的垂直线Vertical. |
-| LightHorizontal | `25` | 指定相距 50% 的水平线Horizontal. |
-| NarrowVertical | `26` | 指定间距比影线样式更近 75% 的垂直线Vertical（或 25% 的距离比LightVertical）。 |
-| NarrowHorizontal | `27` | 指定间距比影线样式更近 75% 的水平线Horizontal（或 25% 的距离比LightHorizontal）。 |
-| DarkVertical | `28` | 指定间距小于 50% 的垂直线Vertical并且是其宽度的两倍。 |
-| DarkHorizontal | `29` | 指定相距 50% 的水平线Horizontal并且是宽度的两倍Horizontal. |
-| DashedDownwardDiagonal | `30` | 指定从顶部到底部向右倾斜的虚对角线。 |
-| DashedUpwardDiagonal | `31` | 指定从顶部到底部向左倾斜的虚对角线。 |
-| DashedHorizontal | `32` | 指定水平虚线。 |
-| DashedVertical | `33` | 指定垂直虚线。 |
-| SmallConfetti | `34` | 指定具有五彩纸屑外观的图案填充。 |
-| LargeConfetti | `35` | 指定具有五彩纸屑外观且由大于SmallConfetti. |
-| ZigZag | `36` | 指定由锯齿形组成的水平线。 |
+| Percent40 | `11` | 指定 40% 的填充图案。前景色与背景色的比例为 40:100。 |
+| Percent50 | `12` | 指定 50% 的填充图案。前景色与背景色的比例为 50:100。 |
+| Percent60 | `13` | 指定 60% 的填充图案。前景色与背景色的比例为 60:100。 |
+| Percent70 | `14` | 指定 70% 的填充图案。前景色与背景色的比例为 70:100。 |
+| Percent75 | `15` | 指定 75% 的填充图案。前景色与背景色的比例为 75:100。 |
+| Percent80 | `16` | 指定 80% 的填充图案。前景色与背景色的比例为 80:100。 |
+| Percent90 | `17` | 指定 90% 的填充图案。前景色与背景色的比例为 90:100。 |
+| LightDownwardDiagonal | `18` | 指定从顶部点到底部点向右倾斜的对角线，并且间距比 ForwardDiagonal 小 50%，但未进行抗锯齿处理。 |
+| LightUpwardDiagonal | `19` | 指定从顶部点到底部点向左倾斜的对角线，并且间距比 BackwardDiagonal 小 50%，但未进行抗锯齿处理。 |
+| DarkDownwardDiagonal | `20` | 指定从顶部点到底部点向右倾斜的对角线，间距比 ForwardDiagonal 小 50%，且宽度是 ForwardDiagonal 的两倍。此填充图案未进行抗锯齿处理。 |
+| DarkUpwardDiagonal | `21` | 指定从顶部点到底部点向左倾斜的对角线，间距比 BackwardDiagonal 小 50%，且宽度是其两倍，但这些线条未进行抗锯齿处理。 |
+| WideDownwardDiagonal | `22` | 指定从顶部点到底部点向右倾斜的对角线，间距与填充样式 ForwardDiagonal 相同，且宽度是其三倍，但未进行抗锯齿处理。 |
+| WideUpwardDiagonal | `23` | 指定从顶部点到底部点向左倾斜的对角线，间距与填充样式 BackwardDiagonal 相同，且宽度是其三倍，但未进行抗锯齿处理。 |
+| LightVertical | `24` | 指定垂直线，其间距比 Vertical 小 50%。 |
+| LightHorizontal | `25` | 指定水平线，其间距比 Horizontal 小 50%。 |
+| NarrowVertical | `26` | 指定垂直线，其间距比填充样式 Vertical 小 75%（或比 LightVertical 小 25%）。 |
+| NarrowHorizontal | `27` | 指定水平线，其间距比填充样式 Horizontal 小 75%（或比 LightHorizontal 小 25%）。 |
+| DarkVertical | `28` | 指定垂直线，其间距比 Vertical 小 50%，且宽度是其两倍。 |
+| DarkHorizontal | `29` | 指定水平线，其间距比 Horizontal 小 50%，且宽度是 Horizontal 的两倍。 |
+| DashedDownwardDiagonal | `30` | 指定从顶部点到底部点向右倾斜的虚线对角线。 |
+| DashedUpwardDiagonal | `31` | 指定从顶部点到底部点向左倾斜的虚线对角线。 |
+| DashedHorizontal | `32` | 指定虚线水平线。 |
+| DashedVertical | `33` | 指定虚线垂直线。 |
+| SmallConfetti | `34` | 指定一种外观类似于五彩纸屑的填充图案。 |
+| LargeConfetti | `35` | 指定一种外观类似于五彩纸屑的填充图案，并且其组成的碎片比 SmallConfetti 更大。 |
+| ZigZag | `36` | 指定由锯齿线组成的水平线。 |
 | Wave | `37` | 指定由波浪线组成的水平线。 |
-| DiagonalBrick | `38` | 指定具有从顶部到底部向左倾斜的分层砖外观的图案填充。 |
-| HorizontalBrick | `39` | 指定具有水平分层砖外观的图案填充。 |
-| Weave | `40` | 指定具有编织材料外观的图案填充。 |
-| Plaid | `41` | 指定具有格子材质外观的图案填充。 |
-| Divot | `42` | 指定具有草皮外观的图案填充。 |
-| DottedGrid | `43` | 指定交叉的水平线和垂直线，每条线都由点组成。 |
-| DottedDiamond | `44` | 指定交叉的前向对角线和后向对角线，每条线都由点组成。 |
-| Shingle | `45` | 指定具有从顶部点到底部点向右倾斜的对角分层瓦片外观的图案填充。 |
-| Trellis | `46` | 指定具有格子外观的图案填充。 |
-| Sphere | `47` | 指定一个具有球体外观且彼此相邻放置的图案填充。 |
-| SmallGrid | `48` | 指定交叉的水平线和垂直线，它们之间的间距比影线样式更近 50%Cross. |
-| SmallCheckerBoard | `49` | 指定具有棋盘外观的图案填充。 |
-| LargeCheckerBoard | `50` | 指定一个具有棋盘外观的影线，其正方形的大小是SmallCheckerBoard. |
-| OutlinedDiamond | `51` | 指定交叉但不消除锯齿的前向对角线和后向对角线。 |
-| SolidDiamond | `52` | 指定具有对角放置的棋盘外观的图案填充。 |
-| LargeGrid | `4` | 指定填充样式Cross. |
-| Min | `0` | 指定填充样式Horizontal. |
-| Max | `4` | 指定填充样式SolidDiamond. |
+| DiagonalBrick | `38` | 指定一种填充图案，其外观为从上端点到下端点向左倾斜的层叠砖块。 |
+| HorizontalBrick | `39` | 指定一种填充图案，其外观为水平层叠的砖块。 |
+| Weave | `40` | 指定一种填充图案，其外观为编织材料。 |
+| Plaid | `41` | 指定一种填充图案，其外观为格子材料。 |
+| Divot | `42` | 指定一种填充图案，其外观为凹坑。 |
+| DottedGrid | `43` | 指定水平线和垂直线，每条均由点组成，并相交。 |
+| DottedDiamond | `44` | 指定正向对角线和反向对角线，每条均由点组成，并相交。 |
+| Shingle | `45` | 指定一种填充图案，其外观为从上端点到下端点向右倾斜的对角层叠瓦片。 |
+| Trellis | `46` | 指定一种填充图案，其外观为格子架。 |
+| Sphere | `47` | 指定一种填充图案，其外观为相邻排列的球体。 |
+| SmallGrid | `48` | 指定水平线和垂直线相交，且间距比填充样式 Cross 小 50%。 |
+| SmallCheckerBoard | `49` | 指定一种填充图案，其外观为棋盘格。 |
+| LargeCheckerBoard | `50` | 指定一种填充图案，其外观为棋盘格，方格大小是 SmallCheckerBoard 的两倍。 |
+| OutlinedDiamond | `51` | 指定正向对角线和反向对角线相交，但未进行抗锯齿处理。 |
+| SolidDiamond | `52` | 指定一种填充图案，其外观为对角放置的棋盘格。 |
+| LargeGrid | `4` | 指定填充样式 Cross。 |
+| Min | `0` | 指定填充样式 Horizontal。 |
+| Max | `4` | 指定填充样式 SolidDiamond。 |
 
-### 也可以看看
+### 另请参阅
 
-* 命名空间 [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* 部件 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

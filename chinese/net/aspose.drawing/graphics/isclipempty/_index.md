@@ -1,0 +1,27 @@
+---
+title: "Graphics.IsClipEmpty"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "Graphics 属性。获取一个值，指示此 Graphics 的裁剪区域是否为空。"
+type: docs
+weight: 100
+url: /zh/net/aspose.drawing/graphics/isclipempty/
+---
+## Graphics.IsClipEmpty property
+
+获取一个值，指示此 Graphics 的剪裁区域是否为空。
+
+```csharp
+public bool IsClipEmpty { get; }
+```
+
+### Property Value
+
+如果此 Graphics 的裁剪区域为空，则为 `true`；否则为 `false`。
+
+### 另请参阅
+
+* class [Graphics](../)
+* namespace [Aspose.Drawing](../../graphics/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

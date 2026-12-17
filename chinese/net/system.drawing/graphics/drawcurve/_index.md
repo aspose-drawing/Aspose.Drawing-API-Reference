@@ -1,178 +1,178 @@
 ---
-title: DrawCurve
-second_title: Aspose.Drawing for .NET API 参考
-description: 通过指定的数组绘制基数样条PointF结构.
+title: "Graphics.DrawCurve"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "Graphics 方法。通过指定的 PointF 结构数组绘制基数样条曲线。"
 type: docs
 weight: 300
 url: /zh/net/system.drawing/graphics/drawcurve/
 ---
 ## DrawCurve(Pen, PointF[]) {#drawcurve}
 
-通过指定的数组绘制基数样条PointF结构.
+通过指定的 PointF 结构数组绘制基数样条曲线。
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | Pen | Pen它决定了曲线的颜色、宽度和样式。 |
-| points | PointF[] | 数组PointF定义样条的结构。 |
+| 笔 | 笔 | 决定曲线颜色、宽度和样式的笔。 |
+| points | PointF[] | 定义样条曲线的 PointF 结构数组。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[]) {#drawcurve_4}
 
-通过指定的数组绘制基数样条Point结构.
+通过指定的 Point 结构数组绘制基数样条曲线。
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | Pen | Pen它决定了曲线的颜色、宽度和样式。 |
-| points | Point[] | 数组Point定义样条的结构。 |
+| 笔 | 笔 | 决定曲线颜色、宽度和样式的笔。 |
+| points | Point[] | 定义样条曲线的 Point 结构数组。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], float) {#drawcurve_6}
 
-通过指定的数组绘制基数样条Point使用指定张力的结构。
+使用指定的张力，通过指定的 Point 结构数组绘制基数样条曲线。
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, float tension)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | Pen | Pen它决定了曲线的颜色、宽度和样式。 |
-| points | Point[] | 数组Point定义样条的结构。 |
-| tension | Single | 大于或等于 0.0F 的值指定曲线的张力。 |
+| 笔 | 笔 | 决定曲线颜色、宽度和样式的笔。 |
+| points | Point[] | 定义样条曲线的 Point 结构数组。 |
+| tension | Single | 大于或等于 0.0F 的值，用于指定曲线的张力。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int) {#drawcurve_1}
 
-通过指定的数组绘制基数样条PointF使用指定张力的结构。绘图从数组的开头偏移开始。
+使用指定的张力，通过指定的 PointF 结构数组绘制基数样条曲线。绘制从数组起始位置偏移后开始。
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | Pen | Pen它决定了曲线的颜色、宽度和样式。 |
-| points | PointF[] | 数组PointF定义样条的结构。 |
-| offset | Int32 | 从 points 参数数组中的第一个元素到曲线起点的偏移量。 |
-| numberOfSegments | Int32 | 要包含在曲线中的起点之后的段数。 |
+| 笔 | 笔 | 决定曲线颜色、宽度和样式的笔。 |
+| points | PointF[] | 定义样条曲线的 PointF 结构数组。 |
+| offset | Int32 | points 参数数组中第一个元素到曲线起始点的偏移量。 |
+| numberOfSegments | Int32 | 起始点之后要包含在曲线中的段数。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int, float) {#drawcurve_2}
 
-通过指定的数组绘制基数样条PointF使用指定张力的结构。绘图从数组的开头偏移开始。
+使用指定的张力，通过指定的 PointF 结构数组绘制基数样条曲线。绘制从数组起始位置偏移后开始。
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments, float tension)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | Pen | Pen它决定了曲线的颜色、宽度和样式。 |
-| points | PointF[] | 数组PointF定义样条的结构。 |
-| offset | Int32 | 从 points 参数数组中的第一个元素到曲线起点的偏移量。 |
-| numberOfSegments | Int32 | 要包含在曲线中的起点之后的段数。 |
-| tension | Single | 大于或等于 0.0F 的值指定曲线的张力。 |
+| 笔 | 笔 | 决定曲线颜色、宽度和样式的笔。 |
+| points | PointF[] | 定义样条曲线的 PointF 结构数组。 |
+| offset | Int32 | points 参数数组中第一个元素到曲线起始点的偏移量。 |
+| numberOfSegments | Int32 | 起始点之后要包含在曲线中的段数。 |
+| tension | Single | 大于或等于 0.0F 的值，用于指定曲线的张力。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], int, int, float) {#drawcurve_5}
 
-通过指定的数组绘制基数样条Point使用指定张力的结构。绘图从数组的开头偏移开始。
+使用指定的张力，通过指定的 Point 结构数组绘制基数样条曲线。绘制从数组起始位置偏移后开始。
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, int offset, int numberOfSegments, float tension)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | Pen | Pen它决定了曲线的颜色、宽度和样式。 |
-| points | Point[] | 数组Point定义样条的结构。 |
-| offset | Int32 | 从 points 参数数组中的第一个元素到曲线起点的偏移量。 |
-| numberOfSegments | Int32 | 要包含在曲线中的起点之后的段数。 |
-| tension | Single | 大于或等于 0.0F 的值指定曲线的张力。 |
+| 笔 | 笔 | 决定曲线颜色、宽度和样式的笔。 |
+| points | Point[] | 定义样条曲线的 Point 结构数组。 |
+| offset | Int32 | points 参数数组中第一个元素到曲线起始点的偏移量。 |
+| numberOfSegments | Int32 | 起始点之后要包含在曲线中的段数。 |
+| tension | Single | 大于或等于 0.0F 的值，用于指定曲线的张力。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], float) {#drawcurve_3}
 
-通过指定的数组绘制基数样条PointF使用指定张力的结构。
+使用指定的张力，通过指定的 PointF 结构数组绘制基数样条曲线。
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, float tension)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | Pen | Pen它决定了曲线的颜色、宽度和样式。 |
-| points | PointF[] | 数组PointF定义样条的结构。 |
-| tension | Single | 大于或等于 0.0F 的值指定曲线的张力。 |
+| 笔 | 笔 | 决定曲线颜色、宽度和样式的笔。 |
+| points | PointF[] | 定义样条曲线的 PointF 结构数组。 |
+| tension | Single | 大于或等于 0.0F 的值，用于指定曲线的张力。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: EncoderParameter
-second_title: Aspose.Drawing for .NET API 参考
-description: 用于将一个值或一组值传递给图像编码器
+title: "类 EncoderParameter"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "System.Drawing.Imaging.EncoderParameter 类。用于将一个值或一组值传递给图像编码器"
 type: docs
-weight: 700
+weight: 690
 url: /zh/net/system.drawing.imaging/encoderparameter/
 ---
 ## EncoderParameter class
 
-用于将一个值或一组值传递给图像编码器。
+用于向图像编码器传递一个值或一组值。
 
 ```csharp
 public sealed class EncoderParameter : IDisposable
@@ -16,41 +16,41 @@ public sealed class EncoderParameter : IDisposable
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [EncoderParameter](encoderparameter#constructor)(Encoder, byte) | 初始化[`EncoderParameter`](../encoderparameter)具有指定的类Encoder object 和一个无符号 8 位整数。设置ValueTypeproperty 到ValueTypeByte，并设置NumberOfValues 属性为 1. |
-| [EncoderParameter](encoderparameter#constructor_2)(Encoder, byte[]) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和一个无符号 8 位整数数组。 设置ValueType财产ValueTypeByte, 并设置NumberOfValues属性为数组中的元素数。 |
-| [EncoderParameter](encoderparameter#constructor_11)(Encoder, long) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和一个 64 位整数。设置ValueTypeproperty 到ValueTypeLong（32 位），并设置 the NumberOfValues属性为 1. |
-| [EncoderParameter](encoderparameter#constructor_13)(Encoder, long[]) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和一个 64 位整数数组。设置ValueType 属性ValueTypeLong（32 位）和 sets NumberOfValues属性为数组中的元素数。 |
-| [EncoderParameter](encoderparameter#constructor_4)(Encoder, short) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和一个 16 位整数。设置ValueTypeproperty 到ValueTypeShort，并设置NumberOfValues 属性为 1. |
-| [EncoderParameter](encoderparameter#constructor_5)(Encoder, short[]) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和一个 16 位整数数组。设置ValueType 属性ValueTypeShort 并设置 the NumberOfValues属性为数组中的元素数。 |
-| [EncoderParameter](encoderparameter#constructor_15)(Encoder, string) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和字符串。该字符串在 之前被转换为一个以空字符结尾的ASCII字符串，它存储在EncoderParameter目的。设置ValueType 属性ValueTypeAscii , 和 sets 的NumberOfValues属性为 ASCII 字符串的长度，包括 NULL 终止符。 |
-| [EncoderParameter](encoderparameter#constructor_1)(Encoder, byte, bool) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和一个 8 位值。设置ValueTypeproperty 到ValueTypeUndefined或者ValueTypeByte, 并设置NumberOfValues属性为 1. |
-| [EncoderParameter](encoderparameter#constructor_3)(Encoder, byte[], bool) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和字节数组。设置ValueType 属性ValueTypeUndefinedor ValueTypeByte，并设置NumberOfValues 属性为数组中的元素数。 |
-| [EncoderParameter](encoderparameter#constructor_6)(Encoder, int, int) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和一对 32 位整数。这对整数表示一个分数， 第一个整数是分子，第二个整数是分母。 设置ValueType财产ValueTypeRational, 并设置NumberOfValues属性为 1. |
-| [EncoderParameter](encoderparameter#constructor_9)(Encoder, int[], int[]) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和两个 32 位整数数组。这两个数组代表一个分数数组。 设置ValueType财产ValueTypeRational, 并设置NumberOfValues属性到elements 中的数量*numerator*数组，它必须与元素 中的数量相同*denominator*大批。 |
-| [EncoderParameter](encoderparameter#constructor_12)(Encoder, long, long) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和一对 64 位整数。这对整数表示一个整数范围， 第一个整数是该范围内的最小数字，第二个整数是该范围内的最大数字。 设置ValueType财产ValueTypeLongRange, 并设置NumberOfValues属性为 1. |
-| [EncoderParameter](encoderparameter#constructor_14)(Encoder, long[], long[]) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和两个 64 位整数数组。这两个数组代表一个数组整数范围。 设置ValueType财产ValueTypeLongRange, 并设置NumberOfValues属性到elements 中的数量*rangebegin*数组，它必须与元素 中的数量相同*rangeend*数组. |
-| [EncoderParameter](encoderparameter#constructor_7)(Encoder, int, int, int) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和三个整数，它们指定值的数量、值的数据类型、 和指向存储在EncoderParameter对象. |
-| [EncoderParameter](encoderparameter#constructor_8)(Encoder, int, int, int, int) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和四个 32 位整数。四个整数表示一个分数范围。 前两个整数表示该范围内的最小分数，其余两个整数表示该范围内的 最大分数。设置ValueType属性 to ValueTypeRationalRange , 和 sets 的NumberOfValues属性为 1. |
-| [EncoderParameter](encoderparameter#constructor_10)(Encoder, int[], int[], int[], int[]) | 初始化[`EncoderParameter`](../encoderparameter)具有指定 的类Encoder对象和四个 32 位整数数组。四个数组代表一个数组有理范围。 一个有理范围是从最小小数值到最大小数值的所有分数的集合。 设置ValueType财产ValueTypeRationalRange, 并设置NumberOfValues属性为 in 中的元素数量*numerator1*数组，必须与其他三个数组的元素个数相同。 |
+| [EncoderParameter](encoderparameter/#constructor)(Encoder, byte) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一个无符号 8 位整数。将 ValueType 属性设置为 ValueTypeByte，并将 NumberOfValues 属性设置为 1。 |
+| [EncoderParameter](encoderparameter/#constructor_2)(Encoder, byte[]) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一个无符号 8 位整数数组。将 ValueType 属性设置为 ValueTypeByte，并将 NumberOfValues 属性设置为数组中的元素数量。 |
+| [EncoderParameter](encoderparameter/#constructor_11)(Encoder, long) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一个 64 位整数。将 ValueType 属性设置为 ValueTypeLong（32 位），并将 NumberOfValues 属性设置为 1。 |
+| [EncoderParameter](encoderparameter/#constructor_13)(Encoder, long[]) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一个 64 位整数数组。将 ValueType 属性设置为 ValueTypeLong（32 位），并将 NumberOfValues 属性设置为数组中的元素数量。 |
+| [EncoderParameter](encoderparameter/#constructor_4)(Encoder, short) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一个 16 位整数。将 ValueType 属性设置为 ValueTypeShort，并将 NumberOfValues 属性设置为 1。 |
+| [EncoderParameter](encoderparameter/#constructor_5)(Encoder, short[]) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一个 16 位整数数组。将 ValueType 属性设置为 ValueTypeShort，并将 NumberOfValues 属性设置为数组中的元素数量。 |
+| [EncoderParameter](encoderparameter/#constructor_15)(Encoder, string) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一个字符字符串。该字符串在存入 EncoderParameter 对象之前会被转换为以空字符结尾的 ASCII 字符串。将 ValueType 属性设置为 ValueTypeAscii，并将 NumberOfValues 属性设置为 ASCII 字符串的长度（包括 NULL 终止符）。 |
+| [EncoderParameter](encoderparameter/#constructor_1)(Encoder, byte, bool) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一个 8 位值。将 ValueType 属性设置为 ValueTypeUndefined 或 ValueTypeByte，并将 NumberOfValues 属性设置为 1。 |
+| [EncoderParameter](encoderparameter/#constructor_3)(Encoder, byte[], bool) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一个字节数组。将 ValueType 属性设置为 ValueTypeUndefined 或 ValueTypeByte，并将 NumberOfValues 属性设置为数组中的元素数量。 |
+| [EncoderParameter](encoderparameter/#constructor_6)(Encoder, int, int) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一对 32 位整数。这对整数表示一个分数，第一个整数为分子，第二个整数为分母。将 ValueType 属性设置为 ValueTypeRational，并将 NumberOfValues 属性设置为 1。 |
+| [EncoderParameter](encoderparameter/#constructor_9)(Encoder, int[], int[]) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和两个 32 位整数数组。这两个数组表示一组分数。将 ValueType 属性设置为 ValueTypeRational，并将 NumberOfValues 属性设置为 *numerator* 数组中的元素数量，该数量必须与 *denominator* 数组中的元素数量相同。 |
+| [EncoderParameter](encoderparameter/#constructor_12)(Encoder, long, long) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和一对 64 位整数。这对整数表示一个整数范围，第一个整数为范围内的最小值，第二个整数为范围内的最大值。将 ValueType 属性设置为 ValueTypeLongRange，并将 NumberOfValues 属性设置为 1。 |
+| [EncoderParameter](encoderparameter/#constructor_14)(Encoder, long[], long[]) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和两个 64 位整数数组。这两个数组表示一组整数范围。将 ValueType 属性设置为 ValueTypeLongRange，并将 NumberOfValues 属性设置为 *rangebegin* 数组中的元素数量，该数量必须与 *rangeend* 数组中的元素数量相同。 |
+| [EncoderParameter](encoderparameter/#constructor_7)(Encoder, int, int, int) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和三个整数，这三个整数分别指定值的数量、值的数据类型以及指向存储在 EncoderParameter 对象中的值的指针。 |
+| [EncoderParameter](encoderparameter/#constructor_8)(Encoder, int, int, int, int) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和四个 32 位整数。这四个整数表示一个分数范围。前两个整数为范围内的最小分数，后两个整数为范围内的最大分数。将 ValueType 属性设置为 ValueTypeRationalRange，并将 NumberOfValues 属性设置为 1。 |
+| [EncoderParameter](encoderparameter/#constructor_10)(Encoder, int[], int[], int[], int[]) | 初始化 `EncoderParameter` 类的新实例，使用指定的 Encoder 对象和四个 32 位整数数组。这四个数组表示一组有理数范围。有理数范围是从最小分数值到最大分数值的所有分数的集合。将 ValueType 属性设置为 ValueTypeRationalRange，并将 NumberOfValues 属性设置为 *numerator1* 数组中的元素数量，该数量必须与另外三个数组中的元素数量相同。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Encoder](../../system.drawing.imaging/encoderparameter/encoder) { get; set; } | 获取或设置Encoder与此关联的对象EncoderParameterobject. 的Encoder对象封装了指定 category 的全局唯一标识符 (GUID)（例如Quality,ColorDepth , 或Compression 中存储的参数EncoderParameter对象. |
-| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues) { get; } | 获取存储在此的值数组中的元素数EncoderParameter对象. |
+| [Encoder](../../system.drawing.imaging/encoderparameter/encoder/) { get; set; } | 获取或设置与此 EncoderParameter 对象关联的 Encoder 对象。该 Encoder 对象封装了全局唯一标识符 (GUID)，用于指定存储在此 EncoderParameter 对象中的参数的类别（例如 Quality、ColorDepth 或 Compression）。 |
+| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues/) { get; } | 获取存储在此 EncoderParameter 对象中的值数组的元素数量。 |
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameter/dispose)() | 释放此使用的所有资源EncoderParameter对象. |
+| [Dispose](../../system.drawing.imaging/encoderparameter/dispose/)() | 释放此 EncoderParameter 对象使用的所有资源。 |
 
-### 也可以看看
+### 另请参阅
 
-* 命名空间 [System.Drawing.Imaging](../../system.drawing.imaging)
-* 部件 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

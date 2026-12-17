@@ -1,0 +1,49 @@
+---
+title: "ImageAttributes.SetOutputChannelColorProfile"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "ImageAttributes 方法。为默认类别设置输出通道颜色配置文件。"
+type: docs
+weight: 210
+url: /zh/net/aspose.drawing.imaging/imageattributes/setoutputchannelcolorprofile/
+---
+## SetOutputChannelColorProfile(string) {#setoutputchannelcolorprofile}
+
+为默认类别设置输出通道的色彩配置文件。
+
+```csharp
+public void SetOutputChannelColorProfile(string colorProfileFilename)
+```
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| colorProfileFilename | 字符串 | 颜色配置文件的路径名。如果颜色配置文件位于 %SystemRoot%\System32\Spool\Drivers\Color 目录中，则此参数可以是文件名。否则，此参数必须是完整的路径名。 |
+
+### 另请参阅
+
+* class [ImageAttributes](../)
+* namespace [Aspose.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+---
+
+## SetOutputChannelColorProfile(string, ColorAdjustType) {#setoutputchannelcolorprofile_1}
+
+为指定类别设置输出通道的色彩配置文件。
+
+```csharp
+public void SetOutputChannelColorProfile(string colorProfileFilename, ColorAdjustType type)
+```
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| colorProfileFilename | 字符串 | 颜色配置文件的路径名。如果颜色配置文件位于 %SystemRoot%\System32\Spool\Drivers\Color 目录中，则此参数可以是文件名。否则，此参数必须是完整的路径名。 |
+| 类型 | ColorAdjustType | ColorAdjustType 的一个元素，指定设置输出通道颜色配置文件的类别。 |
+
+### 另请参阅
+
+* enum [ColorAdjustType](../../coloradjusttype/)
+* class [ImageAttributes](../)
+* namespace [Aspose.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

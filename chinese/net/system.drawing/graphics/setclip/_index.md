@@ -1,204 +1,204 @@
 ---
-title: SetClip
-second_title: Aspose.Drawing for .NET API 参考
-description: 设置此剪辑区域Graphicssystem.drawing/graphics到指定的 Clip 属性Graphicssystem.drawing/graphics
+title: "Graphics.SetClip"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "Graphics 方法。将此 Graphics 的裁剪区域设置为指定 Graphics 的 Clip 属性。"
 type: docs
 weight: 710
 url: /zh/net/system.drawing/graphics/setclip/
 ---
 ## SetClip(Graphics) {#setclip_2}
 
-设置此剪辑区域[`Graphics`](../../graphics)到指定的 Clip 属性[`Graphics`](../../graphics)
+将此 [`Graphics`](../) 的裁剪区域设置为指定 [`Graphics`](../) 的 Clip 属性。
 
 ```csharp
 public void SetClip(Graphics g)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| g | Graphics | 这[`Graphics`](../../graphics) 获取 Clip 属性。 |
+| g | Graphics | 此 [`Graphics`](../) - 用于获取 Clip 属性。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Graphics, CombineMode) {#setclip_3}
 
-设置此剪辑区域[`Graphics`](../../graphics)到当前剪辑区域的指定组合操作的结果和指定的剪辑属性[`Graphics`](../../graphics).
+将此 [`Graphics`](../) 的裁剪区域设置为当前裁剪区域与指定 [`Graphics`](../) 的 Clip 属性之间的指定组合操作的结果。
 
 ```csharp
 public void SetClip(Graphics g, CombineMode combineMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| g | Graphics | 这[`Graphics`](../../graphics)指定要组合的剪辑区域。 |
-| combineMode | CombineMode | 的成员[`CombineMode`](../../../system.drawing.drawing2d/combinemode)指定要使用的组合操作的枚举。 |
+| g | Graphics | 指定要合并的裁剪区域的 [`Graphics`](../)。 |
+| combineMode | CombineMode | [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) 枚举的成员，指定要使用的组合操作。 |
 
-### 也可以看看
+### 另请参阅
 
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle) {#setclip_4}
 
-设置此剪辑区域[`Graphics`](../../graphics)结合当前剪辑区域和由a指定的矩形的指定操作的结果[`Rectangle`](../../rectangle)结构.
+将此 [`Graphics`](../) 的裁剪区域设置为当前裁剪区域与由 [`Rectangle`](../../rectangle/) 结构指定的矩形进行指定操作的结果。
 
 ```csharp
 public void SetClip(Rectangle rect)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | Rectangle | 这[`Rectangle`](../../rectangle)结构要结合。 |
+| rect | Rectangle | 要合并的 [`Rectangle`](../../rectangle/) 结构。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle, CombineMode) {#setclip_5}
 
-设置此剪辑区域[`Graphics`](../../graphics)结合当前剪辑区域和由a指定的矩形的指定操作的结果[`Rectangle`](../../rectangle)结构.
+将此 [`Graphics`](../) 的裁剪区域设置为当前裁剪区域与由 [`Rectangle`](../../rectangle/) 结构指定的矩形进行指定操作的结果。
 
 ```csharp
 public void SetClip(Rectangle rect, CombineMode combineMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | Rectangle | 这[`Rectangle`](../../rectangle)结构要结合。 |
-| combineMode | CombineMode | 的成员[`CombineMode`](../../../system.drawing.drawing2d/combinemode)指定要使用的组合操作的枚举。 |
+| rect | Rectangle | 要合并的 [`Rectangle`](../../rectangle/) 结构。 |
+| combineMode | CombineMode | [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) 枚举的成员，指定要使用的组合操作。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [Rectangle](../../rectangle)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF) {#setclip_6}
 
-设置此剪辑区域[`Graphics`](../../graphics)结合当前剪辑区域和由a指定的矩形的指定操作的结果[`RectangleF`](../../rectanglef)结构.
+将此 [`Graphics`](../) 的裁剪区域设置为当前裁剪区域与由 [`RectangleF`](../../rectanglef/) 结构指定的矩形进行指定操作的结果。
 
 ```csharp
 public void SetClip(RectangleF rect)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | RectangleF | 这[`RectangleF`](../../rectanglef)结构要结合。 |
+| rect | RectangleF | 要合并的 [`RectangleF`](../../rectanglef/) 结构。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF, CombineMode) {#setclip_7}
 
-设置此剪辑区域[`Graphics`](../../graphics)结合当前剪辑区域和由a指定的矩形的指定操作的结果[`RectangleF`](../../rectanglef)结构.
+将此 [`Graphics`](../) 的裁剪区域设置为当前裁剪区域与由 [`RectangleF`](../../rectanglef/) 结构指定的矩形进行指定操作的结果。
 
 ```csharp
 public void SetClip(RectangleF rect, CombineMode combineMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | RectangleF | 这[`Rectangle`](../../rectangle)结构要结合。 |
+| rect | RectangleF | 要合并的 [`Rectangle`](../../rectangle/) 结构。 |
 | combineMode | CombineMode | 组合模式。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [RectangleF](../../rectanglef)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath) {#setclip}
 
-设置此剪辑区域[`Graphics`](../../graphics)到指定的[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath).
+将此 [`Graphics`](../) 的裁剪区域设置为指定的 [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/)。
 
 ```csharp
 public void SetClip(GraphicsPath path)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | GraphicsPath | 这[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath)表示新的剪辑区域。 |
+| path | GraphicsPath | 表示新裁剪区域的 [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/)。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath, CombineMode) {#setclip_1}
 
-设置此剪辑区域[`Graphics`](../../graphics)结合当前剪辑区域和指定的指定操作的结果[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath).
+将此 [`Graphics`](../) 的裁剪区域设置为当前裁剪区域与指定的 [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) 进行指定操作的结果。
 
 ```csharp
 public void SetClip(GraphicsPath path, CombineMode combineMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | GraphicsPath | 这[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath)结合.. |
-| combineMode | CombineMode | 的成员[`CombineMode`](../../../system.drawing.drawing2d/combinemode)指定要使用的组合操作的枚举.. |
+| path | GraphicsPath | 要合并的 [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/)。 |
+| combineMode | CombineMode | [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) 枚举的成员，指定要使用的组合操作。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Region, CombineMode) {#setclip_8}
 
-设置此剪辑区域Graphics到指定操作组合 当前剪辑区域和指定操作的结果Region.
+将此 Graphics 的裁剪区域设置为指定操作的结果，该操作将当前裁剪区域与指定的 Region 组合。
 
 ```csharp
 public void SetClip(Region region, CombineMode combineMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| region | Region | Region结合。 |
-| combineMode | CombineMode | 会员来自CombineMode指定 要使用的组合操作的枚举。 |
+| region | Region | 要合并的区域。 |
+| combineMode | CombineMode | CombineMode 枚举中的成员，指定要使用的合并操作。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Region](../../region)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* 命名空间 [System.Drawing](../../graphics)
-* 部件 [Aspose.Drawing](../../../)
+* class [Region](../../region/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
