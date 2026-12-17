@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator
-second_title: Aspose.Drawing for .NET API 参考
-description: 提供遍历子路径的能力GraphicsPath并测试每个子路径中包含的形状类型 这个类不能被继承
+title: "类 GraphicsPathIterator"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "System.Drawing.Drawing2D.GraphicsPathIterator 类。提供遍历 GraphicsPath 中子路径并测试每个子路径中形状类型的功能。此类不可被继承。"
 type: docs
 weight: 270
 url: /zh/net/system.drawing.drawing2d/graphicspathiterator/
 ---
 ## GraphicsPathIterator class
 
-提供遍历子路径的能力GraphicsPath并测试每个子路径中包含的形状类型。 这个类不能被继承。
+提供遍历 GraphicsPath 中子路径并测试每个子路径中包含的形状类型的能力。此类不可被继承。
 
 ```csharp
 public sealed class GraphicsPathIterator : IDisposable
@@ -16,35 +16,35 @@ public sealed class GraphicsPathIterator : IDisposable
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [GraphicsPathIterator](graphicspathiterator)(GraphicsPath) | 初始化[`GraphicsPathIterator`](../graphicspathiterator)类. |
+| [GraphicsPathIterator](graphicspathiterator/)(GraphicsPath) | 初始化 `GraphicsPathIterator` 类的新实例。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Count](../../system.drawing.drawing2d/graphicspathiterator/count) { get; } | 获取路径中的点数。 |
-| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount) { get; } | 获取路径中的子路径数。 |
+| [Count](../../system.drawing.drawing2d/graphicspathiterator/count/) { get; } | 获取路径中的点数。 |
+| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount/) { get; } | 获取路径中的子路径数量。 |
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata)(ref PointF[], ref byte[], int, int) | 复制关联的 GraphicsPath.PathPoints 属性和 GraphicsPath.PathTypes 属性数组 [`GraphicsPath`](../graphicspath)进入两个指定的数组。 |
-| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose)() | 执行与释放、释放或重置非托管资源相关的应用程序定义任务。 |
-| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate)(ref PointF[], ref byte[]) | 复制关联的 GraphicsPath.PathPoints 属性和 GraphicsPath.PathTypes 属性数组 [`GraphicsPath`](../graphicspath)进入两个指定的数组。 |
-| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve)() | 表示是否与此关联的路径[`GraphicsPathIterator`](../graphicspathiterator)包含一条曲线。 |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker#nextmarker_1)(GraphicsPath) | 这个[`GraphicsPathIterator`](../graphicspathiterator)对象有一个[`GraphicsPath`](../graphicspath)与之关联的对象。 此方法递增关联的[`GraphicsPath`](../graphicspath)到其 path 中的下一个标记，并将当前标记和下一个标记（或路径结尾） 之间包含的所有点复制到第二个[`GraphicsPath`](../graphicspath)传入参数的对象. |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker#nextmarker)(out int, out int) | 递增[`GraphicsPathIterator`](../graphicspathiterator)到 path 中的下一个标记，并通过 [out] 参数返回开始和停止索引。 |
-| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype)(out byte, out int, out int) | 获取下一组同类型数据点的起始索引和结束索引。 |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath#nextsubpath_1)(GraphicsPath, out bool) | 从 this 的关联路径中获取下一个图形（子路径）[`GraphicsPathIterator`](../graphicspathiterator). |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath#nextsubpath)(out int, out int, out bool) | 移动[`GraphicsPathIterator`](../graphicspathiterator)到路径中的下一个子路径。下一个子路径的开始索引和结束索引包含在[out]参数中。 |
-| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind)() | 倒带[`GraphicsPathIterator`](../graphicspathiterator)到其关联路径的开头。 |
+| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata/)(ref PointF[], ref byte[], int, int) | 将关联的 [`GraphicsPath`](../graphicspath/) 的 GraphicsPath.PathPoints 属性和 GraphicsPath.PathTypes 属性数组复制到两个指定的数组中。 |
+| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose/)() | 执行与释放、释放或重置非托管资源相关的应用程序定义任务。 |
+| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate/)(ref PointF[], ref byte[]) | 将关联的 [`GraphicsPath`](../graphicspath/) 的 GraphicsPath.PathPoints 属性和 GraphicsPath.PathTypes 属性数组复制到两个指定的数组中。 |
+| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve/)() | 指示与此 `GraphicsPathIterator` 关联的路径是否包含曲线。 |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker_1)(GraphicsPath) | 此 `GraphicsPathIterator` 对象关联有一个 [`GraphicsPath`](../graphicspath/) 对象。此方法将关联的 [`GraphicsPath`](../graphicspath/) 增加到其路径中的下一个标记，并将当前标记与下一个标记（或路径结束）之间的所有点复制到传入的第二个 [`GraphicsPath`](../graphicspath/) 对象中。 |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker)(out int, out int) | 将 `GraphicsPathIterator` 增加到路径中的下一个标记，并通过 [out] 参数返回起始和结束索引。 |
+| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype/)(out byte, out int, out int) | 获取下一组具有相同类型的数据点的起始索引和结束索引。 |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath_1)(GraphicsPath, out bool) | 从此 `GraphicsPathIterator` 的关联路径中获取下一个图形（子路径）。 |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath)(out int, out int, out bool) | 将 `GraphicsPathIterator` 移动到路径中的下一个子路径。下一个子路径的起始索引和结束索引包含在 [out] 参数中。 |
+| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind/)() | 将此 `GraphicsPathIterator` 回退到其关联路径的起始位置。 |
 
-### 也可以看看
+### 另请参阅
 
-* 命名空间 [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* 部件 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

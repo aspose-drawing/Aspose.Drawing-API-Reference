@@ -1,183 +1,183 @@
 ---
-title: Metafile
-second_title: Aspose.Drawing for .NET API 参考
-description: 初始化Metafilesystem.drawing.imaging/metafile来自指定句柄的类
+title: "Metafile.Metafile"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "Metafile 构造函数。从指定的句柄初始化 Metafile 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/system.drawing.imaging/metafile/metafile/
 ---
 ## Metafile(IntPtr, bool) {#constructor}
 
-初始化[`Metafile`](../../metafile)来自指定句柄的类。
+从指定的句柄初始化 [`Metafile`](../) 类的新实例。
 
 ```csharp
 public Metafile(IntPtr henhmetafile, bool deleteEmf)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| henhmetafile | IntPtr | 增强元文件的句柄。 |
-| deleteEmf | Boolean | true 删除增强的元文件句柄 when Metafile被删除；否则为假。 |
+| henhmetafile | IntPtr | 指向增强型 metafile 的句柄。 |
+| deleteEmf | Boolean | 当 Metafile 被删除时，若为 true 则删除增强型 metafile 句柄；否则为 false。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Metafile](../../metafile)
-* 命名空间 [System.Drawing.Imaging](../../metafile)
-* 部件 [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(IntPtr, EmfType) {#constructor_1}
 
-初始化[`Metafile`](../../metafile)类从指定句柄到设备上下文 和EmfType指定格式的枚举Metafile.
+从指定的设备上下文句柄和指定的 EmfType 枚举（用于指定 Metafile 的格式）初始化 [`Metafile`](../) 类的新实例。
 
 ```csharp
 public Metafile(IntPtr referenceHdc, EmfType emfType)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| referenceHdc | IntPtr | 设备上下文的句柄。 |
-| emfType | EmfType | 一个EmfType指定的格式Metafile. |
+| referenceHdc | IntPtr | 指向设备上下文的句柄。 |
+| emfType | EmfType | 指定 Metafile 格式的 EmfType。 |
 
-### 也可以看看
+### 另请参阅
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* 命名空间 [System.Drawing.Imaging](../../metafile)
-* 部件 [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string) {#constructor_6}
 
-初始化[`Metafile`](../../metafile)来自指定文件名的类。
+从指定的文件名初始化 [`Metafile`](../) 类的新实例。
 
 ```csharp
 public Metafile(string filename)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filename | String | 一个String表示要从中创建新文件的文件名 Metafile. |
+| 文件名 | 字符串 | 表示用于创建新 Metafile 的文件名的 String。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Metafile](../../metafile)
-* 命名空间 [System.Drawing.Imaging](../../metafile)
-* 部件 [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string, IntPtr) {#constructor_7}
 
-初始化[`Metafile`](../../metafile)来自指定文件名的类。
+从指定的文件名初始化 [`Metafile`](../) 类的新实例。
 
 ```csharp
 public Metafile(string filename, IntPtr referenceHdc)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filename | String | 一个String表示要从中创建新文件的文件名 Metafile. |
-| referenceHdc | IntPtr | 设备上下文的 Windows 句柄。 |
+| 文件名 | 字符串 | 表示用于创建新 Metafile 的文件名的 String。 |
+| referenceHdc | IntPtr | 指向设备上下文的 Windows 句柄。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Metafile](../../metafile)
-* 命名空间 [System.Drawing.Imaging](../../metafile)
-* 部件 [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream) {#constructor_2}
 
-初始化[`Metafile`](../../metafile)来自指定数据流的类。
+从指定的数据流初始化一个新的 [`Metafile`](../) 类实例。
 
 ```csharp
 public Metafile(Stream stream)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 这Stream从中创建 新的Metafile. |
+| 流 | 流 | 用于创建新 Metafile 的流。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Metafile](../../metafile)
-* 命名空间 [System.Drawing.Imaging](../../metafile)
-* 部件 [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr) {#constructor_3}
 
-初始化[`Metafile`](../../metafile)来自指定 数据流的类和设备上下文的 Windows 句柄。 /&gt;.
+从指定的数据流和指向设备上下文的 Windows 句柄初始化一个新的 [`Metafile`](../) 类实例。 /&gt;。
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 一个Stream包含数据 for thisMetafile. |
-| referenceHdc | IntPtr | 设备上下文的 Windows 句柄Metafile目的。 |
+| 流 | 流 | 包含此 Metafile 数据的流。 |
+| referenceHdc | IntPtr | 指向 Metafile 对象的设备上下文的 Windows 句柄。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [Metafile](../../metafile)
-* 命名空间 [System.Drawing.Imaging](../../metafile)
-* 部件 [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, EmfType) {#constructor_4}
 
-初始化[`Metafile`](../../metafile)来自指定 数据流的类、设备上下文的 Windows 句柄和EmfTypeenumeration 指定的格式Metafile.
+从指定的数据流、指向设备上下文的 Windows 句柄以及指定 Metafile 格式的 EmfType 枚举初始化一个新的 [`Metafile`](../) 类实例。
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 一个Stream包含数据 for thisMetafile. |
-| referenceHdc | IntPtr | 设备上下文的 Windows 句柄。 |
-| type | EmfType | 一个EmfType指定 format 的Metafile. |
+| 流 | 流 | 包含此 Metafile 数据的流。 |
+| referenceHdc | IntPtr | 指向设备上下文的 Windows 句柄。 |
+| 类型 | EmfType | 指定 Metafile 格式的 EmfType。 |
 
-### 也可以看看
+### 另请参阅
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* 命名空间 [System.Drawing.Imaging](../../metafile)
-* 部件 [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) {#constructor_5}
 
-初始化[`Metafile`](../../metafile)来自指定 数据流的类、设备上下文的 Windows 句柄和EmfTypeenumeration 指定的格式Metafile.
+从指定的数据流、指向设备上下文的 Windows 句柄以及指定 Metafile 格式的 EmfType 枚举初始化一个新的 [`Metafile`](../) 类实例。
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect, 
     MetafileFrameUnit frameUnit, EmfType type)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 一个Stream包含数据 for thisMetafile. |
-| referenceHdc | IntPtr | 设备上下文的 Windows 句柄。 |
-| frameRect | RectangleF | 一个Rectangle表示新的边界的矩形Metafile. |
-| frameUnit | MetafileFrameUnit | 一个MetafileFrameUnit指定 frameRect 的测量单位。 |
-| type | EmfType | 一个EmfType指定 format 的Metafile. |
+| 流 | 流 | 包含此 Metafile 数据的流。 |
+| referenceHdc | IntPtr | 指向设备上下文的 Windows 句柄。 |
+| frameRect | RectangleF | 表示界定新 Metafile 的矩形的 Rectangle。 |
+| frameUnit | MetafileFrameUnit | 指定 frameRect 测量单位的 MetafileFrameUnit。 |
+| 类型 | EmfType | 指定 Metafile 格式的 EmfType。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* enum [MetafileFrameUnit](../../metafileframeunit)
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* 命名空间 [System.Drawing.Imaging](../../metafile)
-* 部件 [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* enum [MetafileFrameUnit](../../metafileframeunit/)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

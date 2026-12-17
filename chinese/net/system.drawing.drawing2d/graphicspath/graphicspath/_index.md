@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath
-second_title: Aspose.Drawing for .NET API 参考
-description: 使用 Alternate 的 FillMode 值初始化 GraphicsPath 类的新实例
+title: "GraphicsPath.GraphicsPath"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "GraphicsPath 构造函数。使用 Alternate 的 FillMode 值初始化 GraphicsPath 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/system.drawing.drawing2d/graphicspath/graphicspath/
@@ -14,131 +14,131 @@ url: /zh/net/system.drawing.drawing2d/graphicspath/graphicspath/
 public GraphicsPath()
 ```
 
-### 也可以看看
+### 另请参阅
 
-* class [GraphicsPath](../../graphicspath)
-* 命名空间 [System.Drawing.Drawing2D](../../graphicspath)
-* 部件 [Aspose.Drawing](../../../)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(FillMode) {#constructor_1}
 
-初始化[`GraphicsPath`](../../graphicspath)具有指定 的类FillMode枚举.
+使用指定的 FillMode 枚举初始化 [`GraphicsPath`](../) 类的新实例。
 
 ```csharp
 public GraphicsPath(FillMode fillMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fillMode | FillMode | 这FillMode确定 this 的 internal 如何的枚举GraphicsPath充满。 |
+| fillMode | FillMode | 决定此 GraphicsPath 内部填充方式的 FillMode 枚举。 |
 
-### 也可以看看
+### 另请参阅
 
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* 命名空间 [System.Drawing.Drawing2D](../../graphicspath)
-* 部件 [Aspose.Drawing](../../../)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[]) {#constructor_2}
 
-初始化[`GraphicsPath`](../../graphicspath)具有指定的类[`PathPointType`](../../pathpointtype)和PointF数组.
+使用指定的 [`PathPointType`](../../pathpointtype/) 和 PointF 数组初始化 [`GraphicsPath`](../) 类的新实例。
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pts | PointF[] | 一个数组PointF定义构成此点的坐标的结构[`GraphicsPath`](../../graphicspath). |
-| types | Byte[] | 一个数组[`PathPointType`](../../pathpointtype)枚举元素，指定每个对应点的类型*pts*大批。 |
+| pts | PointF[] | 一个 PointF 结构数组，定义组成此 [`GraphicsPath`](../) 的点的坐标。 |
+| types | Byte[] | 一个 [`PathPointType`](../../pathpointtype/) 枚举元素数组，指定 *pts* 数组中每个对应点的类型。 |
 
-### 评论
+## 备注
 
-这个方法实际上什么都不做。它只是为了与 System.Drawing API. 兼容
+此方法实际上不执行任何操作。它仅用于兼容 System.Drawing API。
 
-### 也可以看看
+### 另请参阅
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* 命名空间 [System.Drawing.Drawing2D](../../graphicspath)
-* 部件 [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[]) {#constructor_4}
 
-初始化[`GraphicsPath`](../../graphicspath)具有指定的类[`PathPointType`](../../pathpointtype)和Point数组.
+使用指定的 [`PathPointType`](../../pathpointtype/) 和 Point 数组初始化 [`GraphicsPath`](../) 类的新实例。
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pts | Point[] | 一个数组Point定义构成此点的坐标的结构[`GraphicsPath`](../../graphicspath). |
-| types | Byte[] | 一个数组[`PathPointType`](../../pathpointtype)枚举元素，指定每个对应点的类型*pts*大批。 |
+| pts | Point[] | 一个 Point 结构数组，定义组成此 [`GraphicsPath`](../) 的点的坐标。 |
+| types | Byte[] | 一个 [`PathPointType`](../../pathpointtype/) 枚举元素数组，指定 *pts* 数组中每个对应点的类型。 |
 
-### 评论
+## 备注
 
-这个方法实际上什么都不做。它只是为了与 System.Drawing API. 兼容
+此方法实际上不执行任何操作。它仅用于兼容 System.Drawing API。
 
-### 也可以看看
+### 另请参阅
 
-* struct [Point](../../../system.drawing/point)
-* class [GraphicsPath](../../graphicspath)
-* 命名空间 [System.Drawing.Drawing2D](../../graphicspath)
-* 部件 [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[], FillMode) {#constructor_3}
 
-初始化[`GraphicsPath`](../../graphicspath)具有指定的类PathPointType和PointF数组和指定的FillMode枚举元素..
+使用指定的 PathPointType 和 PointF 数组以及指定的 FillMode 枚举元素初始化 [`GraphicsPath`](../) 类的新实例。
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pts | PointF[] | 一个数组PointF定义构成此点的坐标的结构GraphicsPath. |
-| types | Byte[] | 一个数组PathPointType枚举元素，指定 pts 数组中每个对应点的类型。 |
-| fillMode | FillMode | 一个FillMode枚举，指定此形状的内部如何GraphicsPath被填满。 |
+| pts | PointF[] | 一个 PointF 结构数组，定义组成此 GraphicsPath 的点的坐标。 |
+| 类型 | Byte[] | 一个 PathPointType 枚举元素数组，指定 pts 数组中每个对应点的类型。 |
+| fillMode | FillMode | 一个 FillMode 枚举，指定此 GraphicsPath 中形状内部的填充方式。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [PointF](../../../system.drawing/pointf)
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* 命名空间 [System.Drawing.Drawing2D](../../graphicspath)
-* 部件 [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[], FillMode) {#constructor_5}
 
-初始化[`GraphicsPath`](../../graphicspath)具有指定的类PathPointType和Point数组和指定的FillMode枚举元素..
+使用指定的 PathPointType 和 Point 数组以及指定的 FillMode 枚举元素初始化 [`GraphicsPath`](../) 类的新实例。
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pts | Point[] | 一个数组Point定义构成此点的坐标的结构GraphicsPath. |
-| types | Byte[] | 一个数组PathPointType枚举元素，指定 pts 数组中每个对应点的类型。 |
-| fillMode | FillMode | 一个FillMode枚举，指定此形状的内部如何GraphicsPath被填满。 |
+| pts | Point[] | 一个 Point 结构数组，定义组成此 GraphicsPath 的点的坐标。 |
+| 类型 | Byte[] | 一个 PathPointType 枚举元素数组，指定 pts 数组中每个对应点的类型。 |
+| fillMode | FillMode | 一个 FillMode 枚举，指定此 GraphicsPath 中形状内部的填充方式。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [Point](../../../system.drawing/point)
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* 命名空间 [System.Drawing.Drawing2D](../../graphicspath)
-* 部件 [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

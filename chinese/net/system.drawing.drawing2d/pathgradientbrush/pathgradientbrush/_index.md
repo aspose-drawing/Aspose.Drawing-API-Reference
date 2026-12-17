@@ -1,116 +1,116 @@
 ---
-title: PathGradientBrush
-second_title: Aspose.Drawing for .NET API 参考
-description: 初始化PathGradientBrushsystem.drawing.drawing2d/pathgradientbrush具有指定点的类
+title: "PathGradientBrush.PathGradientBrush"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "PathGradientBrush 构造函数。使用指定的点初始化 PathGradientBrush 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ---
 ## PathGradientBrush(PointF[]) {#constructor_1}
 
-初始化[`PathGradientBrush`](../../pathgradientbrush)具有指定点的类。
+使用指定的点初始化 [`PathGradientBrush`](../) 类的新实例。
 
 ```csharp
 public PathGradientBrush(PointF[] points)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| points | PointF[] | 一个数组PointF表示构成路径顶点的 points 的结构。 |
+| points | PointF[] | 一个 PointF 结构数组，表示构成路径顶点的点。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [PathGradientBrush](../../pathgradientbrush)
-* 命名空间 [System.Drawing.Drawing2D](../../pathgradientbrush)
-* 部件 [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(PointF[], WrapMode) {#constructor_2}
 
-初始化[`PathGradientBrush`](../../pathgradientbrush)具有指定点和环绕模式的类。
+使用指定的点和包装模式初始化 [`PathGradientBrush`](../) 类的新实例。
 
 ```csharp
 public PathGradientBrush(PointF[] points, WrapMode wrapMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| points | PointF[] | 一个数组PointF表示构成路径顶点的 points 的结构。 |
-| wrapMode | WrapMode | 一个WrapMode指定如何使用 this 绘制填充PathGradientBrush是平铺的。 |
+| points | PointF[] | 一个 PointF 结构数组，表示构成路径顶点的点。 |
+| wrapMode | WrapMode | 一个 WrapMode，指定使用此 PathGradientBrush 绘制的填充如何平铺。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [PointF](../../../system.drawing/pointf)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* 命名空间 [System.Drawing.Drawing2D](../../pathgradientbrush)
-* 部件 [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[]) {#constructor_3}
 
-初始化[`PathGradientBrush`](../../pathgradientbrush)具有指定点的类。
+使用指定的点初始化 [`PathGradientBrush`](../) 类的新实例。
 
 ```csharp
 public PathGradientBrush(Point[] points)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| points | Point[] | 一个数组Point表示构成路径顶点的 points 的结构。 |
+| points | Point[] | 一个 Point 结构数组，表示构成路径顶点的点。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [Point](../../../system.drawing/point)
-* class [PathGradientBrush](../../pathgradientbrush)
-* 命名空间 [System.Drawing.Drawing2D](../../pathgradientbrush)
-* 部件 [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[], WrapMode) {#constructor_4}
 
-初始化[`PathGradientBrush`](../../pathgradientbrush)具有指定点和环绕模式的类。
+使用指定的点和包装模式初始化 [`PathGradientBrush`](../) 类的新实例。
 
 ```csharp
 public PathGradientBrush(Point[] points, WrapMode wrapMode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| points | Point[] | 一个数组Point表示构成路径顶点的点的结构。 |
-| wrapMode | WrapMode | 一个WrapMode指定如何使用 this 绘制填充PathGradientBrush是平铺的。 |
+| points | Point[] | 一个 Point 结构数组，表示构成路径顶点的点。 |
+| wrapMode | WrapMode | 一个 WrapMode，指定使用此 PathGradientBrush 绘制的填充如何平铺。 |
 
-### 也可以看看
+### 另请参阅
 
-* struct [Point](../../../system.drawing/point)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* 命名空间 [System.Drawing.Drawing2D](../../pathgradientbrush)
-* 部件 [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(GraphicsPath) {#constructor}
 
-初始化[`PathGradientBrush`](../../pathgradientbrush)具有指定路径的类。
+使用指定的路径初始化一个新的 [`PathGradientBrush`](../) 类实例。
 
 ```csharp
 public PathGradientBrush(GraphicsPath path)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | GraphicsPath | 这GraphicsPath定义由 填充的区域PathGradientBrush. |
+| path | GraphicsPath | 定义此 PathGradientBrush 所填充区域的 GraphicsPath。 |
 
-### 也可以看看
+### 另请参阅
 
-* class [GraphicsPath](../../graphicspath)
-* class [PathGradientBrush](../../pathgradientbrush)
-* 命名空间 [System.Drawing.Drawing2D](../../pathgradientbrush)
-* 部件 [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

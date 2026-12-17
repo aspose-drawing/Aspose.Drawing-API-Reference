@@ -1,0 +1,32 @@
+---
+title: "CharacterRange.op_Equality"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "CharacterRange 方法。比较两个 CharacterRange 对象。获取一个值，指示两个 CharacterRange 对象的 First 和 Length 值是否相等"
+type: docs
+weight: 60
+url: /zh/net/aspose.drawing/characterrange/op_equality/
+---
+## CharacterRange Equality operator
+
+比较两个 CharacterRange 对象。获取一个值，指示这两个 CharacterRange 对象的 First 和 Length 值是否相等。
+
+```csharp
+public static bool operator ==(CharacterRange cr1, CharacterRange cr2)
+```
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| cr1 | CharacterRange | 用于比较相等性的 CharacterRange。 |
+| cr2 | CharacterRange | 用于比较相等性的 CharacterRange。 |
+
+### 返回值
+
+`true` 表示两个 CharacterRange 对象的 First 和 Length 值相同；否则为 `false`。
+
+### 另请参阅
+
+* struct [CharacterRange](../)
+* namespace [Aspose.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

@@ -1,14 +1,14 @@
 ---
-title: Font
-second_title: Aspose.Drawing for .NET API 参考
-description: 定义文本的特定格式包括字体大小和样式属性 这个类不能被继承
+title: "类 Font"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "System.Drawing.Font 类。定义文本的特定格式，包括字体面、大小和样式属性。此类不可继承。"
 type: docs
-weight: 500
+weight: 490
 url: /zh/net/system.drawing/font/
 ---
 ## Font class
 
-定义文本的特定格式，包括字体、大小和样式属性。 这个类不能被继承。
+定义文本的特定格式，包括字体、大小和样式属性。此类不可被继承。
 
 ```csharp
 public sealed class Font : IDisposable
@@ -16,59 +16,59 @@ public sealed class Font : IDisposable
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Font](font#constructor)(Font, FontStyle) | 初始化[`Font`](../font)类使用指定的现有Font和FontStyle枚举.. |
-| [Font](font#constructor_1)(FontFamily, float) | 初始化[`Font`](../font)类. |
-| [Font](font#constructor_7)(string, float) | 初始化[`Font`](../font)使用指定大小的类。 |
-| [Font](font#constructor_2)(FontFamily, float, FontStyle) | 初始化[`Font`](../font)使用指定大小和样式的类.. |
-| [Font](font#constructor_6)(FontFamily, float, GraphicsUnit) | 初始化[`Font`](../font)使用指定大小和单位的类。将样式设置为Regular. |
-| [Font](font#constructor_8)(string, float, FontStyle) | 初始化[`Font`](../font)使用指定大小和样式的类。 |
-| [Font](font#constructor_12)(string, float, GraphicsUnit) | 初始化[`Font`](../font)使用指定大小和单位的类。样式设置为Regular. |
-| [Font](font#constructor_3)(FontFamily, float, FontStyle, GraphicsUnit) | 初始化[`Font`](../font)使用指定大小、样式和单位的类。 |
-| [Font](font#constructor_9)(string, float, FontStyle, GraphicsUnit) | 初始化[`Font`](../font)使用指定大小、样式和单位的类。 |
-| [Font](font#constructor_4)(FontFamily, float, FontStyle, GraphicsUnit, byte) | 初始化[`Font`](../font)使用指定大小、样式、单位和字符集的类.. |
-| [Font](font#constructor_10)(string, float, FontStyle, GraphicsUnit, byte) | 初始化[`Font`](../font)使用指定大小、样式、单位和字符集的类。 |
-| [Font](font#constructor_5)(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) | 初始化[`Font`](../font)使用指定大小、样式、单位和字符集的类.. |
-| [Font](font#constructor_11)(string, float, FontStyle, GraphicsUnit, byte, bool) | 初始化[`Font`](../font)使用指定大小、样式、单位和字符集的类。 |
+| [Font](font/#constructor)(Font, FontStyle) | 使用指定的现有 Font 和 FontStyle 枚举初始化 `Font` 类的新实例。 |
+| [Font](font/#constructor_1)(FontFamily, float) | 初始化 `Font` 类的新实例。 |
+| [Font](font/#constructor_7)(string, float) | 使用指定大小初始化 `Font` 类的新实例。 |
+| [Font](font/#constructor_2)(FontFamily, float, FontStyle) | 使用指定的大小和样式初始化 `Font` 类的新实例。 |
+| [Font](font/#constructor_6)(FontFamily, float, GraphicsUnit) | 使用指定的大小和单位初始化 `Font` 类的新实例。将样式设置为 Regular。 |
+| [Font](font/#constructor_8)(string, float, FontStyle) | 使用指定的大小和样式初始化 `Font` 类的新实例。 |
+| [Font](font/#constructor_12)(string, float, GraphicsUnit) | 使用指定的大小和单位初始化 `Font` 类的新实例。样式设置为 Regular。 |
+| [Font](font/#constructor_3)(FontFamily, float, FontStyle, GraphicsUnit) | 使用指定的大小、样式和单位初始化 `Font` 类的新实例。 |
+| [Font](font/#constructor_9)(string, float, FontStyle, GraphicsUnit) | 使用指定的大小、样式和单位初始化 `Font` 类的新实例。 |
+| [Font](font/#constructor_4)(FontFamily, float, FontStyle, GraphicsUnit, byte) | 使用指定的大小、样式、单位和字符集初始化 `Font` 类的新实例.. |
+| [Font](font/#constructor_10)(string, float, FontStyle, GraphicsUnit, byte) | 使用指定的大小、样式、单位和字符集初始化 `Font` 类的新实例。 |
+| [Font](font/#constructor_5)(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) | 使用指定的大小、样式、单位和字符集初始化 `Font` 类的新实例.. |
+| [Font](font/#constructor_11)(string, float, FontStyle, GraphicsUnit, byte, bool) | 使用指定的大小、样式、单位和字符集初始化 `Font` 类的新实例。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Bold](../../system.drawing/font/bold) { get; } | 获取一个值，该值指示这是否Font是粗体。 |
-| [FontFamily](../../system.drawing/font/fontfamily) { get; } | 获取FontFamily与此相关Font. |
-| [GdiCharSet](../../system.drawing/font/gdicharset) { get; } | 获取一个字节值，该值指定此 GDI 字符集Font使用. |
-| [GdiVerticalFont](../../system.drawing/font/gdiverticalfont) { get; } | 获取一个值，该值指示这是否Font源自 GDI 垂直字体.. |
-| [Height](../../system.drawing/font/height) { get; } | 获取此字体的行距。 |
-| [IsSystemFont](../../system.drawing/font/issystemfont) { get; } | 获取一个值，该值指示字体是否属于SystemFonts. |
-| [Italic](../../system.drawing/font/italic) { get; } | 获取一个值，该值指示这是否Font是斜体。 |
-| [Name](../../system.drawing/font/name) { get; } | 获取此人脸名称Font. |
-| [OriginalFontName](../../system.drawing/font/originalfontname) { get; } | 获取最初指定的字体名称。 |
-| [Size](../../system.drawing/font/size) { get; } | 获取这个的 em-sizeFont以 the 指定的单位测量Unit属性. |
-| [SizeInPoints](../../system.drawing/font/sizeinpoints) { get; } | 获取这个的 em 大小，以磅为单位Font. |
-| [Strikeout](../../system.drawing/font/strikeout) { get; } | 获取一个值，该值指示这是否Font指定一条穿过字体的水平线。 |
-| [Style](../../system.drawing/font/style) { get; } | 获取这个的样式信息Font. |
-| [SystemFontName](../../system.drawing/font/systemfontname) { get; } | 如果 IsSystemFont 属性返回 true，则获取系统字体的名称。 |
-| [Underline](../../system.drawing/font/underline) { get; } | 获取一个值，该值指示这是否Font加下划线。 |
-| [Unit](../../system.drawing/font/unit) { get; } | 获取测量单位Font. |
+| [Bold](../../system.drawing/font/bold/) { get; } | 获取一个值，指示此 Font 是否为粗体。 |
+| [FontFamily](../../system.drawing/font/fontfamily/) { get; } | 获取与此 Font 关联的 FontFamily。 |
+| [GdiCharSet](../../system.drawing/font/gdicharset/) { get; } | 获取一个字节值，指定此 Font 使用的 GDI 字符集。 |
+| [GdiVerticalFont](../../system.drawing/font/gdiverticalfont/) { get; } | 获取一个值，指示此 Font 是否派生自 GDI 垂直字体.. |
+| [Height](../../system.drawing/font/height/) { get; } | 获取此字体的行间距。 |
+| [IsSystemFont](../../system.drawing/font/issystemfont/) { get; } | 获取一个值，指示该字体是否是 SystemFonts 的成员。 |
+| [Italic](../../system.drawing/font/italic/) { get; } | 获取一个值，指示此 Font 是否为斜体。 |
+| [Name](../../system.drawing/font/name/) { get; } | 获取此 Font 的字体名称。 |
+| [OriginalFontName](../../system.drawing/font/originalfontname/) { get; } | 获取最初指定的字体名称。 |
+| [Size](../../system.drawing/font/size/) { get; } | 获取此 Font 的 em 大小，使用 Unit 属性指定的单位进行测量。 |
+| [SizeInPoints](../../system.drawing/font/sizeinpoints/) { get; } | 获取此 Font 的 em 大小（以点为单位）。 |
+| [Strikeout](../../system.drawing/font/strikeout/) { get; } | 获取一个值，指示此 Font 是否指定在字体上绘制水平线。 |
+| [Style](../../system.drawing/font/style/) { get; } | 获取此 Font 的样式信息。 |
+| [SystemFontName](../../system.drawing/font/systemfontname/) { get; } | 如果 IsSystemFont 属性返回 true，则获取系统字体的名称。 |
+| [Underline](../../system.drawing/font/underline/) { get; } | 获取一个值，指示此 Font 是否带下划线。 |
+| [Unit](../../system.drawing/font/unit/) { get; } | 获取此 Font 的度量单位。 |
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Clone](../../system.drawing/font/clone)() | 创建一个精确的副本Font. |
-| [Dispose](../../system.drawing/font/dispose)() | 释放此使用的所有资源Font. |
-| override [Equals](../../system.drawing/font/equals)(object) | 表示指定对象是否为Font并且具有相同的FontFamily, GdiVerticalFont,GdiCharSet,Style,Size , 和Unit像这样的属性值Font. |
-| override [GetHashCode](../../system.drawing/font/gethashcode)() | 获取此哈希码Font. |
-| [GetHeight](../../system.drawing/font/getheight#getheight)() | 返回此字体的行间距（以像素为单位）。 |
-| [GetHeight](../../system.drawing/font/getheight#getheight_1)(float) | 返回此高度（以像素为单位）Font当绘制到具有指定垂直分辨率的设备时。 |
-| [GetHeight](../../system.drawing/font/getheight#getheight_2)(Graphics) | 返回行距，以指定的当前单位Graphics 这种字体。 |
-| override [ToString](../../system.drawing/font/tostring)() | 返回一个人类可读的字符串表示Font. |
+| [Clone](../../system.drawing/font/clone/)() | 创建此 Font 的精确副本。 |
+| [Dispose](../../system.drawing/font/dispose/)() | 释放此 Font 使用的所有资源。 |
+| override [Equals](../../system.drawing/font/equals/)(object) | 指示指定的对象是否为 Font，并且其 FontFamily、GdiVerticalFont、GdiCharSet、Style、Size 和 Unit 属性值是否与此 Font 相同。 |
+| override [GetHashCode](../../system.drawing/font/gethashcode/)() | 获取此 Font 的哈希码。 |
+| [GetHeight](../../system.drawing/font/getheight/#getheight)() | 返回此字体的行间距（以像素为单位）。 |
+| [GetHeight](../../system.drawing/font/getheight/#getheight_1)(float) | 返回此 Font 在使用指定垂直分辨率的设备上绘制时的高度（像素）。 |
+| [GetHeight](../../system.drawing/font/getheight/#getheight_2)(Graphics) | 返回此字体在指定 Graphics 的当前单位中的行间距。 |
+| override [ToString](../../system.drawing/font/tostring/)() | 返回此 Font 的可读字符串表示形式。 |
 
-### 也可以看看
+### 另请参阅
 
-* 命名空间 [System.Drawing](../../system.drawing)
-* 部件 [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

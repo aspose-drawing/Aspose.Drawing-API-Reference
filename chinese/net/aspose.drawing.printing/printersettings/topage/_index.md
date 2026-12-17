@@ -1,0 +1,33 @@
+---
+title: "PrinterSettings.ToPage"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "PrinterSettings 属性。获取要打印的最后一页的页码"
+type: docs
+weight: 50
+url: /zh/net/aspose.drawing.printing/printersettings/topage/
+---
+## PrinterSettings.ToPage property
+
+获取要打印的最后一页的页码。
+
+```csharp
+public static int ToPage { get; }
+```
+
+### 返回值
+
+要打印的最后一页的页码。
+
+### 异常
+
+| 异常 | 条件 |
+| --- | --- |
+| ArgumentException | `ToPage` 属性的值小于零。 |
+
+### 另请参阅
+
+* class [PrinterSettings](../)
+* namespace [Aspose.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

@@ -1,14 +1,14 @@
 ---
-title: Size
-second_title: Aspose.Drawing for .NET API 参考
-description: 存储一对有序整数通常是矩形的宽度和高度
+title: "结构体 Size"
+second_title: "Aspose.Drawing 适用于 .NET API 参考"
+description: "System.Drawing.Size 结构体。存储一对有序整数，通常表示矩形的宽度和高度。"
 type: docs
-weight: 1080
+weight: 1040
 url: /zh/net/system.drawing/size/
 ---
 ## Size structure
 
-存储一对有序整数，通常是矩形的宽度和高度。
+存储一对整数，通常表示矩形的宽度和高度。
 
 ```csharp
 public struct Size : IEquatable<Size>
@@ -16,50 +16,50 @@ public struct Size : IEquatable<Size>
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Size](size#constructor_1)(Point) | 初始化[`Size`](../size)从指定的结构Point. |
-| [Size](size#constructor)(int, int) | 初始化[`Size`](../size)来自指定维度的结构。 |
+| [Size](size/#constructor_1)(Point) | 从指定的 Point 初始化 `Size` 结构体的新实例。 |
+| [Size](size/#constructor)(int, int) | 从指定的尺寸初始化 `Size` 结构体的新实例。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Height](../../system.drawing/size/height) { get; set; } | 获取或设置 this 的垂直分量Size. |
-| [IsEmpty](../../system.drawing/size/isempty) { get; } | 获取一个值，该值指示这是否Size宽度和高度为 0. |
-| [Width](../../system.drawing/size/width) { get; set; } | 获取或设置 this 的水平分量Size. |
+| [Height](../../system.drawing/size/height/) { get; set; } | 获取或设置此 Size 的垂直分量。 |
+| [IsEmpty](../../system.drawing/size/isempty/) { get; } | 获取一个值，指示此 Size 的宽度和高度是否为 0。 |
+| [Width](../../system.drawing/size/width/) { get; set; } | 获取或设置此 Size 的水平分量。 |
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| static [Add](../../system.drawing/size/add)(Size, Size) | 加一的宽和高Size结构为 的宽度和高度Size结构. |
-| static [Ceiling](../../system.drawing/size/ceiling)(SizeF) | 转换指定的SizeF结构为Size通过四舍五入的 values 的结构Size结构到下一个更高的整数值。 |
-| static [Round](../../system.drawing/size/round)(SizeF) | 转换指定的SizeF结构为Size structure 通过四舍五入的值SizeF结构到最接近的整数值。 |
-| static [Subtract](../../system.drawing/size/subtract)(Size, Size) | 减去一个的宽度和高度Size由 的宽度和高度构成的另一个结构Size结构. |
-| static [Truncate](../../system.drawing/size/truncate)(SizeF) | 转换指定的SizeF结构为Size structure 通过截断的值SizeF结构到下一个较低的整数值。 |
-| override [Equals](../../system.drawing/size/equals#equals_1)(object) | 测试指定对象是否为Size与此具有相同的尺寸 Size. |
-| [Equals](../../system.drawing/size/equals#equals)(Size) | 测试是否有其他[`Size`](../size)结构的大小与此相同[`Size`](../size)结构. |
-| override [GetHashCode](../../system.drawing/size/gethashcode)() | 为此返回哈希码Size结构. |
-| override [ToString](../../system.drawing/size/tostring)() | 转换 this 的属性[`Size`](../size)到人类可读的字符串。 |
-| [operator +](../../system.drawing/size/op_addition) | 加一的宽和高Size结构为 的宽度和高度Size结构. |
-| [operator /](../../system.drawing/size/op_division#op_division) | 划分[`Size`](../size)由一个Int32生产[`Size`](../size). (2 operators) |
-| [operator ==](../../system.drawing/size/op_equality) | 测试是否两个Size结构是平等的。 |
-| [explicit operator](../../system.drawing/size/op_explicit) | 转换指定的Size到一个Point. |
-| [implicit operator](../../system.drawing/size/op_implicit) | 转换指定的Size到一个SizeF. |
-| [operator !=](../../system.drawing/size/op_inequality) | 测试是否两个Size结构不同。 |
-| [operator *](../../system.drawing/size/op_multiply#op_multiply) | 乘以一个[`Size`](../size)由一个Int32生产[`Size`](../size). (4 operators) |
-| [operator -](../../system.drawing/size/op_subtraction) | 减去一个的宽度和高度Size由 的宽度和高度构成的另一个结构Size结构. |
+| static [Add](../../system.drawing/size/add/)(Size, Size) | 将一个 Size 结构的宽度和高度加到另一个 Size 结构的宽度和高度上。 |
+| static [Ceiling](../../system.drawing/size/ceiling/)(SizeF) | 通过将指定的 SizeF 结构的值向上取整为更大的整数，将其转换为 Size 结构。 |
+| static [Round](../../system.drawing/size/round/)(SizeF) | 通过将指定的 SizeF 结构的值四舍五入为最近的整数，将其转换为 Size 结构。 |
+| static [Subtract](../../system.drawing/size/subtract/)(Size, Size) | 从另一个 Size 结构的宽度和高度中减去一个 Size 结构的宽度和高度。 |
+| static [Truncate](../../system.drawing/size/truncate/)(SizeF) | 通过将指定的 SizeF 结构的值截断为下一个更小的整数，将其转换为 Size 结构。 |
+| override [Equals](../../system.drawing/size/equals/#equals_1)(object) | 测试指定的对象是否为具有与此 Size 相同尺寸的 Size。 |
+| [Equals](../../system.drawing/size/equals/#equals)(Size) | 测试其他 `Size` 结构是否具有与此 `Size` 结构相同的大小。 |
+| override [GetHashCode](../../system.drawing/size/gethashcode/)() | 返回此 Size 结构的哈希代码。 |
+| override [ToString](../../system.drawing/size/tostring/)() | 将此 `Size` 的属性转换为可读的字符串。 |
+| [operator +](../../system.drawing/size/op_addition/) | 将一个 Size 结构的宽度和高度加到另一个 Size 结构的宽度和高度上。 |
+| [operator /](../../system.drawing/size/op_division/#op_division) | 将 `Size` 除以 Int32，生成 `Size`。（2 个运算符） |
+| [operator ==](../../system.drawing/size/op_equality/) | 测试两个 Size 结构是否相等。 |
+| [explicit operator](../../system.drawing/size/op_explicit/) | 将指定的 Size 转换为 Point。 |
+| [implicit operator](../../system.drawing/size/op_implicit/) | 将指定的 Size 转换为 SizeF。 |
+| [operator !=](../../system.drawing/size/op_inequality/) | 测试两个 Size 结构是否不同。 |
+| [operator *](../../system.drawing/size/op_multiply/#op_multiply) | 将 `Size` 乘以 Int32，生成 `Size`。（4 个运算符） |
+| [operator -](../../system.drawing/size/op_subtraction/) | 从另一个 Size 结构的宽度和高度中减去一个 Size 结构的宽度和高度。 |
 
 ## 字段
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/size/empty) | 得到一个Size有一个结构Height和Width0. 的值 |
+| static readonly [Empty](../../system.drawing/size/empty/) | 获取一个 Height 和 Width 值为 0 的 Size 结构。 |
 
-### 也可以看看
+### 另请参阅
 
-* 命名空间 [System.Drawing](../../system.drawing)
-* 部件 [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
