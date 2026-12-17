@@ -1,14 +1,14 @@
 ---
-title: Metafile.Height
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile ιδιοκτησία. Λαμβάνει το ύψος αυτού σε pixelMetafile .
+title: "Metafile.Height"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Metafile. Λαμβάνει το ύψος σε εικονοστοιχεία αυτού του Metafile"
 type: docs
 weight: 30
 url: /el/net/system.drawing.imaging/metafile/height/
 ---
 ## Metafile.Height property
 
-Λαμβάνει το ύψος αυτού, σε pixelMetafile .
+Λαμβάνει το ύψος, σε εικονοστοιχεία, αυτού του Metafile.
 
 ```csharp
 public override int Height { get; }
@@ -17,7 +17,7 @@ public override int Height { get; }
 ### Δείτε επίσης
 
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

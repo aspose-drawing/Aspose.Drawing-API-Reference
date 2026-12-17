@@ -1,14 +1,14 @@
 ---
-title: Size.Round
-second_title: Aspose.Drawing for .NET API Reference
-description: Size μέθοδος. Μετατρέπει το καθορισμένοSizeF δομή σε αSizeδομή στρογγυλοποιώντας τις τιμές τουSizeF δομή στις πλησιέστερες ακέραιες τιμές.
+title: "Size.Round"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Size. Μετατρέπει τη συγκεκριμένη δομή SizeF σε δομή Size στρογγυλοποιώντας τις τιμές της δομής SizeF στις πλησιέστερες ακέραιες τιμές."
 type: docs
 weight: 50
 url: /el/net/system.drawing/size/round/
 ---
 ## Size.Round method
 
-Μετατρέπει το καθορισμένοSizeF δομή σε αSizeδομή στρογγυλοποιώντας τις τιμές τουSizeF δομή στις πλησιέστερες ακέραιες τιμές.
+Μετατρέπει τη καθορισμένη δομή SizeF σε δομή Size στρογγυλοποιώντας τις τιμές της δομής SizeF στα πλησιέστερα ακέραια.
 
 ```csharp
 public static Size Round(SizeF value)
@@ -16,17 +16,17 @@ public static Size Round(SizeF value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | SizeF | οSizeF δομή για μετατροπή. |
+| value | SizeF | Η δομή SizeF προς μετατροπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οSize δομή σε αυτή τη μέθοδο μετατρέπεται.
+Η δομή Size στην οποία αυτή η μέθοδος μετατρέπει.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

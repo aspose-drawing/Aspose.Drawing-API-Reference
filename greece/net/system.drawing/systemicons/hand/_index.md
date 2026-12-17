@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Hand
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemIcons ιδιοκτησία. Παίρνει έναIcon αντικείμενο που περιέχει το εικονίδιο χεριού συστήματος WIN32 IDI_HAND.
+title: "SystemIcons.Hand"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemIcons. Λαμβάνει ένα αντικείμενο Icon που περιέχει το εικονίδιο χεριού του συστήματος WIN32 IDI_HAND"
 type: docs
 weight: 60
 url: /el/net/system.drawing/systemicons/hand/
 ---
 ## SystemIcons.Hand property
 
-Παίρνει έναIcon αντικείμενο που περιέχει το εικονίδιο χεριού συστήματος (WIN32: IDI_HAND).
+Λαμβάνει ένα αντικείμενο Icon που περιέχει το εικονίδιο χεριού του συστήματος (WIN32: IDI_HAND).
 
 ```csharp
 public static Icon Hand { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-ΑνIcon αντικείμενο που περιέχει το εικονίδιο χεριού συστήματος.
+Ένα αντικείμενο Icon που περιέχει το εικονίδιο χεριού του συστήματος.
 
 ### Δείτε επίσης
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* χώρος ονομάτων [System.Drawing](../../systemicons/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

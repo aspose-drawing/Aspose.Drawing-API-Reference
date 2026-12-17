@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.Version
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader ιδιοκτησία. Λαμβάνει τον αριθμό έκδοσης της σχετικήςMetafile .
+title: "MetafileHeader.Version"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα MetafileHeader. Λαμβάνει τον αριθμό έκδοσης του σχετικού Metafile"
 type: docs
 weight: 90
 url: /el/net/system.drawing.imaging/metafileheader/version/
 ---
 ## MetafileHeader.Version property
 
-Λαμβάνει τον αριθμό έκδοσης της σχετικής[`Metafile`](../../metafile/) .
+Λαμβάνει τον αριθμό έκδοσης του σχετικού [`Metafile`](../../metafile/).
 
 ```csharp
 public int Version { get; }
@@ -17,7 +17,7 @@ public int Version { get; }
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

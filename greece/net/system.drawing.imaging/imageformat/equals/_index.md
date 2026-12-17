@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageFormat μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το καθορισμένο αντικείμενο είναι anImageFormat αντικείμενο που είναι ισοδύναμο με αυτόImageFormat αντικείμενο.
+title: "ImageFormat.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ImageFormat. Επιστρέφει μια τιμή που υποδεικνύει εάν το καθορισμένο αντικείμενο είναι ένα αντικείμενο ImageFormat που είναι ισοδύναμο με αυτό το αντικείμενο ImageFormat"
 type: docs
 weight: 130
 url: /el/net/system.drawing.imaging/imageformat/equals/
 ---
 ## ImageFormat.Equals method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν το καθορισμένο αντικείμενο είναι anImageFormat αντικείμενο που είναι ισοδύναμο με αυτόImageFormat αντικείμενο.
+Επιστρέφει μια τιμή που υποδεικνύει εάν το καθορισμένο αντικείμενο είναι αντικείμενο ImageFormat που είναι ισοδύναμο με αυτό το αντικείμενο ImageFormat.
 
 ```csharp
 public override bool Equals(object o)
@@ -18,14 +18,14 @@ public override bool Equals(object o)
 | --- | --- | --- |
 | o | Object | Το αντικείμενο προς δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-αλήθεια αν*o* είναι έναImageFormat αντικείμενο που είναι ισοδύναμο με αυτόImageFormat αντικείμενο; διαφορετικά, ψευδής.
+αληθές εάν *o* είναι ένα αντικείμενο ImageFormat που είναι ισοδύναμο με αυτό το αντικείμενο ImageFormat· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [ImageFormat](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

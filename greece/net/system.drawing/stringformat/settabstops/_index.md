@@ -1,14 +1,14 @@
 ---
-title: StringFormat.SetTabStops
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat μέθοδος. Ορίζει θέσεις καρτελών για αυτόStringFormat αντικείμενο.
+title: "StringFormat.SetTabStops"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος StringFormat. Ορίζει τους σταθμούς καρτέλας για αυτό το αντικείμενο StringFormat."
 type: docs
 weight: 160
 url: /el/net/system.drawing/stringformat/settabstops/
 ---
 ## StringFormat.SetTabStops method
 
-Ορίζει θέσεις καρτελών για αυτόStringFormat αντικείμενο.
+Ορίζει τις θέσεις στηλοθέτη για αυτό το αντικείμενο StringFormat.
 
 ```csharp
 public void SetTabStops(float firstTabOffset, float[] tabStops)
@@ -16,13 +16,13 @@ public void SetTabStops(float firstTabOffset, float[] tabStops)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| firstTabOffset | Single | Ο αριθμός των κενών μεταξύ της αρχής μιας γραμμής κειμένου και της πρώτης καρτέλας. |
-| tabStops | Single[] | Μια σειρά αποστάσεων μεταξύ θέσεων καρτελών στις μονάδες που καθορίζονται από την ιδιότητα Graphics.PageUnit. |
+| firstTabOffset | Single | Ο αριθμός των κενών μεταξύ της αρχής μιας γραμμής κειμένου και του πρώτου στηλοθέτη. |
+| tabStops | Single[] | Ένας πίνακας αποστάσεων μεταξύ των διαστημάτων στηλοθέτη στις μονάδες που καθορίζονται από την ιδιότητα Graphics.PageUnit. |
 
 ### Δείτε επίσης
 
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Navy
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ναυτικόPen .
+title: "Pens.Navy"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το ναυτικό Pen"
 type: docs
 weight: 960
 url: /el/net/system.drawing/pens/navy/
 ---
 ## Pens.Navy property
 
-Παίρνει το ναυτικόPen .
+Λαμβάνει το ναυτικό Πένα.
 
 ```csharp
 public static Pen Navy { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ναυτικόPen .
+Το ναυτικό Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

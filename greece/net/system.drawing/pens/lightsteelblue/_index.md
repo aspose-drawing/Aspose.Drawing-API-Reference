@@ -1,28 +1,28 @@
 ---
-title: Pens.LightSteelBlue
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ανοιχτό ατσάλιPen .
+title: "Pens.LightSteelBlue"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το ανοιχτό ατσάλινο μπλε Pen"
 type: docs
 weight: 750
 url: /el/net/system.drawing/pens/lightsteelblue/
 ---
 ## Pens.LightSteelBlue property
 
-Παίρνει το ανοιχτό ατσάλιPen .
+Λαμβάνει το ανοιχτό χάλυβδον μπλε στυλό.
 
 ```csharp
 public static Pen LightSteelBlue { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ανοιχτό ατσάλιPen .
+Το ανοιχτό ατσάλινο μπλε Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

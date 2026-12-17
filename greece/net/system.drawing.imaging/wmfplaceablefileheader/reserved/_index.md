@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Reserved
-second_title: Aspose.Drawing for .NET API Reference
-description: WmfPlaceableFileHeader ιδιοκτησία. Με κράτηση. Μην χρησιμοποιείτε.
+title: "WmfPlaceableFileHeader.Reserved"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα WmfPlaceableFileHeader. Δεσμευμένο. Μην το χρησιμοποιήσετε"
 type: docs
 weight: 100
 url: /el/net/system.drawing.imaging/wmfplaceablefileheader/reserved/
 ---
 ## WmfPlaceableFileHeader.Reserved property
 
-Με κράτηση. Μην χρησιμοποιείτε.
+Δεσμευμένο. Μην το χρησιμοποιήσετε.
 
 ```csharp
 public int Reserved { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Με κράτηση. Μην χρησιμοποιείτε .
+Κρατημένο. Μην το χρησιμοποιείτε.
 
 ### Δείτε επίσης
 
 * class [WmfPlaceableFileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.PathData
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath ιδιοκτησία. Παίρνει έναPathData που ενσωματώνει πίνακες σημείων και τύπων για αυτόGraphicsPath
+title: "GraphicsPath.PathData"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα GraphicsPath. Λαμβάνει ένα PathData που περιλαμβάνει πίνακες σημείων και τύπων για αυτό το GraphicsPath"
 type: docs
 weight: 30
 url: /el/net/system.drawing.drawing2d/graphicspath/pathdata/
 ---
 ## GraphicsPath.PathData property
 
-Παίρνει έναPathData που ενσωματώνει πίνακες σημείων και τύπων για αυτόGraphicsPath
+Ανακτά ένα PathData που περιλαμβάνει πίνακες σημείων και τύπων για αυτό το GraphicsPath
 
 ```csharp
 public PathData PathData { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-ΑPathDataπου ενσωματώνει πίνακες τόσο για τα σημεία όσο και για τους τύπους για αυτόGraphicsPath .
+Ένα PathData που περιλαμβάνει πίνακες για τα σημεία και τους τύπους για αυτό το GraphicsPath.
 
 ### Δείτε επίσης
 
 * class [PathData](../../pathdata/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

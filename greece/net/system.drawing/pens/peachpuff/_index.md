@@ -1,28 +1,28 @@
 ---
-title: Pens.PeachPuff
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ροδάκινοPen .
+title: "Pens.PeachPuff"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το ροδακινί Pen"
 type: docs
 weight: 1080
 url: /el/net/system.drawing/pens/peachpuff/
 ---
 ## Pens.PeachPuff property
 
-Παίρνει το ροδάκινοPen .
+Λαμβάνει το στυλό peach puff.
 
 ```csharp
 public static Pen PeachPuff { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η ροδακινιάPen .
+Το ροδακινί Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

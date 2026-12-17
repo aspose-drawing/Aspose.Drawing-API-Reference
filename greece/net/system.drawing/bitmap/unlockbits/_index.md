@@ -1,14 +1,14 @@
 ---
-title: Bitmap.UnlockBits
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap μέθοδος. Ξεκλειδώνει αυτόBitmap από τη μνήμη συστήματος.
+title: "Bitmap.UnlockBits"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Bitmap. Ξεκλειδώνει αυτό το Bitmap από τη μνήμη του συστήματος."
 type: docs
 weight: 210
 url: /el/net/system.drawing/bitmap/unlockbits/
 ---
 ## Bitmap.UnlockBits method
 
-Ξεκλειδώνει αυτόBitmap από τη μνήμη συστήματος.
+Ξεκλειδώνει αυτό το `Bitmap` από τη μνήμη του συστήματος.
 
 ```csharp
 public void UnlockBits(BitmapData bitmapData)
@@ -16,13 +16,13 @@ public void UnlockBits(BitmapData bitmapData)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| bitmapData | BitmapData | ΕΝΑBitmapData καθορίζοντας πληροφορίες σχετικά με τη λειτουργία κλειδώματος. |
+| bitmapData | BitmapData | Ένα BitmapData που καθορίζει πληροφορίες σχετικά με τη λειτουργία κλειδώματος. |
 
 ### Δείτε επίσης
 
 * class [BitmapData](../../../system.drawing.imaging/bitmapdata/)
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

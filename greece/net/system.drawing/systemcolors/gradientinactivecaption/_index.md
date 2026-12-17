@@ -1,14 +1,14 @@
 ---
-title: SystemColors.GradientInactiveCaption
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColorδομή που είναι το πιο ανοιχτό χρώμα στη χρωματική διαβάθμιση της γραμμής τίτλου ενός ανενεργού παραθύρου.
+title: "SystemColors.GradientInactiveCaption"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το πιο ανοιχτό χρώμα στην κλίμακα χρωμάτων μιας ανενεργής γραμμής τίτλου παραθύρου"
 type: docs
 weight: 160
 url: /el/net/system.drawing/systemcolors/gradientinactivecaption/
 ---
 ## SystemColors.GradientInactiveCaption property
 
-Παίρνει αColorδομή που είναι το πιο ανοιχτό χρώμα στη χρωματική διαβάθμιση της γραμμής τίτλου ενός ανενεργού παραθύρου.
+Λαμβάνει μια δομή Color που είναι το πιο ανοιχτό χρώμα στην κλίμακα χρωμάτων της γραμμής τίτλου ενός ανενεργού παραθύρου.
 
 ```csharp
 public static Color GradientInactiveCaption { get; }
@@ -18,7 +18,7 @@ public static Color GradientInactiveCaption { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

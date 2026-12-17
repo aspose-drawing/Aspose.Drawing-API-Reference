@@ -1,28 +1,28 @@
 ---
-title: SystemFonts.DialogFont
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemFonts ιδιοκτησία. Λαμβάνει μια γραμματοσειρά που μπορούν να χρησιμοποιήσουν οι εφαρμογές για παράθυρα διαλόγου και φόρμες.
+title: "SystemFonts.DialogFont"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemFonts. Λαμβάνει μια γραμματοσειρά (font) που οι εφαρμογές μπορούν να χρησιμοποιήσουν για πλαίσια διαλόγου και φόρμες"
 type: docs
 weight: 30
 url: /el/net/system.drawing/systemfonts/dialogfont/
 ---
 ## SystemFonts.DialogFont property
 
-Λαμβάνει μια γραμματοσειρά που μπορούν να χρησιμοποιήσουν οι εφαρμογές για παράθυρα διαλόγου και φόρμες.
+Λαμβάνει μια γραμματοσειρά που οι εφαρμογές μπορούν να χρησιμοποιήσουν για παράθυρα διαλόγου και φόρμες.
 
 ```csharp
 public static Font DialogFont { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑFont που μπορεί να χρησιμοποιηθεί για παράθυρα διαλόγου και φόρμες, ανάλογα με το λειτουργικό σύστημα the και τη ρύθμιση τοπικής κουλτούρας του συστήματος.
+Μια γραμματοσειρά (Font) που μπορεί να χρησιμοποιηθεί για πλαίσια διαλόγου και φόρμες, ανάλογα με το λειτουργικό σύστημα και τη ρύθμιση τοπικής κουλτούρας του συστήματος.
 
 ### Δείτε επίσης
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* χώρος ονομάτων [System.Drawing](../../systemfonts/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

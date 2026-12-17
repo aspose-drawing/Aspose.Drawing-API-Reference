@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Information
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemIcons ιδιοκτησία. Παίρνει έναIcon αντικείμενο που περιέχει το εικονίδιο πληροφοριών συστήματος WIN32 IDI_INFORMATION.
+title: "SystemIcons.Information"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemIcons ιδιότητα. Λαμβάνει ένα αντικείμενο Icon που περιέχει το εικονίδιο πληροφοριών του συστήματος WIN32 IDI_INFORMATION"
 type: docs
 weight: 70
 url: /el/net/system.drawing/systemicons/information/
 ---
 ## SystemIcons.Information property
 
-Παίρνει έναIcon αντικείμενο που περιέχει το εικονίδιο πληροφοριών συστήματος (WIN32: IDI_INFORMATION).
+Λαμβάνει ένα αντικείμενο Icon που περιέχει το εικονίδιο πληροφοριών του συστήματος (WIN32: IDI_INFORMATION).
 
 ```csharp
 public static Icon Information { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-ΑνIcon αντικείμενο που περιέχει το εικονίδιο πληροφοριών συστήματος.
+Ένα αντικείμενο Icon που περιέχει το εικονίδιο πληροφοριών του συστήματος.
 
 ### Δείτε επίσης
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* χώρος ονομάτων [System.Drawing](../../systemicons/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

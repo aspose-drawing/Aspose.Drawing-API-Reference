@@ -1,27 +1,27 @@
 ---
-title: Color.DeepSkyBlue
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει ένα χρώμα που ορίζεται από το σύστημα που έχει τιμή ARGB FF00BFFF.
+title: "Color.DeepSkyBlue"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Color ιδιότητα. Λαμβάνει ένα χρώμα που ορίζεται από το σύστημα με τιμή ARGB FF00BFFF"
 type: docs
 weight: 400
 url: /el/net/system.drawing/color/deepskyblue/
 ---
 ## Color.DeepSkyBlue property
 
-Λαμβάνει ένα χρώμα που ορίζεται από το σύστημα που έχει τιμή ARGB #FF00BFFF.
+Λαμβάνει ένα χρώμα που ορίζεται από το σύστημα και έχει τιμή ARGB #FF00BFFF.
 
 ```csharp
 public static Color DeepSkyBlue { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑColor που αντιπροσωπεύει ένα χρώμα που καθορίζεται από το σύστημα.
+Ένα Color που αντιπροσωπεύει ένα χρώμα ορισμένο από το σύστημα.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

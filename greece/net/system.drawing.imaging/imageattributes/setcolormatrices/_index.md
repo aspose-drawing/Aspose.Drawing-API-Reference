@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetColorMatrices
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes μέθοδος. Ορίζει τον πίνακα προσαρμογής χρώματος και τον πίνακα προσαρμογής κλίμακας του γκρι για την προεπιλεγμένη κατηγορία.
+title: "ImageAttributes.SetColorMatrices"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ImageAttributes. Ορίζει τον πίνακα coloradjustment και τον πίνακα grayscaleadjustment για την προεπιλεγμένη κατηγορία"
 type: docs
 weight: 160
 url: /el/net/system.drawing.imaging/imageattributes/setcolormatrices/
@@ -16,15 +16,15 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | Η μήτρα προσαρμογής χρώματος. |
+| newColorMatrix | ColorMatrix | Ο πίνακας προσαρμογής χρώματος. |
 | grayMatrix | ColorMatrix | Ο πίνακας προσαρμογής κλίμακας του γκρι. |
 
 ### Δείτε επίσης
 
 * class [ColorMatrix](../../colormatrix/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -39,17 +39,17 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | Η μήτρα προσαρμογής χρώματος. |
+| newColorMatrix | ColorMatrix | Ο πίνακας προσαρμογής χρώματος. |
 | grayMatrix | ColorMatrix | Ο πίνακας προσαρμογής κλίμακας του γκρι. |
-| flags | ColorMatrixFlag | Ένα στοιχείο τουColorMatrixFlag που καθορίζει τον τύπο της εικόνας και του χρώματος που θα επηρεαστεί από τους πίνακες προσαρμογής χρώματος και προσαρμογής κλίμακας του γκρι. |
+| flags | ColorMatrixFlag | Ένα στοιχείο του ColorMatrixFlag που καθορίζει τον τύπο εικόνας και χρώματος που θα επηρεαστεί από τους πίνακες color-adjustment και grayscale-adjustment. |
 
 ### Δείτε επίσης
 
 * class [ColorMatrix](../../colormatrix/)
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -64,10 +64,10 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | Η μήτρα προσαρμογής χρώματος. |
+| newColorMatrix | ColorMatrix | Ο πίνακας προσαρμογής χρώματος. |
 | grayMatrix | ColorMatrix | Ο πίνακας προσαρμογής κλίμακας του γκρι. |
-| mode | ColorMatrixFlag | Ένα στοιχείο τουColorMatrixFlag που καθορίζει τον τύπο της εικόνας και το color που θα επηρεαστεί από τους πίνακες προσαρμογής χρώματος και προσαρμογής κλίμακας του γκρι. |
-| type | ColorAdjustType | Ένα στοιχείο τουColorAdjustType που καθορίζει την κατηγορία για την οποία ορίζονται οι πίνακες προσαρμογής χρώματος και προσαρμογής κλίμακας του γκρι. |
+| λειτουργία | ColorMatrixFlag | Ένα στοιχείο του ColorMatrixFlag που καθορίζει τον τύπο εικόνας και χρώματος που θα επηρεαστεί από τους πίνακες color-adjustment και grayscale-adjustment. |
+| τύπος | ColorAdjustType | Ένα στοιχείο του ColorAdjustType που καθορίζει την κατηγορία για την οποία έχουν οριστεί οι πίνακες color-adjustment και grayscale-adjustment. |
 
 ### Δείτε επίσης
 
@@ -75,7 +75,7 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

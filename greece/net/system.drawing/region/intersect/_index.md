@@ -1,14 +1,14 @@
 ---
-title: Region.Intersect
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Ενημερώνει αυτόRegion στη διασταύρωση του εαυτού του με το specified RectangleF δομή.
+title: "Region.Intersect"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Ενημερώνει αυτό το Region ώστε να είναι η τομή του με τη δομή RectangleF που έχει καθοριστεί."
 type: docs
 weight: 100
 url: /el/net/system.drawing/region/intersect/
 ---
 ## Intersect(RectangleF) {#intersect_2}
 
-Ενημερώνει αυτόRegion στη διασταύρωση του εαυτού του με το specified RectangleF δομή.
+Ενημερώνει αυτό το Region ώστε να είναι η τομή του με τη δομή RectangleF που έχει καθοριστεί.
 
 ```csharp
 public void Intersect(RectangleF rect)
@@ -16,20 +16,20 @@ public void Intersect(RectangleF rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | οRectangleF δομή για να διασταυρωθεί με αυτόRegion. |
+| rect | RectangleF | Η δομή RectangleF για τομή με αυτό το Region. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Rectangle) {#intersect_1}
 
-Ενημερώνει αυτόRegion στη διασταύρωση του εαυτού του με το καθορισμένοRectangle δομή.
+Ενημερώνει αυτό το Region ώστε να είναι η τομή του με τη δομή Rectangle που έχει καθοριστεί.
 
 ```csharp
 public void Intersect(Rectangle rect)
@@ -37,20 +37,20 @@ public void Intersect(Rectangle rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | οRectangle δομή για να διασταυρωθεί με αυτόRegion. |
+| rect | Rectangle | Η δομή Rectangle για τομή με αυτό το Region. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(GraphicsPath) {#intersect}
 
-Ενημερώνει αυτόRegion στη διασταύρωση του εαυτού του με το καθορισμένοGraphicsPath .
+Ενημερώνει αυτό το Region στην τομή του με το καθορισμένο GraphicsPath.
 
 ```csharp
 public void Intersect(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Intersect(GraphicsPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | GraphicsPath | οGraphicsPath να διασταυρωθεί με αυτόRegion. |
+| path | GraphicsPath | Το GraphicsPath για τομή με αυτό το Region. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Region) {#intersect_3}
 
-Ενημερώνει αυτόRegion στη διασταύρωση του εαυτού του με το καθορισμένοRegion .
+Ενημερώνει αυτό το Region ώστε να είναι η τομή του με το καθορισμένο Region.
 
 ```csharp
 public void Intersect(Region region)
@@ -79,12 +79,12 @@ public void Intersect(Region region)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| region | Region | οRegion να διασταυρωθεί με αυτόRegion. |
+| region | Region | Το Region για τομή με αυτό το Region. |
 
 ### Δείτε επίσης
 
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: HatchBrush.HatchBrush
-second_title: Aspose.Drawing for .NET API Reference
-description: HatchBrush κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουHatchBrushκλάση με το specified HatchStyle απαρίθμηση και χρώμα προσκηνίου.
+title: "HatchBrush.HatchBrush"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής HatchBrush. Αρχικοποιεί μια νέα παρουσία της κλάσης HatchBrush με την καθορισμένη απαρίθμηση HatchStyle και το χρώμα προσκηνίου"
 type: docs
 weight: 10
 url: /el/net/system.drawing.drawing2d/hatchbrush/hatchbrush/
 ---
 ## HatchBrush(HatchStyle, Color) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`HatchBrush`](../)κλάση με το specified HatchStyle απαρίθμηση και χρώμα προσκηνίου.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`HatchBrush`](../) με την καθορισμένη απαρίθμηση HatchStyle και το χρώμα προσκηνίου.
 
 ```csharp
 public HatchBrush(HatchStyle hatchstyle, Color foreColor)
@@ -16,22 +16,22 @@ public HatchBrush(HatchStyle hatchstyle, Color foreColor)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| hatchstyle | HatchStyle | Ενα απόHatchStyle τιμές που αντιπροσωπεύουν το μοτίβο drawn από αυτόHatchBrush. |
-| foreColor | Color | οColorδομή που αντιπροσωπεύει το χρώμα των lines που σχεδιάζονται από αυτόHatchBrush. |
+| hatchstyle | HatchStyle | Μία από τις τιμές HatchStyle που αντιπροσωπεύει το μοτίβο που σχεδιάζεται από αυτό το HatchBrush. |
+| foreColor | Color | Η δομή Color που αντιπροσωπεύει το χρώμα των γραμμών που σχεδιάζονται από αυτό το HatchBrush. |
 
 ### Δείτε επίσης
 
 * enum [HatchStyle](../../hatchstyle/)
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../hatchbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## HatchBrush(HatchStyle, Color, Color) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`HatchBrush`](../) κλάση με καθορισμένο το HatchStyle απαρίθμηση, χρώμα προσκηνίου και χρώμα φόντου.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`HatchBrush`](../) με την καθορισμένη απαρίθμηση HatchStyle, χρώμα προσκηνίου και χρώμα φόντου.
 
 ```csharp
 public HatchBrush(HatchStyle hatchstyle, Color foreColor, Color backColor)
@@ -39,16 +39,16 @@ public HatchBrush(HatchStyle hatchstyle, Color foreColor, Color backColor)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| hatchstyle | HatchStyle | Ενα απόHatchStyle τιμές που αντιπροσωπεύουν το μοτίβο drawn από αυτόHatchBrush. |
-| foreColor | Color | οColor δομή που αντιπροσωπεύει το χρώμα των γραμμών που σχεδιάζονται από αυτόHatchBrush. |
-| backColor | Color | οColor δομή που αντιπροσωπεύει το χρώμα των διαστημάτων μεταξύ των γραμμών που χαράσσονται από αυτόHatchBrush. |
+| hatchstyle | HatchStyle | Μία από τις τιμές HatchStyle που αντιπροσωπεύει το μοτίβο που σχεδιάζεται από αυτό το HatchBrush. |
+| foreColor | Color | Η δομή Color που αντιπροσωπεύει το χρώμα των γραμμών που σχεδιάζονται από αυτό το HatchBrush. |
+| backColor | Color | Η δομή Color που αντιπροσωπεύει το χρώμα των κενών μεταξύ των γραμμών που σχεδιάζονται από αυτό το HatchBrush. |
 
 ### Δείτε επίσης
 
 * enum [HatchStyle](../../hatchstyle/)
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../hatchbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

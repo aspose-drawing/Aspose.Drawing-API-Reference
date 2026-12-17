@@ -1,14 +1,14 @@
 ---
-title: SystemColors.InactiveCaption
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του φόντου της γραμμής τίτλου ενός ανενεργού παραθύρου.
+title: "SystemColors.InactiveCaption"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα του φόντου μιας ανενεργής γραμμής τίτλου παραθύρου"
 type: docs
 weight: 220
 url: /el/net/system.drawing/systemcolors/inactivecaption/
 ---
 ## SystemColors.InactiveCaption property
 
-Παίρνει αColor δομή που είναι το χρώμα του φόντου της γραμμής τίτλου ενός ανενεργού παραθύρου.
+Λαμβάνει μια δομή Color που είναι το χρώμα του φόντου της γραμμής τίτλου ενός ανενεργού παραθύρου.
 
 ```csharp
 public static Color InactiveCaption { get; }
@@ -18,7 +18,7 @@ public static Color InactiveCaption { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

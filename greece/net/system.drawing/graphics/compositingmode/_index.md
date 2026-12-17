@@ -1,28 +1,28 @@
 ---
-title: Graphics.CompositingMode
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics ιδιοκτησία. Λαμβάνει ή ορίζει μια τιμή που καθορίζει τον τρόπο σχεδίασης των σύνθετων εικόνων σε αυτόGraphics .
+title: "Graphics.CompositingMode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Graphics. Λαμβάνει ή ορίζει μια τιμή που καθορίζει πώς σχεδιάζονται οι συνδυασμένες εικόνες σε αυτό το Graphics"
 type: docs
 weight: 50
 url: /el/net/system.drawing/graphics/compositingmode/
 ---
 ## Graphics.CompositingMode property
 
-Λαμβάνει ή ορίζει μια τιμή που καθορίζει τον τρόπο σχεδίασης των σύνθετων εικόνων σε αυτόGraphics .
+Αποκτά ή ορίζει μια τιμή που καθορίζει πώς σχεδιάζονται οι σύνθετες εικόνες σε αυτό το Graphics.
 
 ```csharp
 public CompositingMode CompositingMode { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Αυτή η ιδιότητα προσδιορίζει ένα μέλος τουCompositingMode απαρίθμηση. Η προεπιλογή είναιSourceOver .
+Αυτή η ιδιότητα καθορίζει ένα μέλος της απαρίθμησης CompositingMode. Η προεπιλογή είναι SourceOver.
 
 ### Δείτε επίσης
 
 * enum [CompositingMode](../../../system.drawing.drawing2d/compositingmode/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

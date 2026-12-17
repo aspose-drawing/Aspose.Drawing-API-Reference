@@ -1,14 +1,14 @@
 ---
-title: Encoder.Version
-second_title: Aspose.Drawing for .NET API Reference
-description: Encoder πεδίο. Αντιπροσωπεύει έναEncoderαντικείμενο που έχει αρχικοποιηθεί με το παγκοσμίως μοναδικό identifier για την κατηγορία παραμέτρων έκδοσης.
+title: "Encoder.Version"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Πεδίο Encoder. Αντιπροσωπεύει ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων έκδοσης"
 type: docs
 weight: 110
 url: /el/net/system.drawing.imaging/encoder/version/
 ---
 ## Encoder.Version field
 
-Αντιπροσωπεύει έναEncoderαντικείμενο που έχει αρχικοποιηθεί με το παγκοσμίως μοναδικό identifier για την κατηγορία παραμέτρων έκδοσης.
+Αντιπροσωπεύει ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων έκδοσης.
 
 ```csharp
 public static readonly Encoder Version;
@@ -17,7 +17,7 @@ public static readonly Encoder Version;
 ### Δείτε επίσης
 
 * class [Encoder](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoder/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Olive
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει την ελιάPen .
+title: "Pens.Olive"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το ελιόχρωμο Pen"
 type: docs
 weight: 980
 url: /el/net/system.drawing/pens/olive/
 ---
 ## Pens.Olive property
 
-Παίρνει την ελιάPen .
+Λαμβάνει το ελαιο Πένα.
 
 ```csharp
 public static Pen Olive { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η ελιάPen .
+Το ελιόχρωμο Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

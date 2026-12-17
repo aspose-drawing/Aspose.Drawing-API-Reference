@@ -1,14 +1,14 @@
 ---
-title: EncoderParameter.NumberOfValues
-second_title: Aspose.Drawing for .NET API Reference
-description: EncoderParameter ιδιοκτησία. Λαμβάνει τον αριθμό των στοιχείων στον πίνακα τιμών που είναι αποθηκευμένοι σε αυτόEncoderParameter αντικείμενο.
+title: "EncoderParameter.NumberOfValues"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα EncoderParameter. Επιστρέφει τον αριθμό των στοιχείων στον πίνακα τιμών που αποθηκεύονται σε αυτό το αντικείμενο EncoderParameter."
 type: docs
 weight: 30
 url: /el/net/system.drawing.imaging/encoderparameter/numberofvalues/
 ---
 ## EncoderParameter.NumberOfValues property
 
-Λαμβάνει τον αριθμό των στοιχείων στον πίνακα τιμών που είναι αποθηκευμένοι σε αυτόEncoderParameter αντικείμενο.
+Λαμβάνει τον αριθμό των στοιχείων στον πίνακα τιμών που αποθηκεύεται σε αυτό το αντικείμενο EncoderParameter.
 
 ```csharp
 public int NumberOfValues { get; }
@@ -17,7 +17,7 @@ public int NumberOfValues { get; }
 ### Δείτε επίσης
 
 * class [EncoderParameter](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoderparameter/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 

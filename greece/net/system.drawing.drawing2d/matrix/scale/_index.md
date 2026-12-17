@@ -1,14 +1,14 @@
 ---
-title: Matrix.Scale
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix μέθοδος. Εφαρμόζει το καθορισμένο διάνυσμα κλίμακας σε αυτόν τον πίνακα προσαρτώντας το διάνυσμα κλίμακας.
+title: "Matrix.Scale"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Matrix. Εφαρμόζει το καθορισμένο διάνυσμα κλίμακας σε αυτό το Matrix προσθέτοντας το διάνυσμα κλίμακας στην αρχή."
 type: docs
 weight: 140
 url: /el/net/system.drawing.drawing2d/matrix/scale/
 ---
 ## Scale(float, float) {#scale}
 
-Εφαρμόζει το καθορισμένο διάνυσμα κλίμακας σε αυτόν τον πίνακα προσαρτώντας το διάνυσμα κλίμακας.
+Εφαρμόζει το καθορισμένο διάνυσμα κλίμακας σε αυτό το Matrix προσθέτοντας το διάνυσμα κλίμακας στην αρχή.
 
 ```csharp
 public void Scale(float scaleX, float scaleY)
@@ -16,20 +16,20 @@ public void Scale(float scaleX, float scaleY)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| scaleX | Single | Η τιμή με την οποία θα κλιμακωθεί αυτός ο πίνακας στην κατεύθυνση του άξονα x. |
-| scaleY | Single | Η τιμή με την οποία θα κλιμακωθεί αυτός ο πίνακας στην κατεύθυνση του άξονα y. |
+| scaleX | Single | Η τιμή με την οποία θα κλιμακωθεί αυτό το Matrix στην κατεύθυνση του άξονα x. |
+| scaleY | Single | Η τιμή με την οποία κλιμακώνεται αυτός ο Matrix στην κατεύθυνση του άξονα y. |
 
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Scale(float, float, MatrixOrder) {#scale_1}
 
-Εφαρμόζει το καθορισμένο διάνυσμα κλίμακας (scaleX και scaleY) σε αυτόν τον πίνακα χρησιμοποιώντας την καθορισμένη σειρά.
+Εφαρμόζει το καθορισμένο διάνυσμα κλίμακας (scaleX και scaleY) σε αυτό το Matrix χρησιμοποιώντας τη καθορισμένη σειρά.
 
 ```csharp
 public void Scale(float scaleX, float scaleY, MatrixOrder order)
@@ -37,15 +37,15 @@ public void Scale(float scaleX, float scaleY, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| scaleX | Single | Η τιμή με την οποία θα κλιμακωθεί αυτός ο πίνακας στην κατεύθυνση του άξονα x. |
-| scaleY | Single | Η τιμή με την οποία θα κλιμακωθεί αυτός ο πίνακας στην κατεύθυνση του άξονα y. |
-| order | MatrixOrder | Ένα MatrixOrder που καθορίζει τη σειρά (προσάρτηση ή προσάρτηση) με την οποία εφαρμόζεται το διάνυσμα κλίμακας σε αυτόν τον πίνακα. |
+| scaleX | Single | Η τιμή με την οποία θα κλιμακωθεί αυτό το Matrix στην κατεύθυνση του άξονα x. |
+| scaleY | Single | Η τιμή με την οποία κλιμακώνεται αυτός ο Matrix στην κατεύθυνση του άξονα y. |
+| τάξη | MatrixOrder | Ένα MatrixOrder που καθορίζει τη σειρά (append ή prepend) με την οποία το διανύσμα κλίμακας εφαρμόζεται σε αυτόν τον Matrix. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

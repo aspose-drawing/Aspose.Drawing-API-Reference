@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Width
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle ιδιοκτησία. Λαμβάνει ή ορίζει το πλάτος αυτής της δομής Ορθογώνιο.
+title: "Rectangle.Width"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Rectangle property. Λαμβάνει ή ορίζει το πλάτος αυτής της δομής Rectangle"
 type: docs
 weight: 180
 url: /el/net/system.drawing/rectangle/width/
 ---
 ## Rectangle.Width property
 
-Λαμβάνει ή ορίζει το πλάτος αυτής της δομής Ορθογώνιο.
+Λαμβάνει ή ορίζει το πλάτος αυτής της δομής Rectangle.
 
 ```csharp
 public int Width { get; set; }
@@ -17,7 +17,7 @@ public int Width { get; set; }
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

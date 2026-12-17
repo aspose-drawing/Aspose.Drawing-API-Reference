@@ -1,14 +1,14 @@
 ---
-title: Class Region
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Region τάξη. Περιγράφει το εσωτερικό ενός σχήματος γραφικών που αποτελείται από ορθογώνια και μονοπάτια. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+title: "Κλάση Region"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Region class. Περιγράφει το εσωτερικό ενός γραφικού σχήματος που αποτελείται από ορθογώνια και διαδρομές. Αυτή η κλάση δεν μπορεί να κληρονομηθεί."
 type: docs
-weight: 1060
+weight: 1020
 url: /el/net/system.drawing/region/
 ---
 ## Region class
 
-Περιγράφει το εσωτερικό ενός σχήματος γραφικών που αποτελείται από ορθογώνια και μονοπάτια. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+Περιγράφει το εσωτερικό ενός γραφικού σχήματος που αποτελείται από ορθογώνια και διαδρομές. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
 
 ```csharp
 public sealed class Region : IDisposable
@@ -16,70 +16,70 @@ public sealed class Region : IDisposable
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Region](region/#constructor)() | Αρχικοποιεί μια νέα παρουσία του`Region` τάξη. |
-| [Region](region/#constructor_1)(GraphicsPath) | Αρχικοποιεί μια νέα παρουσία του`Region` τάξη με τα καθορισμέναGraphicsPath . |
-| [Region](region/#constructor_3)(Rectangle) | Αρχικοποιεί μια νέα παρουσία του`Region` τάξη από την καθορισμένηRectangle δομή. |
-| [Region](region/#constructor_4)(RectangleF) | Αρχικοποιεί μια νέα παρουσία του`Region` τάξη από την καθορισμένηRectangleF δομή. |
-| [Region](region/#constructor_2)(RegionData) | Αρχικοποιεί μια νέα παρουσία του`Region` κλάση από τα καθορισμένα δεδομένα. |
+| [Region](region/#constructor)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `Region`. |
+| [Region](region/#constructor_1)(GraphicsPath) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `Region` με το καθορισμένο GraphicsPath. |
+| [Region](region/#constructor_3)(Rectangle) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `Region` από τη συγκεκριμένη δομή Rectangle. |
+| [Region](region/#constructor_4)(RectangleF) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `Region` από τη συγκεκριμένη δομή RectangleF. |
+| [Region](region/#constructor_2)(RegionData) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `Region` από τα καθορισμένα δεδομένα. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Clone](../../system.drawing/region/clone/)() | Δημιουργεί ένα ακριβές αντίγραφο αυτούRegion . |
-| [Complement](../../system.drawing/region/complement/#complement)(GraphicsPath) | Ενημερώνει αυτόRegion να περιέχει το τμήμα του καθορισμένουGraphicsPath που το δεν τέμνεται με αυτόRegion . |
-| [Complement](../../system.drawing/region/complement/#complement_1)(Rectangle) | Ενημερώνει αυτόRegion να περιέχει το τμήμα του καθορισμένουRectangle δομή που δεν τέμνεται με αυτόRegion . |
-| [Complement](../../system.drawing/region/complement/#complement_2)(RectangleF) | Ενημερώνει αυτόRegion να περιέχει το τμήμα του καθορισμένουRectangleF δομή που δεν τέμνεται με αυτόRegion . |
-| [Complement](../../system.drawing/region/complement/#complement_3)(Region) | Ενημερώνει αυτόRegion να περιέχει το τμήμα του καθορισμένουRegionπου δεν τέμνεται με αυτόRegion . |
-| [Dispose](../../system.drawing/region/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόRegion . |
-| [Equals](../../system.drawing/region/equals/#equals)(Region, Graphics) | Ελέγχει εάν το καθορισμένοRegion είναι πανομοιότυπο με αυτόRegion στην καθορισμένη επιφάνεια σχεδίασης. |
-| [Exclude](../../system.drawing/region/exclude/#exclude)(GraphicsPath) | Ενημερώνει αυτόRegion να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνεται με το που έχει καθοριστείGraphicsPath . |
-| [Exclude](../../system.drawing/region/exclude/#exclude_1)(Rectangle) | Ενημερώνει αυτόRegion να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνεται με το καθορισμένοRectangle δομή. |
-| [Exclude](../../system.drawing/region/exclude/#exclude_2)(RectangleF) | Ενημερώνει αυτόRegion να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνεται με το που έχει καθοριστείRectangleF δομή. |
-| [Exclude](../../system.drawing/region/exclude/#exclude_3)(Region) | Ενημερώνει αυτόRegion να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνεται με το καθορισμένοRegion . |
-| [GetBounds](../../system.drawing/region/getbounds/)(Graphics) | Παίρνει έναRectangleF δομή που αντιπροσωπεύει ένα ορθογώνιο που το οριοθετείRegion στην επιφάνεια σχεδίασης του αGraphics αντικείμενο. |
-| [GetRegionData](../../system.drawing/region/getregiondata/)() | Επιστρέφει αRegionData που αντιπροσωπεύει τις πληροφορίες που το περιγράφουνRegion . |
-| [GetRegionScans](../../system.drawing/region/getregionscans/)(Matrix) | Επιστρέφει έναν πίνακα απόRectangleF δομές που προσεγγίζουν αυτόRegion μετά την εφαρμογή του καθορισμένου μετασχηματισμού πίνακα. |
-| [Intersect](../../system.drawing/region/intersect/#intersect)(GraphicsPath) | Ενημερώνει αυτόRegion στη διασταύρωση του εαυτού του με το καθορισμένοGraphicsPath . |
-| [Intersect](../../system.drawing/region/intersect/#intersect_1)(Rectangle) | Ενημερώνει αυτόRegion στη διασταύρωση του εαυτού του με το καθορισμένοRectangle δομή. |
-| [Intersect](../../system.drawing/region/intersect/#intersect_2)(RectangleF) | Ενημερώνει αυτόRegion στη διασταύρωση του εαυτού του με το specified RectangleF δομή. |
-| [Intersect](../../system.drawing/region/intersect/#intersect_3)(Region) | Ενημερώνει αυτόRegion στη διασταύρωση του εαυτού του με το καθορισμένοRegion . |
-| [IsEmpty](../../system.drawing/region/isempty/)(Graphics) | Ελέγχει εάν αυτόRegion έχει ένα άδειο εσωτερικό στην καθορισμένη επιφάνεια σχεδίασης. |
-| [IsInfinite](../../system.drawing/region/isinfinite/)(Graphics) | Ελέγχει εάν αυτόRegion έχει ένα άπειρο εσωτερικό στην καθορισμένη επιφάνεια σχεδίασης. |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_7)(Point) | Ελέγχει εάν το καθορισμένοPoint δομή περιέχεται σε αυτόRegion . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_9)(PointF) | Ελέγχει εάν το καθορισμένοPointF δομή περιέχεται σε αυτόRegion . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_11)(Rectangle) | Ελέγχει εάν κάποιο τμήμα του καθορισμένουRectangle η δομή περιέχεται σε this Region . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_13)(RectangleF) | Ελέγχει εάν κάποιο τμήμα του καθορισμένουRectangleF η δομή περιέχεται σε αυτόRegion . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_3)(float, float) | Ελέγχει εάν το καθορισμένο σημείο περιέχεται σε αυτόRegion . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_8)(Point, Graphics) | Ελέγχει εάν το καθορισμένοPoint δομή περιέχεται σε αυτόRegion όταν σχεδιάζεται χρησιμοποιώντας το καθορισμένοGraphics . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_10)(PointF, Graphics) | Ελέγχει εάν το καθορισμένοPointF δομή περιέχεται σε αυτόRegion όταν σχεδιάζεται χρησιμοποιώντας το καθορισμένοGraphics . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_12)(Rectangle, Graphics) | Ελέγχει εάν κάποιο τμήμα του καθορισμένουRectangle η δομή περιέχεται σε αυτόRegion όταν σχεδιάζονται χρησιμοποιώντας το καθορισμένοGraphics . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_14)(RectangleF, Graphics) | Ελέγχει εάν κάποιο τμήμα του καθορισμένουRectangleF η δομή περιέχεται σε αυτόRegion όταν σχεδιάζονται χρησιμοποιώντας το καθορισμένοGraphics . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_6)(float, float, Graphics) | Ελέγχει εάν το καθορισμένο σημείο περιέχεται σε αυτόRegion όταν σχεδιάζονται χρησιμοποιώντας το καθορισμένοGraphics. |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_2)(int, int, Graphics) | Ελέγχει εάν το καθορισμένο σημείο περιέχεται σε αυτόRegion αντικείμενο όταν σχεδιάζεται χρησιμοποιώντας το καθορισμένοGraphics αντικείμενο. |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_4)(float, float, float, float) | Ελέγχει εάν κάποιο τμήμα του καθορισμένου ορθογωνίου περιέχεται σε αυτόRegion . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible)(int, int, int, int) | Ελέγχει εάν κάποιο τμήμα του καθορισμένου ορθογωνίου περιέχεται σε αυτόRegion . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_5)(float, float, float, float, Graphics) | Ελέγχει εάν κάποιο τμήμα του καθορισμένου ορθογωνίου περιέχεται σε αυτόRegion όταν σχεδιάζεται χρησιμοποιώντας το καθορισμένοGraphics . |
-| [IsVisible](../../system.drawing/region/isvisible/#isvisible_1)(int, int, int, int, Graphics) | Ελέγχει εάν κάποιο τμήμα του καθορισμένου ορθογωνίου περιέχεται σε αυτόRegion όταν σχεδιάζεται χρησιμοποιώντας το καθορισμένοGraphics . |
-| [MakeEmpty](../../system.drawing/region/makeempty/)() | Το Αρχικοποιεί αυτόRegion σε ένα άδειο εσωτερικό. |
-| [MakeInfinite](../../system.drawing/region/makeinfinite/)() | Το Αρχικοποιεί αυτόRegion αντικείμενο σε ένα άπειρο εσωτερικό. |
-| [Transform](../../system.drawing/region/transform/)(Matrix) | Μεταμορφώνει αυτόRegion από τα καθορισμέναMatrix . |
-| [Translate](../../system.drawing/region/translate/#translate_1)(float, float) | Μετατοπίζει τις συντεταγμένες αυτούRegion κατά το καθορισμένο ποσό. |
-| [Translate](../../system.drawing/region/translate/#translate)(int, int) | Μετατοπίζει τις συντεταγμένες αυτούRegion κατά το καθορισμένο ποσό. |
-| [Union](../../system.drawing/region/union/#union)(GraphicsPath) | Ενημερώνει αυτόRegion στην ένωση του εαυτού του και του καθορισμένουGraphicsPath . |
-| [Union](../../system.drawing/region/union/#union_1)(Rectangle) | Ενημερώνει αυτόRegion στην ένωση του εαυτού του και του καθορισμένουRectangle δομή. |
-| [Union](../../system.drawing/region/union/#union_2)(RectangleF) | Ενημερώνει αυτόRegion στην ένωση του εαυτού του και του καθορισμένουRectangleF δομή. |
-| [Union](../../system.drawing/region/union/#union_3)(Region) | Ενημερώνει αυτόRegion στην ένωση του εαυτού του και του καθορισμένουRegion . |
-| [Xor](../../system.drawing/region/xor/#xor)(GraphicsPath) | Ενημερώνει αυτόRegion στην ένωση μείον την τομή του εαυτού του με το που έχει καθοριστείGraphicsPath . |
-| [Xor](../../system.drawing/region/xor/#xor_1)(Rectangle) | Ενημερώνει αυτόRegion στην ένωση μείον την τομή του εαυτού του με το που έχει καθοριστείRectangle δομή. |
-| [Xor](../../system.drawing/region/xor/#xor_2)(RectangleF) | Ενημερώνει αυτόRegion στην ένωση μείον την τομή του εαυτού του με το καθορισμένοRectangleF δομή. |
-| [Xor](../../system.drawing/region/xor/#xor_3)(Region) | Ενημερώνει αυτόRegion στην ένωση μείον την τομή του εαυτού του με το που έχει καθοριστείRegion . |
+| [Clone](../../system.drawing/region/clone/)() | Δημιουργεί ένα ακριβές αντίγραφο αυτού του Region. |
+| [Complement](../../system.drawing/region/complement/#complement)(GraphicsPath) | Ενημερώνει αυτό το Region ώστε να περιέχει το τμήμα του καθορισμένου GraphicsPath που δεν τέμνει αυτό το Region. |
+| [Complement](../../system.drawing/region/complement/#complement_1)(Rectangle) | Ενημερώνει αυτό το Region ώστε να περιέχει το τμήμα της καθορισμένης δομής Rectangle που δεν τέμνει αυτό το Region. |
+| [Complement](../../system.drawing/region/complement/#complement_2)(RectangleF) | Ενημερώνει αυτό το Region ώστε να περιέχει το τμήμα της καθορισμένης δομής RectangleF που δεν τέμνει αυτό το Region. |
+| [Complement](../../system.drawing/region/complement/#complement_3)(Region) | Ενημερώνει αυτό το Region ώστε να περιέχει το τμήμα του καθορισμένου Region που δεν τέμνει αυτό το Region. |
+| [Dispose](../../system.drawing/region/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιεί αυτό το Region. |
+| [Equals](../../system.drawing/region/equals/#equals)(Region, Graphics) | Δοκιμάζει αν το καθορισμένο Region είναι πανομοιότυπο με αυτό το Region στην καθορισμένη επιφάνεια σχεδίασης. |
+| [Exclude](../../system.drawing/region/exclude/#exclude)(GraphicsPath) | Ενημερώνει αυτό το Region ώστε να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνει το καθορισμένο GraphicsPath. |
+| [Exclude](../../system.drawing/region/exclude/#exclude_1)(Rectangle) | Ενημερώνει αυτό το Region ώστε να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνει τη καθορισμένη δομή Rectangle. |
+| [Exclude](../../system.drawing/region/exclude/#exclude_2)(RectangleF) | Ενημερώνει αυτό το Region ώστε να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνει τη καθορισμένη δομή RectangleF. |
+| [Exclude](../../system.drawing/region/exclude/#exclude_3)(Region) | Ενημερώνει αυτό το Region ώστε να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνει το καθορισμένο Region. |
+| [GetBounds](../../system.drawing/region/getbounds/)(Graphics) | Λαμβάνει μια δομή RectangleF που αντιπροσωπεύει ένα ορθογώνιο που περιορίζει αυτό το Region στην επιφάνεια σχεδίασης ενός αντικειμένου Graphics. |
+| [GetRegionData](../../system.drawing/region/getregiondata/)() | Επιστρέφει ένα RegionData που αντιπροσωπεύει τις πληροφορίες που περιγράφουν αυτό το Region. |
+| [GetRegionScans](../../system.drawing/region/getregionscans/)(Matrix) | Επιστρέφει έναν πίνακα δομών RectangleF που προσεγγίζουν αυτό το Region μετά την εφαρμογή της καθορισμένης μετασχηματισμού πίνακα. |
+| [Intersect](../../system.drawing/region/intersect/#intersect)(GraphicsPath) | Ενημερώνει αυτό το Region στην τομή του με το καθορισμένο GraphicsPath. |
+| [Intersect](../../system.drawing/region/intersect/#intersect_1)(Rectangle) | Ενημερώνει αυτό το Region ώστε να είναι η τομή του με τη δομή Rectangle που έχει καθοριστεί. |
+| [Intersect](../../system.drawing/region/intersect/#intersect_2)(RectangleF) | Ενημερώνει αυτό το Region ώστε να είναι η τομή του με τη δομή RectangleF που έχει καθοριστεί. |
+| [Intersect](../../system.drawing/region/intersect/#intersect_3)(Region) | Ενημερώνει αυτό το Region ώστε να είναι η τομή του με το καθορισμένο Region. |
+| [IsEmpty](../../system.drawing/region/isempty/)(Graphics) | Ελέγχει εάν αυτό το Region έχει κενό εσωτερικό στην καθορισμένη επιφάνεια σχεδίασης. |
+| [IsInfinite](../../system.drawing/region/isinfinite/)(Graphics) | Ελέγχει εάν αυτό το Region έχει άπειρο εσωτερικό στην καθορισμένη επιφάνεια σχεδίασης. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_7)(Point) | Ελέγχει εάν η καθορισμένη δομή Point περιέχεται σε αυτό το Region. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_9)(PointF) | Ελέγχει εάν η καθορισμένη δομή PointF περιέχεται σε αυτό το Region. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_11)(Rectangle) | Ελέγχει εάν οποιοδήποτε τμήμα της καθορισμένης δομής Rectangle περιέχεται σε αυτό το Region. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_13)(RectangleF) | Ελέγχει εάν οποιοδήποτε τμήμα της καθορισμένης δομής RectangleF περιέχεται σε αυτό το Region. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_3)(float, float) | Ελέγχει εάν το καθορισμένο σημείο περιέχεται σε αυτό το Region. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_8)(Point, Graphics) | Ελέγχει εάν η καθορισμένη δομή Point περιέχεται σε αυτό το Region όταν σχεδιάζεται με το καθορισμένο Graphics. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_10)(PointF, Graphics) | Ελέγχει εάν η καθορισμένη δομή PointF περιέχεται σε αυτό το Region όταν σχεδιάζεται με το καθορισμένο Graphics. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_12)(Rectangle, Graphics) | Ελέγχει εάν οποιοδήποτε τμήμα της καθορισμένης δομής Rectangle περιέχεται σε αυτό το Region όταν σχεδιάζεται με το καθορισμένο Graphics. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_14)(RectangleF, Graphics) | Ελέγχει εάν οποιοδήποτε τμήμα της καθορισμένης δομής RectangleF περιέχεται σε αυτό το Region όταν σχεδιάζεται με το καθορισμένο Graphics. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_6)(float, float, Graphics) | Ελέγχει εάν το καθορισμένο σημείο περιέχεται σε αυτό το Region όταν σχεδιάζεται με το καθορισμένο Graphics. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_2)(int, int, Graphics) | Ελέγχει εάν το καθορισμένο σημείο περιέχεται σε αυτό το Region object όταν σχεδιάζεται με το καθορισμένο Graphics object. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_4)(float, float, float, float) | Ελέγχει εάν οποιοδήποτε τμήμα του καθορισμένου rectangle περιέχεται σε αυτό το Region. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible)(int, int, int, int) | Ελέγχει εάν οποιοδήποτε τμήμα του καθορισμένου rectangle περιέχεται σε αυτό το Region. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_5)(float, float, float, float, Graphics) | Ελέγχει εάν οποιοδήποτε τμήμα του καθορισμένου rectangle περιέχεται σε αυτό το Region όταν σχεδιάζεται με το καθορισμένο Graphics. |
+| [IsVisible](../../system.drawing/region/isvisible/#isvisible_1)(int, int, int, int, Graphics) | Ελέγχει εάν οποιοδήποτε τμήμα του καθορισμένου rectangle περιέχεται σε αυτό το Region όταν σχεδιάζεται με το καθορισμένο Graphics. |
+| [MakeEmpty](../../system.drawing/region/makeempty/)() | Αρχικοποιεί αυτό το Region με κενό εσωτερικό. |
+| [MakeInfinite](../../system.drawing/region/makeinfinite/)() | Αρχικοποιεί αυτό το Region object με άπειρο εσωτερικό. |
+| [Transform](../../system.drawing/region/transform/)(Matrix) | Μετασχηματίζει αυτό το Region με τον καθορισμένο Matrix. |
+| [Translate](../../system.drawing/region/translate/#translate_1)(float, float) | Μετατοπίζει τις συντεταγμένες αυτού του Region κατά το καθορισμένο ποσό. |
+| [Translate](../../system.drawing/region/translate/#translate)(int, int) | Μετατοπίζει τις συντεταγμένες αυτού του Region κατά το καθορισμένο ποσό. |
+| [Union](../../system.drawing/region/union/#union)(GraphicsPath) | Ενημερώνει αυτό το Region ώστε να είναι η ένωση του με το καθορισμένο GraphicsPath. |
+| [Union](../../system.drawing/region/union/#union_1)(Rectangle) | Ενημερώνει αυτό το Region ώστε να είναι η ένωση του με τη δομή Rectangle που έχει καθοριστεί. |
+| [Union](../../system.drawing/region/union/#union_2)(RectangleF) | Ενημερώνει αυτό το Region ώστε να είναι η ένωση του με τη δομή RectangleF που έχει καθοριστεί. |
+| [Union](../../system.drawing/region/union/#union_3)(Region) | Ενημερώνει αυτήν την Region στην ένωση του εαυτού της με τη συγκεκριμένη Region. |
+| [Xor](../../system.drawing/region/xor/#xor)(GraphicsPath) | Ενημερώνει αυτήν την Region στην ένωση μείον τη διασταύρωση του εαυτού της με το καθορισμένο GraphicsPath. |
+| [Xor](../../system.drawing/region/xor/#xor_1)(Rectangle) | Ενημερώνει αυτήν την Region στην ένωση μείον τη διασταύρωση του εαυτού της με τη συγκεκριμένη δομή Rectangle. |
+| [Xor](../../system.drawing/region/xor/#xor_2)(RectangleF) | Ενημερώνει αυτήν την Region στην ένωση μείον τη διασταύρωση του εαυτού της με τη συγκεκριμένη δομή RectangleF. |
+| [Xor](../../system.drawing/region/xor/#xor_3)(Region) | Ενημερώνει αυτήν την Region στην ένωση μείον τη διασταύρωση του εαυτού της με τη συγκεκριμένη Region. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing](../../system.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

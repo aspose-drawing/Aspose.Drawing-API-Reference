@@ -1,14 +1,14 @@
 ---
-title: Image.GetBounds
-second_title: Aspose.Drawing for .NET API Reference
-description: Image μέθοδος. Λαμβάνει τα όρια της εικόνας στην καθορισμένη μονάδα.
+title: "Image.GetBounds"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Image. Λαμβάνει τα όρια της image στη καθορισμένη μονάδα."
 type: docs
 weight: 200
 url: /el/net/system.drawing/image/getbounds/
 ---
 ## Image.GetBounds method
 
-Λαμβάνει τα όρια της εικόνας στην καθορισμένη μονάδα.
+Λαμβάνει τα όρια της εικόνας στη καθορισμένη μονάδα.
 
 ```csharp
 public RectangleF GetBounds(ref GraphicsUnit pageUnit)
@@ -16,18 +16,18 @@ public RectangleF GetBounds(ref GraphicsUnit pageUnit)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pageUnit | GraphicsUnit& | Ενα απόGraphicsUnit τιμές που υποδεικνύουν τη μονάδα μέτρησης για το οριοθετημένο ορθογώνιο. |
+| pageUnit | GraphicsUnit& | Μία από τις τιμές GraphicsUnit που υποδεικνύει τη μονάδα μέτρησης για το ορθογώνιο περιβάλλον. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οRectangleF που αντιπροσωπεύει τα όρια της εικόνας, στην καθορισμένη ενότητα.
+Το RectangleF που αντιπροσωπεύει τα όρια της image, στην καθορισμένη μονάδα.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

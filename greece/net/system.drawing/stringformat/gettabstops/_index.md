@@ -1,14 +1,14 @@
 ---
-title: StringFormat.GetTabStops
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat μέθοδος. Παίρνει τις καρτέλες για αυτόStringFormat αντικείμενο.
+title: "StringFormat.GetTabStops"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "StringFormat μέθοδος. Επιστρέφει τις θέσεις στηλοθετών για αυτό το αντικείμενο StringFormat."
 type: docs
 weight: 130
 url: /el/net/system.drawing/stringformat/gettabstops/
 ---
 ## StringFormat.GetTabStops method
 
-Παίρνει τις καρτέλες για αυτόStringFormat αντικείμενο.
+Λαμβάνει τις θέσεις στηλοθέτη για αυτό το αντικείμενο StringFormat.
 
 ```csharp
 public float[] GetTabStops(out float firstTabOffset)
@@ -16,16 +16,16 @@ public float[] GetTabStops(out float firstTabOffset)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| firstTabOffset | Single& | Ο αριθμός των κενών μεταξύ της αρχής μιας γραμμής κειμένου και της πρώτης καρτέλας. |
+| firstTabOffset | Single& | Ο αριθμός των κενών μεταξύ της αρχής μιας γραμμής κειμένου και του πρώτου στηλοθέτη. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά αποστάσεων (σε αριθμό διαστημάτων) μεταξύ καρτελών.
+Ένας πίνακας αποστάσεων (σε αριθμό κενών) μεταξύ των θέσεων στηλοθετών.
 
 ### Δείτε επίσης
 
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

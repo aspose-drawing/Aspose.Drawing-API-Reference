@@ -1,28 +1,28 @@
 ---
-title: Graphics.Transform
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics ιδιοκτησία. Λαμβάνει ή ορίζει ένα αντίγραφο του μετασχηματισμού του γεωμετρικού κόσμου για αυτόGraphics .
+title: "Graphics.Transform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Graphics. Λαμβάνει ή ορίζει ένα αντίγραφο του γεωμετρικού μετασχηματισμού κόσμου για αυτό το Graphics."
 type: docs
 weight: 190
 url: /el/net/system.drawing/graphics/transform/
 ---
 ## Graphics.Transform property
 
-Λαμβάνει ή ορίζει ένα αντίγραφο του μετασχηματισμού του γεωμετρικού κόσμου για αυτόGraphics .
+Λαμβάνει ή ορίζει ένα αντίγραφο του γεωμετρικού μετασχηματισμού κόσμου για αυτό το Graphics.
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένα αντίγραφο τουMatrixπου αντιπροσωπεύει τον γεωμετρικό κόσμο μετασχηματισμός για αυτόGraphics.
+Ένα αντίγραφο του Matrix που αντιπροσωπεύει τον γεωμετρικό μετασχηματισμό κόσμου για αυτό το Graphics.
 
 ### Δείτε επίσης
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

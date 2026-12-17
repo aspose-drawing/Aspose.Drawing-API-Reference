@@ -1,14 +1,14 @@
 ---
-title: Point.Add
-second_title: Aspose.Drawing for .NET API Reference
-description: Point μέθοδος. Προσθέτει το καθορισμένοSize στο καθορισμένοPoint .
+title: "Point.Add"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Point μέθοδος. Προσθέτει το καθορισμένο Size στο καθορισμένο Point"
 type: docs
 weight: 30
 url: /el/net/system.drawing/point/add/
 ---
 ## Point.Add method
 
-Προσθέτει το καθορισμένοSize στο καθορισμένοPoint .
+Προσθέτει το καθορισμένο Size στο καθορισμένο Point.
 
 ```csharp
 public static Point Add(Point pt, Size sz)
@@ -16,18 +16,18 @@ public static Point Add(Point pt, Size sz)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pt | Point | οPoint να προσθέσω. |
-| sz | Size | οSize να προσθέσω |
+| pt | Point | Το Point προς προσθήκη. |
+| sz | Μέγεθος | Το Size προς προσθήκη |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οPoint που είναι το αποτέλεσμα της πράξης πρόσθεσης.
+Το Point που είναι το αποτέλεσμα της λειτουργίας πρόσθεσης.
 
 ### Δείτε επίσης
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

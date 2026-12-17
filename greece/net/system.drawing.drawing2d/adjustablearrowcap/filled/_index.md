@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.Filled
-second_title: Aspose.Drawing for .NET API Reference
-description: AdjustableArrowCap ιδιοκτησία. Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν το καπάκι του βέλους είναι γεμάτο.
+title: "AdjustableArrowCap.Filled"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα AdjustableArrowCap. Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν το κεφάλι βέλους είναι γεμάτο."
 type: docs
 weight: 20
 url: /el/net/system.drawing.drawing2d/adjustablearrowcap/filled/
 ---
 ## AdjustableArrowCap.Filled property
 
-Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν το καπάκι του βέλους είναι γεμάτο.
+Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν η κεφαλή βέλους είναι γεμισμένη.
 
 ```csharp
 public bool Filled { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Αυτή η ιδιότητα είναι αληθής εάν το κάλυμμα βέλους είναι γεμάτο. διαφορετικά, ψευδής.
+Αυτή η ιδιότητα είναι true εάν το κεφάλι βέλους είναι γεμάτο· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * class [AdjustableArrowCap](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

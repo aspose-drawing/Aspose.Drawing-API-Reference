@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Emf
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageFormat ιδιοκτησία. Λαμβάνει τη μορφή εικόνας βελτιωμένου μετααρχείου EMF.
+title: "ImageFormat.Emf"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ImageFormat. Λαμβάνει τη μορφή βελτιωμένου μετααρχείου EMF"
 type: docs
 weight: 30
 url: /el/net/system.drawing.imaging/imageformat/emf/
 ---
 ## ImageFormat.Emf property
 
-Λαμβάνει τη μορφή εικόνας βελτιωμένου μετα-αρχείου (EMF).
+Λαμβάνει τη μορφή εικόνας enhanced metafile (EMF).
 
 ```csharp
 public static ImageFormat Emf { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Emf { get; }
 ### Δείτε επίσης
 
 * class [ImageFormat](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SystemColors.InfoText
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του κειμένου μιας συμβουλής εργαλείου.
+title: "SystemColors.InfoText"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemColors. Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου ενός ToolTip"
 type: docs
 weight: 250
 url: /el/net/system.drawing/systemcolors/infotext/
 ---
 ## SystemColors.InfoText property
 
-Παίρνει αColor δομή που είναι το χρώμα του κειμένου μιας συμβουλής εργαλείου.
+Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου ενός ToolTip.
 
 ```csharp
 public static Color InfoText { get; }
@@ -18,7 +18,7 @@ public static Color InfoText { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

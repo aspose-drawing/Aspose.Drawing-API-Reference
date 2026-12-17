@@ -1,14 +1,14 @@
 ---
-title: Class LinearGradientBrush
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Drawing2D.LinearGradientBrush τάξη. Ενθυλακώνει αBrush με γραμμική κλίση. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+title: "Κλάση LinearGradientBrush"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Drawing2D.LinearGradientBrush κλάση. Περιλαμβάνει ένα Brush με γραμμική διαβάθμιση. Αυτή η κλάση δεν μπορεί να κληρονομηθεί"
 type: docs
 weight: 340
 url: /el/net/system.drawing.drawing2d/lineargradientbrush/
 ---
 ## LinearGradientBrush class
 
-Ενθυλακώνει αBrush με γραμμική κλίση. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+Ενσωματώνει ένα Brush με γραμμική διαβάθμιση. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
 
 ```csharp
 public sealed class LinearGradientBrush : Brush
@@ -16,53 +16,53 @@ public sealed class LinearGradientBrush : Brush
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LinearGradientBrush](lineargradientbrush/#constructor)(Point, Point, Color, Color) | Αρχικοποιεί μια νέα παρουσία του`LinearGradientBrush` τάξη με τα καθορισμένα σημεία και χρώματα. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_1)(PointF, PointF, Color, Color) | Αρχικοποιεί μια νέα παρουσία του`LinearGradientBrush` τάξη με τα καθορισμένα σημεία και χρώματα. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_2)(Rectangle, Color, Color, float) | Αρχικοποιεί μια νέα παρουσία του`LinearGradientBrush`τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και γωνία προσανατολισμού. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_4)(Rectangle, Color, Color, LinearGradientMode) | Αρχικοποιεί μια νέα παρουσία του`LinearGradientBrush` τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και προσανατολισμό. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_5)(RectangleF, Color, Color, float) | Αρχικοποιεί μια νέα παρουσία του`LinearGradientBrush`τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και γωνία προσανατολισμού. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_7)(RectangleF, Color, Color, LinearGradientMode) | Αρχικοποιεί μια νέα παρουσία του`LinearGradientBrush` τάξη που βασίζεται σε ένα ορθογώνιο, χρώματα έναρξης και λήξης και σε λειτουργία προσανατολισμού. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_3)(Rectangle, Color, Color, float, bool) | Αρχικοποιεί μια νέα παρουσία του`LinearGradientBrush`τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και γωνία προσανατολισμού. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_6)(RectangleF, Color, Color, float, bool) | Αρχικοποιεί μια νέα παρουσία του`LinearGradientBrush`τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και γωνία προσανατολισμού. |
+| [LinearGradientBrush](lineargradientbrush/#constructor)(Point, Point, Color, Color) | Αρχικοποιεί μια νέα παρουσία της κλάσης `LinearGradientBrush` με τα καθορισμένα σημεία και χρώματα. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_1)(PointF, PointF, Color, Color) | Αρχικοποιεί μια νέα παρουσία της κλάσης `LinearGradientBrush` με τα καθορισμένα σημεία και χρώματα. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_2)(Rectangle, Color, Color, float) | Αρχικοποιεί μια νέα παρουσία της κλάσης `LinearGradientBrush` βάσει ενός ορθογωνίου, αρχικών και τελικών χρωμάτων, και γωνίας προσανατολισμού. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_4)(Rectangle, Color, Color, LinearGradientMode) | Αρχικοποιεί μια νέα παρουσία της κλάσης `LinearGradientBrush` βάσει ενός ορθογωνίου, αρχικών και τελικών χρωμάτων, και προσανατολισμού. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_5)(RectangleF, Color, Color, float) | Αρχικοποιεί μια νέα παρουσία της κλάσης `LinearGradientBrush` βάσει ενός ορθογωνίου, αρχικών και τελικών χρωμάτων, και γωνίας προσανατολισμού. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_7)(RectangleF, Color, Color, LinearGradientMode) | Αρχικοποιεί μια νέα παρουσία της κλάσης `LinearGradientBrush` βάσει ενός ορθογωνίου, αρχικών και τελικών χρωμάτων, και λειτουργίας προσανατολισμού. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_3)(Rectangle, Color, Color, float, bool) | Αρχικοποιεί μια νέα παρουσία της κλάσης `LinearGradientBrush` βάσει ενός ορθογωνίου, αρχικών και τελικών χρωμάτων, και γωνίας προσανατολισμού. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_6)(RectangleF, Color, Color, float, bool) | Αρχικοποιεί μια νέα παρουσία της κλάσης `LinearGradientBrush` βάσει ενός ορθογωνίου, αρχικών και τελικών χρωμάτων, και γωνίας προσανατολισμού. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Blend](../../system.drawing.drawing2d/lineargradientbrush/blend/) { get; set; } | Λαμβάνει ή ορίζει αBlend που καθορίζει θέσεις και παράγοντες που ορίζουν μια πτώση custom για την κλίση. |
-| [GammaCorrection](../../system.drawing.drawing2d/lineargradientbrush/gammacorrection/) { get; set; } | Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν η διόρθωση γάμμα είναι ενεργοποιημένη για αυτόLinearGradientBrush . |
-| [InterpolationColors](../../system.drawing.drawing2d/lineargradientbrush/interpolationcolors/) { get; set; } | Λαμβάνει ή ορίζει αColorBlendπου ορίζει μια πολύχρωμη γραμμική κλίση. |
-| [LinearColors](../../system.drawing.drawing2d/lineargradientbrush/linearcolors/) { get; set; } | Λαμβάνει ή ορίζει τα χρώματα έναρξης και λήξης της διαβάθμισης. |
-| [Rectangle](../../system.drawing.drawing2d/lineargradientbrush/rectangle/) { get; } | Λαμβάνει μια ορθογώνια περιοχή που ορίζει τα σημεία έναρξης και τέλους της κλίσης. |
-| [Transform](../../system.drawing.drawing2d/lineargradientbrush/transform/) { get; set; } | Λαμβάνει ή ορίζει ένα αντίγραφοMatrix που ορίζει έναν τοπικό γεωμετρικό μετασχηματισμό για αυτόLinearGradientBrush . |
-| [WrapMode](../../system.drawing.drawing2d/lineargradientbrush/wrapmode/) { get; set; } | Λαμβάνει ή ορίζει αWrapMode απαρίθμηση που υποδεικνύει τη λειτουργία αναδίπλωσης για αυτόLinearGradientBrush . |
+| [Blend](../../system.drawing.drawing2d/lineargradientbrush/blend/) { get; set; } | Λαμβάνει ή ορίζει ένα Blend που καθορίζει θέσεις και παράγοντες που ορίζουν μια προσαρμοσμένη εξασθένιση για τη διαβάθμιση. |
+| [GammaCorrection](../../system.drawing.drawing2d/lineargradientbrush/gammacorrection/) { get; set; } | Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν η διόρθωση γάμμα είναι ενεργοποιημένη για αυτό το LinearGradientBrush. |
+| [InterpolationColors](../../system.drawing.drawing2d/lineargradientbrush/interpolationcolors/) { get; set; } | Λαμβάνει ή ορίζει ένα ColorBlend που ορίζει μια πολύχρωμη γραμμική διαβάθμιση. |
+| [LinearColors](../../system.drawing.drawing2d/lineargradientbrush/linearcolors/) { get; set; } | Ανακτά ή ορίζει τα αρχικά και τελικά χρώματα της διαβάθμισης. |
+| [Rectangle](../../system.drawing.drawing2d/lineargradientbrush/rectangle/) { get; } | Ανακτά μια ορθογώνια περιοχή που ορίζει τα αρχικά και τελικά σημεία της διαβάθμισης. |
+| [Transform](../../system.drawing.drawing2d/lineargradientbrush/transform/) { get; set; } | Λαμβάνει ή ορίζει ένα αντίγραφο Matrix που ορίζει μια τοπική γεωμετρική μετασχηματισμό για αυτό το LinearGradientBrush. |
+| [WrapMode](../../system.drawing.drawing2d/lineargradientbrush/wrapmode/) { get; set; } | Λαμβάνει ή ορίζει μια αρίθμηση WrapMode που υποδεικνύει τη λειτουργία περιτύλιξης για αυτό το LinearGradientBrush. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| override [Clone](../../system.drawing.drawing2d/lineargradientbrush/clone/)() | Δημιουργεί ένα ακριβές αντίγραφο αυτούLinearGradientBrush . |
+| override [Clone](../../system.drawing.drawing2d/lineargradientbrush/clone/)() | Δημιουργεί ένα ακριβές αντίγραφο αυτού του LinearGradientBrush. |
 | [Dispose](../../system.drawing/brush/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το αντικείμενο Brush. |
-| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform)(Matrix) | Πολλαπλασιάζει τοMatrix που αντιπροσωπεύει τον τοπικό γεωμετρικό μετασχηματισμό αυτούLinearGradientBrush από τα καθορισμέναMatrix με prepending το καθορισμένοMatrix . |
-| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | Πολλαπλασιάζει τοMatrix που αντιπροσωπεύει τον τοπικό γεωμετρικό μετασχηματισμό αυτούLinearGradientBrush από τα καθορισμέναMatrix με την καθορισμένη σειρά. |
-| [ResetTransform](../../system.drawing.drawing2d/lineargradientbrush/resettransform/)() | Επαναφέρει τοTransform ιδιοκτησία στην ταυτότητα. |
-| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform)(float) | Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά το καθορισμένο ποσό. Αυτή η μέθοδος προϋποθέτει την περιστροφή στον μετασχηματισμό. |
-| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά το καθορισμένο ποσό με την καθορισμένη σειρά. |
-| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform)(float, float) | Κλιμακώνει τον τοπικό γεωμετρικό μετασχηματισμό με τα καθορισμένα ποσά. Αυτή η μέθοδος προϋποθέτει τον πίνακα κλιμάκωσης στον μετασχηματισμό. |
-| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | Κλιμακώνει τον τοπικό γεωμετρικό μετασχηματισμό κατά τα καθορισμένα ποσά με την καθορισμένη σειρά. |
-| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape)(float) | Δημιουργεί μια γραμμική κλίση με ένα κεντρικό χρώμα και μια γραμμική πτώση σε ένα μόνο χρώμα και στα δύο άκρα. |
-| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape_1)(float, float) | Δημιουργεί μια γραμμική κλίση με ένα κεντρικό χρώμα και μια γραμμική πτώση σε ένα μόνο χρώμα και στα δύο άκρα. |
-| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape)(float) | Δημιουργεί μια πτώση κλίσης με βάση μια καμπύλη σε σχήμα καμπάνας. |
-| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape_1)(float, float) | Δημιουργεί μια πτώση κλίσης με βάση μια καμπύλη σε σχήμα καμπάνας. |
-| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform)(float, float) | Μεταφράζει τον τοπικό γεωμετρικό μετασχηματισμό με τις καθορισμένες διαστάσεις. Αυτή η μέθοδος προϋποθέτει τη μετάφραση στον μετασχηματισμό. |
-| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | Μεταφράζει τον τοπικό γεωμετρικό μετασχηματισμό με τις καθορισμένες διαστάσεις με την καθορισμένη σειρά. |
+| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform)(Matrix) | Πολλαπλασιάζει το Matrix που αντιπροσωπεύει τον τοπικό γεωμετρικό μετασχηματισμό αυτού του LinearGradientBrush με το καθορισμένο Matrix προσθέτοντας το καθορισμένο Matrix στην αρχή. |
+| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | Πολλαπλασιάζει το Matrix που αντιπροσωπεύει τον τοπικό γεωμετρικό μετασχηματισμό αυτού του LinearGradientBrush με το καθορισμένο Matrix με τη καθορισμένη σειρά. |
+| [ResetTransform](../../system.drawing.drawing2d/lineargradientbrush/resettransform/)() | Επαναφέρει την ιδιότητα Transform στην ταυτότητα. |
+| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform)(float) | Περιστρέφει τη τοπική γεωμετρική μετασχηματισμό κατά την καθορισμένη ποσότητα. Αυτή η μέθοδος προσθέτει την περιστροφή στην αρχή του μετασχηματισμού. |
+| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | Περιστρέφει τη τοπική γεωμετρική μετασχηματισμό με το καθορισμένο ποσό με τη καθορισμένη σειρά. |
+| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform)(float, float) | Κλιμακώνει τη τοπική γεωμετρική μετασχηματισμό κατά τις καθορισμένες ποσότητες. Αυτή η μέθοδος προσθέτει τον πίνακα κλιμάκωσης στην αρχή του μετασχηματισμού. |
+| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | Κλιμακώνει τη τοπική γεωμετρική μετασχηματισμό με τα καθορισμένα ποσά με τη καθορισμένη σειρά. |
+| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape)(float) | Δημιουργεί μια γραμμική διαβάθμιση με κεντρικό χρώμα και γραμμική ελάττωση προς ένα ενιαίο χρώμα και στα δύο άκρα. |
+| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape_1)(float, float) | Δημιουργεί μια γραμμική διαβάθμιση με κεντρικό χρώμα και γραμμική ελάττωση προς ένα ενιαίο χρώμα και στα δύο άκρα. |
+| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape)(float) | Δημιουργεί μια ελάττωση της διαβάθμισης βασισμένη σε καμπύλη σχήματος καμπάνας. |
+| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape_1)(float, float) | Δημιουργεί μια ελάττωση της διαβάθμισης βασισμένη σε καμπύλη σχήματος καμπάνας. |
+| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform)(float, float) | Μεταφράζει τον τοπικό γεωμετρικό μετασχηματισμό κατά τις καθορισμένες διαστάσεις. Αυτή η μέθοδος προσθέτει την μετάφραση στην αρχή του μετασχηματισμού. |
+| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | Μετατοπίζει τη τοπική γεωμετρική μετασχηματισμό με τις καθορισμένες διαστάσεις με τη καθορισμένη σειρά. |
 
 ### Δείτε επίσης
 
 * class [Brush](../../system.drawing/brush/)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

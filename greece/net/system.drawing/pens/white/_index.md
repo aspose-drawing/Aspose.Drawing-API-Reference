@@ -1,28 +1,28 @@
 ---
-title: Pens.White
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το λευκόPen .
+title: "Pens.White"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το λευκό Pen"
 type: docs
 weight: 1380
 url: /el/net/system.drawing/pens/white/
 ---
 ## Pens.White property
 
-Παίρνει το λευκόPen .
+Λαμβάνει το λευκό στυλό.
 
 ```csharp
 public static Pen White { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το λευκόPen .
+Το λευκό Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

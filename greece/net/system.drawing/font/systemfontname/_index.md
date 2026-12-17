@@ -1,27 +1,27 @@
 ---
-title: Font.SystemFontName
-second_title: Aspose.Drawing for .NET API Reference
-description: Font ιδιοκτησία. Λαμβάνει το όνομα της γραμματοσειράς συστήματος εάν η ιδιότητα IsSystemFont επιστρέψει true.
+title: "Font.SystemFontName"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Font. Λαμβάνει το όνομα της συστημικής γραμματοσειράς εάν η ιδιότητα IsSystemFont επιστρέφει true"
 type: docs
 weight: 150
 url: /el/net/system.drawing/font/systemfontname/
 ---
 ## Font.SystemFontName property
 
-Λαμβάνει το όνομα της γραμματοσειράς συστήματος εάν η ιδιότητα IsSystemFont επιστρέψει true.
+Λαμβάνει το όνομα της συστημικής γραμματοσειράς εάν η ιδιότητα IsSystemFont επιστρέφει true.
 
 ```csharp
 public string SystemFontName { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το όνομα της γραμματοσειράς συστήματος, εάν το IsSystemFont επιστρέψει true. διαφορετικά, μια κενή συμβολοσειρά ("").
+Το όνομα της συστημικής γραμματοσειράς, εάν η IsSystemFont επιστρέφει true· διαφορετικά, μια κενή συμβολοσειρά (\"\").
 
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

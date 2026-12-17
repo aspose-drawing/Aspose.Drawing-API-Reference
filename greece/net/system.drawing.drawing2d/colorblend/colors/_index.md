@@ -1,14 +1,14 @@
 ---
-title: ColorBlend.Colors
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorBlend ιδιοκτησία. Λαμβάνει ή ορίζει μια σειρά χρωμάτων που αντιπροσωπεύει τα χρώματα που θα χρησιμοποιηθούν σε αντίστοιχες θέσεις κατά μήκος μιας διαβάθμισης.
+title: "ColorBlend.Colors"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ColorBlend. Λαμβάνει ή ορίζει έναν πίνακα χρωμάτων που αντιπροσωπεύει τα χρώματα που θα χρησιμοποιηθούν στις αντίστοιχες θέσεις κατά μήκος μιας διαβάθμισης"
 type: docs
 weight: 20
 url: /el/net/system.drawing.drawing2d/colorblend/colors/
 ---
 ## ColorBlend.Colors property
 
-Λαμβάνει ή ορίζει μια σειρά χρωμάτων που αντιπροσωπεύει τα χρώματα που θα χρησιμοποιηθούν σε αντίστοιχες θέσεις κατά μήκος μιας διαβάθμισης.
+Λαμβάνει ή ορίζει έναν πίνακα χρωμάτων που αντιπροσωπεύει τα χρώματα που θα χρησιμοποιηθούν στις αντίστοιχες θέσεις κατά μήκος μιας διαβάθμισης.
 
 ```csharp
 public Color[] Colors { get; set; }
@@ -18,7 +18,7 @@ public Color[] Colors { get; set; }
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorBlend](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../colorblend/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

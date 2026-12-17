@@ -1,27 +1,27 @@
 ---
-title: Color.GhostWhite
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει ένα χρώμα που καθορίζεται από το σύστημα που έχει τιμή ARGB FFF8F8FF.
+title: "Color.GhostWhite"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Color. Λαμβάνει ένα χρώμα ορισμένο από το σύστημα με τιμή ARGB FFF8F8FF."
 type: docs
 weight: 480
 url: /el/net/system.drawing/color/ghostwhite/
 ---
 ## Color.GhostWhite property
 
-Λαμβάνει ένα χρώμα που καθορίζεται από το σύστημα που έχει τιμή ARGB #FFF8F8FF.
+Λαμβάνει ένα χρώμα που ορίζεται από το σύστημα με τιμή ARGB #FFF8F8FF.
 
 ```csharp
 public static Color GhostWhite { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑColor που αντιπροσωπεύει ένα χρώμα που καθορίζεται από το σύστημα.
+Ένα Color που αντιπροσωπεύει ένα χρώμα ορισμένο από το σύστημα.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

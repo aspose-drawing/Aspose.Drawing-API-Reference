@@ -1,14 +1,14 @@
 ---
-title: Region.MakeInfinite
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Το Αρχικοποιεί αυτόRegion αντικείμενο σε ένα άπειρο εσωτερικό.
+title: "Region.MakeInfinite"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Αρχικοποιεί αυτό το αντικείμενο Region σε άπειρο εσωτερικό"
 type: docs
 weight: 150
 url: /el/net/system.drawing/region/makeinfinite/
 ---
 ## Region.MakeInfinite method
 
-Το Αρχικοποιεί αυτόRegion αντικείμενο σε ένα άπειρο εσωτερικό.
+Αρχικοποιεί αυτό το Region object με άπειρο εσωτερικό.
 
 ```csharp
 public void MakeInfinite()
@@ -17,7 +17,7 @@ public void MakeInfinite()
 ### Δείτε επίσης
 
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

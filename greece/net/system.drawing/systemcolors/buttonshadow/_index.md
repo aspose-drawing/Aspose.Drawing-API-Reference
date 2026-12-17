@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ButtonShadow
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα σκιάς ενός τρισδιάστατου στοιχείου.
+title: "SystemColors.ButtonShadow"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα σκιάς ενός στοιχείου 3Δ"
 type: docs
 weight: 70
 url: /el/net/system.drawing/systemcolors/buttonshadow/
 ---
 ## SystemColors.ButtonShadow property
 
-Παίρνει αColor δομή που είναι το χρώμα σκιάς ενός τρισδιάστατου στοιχείου.
+Λαμβάνει μια δομή Color που είναι το χρώμα σκιάς ενός στοιχείου 3‑Δ.
 
 ```csharp
 public static Color ButtonShadow { get; }
@@ -18,7 +18,7 @@ public static Color ButtonShadow { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

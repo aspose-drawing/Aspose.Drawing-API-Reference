@@ -1,28 +1,28 @@
 ---
-title: Pens.Indigo
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το indigoPen .
+title: "Pens.Indigo"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Παίρνει το ίντιγκο στυλό"
 type: docs
 weight: 570
 url: /el/net/system.drawing/pens/indigo/
 ---
 ## Pens.Indigo property
 
-Παίρνει το indigoPen .
+Λαμβάνει το ίντιγκο στυλό.
 
 ```csharp
 public static Pen Indigo { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το λουλακίPen .
+Το ίντιγκο στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

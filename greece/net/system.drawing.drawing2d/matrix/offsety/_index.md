@@ -1,14 +1,14 @@
 ---
-title: Matrix.OffsetY
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix ιδιοκτησία. Λαμβάνει την τιμή μετάφρασης y τοdy τιμή ή το στοιχείο στην τρίτη γραμμή και τη δεύτερη στήλη αυτού του Matrix.
+title: "Matrix.OffsetY"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Matrix. Λαμβάνει την τιμή μετάφρασης y, την τιμή dy ή το στοιχείο στην τρίτη γραμμή και δεύτερη στήλη αυτού του Matrix."
 type: docs
 weight: 60
 url: /el/net/system.drawing.drawing2d/matrix/offsety/
 ---
 ## Matrix.OffsetY property
 
-Λαμβάνει την τιμή μετάφρασης y (το`dy` τιμή ή το στοιχείο στην τρίτη γραμμή και τη δεύτερη στήλη) αυτού του Matrix.
+Λαμβάνει την τιμή μετάφρασης y (την τιμή `dy` ή το στοιχείο στην τρίτη γραμμή και δεύτερη στήλη) αυτού του Matrix.
 
 ```csharp
 public float OffsetY { get; }
@@ -17,7 +17,7 @@ public float OffsetY { get; }
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

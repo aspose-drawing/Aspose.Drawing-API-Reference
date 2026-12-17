@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Width
-second_title: Aspose.Drawing for .NET API Reference
-description: BitmapData ιδιοκτησία. Λαμβάνει ή ορίζει το πλάτος pixel τουBitmap αντικείμενο. Αυτό μπορεί επίσης να θεωρηθεί ως ο αριθμός των pixel σε μία γραμμή σάρωσης.
+title: "BitmapData.Width"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα BitmapData. Λαμβάνει ή ορίζει το πλάτος εικονοστοιχείου του αντικειμένου Bitmap. Αυτό μπορεί επίσης να θεωρηθεί ως ο αριθμός των εικονοστοιχείων σε μία γραμμή σάρωσης"
 type: docs
 weight: 60
 url: /el/net/system.drawing.imaging/bitmapdata/width/
 ---
 ## BitmapData.Width property
 
-Λαμβάνει ή ορίζει το πλάτος pixel τουBitmap αντικείμενο. Αυτό μπορεί επίσης να θεωρηθεί ως ο αριθμός των pixel σε μία γραμμή σάρωσης.
+Λαμβάνει ή ορίζει το πλάτος εικονοστοιχείου του αντικειμένου Bitmap. Αυτό μπορεί επίσης να θεωρηθεί ως ο αριθμός των εικονοστοιχείων σε μία γραμμή σάρωσης.
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το πλάτος pixel τουBitmap αντικείμενο.
+Το πλάτος εικονοστοιχείου του αντικειμένου Bitmap.
 
 ### Δείτε επίσης
 
 * class [BitmapData](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../bitmapdata/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

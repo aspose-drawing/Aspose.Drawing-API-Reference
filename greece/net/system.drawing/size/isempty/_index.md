@@ -1,14 +1,14 @@
 ---
-title: Size.IsEmpty
-second_title: Aspose.Drawing for .NET API Reference
-description: Size ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει αν αυτόSize έχει πλάτος και ύψος 0.
+title: "Size.IsEmpty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Size. Λαμβάνει μια τιμή που υποδεικνύει αν αυτό το Size έχει πλάτος και ύψος ίσο με 0."
 type: docs
 weight: 90
 url: /el/net/system.drawing/size/isempty/
 ---
 ## Size.IsEmpty property
 
-Λαμβάνει μια τιμή που υποδεικνύει αν αυτόSize έχει πλάτος και ύψος 0.
+Αποκτά μια τιμή που υποδεικνύει εάν αυτή η Size έχει πλάτος και ύψος ίσο με 0.
 
 ```csharp
 public bool IsEmpty { get; }
@@ -17,7 +17,7 @@ public bool IsEmpty { get; }
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Class FontCollection
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Text.FontCollection τάξη. Παρέχει μια βασική κλάση για εγκατεστημένες και ιδιωτικές συλλογές γραμματοσειρών.
+title: "Κλάση FontCollection"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Text.FontCollection class. Παρέχει μια βασική κλάση για εγκατεστημένες και ιδιωτικές συλλογές γραμματοσειρών"
 type: docs
-weight: 1190
+weight: 1150
 url: /el/net/system.drawing.text/fontcollection/
 ---
 ## FontCollection class
@@ -16,19 +16,19 @@ public abstract class FontCollection : IDisposable
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Παίρνει τον πίνακα τουFontFamily αντικείμενα που σχετίζονται με αυτόFontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Λαμβάνει τον πίνακα των αντικειμένων FontFamily που σχετίζονται με αυτή τη FontCollection. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόFontCollection . |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτή τη FontCollection. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Text](../../system.drawing.text/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

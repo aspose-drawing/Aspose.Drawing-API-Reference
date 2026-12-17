@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawPath
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Σχεδιάζει μια διαδρομή γραφικών.
+title: "Graphics.DrawPath"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Σχεδίαζει ένα GraphicsPath"
 type: docs
 weight: 390
 url: /el/net/system.drawing/graphics/drawpath/
 ---
 ## Graphics.DrawPath method
 
-Σχεδιάζει μια διαδρομή γραφικών.
+Σχεδιάζει ένα GraphicsPath.
 
 ```csharp
 public void DrawPath(Pen pen, GraphicsPath path)
@@ -24,7 +24,7 @@ public void DrawPath(Pen pen, GraphicsPath path)
 * class [Pen](../../pen/)
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

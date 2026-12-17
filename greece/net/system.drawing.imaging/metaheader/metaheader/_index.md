@@ -1,14 +1,14 @@
 ---
-title: MetaHeader.MetaHeader
-second_title: Aspose.Drawing for .NET API Reference
-description: MetaHeader κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMetaHeader class
+title: "MetaHeader.MetaHeader"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής MetaHeader. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/metaheader/metaheader/
 ---
 ## MetaHeader constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MetaHeader`](../) class
+Ο προεπιλεγμένος κατασκευαστής.
 
 ```csharp
 public MetaHeader()
@@ -17,7 +17,7 @@ public MetaHeader()
 ### Δείτε επίσης
 
 * class [MetaHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metaheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

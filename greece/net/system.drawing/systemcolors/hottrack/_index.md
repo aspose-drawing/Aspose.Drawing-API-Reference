@@ -1,14 +1,14 @@
 ---
-title: SystemColors.HotTrack
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα που χρησιμοποιείται για τον προσδιορισμό ενός στοιχείου με hottracked.
+title: "SystemColors.HotTrack"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα που χρησιμοποιείται για την επισήμανση ενός στοιχείου με ενεργό παρακολούθηση"
 type: docs
 weight: 200
 url: /el/net/system.drawing/systemcolors/hottrack/
 ---
 ## SystemColors.HotTrack property
 
-Παίρνει αColor δομή που είναι το χρώμα που χρησιμοποιείται για τον προσδιορισμό ενός στοιχείου με hot-tracked.
+Λαμβάνει μια δομή Color που είναι το χρώμα που χρησιμοποιείται για τον καθορισμό ενός στοιχείου hot‑tracked.
 
 ```csharp
 public static Color HotTrack { get; }
@@ -18,7 +18,7 @@ public static Color HotTrack { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

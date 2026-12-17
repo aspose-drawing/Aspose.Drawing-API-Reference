@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumPurple
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μεσαίο μωβPen .
+title: "Pens.MediumPurple"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το μεσαίο μωβ Pen"
 type: docs
 weight: 850
 url: /el/net/system.drawing/pens/mediumpurple/
 ---
 ## Pens.MediumPurple property
 
-Παίρνει το μεσαίο μωβPen .
+Λαμβάνει το μεσαίο μοβ Πένα.
 
 ```csharp
 public static Pen MediumPurple { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μεσαίο μωβPen .
+Το μεσαίο μωβ Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

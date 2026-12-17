@@ -1,14 +1,14 @@
 ---
-title: Size.Truncate
-second_title: Aspose.Drawing for .NET API Reference
-description: Size μέθοδος. Μετατρέπει το καθορισμένοSizeF δομή σε αSize δομή περικόπτοντας τις τιμές τουSizeF δομή στις επόμενες χαμηλότερες ακέραιες τιμές.
+title: "Size.Truncate"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Size. Μετατρέπει τη συγκεκριμένη δομή SizeF σε δομή Size περικόπτοντας τις τιμές της δομής SizeF στον επόμενο χαμηλότερο ακέραιο."
 type: docs
 weight: 70
 url: /el/net/system.drawing/size/truncate/
 ---
 ## Size.Truncate method
 
-Μετατρέπει το καθορισμένοSizeF δομή σε αSize δομή περικόπτοντας τις τιμές τουSizeF δομή στις επόμενες χαμηλότερες ακέραιες τιμές.
+Μετατρέπει τη καθορισμένη δομή SizeF σε δομή Size περικοπώντας τις τιμές της δομής SizeF προς τα επόμενα χαμηλότερα ακέραια.
 
 ```csharp
 public static Size Truncate(SizeF value)
@@ -16,17 +16,17 @@ public static Size Truncate(SizeF value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | SizeF | οSizeF δομή για μετατροπή. |
+| value | SizeF | Η δομή SizeF προς μετατροπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οSize δομή σε αυτή τη μέθοδο μετατρέπεται.
+Η δομή Size στην οποία αυτή η μέθοδος μετατρέπει.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

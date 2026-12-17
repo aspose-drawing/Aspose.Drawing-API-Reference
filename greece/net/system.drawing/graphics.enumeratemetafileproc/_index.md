@@ -1,14 +1,14 @@
 ---
-title: Delegate Graphics.EnumerateMetafileProc
-second_title: Aspose.Drawing for .NET API Reference
-description: Παρέχει μια μέθοδο επανάκλησης για τοEnumerateMetafile μέθοδος.
+title: "Αντιπρόσωπος Graphics.EnumerateMetafileProc"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Παρέχει μια μέθοδο επανάκλησης για τη μέθοδο EnumerateMetafile"
 type: docs
-weight: 550
+weight: 540
 url: /el/net/system.drawing/graphics.enumeratemetafileproc/
 ---
 ## Graphics.EnumerateMetafileProc delegate
 
-Παρέχει μια μέθοδο επανάκλησης για το[`EnumerateMetafile`](../graphics/enumeratemetafile/) μέθοδος.
+Παρέχει μια μέθοδο επανάκλησης για τη μέθοδο [`EnumerateMetafile`](../graphics/enumeratemetafile/).
 
 ```csharp
 public delegate bool EnumerateMetafileProc(EmfPlusRecordType recordType, int flags, int dataSize, 
@@ -17,22 +17,22 @@ public delegate bool EnumerateMetafileProc(EmfPlusRecordType recordType, int fla
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| recordType | EmfPlusRecordType | Μέλος του[`EmfPlusRecordType`](../../system.drawing.imaging/emfplusrecordtype/) απαρίθμηση που καθορίζει τον τύπο της εγγραφής μετα-αρχείου. |
-| flags | Int32 | Σύνολο σημαιών που καθορίζουν χαρακτηριστικά της εγγραφής. |
-| dataSize | Int32 | Αριθμός byte στα δεδομένα εγγραφής. |
-| data | IntPtr | Δείκτης σε ένα buffer που περιέχει τα δεδομένα εγγραφής. |
-| callbackData | PlayRecordCallback | Το επιχείρημα δεν χρησιμοποιείται. |
+| recordType | EmfPlusRecordType | Μέλος της απαρίθμησης [`EmfPlusRecordType`](../../system.drawing.imaging/emfplusrecordtype/) που καθορίζει τον τύπο της εγγραφής metafile. |
+| flags | Int32 | Σύνολο σημαιών που καθορίζουν τα χαρακτηριστικά της εγγραφής. |
+| dataSize | Int32 | Αριθμός byte στα δεδομένα της εγγραφής. |
+| δεδομένα | IntPtr | Δείκτης σε μια ενδιάμεση μνήμη που περιέχει τα δεδομένα της εγγραφής. |
+| callbackData | PlayRecordCallback | Το όρισμα δεν χρησιμοποιείται. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Επιστρέψτε true εάν θέλετε να συνεχίσετε την απαρίθμηση εγγραφών. διαφορετικά, ψευδής.
+Επιστρέψτε true εάν θέλετε να συνεχίσετε την απαρίθμηση των εγγραφών· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * enum [EmfPlusRecordType](../../system.drawing.imaging/emfplusrecordtype/)
 * delegate [PlayRecordCallback](../../system.drawing.imaging/playrecordcallback/)
 * class [Graphics](../graphics/)
-* χώρος ονομάτων [System.Drawing](../../system.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

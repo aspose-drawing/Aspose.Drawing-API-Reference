@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetLineSpacing
-second_title: Aspose.Drawing for .NET API Reference
-description: FontFamily μέθοδος. Επιστρέφει το διάστιχο σε μονάδες σχεδίασης τουFontFamily του καθορισμένου στυλ. Το διάστιχο είναι η κατακόρυφη απόσταση μεταξύ των βασικών γραμμών δύο διαδοχικών γραμμών κειμένου.
+title: "FontFamily.GetLineSpacing"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος FontFamily. Επιστρέφει το διάστημα γραμμής σε μονάδες σχεδίασης του FontFamily για το καθορισμένο στυλ. Το διάστημα γραμμής είναι η κάθετη απόσταση μεταξύ των βασικών γραμμών δύο διαδοχικών γραμμών κειμένου."
 type: docs
 weight: 120
 url: /el/net/system.drawing/fontfamily/getlinespacing/
 ---
 ## FontFamily.GetLineSpacing method
 
-Επιστρέφει το διάστιχο, σε μονάδες σχεδίασης, τουFontFamily του καθορισμένου στυλ. Το διάστιχο είναι η κατακόρυφη απόσταση μεταξύ των βασικών γραμμών δύο διαδοχικών γραμμών κειμένου.
+Επιστρέφει το διάστιχο, σε μονάδες σχεδίασης, της FontFamily του καθορισμένου στυλ. Το διάστιχο είναι η κάθετη απόσταση μεταξύ των βασικών γραμμών δύο διαδοχικών γραμμών κειμένου.
 
 ```csharp
 public int GetLineSpacing(FontStyle style)
@@ -16,9 +16,9 @@ public int GetLineSpacing(FontStyle style)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| style | FontStyle | οFontStyle να εφαρμόσει. |
+| στυλ | FontStyle | Το FontStyle προς εφαρμογή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Η απόσταση μεταξύ δύο διαδοχικών γραμμών κειμένου.
 
@@ -26,7 +26,7 @@ public int GetLineSpacing(FontStyle style)
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* χώρος ονομάτων [System.Drawing](../../fontfamily/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

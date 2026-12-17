@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle μέθοδος. Ελέγχει εάν το obj είναι αRectangleδομή με την ίδια θέση και μέγεθος αυτούRectangle δομή.
+title: "Rectangle.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Rectangle. Ελέγχει εάν το obj είναι μια δομή Rectangle με την ίδια θέση και μέγεθος με αυτή τη δομή Rectangle."
 type: docs
 weight: 220
 url: /el/net/system.drawing/rectangle/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Ελέγχει εάν το obj είναι αRectangleδομή με την ίδια θέση και μέγεθος αυτούRectangle δομή.
+Δοκιμάζει εάν το obj είναι μια δομή Rectangle με την ίδια θέση και μέγεθος με αυτή τη δομή Rectangle.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | οObject να δοκιμάσω. |
+| obj | Object | Το αντικείμενο για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν το αντικείμενο είναι αRectangle η δομή και οι ιδιότητες X, Y, Width και Height είναι ίσες με τις αντίστοιχες ιδιότητες αυτούRectangle δομή; σε διαφορετική περίπτωση,`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν το obj είναι μια δομή Rectangle και οι ιδιότητες X, Y, Width και Height της είναι ίσες με τις αντίστοιχες ιδιότητες αυτής της δομής Rectangle· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Rectangle) {#equals}
 
-Ελέγχει εάν άλλο[`Rectangle`](../) η δομή έχει την ίδια θέση και μέγεθος αυτού[`Rectangle`](../) δομή.
+Δοκιμάζει εάν η άλλη δομή [`Rectangle`](../) έχει την ίδια θέση και μέγεθος με αυτή τη δομή [`Rectangle`](../).
 
 ```csharp
 public bool Equals(Rectangle other)
@@ -40,16 +40,16 @@ public bool Equals(Rectangle other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | Rectangle | Άλλο ορθογώνιο προς δοκιμή |
+| other | Rectangle | Άλλο rectangle για δοκιμή |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν άλλο[`Rectangle`](../) η δομή και οι ιδιότητες X, Y, Width και Height είναι ίσες με τις αντίστοιχες ιδιότητες αυτού[`Rectangle`](../) δομή; σε διαφορετική περίπτωση,`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν η άλλη δομή [`Rectangle`](../) και οι ιδιότητές της X, Y, Width και Height είναι ίσες με τις αντίστοιχες ιδιότητες αυτής της δομής [`Rectangle`](../); διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

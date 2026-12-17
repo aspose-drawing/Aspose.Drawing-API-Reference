@@ -1,28 +1,28 @@
 ---
-title: Pens.CadetBlue
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μπλε δόκιμουPen .
+title: "Pens.CadetBlue"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το cadet blue Pen"
 type: docs
 weight: 140
 url: /el/net/system.drawing/pens/cadetblue/
 ---
 ## Pens.CadetBlue property
 
-Παίρνει το μπλε δόκιμουPen .
+Λαμβάνει το γαλαζοπράσινο Pen.
 
 ```csharp
 public static Pen CadetBlue { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ο δόκιμος μπλεPen .
+Το cadet blue Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

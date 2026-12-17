@@ -1,28 +1,28 @@
 ---
-title: ColorPalette.Entries
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorPalette ιδιοκτησία. Λαμβάνει έναν πίνακα απόColor δομές.
+title: "ColorPalette.Entries"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ColorPalette. Επιστρέφει έναν πίνακα δομών Color"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/colorpalette/entries/
 ---
 ## ColorPalette.Entries property
 
-Λαμβάνει έναν πίνακα απόColor δομές.
+Λαμβάνει έναν πίνακα δομών Color.
 
 ```csharp
 public Color[] Entries { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η συστοιχία τωνColor δομές που το συνθέτουνColorPalette.
+Ο πίνακας των δομών Color που αποτελούν αυτήν την ColorPalette.
 
 ### Δείτε επίσης
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorPalette](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../colorpalette/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colorpalette/)
+* assembly [Aspose.Drawing](../../../)
 
 

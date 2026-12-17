@@ -1,27 +1,27 @@
 ---
-title: Region.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούRegion .
+title: "Region.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Δημιουργεί ένα ακριβές αντίγραφο αυτού του Region."
 type: docs
 weight: 20
 url: /el/net/system.drawing/region/clone/
 ---
 ## Region.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτούRegion .
+Δημιουργεί ένα ακριβές αντίγραφο αυτού του Region.
 
 ```csharp
 public Region Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οRegion που δημιουργεί αυτή η μέθοδος.
+Το Region που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

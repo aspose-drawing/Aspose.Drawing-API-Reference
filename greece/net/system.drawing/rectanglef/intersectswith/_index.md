@@ -1,14 +1,14 @@
 ---
-title: RectangleF.IntersectsWith
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF μέθοδος. Καθορίζει αν αυτό το ορθογώνιο τέμνεται μεrect .
+title: "RectangleF.IntersectsWith"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος RectangleF. Καθορίζει εάν αυτό το ορθογώνιο τέμνει το rect."
 type: docs
 weight: 210
 url: /el/net/system.drawing/rectanglef/intersectswith/
 ---
 ## RectangleF.IntersectsWith method
 
-Καθορίζει αν αυτό το ορθογώνιο τέμνεται με*rect* .
+Καθορίζει εάν αυτό το rectangle τέμνει το *rect*.
 
 ```csharp
 public bool IntersectsWith(RectangleF rect)
@@ -16,16 +16,16 @@ public bool IntersectsWith(RectangleF rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | Το ορθογώνιο προς δοκιμή. |
+| rect | RectangleF | Το ορθογώνιο για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει true εάν υπάρχει οποιαδήποτε διασταύρωση.
+Αυτή η μέθοδος επιστρέφει true εάν υπάρχει οποιαδήποτε τομή.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

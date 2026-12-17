@@ -1,14 +1,14 @@
 ---
-title: Pen.RotateTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen μέθοδος. Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά την καθορισμένη γωνία. Αυτή η μέθοδος προϋποθέτει την περιστροφή στον μετασχηματισμό.
+title: "Pen.RotateTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Pen. Περιστρέφει τη τοπική γεωμετρική μετασχηματισμό κατά τη συγκεκριμένη γωνία. Αυτή η μέθοδος προσθέτει την περιστροφή στην αρχή του μετασχηματισμού"
 type: docs
 weight: 230
 url: /el/net/system.drawing/pen/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά την καθορισμένη γωνία. Αυτή η μέθοδος προϋποθέτει την περιστροφή στον μετασχηματισμό.
+Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά τη συγκεκριμένη γωνία. Αυτή η μέθοδος προσθέτει την περιστροφή στην αρχή του μετασχηματισμού.
 
 ```csharp
 public void RotateTransform(float angle)
@@ -16,19 +16,19 @@ public void RotateTransform(float angle)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία περιστροφής. |
+| γωνία | Single | Η γωνία της περιστροφής. |
 
 ### Δείτε επίσης
 
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά την καθορισμένη γωνία με την καθορισμένη σειρά.
+Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά τη συγκεκριμένη γωνία με τη συγκεκριμένη σειρά.
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
@@ -36,14 +36,14 @@ public void RotateTransform(float angle, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία περιστροφής. |
-| order | MatrixOrder | ΕΝΑMatrixOrder που καθορίζει εάν θα προσαρτηθεί ή θα προστεθεί ο πίνακας περιστροφής. |
+| γωνία | Single | Η γωνία της περιστροφής. |
+| τάξη | MatrixOrder | Ένα MatrixOrder που καθορίζει αν θα προσαρτηθεί ή θα προταθεί (prepend) ο πίνακας περιστροφής. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

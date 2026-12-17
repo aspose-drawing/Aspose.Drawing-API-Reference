@@ -1,35 +1,35 @@
 ---
-title: Graphics.BeginContainer
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Αποθηκεύει ένα κοντέινερ γραφικών με την τρέχουσα κατάστασηGraphics και ανοίγει και χρησιμοποιεί ένα νέο κοντέινερ γραφικών.
+title: "Graphics.BeginContainer"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Graphics μέθοδος. Αποθηκεύει ένα κοντέινερ γραφικών με την τρέχουσα κατάσταση αυτού του Graphics και ανοίγει και χρησιμοποιεί ένα νέο κοντέινερ γραφικών."
 type: docs
 weight: 220
 url: /el/net/system.drawing/graphics/begincontainer/
 ---
 ## BeginContainer() {#begincontainer}
 
-Αποθηκεύει ένα κοντέινερ γραφικών με την τρέχουσα κατάστασηGraphics και ανοίγει και χρησιμοποιεί ένα νέο κοντέινερ γραφικών.
+Αποθηκεύει ένα κοντέινερ γραφικών με την τρέχουσα κατάσταση αυτού του Graphics και ανοίγει και χρησιμοποιεί ένα νέο κοντέινερ γραφικών.
 
 ```csharp
 public GraphicsContainer BeginContainer()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει aGraphicsContainer που αντιπροσωπεύει την κατάσταση αυτούGraphics τη στιγμή της κλήσης της μεθόδου.
+Αυτή η μέθοδος επιστρέφει ένα GraphicsContainer που αντιπροσωπεύει την κατάσταση αυτού του Graphics τη στιγμή της κλήσης της μεθόδου.
 
 ### Δείτε επίσης
 
 * class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(Rectangle, Rectangle, GraphicsUnit) {#begincontainer_1}
 
-Αποθηκεύει ένα κοντέινερ γραφικών με την τρέχουσα κατάστασηGraphics και ανοίγει και χρησιμοποιεί ένα νέο κοντέινερ γραφικών με τον καθορισμένο μετασχηματισμό κλίμακας.
+Αποθηκεύει ένα κοντέινερ γραφικών με την τρέχουσα κατάσταση αυτού του Graphics και ανοίγει και χρησιμοποιεί ένα νέο κοντέινερ γραφικών με τον καθορισμένο μετασχηματισμό κλίμακας.
 
 ```csharp
 public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, GraphicsUnit unit)
@@ -37,13 +37,13 @@ public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, Gr
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| dstrect | Rectangle | Rectangle δομή που, μαζί με την srcrect παράμετρο, καθορίζει έναν μετασχηματισμό κλίμακας για το κοντέινερ. |
-| srcrect | Rectangle | Rectangle δομή που, μαζί με την παράμετρο dstrect, καθορίζει έναν μετασχηματισμό κλίμακας για το κοντέινερ. |
-| unit | GraphicsUnit | Μέλος τουGraphicsUnit απαρίθμηση που καθορίζει τη μονάδα μέτρησης για το δοχείο. |
+| dstrect | Rectangle | Δομή Rectangle που, μαζί με την παράμετρο srcrect, καθορίζει μια κλιμακωτική μετατροπή για το κοντέινερ. |
+| srcrect | Rectangle | Δομή Rectangle που, μαζί με την παράμετρο dstrect, καθορίζει μια κλιμακωτή μετατροπή για τον υποδοχέα. |
+| unit | GraphicsUnit | Μέλος της απαρίθμησης GraphicsUnit που καθορίζει τη μονάδα μέτρησης για τον υποδοχέα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει aGraphicsContainer που αντιπροσωπεύει την κατάσταση αυτούGraphics τη στιγμή της κλήσης της μεθόδου.
+Αυτή η μέθοδος επιστρέφει ένα GraphicsContainer που αντιπροσωπεύει την κατάσταση αυτού του Graphics τη στιγμή της κλήσης της μεθόδου.
 
 ### Δείτε επίσης
 
@@ -51,14 +51,14 @@ public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, Gr
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(RectangleF, RectangleF, GraphicsUnit) {#begincontainer_2}
 
-Αποθηκεύει ένα κοντέινερ γραφικών με την τρέχουσα κατάστασηGraphics και ανοίγει και χρησιμοποιεί ένα νέο κοντέινερ γραφικών με τον καθορισμένο μετασχηματισμό κλίμακας.
+Αποθηκεύει ένα κοντέινερ γραφικών με την τρέχουσα κατάσταση αυτού του Graphics και ανοίγει και χρησιμοποιεί ένα νέο κοντέινερ γραφικών με τον καθορισμένο μετασχηματισμό κλίμακας.
 
 ```csharp
 public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, GraphicsUnit unit)
@@ -66,13 +66,13 @@ public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, 
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| dstrect | RectangleF | RectangleF δομή που, μαζί με την srcrect παράμετρο, καθορίζει έναν μετασχηματισμό κλίμακας για το κοντέινερ. |
-| srcrect | RectangleF | RectangleF δομή που, μαζί με την παράμετρο dstrect, καθορίζει έναν μετασχηματισμό κλίμακας για το κοντέινερ. |
-| unit | GraphicsUnit | Μέλος τουGraphicsUnit απαρίθμηση που καθορίζει τη μονάδα μέτρησης για το δοχείο. |
+| dstrect | RectangleF | Δομή RectangleF που, μαζί με την παράμετρο srcrect, καθορίζει μια κλιμακωτή μετατροπή για τον υποδοχέα. |
+| srcrect | RectangleF | Δομή RectangleF που, μαζί με την παράμετρο dstrect, καθορίζει μια κλιμακωτή μετατροπή για τον υποδοχέα. |
+| unit | GraphicsUnit | Μέλος της απαρίθμησης GraphicsUnit που καθορίζει τη μονάδα μέτρησης για τον υποδοχέα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει aGraphicsContainer που αντιπροσωπεύει την κατάσταση αυτούGraphics τη στιγμή της κλήσης της μεθόδου.
+Αυτή η μέθοδος επιστρέφει ένα GraphicsContainer που αντιπροσωπεύει την κατάσταση αυτού του Graphics τη στιγμή της κλήσης της μεθόδου.
 
 ### Δείτε επίσης
 
@@ -80,7 +80,7 @@ public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, 
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

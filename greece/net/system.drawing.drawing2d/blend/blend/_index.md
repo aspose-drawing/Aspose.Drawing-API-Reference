@@ -1,14 +1,14 @@
 ---
-title: Blend.Blend
-second_title: Aspose.Drawing for .NET API Reference
-description: Blend κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBlend τάξη.
+title: "Blend.Blend"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Blend κατασκευαστής. Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Blend"
 type: docs
 weight: 10
 url: /el/net/system.drawing.drawing2d/blend/blend/
 ---
 ## Blend() {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`Blend`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Blend`](../).
 
 ```csharp
 public Blend()
@@ -17,14 +17,14 @@ public Blend()
 ### Δείτε επίσης
 
 * class [Blend](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../blend/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Blend(int) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`Blend`](../) class με τον καθορισμένο αριθμό παραγόντων και θέσεων.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Blend`](../) με τον καθορισμένο αριθμό παραγόντων και θέσεων.
 
 ```csharp
 public Blend(int count)
@@ -32,12 +32,12 @@ public Blend(int count)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| count | Int32 | Ο αριθμός των στοιχείων στοFactors καιPositions πίνακες. |
+| count | Int32 | Ο αριθμός των στοιχείων στους πίνακες Factors και Positions. |
 
 ### Δείτε επίσης
 
 * class [Blend](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../blend/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 

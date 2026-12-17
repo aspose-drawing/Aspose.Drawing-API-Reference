@@ -1,27 +1,27 @@
 ---
-title: Icon.Height
-second_title: Aspose.Drawing for .NET API Reference
-description: Icon ιδιοκτησία. Παίρνει το ύψος αυτούIcon .
+title: "Icon.Height"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Icon. Λαμβάνει το ύψος αυτού του Icon."
 type: docs
 weight: 50
 url: /el/net/system.drawing/icon/height/
 ---
 ## Icon.Height property
 
-Παίρνει το ύψος αυτούIcon .
+Αποκτά το ύψος αυτού του Icon.
 
 ```csharp
 public int Height { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ύψος αυτούIcon .
+Το ύψος αυτού του Icon.
 
 ### Δείτε επίσης
 
 * class [Icon](../)
-* χώρος ονομάτων [System.Drawing](../../icon/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

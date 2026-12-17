@@ -1,27 +1,27 @@
 ---
-title: Metafile.PropertyIdList
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile ιδιοκτησία. Λαμβάνει αναγνωριστικά των στοιχείων ιδιοκτησίας που είναι αποθηκευμένα σε αυτόImage .
+title: "Metafile.PropertyIdList"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Metafile. Λαμβάνει τα IDs των στοιχείων ιδιότητας που αποθηκεύονται σε αυτήν την Image"
 type: docs
 weight: 60
 url: /el/net/system.drawing.imaging/metafile/propertyidlist/
 ---
 ## Metafile.PropertyIdList property
 
-Λαμβάνει αναγνωριστικά των στοιχείων ιδιοκτησίας που είναι αποθηκευμένα σε αυτόImage .
+Λαμβάνει τα αναγνωριστικά των στοιχείων ιδιοτήτων που αποθηκεύονται σε αυτήν την Image.
 
 ```csharp
 public override int[] PropertyIdList { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά από αναγνωριστικά ιδιοτήτων, ένα για κάθε στοιχείο ιδιοκτησίας που είναι αποθηκευμένο σε αυτήν την εικόνα.
+Ένας πίνακας των IDs ιδιοτήτων, ένας για κάθε στοιχείο ιδιότητας που αποθηκεύεται σε αυτήν την image.
 
 ### Δείτε επίσης
 
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

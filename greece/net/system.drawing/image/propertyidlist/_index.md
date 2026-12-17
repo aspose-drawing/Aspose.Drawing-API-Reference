@@ -1,27 +1,27 @@
 ---
-title: Image.PropertyIdList
-second_title: Aspose.Drawing for .NET API Reference
-description: Image ιδιοκτησία. Λαμβάνει αναγνωριστικά των στοιχείων ιδιοκτησίας που είναι αποθηκευμένα σε αυτόImage .
+title: "Image.PropertyIdList"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Image. Λαμβάνει τα IDs των στοιχείων ιδιοτήτων που αποθηκεύονται σε αυτήν την Image"
 type: docs
 weight: 110
 url: /el/net/system.drawing/image/propertyidlist/
 ---
 ## Image.PropertyIdList property
 
-Λαμβάνει αναγνωριστικά των στοιχείων ιδιοκτησίας που είναι αποθηκευμένα σε αυτόImage .
+Λαμβάνει τα αναγνωριστικά των στοιχείων ιδιοτήτων που αποθηκεύονται σε αυτήν την Image.
 
 ```csharp
 public abstract int[] PropertyIdList { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά από αναγνωριστικά ιδιοτήτων, ένα για κάθε στοιχείο ιδιοκτησίας που είναι αποθηκευμένο σε αυτήν την εικόνα.
+Ένας πίνακας των IDs ιδιοτήτων, ένας για κάθε στοιχείο ιδιότητας που αποθηκεύεται σε αυτήν την image.
 
 ### Δείτε επίσης
 
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

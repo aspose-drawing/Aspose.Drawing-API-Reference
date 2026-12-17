@@ -1,14 +1,14 @@
 ---
-title: Class RegionData
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Drawing2D.RegionData τάξη. Ενθυλακώνει τα δεδομένα που απαρτίζουν έναRegion αντικείμενο. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+title: "Κλάση RegionData"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Drawing2D.RegionData class. Περιλαμβάνει τα δεδομένα που αποτελούν ένα αντικείμενο Region. Αυτή η κλάση δεν μπορεί να κληρονομηθεί"
 type: docs
-weight: 450
+weight: 440
 url: /el/net/system.drawing.drawing2d/regiondata/
 ---
 ## RegionData class
 
-Ενθυλακώνει τα δεδομένα που απαρτίζουν έναRegion αντικείμενο. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+Ενσωματώνει τα δεδομένα που σχηματίζουν ένα αντικείμενο Region. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
 
 ```csharp
 public sealed class RegionData
@@ -16,13 +16,13 @@ public sealed class RegionData
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Data](../../system.drawing.drawing2d/regiondata/data/) { get; set; } | Λαμβάνει ή ορίζει έναν πίνακα byte που καθορίζει τοRegion αντικείμενο. |
+| [Data](../../system.drawing.drawing2d/regiondata/data/) { get; set; } | Λαμβάνει ή ορίζει έναν πίνακα byte που καθορίζει το αντικείμενο Region. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

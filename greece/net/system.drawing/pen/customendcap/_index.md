@@ -1,28 +1,28 @@
 ---
-title: Pen.CustomEndCap
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen ιδιοκτησία. Λαμβάνει ή ορίζει ένα προσαρμοσμένο όριο για χρήση στο τέλος των γραμμών που σχεδιάζονται με αυτόPen .
+title: "Pen.CustomEndCap"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pen. Λαμβάνει ή ορίζει μια προσαρμοσμένη άκρη που χρησιμοποιείται στο τέλος των γραμμών που σχεδιάζονται με αυτό το Στυλό"
 type: docs
 weight: 60
 url: /el/net/system.drawing/pen/customendcap/
 ---
 ## Pen.CustomEndCap property
 
-Λαμβάνει ή ορίζει ένα προσαρμοσμένο όριο για χρήση στο τέλος των γραμμών που σχεδιάζονται με αυτόPen .
+Αποκτά ή ορίζει μια προσαρμοσμένη άκρη (cap) για χρήση στο τέλος των γραμμών που σχεδιάζονται με αυτό το Pen.
 
 ```csharp
 public CustomLineCap CustomEndCap { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑCustomLineCap που αντιπροσωπεύει το καπάκι που χρησιμοποιείται στο τέλος των γραμμών που σχεδιάζονται με αυτόPen.
+Μια CustomLineCap που αντιπροσωπεύει την άκρη που χρησιμοποιείται στο τέλος των γραμμών που σχεδιάζονται με αυτό το Στυλό.
 
 ### Δείτε επίσης
 
 * class [CustomLineCap](../../../system.drawing.drawing2d/customlinecap/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

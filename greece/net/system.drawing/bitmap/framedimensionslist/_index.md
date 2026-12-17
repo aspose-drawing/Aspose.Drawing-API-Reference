@@ -1,27 +1,27 @@
 ---
-title: Bitmap.FrameDimensionsList
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap ιδιοκτησία. Λαμβάνει μια σειρά από GUID που αντιπροσωπεύουν τις διαστάσεις των πλαισίων σε αυτόImage .
+title: "Bitmap.FrameDimensionsList"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Bitmap. Λαμβάνει έναν πίνακα GUID που αντιπροσωπεύουν τις διαστάσεις των καρέ μέσα σε αυτήν την Εικόνα."
 type: docs
 weight: 20
 url: /el/net/system.drawing/bitmap/framedimensionslist/
 ---
 ## Bitmap.FrameDimensionsList property
 
-Λαμβάνει μια σειρά από GUID που αντιπροσωπεύουν τις διαστάσεις των πλαισίων σε αυτόImage .
+Λαμβάνει έναν πίνακα GUID που αντιπροσωπεύουν τις διαστάσεις των πλαισίων μέσα σε αυτήν την Image.
 
 ```csharp
 public override Guid[] FrameDimensionsList { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά από GUID που καθορίζουν τις διαστάσεις των πλαισίων σε αυτόImage από το πιο σημαντικό στο λιγότερο σημαντικό.
+Ένας πίνακας GUID που καθορίζει τις διαστάσεις των πλαισίων μέσα σε αυτήν την Image από τη πιο σημαντική προς τη λιγότερο σημαντική.
 
 ### Δείτε επίσης
 
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

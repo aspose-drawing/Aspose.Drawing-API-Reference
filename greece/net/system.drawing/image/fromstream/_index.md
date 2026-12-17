@@ -1,14 +1,14 @@
 ---
-title: Image.FromStream
-second_title: Aspose.Drawing for .NET API Reference
-description: Image μέθοδος. Δημιουργεί έναImageαπό την καθορισμένη ροή δεδομένων.
+title: "Image.FromStream"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Image. Δημιουργεί μια Image από τη συγκεκριμένη ροή δεδομένων"
 type: docs
 weight: 30
 url: /el/net/system.drawing/image/fromstream/
 ---
 ## FromStream(Stream) {#fromstream}
 
-Δημιουργεί έναImageαπό την καθορισμένη ροή δεδομένων.
+Δημιουργεί μια Image από τη καθορισμένη ροή δεδομένων.
 
 ```csharp
 public static Image FromStream(Stream stream)
@@ -16,23 +16,23 @@ public static Image FromStream(Stream stream)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | ΕΝΑStream που περιέχει τα δεδομένα για αυτόImage. |
+| stream | Stream | Μια Stream που περιέχει τα δεδομένα για αυτήν την Image. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οImage αυτή η μέθοδος δημιουργεί.
+Η Image που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromStream(Stream, bool) {#fromstream_1}
 
-Δημιουργεί έναImage από την καθορισμένη ροή δεδομένων, προαιρετικά χρησιμοποιώντας πληροφορίες διαχείρισης χρώματος embedded σε αυτήν τη ροή.
+Δημιουργεί μια Image από τη καθορισμένη ροή δεδομένων, προαιρετικά χρησιμοποιώντας ενσωματωμένες πληροφορίες διαχείρισης χρωμάτων σε αυτή τη ροή.
 
 ```csharp
 public static Image FromStream(Stream stream, bool useEmbeddedColorManagement)
@@ -40,17 +40,17 @@ public static Image FromStream(Stream stream, bool useEmbeddedColorManagement)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | ΕΝΑStream που περιέχει τα δεδομένα για αυτόImage. |
-| useEmbeddedColorManagement | Boolean | αληθές στη χρήση πληροφοριών διαχείρισης χρωμάτων που είναι ενσωματωμένες στη ροή δεδομένων· διαφορετικά, ψευδής. |
+| stream | Stream | Μια Stream που περιέχει τα δεδομένα για αυτήν την Image. |
+| useEmbeddedColorManagement | Boolean | αληθές για χρήση πληροφοριών διαχείρισης χρώματος ενσωματωμένων στη ροή δεδομένων· διαφορετικά, ψευδές. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οImage αυτή η μέθοδος δημιουργεί.
+Η Image που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

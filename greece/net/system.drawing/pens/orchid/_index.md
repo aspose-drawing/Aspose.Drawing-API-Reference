@@ -1,28 +1,28 @@
 ---
-title: Pens.Orchid
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει την ορχιδέαPen .
+title: "Pens.Orchid"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens property. Λαμβάνει το ορχιδέα Pen"
 type: docs
 weight: 1020
 url: /el/net/system.drawing/pens/orchid/
 ---
 ## Pens.Orchid property
 
-Παίρνει την ορχιδέαPen .
+Λαμβάνει το στυλό orchid.
 
 ```csharp
 public static Pen Orchid { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η ορχιδέαPen .
+Το ορχιδέα Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

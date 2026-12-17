@@ -1,14 +1,14 @@
 ---
-title: SystemColors.WindowText
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του κειμένου στην περιοχή πελάτη ενός παραθύρου.
+title: "SystemColors.WindowText"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemColors. Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου στην περιοχή πελάτη ενός παραθύρου"
 type: docs
 weight: 330
 url: /el/net/system.drawing/systemcolors/windowtext/
 ---
 ## SystemColors.WindowText property
 
-Παίρνει αColor δομή που είναι το χρώμα του κειμένου στην περιοχή πελάτη ενός παραθύρου.
+Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου στην περιοχή πελάτη ενός παραθύρου.
 
 ```csharp
 public static Color WindowText { get; }
@@ -18,7 +18,7 @@ public static Color WindowText { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

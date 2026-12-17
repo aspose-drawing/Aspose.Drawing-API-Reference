@@ -1,7 +1,7 @@
 ---
-title: PointF.op_Inequality
-second_title: Aspose.Drawing for .NET API Reference
-description: PointF μέθοδος. Καθορίζει εάν οι συντεταγμένες των καθορισμένων σημείων δεν είναι ίσες.
+title: "PointF.op_Inequality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PointF method. Καθορίζει εάν οι συντεταγμένες των καθορισμένων σημείων δεν είναι ίσες"
 type: docs
 weight: 130
 url: /el/net/system.drawing/pointf/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(PointF left, PointF right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | PointF | ΠρώταPointF να συγκρίνω. |
-| right | PointF | ΔεύτεροςPointF να συγκρίνω. |
+| αριστερά | PointF | Πρώτο PointF για σύγκριση. |
+| δεξιά | PointF | Δεύτερο PointF για σύγκριση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-αληθές για να δηλώνει τοX καιY τιμές του*left* και*right* δεν είναι ίσοι. διαφορετικά, ψευδής.
+true για να υποδείξει ότι οι τιμές X και Y του *left* και *right* δεν είναι ίσες· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * struct [PointF](../)
-* χώρος ονομάτων [System.Drawing](../../pointf/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class InstalledFontCollection
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Text.InstalledFontCollection τάξη. Αντιπροσωπεύει τις γραμματοσειρές που είναι εγκατεστημένες στο σύστημα. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+title: "Κλάση InstalledFontCollection"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Η κλάση System.Drawing.Text.InstalledFontCollection. Αντιπροσωπεύει τις γραμματοσειρές που είναι εγκατεστημένες στο σύστημα. Αυτή η κλάση δεν μπορεί να κληρονομηθεί."
 type: docs
-weight: 1220
+weight: 1180
 url: /el/net/system.drawing.text/installedfontcollection/
 ---
 ## InstalledFontCollection class
 
-Αντιπροσωπεύει τις γραμματοσειρές που είναι εγκατεστημένες στο σύστημα. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+Αναπαριστά τις γραμματοσειρές που είναι εγκατεστημένες στο σύστημα. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
 
 ```csharp
 public sealed class InstalledFontCollection : FontCollection
@@ -16,28 +16,28 @@ public sealed class InstalledFontCollection : FontCollection
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InstalledFontCollection](installedfontcollection/)() | Αρχικοποιεί μια νέα παρουσία τουInstalledFontCollection τάξη. |
+| [InstalledFontCollection](installedfontcollection/)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InstalledFontCollection. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Παίρνει τον πίνακα τουFontFamily αντικείμενα που σχετίζονται με αυτόFontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Λαμβάνει τον πίνακα των αντικειμένων FontFamily που σχετίζονται με αυτή τη FontCollection. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AddFamilies](../../system.drawing.text/installedfontcollection/addfamilies/)(FontFamily[]) | Προσθέτει οικογένειες στην παγκόσμια συλλογή γραμματοσειρών συστήματος. |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόFontCollection . |
-| [RemoveFamilies](../../system.drawing.text/installedfontcollection/removefamilies/)(FontFamily[]) | Αφαιρεί οικογένειες από την καθολική συλλογή γραμματοσειρών συστήματος. |
+| [AddFamilies](../../system.drawing.text/installedfontcollection/addfamilies/)(FontFamily[]) | Προσθέτει οικογένειες στη συλλογή γραμματοσειρών του παγκόσμιου συστήματος. |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτή τη FontCollection. |
+| [RemoveFamilies](../../system.drawing.text/installedfontcollection/removefamilies/)(FontFamily[]) | Αφαιρεί οικογένειες από τη συλλογή γραμματοσειρών του παγκόσμιου συστήματος. |
 
 ### Δείτε επίσης
 
 * class [FontCollection](../fontcollection/)
-* χώρος ονομάτων [System.Drawing.Text](../../system.drawing.text/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

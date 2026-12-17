@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.WrapMode
-second_title: Aspose.Drawing for .NET API Reference
-description: LinearGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει αWrapMode απαρίθμηση που υποδεικνύει τη λειτουργία αναδίπλωσης για αυτόLinearGradientBrush .
+title: "LinearGradientBrush.WrapMode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα LinearGradientBrush. Λαμβάνει ή ορίζει μια απαρίθμηση WrapMode που υποδεικνύει τη λειτουργία περιτύλιξης για αυτό το LinearGradientBrush."
 type: docs
 weight: 80
 url: /el/net/system.drawing.drawing2d/lineargradientbrush/wrapmode/
 ---
 ## LinearGradientBrush.WrapMode property
 
-Λαμβάνει ή ορίζει αWrapMode απαρίθμηση που υποδεικνύει τη λειτουργία αναδίπλωσης για αυτόLinearGradientBrush .
+Λαμβάνει ή ορίζει μια αρίθμηση WrapMode που υποδεικνύει τη λειτουργία περιτύλιξης για αυτό το LinearGradientBrush.
 
 ```csharp
 public WrapMode WrapMode { get; set; }
@@ -18,7 +18,7 @@ public WrapMode WrapMode { get; set; }
 
 * enum [WrapMode](../../wrapmode/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

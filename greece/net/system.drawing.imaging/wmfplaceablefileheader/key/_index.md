@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Key
-second_title: Aspose.Drawing for .NET API Reference
-description: WmfPlaceableFileHeader ιδιοκτησία. Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει την παρουσία μιας κεφαλίδας μετααρχείου με δυνατότητα τοποθέτησης.
+title: "WmfPlaceableFileHeader.Key"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα WmfPlaceableFileHeader. Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει την παρουσία μιας μεταβιβάσιμης κεφαλίδας μεταφαίλου."
 type: docs
 weight: 90
 url: /el/net/system.drawing.imaging/wmfplaceablefileheader/key/
 ---
 ## WmfPlaceableFileHeader.Key property
 
-Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει την παρουσία μιας κεφαλίδας μετα-αρχείου με δυνατότητα τοποθέτησης.
+Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει την παρουσία μιας placeable metafile κεφαλίδας.
 
 ```csharp
 public int Key { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια τιμή που υποδεικνύει την παρουσία μιας κεφαλίδας μετα-αρχείου με δυνατότητα τοποθέτησης.
+Μια τιμή που υποδεικνύει την παρουσία μιας μεταβιβάσιμης κεφαλίδας μεταφαίλου.
 
 ### Δείτε επίσης
 
 * class [WmfPlaceableFileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FrameDimension.Guid
-second_title: Aspose.Drawing for .NET API Reference
-description: FrameDimension ιδιοκτησία. Λαμβάνει ένα παγκοσμίως μοναδικό αναγνωριστικό GUID που το αντιπροσωπεύειFrameDimension αντικείμενο.
+title: "FrameDimension.Guid"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα FrameDimension. Λαμβάνει ένα παγκοσμίως μοναδικό αναγνωριστικό GUID που αντιπροσωπεύει αυτό το αντικείμενο FrameDimension."
 type: docs
 weight: 50
 url: /el/net/system.drawing.imaging/framedimension/guid/
 ---
 ## FrameDimension.Guid property
 
-Λαμβάνει ένα παγκοσμίως μοναδικό αναγνωριστικό (GUID) που το αντιπροσωπεύειFrameDimension αντικείμενο.
+Λαμβάνει ένα παγκοσμίως μοναδικό αναγνωριστικό (GUID) που αντιπροσωπεύει αυτό το αντικείμενο FrameDimension.
 
 ```csharp
 public Guid Guid { get; }
@@ -17,7 +17,7 @@ public Guid Guid { get; }
 ### Δείτε επίσης
 
 * class [FrameDimension](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../framedimension/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

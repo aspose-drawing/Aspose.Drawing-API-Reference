@@ -1,14 +1,14 @@
 ---
-title: Color.op_Inequality
-second_title: Aspose.Drawing for .NET API Reference
-description: Color μέθοδος. Ελέγχει εάν έχουν καθοριστεί δύοColor οι δομές είναι διαφορετικές.
+title: "Color.op_Inequality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Color. Ελέγχει εάν δύο καθορισμένες δομές Color είναι διαφορετικές"
 type: docs
 weight: 1640
 url: /el/net/system.drawing/color/op_inequality/
 ---
 ## Color Inequality operator
 
-Ελέγχει εάν έχουν καθοριστεί δύοColor οι δομές είναι διαφορετικές.
+Δοκιμάζει εάν δύο καθορισμένες δομές Color είναι διαφορετικές.
 
 ```csharp
 public static bool operator !=(Color left, Color right)
@@ -16,17 +16,17 @@ public static bool operator !=(Color left, Color right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Color | οColor δηλαδή στα αριστερά του τελεστή της ανισότητας. |
-| right | Color | οColor δηλαδή στα δεξιά του τελεστή ανισότητας. |
+| αριστερά | Color | Το Color που βρίσκεται στα αριστερά του τελεστή ανισότητας. |
+| δεξιά | Color | Το Color που βρίσκεται στα δεξιά του τελεστή ανισότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής` αν τα δύοColor Οι δομές είναι διαφορετικές. σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν οι δύο δομές Color είναι διαφορετικές· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

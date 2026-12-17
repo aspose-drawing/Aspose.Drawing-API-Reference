@@ -1,14 +1,14 @@
 ---
-title: SystemColors.HighlightText
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του κειμένου των επιλεγμένων στοιχείων.
+title: "SystemColors.HighlightText"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemColors. Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου των επιλεγμένων στοιχείων"
 type: docs
 weight: 190
 url: /el/net/system.drawing/systemcolors/highlighttext/
 ---
 ## SystemColors.HighlightText property
 
-Παίρνει αColor δομή που είναι το χρώμα του κειμένου των επιλεγμένων στοιχείων.
+Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου των επιλεγμένων στοιχείων.
 
 ```csharp
 public static Color HighlightText { get; }
@@ -18,7 +18,7 @@ public static Color HighlightText { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

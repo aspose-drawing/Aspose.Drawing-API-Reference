@@ -1,29 +1,29 @@
 ---
-title: Enum WarpMode
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Drawing2D.WarpMode αρίθμηση. Καθορίζει τον τύπο του μετασχηματισμού στημόνι που εφαρμόζεται στο αWarp μέθοδος.
+title: "Enum WarpMode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Drawing2D.WarpMode enum. Καθορίζει τον τύπο της παραμόρφωσης που εφαρμόζεται σε μια μέθοδο Warp"
 type: docs
-weight: 470
+weight: 460
 url: /el/net/system.drawing.drawing2d/warpmode/
 ---
 ## WarpMode enumeration
 
-Καθορίζει τον τύπο του μετασχηματισμού στημόνι που εφαρμόζεται στο αWarp μέθοδος.
+Καθορίζει τον τύπο της παραμόρφωσης που εφαρμόζεται σε μια μέθοδο Warp.
 
 ```csharp
 public enum WarpMode
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Perspective | `0` | Καθορίζει ένα στρέβλωμα προοπτικής. |
-| Bilinear | `1` | Καθορίζει ένα διγραμμικό στημόνι. |
+| Perspective | `0` | Καθορίζει μια προοπτική παραμόρφωση. |
+| Bilinear | `1` | Καθορίζει μια διγραμμική παραμόρφωση. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

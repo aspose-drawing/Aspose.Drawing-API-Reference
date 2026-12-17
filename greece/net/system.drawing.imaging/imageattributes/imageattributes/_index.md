@@ -1,14 +1,14 @@
 ---
-title: ImageAttributes.ImageAttributes
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουImageAttributes τάξη.
+title: "ImageAttributes.ImageAttributes"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής ImageAttributes. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/imageattributes/imageattributes/
 ---
 ## ImageAttributes constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ImageAttributes`](../) τάξη.
+Ο προεπιλεγμένος κατασκευαστής.
 
 ```csharp
 public ImageAttributes()
@@ -17,7 +17,7 @@ public ImageAttributes()
 ### Δείτε επίσης
 
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: PrintPageEventArgs.HasMorePages
-second_title: Aspose.Drawing for .NET API Reference
-description: PrintPageEventArgs ιδιοκτησία. Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν πρέπει να εκτυπωθεί μια επιπλέον σελίδα.
+title: "PrintPageEventArgs.HasMorePages"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PrintPageEventArgs. Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν πρέπει να εκτυπωθεί μια επιπλέον σελίδα"
 type: docs
 weight: 30
 url: /el/net/system.drawing.printing/printpageeventargs/hasmorepages/
 ---
 ## PrintPageEventArgs.HasMorePages property
 
-Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν πρέπει να εκτυπωθεί μια επιπλέον σελίδα.
+Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν πρέπει να εκτυπωθεί μια πρόσθετη σελίδα.
 
 ```csharp
 public bool HasMorePages { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής`εάν πρέπει να εκτυπωθεί μια επιπλέον σελίδα. διαφορετικά, ψευδής. Η προεπιλογή είναι`ψευδής` .
+`true` εάν πρέπει να εκτυπωθεί μια επιπλέον σελίδα· διαφορετικά, false. Η προεπιλογή είναι `false`.
 
 ### Δείτε επίσης
 
 * class [PrintPageEventArgs](../)
-* χώρος ονομάτων [System.Drawing.Printing](../../printpageeventargs/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

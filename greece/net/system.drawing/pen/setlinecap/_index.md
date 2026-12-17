@@ -1,14 +1,14 @@
 ---
-title: Pen.SetLineCap
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen μέθοδος. Ορίζει τις τιμές που καθορίζουν το στυλ του καπακιού που χρησιμοποιείται για τον τερματισμό των γραμμών που σχεδιάζονται με αυτόPen .
+title: "Pen.SetLineCap"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Pen. Ορίζει τις τιμές που καθορίζουν το στυλ του καπάκιου που χρησιμοποιείται για το τέλος των γραμμών που σχεδιάζει αυτό το Pen"
 type: docs
 weight: 250
 url: /el/net/system.drawing/pen/setlinecap/
 ---
 ## Pen.SetLineCap method
 
-Ορίζει τις τιμές που καθορίζουν το στυλ του καπακιού που χρησιμοποιείται για τον τερματισμό των γραμμών που σχεδιάζονται με αυτό[`Pen`](../) .
+Ορίζει τις τιμές που καθορίζουν το στυλ του καπάκιου που χρησιμοποιείται για το τέλος των γραμμών που σχεδιάζει αυτό το [`Pen`](../).
 
 ```csharp
 public void SetLineCap(LineCap startCap, LineCap endCap, DashCap dashCap)
@@ -16,16 +16,16 @@ public void SetLineCap(LineCap startCap, LineCap endCap, DashCap dashCap)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| startCap | LineCap | ΕΝΑLineCap που αντιπροσωπεύει το στυλ κεφαλιού που χρησιμοποιείται στην αρχή των γραμμών που σχεδιάζονται με αυτόPen. |
-| endCap | LineCap | ΕΝΑLineCap που αντιπροσωπεύει το στυλ καπακιού που χρησιμοποιείται στο τέλος των γραμμών που σχεδιάζονται με αυτόPen. |
-| dashCap | DashCap | ΕΝΑLineCap που αντιπροσωπεύει το στυλ κεφαλιού που χρησιμοποιείται στην αρχή ή στο τέλος των διακεκομμένων γραμμών που σχεδιάζονται με αυτόPen. |
+| startCap | LineCap | Ένα LineCap που αντιπροσωπεύει το στυλ του καπάκιου που θα χρησιμοποιηθεί στην αρχή των γραμμών που σχεδιάζονται με αυτό το Pen. |
+| endCap | LineCap | Ένα LineCap που αντιπροσωπεύει το στυλ του καπάκιου που θα χρησιμοποιηθεί στο τέλος των γραμμών που σχεδιάζονται με αυτό το Pen. |
+| dashCap | DashCap | Ένα LineCap που αντιπροσωπεύει το στυλ του καπάκιου που θα χρησιμοποιηθεί στην αρχή ή στο τέλος των διακεκομμένων γραμμών που σχεδιάζονται με αυτό το Pen. |
 
 ### Δείτε επίσης
 
 * enum [LineCap](../../../system.drawing.drawing2d/linecap/)
 * enum [DashCap](../../../system.drawing.drawing2d/dashcap/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

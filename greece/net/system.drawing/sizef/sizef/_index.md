@@ -1,14 +1,14 @@
 ---
-title: SizeF.SizeF
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF κατασκευαστής. Αρχικοποιεί μια νέα παρουσία της δομής SizeF από τις καθορισμένες διαστάσεις.
+title: "SizeF.SizeF"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής SizeF. Αρχικοποιεί μια νέα παρουσία της δομής SizeF από τις καθορισμένες διαστάσεις."
 type: docs
 weight: 10
 url: /el/net/system.drawing/sizef/sizef/
 ---
 ## SizeF(float, float) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία της δομής SizeF από τις καθορισμένες διαστάσεις.
+Αρχικοποιεί ένα νέο στιγμιότυπο της δομής SizeF από τις καθορισμένες διαστάσεις.
 
 ```csharp
 public SizeF(float width, float height)
@@ -16,20 +16,20 @@ public SizeF(float width, float height)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| width | Single | Το στοιχείο πλάτους της νέας δομής SizeF. |
-| height | Single | Το στοιχείο ύψους της νέας δομής SizeF. |
+| πλάτος | Single | Το στοιχείο πλάτους της νέας δομής SizeF. |
+| ύψος | Single | Το στοιχείο ύψους της νέας δομής SizeF. |
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SizeF(PointF) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`SizeF`](../) struct.
+Αρχικοποιεί μια νέα παρουσία της δομής [`SizeF`](../).
 
 ```csharp
 public SizeF(PointF pt)
@@ -37,20 +37,20 @@ public SizeF(PointF pt)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pt | PointF | οPointFδομή από την οποία θα αρχικοποιηθεί αυτόSizeF δομή. |
+| pt | PointF | Η δομή PointF από την οποία θα αρχικοποιηθεί αυτή η δομή SizeF. |
 
 ### Δείτε επίσης
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SizeF(SizeF) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`SizeF`](../) struct.
+Αρχικοποιεί μια νέα παρουσία της δομής [`SizeF`](../).
 
 ```csharp
 public SizeF(SizeF size)
@@ -58,12 +58,12 @@ public SizeF(SizeF size)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| size | SizeF | οSizeF δομή από την οποία θα δημιουργηθεί το νέοSizeF δομή. |
+| size | SizeF | Η δομή SizeF από την οποία θα δημιουργηθεί η νέα δομή SizeF. |
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

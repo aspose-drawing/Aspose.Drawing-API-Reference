@@ -1,27 +1,27 @@
 ---
-title: RectangleF.ToString
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF μέθοδος. Μετατρέπει τα χαρακτηριστικά αυτούRectangle σε μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο.
+title: "RectangleF.ToString"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος RectangleF. Μετατρέπει τα χαρακτηριστικά αυτού του Rectangle σε μια αναγνώσιμη από άνθρωπο συμβολοσειρά."
 type: docs
 weight: 230
 url: /el/net/system.drawing/rectanglef/tostring/
 ---
 ## RectangleF.ToString method
 
-Μετατρέπει τα χαρακτηριστικά αυτού[`Rectangle`](../../rectangle/) σε μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο.
+Μετατρέπει τα χαρακτηριστικά αυτού του [`Rectangle`](../../rectangle/) σε μια αναγνώσιμη από άνθρωπο συμβολοσειρά.
 
 ```csharp
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει αναγνώσιμη από τον άνθρωπο παρουσίαση αυτού του αντικειμένου..
+Αυτή η μέθοδος επιστρέφει μια αναγνώσιμη από άνθρωπο παρουσίαση αυτού του αντικειμένου.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

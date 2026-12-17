@@ -1,14 +1,14 @@
 ---
-title: Graphics.SetClip
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Ορίζει την περιοχή αποκοπής αυτούGraphics στην ιδιότητα Clip του καθορισμένουGraphics
+title: "Graphics.SetClip"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Ορίζει την περιοχή αποκοπής αυτού του Graphics στην ιδιότητα Clip του καθορισμένου Graphics"
 type: docs
 weight: 710
 url: /el/net/system.drawing/graphics/setclip/
 ---
 ## SetClip(Graphics) {#setclip_2}
 
-Ορίζει την περιοχή αποκοπής αυτού[`Graphics`](../) στην ιδιότητα Clip του καθορισμένου[`Graphics`](../)
+Ορίζει την περιοχή αποκοπής αυτού του [`Graphics`](../) στην ιδιότητα Clip του καθορισμένου [`Graphics`](../)
 
 ```csharp
 public void SetClip(Graphics g)
@@ -16,19 +16,19 @@ public void SetClip(Graphics g)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| g | Graphics | ο[`Graphics`](../) - για πηγή της ιδιότητας Clip . |
+| g | Graphics | Το [`Graphics`](../) - για την προέλευση της ιδιότητας Clip. |
 
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Graphics, CombineMode) {#setclip_3}
 
-Ορίζει την περιοχή αποκοπής αυτού[`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας συνδυασμού της τρέχουσας περιοχής κλιπ και της ιδιότητας Clip της καθορισμένης[`Graphics`](../) .
+Ορίζει την περιοχή αποκοπής αυτού του [`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας συνδυασμού της τρέχουσας περιοχής αποκοπής και της ιδιότητας Clip του καθορισμένου [`Graphics`](../).
 
 ```csharp
 public void SetClip(Graphics g, CombineMode combineMode)
@@ -36,21 +36,21 @@ public void SetClip(Graphics g, CombineMode combineMode)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| g | Graphics | ο[`Graphics`](../) που καθορίζει την περιοχή κλιπ που θα συνδυαστεί. |
-| combineMode | CombineMode | Το μέλος του[`CombineMode`](../../../system.drawing.drawing2d/combinemode/) απαρίθμηση που καθορίζει τη λειτουργία συνδυασμού που θα χρησιμοποιηθεί. |
+| g | Graphics | Το [`Graphics`](../) που καθορίζει την περιοχή αποκοπής προς συνδυασμό. |
+| combineMode | CombineMode | Το μέλος της απαρίθμησης [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) που καθορίζει τη λειτουργία συνδυασμού που θα χρησιμοποιηθεί. |
 
 ### Δείτε επίσης
 
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle) {#setclip_4}
 
-Ορίζει την περιοχή αποκοπής αυτού[`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή κλιπ και το ορθογώνιο που καθορίζεται από ένα[`Rectangle`](../../rectangle/) δομή.
+Ορίζει την περιοχή αποκοπής αυτού του [`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή αποκοπής και το ορθογώνιο που καθορίζεται από τη δομή [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect)
@@ -58,20 +58,20 @@ public void SetClip(Rectangle rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | ο[`Rectangle`](../../rectangle/) δομή για συνδυασμό. |
+| rect | Rectangle | Η δομή [`Rectangle`](../../rectangle/) προς συνδυασμό. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle, CombineMode) {#setclip_5}
 
-Ορίζει την περιοχή αποκοπής αυτού[`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή κλιπ και το ορθογώνιο που καθορίζεται από ένα[`Rectangle`](../../rectangle/) δομή.
+Ορίζει την περιοχή αποκοπής αυτού του [`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή αποκοπής και το ορθογώνιο που καθορίζεται από τη δομή [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect, CombineMode combineMode)
@@ -79,22 +79,22 @@ public void SetClip(Rectangle rect, CombineMode combineMode)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | ο[`Rectangle`](../../rectangle/) δομή για συνδυασμό. |
-| combineMode | CombineMode | Το Μέλος του[`CombineMode`](../../../system.drawing.drawing2d/combinemode/) απαρίθμηση που καθορίζει τη λειτουργία συνδυασμού που θα χρησιμοποιηθεί. |
+| rect | Rectangle | Η δομή [`Rectangle`](../../rectangle/) προς συνδυασμό. |
+| combineMode | CombineMode | Το μέλος της απαρίθμησης [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) που καθορίζει τη λειτουργία συνδυασμού που θα χρησιμοποιηθεί. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../rectangle/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF) {#setclip_6}
 
-Ορίζει την περιοχή αποκοπής αυτού[`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή κλιπ και το ορθογώνιο που καθορίζεται από ένα[`RectangleF`](../../rectanglef/) δομή.
+Ορίζει την περιοχή αποκοπής αυτού του [`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή αποκοπής και το ορθογώνιο που καθορίζεται από τη δομή [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect)
@@ -102,20 +102,20 @@ public void SetClip(RectangleF rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | ο[`RectangleF`](../../rectanglef/) δομή για συνδυασμό. |
+| rect | RectangleF | Η δομή [`RectangleF`](../../rectanglef/) προς συνδυασμό. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF, CombineMode) {#setclip_7}
 
-Ορίζει την περιοχή αποκοπής αυτού[`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή κλιπ και το ορθογώνιο που καθορίζεται από ένα[`RectangleF`](../../rectanglef/) δομή.
+Ορίζει την περιοχή αποκοπής αυτού του [`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή αποκοπής και το ορθογώνιο που καθορίζεται από τη δομή [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect, CombineMode combineMode)
@@ -123,7 +123,7 @@ public void SetClip(RectangleF rect, CombineMode combineMode)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | ο[`Rectangle`](../../rectangle/) δομή για συνδυασμό. |
+| rect | RectangleF | Η δομή [`Rectangle`](../../rectangle/) προς συνδυασμό. |
 | combineMode | CombineMode | Η λειτουργία συνδυασμού. |
 
 ### Δείτε επίσης
@@ -131,14 +131,14 @@ public void SetClip(RectangleF rect, CombineMode combineMode)
 * struct [RectangleF](../../rectanglef/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath) {#setclip}
 
-Ορίζει την περιοχή αποκοπής αυτού[`Graphics`](../) στο καθορισμένο[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) .
+Ορίζει την περιοχή αποκοπής αυτού του [`Graphics`](../) στην καθορισμένη [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) .
 
 ```csharp
 public void SetClip(GraphicsPath path)
@@ -146,20 +146,20 @@ public void SetClip(GraphicsPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | GraphicsPath | ο[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) που αντιπροσωπεύει τη νέα περιοχή κλιπ. |
+| path | GraphicsPath | Η [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) που αντιπροσωπεύει τη νέα περιοχή αποκοπής. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath, CombineMode) {#setclip_1}
 
-Ορίζει την περιοχή αποκοπής αυτού[`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή κλιπ και την καθορισμένη[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) .
+Ορίζει την περιοχή αποκοπής αυτού του [`Graphics`](../) στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή αποκοπής και την καθορισμένη [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/).
 
 ```csharp
 public void SetClip(GraphicsPath path, CombineMode combineMode)
@@ -167,22 +167,22 @@ public void SetClip(GraphicsPath path, CombineMode combineMode)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | GraphicsPath | ο[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) να συνδυάζω.. |
-| combineMode | CombineMode | Το μέλος του[`CombineMode`](../../../system.drawing.drawing2d/combinemode/) απαρίθμηση που καθορίζει τη λειτουργία συνδυασμού που θα χρησιμοποιηθεί.. |
+| path | GraphicsPath | Η [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) προς συνδυασμό.. |
+| combineMode | CombineMode | Το μέλος της απαρίθμησης [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) που καθορίζει τη λειτουργία συνδυασμού που θα χρησιμοποιηθεί.. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Region, CombineMode) {#setclip_8}
 
-Ορίζει την περιοχή αποκοπής αυτούGraphicsστο αποτέλεσμα της καθορισμένης λειτουργίας combining της τρέχουσας περιοχής κλιπ και της καθορισμένηςRegion .
+Ορίζει την περιοχή αποκοπής αυτού του Graphics στο αποτέλεσμα της καθορισμένης λειτουργίας που συνδυάζει την τρέχουσα περιοχή clip και την καθορισμένη Region.
 
 ```csharp
 public void SetClip(Region region, CombineMode combineMode)
@@ -190,15 +190,15 @@ public void SetClip(Region region, CombineMode combineMode)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| region | Region | Region να συνδυάζω. |
-| combineMode | CombineMode | Μέλος από τοCombineMode απαρίθμηση που καθορίζει τη λειτουργία συνδυασμού προς χρήση. |
+| region | Region | Περιοχή προς συνδυασμό. |
+| combineMode | CombineMode | Μέλος από την απαρίθμηση CombineMode που καθορίζει τη λειτουργία συνδυασμού που θα χρησιμοποιηθεί. |
 
 ### Δείτε επίσης
 
 * class [Region](../../region/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

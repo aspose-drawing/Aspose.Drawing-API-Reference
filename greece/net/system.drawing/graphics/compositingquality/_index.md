@@ -1,28 +1,28 @@
 ---
-title: Graphics.CompositingQuality
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics ιδιοκτησία. Λαμβάνει ή ρυθμίζει την ποιότητα απόδοσης των σύνθετων εικόνων που σχεδιάζονται σε αυτόGraphics .
+title: "Graphics.CompositingQuality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Graphics. Λαμβάνει ή ορίζει την ποιότητα απόδοσης των συνδυασμένων εικόνων που σχεδιάζονται σε αυτό το Graphics"
 type: docs
 weight: 60
 url: /el/net/system.drawing/graphics/compositingquality/
 ---
 ## Graphics.CompositingQuality property
 
-Λαμβάνει ή ρυθμίζει την ποιότητα απόδοσης των σύνθετων εικόνων που σχεδιάζονται σε αυτόGraphics .
+Αποκτά ή ορίζει την ποιότητα απόδοσης των σύνθετων εικόνων που σχεδιάζονται σε αυτό το Graphics.
 
 ```csharp
 public CompositingQuality CompositingQuality { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η ιδιότητα προσδιορίζει ένα μέλος τουCompositingQuality απαρίθμηση.
+Αυτή η ιδιότητα καθορίζει ένα μέλος της απαρίθμησης CompositingQuality.
 
 ### Δείτε επίσης
 
 * enum [CompositingQuality](../../../system.drawing.drawing2d/compositingquality/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

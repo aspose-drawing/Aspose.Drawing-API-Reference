@@ -1,7 +1,7 @@
 ---
-title: Rectangle.Rectangle
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle κατασκευαστής. Αρχικοποιεί μια νέα παρουσία της δομής Rectangle με την καθορισμένη θέση και μέγεθος.
+title: "Rectangle.Rectangle"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Rectangle constructor. Αρχικοποιεί ένα νέο αντικείμενο της δομής Rectangle με την καθορισμένη θέση και μέγεθος"
 type: docs
 weight: 10
 url: /el/net/system.drawing/rectangle/rectangle/
@@ -16,22 +16,22 @@ public Rectangle(int x, int y, int width, int height)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Int32 | Η συντεταγμένη x της επάνω αριστερής γωνίας του ορθογωνίου. |
-| y | Int32 | Η συντεταγμένη y της επάνω αριστερής γωνίας του ορθογωνίου. |
-| width | Int32 | Το πλάτος του ορθογωνίου. |
-| height | Int32 | Το ύψος του ορθογωνίου. |
+| x | Int32 | Η συντεταγμένη x της πάνω αριστερής γωνίας του ορθογωνίου. |
+| y | Int32 | Η συντεταγμένη y της πάνω αριστερής γωνίας του ορθογωνίου. |
+| πλάτος | Int32 | Το πλάτος του ορθογωνίου. |
+| ύψος | Int32 | Το ύψος του ορθογωνίου. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Rectangle(Point, Size) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`Rectangle`](../) κατασκευή με την καθορισμένη θέση και μέγεθος.
+Αρχικοποιεί μια νέα παρουσία του struct [`Rectangle`](../) με την καθορισμένη θέση και μέγεθος.
 
 ```csharp
 public Rectangle(Point location, Size size)
@@ -39,15 +39,15 @@ public Rectangle(Point location, Size size)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| location | Point | ΕΝΑPoint που αντιπροσωπεύει την επάνω αριστερή γωνία της ορθογώνιας περιοχής. |
-| size | Size | ΕΝΑSize που αντιπροσωπεύει το πλάτος και το ύψος της ορθογώνιας περιοχής. |
+| location | Point | Ένα Point που αντιπροσωπεύει την επάνω αριστερή γωνία της ορθογώνιας περιοχής. |
+| size | Μέγεθος | Ένα Size που αντιπροσωπεύει το πλάτος και το ύψος της ορθογώνιας περιοχής. |
 
 ### Δείτε επίσης
 
 * struct [Point](../../point/)
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

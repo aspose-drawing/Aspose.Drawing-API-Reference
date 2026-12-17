@@ -1,28 +1,28 @@
 ---
-title: Pens.Khaki
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το χακίPen .
+title: "Pens.Khaki"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το χακί Στυλό"
 type: docs
 weight: 590
 url: /el/net/system.drawing/pens/khaki/
 ---
 ## Pens.Khaki property
 
-Παίρνει το χακίPen .
+Λαμβάνει το κακί στυλό.
 
 ```csharp
 public static Pen Khaki { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το χακίPen .
+Το χακί Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

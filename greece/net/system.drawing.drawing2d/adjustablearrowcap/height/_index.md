@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.Height
-second_title: Aspose.Drawing for .NET API Reference
-description: AdjustableArrowCap ιδιοκτησία. Λαμβάνει ή ορίζει το ύψος του καπακιού βέλους.
+title: "AdjustableArrowCap.Height"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα AdjustableArrowCap. Λαμβάνει ή ορίζει το ύψος του κεφαλιού βέλους."
 type: docs
 weight: 30
 url: /el/net/system.drawing.drawing2d/adjustablearrowcap/height/
 ---
 ## AdjustableArrowCap.Height property
 
-Λαμβάνει ή ορίζει το ύψος του καπακιού βέλους.
+Λαμβάνει ή ορίζει το ύψος της κεφαλής βέλους.
 
 ```csharp
 public float Height { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ύψος του καπακιού βέλους.
+Το ύψος του κεφαλιού βέλους.
 
 ### Δείτε επίσης
 
 * class [AdjustableArrowCap](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

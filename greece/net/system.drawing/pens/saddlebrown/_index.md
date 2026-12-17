@@ -1,28 +1,28 @@
 ---
-title: Pens.SaddleBrown
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει τη σέλα καφέPen .
+title: "Pens.SaddleBrown"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens property. Λαμβάνει το καφέ σέλας Pen"
 type: docs
 weight: 1170
 url: /el/net/system.drawing/pens/saddlebrown/
 ---
 ## Pens.SaddleBrown property
 
-Παίρνει τη σέλα καφέPen .
+Λαμβάνει το στυλό saddle brown.
 
 ```csharp
 public static Pen SaddleBrown { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η σέλα καφέPen .
+Το καφέ σέλας Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

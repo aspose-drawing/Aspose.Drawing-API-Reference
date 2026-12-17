@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.Rectangle
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush ιδιοκτησία. Παίρνει ένα οριοθετημένο ορθογώνιο για αυτόPathGradientBrush .
+title: "PathGradientBrush.Rectangle"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush ιδιότητα. Λαμβάνει ένα ορθογώνιο περιβάλλον για αυτό το PathGradientBrush"
 type: docs
 weight: 70
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/rectangle/
 ---
 ## PathGradientBrush.Rectangle property
 
-Παίρνει ένα οριοθετημένο ορθογώνιο για αυτόPathGradientBrush .
+Αποκτά ένα ορθογώνιο περιορισμού για αυτό το PathGradientBrush.
 
 ```csharp
 public RectangleF Rectangle { get; }
@@ -18,7 +18,7 @@ public RectangleF Rectangle { get; }
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

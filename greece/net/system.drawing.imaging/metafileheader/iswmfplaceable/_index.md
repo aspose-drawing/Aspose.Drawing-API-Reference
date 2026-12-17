@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsWmfPlaceable
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένοMetafileείναι σε μορφή μετααρχείου με δυνατότητα τοποθέτησης των Windows.
+title: "MetafileHeader.IsWmfPlaceable"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος MetafileHeader. Επιστρέφει μια τιμή που υποδεικνύει εάν το σχετικό Metafile είναι σε μορφή Windows placeable metafile format"
 type: docs
 weight: 180
 url: /el/net/system.drawing.imaging/metafileheader/iswmfplaceable/
 ---
 ## MetafileHeader.IsWmfPlaceable method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο[`Metafile`](../../metafile/)είναι σε μορφή μετα-αρχείου με δυνατότητα τοποθέτησης των Windows.
+Επιστρέφει μια τιμή που υποδεικνύει εάν το σχετικό [`Metafile`](../../metafile/) είναι σε μορφή Windows placeable metafile format.
 
 ```csharp
 public bool IsWmfPlaceable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Σωστό εάν το συσχετισμένο[`Metafile`](../../metafile/) είναι σε μορφή μετα-αρχείου με δυνατότητα τοποθέτησης των Windows. διαφορετικά, ψευδής.
+Αληθές εάν το σχετικό [`Metafile`](../../metafile/) είναι σε μορφή Windows placeable metafile format· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

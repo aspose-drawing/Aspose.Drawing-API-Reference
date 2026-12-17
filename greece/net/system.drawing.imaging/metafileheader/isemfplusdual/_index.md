@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmfPlusDual
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένοMetafile είναι σε βελτιωμένη μορφή μετααρχείου Dual . Αυτή η μορφή υποστηρίζει τόσο τη βελτιωμένη όσο και τη βελτιωμένη μορφή συν.
+title: "MetafileHeader.IsEmfPlusDual"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος MetafileHeader. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο Metafile είναι στη μορφή Dual enhanced metafile. Αυτή η μορφή υποστηρίζει τόσο τη μορφή enhanced όσο και τη μορφή enhanced plus"
 type: docs
 weight: 150
 url: /el/net/system.drawing.imaging/metafileheader/isemfplusdual/
 ---
 ## MetafileHeader.IsEmfPlusDual method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο[`Metafile`](../../metafile/) είναι σε βελτιωμένη μορφή μετα-αρχείου Dual . Αυτή η μορφή υποστηρίζει τόσο τη βελτιωμένη όσο και τη βελτιωμένη μορφή συν.
+Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο [`Metafile`](../../metafile/) βρίσκεται στη μορφή Dual enhanced metafile. Αυτή η μορφή υποστηρίζει τόσο τη μορφή enhanced όσο και τη μορφή enhanced plus.
 
 ```csharp
 public bool IsEmfPlusDual()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Σωστό εάν το συσχετισμένο[`Metafile`](../../metafile/) είναι σε διπλή βελτιωμένη μορφή μετα-αρχείου. διαφορετικά, ψευδής.
+Αληθές εάν το συσχετισμένο [`Metafile`](../../metafile/) βρίσκεται στη μορφή Dual enhanced metafile· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

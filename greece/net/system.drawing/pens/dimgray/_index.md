@@ -1,28 +1,28 @@
 ---
-title: Pens.DimGray
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το αμυδρό γκριPen .
+title: "Pens.DimGray"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το αμυδρό γκρι Pen"
 type: docs
 weight: 410
 url: /el/net/system.drawing/pens/dimgray/
 ---
 ## Pens.DimGray property
 
-Παίρνει το αμυδρό γκριPen .
+Λαμβάνει το αχνό γκρι Pen.
 
 ```csharp
 public static Pen DimGray { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το αμυδρό γκριPen .
+Το αμυδρό γκρι Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

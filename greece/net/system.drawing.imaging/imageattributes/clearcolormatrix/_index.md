@@ -1,14 +1,14 @@
 ---
-title: ImageAttributes.ClearColorMatrix
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes μέθοδος. Διαγράφει τη μήτρα προσαρμογής χρώματος για την προεπιλεγμένη κατηγορία.
+title: "ImageAttributes.ClearColorMatrix"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ImageAttributes. Εκκαθαρίζει τον πίνακα coloradjustment για την προεπιλεγμένη κατηγορία"
 type: docs
 weight: 40
 url: /el/net/system.drawing.imaging/imageattributes/clearcolormatrix/
 ---
 ## ClearColorMatrix() {#clearcolormatrix}
 
-Διαγράφει τη μήτρα προσαρμογής χρώματος για την προεπιλεγμένη κατηγορία.
+Καθαρίζει τον πίνακα προσαρμογής χρώματος για την προεπιλεγμένη κατηγορία.
 
 ```csharp
 public void ClearColorMatrix()
@@ -17,14 +17,14 @@ public void ClearColorMatrix()
 ### Δείτε επίσης
 
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearColorMatrix(ColorAdjustType) {#clearcolormatrix_1}
 
-Διαγράφει τη μήτρα προσαρμογής χρώματος για μια καθορισμένη κατηγορία.
+Καθαρίζει τον πίνακα προσαρμογής χρώματος για μια καθορισμένη κατηγορία.
 
 ```csharp
 public void ClearColorMatrix(ColorAdjustType type)
@@ -32,13 +32,13 @@ public void ClearColorMatrix(ColorAdjustType type)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| type | ColorAdjustType | Ένα στοιχείο τουColorAdjustType που καθορίζει την κατηγορία για την οποία διαγράφεται ο πίνακας προσαρμογής χρώματος. |
+| τύπος | ColorAdjustType | Ένα στοιχείο του ColorAdjustType που καθορίζει την κατηγορία για την οποία ο πίνακας color-adjustment έχει εκκαθαριστεί. |
 
 ### Δείτε επίσης
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

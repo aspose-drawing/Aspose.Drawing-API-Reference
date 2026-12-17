@@ -1,28 +1,28 @@
 ---
-title: Pen.Alignment
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen ιδιοκτησία. Λαμβάνει ή ορίζει τη στοίχιση για αυτόPen .
+title: "Pen.Alignment"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pen. Λαμβάνει ή ορίζει την ευθυγράμμιση για αυτό το Pen"
 type: docs
 weight: 20
 url: /el/net/system.drawing/pen/alignment/
 ---
 ## Pen.Alignment property
 
-Λαμβάνει ή ορίζει τη στοίχιση για αυτόPen .
+Αποκτά ή ορίζει την ευθυγράμμιση για αυτό το Pen.
 
 ```csharp
 public PenAlignment Alignment { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑPenAlignment που αντιπροσωπεύει την ευθυγράμμιση για αυτόPen.
+Ένα PenAlignment που αντιπροσωπεύει την ευθυγράμμιση για αυτό το Pen.
 
 ### Δείτε επίσης
 
 * enum [PenAlignment](../../../system.drawing.drawing2d/penalignment/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

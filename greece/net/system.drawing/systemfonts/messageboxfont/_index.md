@@ -1,14 +1,14 @@
 ---
-title: SystemFonts.MessageBoxFont
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemFonts ιδιοκτησία. Παίρνει έναFont που χρησιμοποιείται για κουτιά μηνυμάτων.
+title: "SystemFonts.MessageBoxFont"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemFonts. Λαμβάνει ένα Font που χρησιμοποιείται για παράθυρα μηνυμάτων"
 type: docs
 weight: 60
 url: /el/net/system.drawing/systemfonts/messageboxfont/
 ---
 ## SystemFonts.MessageBoxFont property
 
-Παίρνει έναFont που χρησιμοποιείται για κουτιά μηνυμάτων.
+Λαμβάνει μια Font που χρησιμοποιείται για πλαίσια μηνυμάτων.
 
 ```csharp
 public static Font MessageBoxFont { get; }
@@ -18,7 +18,7 @@ public static Font MessageBoxFont { get; }
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* χώρος ονομάτων [System.Drawing](../../systemfonts/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

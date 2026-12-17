@@ -1,14 +1,14 @@
 ---
-title: Size.Width
-second_title: Aspose.Drawing for .NET API Reference
-description: Size ιδιοκτησία. Λαμβάνει ή ορίζει το οριζόντιο στοιχείο αυτούSize .
+title: "Size.Width"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Size. Λαμβάνει ή ορίζει το οριζόντιο στοιχείο αυτού του Size."
 type: docs
 weight: 100
 url: /el/net/system.drawing/size/width/
 ---
 ## Size.Width property
 
-Λαμβάνει ή ορίζει το οριζόντιο στοιχείο αυτούSize .
+Αποκτά ή ορίζει το οριζόντιο συστατικό αυτής της Size.
 
 ```csharp
 public int Width { get; set; }
@@ -17,7 +17,7 @@ public int Width { get; set; }
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

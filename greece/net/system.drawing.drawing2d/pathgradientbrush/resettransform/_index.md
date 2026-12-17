@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.ResetTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush μέθοδος. Επαναφέρει τοTransform ιδιοκτησία στην ταυτότητα.
+title: "PathGradientBrush.ResetTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος PathGradientBrush. Επαναφέρει την ιδιότητα Transform στην ταυτότητα"
 type: docs
 weight: 130
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/resettransform/
 ---
 ## PathGradientBrush.ResetTransform method
 
-Επαναφέρει τοTransform ιδιοκτησία στην ταυτότητα.
+Επαναφέρει την ιδιότητα Transform στην ταυτότητα.
 
 ```csharp
 public void ResetTransform()
@@ -17,7 +17,7 @@ public void ResetTransform()
 ### Δείτε επίσης
 
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

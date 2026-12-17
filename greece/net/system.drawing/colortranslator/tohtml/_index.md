@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.ToHtml
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorTranslator μέθοδος. Μεταφράζει το καθορισμένοColor δομή σε μια χρωματική αναπαράσταση συμβολοσειράς HTML.
+title: "ColorTranslator.ToHtml"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ColorTranslator. Μετατρέπει τη συγκεκριμένη δομή Color σε αναπαράσταση χρώματος σε συμβολοσειρά HTML."
 type: docs
 weight: 50
 url: /el/net/system.drawing/colortranslator/tohtml/
 ---
 ## ColorTranslator.ToHtml method
 
-Μεταφράζει το καθορισμένοColor δομή σε μια χρωματική αναπαράσταση συμβολοσειράς HTML.
+Μετατρέπει τη συγκεκριμένη δομή Color σε αναπαράσταση χρώματος σε συμβολοσειρά HTML.
 
 ```csharp
 public static string ToHtml(Color c)
@@ -16,9 +16,9 @@ public static string ToHtml(Color c)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| c | Color | οColor δομή για μετάφραση. |
+| c | Color | Η δομή Color για μετάφραση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Η συμβολοσειρά που αντιπροσωπεύει το χρώμα HTML.
 
@@ -26,7 +26,7 @@ public static string ToHtml(Color c)
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* χώρος ονομάτων [System.Drawing](../../colortranslator/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

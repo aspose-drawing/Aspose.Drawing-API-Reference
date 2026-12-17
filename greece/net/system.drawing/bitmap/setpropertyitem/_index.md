@@ -1,14 +1,14 @@
 ---
-title: Bitmap.SetPropertyItem
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap μέθοδος. Αποθηκεύει ένα στοιχείο ιδιότητας κομμάτι μεταδεδομένων σε αυτόImage .
+title: "Bitmap.SetPropertyItem"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Bitmap μέθοδος. Αποθηκεύει ένα στοιχείο ιδιότητας, κομμάτι μεταδεδομένων, σε αυτήν την Image."
 type: docs
 weight: 190
 url: /el/net/system.drawing/bitmap/setpropertyitem/
 ---
 ## Bitmap.SetPropertyItem method
 
-Αποθηκεύει ένα στοιχείο ιδιότητας (κομμάτι μεταδεδομένων) σε αυτόImage .
+Αποθηκεύει ένα στοιχείο ιδιότητας (τμήμα μεταδεδομένων) σε αυτήν την Image.
 
 ```csharp
 public override void SetPropertyItem(PropertyItem propitem)
@@ -16,13 +16,13 @@ public override void SetPropertyItem(PropertyItem propitem)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| propitem | PropertyItem | ο[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) να αποθηκευτεί. |
+| propitem | PropertyItem | Το [`PropertyItem`](../../../system.drawing.imaging/propertyitem/) που θα αποθηκευτεί. |
 
 ### Δείτε επίσης
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

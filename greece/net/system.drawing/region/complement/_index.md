@@ -1,14 +1,14 @@
 ---
-title: Region.Complement
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Ενημερώνει αυτόRegion να περιέχει το τμήμα του καθορισμένουRectangleF δομή που δεν τέμνεται με αυτόRegion .
+title: "Region.Complement"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Ενημερώνει αυτήν τη Region ώστε να περιέχει το τμήμα της καθορισμένης δομής RectangleF που δεν τέμνει αυτή τη Region"
 type: docs
 weight: 30
 url: /el/net/system.drawing/region/complement/
 ---
 ## Complement(RectangleF) {#complement_2}
 
-Ενημερώνει αυτόRegion να περιέχει το τμήμα του καθορισμένουRectangleF δομή που δεν τέμνεται με αυτόRegion .
+Ενημερώνει αυτό το Region ώστε να περιέχει το τμήμα της καθορισμένης δομής RectangleF που δεν τέμνει αυτό το Region.
 
 ```csharp
 public void Complement(RectangleF rect)
@@ -16,20 +16,20 @@ public void Complement(RectangleF rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | οRectangleF δομή για να το συμπληρώσειRegion. |
+| rect | RectangleF | Η δομή RectangleF για συμπλήρωση αυτής της Region. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Rectangle) {#complement_1}
 
-Ενημερώνει αυτόRegion να περιέχει το τμήμα του καθορισμένουRectangle δομή που δεν τέμνεται με αυτόRegion .
+Ενημερώνει αυτό το Region ώστε να περιέχει το τμήμα της καθορισμένης δομής Rectangle που δεν τέμνει αυτό το Region.
 
 ```csharp
 public void Complement(Rectangle rect)
@@ -37,20 +37,20 @@ public void Complement(Rectangle rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | οRectangle δομή για να το συμπληρώσειRegion. |
+| rect | Rectangle | Η δομή Rectangle για συμπλήρωση αυτής της Region. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(GraphicsPath) {#complement}
 
-Ενημερώνει αυτόRegion να περιέχει το τμήμα του καθορισμένουGraphicsPath που το δεν τέμνεται με αυτόRegion .
+Ενημερώνει αυτό το Region ώστε να περιέχει το τμήμα του καθορισμένου GraphicsPath που δεν τέμνει αυτό το Region.
 
 ```csharp
 public void Complement(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Complement(GraphicsPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | GraphicsPath | οGraphicsPath για να συμπληρωθεί αυτόRegion. |
+| path | GraphicsPath | Η GraphicsPath για συμπλήρωση αυτής της Region. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Region) {#complement_3}
 
-Ενημερώνει αυτόRegion να περιέχει το τμήμα του καθορισμένουRegionπου δεν τέμνεται με αυτόRegion .
+Ενημερώνει αυτό το Region ώστε να περιέχει το τμήμα του καθορισμένου Region που δεν τέμνει αυτό το Region.
 
 ```csharp
 public void Complement(Region region)
@@ -79,12 +79,12 @@ public void Complement(Region region)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| region | Region | οRegion αντίρρηση να συμπληρωθεί αυτόRegion αντικείμενο. |
+| region | Region | Το αντικείμενο Region για συμπλήρωση αυτού του αντικειμένου Region. |
 
 ### Δείτε επίσης
 
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

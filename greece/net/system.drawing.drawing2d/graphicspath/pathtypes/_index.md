@@ -1,33 +1,33 @@
 ---
-title: GraphicsPath.PathTypes
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath ιδιοκτησία. Παίρνει τους τύπους των αντίστοιχων σημείων στοPathPoints πίνακας.
+title: "GraphicsPath.PathTypes"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα GraphicsPath. Λαμβάνει τους τύπους των αντίστοιχων σημείων στον πίνακα PathPoints."
 type: docs
 weight: 50
 url: /el/net/system.drawing.drawing2d/graphicspath/pathtypes/
 ---
 ## GraphicsPath.PathTypes property
 
-Παίρνει τους τύπους των αντίστοιχων σημείων στοPathPoints πίνακας.
+Ανακτά τους τύπους των αντίστοιχων σημείων στον πίνακα PathPoints.
 
 ```csharp
 public byte[] PathTypes { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
 Ένας πίνακας byte που καθορίζει τους τύπους των αντίστοιχων σημείων στη διαδρομή.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Δεν υπάρχουν σημεία στο μονοπάτι. |
+| ArgumentException | Δεν υπάρχουν σημεία στη διαδρομή. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

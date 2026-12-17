@@ -1,7 +1,7 @@
 ---
-title: License.License
-second_title: Aspose.Drawing for .NET API Reference
-description: License κατασκευαστής. Αρχικοποιεί μια νέα παρουσία αυτής της κλάσης.
+title: "License.License"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής License. Αρχικοποιεί ένα νέο αντικείμενο αυτής της κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.drawing/license/license/
@@ -14,9 +14,9 @@ url: /el/net/aspose.drawing/license/license/
 public License()
 ```
 
-### Παραδείγματα
+## Παραδείγματα
 
-Σε αυτό το παράδειγμα, θα γίνει μια προσπάθεια να βρεθεί ένα αρχείο άδειας με το όνομα MyLicense.lic στο φάκελο που περιέχει  το στοιχείο, στο φάκελο που περιέχει τη συγκρότηση κλήσης, στο φάκελο της διάταξης καταχώρησης και, στη συνέχεια, στους ενσωματωμένους πόρους της συγκρότησης κλήσης.
+Σε αυτό το παράδειγμα, θα γίνει προσπάθεια να βρεθεί ένα αρχείο άδειας με όνομα MyLicense.lic στον φάκελο που περιέχει το στοιχείο, στον φάκελο που περιέχει το καλούντα assembly, στον φάκελο του entry assembly και, τέλος, στους ενσωματωμένους πόρους του καλούντος assembly.
 
 ```csharp
 [C#]
@@ -31,7 +31,7 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
-το αρχείο jar του στοιχείου:
+το αρχείο component jar:
 
 ```csharp
 License license = new License();
@@ -41,7 +41,7 @@ license.setLicense("MyLicense.lic");
 ### Δείτε επίσης
 
 * class [License](../)
-* χώρος ονομάτων [Aspose.Drawing](../../license/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../license/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

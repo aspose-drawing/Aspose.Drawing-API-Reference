@@ -1,14 +1,14 @@
 ---
-title: PointF.Empty
-second_title: Aspose.Drawing for .NET API Reference
-description: PointF πεδίο. Αντιπροσωπεύει μια νέα παρουσία τουPointF κλάση με τα δεδομένα μέλους να μην έχουν αρχικοποιηθεί.
+title: "PointF.Empty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PointF field. Αντιπροσωπεύει μια νέα παρουσία της κλάσης PointF με τα δεδομένα των μελών αμετάβλητα"
 type: docs
 weight: 20
 url: /el/net/system.drawing/pointf/empty/
 ---
 ## PointF.Empty field
 
-Αντιπροσωπεύει μια νέα παρουσία τουPointF κλάση με τα δεδομένα μέλους να μην έχουν αρχικοποιηθεί.
+Αντιπροσωπεύει μια νέα παρουσία της κλάσης PointF με δεδομένα μελών που παραμένουν μη αρχικοποιημένα.
 
 ```csharp
 public static readonly PointF Empty;
@@ -17,7 +17,7 @@ public static readonly PointF Empty;
 ### Δείτε επίσης
 
 * struct [PointF](../)
-* χώρος ονομάτων [System.Drawing](../../pointf/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

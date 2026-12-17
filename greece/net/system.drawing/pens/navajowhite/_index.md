@@ -1,28 +1,28 @@
 ---
-title: Pens.NavajoWhite
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ναβάχο λευκόPen .
+title: "Pens.NavajoWhite"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το λευκό Ναβάτζο Pen"
 type: docs
 weight: 950
 url: /el/net/system.drawing/pens/navajowhite/
 ---
 ## Pens.NavajoWhite property
 
-Παίρνει το ναβάχο λευκόPen .
+Λαμβάνει το ναβάτζο λευκό Πένα.
 
 ```csharp
 public static Pen NavajoWhite { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ναβάχο λευκόPen .
+Το λευκό Ναβάτζο Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

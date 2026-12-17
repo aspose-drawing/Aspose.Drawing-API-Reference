@@ -1,14 +1,14 @@
 ---
-title: Image.IsAlphaPixelFormat
-second_title: Aspose.Drawing for .NET API Reference
-description: Image μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν η μορφή pixel για αυτόImage περιέχει πληροφορίες άλφα.
+title: "Image.IsAlphaPixelFormat"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Image. Επιστρέφει μια τιμή που υποδεικνύει εάν το pixel format για αυτήν την Image περιέχει πληροφορίες άλφα"
 type: docs
 weight: 320
 url: /el/net/system.drawing/image/isalphapixelformat/
 ---
 ## Image.IsAlphaPixelFormat method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν η μορφή pixel για αυτόImage περιέχει πληροφορίες άλφα.
+Επιστρέφει μια τιμή που υποδεικνύει εάν η pixel format για αυτήν την Image περιέχει πληροφορίες άλφα.
 
 ```csharp
 public static bool IsAlphaPixelFormat(PixelFormat pixfmt)
@@ -16,17 +16,17 @@ public static bool IsAlphaPixelFormat(PixelFormat pixfmt)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pixfmt | PixelFormat | οPixelFormat να δοκιμάσω. |
+| pixfmt | PixelFormat | Το PixelFormat προς δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-αλήθεια αν*pixfmt* περιέχει πληροφορίες άλφα. διαφορετικά, ψευδής.
+αληθές εάν το *pixfmt* περιέχει πληροφορίες άλφα· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

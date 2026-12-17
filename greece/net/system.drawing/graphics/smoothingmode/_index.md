@@ -1,14 +1,14 @@
 ---
-title: Graphics.SmoothingMode
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics ιδιοκτησία. Λαμβάνει ή ορίζει την ποιότητα απόδοσης για αυτά τα Γραφικά.
+title: "Graphics.SmoothingMode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Graphics. Λαμβάνει ή ορίζει την ποιότητα απόδοσης για αυτό το Graphics"
 type: docs
 weight: 160
 url: /el/net/system.drawing/graphics/smoothingmode/
 ---
 ## Graphics.SmoothingMode property
 
-Λαμβάνει ή ορίζει την ποιότητα απόδοσης για αυτά τα Γραφικά.
+Λαμβάνει ή ορίζει την ποιότητα απόδοσης για αυτό το Graphics.
 
 ```csharp
 public SmoothingMode SmoothingMode { get; set; }
@@ -18,7 +18,7 @@ public SmoothingMode SmoothingMode { get; set; }
 
 * enum [SmoothingMode](../../../system.drawing.drawing2d/smoothingmode/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

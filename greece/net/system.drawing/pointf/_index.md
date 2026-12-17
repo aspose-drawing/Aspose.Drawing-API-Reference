@@ -1,14 +1,14 @@
 ---
-title: Struct PointF
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.PointF struct. Αντιπροσωπεύει ένα διατεταγμένο ζεύγος συντεταγμένων κινητής υποδιαστολής x και y που ορίζει ένα σημείο σε ένα δισδιάστατο επίπεδο.
+title: "Δομή PointF"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Δομή System.Drawing.PointF. Αντιπροσωπεύει ένα ταξινομημένο ζεύγος δεκαδικών x και y συντεταγμένων που ορίζει ένα σημείο σε δισδιάστατο επίπεδο"
 type: docs
-weight: 940
+weight: 910
 url: /el/net/system.drawing/pointf/
 ---
 ## PointF structure
 
-Αντιπροσωπεύει ένα διατεταγμένο ζεύγος συντεταγμένων κινητής υποδιαστολής x- και y που ορίζει ένα σημείο σε ένα δισδιάστατο επίπεδο.
+Αναπαριστά ένα ταξινομημένο ζεύγος δεκαδικών συντεταγμένων x και y που ορίζει ένα σημείο σε δισδιάστατο επίπεδο.
 
 ```csharp
 public struct PointF : IEquatable<PointF>
@@ -16,44 +16,44 @@ public struct PointF : IEquatable<PointF>
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [PointF](pointf/)(float, float) | Αρχικοποιεί μια νέα παρουσία της δομής PointF με τις καθορισμένες συντεταγμένες. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [IsEmpty](../../system.drawing/pointf/isempty/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει αν αυτόPointF είναι κενό. |
+| [IsEmpty](../../system.drawing/pointf/isempty/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το PointF είναι κενό. |
 | [X](../../system.drawing/pointf/x/) { get; set; } | Λαμβάνει ή ορίζει τη συντεταγμένη x αυτού του PointF. |
-| [Y](../../system.drawing/pointf/y/) { get; set; } | Λαμβάνει ή ορίζει τη συντεταγμένη y αυτού του ΣημείουF. |
+| [Y](../../system.drawing/pointf/y/) { get; set; } | Λαμβάνει ή ορίζει τη συντεταγμένη y αυτού του PointF. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Add](../../system.drawing/pointf/add/#add)(PointF, Size) | Μεταφράζει ένα δεδομένοPointF από ένα καθορισμένοSizeF . |
-| static [Add](../../system.drawing/pointf/add/#add_1)(PointF, SizeF) | Μεταφράζει ένα δεδομένοPointF από ένα καθορισμένοSizeF . |
-| static [Subtract](../../system.drawing/pointf/subtract/#subtract)(PointF, Size) | Μεταφράζει α`PointF` από το αρνητικό ενός δεδομένου[`Size`](../size/) . |
-| static [Subtract](../../system.drawing/pointf/subtract/#subtract_1)(PointF, SizeF) | Μεταφράζει α`PointF` από το αρνητικό ενός δεδομένου[`Size`](../size/) . |
-| override [Equals](../../system.drawing/pointf/equals/#equals_1)(object) | Καθορίζει εάν αυτόPointF περιέχει τις ίδιες συντεταγμένες με τις καθορισμένεςObject . |
-| [Equals](../../system.drawing/pointf/equals/#equals)(PointF) | Ελέγχει εάν άλλο`PointF` δομή έχει την ίδια θέση αυτού`PointF` δομή. |
-| override [GetHashCode](../../system.drawing/pointf/gethashcode/)() | Επιστρέφει έναν κωδικό κατακερματισμού για αυτήν την εμφάνιση. |
-| override [ToString](../../system.drawing/pointf/tostring/)() | Μετατρέπει τα χαρακτηριστικά αυτού`PointF` σε μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο. |
-| [operator +](../../system.drawing/pointf/op_addition/#op_addition) | Μεταφράζει α`PointF` από ένα δεδομένο[`Size`](../size/) . (2 operators) |
-| [operator ==](../../system.drawing/pointf/op_equality/) | Συγκρίνει δύοPointFδομές. Το αποτέλεσμα καθορίζει εάν οι τιμές τουX καιY ιδιότητες των δύοPointF οι δομές είναι ίσες. |
+| static [Add](../../system.drawing/pointf/add/#add)(PointF, Size) | Μετατοπίζει ένα δεδομένο PointF κατά ένα καθορισμένο SizeF. |
+| static [Add](../../system.drawing/pointf/add/#add_1)(PointF, SizeF) | Μετατοπίζει ένα δεδομένο PointF κατά ένα καθορισμένο SizeF. |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract)(PointF, Size) | Μετατοπίζει ένα `PointF` κατά το αντίθετο ενός δεδομένου [`Size`](../size/) . |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract_1)(PointF, SizeF) | Μετατοπίζει ένα `PointF` κατά το αντίθετο ενός δεδομένου [`Size`](../size/) . |
+| override [Equals](../../system.drawing/pointf/equals/#equals_1)(object) | Καθορίζει εάν αυτό το PointF περιέχει τις ίδιες συντεταγμένες με το καθορισμένο Object. |
+| [Equals](../../system.drawing/pointf/equals/#equals)(PointF) | Δοκιμάζει εάν η άλλη δομή `PointF` έχει την ίδια θέση με αυτή τη δομή `PointF`. |
+| override [GetHashCode](../../system.drawing/pointf/gethashcode/)() | Επιστρέφει έναν κωδικό κατακερματισμού για αυτήν την περίπτωση. |
+| override [ToString](../../system.drawing/pointf/tostring/)() | Μετατρέπει τα χαρακτηριστικά αυτού του `PointF` σε μια αναγνώσιμη από άνθρωπο συμβολοσειρά. |
+| [operator +](../../system.drawing/pointf/op_addition/#op_addition) | Μετατοπίζει ένα `PointF` κατά ένα δεδομένο [`Size`](../size/) . (2 τελεστές) |
+| [operator ==](../../system.drawing/pointf/op_equality/) | Συγκρίνει δύο δομές PointF. Το αποτέλεσμα καθορίζει εάν οι τιμές των ιδιοτήτων X και Y των δύο δομών PointF είναι ίσες. |
 | [operator !=](../../system.drawing/pointf/op_inequality/) | Καθορίζει εάν οι συντεταγμένες των καθορισμένων σημείων δεν είναι ίσες. |
-| [operator -](../../system.drawing/pointf/op_subtraction/#op_subtraction) | Μεταφράζει α`PointF` από το αρνητικό ενός δεδομένου[`Size`](../size/) . (2 operators) |
+| [operator -](../../system.drawing/pointf/op_subtraction/#op_subtraction) | Μετατοπίζει ένα `PointF` κατά το αντίθετο ενός δεδομένου [`Size`](../size/) . (2 τελεστές) |
 
 ## Πεδία
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/pointf/empty/) | Αντιπροσωπεύει μια νέα παρουσία τουPointF κλάση με τα δεδομένα μέλους να μην έχουν αρχικοποιηθεί. |
+| static readonly [Empty](../../system.drawing/pointf/empty/) | Αντιπροσωπεύει μια νέα παρουσία της κλάσης PointF με δεδομένα μελών που παραμένουν μη αρχικοποιημένα. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing](../../system.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

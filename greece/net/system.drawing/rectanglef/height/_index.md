@@ -1,7 +1,7 @@
 ---
-title: RectangleF.Height
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF ιδιοκτησία. Λαμβάνει ή ορίζει το ύψος αυτής της δομής RectangleF.
+title: "RectangleF.Height"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα RectangleF. Λαμβάνει ή ορίζει το ύψος αυτής της δομής RectangleF."
 type: docs
 weight: 80
 url: /el/net/system.drawing/rectanglef/height/
@@ -17,7 +17,7 @@ public float Height { get; set; }
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

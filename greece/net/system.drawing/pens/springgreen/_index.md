@@ -1,28 +1,28 @@
 ---
-title: Pens.SpringGreen
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το πράσινο της άνοιξηςPen .
+title: "Pens.SpringGreen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το πράσινο άνοιξης Στυλό"
 type: docs
 weight: 1280
 url: /el/net/system.drawing/pens/springgreen/
 ---
 ## Pens.SpringGreen property
 
-Παίρνει το πράσινο της άνοιξηςPen .
+Λαμβάνει το στυλό πράσινο της άνοιξης.
 
 ```csharp
 public static Pen SpringGreen { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ανοιξιάτικο πράσινοPen .
+Το πράσινο άνοιξης Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

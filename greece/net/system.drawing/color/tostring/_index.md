@@ -1,27 +1,27 @@
 ---
-title: Color.ToString
-second_title: Aspose.Drawing for .NET API Reference
-description: Color μέθοδος. Επιστρέφει αStringπου αντιπροσωπεύει αυτήν την περίπτωση.
+title: "Color.ToString"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Color μέθοδος. Επιστρέφει ένα String που αντιπροσωπεύει αυτήν την παρουσία"
 type: docs
 weight: 1620
 url: /el/net/system.drawing/color/tostring/
 ---
 ## Color.ToString method
 
-Επιστρέφει αStringπου αντιπροσωπεύει αυτήν την περίπτωση.
+Επιστρέφει ένα String που αντιπροσωπεύει αυτήν την παρουσία.
 
 ```csharp
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΑStringπου αντιπροσωπεύει αυτήν την περίπτωση.
+Ένα String που αντιπροσωπεύει αυτήν την παρουσία.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PrinterSettings.PrinterName
-second_title: Aspose.Drawing for .NET API Reference
-description: PrinterSettings ιδιοκτησία. Λαμβάνει ή ορίζει το όνομα του εκτυπωτή που θα χρησιμοποιηθεί.
+title: "PrinterSettings.PrinterName"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PrinterSettings. Λαμβάνει ή ορίζει το όνομα του εκτυπωτή που θα χρησιμοποιηθεί"
 type: docs
 weight: 20
 url: /el/net/system.drawing.printing/printersettings/printername/
@@ -14,14 +14,14 @@ url: /el/net/system.drawing.printing/printersettings/printername/
 public string PrinterName { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Το όνομα του εκτυπωτή που θα χρησιμοποιηθεί.
 
 ### Δείτε επίσης
 
 * class [PrinterSettings](../)
-* χώρος ονομάτων [System.Drawing.Printing](../../printersettings/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

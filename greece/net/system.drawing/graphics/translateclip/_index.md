@@ -1,14 +1,14 @@
 ---
-title: Graphics.TranslateClip
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Μεταφράζει την περιοχή αποκοπής αυτούGraphics με καθορισμένα ποσά στην οριζόντια και κάθετη κατεύθυνση.
+title: "Graphics.TranslateClip"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Μετακινεί την περιοχή αποκοπής αυτού του Graphics κατά τις καθορισμένες ποσότητες στις οριζόντιες και κάθετες κατευθύνσεις."
 type: docs
 weight: 730
 url: /el/net/system.drawing/graphics/translateclip/
 ---
 ## TranslateClip(int, int) {#translateclip}
 
-Μεταφράζει την περιοχή αποκοπής αυτούGraphics με καθορισμένα ποσά στην οριζόντια και κάθετη κατεύθυνση.
+Μετατοπίζει την περιοχή αποκοπής αυτού του Graphics κατά καθορισμένα ποσά στις οριζόντιες και κάθετες κατευθύνσεις.
 
 ```csharp
 public void TranslateClip(int dx, int dy)
@@ -22,14 +22,14 @@ public void TranslateClip(int dx, int dy)
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateClip(float, float) {#translateclip_1}
 
-Μεταφράζει την περιοχή αποκοπής αυτούGraphics με καθορισμένα ποσά στην οριζόντια και κάθετη κατεύθυνση.
+Μετατοπίζει την περιοχή αποκοπής αυτού του Graphics κατά καθορισμένα ποσά στις οριζόντιες και κάθετες κατευθύνσεις.
 
 ```csharp
 public void TranslateClip(float dx, float dy)
@@ -43,7 +43,7 @@ public void TranslateClip(float dx, float dy)
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PrintPageEventArgs.PrintPageEventArgs
-second_title: Aspose.Drawing for .NET API Reference
-description: PrintPageEventArgs κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "PrintPageEventArgs.PrintPageEventArgs"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής PrintPageEventArgs. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing.printing/printpageeventargs/printpageeventargs/
@@ -17,7 +17,7 @@ public PrintPageEventArgs()
 ### Δείτε επίσης
 
 * class [PrintPageEventArgs](../)
-* χώρος ονομάτων [System.Drawing.Printing](../../printpageeventargs/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

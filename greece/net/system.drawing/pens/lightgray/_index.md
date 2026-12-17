@@ -1,28 +1,28 @@
 ---
-title: Pens.LightGray
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ανοιχτό γκριPen .
+title: "Pens.LightGray"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το ανοιχτό γκρι Pen"
 type: docs
 weight: 680
 url: /el/net/system.drawing/pens/lightgray/
 ---
 ## Pens.LightGray property
 
-Παίρνει το ανοιχτό γκριPen .
+Λαμβάνει το ανοιχτό γκρι στυλό.
 
 ```csharp
 public static Pen LightGray { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ανοιχτό γκριPen .
+Το ανοιχτό γκρι Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Font.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: Font μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούFont .
+title: "Font.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Font. Δημιουργεί ένα ακριβές αντίγραφο αυτής της Font"
 type: docs
 weight: 180
 url: /el/net/system.drawing/font/clone/
 ---
 ## Font.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτούFont .
+Δημιουργεί ένα ακριβές αντίγραφο αυτής της Font.
 
 ```csharp
 public Font Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οFont αυτή η μέθοδος δημιουργεί, χυτεύεται ως έναObject.
+Η Font που δημιουργεί αυτή η μέθοδος, μετατρεπόμενη σε Object.
 
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

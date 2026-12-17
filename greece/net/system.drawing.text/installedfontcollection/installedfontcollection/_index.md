@@ -1,14 +1,14 @@
 ---
-title: InstalledFontCollection.InstalledFontCollection
-second_title: Aspose.Drawing for .NET API Reference
-description: InstalledFontCollection κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInstalledFontCollection τάξη.
+title: "InstalledFontCollection.InstalledFontCollection"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής InstalledFontCollection. Αρχικοποιεί μια νέα παρουσία της κλάσης InstalledFontCollection"
 type: docs
 weight: 10
 url: /el/net/system.drawing.text/installedfontcollection/installedfontcollection/
 ---
 ## InstalledFontCollection constructor
 
-Αρχικοποιεί μια νέα παρουσία τουInstalledFontCollection τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InstalledFontCollection.
 
 ```csharp
 public InstalledFontCollection()
@@ -17,7 +17,7 @@ public InstalledFontCollection()
 ### Δείτε επίσης
 
 * class [InstalledFontCollection](../)
-* χώρος ονομάτων [System.Drawing.Text](../../installedfontcollection/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../installedfontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

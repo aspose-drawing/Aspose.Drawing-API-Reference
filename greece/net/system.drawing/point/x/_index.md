@@ -1,14 +1,14 @@
 ---
-title: Point.X
-second_title: Aspose.Drawing for .NET API Reference
-description: Point ιδιοκτησία. Λαμβάνει ή ορίζει τη συντεταγμένη x αυτού του Σημείου.
+title: "Point.X"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Point. Λαμβάνει ή ορίζει τη συντεταγμένη x αυτού του Point."
 type: docs
 weight: 90
 url: /el/net/system.drawing/point/x/
 ---
 ## Point.X property
 
-Λαμβάνει ή ορίζει τη συντεταγμένη x αυτού του Σημείου.
+Λαμβάνει ή ορίζει την x-συντεταγμένη αυτού του Point.
 
 ```csharp
 public int X { get; set; }
@@ -17,7 +17,7 @@ public int X { get; set; }
 ### Δείτε επίσης
 
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

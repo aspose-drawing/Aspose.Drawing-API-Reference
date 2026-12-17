@@ -1,14 +1,14 @@
 ---
-title: SystemColors.WindowFrame
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που έχει το χρώμα ενός πλαισίου παραθύρου.
+title: "SystemColors.WindowFrame"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα ενός πλαισίου παραθύρου"
 type: docs
 weight: 320
 url: /el/net/system.drawing/systemcolors/windowframe/
 ---
 ## SystemColors.WindowFrame property
 
-Παίρνει αColor δομή που έχει το χρώμα ενός πλαισίου παραθύρου.
+Λαμβάνει μια δομή Color που είναι το χρώμα του πλαισίου ενός παραθύρου.
 
 ```csharp
 public static Color WindowFrame { get; }
@@ -18,7 +18,7 @@ public static Color WindowFrame { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

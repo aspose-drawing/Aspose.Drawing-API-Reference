@@ -1,32 +1,32 @@
 ---
-title: Enum ColorChannelFlag
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Imaging.ColorChannelFlag αρίθμηση. Καθορίζει μεμονωμένα κανάλια στον χρωματικό χώρο CMYK κυανό ματζέντα κίτρινο μαύρο. Αυτή η απαρίθμηση χρησιμοποιείται από τοSetOutputChannel μέθοδοι.
+title: "Απαρίθμηση ColorChannelFlag"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Η απαρίθμηση System.Drawing.Imaging.ColorChannelFlag. Καθορίζει μεμονωμένα κανάλια στο χρωματικό χώρο CMYK (κυανό, ματζέντα, κίτρινο, μαύρο). Αυτή η απαρίθμηση χρησιμοποιείται από τις μεθόδους SetOutputChannel."
 type: docs
-weight: 620
+weight: 610
 url: /el/net/system.drawing.imaging/colorchannelflag/
 ---
 ## ColorChannelFlag enumeration
 
-Καθορίζει μεμονωμένα κανάλια στον χρωματικό χώρο CMYK (κυανό, ματζέντα, κίτρινο, μαύρο). Αυτή η απαρίθμηση χρησιμοποιείται από το[`SetOutputChannel`](../imageattributes/setoutputchannel/) μέθοδοι.
+Καθορίζει μεμονωμένα κανάλια στο χρωματικό χώρο CMYK (κυανό, ματζέντα, κίτρινο, μαύρο). Αυτή η απαρίθμηση χρησιμοποιείται από τις μεθόδους [`SetOutputChannel`](../imageattributes/setoutputchannel/).
 
 ```csharp
 public enum ColorChannelFlag
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| ColorChannelC | `0` | Το κανάλι κυανού χρώματος. |
+| ColorChannelC | `0` | Το κανάλι χρώματος κυανό. |
 | ColorChannelM | `1` | Το κανάλι χρώματος ματζέντα. |
-| ColorChannelY | `2` | Το κανάλι κίτρινου χρώματος. |
-| ColorChannelK | `3` | Το κανάλι μαύρου χρώματος. |
-| ColorChannelLast | `4` | Θα πρέπει να χρησιμοποιηθεί το τελευταίο επιλεγμένο κανάλι. |
+| ColorChannelY | `2` | Το κανάλι χρώματος κίτρινο. |
+| ColorChannelK | `3` | Το κανάλι χρώματος μαύρο. |
+| ColorChannelLast | `4` | Πρέπει να χρησιμοποιηθεί το τελευταίο επιλεγμένο κανάλι. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Imaging](../../system.drawing.imaging/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

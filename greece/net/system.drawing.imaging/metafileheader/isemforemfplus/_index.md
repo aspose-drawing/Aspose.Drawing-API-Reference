@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmfOrEmfPlus
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένοMetafile Το έχει τη μορφή βελτιωμένου μετααρχείου των Windows ή τη μορφή βελτιωμένου μετααρχείου των Windows.
+title: "MetafileHeader.IsEmfOrEmfPlus"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος MetafileHeader. Επιστρέφει μια τιμή που υποδεικνύει εάν το σχετικό Metafile είναι σε μορφή Windows enhanced metafile format ή σε μορφή Windows enhanced metafile plus format"
 type: docs
 weight: 130
 url: /el/net/system.drawing.imaging/metafileheader/isemforemfplus/
 ---
 ## MetafileHeader.IsEmfOrEmfPlus method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο[`Metafile`](../../metafile/) Το έχει τη μορφή βελτιωμένου μετα-αρχείου των Windows ή τη μορφή βελτιωμένου μετα-αρχείου των Windows.
+Επιστρέφει μια τιμή που υποδεικνύει εάν το σχετικό [`Metafile`](../../metafile/) είναι σε μορφή Windows enhanced metafile format ή σε μορφή Windows enhanced metafile plus format.
 
 ```csharp
 public bool IsEmfOrEmfPlus()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Σωστό εάν το συσχετισμένο[`Metafile`](../../metafile/) είναι σε μορφή ενισχυμένου μετα-αρχείου των Windows ή βελτιωμένης μορφής μετα-αρχείου των Windows. διαφορετικά, ψευδής.
+Αληθές εάν το σχετικό [`Metafile`](../../metafile/) είναι σε μορφή Windows enhanced metafile format ή σε μορφή Windows enhanced metafile plus format· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SystemColors.Control
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα προσώπου ενός τρισδιάστατου στοιχείου.
+title: "SystemColors.Control"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα προσώπου ενός στοιχείου 3D"
 type: docs
 weight: 80
 url: /el/net/system.drawing/systemcolors/control/
 ---
 ## SystemColors.Control property
 
-Παίρνει αColor δομή που είναι το χρώμα προσώπου ενός τρισδιάστατου στοιχείου.
+Λαμβάνει μια δομή Color που είναι το χρώμα προσώπου ενός στοιχείου 3‑Δ.
 
 ```csharp
 public static Color Control { get; }
@@ -18,7 +18,7 @@ public static Color Control { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

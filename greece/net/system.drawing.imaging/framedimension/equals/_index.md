@@ -1,14 +1,14 @@
 ---
-title: FrameDimension.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: FrameDimension μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το καθορισμένο αντικείμενο είναι aFrameDimension ισοδυναμεί με αυτόFrameDimension αντικείμενο.
+title: "FrameDimension.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος FrameDimension. Επιστρέφει μια τιμή που υποδεικνύει εάν το καθορισμένο αντικείμενο είναι ένα FrameDimension ισοδύναμο με αυτό το αντικείμενο FrameDimension"
 type: docs
 weight: 60
 url: /el/net/system.drawing.imaging/framedimension/equals/
 ---
 ## FrameDimension.Equals method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν το καθορισμένο αντικείμενο είναι aFrameDimension ισοδυναμεί με αυτόFrameDimension αντικείμενο.
+Επιστρέφει μια τιμή που υποδεικνύει εάν το συγκεκριμένο αντικείμενο είναι ένα FrameDimension ισοδύναμο με αυτό το αντικείμενο FrameDimension.
 
 ```csharp
 public override bool Equals(object o)
@@ -18,14 +18,14 @@ public override bool Equals(object o)
 | --- | --- | --- |
 | o | Object | Το αντικείμενο προς δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Επιστρέφει true αν*o* είναι έναFrameDimension ισοδυναμεί με αυτόFrameDimension αντικείμενο; διαφορετικά, ψευδής.
+Επιστρέφει true εάν το *o* είναι ένα FrameDimension ισοδύναμο με αυτό το αντικείμενο FrameDimension· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * class [FrameDimension](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../framedimension/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

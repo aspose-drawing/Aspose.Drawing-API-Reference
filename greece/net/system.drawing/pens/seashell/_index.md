@@ -1,28 +1,28 @@
 ---
-title: Pens.SeaShell
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το θαλάσσιο κοχύλιPen .
+title: "Pens.SeaShell"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Παίρνει το στυλό χρώματος θάλασσας"
 type: docs
 weight: 1210
 url: /el/net/system.drawing/pens/seashell/
 ---
 ## Pens.SeaShell property
 
-Παίρνει το θαλάσσιο κοχύλιPen .
+Λαμβάνει το στυλό sea shell.
 
 ```csharp
 public static Pen SeaShell { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το κοχύλι της θάλασσαςPen .
+Το στυλό χρώματος θάλασσας.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

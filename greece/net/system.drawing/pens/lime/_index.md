@@ -1,28 +1,28 @@
 ---
-title: Pens.Lime
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει τον ασβέστηPen .
+title: "Pens.Lime"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το lime Pen"
 type: docs
 weight: 770
 url: /el/net/system.drawing/pens/lime/
 ---
 ## Pens.Lime property
 
-Παίρνει τον ασβέστηPen .
+Λαμβάνει το λαϊμό Πένα.
 
 ```csharp
 public static Pen Lime { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ο ασβέστηςPen .
+Το lime Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

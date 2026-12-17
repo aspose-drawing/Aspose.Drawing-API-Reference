@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumAquamarine
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μεσαίο γαλαζοπράσινοPen .
+title: "Pens.MediumAquamarine"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το μεσαίο ακουαμαρίνα στυλό"
 type: docs
 weight: 820
 url: /el/net/system.drawing/pens/mediumaquamarine/
 ---
 ## Pens.MediumAquamarine property
 
-Παίρνει το μεσαίο γαλαζοπράσινοPen .
+Λαμβάνει το μεσαίο ακουαμαρίνα Πένα.
 
 ```csharp
 public static Pen MediumAquamarine { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η μεσαία ακουαμαρίναPen .
+Το μεσαίο ακουαμαρίνα στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

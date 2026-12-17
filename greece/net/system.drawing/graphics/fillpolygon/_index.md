@@ -1,14 +1,14 @@
 ---
-title: Graphics.FillPolygon
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Γεμίζει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζονται από δομές PointF χρησιμοποιώντας την καθορισμένη λειτουργία πλήρωσης.
+title: "Graphics.FillPolygon"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Συμπληρώνει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζονται από δομές PointF, χρησιμοποιώντας το καθορισμένο mode γεμίσματος."
 type: docs
 weight: 520
 url: /el/net/system.drawing/graphics/fillpolygon/
 ---
 ## FillPolygon(Brush, PointF[], FillMode) {#fillpolygon_1}
 
-Γεμίζει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζονται από δομές PointF χρησιμοποιώντας την καθορισμένη λειτουργία πλήρωσης.
+Γεμίζει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζονται από δομές PointF χρησιμοποιώντας τη συγκεκριμένη λειτουργία γεμίσματος.
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
@@ -16,9 +16,9 @@ public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| brush | Brush | Βούρτσα που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
-| points | PointF[] | Πίνακας δομών PointF που αντιπροσωπεύουν τις κορυφές του προς πλήρωση πολυγώνου. |
-| fillMode | FillMode | Μέλος της απαρίθμησης FillMode που καθορίζει το στυλ της πλήρωσης. |
+| brush | Brush | Πινέλο που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
+| σημεία | PointF[] | Πίνακας δομών PointF που αντιπροσωπεύουν τις κορυφές του πολυγώνου προς γεμίσμα. |
+| fillMode | FillMode | Μέλος της απαρίθμησης FillMode που καθορίζει το στυλ του γεμίσματος. |
 
 ### Δείτε επίσης
 
@@ -26,14 +26,14 @@ public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
 * struct [PointF](../../pointf/)
 * enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, PointF[]) {#fillpolygon}
 
-Γεμίζει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζεται απόPointF δομές.
+Γεμίζει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζονται από δομές PointF.
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points)
@@ -41,22 +41,22 @@ public void FillPolygon(Brush brush, PointF[] points)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| brush | Brush | Brush που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
-| points | PointF[] | Συστοιχία απόPointF δομές που αντιπροσωπεύουν τις κορυφές του προς πλήρωση πολυγώνου. |
+| brush | Brush | Πινέλο που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
+| σημεία | PointF[] | Πίνακας δομών PointF που αντιπροσωπεύουν τις κορυφές του πολυγώνου προς γεμίσμα. |
 
 ### Δείτε επίσης
 
 * class [Brush](../../brush/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[]) {#fillpolygon_2}
 
-Γεμίζει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζεται απόPoint δομές.
+Γεμίζει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζονται από δομές Point.
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points)
@@ -64,22 +64,22 @@ public void FillPolygon(Brush brush, Point[] points)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| brush | Brush | Brush που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
-| points | Point[] | Συστοιχία απόPoint δομές που αντιπροσωπεύουν τις κορυφές του προς πλήρωση πολυγώνου. |
+| brush | Brush | Πινέλο που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
+| σημεία | Point[] | Πίνακας δομών Point που αντιπροσωπεύουν τις κορυφές του πολυγώνου προς γεμίσμα. |
 
 ### Δείτε επίσης
 
 * class [Brush](../../brush/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[], FillMode) {#fillpolygon_3}
 
-Γεμίζει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζεται απόPoint δομές που χρησιμοποιούν την καθορισμένη λειτουργία πλήρωσης.
+Γεμίζει το εσωτερικό ενός πολυγώνου που ορίζεται από έναν πίνακα σημείων που καθορίζονται από δομές Point χρησιμοποιώντας τη συγκεκριμένη λειτουργία γεμίσματος.
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
@@ -87,9 +87,9 @@ public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| brush | Brush | Brush που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
-| points | Point[] | Συστοιχία απόPointδομές που αντιπροσωπεύουν τις κορυφές του προς πλήρωση πολυγώνου. |
-| fillMode | FillMode | Μέλος της απαρίθμησης FillMode που καθορίζει το στυλ της πλήρωσης. |
+| brush | Brush | Πινέλο που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
+| σημεία | Point[] | Πίνακας δομών Point που αντιπροσωπεύουν τις κορυφές του πολυγώνου προς γεμίσμα. |
+| fillMode | FillMode | Μέλος της απαρίθμησης FillMode που καθορίζει το στυλ του γεμίσματος. |
 
 ### Δείτε επίσης
 
@@ -97,7 +97,7 @@ public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
 * struct [Point](../../point/)
 * enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

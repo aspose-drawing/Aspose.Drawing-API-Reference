@@ -1,27 +1,27 @@
 ---
-title: PathGradientBrush.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούPathGradientBrush .
+title: "PathGradientBrush.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush method. Δημιουργεί ένα ακριβές αντίγραφο αυτού του PathGradientBrush"
 type: docs
 weight: 110
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/clone/
 ---
 ## PathGradientBrush.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτούPathGradientBrush .
+Δημιουργεί ένα ακριβές αντίγραφο αυτού του PathGradientBrush.
 
 ```csharp
 public override object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οPathGradientBrush αυτή η μέθοδος δημιουργεί, χυτεύεται ως αντικείμενο.
+Το PathGradientBrush που δημιουργεί αυτή η μέθοδος, μετατρεπόμενο σε αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

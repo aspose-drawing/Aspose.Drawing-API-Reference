@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Type
-second_title: Aspose.Drawing for .NET API Reference
-description: PropertyItem ιδιοκτησία. Λαμβάνει ή ορίζει έναν ακέραιο που καθορίζει τον τύπο των δεδομένων που περιέχονται στοValue ιδιοκτησία.
+title: "PropertyItem.Type"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PropertyItem. Αποκτά ή ορίζει έναν ακέραιο που καθορίζει τον τύπο των δεδομένων που περιέχονται στην ιδιότητα Value"
 type: docs
 weight: 30
 url: /el/net/system.drawing.imaging/propertyitem/type/
 ---
 ## PropertyItem.Type property
 
-Λαμβάνει ή ορίζει έναν ακέραιο που καθορίζει τον τύπο των δεδομένων που περιέχονται στο[`Value`](../value/) ιδιοκτησία.
+Αποκτά ή ορίζει έναν ακέραιο που καθορίζει τον τύπο των δεδομένων που περιέχονται στην ιδιότητα [`Value`](../value/).
 
 ```csharp
 public short Type { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένας ακέραιος που ορίζει τον τύπο των δεδομένων που περιέχονται σε[`Value`](../value/) .
+Ένας ακέραιος που καθορίζει τον τύπο των δεδομένων που περιέχονται στην ιδιότητα [`Value`](../value/).
 
 ### Δείτε επίσης
 
 * class [PropertyItem](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../propertyitem/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

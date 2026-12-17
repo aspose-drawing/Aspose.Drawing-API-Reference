@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.FromOle
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorTranslator μέθοδος. Μεταφράζει μια τιμή χρώματος OLE σε GDIColor δομή.
+title: "ColorTranslator.FromOle"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ColorTranslator. Μεταφράζει μια τιμή χρώματος OLE σε δομή GDI Color"
 type: docs
 weight: 30
 url: /el/net/system.drawing/colortranslator/fromole/
 ---
 ## ColorTranslator.FromOle method
 
-Μεταφράζει μια τιμή χρώματος OLE σε GDI+Color δομή.
+Μετατρέπει μια τιμή χρώματος OLE σε δομή χρώματος GDI+.
 
 ```csharp
 public static Color FromOle(int oleColor)
@@ -18,15 +18,15 @@ public static Color FromOle(int oleColor)
 | --- | --- | --- |
 | oleColor | Int32 | Το χρώμα OLE προς μετάφραση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οColor δομή που αντιπροσωπεύει το μεταφρασμένο χρώμα OLE.
+Η δομή Color που αντιπροσωπεύει το μεταφρασμένο χρώμα OLE.
 
 ### Δείτε επίσης
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* χώρος ονομάτων [System.Drawing](../../colortranslator/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsWmf
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένοMetafile είναι σε μορφή μετααρχείου των Windows.
+title: "MetafileHeader.IsWmf"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος MetafileHeader. Επιστρέφει μια τιμή που υποδεικνύει εάν το σχετικό Metafile είναι σε μορφή Windows metafile format"
 type: docs
 weight: 170
 url: /el/net/system.drawing.imaging/metafileheader/iswmf/
 ---
 ## MetafileHeader.IsWmf method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο[`Metafile`](../../metafile/) είναι σε μορφή μετα-αρχείου των Windows.
+Επιστρέφει μια τιμή που υποδεικνύει εάν το σχετικό [`Metafile`](../../metafile/) είναι σε μορφή Windows metafile format.
 
 ```csharp
 public bool IsWmf()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Σωστό εάν το συσχετισμένο[`Metafile`](../../metafile/) είναι σε μορφή μετα-αρχείου των Windows. διαφορετικά, ψευδής.
+Αληθές εάν το σχετικό [`Metafile`](../../metafile/) είναι σε μορφή Windows metafile format· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

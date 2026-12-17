@@ -1,7 +1,7 @@
 ---
-title: PointF.X
-second_title: Aspose.Drawing for .NET API Reference
-description: PointF ιδιοκτησία. Λαμβάνει ή ορίζει τη συντεταγμένη x αυτού του PointF.
+title: "PointF.X"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PointF. Λαμβάνει ή ορίζει τη συντεταγμένη x αυτού του PointF"
 type: docs
 weight: 60
 url: /el/net/system.drawing/pointf/x/
@@ -17,7 +17,7 @@ public float X { get; set; }
 ### Δείτε επίσης
 
 * struct [PointF](../)
-* χώρος ονομάτων [System.Drawing](../../pointf/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

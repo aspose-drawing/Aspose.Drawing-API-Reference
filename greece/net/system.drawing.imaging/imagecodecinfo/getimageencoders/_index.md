@@ -1,27 +1,27 @@
 ---
-title: ImageCodecInfo.GetImageEncoders
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageCodecInfo μέθοδος. Επιστρέφει έναν πίνακα απόImageCodecInfoαντικείμενα που περιέχουν πληροφορίες σχετικά με τους κωδικοποιητές εικόνας που είναι ενσωματωμένοι στο GDI.
+title: "ImageCodecInfo.GetImageEncoders"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ImageCodecInfo μέθοδος. Επιστρέφει έναν πίνακα αντικειμένων ImageCodecInfo που περιέχουν πληροφορίες για τους κωδικοποιητές εικόνας που είναι ενσωματωμένοι στο GDI"
 type: docs
 weight: 110
 url: /el/net/system.drawing.imaging/imagecodecinfo/getimageencoders/
 ---
 ## ImageCodecInfo.GetImageEncoders method
 
-Επιστρέφει έναν πίνακα απόImageCodecInfoαντικείμενα που περιέχουν πληροφορίες σχετικά με τους κωδικοποιητές εικόνας που είναι ενσωματωμένοι στο GDI+.
+Επιστρέφει έναν πίνακα αντικειμένων ImageCodecInfo που περιέχουν πληροφορίες σχετικά με τους κωδικοποιητές εικόνας που έχουν ενσωματωθεί στο GDI+.
 
 ```csharp
 public static ImageCodecInfo[] GetImageEncoders()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά απόImageCodecInfo αντικείμενα. ΚάθεImageCodecInfo αντικείμενο στον πίνακα περιέχει πληροφορίες για έναν από τους ενσωματωμένους κωδικοποιητές εικόνας.
+Ένας πίνακας αντικειμένων ImageCodecInfo. Κάθε αντικείμενο ImageCodecInfo στον πίνακα περιέχει πληροφορίες για έναν από τους ενσωματωμένους κωδικοποιητές εικόνας.
 
 ### Δείτε επίσης
 
 * class [ImageCodecInfo](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imagecodecinfo/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

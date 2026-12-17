@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkGoldenrod
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το σκούρο χρυσόβεργαPen .
+title: "Pens.DarkGoldenrod"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το στυλό dark goldenrod"
 type: docs
 weight: 240
 url: /el/net/system.drawing/pens/darkgoldenrod/
 ---
 ## Pens.DarkGoldenrod property
 
-Παίρνει το σκούρο χρυσόβεργαPen .
+Λαμβάνει το σκούρο χρυσόχορτο Pen.
 
 ```csharp
 public static Pen DarkGoldenrod { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το σκούρο χρυσόβεργαPen .
+Το στυλό dark goldenrod.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

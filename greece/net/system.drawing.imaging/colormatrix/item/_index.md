@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Item
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorMatrix ιδιοκτησία. Λαμβάνει ή ορίζει το στοιχείο στην καθορισμένη γραμμή και στήλη στοColorMatrix .
+title: "ColorMatrix.Item"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ColorMatrix ιδιότητα. Λαμβάνει ή ορίζει το στοιχείο στη συγκεκριμένη γραμμή και στήλη στο ColorMatrix"
 type: docs
 weight: 20
 url: /el/net/system.drawing.imaging/colormatrix/item/
 ---
 ## ColorMatrix indexer
 
-Λαμβάνει ή ορίζει το στοιχείο στην καθορισμένη γραμμή και στήλη στοColorMatrix .
+Αποκτά ή ορίζει το στοιχείο στη συγκεκριμένη γραμμή και στήλη στο ColorMatrix.
 
 ```csharp
 public float this[int row, int column] { get; set; }
@@ -16,17 +16,17 @@ public float this[int row, int column] { get; set; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| row | Η σειρά του στοιχείου. |
-| column | Η στήλη του στοιχείου. |
+| γραμμή | Η γραμμή του στοιχείου. |
+| στήλη | Η στήλη του στοιχείου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το στοιχείο στην καθορισμένη γραμμή και στήλη.
+Το στοιχείο στη συγκεκριμένη γραμμή και στήλη.
 
 ### Δείτε επίσης
 
 * class [ColorMatrix](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../colormatrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Font.Size
-second_title: Aspose.Drawing for .NET API Reference
-description: Font ιδιοκτησία. Παίρνει το emsize αυτούFont μετρημένη στις μονάδες που καθορίζονται από το Unit ιδιοκτησία.
+title: "Font.Size"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Font. Λαμβάνει το μέγεθος em αυτής της Font μετρημένο στις μονάδες που καθορίζονται από την ιδιότητα Unit."
 type: docs
 weight: 110
 url: /el/net/system.drawing/font/size/
 ---
 ## Font.Size property
 
-Παίρνει το em-size αυτούFont μετρημένη στις μονάδες που καθορίζονται από το Unit ιδιοκτησία.
+Λαμβάνει το μέγεθος em αυτής της Font, μετρημένο στις μονάδες που καθορίζονται από την ιδιότητα Unit.
 
 ```csharp
 public float Size { get; }
@@ -17,7 +17,7 @@ public float Size { get; }
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

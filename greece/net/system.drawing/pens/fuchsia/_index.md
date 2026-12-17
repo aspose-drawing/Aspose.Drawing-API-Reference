@@ -1,28 +1,28 @@
 ---
-title: Pens.Fuchsia
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το φούξιαPen .
+title: "Pens.Fuchsia"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το φούξια Pen"
 type: docs
 weight: 460
 url: /el/net/system.drawing/pens/fuchsia/
 ---
 ## Pens.Fuchsia property
 
-Παίρνει το φούξιαPen .
+Λαμβάνει το φούξια Pen.
 
 ```csharp
 public static Pen Fuchsia { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το φούξιαPen .
+Το φούξια στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

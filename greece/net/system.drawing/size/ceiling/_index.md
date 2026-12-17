@@ -1,14 +1,14 @@
 ---
-title: Size.Ceiling
-second_title: Aspose.Drawing for .NET API Reference
-description: Size μέθοδος. Μετατρέπει το καθορισμένοSizeF δομή σε αSize δομή στρογγυλοποιώντας τις τιμές τουSize δομή στις επόμενες υψηλότερες ακέραιες τιμές.
+title: "Size.Ceiling"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Size. Μετατρέπει τη δομή SizeF που καθορίζεται σε δομή Size στρογγυλοποιώντας τις τιμές της δομής Size στα επόμενα υψηλότερα ακέραια"
 type: docs
 weight: 40
 url: /el/net/system.drawing/size/ceiling/
 ---
 ## Size.Ceiling method
 
-Μετατρέπει το καθορισμένοSizeF δομή σε αSize δομή στρογγυλοποιώντας τις τιμές τουSize δομή στις επόμενες υψηλότερες ακέραιες τιμές.
+Μετατρέπει τη καθορισμένη δομή SizeF σε δομή Size στρογγυλοποιώντας τις τιμές της δομής Size προς τα επόμενα υψηλότερα ακέραια.
 
 ```csharp
 public static Size Ceiling(SizeF value)
@@ -16,17 +16,17 @@ public static Size Ceiling(SizeF value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | SizeF | οSizeF δομή για μετατροπή. |
+| value | SizeF | Η δομή SizeF προς μετατροπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οSize δομή σε αυτή τη μέθοδο μετατρέπεται.
+Η δομή Size στην οποία αυτή η μέθοδος μετατρέπει.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

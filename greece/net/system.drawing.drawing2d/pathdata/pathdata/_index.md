@@ -1,7 +1,7 @@
 ---
-title: PathData.PathData
-second_title: Aspose.Drawing for .NET API Reference
-description: PathData κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "PathData.PathData"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής PathData. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing.drawing2d/pathdata/pathdata/
@@ -17,7 +17,7 @@ public PathData()
 ### Δείτε επίσης
 
 * class [PathData](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathdata/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

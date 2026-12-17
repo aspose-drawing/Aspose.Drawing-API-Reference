@@ -1,14 +1,14 @@
 ---
-title: Graphics.FromHwnd
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Δημιουργεί ένα νέοGraphics από την καθορισμένη λαβή σε ένα παράθυρο.
+title: "Graphics.FromHwnd"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Δημιουργεί ένα νέο Graphics από το καθορισμένο handle σε ένα παράθυρο"
 type: docs
 weight: 10
 url: /el/net/system.drawing/graphics/fromhwnd/
 ---
 ## Graphics.FromHwnd method
 
-Δημιουργεί ένα νέοGraphics από την καθορισμένη λαβή σε ένα παράθυρο.
+Δημιουργεί ένα νέο Graphics από το καθορισμένο χειριστήριο (handle) σε ένα παράθυρο.
 
 ```csharp
 public static Graphics FromHwnd(IntPtr hwnd)
@@ -16,16 +16,16 @@ public static Graphics FromHwnd(IntPtr hwnd)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| hwnd | IntPtr | Λαβή σε παράθυρο. |
+| hwnd | IntPtr | Αναγνωριστικό (handle) σε ένα παράθυρο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει μια νέαGraphics για την καθορισμένη λαβή παραθύρου.
+Αυτή η μέθοδος επιστρέφει ένα νέο Graphics για το καθορισμένο handle παραθύρου.
 
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

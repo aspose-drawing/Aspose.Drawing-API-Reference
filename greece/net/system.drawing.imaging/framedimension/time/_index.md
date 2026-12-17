@@ -1,7 +1,7 @@
 ---
-title: FrameDimension.Time
-second_title: Aspose.Drawing for .NET API Reference
-description: FrameDimension ιδιοκτησία. Λαμβάνει τη διάσταση χρόνου.
+title: "FrameDimension.Time"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα FrameDimension. Λαμβάνει τη διάσταση χρόνου"
 type: docs
 weight: 40
 url: /el/net/system.drawing.imaging/framedimension/time/
@@ -17,7 +17,7 @@ public static FrameDimension Time { get; }
 ### Δείτε επίσης
 
 * class [FrameDimension](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../framedimension/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

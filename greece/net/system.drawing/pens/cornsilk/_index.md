@@ -1,28 +1,28 @@
 ---
-title: Pens.Cornsilk
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το καλαμποκάλευροPen .
+title: "Pens.Cornsilk"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το στυλό cornsilk"
 type: docs
 weight: 190
 url: /el/net/system.drawing/pens/cornsilk/
 ---
 ## Pens.Cornsilk property
 
-Παίρνει το καλαμποκάλευροPen .
+Λαμβάνει το σιγαρίνι Pen.
 
 ```csharp
 public static Pen Cornsilk { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το καλαμποκάλευροPen .
+Το στυλό cornsilk.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

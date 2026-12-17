@@ -1,27 +1,27 @@
 ---
-title: FontFamily.Families
-second_title: Aspose.Drawing for .NET API Reference
-description: FontFamily ιδιοκτησία. Παίρνει έναν πίνακα που περιέχει όλα ταFontFamily αντικείμενα που σχετίζονται με το τρέχον περιβάλλον γραφικών.
+title: "FontFamily.Families"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα FontFamily. Λαμβάνει έναν πίνακα που περιέχει όλα τα αντικείμενα FontFamily που σχετίζονται με το τρέχον γραφικό περιβάλλον"
 type: docs
 weight: 150
 url: /el/net/system.drawing/fontfamily/families/
 ---
 ## FontFamily.Families property
 
-Παίρνει έναν πίνακα που περιέχει όλα ταFontFamily αντικείμενα που σχετίζονται με το τρέχον περιβάλλον γραφικών.
+Λαμβάνει έναν πίνακα που περιέχει όλα τα αντικείμενα FontFamily που σχετίζονται με το τρέχον πλαίσιο γραφικών.
 
 ```csharp
 public static FontFamily[] Families { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά απόFontFamily αντικείμενα που σχετίζονται με το τρέχον περιβάλλον γραφικών.
+Ένας πίνακας αντικειμένων FontFamily που σχετίζονται με το τρέχον γραφικό περιβάλλον.
 
 ### Δείτε επίσης
 
 * class [FontFamily](../)
-* χώρος ονομάτων [System.Drawing](../../fontfamily/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

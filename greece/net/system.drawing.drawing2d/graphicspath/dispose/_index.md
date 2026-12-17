@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.Dispose
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath μέθοδος. Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το GraphicsPath.
+title: "GraphicsPath.Dispose"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPath. Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το GraphicsPath"
 type: docs
 weight: 240
 url: /el/net/system.drawing.drawing2d/graphicspath/dispose/
@@ -14,14 +14,14 @@ url: /el/net/system.drawing.drawing2d/graphicspath/dispose/
 public void Dispose()
 ```
 
-### Παρατηρήσεις
+## Παρατηρήσεις
 
-Αυτή η μέθοδος στην πραγματικότητα δεν κάνει τίποτα. Είναι μόνο για συμβατότητα με το System.Drawing API.
+Αυτή η μέθοδος στην πραγματικότητα δεν κάνει τίποτα. Είναι μόνο για συμβατότητα με το API του System.Drawing.
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

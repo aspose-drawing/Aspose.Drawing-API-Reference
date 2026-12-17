@@ -1,14 +1,14 @@
 ---
-title: Bitmap.SetResolution
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap μέθοδος. Ορίζει την ανάλυση για αυτόBitmap .
+title: "Bitmap.SetResolution"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Bitmap μέθοδος. Ορίζει την ανάλυση για αυτό το Bitmap."
 type: docs
 weight: 200
 url: /el/net/system.drawing/bitmap/setresolution/
 ---
 ## Bitmap.SetResolution method
 
-Ορίζει την ανάλυση για αυτόBitmap .
+Ορίζει την ανάλυση για αυτό το `Bitmap`.
 
 ```csharp
 public void SetResolution(float xDpi, float yDpi)
@@ -16,13 +16,13 @@ public void SetResolution(float xDpi, float yDpi)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| xDpi | Single | Η οριζόντια ανάλυση, σε κουκκίδες ανά ίντσα, τουBitmap. |
-| yDpi | Single | Η κατακόρυφη ανάλυση, σε κουκκίδες ανά ίντσα, τουBitmap. |
+| xDpi | Single | Η οριζόντια ανάλυση, σε κουκίδες ανά ίντσα, του Bitmap. |
+| yDpi | Single | Η κάθετη ανάλυση, σε κουκίδες ανά ίντσα, του Bitmap. |
 
 ### Δείτε επίσης
 
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

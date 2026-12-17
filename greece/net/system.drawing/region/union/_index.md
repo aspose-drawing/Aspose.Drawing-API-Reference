@@ -1,14 +1,14 @@
 ---
-title: Region.Union
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Ενημερώνει αυτόRegion στην ένωση του εαυτού του και του καθορισμένουRectangleF δομή.
+title: "Region.Union"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Ενημερώνει αυτή τη Region στην ένωση του εαυτού της με τη συγκεκριμένη δομή RectangleF"
 type: docs
 weight: 180
 url: /el/net/system.drawing/region/union/
 ---
 ## Union(RectangleF) {#union_2}
 
-Ενημερώνει αυτόRegion στην ένωση του εαυτού του και του καθορισμένουRectangleF δομή.
+Ενημερώνει αυτό το Region ώστε να είναι η ένωση του με τη δομή RectangleF που έχει καθοριστεί.
 
 ```csharp
 public void Union(RectangleF rect)
@@ -16,24 +16,24 @@ public void Union(RectangleF rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | οRectangleF δομή για να ενωθεί με αυτόRegion. |
+| rect | RectangleF | Η δομή RectangleF για ένωση με αυτή τη Region. |
 
-### Παρατηρήσεις
+## Παρατηρήσεις
 
-Η Ένωση αφήνει την άπειρη περιοχή ως άπειρη.
+Η Union αφήνει την άπειρη περιοχή ως άπειρη.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Rectangle) {#union_1}
 
-Ενημερώνει αυτόRegion στην ένωση του εαυτού του και του καθορισμένουRectangle δομή.
+Ενημερώνει αυτό το Region ώστε να είναι η ένωση του με τη δομή Rectangle που έχει καθοριστεί.
 
 ```csharp
 public void Union(Rectangle rect)
@@ -41,24 +41,24 @@ public void Union(Rectangle rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | οRectangle δομή για να ενωθεί με αυτόRegion. |
+| rect | Rectangle | Η δομή Rectangle για ένωση με αυτήν την Region. |
 
-### Παρατηρήσεις
+## Παρατηρήσεις
 
-Η Ένωση αφήνει την άπειρη περιοχή ως άπειρη.
+Η Union αφήνει την άπειρη περιοχή ως άπειρη.
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(GraphicsPath) {#union}
 
-Ενημερώνει αυτόRegion στην ένωση του εαυτού του και του καθορισμένουGraphicsPath .
+Ενημερώνει αυτό το Region ώστε να είναι η ένωση του με το καθορισμένο GraphicsPath.
 
 ```csharp
 public void Union(GraphicsPath path)
@@ -66,24 +66,24 @@ public void Union(GraphicsPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | GraphicsPath | οGraphicsPath να ενωθεί με αυτόRegion. |
+| path | GraphicsPath | Η GraphicsPath για ένωση με αυτήν την Region. |
 
-### Παρατηρήσεις
+## Παρατηρήσεις
 
-Η Ένωση αφήνει την άπειρη περιοχή ως άπειρη.
+Η Union αφήνει την άπειρη περιοχή ως άπειρη.
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Region) {#union_3}
 
-Ενημερώνει αυτόRegion στην ένωση του εαυτού του και του καθορισμένουRegion .
+Ενημερώνει αυτήν την Region στην ένωση του εαυτού της με τη συγκεκριμένη Region.
 
 ```csharp
 public void Union(Region region)
@@ -91,16 +91,16 @@ public void Union(Region region)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| region | Region | οRegion να ενωθεί με αυτόRegion. |
+| region | Region | Η Region για ένωση με αυτήν την Region. |
 
-### Παρατηρήσεις
+## Παρατηρήσεις
 
-Η Ένωση αφήνει την άπειρη περιοχή ως άπειρη.
+Η Union αφήνει την άπειρη περιοχή ως άπειρη.
 
 ### Δείτε επίσης
 
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsDisplay
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένοMetafile εξαρτάται από τη συσκευή.
+title: "MetafileHeader.IsDisplay"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "MetafileHeader μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο Metafile είναι εξαρτημένο από τη συσκευή"
 type: docs
 weight: 110
 url: /el/net/system.drawing.imaging/metafileheader/isdisplay/
 ---
 ## MetafileHeader.IsDisplay method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο[`Metafile`](../../metafile/) εξαρτάται από τη συσκευή.
+Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο [`Metafile`](../../metafile/) είναι εξαρτημένο από τη συσκευή.
 
 ```csharp
 public bool IsDisplay()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Σωστό εάν το συσχετισμένο[`Metafile`](../../metafile/) εξαρτάται από τη συσκευή. διαφορετικά, ψευδής.
+Αληθές εάν το συσχετισμένο [`Metafile`](../../metafile/) είναι εξαρτημένο από τη συσκευή· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

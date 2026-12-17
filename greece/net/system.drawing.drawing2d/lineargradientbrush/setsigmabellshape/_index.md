@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.SetSigmaBellShape
-second_title: Aspose.Drawing for .NET API Reference
-description: LinearGradientBrush μέθοδος. Δημιουργεί μια πτώση κλίσης με βάση μια καμπύλη σε σχήμα καμπάνας.
+title: "LinearGradientBrush.SetSigmaBellShape"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "LinearGradientBrush μέθοδος. Δημιουργεί μια ελάττωση διαβάθμισης βασισμένη σε καμπύλη σχήματος καμπάνας."
 type: docs
 weight: 150
 url: /el/net/system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/
 ---
 ## SetSigmaBellShape(float) {#setsigmabellshape}
 
-Δημιουργεί μια πτώση κλίσης με βάση μια καμπύλη σε σχήμα καμπάνας.
+Δημιουργεί μια ελάττωση της διαβάθμισης βασισμένη σε καμπύλη σχήματος καμπάνας.
 
 ```csharp
 public void SetSigmaBellShape(float focus)
@@ -16,19 +16,19 @@ public void SetSigmaBellShape(float focus)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| focus | Single | Μια τιμή από το 0 έως το 1 που καθορίζει το κέντρο του gradient (το σημείο όπου το αρχικό χρώμα και το τελικό χρώμα αναμειγνύονται εξίσου). |
+| εστία | Single | Μια τιμή από 0 έως 1 που καθορίζει το κέντρο της διαβάθμισης (το σημείο όπου το αρχικό χρώμα και το τελικό χρώμα αναμειγνύονται ισότιμα). |
 
 ### Δείτε επίσης
 
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetSigmaBellShape(float, float) {#setsigmabellshape_1}
 
-Δημιουργεί μια πτώση κλίσης με βάση μια καμπύλη σε σχήμα καμπάνας.
+Δημιουργεί μια ελάττωση της διαβάθμισης βασισμένη σε καμπύλη σχήματος καμπάνας.
 
 ```csharp
 public void SetSigmaBellShape(float focus, float scale)
@@ -36,13 +36,13 @@ public void SetSigmaBellShape(float focus, float scale)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| focus | Single | Μια τιμή από το 0 έως το 1 που καθορίζει το κέντρο του gradient (το σημείο όπου η διαβάθμιση αποτελείται μόνο από το τελικό χρώμα). |
-| scale | Single | Μια τιμή από το 0 έως το 1 που καθορίζει πόσο γρήγορα τα χρώματα falloff από το*focus*. |
+| εστία | Single | Μια τιμή από 0 έως 1 που καθορίζει το κέντρο της διαβάθμισης (το σημείο όπου η διαβάθμιση αποτελείται μόνο από το τελικό χρώμα). |
+| κλίμακα | Single | Μια τιμή από 0 έως 1 που καθορίζει πόσο γρήγορα τα χρώματα ελαττώνονται από το *focus*. |
 
 ### Δείτε επίσης
 
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

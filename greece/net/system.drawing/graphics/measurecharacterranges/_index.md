@@ -1,14 +1,14 @@
 ---
-title: Graphics.MeasureCharacterRanges
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Λαμβάνει έναν πίνακα απόRegion αντικείμενα καθένα από τα οποία οριοθετεί ένα εύρος θέσεων χαρακτήρων εντός της καθορισμένης συμβολοσειράς.
+title: "Graphics.MeasureCharacterRanges"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Λαμβάνει έναν πίνακα αντικειμένων Region, το καθένα από τα οποία ορίζει ένα εύρος θέσεων χαρακτήρων μέσα στο καθορισμένο string."
 type: docs
 weight: 610
 url: /el/net/system.drawing/graphics/measurecharacterranges/
 ---
 ## Graphics.MeasureCharacterRanges method
 
-Λαμβάνει έναν πίνακα απόRegion αντικείμενα, καθένα από τα οποία οριοθετεί ένα εύρος θέσεων χαρακτήρων εντός της καθορισμένης συμβολοσειράς.
+Αποκτά έναν πίνακα αντικειμένων Region, το καθένα από τα οποία περιορίζει μια σειρά θέσεων χαρακτήρων μέσα στην καθορισμένη συμβολοσειρά.
 
 ```csharp
 public Region[] MeasureCharacterRanges(string text, Font font, RectangleF layoutRect, 
@@ -17,14 +17,14 @@ public Region[] MeasureCharacterRanges(string text, Font font, RectangleF layout
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| text | String | Χορδή για μέτρηση. |
-| font | Font | Font που καθορίζει τη μορφή κειμένου της συμβολοσειράς. |
-| layoutRect | RectangleF | RectangleF δομή που καθορίζει το ορθογώνιο διάταξης για τη συμβολοσειρά. |
-| stringFormat | StringFormat | StringFormat που αντιπροσωπεύει πληροφορίες μορφοποίησης, όπως διάστιχο, για τη συμβολοσειρά. |
+| text | String | String για μέτρηση. |
+| font | Font | Font που ορίζει τη μορφοποίηση κειμένου του string. |
+| layoutRect | RectangleF | Δομή RectangleF που καθορίζει το ορθογώνιο διάταξης για το string. |
+| stringFormat | StringFormat | StringFormat που αντιπροσωπεύει πληροφορίες μορφοποίησης, όπως η απόσταση γραμμών, για το string. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει έναν πίνακα απόRegion αντικείμενα, καθένα από τα οποία οριοθετεί μια σειρά από θέσεις χαρακτήρων εντός της καθορισμένης συμβολοσειράς.
+Αυτή η μέθοδος επιστρέφει έναν πίνακα αντικειμένων Region, το καθένα από τα οποία ορίζει ένα εύρος θέσεων χαρακτήρων μέσα στην καθορισμένη συμβολοσειρά.
 
 ### Δείτε επίσης
 
@@ -33,7 +33,7 @@ public Region[] MeasureCharacterRanges(string text, Font font, RectangleF layout
 * struct [RectangleF](../../rectanglef/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

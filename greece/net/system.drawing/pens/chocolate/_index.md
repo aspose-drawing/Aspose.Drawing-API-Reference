@@ -1,28 +1,28 @@
 ---
-title: Pens.Chocolate
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει τη σοκολάταPen .
+title: "Pens.Chocolate"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το σοκολατί Pen"
 type: docs
 weight: 160
 url: /el/net/system.drawing/pens/chocolate/
 ---
 ## Pens.Chocolate property
 
-Παίρνει τη σοκολάταPen .
+Λαμβάνει το σοκολάτα Pen.
 
 ```csharp
 public static Pen Chocolate { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η σοκολάταPen .
+Το σοκολατί Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

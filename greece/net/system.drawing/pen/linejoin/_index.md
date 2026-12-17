@@ -1,28 +1,28 @@
 ---
-title: Pen.LineJoin
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen ιδιοκτησία. Λαμβάνει ή ορίζει το στυλ ένωσης για τα άκρα δύο διαδοχικών γραμμών που σχεδιάζονται με αυτό το στυλό.
+title: "Pen.LineJoin"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pen. Λαμβάνει ή ορίζει το στυλ σύνδεσης για τα άκρα δύο διαδοχικών γραμμών που σχεδιάζονται με αυτό το Pen"
 type: docs
 weight: 130
 url: /el/net/system.drawing/pen/linejoin/
 ---
 ## Pen.LineJoin property
 
-Λαμβάνει ή ορίζει το στυλ ένωσης για τα άκρα δύο διαδοχικών γραμμών που σχεδιάζονται με αυτό το στυλό.
+Αποκτά ή ορίζει το στυλ σύνδεσης (join) για τα άκρα δύο διαδοχικών γραμμών που σχεδιάζονται με αυτό το Pen.
 
 ```csharp
 public LineJoin LineJoin { get; set; }
 ```
 
-### Παρατηρήσεις
+## Παρατηρήσεις
 
-Αυτή τη στιγμή το Mitre join λειτουργεί στην πραγματικότητα ως MiterClipped.
+Προς το παρόν η ένωση τύπου Miter λειτουργεί στην πραγματικότητα ως MiterClipped.
 
 ### Δείτε επίσης
 
 * enum [LineJoin](../../../system.drawing.drawing2d/linejoin/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.LawnGreen
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Πρασινίζει το γκαζόνPen .
+title: "Pens.LawnGreen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το χορτοπράσινο στυλό"
 type: docs
 weight: 620
 url: /el/net/system.drawing/pens/lawngreen/
 ---
 ## Pens.LawnGreen property
 
-Πρασινίζει το γκαζόνPen .
+Λαμβάνει το πράσινο γκαζόν στυλό.
 
 ```csharp
 public static Pen LawnGreen { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το γκαζόν πράσινοPen .
+Το χορτοπράσινο στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Region.Xor
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Ενημερώνει αυτόRegion στην ένωση μείον την τομή του εαυτού του με το καθορισμένοRectangleF δομή.
+title: "Region.Xor"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Ενημερώνει αυτή τη Region στην ένωση, αφαιρώντας την τομή της με τη συγκεκριμένη δομή RectangleF"
 type: docs
 weight: 190
 url: /el/net/system.drawing/region/xor/
 ---
 ## Xor(RectangleF) {#xor_2}
 
-Ενημερώνει αυτόRegion στην ένωση μείον την τομή του εαυτού του με το καθορισμένοRectangleF δομή.
+Ενημερώνει αυτήν την Region στην ένωση μείον τη διασταύρωση του εαυτού της με τη συγκεκριμένη δομή RectangleF.
 
 ```csharp
 public void Xor(RectangleF rect)
@@ -16,20 +16,20 @@ public void Xor(RectangleF rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | οRectangleF δομή έωςGraphicsPath) με αυτόRegion. |
+| rect | RectangleF | Η δομή RectangleF προς GraphicsPath) με αυτή τη Region. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Rectangle) {#xor_1}
 
-Ενημερώνει αυτόRegion στην ένωση μείον την τομή του εαυτού του με το που έχει καθοριστείRectangle δομή.
+Ενημερώνει αυτήν την Region στην ένωση μείον τη διασταύρωση του εαυτού της με τη συγκεκριμένη δομή Rectangle.
 
 ```csharp
 public void Xor(Rectangle rect)
@@ -37,20 +37,20 @@ public void Xor(Rectangle rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | οRectangle δομή σεXor with αυτόRegion. |
+| rect | Rectangle | Η δομή Rectangle για Xor με αυτή τη Region. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(GraphicsPath) {#xor}
 
-Ενημερώνει αυτόRegion στην ένωση μείον την τομή του εαυτού του με το που έχει καθοριστείGraphicsPath .
+Ενημερώνει αυτήν την Region στην ένωση μείον τη διασταύρωση του εαυτού της με το καθορισμένο GraphicsPath.
 
 ```csharp
 public void Xor(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Xor(GraphicsPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | GraphicsPath | οGraphicsPath προς τηνXor with αυτόRegion. |
+| path | GraphicsPath | Το GraphicsPath για Xor με αυτή τη Region. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Region) {#xor_3}
 
-Ενημερώνει αυτόRegion στην ένωση μείον την τομή του εαυτού του με το που έχει καθοριστείRegion .
+Ενημερώνει αυτήν την Region στην ένωση μείον τη διασταύρωση του εαυτού της με τη συγκεκριμένη Region.
 
 ```csharp
 public void Xor(Region region)
@@ -79,12 +79,12 @@ public void Xor(Region region)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| region | Region | οRegion προς τηνXor with αυτόRegion. |
+| region | Region | Η Region για Xor με αυτή τη Region. |
 
 ### Δείτε επίσης
 
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Color.op_Equality
-second_title: Aspose.Drawing for .NET API Reference
-description: Color μέθοδος. Ελέγχει εάν έχουν καθοριστεί δύοColor οι δομές είναι ισοδύναμες.
+title: "Color.op_Equality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Color μέθοδος. Ελέγχει αν δύο καθορισμένες δομές Color είναι ισοδύναμες"
 type: docs
 weight: 1630
 url: /el/net/system.drawing/color/op_equality/
 ---
 ## Color Equality operator
 
-Ελέγχει εάν έχουν καθοριστεί δύοColor οι δομές είναι ισοδύναμες.
+Δοκιμάζει εάν δύο καθορισμένες δομές Color είναι ισοδύναμες.
 
 ```csharp
 public static bool operator ==(Color left, Color right)
@@ -16,17 +16,17 @@ public static bool operator ==(Color left, Color right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Color | οColorδηλαδή στα αριστερά του τελεστή ισότητας. |
-| right | Color | οColor δηλαδή στα δεξιά του τελεστή ισότητας. |
+| αριστερά | Color | Το Color που βρίσκεται στα αριστερά του τελεστή ισότητας. |
+| δεξιά | Color | Το Color που βρίσκεται στα δεξιά του τελεστή ισότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής` αν τα δύοColor οι δομές είναι ίσες. σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν οι δύο δομές Color είναι ίσες· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.op_Equality
-second_title: Aspose.Drawing for .NET API Reference
-description: Point μέθοδος. Συγκρίνει δύοPoint αντικείμενα. Το αποτέλεσμα καθορίζει εάν οι τιμές τουX καιY ιδιότητες των δύοPoint τα αντικείμενα είναι ίσα.
+title: "Point.op_Equality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Point. Συγκρίνει δύο αντικείμενα Point. Το αποτέλεσμα καθορίζει αν οι τιμές των ιδιοτήτων X και Y των δύο αντικειμένων Point είναι ίσες."
 type: docs
 weight: 160
 url: /el/net/system.drawing/point/op_equality/
 ---
 ## Point Equality operator
 
-Συγκρίνει δύοPoint αντικείμενα. Το αποτέλεσμα καθορίζει εάν οι τιμές τουX καιY ιδιότητες των δύοPoint τα αντικείμενα είναι ίσα.
+Συγκρίνει δύο αντικείμενα Point. Το αποτέλεσμα καθορίζει εάν οι τιμές των ιδιοτήτων X και Y των δύο αντικειμένων Point είναι ίσες.
 
 ```csharp
 public static bool operator ==(Point left, Point right)
@@ -16,17 +16,17 @@ public static bool operator ==(Point left, Point right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Point | ΠρώταPoint να συγκρίνω. |
-| right | Point | ΔεύτεροςPoint να συγκρίνω. |
+| αριστερά | Point | Πρώτο Point για σύγκριση. |
+| δεξιά | Point | Δεύτερο Point για σύγκριση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-αληθεύει αν τοX καιY τιμές του*left* και*right* είναι ίσα; διαφορετικά, ψευδής.
+αληθές εάν οι τιμές X και Y του *left* και *right* είναι ίσες· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

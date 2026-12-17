@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.TranslateTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush μέθοδος. Εφαρμόζει την καθορισμένη μετάφραση στον τοπικό γεωμετρικό μετασχηματισμό. Αυτή η μέθοδος προϋποθέτει τη μετάφραση στον μετασχηματισμό.
+title: "PathGradientBrush.TranslateTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush μέθοδος. Εφαρμόζει τη συγκεκριμένη μετάθεση στον τοπικό γεωμετρικό μετασχηματισμό. Αυτή η μέθοδος προσθέτει τη μετάθεση στην αρχή του μετασχηματισμού"
 type: docs
 weight: 180
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-Εφαρμόζει την καθορισμένη μετάφραση στον τοπικό γεωμετρικό μετασχηματισμό. Αυτή η μέθοδος προϋποθέτει τη μετάφραση στον μετασχηματισμό.
+Εφαρμόζει τη συγκεκριμένη μετάθεση στον τοπικό γεωμετρικό μετασχηματισμό. Αυτή η μέθοδος προσθέτει την μετάθεση στην αρχή του μετασχηματισμού.
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
@@ -16,20 +16,20 @@ public void TranslateTransform(float dx, float dy)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| dx | Single | Η τιμή της μετάφρασης σε x. |
-| dy | Single | Η αξία της μετάφρασης σε y. |
+| dx | Single | Η τιμή της μετάφρασης στον άξονα x. |
+| dy | Single | Η τιμή της μετάφρασης στον άξονα y. |
 
 ### Δείτε επίσης
 
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-Εφαρμόζει την καθορισμένη μετάφραση στον τοπικό γεωμετρικό μετασχηματισμό με την καθορισμένη σειρά.
+Εφαρμόζει τη συγκεκριμένη μετάθεση στον τοπικό γεωμετρικό μετασχηματισμό με την καθορισμένη σειρά.
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void TranslateTransform(float dx, float dy, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| dx | Single | Η τιμή της μετάφρασης σε x. |
-| dy | Single | Η αξία της μετάφρασης σε y. |
-| order | MatrixOrder | Η σειρά (προσάρτηση ή προσθήκη) με την οποία θα εφαρμοστεί η μετάφραση. |
+| dx | Single | Η τιμή της μετάφρασης στον άξονα x. |
+| dy | Single | Η τιμή της μετάφρασης στον άξονα y. |
+| τάξη | MatrixOrder | Η τάξη (πρόσθεση ή προσάρτηση) με την οποία εφαρμόζεται η μετάφραση. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

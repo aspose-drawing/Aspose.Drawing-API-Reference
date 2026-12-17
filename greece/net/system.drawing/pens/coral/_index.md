@@ -1,28 +1,28 @@
 ---
-title: Pens.Coral
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το κοράλλιPen .
+title: "Pens.Coral"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το κοραλί Pen"
 type: docs
 weight: 170
 url: /el/net/system.drawing/pens/coral/
 ---
 ## Pens.Coral property
 
-Παίρνει το κοράλλιPen .
+Λαμβάνει το κοραλί Pen.
 
 ```csharp
 public static Pen Coral { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το κοράλλιPen .
+Το κοραλί Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

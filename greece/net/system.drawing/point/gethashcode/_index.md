@@ -1,27 +1,27 @@
 ---
-title: Point.GetHashCode
-second_title: Aspose.Drawing for .NET API Reference
-description: Point μέθοδος. Επιστρέφει έναν κωδικό κατακερματισμού για αυτόPoint .
+title: "Point.GetHashCode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Point. Επιστρέφει έναν κωδικό κατακερματισμού για αυτό το Point."
 type: docs
 weight: 120
 url: /el/net/system.drawing/point/gethashcode/
 ---
 ## Point.GetHashCode method
 
-Επιστρέφει έναν κωδικό κατακερματισμού για αυτόPoint .
+Επιστρέφει έναν κωδικό κατακερματισμού για αυτό το Point.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια ακέραια τιμή που καθορίζει μια τιμή κατακερματισμού για αυτόPoint .
+Μια ακέραια τιμή που καθορίζει μια τιμή κατακερματισμού για αυτό το Point.
 
 ### Δείτε επίσης
 
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

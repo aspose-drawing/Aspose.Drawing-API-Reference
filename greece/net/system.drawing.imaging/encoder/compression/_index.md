@@ -1,14 +1,14 @@
 ---
-title: Encoder.Compression
-second_title: Aspose.Drawing for .NET API Reference
-description: Encoder πεδίο. ΑνEncoder αντικείμενο που έχει αρχικοποιηθεί με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων compression .
+title: "Encoder.Compression"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Πεδίο Encoder. Ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων συμπίεσης"
 type: docs
 weight: 40
 url: /el/net/system.drawing.imaging/encoder/compression/
 ---
 ## Encoder.Compression field
 
-ΑνEncoder αντικείμενο που έχει αρχικοποιηθεί με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων compression .
+Ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρου συμπίεσης.
 
 ```csharp
 public static readonly Encoder Compression;
@@ -17,7 +17,7 @@ public static readonly Encoder Compression;
 ### Δείτε επίσης
 
 * class [Encoder](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoder/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

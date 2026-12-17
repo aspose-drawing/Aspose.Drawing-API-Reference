@@ -1,14 +1,14 @@
 ---
-title: ImageAttributes.Dispose
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes μέθοδος. Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόImageAttributes αντικείμενο.
+title: "ImageAttributes.Dispose"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ImageAttributes method. Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το αντικείμενο ImageAttributes."
 type: docs
 weight: 120
 url: /el/net/system.drawing.imaging/imageattributes/dispose/
 ---
 ## ImageAttributes.Dispose method
 
-Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόImageAttributes αντικείμενο.
+Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το αντικείμενο ImageAttributes.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Δείτε επίσης
 
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

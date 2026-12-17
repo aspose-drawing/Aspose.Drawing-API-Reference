@@ -1,28 +1,28 @@
 ---
-title: RectangleF.Location
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF ιδιοκτησία. Λαμβάνει ή ορίζει τις συντεταγμένες της επάνω αριστερής γωνίας αυτούRectangleF δομή.
+title: "RectangleF.Location"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα RectangleF. Λαμβάνει ή ορίζει τις συντεταγμένες της επάνω αριστερής γωνίας αυτής της δομής RectangleF."
 type: docs
 weight: 110
 url: /el/net/system.drawing/rectanglef/location/
 ---
 ## RectangleF.Location property
 
-Λαμβάνει ή ορίζει τις συντεταγμένες της επάνω αριστερής γωνίας αυτούRectangleF δομή.
+Λαμβάνει ή ορίζει τις συντεταγμένες της επάνω αριστερής γωνίας αυτής της δομής RectangleF.
 
 ```csharp
 public PointF Location { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑPointF που αντιπροσωπεύει την επάνω αριστερή γωνία αυτούRectangleF δομή.
+Ένα PointF που αντιπροσωπεύει την επάνω αριστερή γωνία αυτής της δομής RectangleF.
 
 ### Δείτε επίσης
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

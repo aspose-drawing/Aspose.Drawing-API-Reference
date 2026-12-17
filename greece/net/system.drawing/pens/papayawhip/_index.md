@@ -1,28 +1,28 @@
 ---
-title: Pens.PapayaWhip
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μαστίγιο παπάγιαPen .
+title: "Pens.PapayaWhip"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το παπάγια λευκό Στυλό"
 type: docs
 weight: 1070
 url: /el/net/system.drawing/pens/papayawhip/
 ---
 ## Pens.PapayaWhip property
 
-Παίρνει το μαστίγιο παπάγιαPen .
+Λαμβάνει το στυλό papaya whip.
 
 ```csharp
 public static Pen PapayaWhip { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μαστίγιο παπάγιαPen .
+Το παπάγια λευκό Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

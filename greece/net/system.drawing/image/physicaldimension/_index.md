@@ -1,7 +1,7 @@
 ---
-title: Image.PhysicalDimension
-second_title: Aspose.Drawing for .NET API Reference
-description: Image ιδιοκτησία. Λαμβάνει το πλάτος και το ύψος αυτής της εικόνας.
+title: "Image.PhysicalDimension"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Image. Λαμβάνει το πλάτος και το ύψος αυτής της εικόνας"
 type: docs
 weight: 90
 url: /el/net/system.drawing/image/physicaldimension/
@@ -14,15 +14,15 @@ url: /el/net/system.drawing/image/physicaldimension/
 public SizeF PhysicalDimension { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΑSizeF δομή που αντιπροσωπεύει το πλάτος και το ύψος αυτούImage .
+Μια δομή SizeF που αντιπροσωπεύει το πλάτος και το ύψος αυτής της Image.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../../sizef/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

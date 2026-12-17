@@ -1,27 +1,27 @@
 ---
-title: FrameDimension.ToString
-second_title: Aspose.Drawing for .NET API Reference
-description: FrameDimension μέθοδος. Μετατρέπει αυτόFrameDimension αντικείμενο σε μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο.
+title: "FrameDimension.ToString"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος FrameDimension. Μετατρέπει αυτό το αντικείμενο FrameDimension σε μια αναγνώσιμη από άνθρωπο συμβολοσειρά"
 type: docs
 weight: 80
 url: /el/net/system.drawing.imaging/framedimension/tostring/
 ---
 ## FrameDimension.ToString method
 
-Μετατρέπει αυτόFrameDimension αντικείμενο σε μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο.
+Μετατρέπει αυτό το αντικείμενο FrameDimension σε μια αναγνώσιμη από άνθρωπο συμβολοσειρά.
 
 ```csharp
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια συμβολοσειρά που αντιπροσωπεύει αυτόFrameDimension αντικείμενο.
+Μια συμβολοσειρά που αντιπροσωπεύει αυτό το αντικείμενο FrameDimension.
 
 ### Δείτε επίσης
 
 * class [FrameDimension](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../framedimension/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Image.FromHbitmap
-second_title: Aspose.Drawing for .NET API Reference
-description: Image μέθοδος. Δημιουργεί έναBitmap από μια λαβή σε ένα bitmap GDI.
+title: "Image.FromHbitmap"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Image. Δημιουργεί ένα Bitmap από ένα handle σε ένα GDI bitmap"
 type: docs
 weight: 300
 url: /el/net/system.drawing/image/fromhbitmap/
 ---
 ## Image.FromHbitmap method
 
-Δημιουργεί έναBitmap από μια λαβή σε ένα bitmap GDI.
+Δημιουργεί ένα Bitmap από μια αναφορά σε bitmap GDI.
 
 ```csharp
 public static Bitmap FromHbitmap(IntPtr hbitmap)
@@ -16,17 +16,17 @@ public static Bitmap FromHbitmap(IntPtr hbitmap)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| hbitmap | IntPtr | Η λαβή bitmap GDI από την οποία θα δημιουργηθεί τοBitmap . |
+| hbitmap | IntPtr | Το GDI bitmap handle από το οποίο δημιουργείται το Bitmap. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οBitmap αυτή η μέθοδος δημιουργεί.
+Το Bitmap που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * class [Bitmap](../../bitmap/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

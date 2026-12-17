@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.AddPie
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath μέθοδος. Προσθέτει το περίγραμμα ενός σχήματος πίτας σε αυτό το μονοπάτι.
+title: "GraphicsPath.AddPie"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPath. Προσθέτει το περίγραμμα ενός σχήματος πίτας σε αυτή τη διαδρομή."
 type: docs
 weight: 160
 url: /el/net/system.drawing.drawing2d/graphicspath/addpie/
 ---
 ## AddPie(Rectangle, float, float) {#addpie_1}
 
-Προσθέτει το περίγραμμα ενός σχήματος πίτας σε αυτό το μονοπάτι.
+Προσθέτει το περίγραμμα ενός σχήματος πίτας σε αυτή τη path.
 
 ```csharp
 public void AddPie(Rectangle rect, float startAngle, float sweepAngle)
@@ -16,22 +16,22 @@ public void AddPie(Rectangle rect, float startAngle, float sweepAngle)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | Ένα ορθογώνιο που αντιπροσωπεύει το οριοθετημένο ορθογώνιο που ορίζει την έλλειψη από την οποία έχει σχεδιαστεί η πίτα. |
-| startAngle | Single | Η γωνία εκκίνησης για το τμήμα πίτας, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x. |
-| sweepAngle | Single | Η γωνία μεταξύ startAngle και του τέλους του τμήματος πίτας, μετρημένη σε μοίρες δεξιόστροφα από την startAngle. |
+| rect | Rectangle | Ένα Rectangle που αντιπροσωπεύει το περιβάλλον rectangle που ορίζει την ellipse από την οποία σχεδιάζεται η πίτα. |
+| startAngle | Single | Η αρχική γωνία για το τμήμα της πίτας, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x. |
+| sweepAngle | Single | Η γωνία μεταξύ startAngle και του τέλους του τμήματος της πίτας, μετρημένη σε μοίρες δεξιόστροφα από το startAngle. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddPie(float, float, float, float, float, float) {#addpie}
 
-Προσθέτει το περίγραμμα ενός σχήματος πίτας σε αυτό το μονοπάτι.
+Προσθέτει το περίγραμμα ενός σχήματος πίτας σε αυτή τη path.
 
 ```csharp
 public void AddPie(float x, float y, float width, float height, float startAngle, float sweepAngle)
@@ -39,17 +39,17 @@ public void AddPie(float x, float y, float width, float height, float startAngle
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Single | Η συντεταγμένη x της επάνω αριστερής γωνίας του οριοθετημένου ορθογωνίου που ορίζει την έλλειψη από την οποία έχει σχεδιαστεί η πίτα. |
-| y | Single | Η συντεταγμένη y της επάνω αριστερής γωνίας του οριοθετημένου ορθογωνίου που ορίζει την έλλειψη από την οποία έχει σχεδιαστεί η πίτα. |
-| width | Single | Το πλάτος του οριοθετημένου ορθογωνίου που ορίζει την έλλειψη από την οποία σχεδιάζεται η πίτα. |
-| height | Single | Το ύψος του οριοθετημένου ορθογωνίου που ορίζει την έλλειψη από την οποία έχει σχεδιαστεί η πίτα. |
-| startAngle | Single | Η γωνία εκκίνησης για το τμήμα πίτας, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x. |
-| sweepAngle | Single | Η γωνία μεταξύ startAngle και τέλους του τμήματος πίτας, μετρημένη σε μοίρες δεξιόστροφα από την startAngle. |
+| x | Single | Η συντεταγμένη x της επάνω αριστερής γωνίας του περιβάλλοντος rectangle που ορίζει την ellipse από την οποία σχεδιάζεται η πίτα. |
+| y | Single | Η συντεταγμένη y της επάνω αριστερής γωνίας του περιβάλλοντος rectangle που ορίζει την ellipse από την οποία σχεδιάζεται η πίτα. |
+| πλάτος | Single | Το πλάτος του περιβάλλοντος rectangle που ορίζει την ellipse από την οποία σχεδιάζεται η πίτα. |
+| ύψος | Single | Το ύψος του περιβάλλοντος rectangle που ορίζει την ellipse από την οποία σχεδιάζεται η πίτα. |
+| startAngle | Single | Η αρχική γωνία για το τμήμα της πίτας, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x. |
+| sweepAngle | Single | Η γωνία μεταξύ startAngle και του τέλους του τμήματος της πίτας, μετρημένη σε μοίρες δεξιόστροφα από το startAngle. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

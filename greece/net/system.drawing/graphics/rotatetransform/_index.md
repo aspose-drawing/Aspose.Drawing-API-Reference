@@ -1,14 +1,14 @@
 ---
-title: Graphics.RotateTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Εφαρμόζει την καθορισμένη περιστροφή στον πίνακα μετασχηματισμού αυτούGraphics .
+title: "Graphics.RotateTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Εφαρμόζει την καθορισμένη περιστροφή στον πίνακα μετασχηματισμού αυτού του Graphics"
 type: docs
 weight: 680
 url: /el/net/system.drawing/graphics/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Εφαρμόζει την καθορισμένη περιστροφή στον πίνακα μετασχηματισμού αυτούGraphics .
+Εφαρμόζει την καθορισμένη περιστροφή στον πίνακα μετασχηματισμού αυτού του Graphics.
 
 ```csharp
 public void RotateTransform(float angle)
@@ -16,19 +16,19 @@ public void RotateTransform(float angle)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Γωνία περιστροφής σε μοίρες. |
+| γωνία | Single | Γωνία περιστροφής σε μοίρες. |
 
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-Εφαρμόζει την καθορισμένη περιστροφή στον πίνακα μετασχηματισμού αυτούGraphics με την καθορισμένη σειρά.
+Εφαρμόζει την καθορισμένη περιστροφή στον πίνακα μετασχηματισμού αυτού του Graphics με την καθορισμένη σειρά.
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
@@ -36,14 +36,14 @@ public void RotateTransform(float angle, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Γωνία περιστροφής σε μοίρες. |
-| order | MatrixOrder | Μέλος τουMatrixOrder απαρίθμηση που καθορίζει εάν η περιστροφή είναι appended ή prepended στον μετασχηματισμό πίνακα. |
+| γωνία | Single | Γωνία περιστροφής σε μοίρες. |
+| τάξη | MatrixOrder | Μέλος της απαρίθμησης MatrixOrder που καθορίζει αν η περιστροφή προστίθεται ή προσαρτάται στον μετασχηματισμό του πίνακα. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

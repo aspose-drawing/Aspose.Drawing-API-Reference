@@ -1,14 +1,14 @@
 ---
-title: Metafile.GetMetafileHeader
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile μέθοδος. Επιστρέφει τοMetafileHeader που σχετίζονται με το καθορισμένοMetafile .
+title: "Metafile.GetMetafileHeader"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Metafile. Επιστρέφει το MetafileHeader που σχετίζεται με το καθορισμένο Metafile"
 type: docs
 weight: 160
 url: /el/net/system.drawing.imaging/metafile/getmetafileheader/
 ---
 ## GetMetafileHeader(Stream) {#getmetafileheader}
 
-Επιστρέφει τοMetafileHeader που σχετίζονται με το καθορισμένοMetafile .
+Επιστρέφει το MetafileHeader που σχετίζεται με το καθορισμένο Metafile.
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(Stream stream)
@@ -16,24 +16,24 @@ public static MetafileHeader GetMetafileHeader(Stream stream)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | ΕΝΑStream που περιέχει τοMetafile για το οποίο ανακτάται μια κεφαλίδα. |
+| stream | Stream | Ένα Stream που περιέχει το Metafile για το οποίο ανακτάται μια κεφαλίδα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΤοMetafileHeader που σχετίζονται με το καθορισμένοMetafile .
+Το MetafileHeader που σχετίζεται με το καθορισμένο Metafile.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader(string) {#getmetafileheader_1}
 
-Επιστρέφει τοMetafileHeader που σχετίζονται με το καθορισμένοMetafile .
+Επιστρέφει το MetafileHeader που σχετίζεται με το καθορισμένο Metafile.
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(string fileName)
@@ -41,38 +41,38 @@ public static MetafileHeader GetMetafileHeader(string fileName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| fileName | String | ΕΝΑString που περιέχει το όνομα τουMetafile για το οποίο ανακτάται μια κεφαλίδα. |
+| fileName | String | Ένα String που περιέχει το όνομα του Metafile για το οποίο ανακτάται μια κεφαλίδα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΤοMetafileHeader που σχετίζονται με το καθορισμένοMetafile .
+Το MetafileHeader που σχετίζεται με το καθορισμένο Metafile.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader()
 
-Επιστρέφει τοMetafileHeader συνδέονται με αυτόMetafile .
+Επιστρέφει το MetafileHeader που σχετίζεται με αυτό το Metafile.
 
 ```csharp
 public MetafileHeader GetMetafileHeader()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οMetafileHeader συνδέονται με αυτόMetafile.
+Το MetafileHeader που σχετίζεται με αυτό το Metafile.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

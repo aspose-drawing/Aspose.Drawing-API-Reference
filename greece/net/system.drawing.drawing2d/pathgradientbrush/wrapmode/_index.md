@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.WrapMode
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει αWrapMode που υποδεικνύει τη λειτουργία αναδίπλωσης για αυτόPathGradientBrush .
+title: "PathGradientBrush.WrapMode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush property. Λαμβάνει ή ορίζει ένα WrapMode που υποδεικνύει τη λειτουργία περιτύλιξης για αυτό το PathGradientBrush"
 type: docs
 weight: 100
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/wrapmode/
 ---
 ## PathGradientBrush.WrapMode property
 
-Λαμβάνει ή ορίζει αWrapMode που υποδεικνύει τη λειτουργία αναδίπλωσης για αυτόPathGradientBrush .
+Αποκτά ή ορίζει ένα WrapMode που υποδεικνύει τη λειτουργία περιτύλιξης για αυτό το PathGradientBrush.
 
 ```csharp
 public WrapMode WrapMode { get; set; }
@@ -18,7 +18,7 @@ public WrapMode WrapMode { get; set; }
 
 * enum [WrapMode](../../wrapmode/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

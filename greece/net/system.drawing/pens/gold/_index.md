@@ -1,28 +1,28 @@
 ---
-title: Pens.Gold
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το χρυσόPen .
+title: "Pens.Gold"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το στυλό gold"
 type: docs
 weight: 490
 url: /el/net/system.drawing/pens/gold/
 ---
 ## Pens.Gold property
 
-Παίρνει το χρυσόPen .
+Λαμβάνει το χρυσό Pen.
 
 ```csharp
 public static Pen Gold { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ο χρυσόςPen .
+Το στυλό gold.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

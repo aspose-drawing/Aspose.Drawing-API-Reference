@@ -1,28 +1,28 @@
 ---
-title: Brushes.GhostWhite
-second_title: Aspose.Drawing for .NET API Reference
-description: Brushes ιδιοκτησία. Παίρνει ένα σύστημα που ορίζεταιBrush αντικείμενο.
+title: "Brushes.GhostWhite"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Brushes. Λαμβάνει ένα αντικείμενο Brush ορισμένο από το σύστημα"
 type: docs
 weight: 480
 url: /el/net/system.drawing/brushes/ghostwhite/
 ---
 ## Brushes.GhostWhite property
 
-Παίρνει ένα σύστημα που ορίζεται[`Brush`](../../brush/) αντικείμενο.
+Λαμβάνει ένα αντικείμενο [`Brush`](../../brush/) ορισμένο από το σύστημα.
 
 ```csharp
 public static Brush GhostWhite { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑ[`Brush`](../../brush/) αντικείμενο ορίζεται σε χρώμα που ορίζεται από το σύστημα.
+Ένα αντικείμενο [`Brush`](../../brush/) ορισμένο σε χρώμα που ορίζεται από το σύστημα.
 
 ### Δείτε επίσης
 
 * class [Brush](../../brush/)
 * class [Brushes](../)
-* χώρος ονομάτων [System.Drawing](../../brushes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brushes/)
+* assembly [Aspose.Drawing](../../../)
 
 

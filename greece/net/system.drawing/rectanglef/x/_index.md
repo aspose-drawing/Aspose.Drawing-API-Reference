@@ -1,7 +1,7 @@
 ---
-title: RectangleF.X
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF ιδιοκτησία. Λαμβάνει ή ορίζει τη συντεταγμένη x της επάνω αριστερής γωνίας αυτής της δομής RectangleF.
+title: "RectangleF.X"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα RectangleF. Επιστρέφει ή ορίζει τη συντεταγμένη x της επάνω αριστερής γωνίας αυτής της δομής RectangleF."
 type: docs
 weight: 160
 url: /el/net/system.drawing/rectanglef/x/
@@ -17,7 +17,7 @@ public float X { get; set; }
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

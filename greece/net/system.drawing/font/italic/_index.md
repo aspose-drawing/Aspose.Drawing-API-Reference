@@ -1,14 +1,14 @@
 ---
-title: Font.Italic
-second_title: Aspose.Drawing for .NET API Reference
-description: Font ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει αν αυτόFont είναι πλάγιο.
+title: "Font.Italic"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Font. Επιστρέφει μια τιμή που υποδεικνύει εάν αυτή η γραμματοσειρά είναι πλάγια."
 type: docs
 weight: 80
 url: /el/net/system.drawing/font/italic/
 ---
 ## Font.Italic property
 
-Λαμβάνει μια τιμή που υποδεικνύει αν αυτόFont είναι πλάγιο.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η Font είναι πλάγια.
 
 ```csharp
 public bool Italic { get; }
@@ -17,7 +17,7 @@ public bool Italic { get; }
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

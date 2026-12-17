@@ -1,14 +1,14 @@
 ---
-title: Region.GetBounds
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Παίρνει έναRectangleF δομή που αντιπροσωπεύει ένα ορθογώνιο που το οριοθετείRegion στην επιφάνεια σχεδίασης του αGraphics αντικείμενο.
+title: "Region.GetBounds"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Λαμβάνει μια δομή RectangleF που αντιπροσωπεύει ένα ορθογώνιο που περιορίζει αυτήν τη Region στην επιφάνεια σχεδίασης ενός αντικειμένου Graphics"
 type: docs
 weight: 70
 url: /el/net/system.drawing/region/getbounds/
 ---
 ## Region.GetBounds method
 
-Παίρνει έναRectangleF δομή που αντιπροσωπεύει ένα ορθογώνιο που το οριοθετείRegion στην επιφάνεια σχεδίασης του αGraphics αντικείμενο.
+Λαμβάνει μια δομή RectangleF που αντιπροσωπεύει ένα ορθογώνιο που περιορίζει αυτό το Region στην επιφάνεια σχεδίασης ενός αντικειμένου Graphics.
 
 ```csharp
 public RectangleF GetBounds(Graphics g)
@@ -16,18 +16,18 @@ public RectangleF GetBounds(Graphics g)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| g | Graphics | οGraphics επί της οποίας αυτόRegion έχει συνταχθεί. |
+| g | Graphics | Το Graphics πάνω στο οποίο σχεδιάζεται αυτή η Region. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑRectangleF δομή που αντιπροσωπεύει το οριοθετημένο ορθογώνιο για this Region στην καθορισμένη επιφάνεια σχεδίασης.
+Μια δομή RectangleF που αντιπροσωπεύει το περιβάλλον ορθογώνιο για αυτήν τη Region στην καθορισμένη επιφάνεια σχεδίασης.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

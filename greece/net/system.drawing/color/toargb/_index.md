@@ -1,27 +1,27 @@
 ---
-title: Color.ToArgb
-second_title: Aspose.Drawing for .NET API Reference
-description: Color μέθοδος. Λαμβάνει την τιμή ARGB 32bit αυτής της δομής χρώματος.
+title: "Color.ToArgb"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Color. Λαμβάνει την 32-bit τιμή ARGB αυτής της δομής Color."
 type: docs
 weight: 1600
 url: /el/net/system.drawing/color/toargb/
 ---
 ## Color.ToArgb method
 
-Λαμβάνει την τιμή ARGB 32-bit αυτής της δομής χρώματος.
+Λαμβάνει την 32-bit τιμή ARGB αυτής της δομής Color.
 
 ```csharp
 public int ToArgb()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η τιμή ARGB 32-bit αυτού του χρώματος.
+Η 32-bit τιμή ARGB αυτού του Color.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

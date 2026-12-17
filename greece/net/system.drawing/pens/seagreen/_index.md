@@ -1,28 +1,28 @@
 ---
-title: Pens.SeaGreen
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Πρασινίζει τη θάλασσαPen .
+title: "Pens.SeaGreen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το πράσινο θάλασσας Pen"
 type: docs
 weight: 1200
 url: /el/net/system.drawing/pens/seagreen/
 ---
 ## Pens.SeaGreen property
 
-Πρασινίζει τη θάλασσαPen .
+Λαμβάνει το στυλό sea green.
 
 ```csharp
 public static Pen SeaGreen { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η θάλασσα πράσινηPen .
+Το πράσινο θάλασσας Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

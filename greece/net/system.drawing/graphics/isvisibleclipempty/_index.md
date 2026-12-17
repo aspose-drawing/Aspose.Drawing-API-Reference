@@ -1,27 +1,27 @@
 ---
-title: Graphics.IsVisibleClipEmpty
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν η περιοχή αποκοπής είναι ορατήGraphics είναι κενό.
+title: "Graphics.IsVisibleClipEmpty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Graphics. Λαμβάνει μια τιμή που υποδεικνύει εάν η ορατή περιοχή αποκοπής αυτού του Graphics είναι κενή."
 type: docs
 weight: 110
 url: /el/net/system.drawing/graphics/isvisibleclipempty/
 ---
 ## Graphics.IsVisibleClipEmpty property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν η περιοχή αποκοπής είναι ορατήGraphics είναι κενό.
+Λαμβάνει μια τιμή που υποδεικνύει εάν η ορατή περιοχή αποκοπής αυτού του Graphics είναι κενή.
 
 ```csharp
 public bool IsVisibleClipEmpty { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`αληθής` εάν το ορατό τμήμα της περιοχής αποκοπής αυτού[`Graphics`](../) είναι άδειο; σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν το ορατό τμήμα της περιοχής αποκοπής αυτού του [`Graphics`](../) είναι κενό· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

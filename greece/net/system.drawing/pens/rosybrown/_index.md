@@ -1,28 +1,28 @@
 ---
-title: Pens.RosyBrown
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ροζ καφέPen .
+title: "Pens.RosyBrown"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το στυλό rosy brown"
 type: docs
 weight: 1150
 url: /el/net/system.drawing/pens/rosybrown/
 ---
 ## Pens.RosyBrown property
 
-Παίρνει το ροζ καφέPen .
+Λαμβάνει το στυλό rosy brown.
 
 ```csharp
 public static Pen RosyBrown { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ροζ καστανόPen .
+Το στυλό rosy brown.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

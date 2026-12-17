@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawRectangle
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Σχεδιάζει ένα ορθογώνιο που καθορίζεται από ένα ζεύγος συντεταγμένων ένα πλάτος και ένα ύψος.
+title: "Graphics.DrawRectangle"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Σχεδιάζει ένα rectangle που καθορίζεται από ένα ζεύγος συντεταγμένων, ένα πλάτος και ένα ύψος."
 type: docs
 weight: 420
 url: /el/net/system.drawing/graphics/drawrectangle/
 ---
 ## DrawRectangle(Pen, int, int, int, int) {#drawrectangle}
 
-Σχεδιάζει ένα ορθογώνιο που καθορίζεται από ένα ζεύγος συντεταγμένων, ένα πλάτος και ένα ύψος.
+Σχεδιάζει ένα ορθογώνιο που καθορίζεται από ένα ζεύγος συντεταγμένων, πλάτος και ύψος.
 
 ```csharp
 public void DrawRectangle(Pen pen, int x, int y, int width, int height)
@@ -16,24 +16,24 @@ public void DrawRectangle(Pen pen, int x, int y, int width, int height)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Στυλό που καθορίζει το χρώμα, το πλάτος και το στυλ του ορθογωνίου. |
-| x | Int32 | Η συντεταγμένη x της επάνω αριστερής γωνίας του ορθογωνίου προς σχεδίαση. |
-| y | Int32 | Η συντεταγμένη y της επάνω αριστερής γωνίας του ορθογωνίου προς σχεδίαση. |
-| width | Int32 | Πλάτος του ορθογωνίου προς σχεδίαση. |
-| height | Int32 | Ύψος του ορθογωνίου προς σχεδίαση. |
+| pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ του rectangle. |
+| x | Int32 | Η x-συντεταγμένη της επάνω αριστερής γωνίας του rectangle προς σχεδίαση. |
+| y | Int32 | Η y-συντεταγμένη της επάνω αριστερής γωνίας του rectangle προς σχεδίαση. |
+| πλάτος | Int32 | Πλάτος του rectangle προς σχεδίαση. |
+| ύψος | Int32 | Ύψος του rectangle προς σχεδίαση. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawRectangle(Pen, Rectangle) {#drawrectangle_2}
 
-Σχεδιάζει ένα ορθογώνιο που καθορίζεται από μια δομή Ορθογώνιο.
+Σχεδιάζει ένα ορθογώνιο που καθορίζεται από μια δομή Rectangle.
 
 ```csharp
 public void DrawRectangle(Pen pen, Rectangle rect)
@@ -41,22 +41,22 @@ public void DrawRectangle(Pen pen, Rectangle rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Ένα στυλό που καθορίζει το χρώμα, το πλάτος και το στυλ του ορθογωνίου. |
-| rect | Rectangle | Μια ορθογώνια δομή που αντιπροσωπεύει το ορθογώνιο προς σχεδίαση. |
+| pen | Pen | Ένα Pen που καθορίζει το χρώμα, το πλάτος και το στυλ του rectangle. |
+| rect | Rectangle | Μια δομή Rectangle που αντιπροσωπεύει το rectangle προς σχεδίαση. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawRectangle(Pen, float, float, float, float) {#drawrectangle_1}
 
-Σχεδιάζει ένα ορθογώνιο που καθορίζεται από ένα ζεύγος συντεταγμένων, ένα πλάτος και ένα ύψος.
+Σχεδιάζει ένα ορθογώνιο που καθορίζεται από ένα ζεύγος συντεταγμένων, πλάτος και ύψος.
 
 ```csharp
 public void DrawRectangle(Pen pen, float x, float y, float width, float height)
@@ -64,17 +64,17 @@ public void DrawRectangle(Pen pen, float x, float y, float width, float height)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Ένα στυλό που καθορίζει το χρώμα, το πλάτος και το στυλ του ορθογωνίου. |
-| x | Single | Η συντεταγμένη x της επάνω αριστερής γωνίας του ορθογωνίου προς σχεδίαση. |
-| y | Single | Η συντεταγμένη y της επάνω αριστερής γωνίας του ορθογωνίου προς σχεδίαση. |
-| width | Single | Το πλάτος του ορθογωνίου προς σχεδίαση. |
-| height | Single | Το ύψος του ορθογωνίου προς σχεδίαση. |
+| pen | Pen | Ένα Pen που καθορίζει το χρώμα, το πλάτος και το στυλ του rectangle. |
+| x | Single | Η x-συντεταγμένη της επάνω αριστερής γωνίας του rectangle προς σχεδίαση. |
+| y | Single | Η y-συντεταγμένη της επάνω αριστερής γωνίας του rectangle προς σχεδίαση. |
+| πλάτος | Single | Το πλάτος του rectangle προς σχεδίαση. |
+| ύψος | Single | Το ύψος του rectangle προς σχεδίαση. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

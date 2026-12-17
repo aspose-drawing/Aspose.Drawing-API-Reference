@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Id
-second_title: Aspose.Drawing for .NET API Reference
-description: PropertyItem ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό της ιδιότητας.
+title: "PropertyItem.Id"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PropertyItem. Λαμβάνει ή ορίζει το ID της ιδιότητας"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/propertyitem/id/
 ---
 ## PropertyItem.Id property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό της ιδιότητας.
+Αποκτά ή ορίζει το ID της ιδιότητας.
 
 ```csharp
 public int Id { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο ακέραιος αριθμός που αντιπροσωπεύει το αναγνωριστικό της ιδιότητας.
+Ο ακέραιος που αντιπροσωπεύει το ID της ιδιότητας.
 
 ### Δείτε επίσης
 
 * class [PropertyItem](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../propertyitem/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

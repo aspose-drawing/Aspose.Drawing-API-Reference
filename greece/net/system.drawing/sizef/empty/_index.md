@@ -1,14 +1,14 @@
 ---
-title: SizeF.Empty
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF πεδίο. Παίρνει έναSizeF δομή που έχει αHeight καιWidth τιμή 0.
+title: "SizeF.Empty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Πεδίο SizeF. Λαμβάνει μια δομή SizeF που έχει τιμές Height και Width ίσες με 0"
 type: docs
 weight: 20
 url: /el/net/system.drawing/sizef/empty/
 ---
 ## SizeF.Empty field
 
-Παίρνει έναSizeF δομή που έχει αHeight καιWidth τιμή 0.
+Λαμβάνει μια δομή SizeF που έχει τιμές Ύψος και Πλάτος ίσες με 0.
 
 ```csharp
 public static readonly SizeF Empty;
@@ -17,7 +17,7 @@ public static readonly SizeF Empty;
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

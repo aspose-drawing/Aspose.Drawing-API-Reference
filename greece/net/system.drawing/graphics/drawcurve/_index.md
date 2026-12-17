@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawCurve
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Σχεδιάζει έναν βασικό spline μέσα από έναν καθορισμένο πίνακαPointF δομές.
+title: "Graphics.DrawCurve"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Σχεδιάζει μια καρδινική καμπύλη μέσω ενός καθορισμένου πίνακα δομών PointF."
 type: docs
 weight: 300
 url: /el/net/system.drawing/graphics/drawcurve/
 ---
 ## DrawCurve(Pen, PointF[]) {#drawcurve}
 
-Σχεδιάζει έναν βασικό spline μέσα από έναν καθορισμένο πίνακαPointF δομές.
+Σχεδιάζει μια καρδινική spline μέσω ενός καθορισμένου πίνακα δομών PointF.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points)
@@ -17,21 +17,21 @@ public void DrawCurve(Pen pen, PointF[] points)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της καμπύλης. |
-| points | PointF[] | Συστοιχία απόPointF δομές που ορίζουν το spline. |
+| σημεία | PointF[] | Πίνακας δομών PointF που ορίζουν την καμπύλη. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[]) {#drawcurve_4}
 
-Σχεδιάζει έναν βασικό spline μέσα από έναν καθορισμένο πίνακαPoint δομές.
+Σχεδιάζει μια καρδινική spline μέσω ενός καθορισμένου πίνακα δομών Point.
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points)
@@ -40,21 +40,21 @@ public void DrawCurve(Pen pen, Point[] points)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της καμπύλης. |
-| points | Point[] | Συστοιχία απόPoint δομές που ορίζουν το spline. |
+| σημεία | Point[] | Πίνακας δομών Point που ορίζουν την καμπύλη. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], float) {#drawcurve_6}
 
-Σχεδιάζει έναν βασικό spline μέσα από έναν καθορισμένο πίνακαPoint δομές που χρησιμοποιούν μια καθορισμένη τάση.
+Σχεδιάζει μια καρδινική spline μέσω ενός καθορισμένου πίνακα δομών Point χρησιμοποιώντας μια καθορισμένη τάση.
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, float tension)
@@ -63,22 +63,22 @@ public void DrawCurve(Pen pen, Point[] points, float tension)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της καμπύλης. |
-| points | Point[] | Συστοιχία απόPoint δομές που ορίζουν το spline. |
-| tension | Single | Τιμή μεγαλύτερη ή ίση με 0,0F που καθορίζει την τάση της καμπύλης. |
+| σημεία | Point[] | Πίνακας δομών Point που ορίζουν την καμπύλη. |
+| tension | Single | Τιμή μεγαλύτερη ή ίση με 0.0F που καθορίζει την ένταση της καμπύλης. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int) {#drawcurve_1}
 
-Σχεδιάζει έναν βασικό spline μέσα από έναν καθορισμένο πίνακαPointF κατασκευές που χρησιμοποιούν μια καθορισμένη τάση. Το σχέδιο αρχίζει με μετατόπιση από την αρχή του πίνακα.
+Σχεδιάζει μια καρδινική spline μέσω ενός καθορισμένου πίνακα δομών PointF χρησιμοποιώντας μια καθορισμένη τάση. Η σχεδίαση ξεκινά με μετατόπιση από την αρχή του πίνακα.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments)
@@ -87,23 +87,23 @@ public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της καμπύλης. |
-| points | PointF[] | Συστοιχία απόPointF δομές που ορίζουν το spline. |
-| offset | Int32 | Μετατόπιση από το πρώτο στοιχείο του πίνακα της παραμέτρου των σημείων στο σημείο εκκίνησης στην καμπύλη. |
-| numberOfSegments | Int32 | Αριθμός τμημάτων μετά το σημείο εκκίνησης που πρέπει να συμπεριληφθούν στην καμπύλη. |
+| σημεία | PointF[] | Πίνακας δομών PointF που ορίζουν την καμπύλη. |
+| offset | Int32 | Μετατόπιση από το πρώτο στοιχείο του πίνακα της παραμέτρου points προς το αρχικό σημείο της καμπύλης. |
+| numberOfSegments | Int32 | Αριθμός τμημάτων μετά το αρχικό σημείο που θα συμπεριληφθούν στην καμπύλη. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int, float) {#drawcurve_2}
 
-Σχεδιάζει έναν βασικό spline μέσα από έναν καθορισμένο πίνακαPointF κατασκευές που χρησιμοποιούν μια καθορισμένη τάση. Το σχέδιο αρχίζει με μετατόπιση από την αρχή του πίνακα.
+Σχεδιάζει μια καρδινική spline μέσω ενός καθορισμένου πίνακα δομών PointF χρησιμοποιώντας μια καθορισμένη τάση. Η σχεδίαση ξεκινά με μετατόπιση από την αρχή του πίνακα.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments, float tension)
@@ -112,24 +112,24 @@ public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της καμπύλης. |
-| points | PointF[] | Συστοιχία απόPointF δομές που ορίζουν το spline. |
-| offset | Int32 | Μετατόπιση από το πρώτο στοιχείο του πίνακα της παραμέτρου των σημείων στο σημείο εκκίνησης στην καμπύλη. |
-| numberOfSegments | Int32 | Αριθμός τμημάτων μετά το σημείο εκκίνησης που πρέπει να συμπεριληφθούν στην καμπύλη. |
-| tension | Single | Τιμή μεγαλύτερη ή ίση με 0,0F που καθορίζει την τάση της καμπύλης. |
+| σημεία | PointF[] | Πίνακας δομών PointF που ορίζουν την καμπύλη. |
+| offset | Int32 | Μετατόπιση από το πρώτο στοιχείο του πίνακα της παραμέτρου points προς το αρχικό σημείο της καμπύλης. |
+| numberOfSegments | Int32 | Αριθμός τμημάτων μετά το αρχικό σημείο που θα συμπεριληφθούν στην καμπύλη. |
+| tension | Single | Τιμή μεγαλύτερη ή ίση με 0.0F που καθορίζει την ένταση της καμπύλης. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], int, int, float) {#drawcurve_5}
 
-Σχεδιάζει έναν βασικό spline μέσα από έναν καθορισμένο πίνακαPoint κατασκευές που χρησιμοποιούν μια καθορισμένη τάση. Το σχέδιο αρχίζει με μετατόπιση από την αρχή του πίνακα.
+Σχεδιάζει μια καρδινική spline μέσω ενός καθορισμένου πίνακα δομών Point χρησιμοποιώντας μια καθορισμένη τάση. Η σχεδίαση ξεκινά με μετατόπιση από την αρχή του πίνακα.
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, int offset, int numberOfSegments, float tension)
@@ -138,24 +138,24 @@ public void DrawCurve(Pen pen, Point[] points, int offset, int numberOfSegments,
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της καμπύλης. |
-| points | Point[] | Συστοιχία απόPoint δομές που ορίζουν το spline. |
-| offset | Int32 | Μετατόπιση από το πρώτο στοιχείο του πίνακα της παραμέτρου των σημείων στο σημείο εκκίνησης στην καμπύλη. |
-| numberOfSegments | Int32 | Αριθμός τμημάτων μετά το σημείο εκκίνησης που πρέπει να συμπεριληφθούν στην καμπύλη. |
-| tension | Single | Τιμή μεγαλύτερη ή ίση με 0,0F που καθορίζει την τάση της καμπύλης. |
+| σημεία | Point[] | Πίνακας δομών Point που ορίζουν την καμπύλη. |
+| offset | Int32 | Μετατόπιση από το πρώτο στοιχείο του πίνακα της παραμέτρου points προς το αρχικό σημείο της καμπύλης. |
+| numberOfSegments | Int32 | Αριθμός τμημάτων μετά το αρχικό σημείο που θα συμπεριληφθούν στην καμπύλη. |
+| tension | Single | Τιμή μεγαλύτερη ή ίση με 0.0F που καθορίζει την ένταση της καμπύλης. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], float) {#drawcurve_3}
 
-Σχεδιάζει έναν βασικό spline μέσα από έναν καθορισμένο πίνακαPointF δομές που χρησιμοποιούν μια καθορισμένη τάση.
+Σχεδιάζει μια καρδινική spline μέσω ενός καθορισμένου πίνακα δομών PointF χρησιμοποιώντας μια καθορισμένη τάση.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, float tension)
@@ -164,15 +164,15 @@ public void DrawCurve(Pen pen, PointF[] points, float tension)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της καμπύλης. |
-| points | PointF[] | Συστοιχία απόPointF δομές που ορίζουν το spline. |
-| tension | Single | Τιμή μεγαλύτερη ή ίση με 0,0F που καθορίζει την τάση της καμπύλης. |
+| σημεία | PointF[] | Πίνακας δομών PointF που ορίζουν την καμπύλη. |
+| tension | Single | Τιμή μεγαλύτερη ή ίση με 0.0F που καθορίζει την ένταση της καμπύλης. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

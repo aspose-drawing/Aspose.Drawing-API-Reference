@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.CopyData
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPathIterator μέθοδος. Αντιγράφει την ιδιότητα GraphicsPath.PathPoints και την ιδιότητα GraphicsPath.PathTypes arrays των συσχετισμένωνGraphicsPath στους δύο καθορισμένους πίνακες.
+title: "GraphicsPathIterator.CopyData"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPathIterator. Αντιγράφει τις ιδιότητες GraphicsPath.PathPoints και GraphicsPath.PathTypes του συσχετισμένου GraphicsPath σε δύο καθορισμένους πίνακες."
 type: docs
 weight: 40
 url: /el/net/system.drawing.drawing2d/graphicspathiterator/copydata/
 ---
 ## GraphicsPathIterator.CopyData method
 
-Αντιγράφει την ιδιότητα GraphicsPath.PathPoints και την ιδιότητα GraphicsPath.PathTypes arrays των συσχετισμένων[`GraphicsPath`](../../graphicspath/) στους δύο καθορισμένους πίνακες.
+Αντιγράφει τις ιδιότητες GraphicsPath.PathPoints και GraphicsPath.PathTypes του συσχετισμένου [`GraphicsPath`](../../graphicspath/) σε δύο καθορισμένους πίνακες.
 
 ```csharp
 public int CopyData(ref PointF[] points, ref byte[] types, int startIndex, int endIndex)
@@ -16,20 +16,20 @@ public int CopyData(ref PointF[] points, ref byte[] types, int startIndex, int e
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| points | PointF[]& | Κατά την επιστροφή, περιέχει έναν πίνακα δομών System.Drawing.PointF που αντιπροσωπεύει τα σημεία στη διαδρομή. |
-| types | Byte[]& | Κατά την επιστροφή, περιέχει έναν πίνακα byte που αντιπροσωπεύει τους τύπους σημείων στη διαδρομή. |
-| startIndex | Int32 | Καθορίζει τον αρχικό δείκτη των πινάκων. |
-| endIndex | Int32 | Καθορίζει τον τελικό δείκτη των πινάκων. |
+| σημεία | PointF[]& | Κατά την επιστροφή, περιέχει έναν πίνακα δομών System.Drawing.PointF που αντιπροσωπεύει τα σημεία στη διαδρομή. |
+| τύποι | Byte[]& | Κατά την επιστροφή, περιέχει έναν πίνακα byte που αντιπροσωπεύει τους τύπους των σημείων στη διαδρομή. |
+| startIndex | Int32 | Καθορίζει το αρχικό ευρετήριο των πινάκων. |
+| endIndex | Int32 | Καθορίζει το τελικό ευρετήριο των πινάκων. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο αριθμός των σημείων που αντιγράφηκαν.
+Ο αριθμός των αντιγραμμένων σημείων.
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPathIterator](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

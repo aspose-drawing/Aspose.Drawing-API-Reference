@@ -1,27 +1,27 @@
 ---
-title: ImageAttributes.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούImageAttributes αντικείμενο.
+title: "ImageAttributes.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ImageAttributes. Δημιουργεί ένα ακριβές αντίγραφο αυτού του αντικειμένου ImageAttributes"
 type: docs
 weight: 110
 url: /el/net/system.drawing.imaging/imageattributes/clone/
 ---
 ## ImageAttributes.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτούImageAttributes αντικείμενο.
+Δημιουργεί ένα ακριβές αντίγραφο αυτού του αντικειμένου ImageAttributes.
 
 ```csharp
 public object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οImageAttributes αντικείμενο που δημιουργεί αυτή η κλάση, cast ως αντικείμενο.
+Το αντικείμενο ImageAttributes που δημιουργεί αυτή η κλάση, μετατρεπόμενο σε αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

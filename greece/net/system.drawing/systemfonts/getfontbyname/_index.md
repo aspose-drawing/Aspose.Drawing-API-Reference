@@ -1,14 +1,14 @@
 ---
-title: SystemFonts.GetFontByName
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemFonts μέθοδος. Επιστρέφει ένα αντικείμενο γραμματοσειράς που αντιστοιχεί στο καθορισμένο όνομα γραμματοσειράς συστήματος.
+title: "SystemFonts.GetFontByName"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος SystemFonts. Επιστρέφει ένα αντικείμενο font που αντιστοιχεί στο καθορισμένο όνομα συστημικού font"
 type: docs
 weight: 90
 url: /el/net/system.drawing/systemfonts/getfontbyname/
 ---
 ## SystemFonts.GetFontByName method
 
-Επιστρέφει ένα αντικείμενο γραμματοσειράς που αντιστοιχεί στο καθορισμένο όνομα γραμματοσειράς συστήματος.
+Επιστρέφει ένα αντικείμενο γραμματοσειράς που αντιστοιχεί στο καθορισμένο όνομα συστημικής γραμματοσειράς.
 
 ```csharp
 public static Font GetFontByName(string systemFontName)
@@ -16,17 +16,17 @@ public static Font GetFontByName(string systemFontName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| systemFontName | String | Το όνομα της γραμματοσειράς συστήματος για το οποίο χρειάζεστε ένα αντικείμενο γραμματοσειράς. |
+| systemFontName | String | Το όνομα της συστημικής γραμματοσειράς για την οποία χρειάζεστε ένα αντικείμενο γραμματοσειράς. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑFont εάν το καθορισμένο όνομα ταιριάζει με μια τιμή στοSystemFonts; διαφορετικά, μηδενικό.
+Ένα Font εάν το καθορισμένο όνομα ταιριάζει με μια τιμή στο SystemFonts· διαφορετικά, null.
 
 ### Δείτε επίσης
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* χώρος ονομάτων [System.Drawing](../../systemfonts/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

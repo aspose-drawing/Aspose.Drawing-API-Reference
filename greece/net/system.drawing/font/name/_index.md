@@ -1,14 +1,14 @@
 ---
-title: Font.Name
-second_title: Aspose.Drawing for .NET API Reference
-description: Font ιδιοκτησία. Λαμβάνει το όνομα προσώπου αυτούFont .
+title: "Font.Name"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Font. Λαμβάνει το όνομα προσώπου αυτής της Font."
 type: docs
 weight: 90
 url: /el/net/system.drawing/font/name/
 ---
 ## Font.Name property
 
-Λαμβάνει το όνομα προσώπου αυτούFont .
+Λαμβάνει το όνομα προσώπου αυτής της Font.
 
 ```csharp
 public string Name { get; }
@@ -17,7 +17,7 @@ public string Name { get; }
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

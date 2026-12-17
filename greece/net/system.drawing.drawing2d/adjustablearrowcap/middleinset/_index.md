@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.MiddleInset
-second_title: Aspose.Drawing for .NET API Reference
-description: AdjustableArrowCap ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό των μονάδων μεταξύ του περιγράμματος του καλύμματος βέλους και του γεμίσματος.
+title: "AdjustableArrowCap.MiddleInset"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα AdjustableArrowCap. Λαμβάνει ή ορίζει τον αριθμό μονάδων μεταξύ του περιγράμματος του κεφαλιού βέλους και της γέμισης."
 type: docs
 weight: 40
 url: /el/net/system.drawing.drawing2d/adjustablearrowcap/middleinset/
 ---
 ## AdjustableArrowCap.MiddleInset property
 
-Λαμβάνει ή ορίζει τον αριθμό των μονάδων μεταξύ του περιγράμματος του καλύμματος βέλους και του γεμίσματος.
+Λαμβάνει ή ορίζει τον αριθμό των μονάδων μεταξύ του περιγράμματος της κεφαλής βέλους και του γεμίσματος.
 
 ```csharp
 public float MiddleInset { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ο αριθμός των μονάδων μεταξύ του περιγράμματος του καλύμματος βέλους και του γεμίσματος του καλύμματος βέλους.
+Ο αριθμός μονάδων μεταξύ του περιγράμματος του κεφαλιού βέλους και της γέμισης του κεφαλιού βέλους.
 
 ### Δείτε επίσης
 
 * class [AdjustableArrowCap](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

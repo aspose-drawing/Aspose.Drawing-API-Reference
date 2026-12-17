@@ -1,14 +1,14 @@
 ---
-title: Metafile.Metafile
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMetafile κλάση από την καθορισμένη λαβή.
+title: "Metafile.Metafile"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής Metafile. Αρχικοποιεί μια νέα παρουσία της κλάσης Metafile από το καθορισμένο χειριστή"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/metafile/metafile/
 ---
 ## Metafile(IntPtr, bool) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`Metafile`](../) κλάση από την καθορισμένη λαβή.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Metafile`](../) από το καθορισμένο χειριστή.
 
 ```csharp
 public Metafile(IntPtr henhmetafile, bool deleteEmf)
@@ -16,20 +16,20 @@ public Metafile(IntPtr henhmetafile, bool deleteEmf)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| henhmetafile | IntPtr | Μια λαβή σε ένα βελτιωμένο μετααρχείο. |
-| deleteEmf | Boolean | true για να διαγράψετε τον ενισχυμένο χειρισμό μετα-αρχείου when theMetafile διαγράφεται? αλλιώς, ψευδής. |
+| henhmetafile | IntPtr | Ένας χειριστής για ένα βελτιωμένο μετααρχείο. |
+| deleteEmf | Boolean | true για τη διαγραφή του χειριστή του βελτιωμένου metafile όταν το Metafile διαγράφεται· διαφορετικά, false. |
 
 ### Δείτε επίσης
 
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(IntPtr, EmfType) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`Metafile`](../) κλάση από την καθορισμένη λαβή σε περιβάλλον συσκευής και anEmfTypeαπαρίθμηση που καθορίζει τη μορφή τουMetafile .
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Metafile`](../) από το καθορισμένο χειριστή σε ένα context συσκευής και μια απαρίθμηση EmfType που καθορίζει τη μορφή του Metafile.
 
 ```csharp
 public Metafile(IntPtr referenceHdc, EmfType emfType)
@@ -37,21 +37,21 @@ public Metafile(IntPtr referenceHdc, EmfType emfType)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| referenceHdc | IntPtr | Η λαβή σε ένα πλαίσιο συσκευής. |
-| emfType | EmfType | ΕναEmfType που καθορίζει τη μορφή τουMetafile. |
+| referenceHdc | IntPtr | Ο χειριστής για ένα περιβάλλον συσκευής. |
+| emfType | EmfType | Μια EmfType που καθορίζει τη μορφή του Metafile. |
 
 ### Δείτε επίσης
 
 * enum [EmfType](../../emftype/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string) {#constructor_6}
 
-Αρχικοποιεί μια νέα παρουσία του[`Metafile`](../) κλάση από το καθορισμένο όνομα αρχείου.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Metafile`](../) από το καθορισμένο όνομα αρχείου.
 
 ```csharp
 public Metafile(string filename)
@@ -59,19 +59,19 @@ public Metafile(string filename)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| filename | String | ΕΝΑString που αντιπροσωπεύει το όνομα αρχείου από το οποίο δημιουργείται το νέοMetafile. |
+| filename | String | Μια String που αντιπροσωπεύει το όνομα αρχείου από το οποίο θα δημιουργηθεί το νέο Metafile. |
 
 ### Δείτε επίσης
 
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string, IntPtr) {#constructor_7}
 
-Αρχικοποιεί μια νέα παρουσία του[`Metafile`](../) κλάση από το καθορισμένο όνομα αρχείου.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Metafile`](../) από το καθορισμένο όνομα αρχείου.
 
 ```csharp
 public Metafile(string filename, IntPtr referenceHdc)
@@ -79,20 +79,20 @@ public Metafile(string filename, IntPtr referenceHdc)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| filename | String | ΕΝΑString που αντιπροσωπεύει το όνομα αρχείου από το οποίο δημιουργείται το νέοMetafile. |
-| referenceHdc | IntPtr | Ένας χειρισμός των Windows σε ένα περιβάλλον συσκευής. |
+| filename | String | Μια String που αντιπροσωπεύει το όνομα αρχείου από το οποίο θα δημιουργηθεί το νέο Metafile. |
+| referenceHdc | IntPtr | Ένας χειριστής Windows για ένα περιβάλλον συσκευής. |
 
 ### Δείτε επίσης
 
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`Metafile`](../) κλάση από την καθορισμένη ροή δεδομένων.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Metafile`](../) από το καθορισμένο ρεύμα δεδομένων.
 
 ```csharp
 public Metafile(Stream stream)
@@ -100,19 +100,19 @@ public Metafile(Stream stream)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | οStream από το οποίο δημιουργείται το νέοMetafile. |
+| stream | Stream | Το Stream από το οποίο θα δημιουργηθεί το νέο Metafile. |
 
 ### Δείτε επίσης
 
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr) {#constructor_3}
 
-Αρχικοποιεί μια νέα παρουσία του[`Metafile`](../) κλάση από τη ροή δεδομένων specified και μια λαβή των Windows σε ένα περιβάλλον συσκευής. /&gt;.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Metafile`](../) από το καθορισμένο ρεύμα δεδομένων και ένα Windows χειριστή σε ένα context συσκευής. /&gt;.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc)
@@ -120,20 +120,20 @@ public Metafile(Stream stream, IntPtr referenceHdc)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | ΕΝΑStream που περιέχει τα δεδομένα για αυτόMetafile. |
-| referenceHdc | IntPtr | Ένας χειρισμός των Windows σε ένα περιβάλλον συσκευής τουMetafile αντικείμενο. |
+| stream | Stream | Ένα Stream που περιέχει τα δεδομένα για αυτό το Metafile. |
+| referenceHdc | IntPtr | Ένα Windows χειριστή σε ένα context συσκευής του αντικειμένου Metafile. |
 
 ### Δείτε επίσης
 
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, EmfType) {#constructor_4}
 
-Αρχικοποιεί μια νέα παρουσία του[`Metafile`](../) κλάση από τη ροή δεδομένων specified , μια λαβή των Windows σε ένα περιβάλλον συσκευής καιEmfType enumeration που καθορίζει τη μορφή τουMetafile .
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Metafile`](../) από το καθορισμένο ρεύμα δεδομένων, ένα Windows χειριστή σε ένα context συσκευής και μια απαρίθμηση EmfType που καθορίζει τη μορφή του Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
@@ -141,22 +141,22 @@ public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | ΕΝΑStream που περιέχει τα δεδομένα για αυτόMetafile. |
-| referenceHdc | IntPtr | Ένας χειρισμός των Windows σε ένα περιβάλλον συσκευής. |
-| type | EmfType | ΕναEmfType που καθορίζει τη μορφή τουMetafile. |
+| stream | Stream | Ένα Stream που περιέχει τα δεδομένα για αυτό το Metafile. |
+| referenceHdc | IntPtr | Ένας χειριστής Windows για ένα περιβάλλον συσκευής. |
+| τύπος | EmfType | Μια EmfType που καθορίζει τη μορφή του Metafile. |
 
 ### Δείτε επίσης
 
 * enum [EmfType](../../emftype/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) {#constructor_5}
 
-Αρχικοποιεί μια νέα παρουσία του[`Metafile`](../) κλάση από τη ροή δεδομένων specified , μια λαβή των Windows σε ένα περιβάλλον συσκευής καιEmfType enumeration που καθορίζει τη μορφή τουMetafile .
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Metafile`](../) από το καθορισμένο ρεύμα δεδομένων, ένα Windows χειριστή σε ένα context συσκευής και μια απαρίθμηση EmfType που καθορίζει τη μορφή του Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect, 
@@ -165,11 +165,11 @@ public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | ΕΝΑStream που περιέχει τα δεδομένα για αυτόMetafile. |
-| referenceHdc | IntPtr | Ένας χειρισμός των Windows σε ένα περιβάλλον συσκευής. |
-| frameRect | RectangleF | ΕΝΑRectangle που αντιπροσωπεύει το ορθογώνιο που οριοθετεί το νέοMetafile . |
-| frameUnit | MetafileFrameUnit | ΕΝΑMetafileFrameUnit που καθορίζει τη μονάδα μέτρησης για το frameRect. |
-| type | EmfType | ΕναEmfType που καθορίζει τη μορφή τουMetafile. |
+| stream | Stream | Ένα Stream που περιέχει τα δεδομένα για αυτό το Metafile. |
+| referenceHdc | IntPtr | Ένας χειριστής Windows για ένα περιβάλλον συσκευής. |
+| frameRect | RectangleF | Ένα Rectangle που αντιπροσωπεύει το ορθογώνιο που περιβάλλει το νέο Metafile. |
+| frameUnit | MetafileFrameUnit | Ένα MetafileFrameUnit που καθορίζει τη μονάδα μέτρησης για το frameRect. |
+| τύπος | EmfType | Μια EmfType που καθορίζει τη μορφή του Metafile. |
 
 ### Δείτε επίσης
 
@@ -177,7 +177,7 @@ public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect,
 * enum [MetafileFrameUnit](../../metafileframeunit/)
 * enum [EmfType](../../emftype/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawArc
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Σχεδιάζει ένα τόξο που αντιπροσωπεύει ένα τμήμα μιας έλλειψης που καθορίζεται από μια δομή RectangleF.
+title: "Graphics.DrawArc"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Σχεδιάζει ένα τόξο που αντιπροσωπεύει ένα τμήμα μιας έλλειψης που καθορίζεται από μια δομή RectangleF."
 type: docs
 weight: 260
 url: /el/net/system.drawing/graphics/drawarc/
 ---
 ## DrawArc(Pen, RectangleF, float, float) {#drawarc_1}
 
-Σχεδιάζει ένα τόξο που αντιπροσωπεύει ένα τμήμα μιας έλλειψης που καθορίζεται από μια δομή RectangleF.
+Σχεδιάζει ένα τόξο που αντιπροσωπεύει ένα τμήμα έλλειψης που καθορίζεται από μια δομή RectangleF.
 
 ```csharp
 public void DrawArc(Pen pen, RectangleF rect, float startAngle, float sweepAngle)
@@ -16,24 +16,24 @@ public void DrawArc(Pen pen, RectangleF rect, float startAngle, float sweepAngle
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Στυλό που καθορίζει το χρώμα, το πλάτος και το στυλ του τόξου. |
+| pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ του τόξου. |
 | rect | RectangleF | Δομή RectangleF που ορίζει τα όρια της έλλειψης. |
-| startAngle | Single | Γωνία σε μοίρες μετρούμενη δεξιόστροφα από τον άξονα x έως το σημείο εκκίνησης του τόξου. |
-| sweepAngle | Single | Η γωνία σε μοίρες μετράται δεξιόστροφα από την παράμετρο startAngle έως το τελικό σημείο του τόξου. |
+| startAngle | Single | Γωνία σε μοίρες που μετράται δεξιόστροφα από τον άξονα x έως το σημείο έναρξης του τόξου. |
+| sweepAngle | Single | Γωνία σε μοίρες που μετράται δεξιόστροφα από την παράμετρο startAngle έως το σημείο λήξης του τόξου. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawArc(Pen, float, float, float, float, float, float) {#drawarc}
 
-Σχεδιάζει ένα τόξο που αντιπροσωπεύει ένα τμήμα μιας έλλειψης που καθορίζεται από ένα ζεύγος συντεταγμένων, ένα πλάτος και ένα ύψος.
+Σχεδιάζει ένα τόξο που αντιπροσωπεύει ένα τμήμα έλλειψης που καθορίζεται από ένα ζεύγος συντεταγμένων, ένα πλάτος και ένα ύψος.
 
 ```csharp
 public void DrawArc(Pen pen, float x, float y, float width, float height, float startAngle, 
@@ -42,19 +42,19 @@ public void DrawArc(Pen pen, float x, float y, float width, float height, float 
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Στυλό που καθορίζει το χρώμα, το πλάτος και το στυλ του τόξου. |
-| x | Single | Η συντεταγμένη x της επάνω αριστερής γωνίας του ορθογωνίου που ορίζει την έλλειψη. |
-| y | Single | Η συντεταγμένη y της επάνω αριστερής γωνίας του ορθογωνίου που ορίζει την έλλειψη. |
-| width | Single | Πλάτος του ορθογωνίου που ορίζει την έλλειψη. |
-| height | Single | Ύψος του ορθογωνίου που ορίζει την έλλειψη. |
-| startAngle | Single | Γωνία σε μοίρες μετρούμενη δεξιόστροφα από τον άξονα x έως το σημείο εκκίνησης του τόξου. |
-| sweepAngle | Single | Η γωνία σε μοίρες μετράται δεξιόστροφα από την παράμετρο startAngle έως το τελικό σημείο του τόξου. |
+| pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ του τόξου. |
+| x | Single | Η συντεταγμένη x του επάνω αριστερού γωνιακού σημείου του ορθογωνίου που ορίζει την έλλειψη. |
+| y | Single | Η συντεταγμένη y του επάνω αριστερού γωνιακού σημείου του ορθογωνίου που ορίζει την έλλειψη. |
+| πλάτος | Single | Το πλάτος του ορθογωνίου που ορίζει την έλλειψη. |
+| ύψος | Single | Το ύψος του ορθογωνίου που ορίζει την έλλειψη. |
+| startAngle | Single | Γωνία σε μοίρες που μετράται δεξιόστροφα από τον άξονα x έως το σημείο έναρξης του τόξου. |
+| sweepAngle | Single | Γωνία σε μοίρες που μετράται δεξιόστροφα από την παράμετρο startAngle έως το σημείο λήξης του τόξου. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

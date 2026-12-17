@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.ClearGamma
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes μέθοδος. Απενεργοποιεί τη διόρθωση γάμμα για την προεπιλεγμένη κατηγορία.
+title: "ImageAttributes.ClearGamma"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ImageAttributes method. Απενεργοποιεί τη διόρθωση γάμμα για την προεπιλεγμένη κατηγορία."
 type: docs
 weight: 50
 url: /el/net/system.drawing.imaging/imageattributes/cleargamma/
@@ -17,8 +17,8 @@ public void ClearGamma()
 ### Δείτε επίσης
 
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -32,13 +32,13 @@ public void ClearGamma(ColorAdjustType type)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| type | ColorAdjustType | Ένα στοιχείο τουColorAdjustType που καθορίζει την κατηγορία για την οποία είναι απενεργοποιημένη η διόρθωση γάμμα. |
+| τύπος | ColorAdjustType | Ένα στοιχείο του ColorAdjustType που καθορίζει την κατηγορία για την οποία η διόρθωση γάμμα είναι απενεργοποιημένη. |
 
 ### Δείτε επίσης
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

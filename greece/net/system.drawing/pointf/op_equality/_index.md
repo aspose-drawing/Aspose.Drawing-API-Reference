@@ -1,14 +1,14 @@
 ---
-title: PointF.op_Equality
-second_title: Aspose.Drawing for .NET API Reference
-description: PointF μέθοδος. Συγκρίνει δύοPointFδομές. Το αποτέλεσμα καθορίζει εάν οι τιμές τουX καιY ιδιότητες των δύοPointF οι δομές είναι ίσες.
+title: "PointF.op_Equality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PointF method. Συγκρίνει δύο δομές PointF. Το αποτέλεσμα καθορίζει εάν οι τιμές των ιδιοτήτων X και Y των δύο δομών PointF είναι ίσες"
 type: docs
 weight: 120
 url: /el/net/system.drawing/pointf/op_equality/
 ---
 ## PointF Equality operator
 
-Συγκρίνει δύοPointFδομές. Το αποτέλεσμα καθορίζει εάν οι τιμές τουX καιY ιδιότητες των δύοPointF οι δομές είναι ίσες.
+Συγκρίνει δύο δομές PointF. Το αποτέλεσμα καθορίζει εάν οι τιμές των ιδιοτήτων X και Y των δύο δομών PointF είναι ίσες.
 
 ```csharp
 public static bool operator ==(PointF left, PointF right)
@@ -16,17 +16,17 @@ public static bool operator ==(PointF left, PointF right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | PointF | ΠρώταPointF να συγκρίνω. |
-| right | PointF | ΔεύτεροςPointF να συγκρίνω. |
+| αριστερά | PointF | Πρώτο PointF για σύγκριση. |
+| δεξιά | PointF | Δεύτερο PointF για σύγκριση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-αληθεύει αν τοX καιY τιμές αριστερά και δεξιά PointF οι δομές είναι ίσες. διαφορετικά, ψευδής.
+true εάν οι τιμές X και Y των αριστερών και δεξιών δομών PointF είναι ίσες· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * struct [PointF](../)
-* χώρος ονομάτων [System.Drawing](../../pointf/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Font.Dispose
-second_title: Aspose.Drawing for .NET API Reference
-description: Font μέθοδος. Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόFont .
+title: "Font.Dispose"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Font. Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτή τη Font."
 type: docs
 weight: 190
 url: /el/net/system.drawing/font/dispose/
 ---
 ## Font.Dispose method
 
-Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόFont .
+Απελευθερώνει όλους τους πόρους που χρησιμοποιεί αυτή η Font.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

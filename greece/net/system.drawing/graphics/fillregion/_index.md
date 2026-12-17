@@ -1,14 +1,14 @@
 ---
-title: Graphics.FillRegion
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Γεμίζει το εσωτερικό μιας περιοχής.
+title: "Graphics.FillRegion"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Συμπληρώνει το εσωτερικό μιας Region."
 type: docs
 weight: 550
 url: /el/net/system.drawing/graphics/fillregion/
 ---
 ## Graphics.FillRegion method
 
-Γεμίζει το εσωτερικό μιας περιοχής.
+Γεμίζει το εσωτερικό μιας Region.
 
 ```csharp
 public void FillRegion(Brush brush, Region region)
@@ -16,15 +16,15 @@ public void FillRegion(Brush brush, Region region)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| brush | Brush | Βούρτσα που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
-| region | Region | Περιοχή που αντιπροσωπεύει την περιοχή που πρέπει να συμπληρωθεί. |
+| brush | Brush | Πινέλο που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
+| region | Region | Region που αντιπροσωπεύει την περιοχή προς γέμισμα. |
 
 ### Δείτε επίσης
 
 * class [Brush](../../brush/)
 * class [Region](../../region/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

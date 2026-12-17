@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetCellDescent
-second_title: Aspose.Drawing for .NET API Reference
-description: FontFamily μέθοδος. Επιστρέφει την κάθοδο του κελιού σε μονάδες σχεδίασης τουFontFamily του καθορισμένου στυλ.
+title: "FontFamily.GetCellDescent"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος FontFamily. Επιστρέφει το cell descent σε μονάδες σχεδίασης του FontFamily του καθορισμένου στυλ"
 type: docs
 weight: 90
 url: /el/net/system.drawing/fontfamily/getcelldescent/
 ---
 ## FontFamily.GetCellDescent method
 
-Επιστρέφει την κάθοδο του κελιού, σε μονάδες σχεδίασης, τουFontFamily του καθορισμένου στυλ.
+Επιστρέφει την καθοδική απόσταση του κελιού, σε μονάδες σχεδίασης, της FontFamily του καθορισμένου στυλ.
 
 ```csharp
 public int GetCellDescent(FontStyle style)
@@ -16,17 +16,17 @@ public int GetCellDescent(FontStyle style)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| style | FontStyle | ΕΝΑFontStyleπου περιέχει πληροφορίες στυλ για τη γραμματοσειρά. |
+| στυλ | FontStyle | Ένα FontStyle που περιέχει πληροφορίες στυλ για τη γραμματοσειρά. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η μέτρηση καταγωγής κελιών για αυτόFontFamily που χρησιμοποιεί το καθορισμένοFontStyle.
+Το μέτρο cell descent για αυτό το FontFamily που χρησιμοποιεί το καθορισμένο FontStyle.
 
 ### Δείτε επίσης
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* χώρος ονομάτων [System.Drawing](../../fontfamily/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

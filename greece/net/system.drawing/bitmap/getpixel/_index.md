@@ -1,14 +1,14 @@
 ---
-title: Bitmap.GetPixel
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap μέθοδος. Παίρνει το χρώμα του καθορισμένου pixel σε αυτόBitmap .
+title: "Bitmap.GetPixel"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Bitmap. Λαμβάνει το χρώμα του καθορισμένου pixel σε αυτό το Bitmap"
 type: docs
 weight: 110
 url: /el/net/system.drawing/bitmap/getpixel/
 ---
 ## Bitmap.GetPixel method
 
-Παίρνει το χρώμα του καθορισμένου pixel σε αυτόBitmap .
+Αποκτά το χρώμα του καθορισμένου εικονοστοιχείου σε αυτό το `Bitmap`.
 
 ```csharp
 public Color GetPixel(int x, int y)
@@ -16,18 +16,18 @@ public Color GetPixel(int x, int y)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Int32 | Η συντεταγμένη x του εικονοστοιχείου προς ανάκτηση. |
-| y | Int32 | Η συντεταγμένη y του εικονοστοιχείου προς ανάκτηση. |
+| x | Int32 | Η συντεταγμένη x του pixel που θα ανακτηθεί. |
+| y | Int32 | Η συντεταγμένη y του pixel που θα ανακτηθεί. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑColor δομή που αντιπροσωπεύει το χρώμα του καθορισμένου pixel.
+Μία δομή Color που αντιπροσωπεύει το χρώμα του καθορισμένου pixel.
 
 ### Δείτε επίσης
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

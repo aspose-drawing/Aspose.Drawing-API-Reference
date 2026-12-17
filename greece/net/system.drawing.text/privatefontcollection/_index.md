@@ -1,14 +1,14 @@
 ---
-title: Class PrivateFontCollection
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Text.PrivateFontCollection τάξη. Παρέχει μια συλλογή από οικογένειες γραμματοσειρών που έχουν δημιουργηθεί από αρχεία γραμματοσειρών που παρέχονται από την εφαρμογή πελάτη.
+title: "Κλάση PrivateFontCollection"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Η κλάση System.Drawing.Text.PrivateFontCollection. Παρέχει μια συλλογή οικογενειών γραμματοσειρών που δημιουργούνται από αρχεία γραμματοσειρών που παρέχονται από την εφαρμογή-πελάτη."
 type: docs
-weight: 1240
+weight: 1190
 url: /el/net/system.drawing.text/privatefontcollection/
 ---
 ## PrivateFontCollection class
 
-Παρέχει μια συλλογή από οικογένειες γραμματοσειρών που έχουν δημιουργηθεί από αρχεία γραμματοσειρών που παρέχονται από την εφαρμογή πελάτη.
+Παρέχει μια συλλογή οικογενειών γραμματοσειρών που δημιουργούνται από αρχεία γραμματοσειρών που παρέχονται από την εφαρμογή-πελάτη.
 
 ```csharp
 public sealed class PrivateFontCollection : FontCollection
@@ -16,28 +16,28 @@ public sealed class PrivateFontCollection : FontCollection
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PrivateFontCollection](privatefontcollection/)() | Αρχικοποιεί μια νέα παρουσία του`PrivateFontCollection` τάξη. |
+| [PrivateFontCollection](privatefontcollection/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Παίρνει τον πίνακα τουFontFamily αντικείμενα που σχετίζονται με αυτόFontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Λαμβάνει τον πίνακα των αντικειμένων FontFamily που σχετίζονται με αυτή τη FontCollection. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | Προσθέτει μια γραμματοσειρά από το καθορισμένο αρχείο σε αυτόPrivateFontCollection . |
-| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | Προσθέτει μια γραμματοσειρά που περιέχεται στη μνήμη του συστήματος σε αυτόPrivateFontCollection . |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόFontCollection . |
+| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | Προσθέτει μια γραμματοσειρά από το καθορισμένο αρχείο σε αυτή τη PrivateFontCollection. |
+| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | Προσθέτει μια γραμματοσειρά που βρίσκεται στη μνήμη του συστήματος σε αυτή τη PrivateFontCollection. |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτή τη FontCollection. |
 
 ### Δείτε επίσης
 
 * class [FontCollection](../fontcollection/)
-* χώρος ονομάτων [System.Drawing.Text](../../system.drawing.text/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

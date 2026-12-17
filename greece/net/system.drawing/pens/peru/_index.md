@@ -1,28 +1,28 @@
 ---
-title: Pens.Peru
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ΠερούPen .
+title: "Pens.Peru"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το Pen peru"
 type: docs
 weight: 1090
 url: /el/net/system.drawing/pens/peru/
 ---
 ## Pens.Peru property
 
-Παίρνει το ΠερούPen .
+Λαμβάνει το στυλό peru.
 
 ```csharp
 public static Pen Peru { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ΠερούPen .
+Το Pen peru.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

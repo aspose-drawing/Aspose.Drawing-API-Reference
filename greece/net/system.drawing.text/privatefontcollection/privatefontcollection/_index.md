@@ -1,14 +1,14 @@
 ---
-title: PrivateFontCollection.PrivateFontCollection
-second_title: Aspose.Drawing for .NET API Reference
-description: PrivateFontCollection κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPrivateFontCollection τάξη.
+title: "PrivateFontCollection.PrivateFontCollection"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής PrivateFontCollection. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing.text/privatefontcollection/privatefontcollection/
 ---
 ## PrivateFontCollection constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PrivateFontCollection`](../) τάξη.
+Ο προεπιλεγμένος κατασκευαστής.
 
 ```csharp
 public PrivateFontCollection()
@@ -17,7 +17,7 @@ public PrivateFontCollection()
 ### Δείτε επίσης
 
 * class [PrivateFontCollection](../)
-* χώρος ονομάτων [System.Drawing.Text](../../privatefontcollection/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

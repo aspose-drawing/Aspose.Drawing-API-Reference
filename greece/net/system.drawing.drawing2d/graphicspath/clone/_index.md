@@ -1,33 +1,33 @@
 ---
-title: GraphicsPath.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath μέθοδος. Δημιουργήστε ένα αντίγραφο του αντικειμένου της τρέχουσας διαδρομής.
+title: "GraphicsPath.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPath. Δημιουργεί ένα αντίγραφο του τρέχοντος αντικειμένου μονοπατιού"
 type: docs
 weight: 210
 url: /el/net/system.drawing.drawing2d/graphicspath/clone/
 ---
 ## GraphicsPath.Clone method
 
-Δημιουργήστε ένα αντίγραφο του αντικειμένου της τρέχουσας διαδρομής.
+Δημιουργήστε ένα αντίγραφο του τρέχοντος αντικειμένου διαδρομής.
 
 ```csharp
 public object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτού[`GraphicsPath`](../).
+Δημιουργεί ένα ακριβές αντίγραφο αυτού του [`GraphicsPath`](../).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotImplementedException | Δεν εφαρμόζεται. |
+| NotImplementedException | Δεν έχει υλοποιηθεί. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

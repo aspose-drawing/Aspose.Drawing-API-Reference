@@ -1,7 +1,7 @@
 ---
-title: WmfPlaceableFileHeader.WmfPlaceableFileHeader
-second_title: Aspose.Drawing for .NET API Reference
-description: WmfPlaceableFileHeader κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "WmfPlaceableFileHeader.WmfPlaceableFileHeader"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής WmfPlaceableFileHeader. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/wmfplaceablefileheader/wmfplaceablefileheader/
@@ -17,7 +17,7 @@ public WmfPlaceableFileHeader()
 ### Δείτε επίσης
 
 * class [WmfPlaceableFileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

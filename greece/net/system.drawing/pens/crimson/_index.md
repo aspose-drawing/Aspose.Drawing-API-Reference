@@ -1,28 +1,28 @@
 ---
-title: Pens.Crimson
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το βυσσινίPen .
+title: "Pens.Crimson"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το κόκκινο Στυλό"
 type: docs
 weight: 200
 url: /el/net/system.drawing/pens/crimson/
 ---
 ## Pens.Crimson property
 
-Παίρνει το βυσσινίPen .
+Λαμβάνει το βαθύ κόκκινο Pen.
 
 ```csharp
 public static Pen Crimson { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το κατακόκκινοPen .
+Το κόκκινο Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

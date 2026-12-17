@@ -1,28 +1,28 @@
 ---
-title: Pens.Tomato
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει την ντομάταPen .
+title: "Pens.Tomato"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το ντομάτα Στυλό"
 type: docs
 weight: 1330
 url: /el/net/system.drawing/pens/tomato/
 ---
 ## Pens.Tomato property
 
-Παίρνει την ντομάταPen .
+Λαμβάνει το στυλό ντομάτας.
 
 ```csharp
 public static Pen Tomato { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η ντομάταPen .
+Το ντομάτα Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

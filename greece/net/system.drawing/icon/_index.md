@@ -1,14 +1,14 @@
 ---
-title: Class Icon
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Icon τάξη. Αντιπροσωπεύει ένα εικονίδιο των Windows το οποίο είναι μια μικρή εικόνα bitmap που χρησιμοποιείται για την αναπαράσταση ενός αντικειμένου. Τα εικονίδια μπορούν να θεωρηθούν ως διαφανή bitmaps αν και το μέγεθός τους καθορίζεται από το σύστημα.
+title: "Κατηγορία Icon"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Icon class. Αντιπροσωπεύει ένα εικονίδιο Windows που είναι μια μικρή bitmap εικόνα που χρησιμοποιείται για την αναπαράσταση ενός αντικειμένου. Τα εικονίδια μπορούν να θεωρηθούν ως διαφανείς bitmap, αν και το μέγεθός τους καθορίζεται από το σύστημα"
 type: docs
-weight: 570
+weight: 560
 url: /el/net/system.drawing/icon/
 ---
 ## Icon class
 
-Αντιπροσωπεύει ένα εικονίδιο των Windows, το οποίο είναι μια μικρή εικόνα bitmap που χρησιμοποιείται για την αναπαράσταση ενός αντικειμένου. Τα εικονίδια μπορούν να θεωρηθούν ως διαφανή bitmaps, αν και το μέγεθός τους καθορίζεται από το σύστημα.
+Αναπαριστά ένα εικονίδιο Windows, το οποίο είναι μια μικρή bitmap εικόνα που χρησιμοποιείται για την αναπαράσταση ενός αντικειμένου. Τα εικονίδια μπορούν να θεωρηθούν ως διαφανή bitmap, αν και το μέγεθός τους καθορίζεται από το σύστημα.
 
 ```csharp
 public sealed class Icon : ICloneable, IDisposable, ISerializable
@@ -16,42 +16,42 @@ public sealed class Icon : ICloneable, IDisposable, ISerializable
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Icon](icon/#constructor_2)(Stream) | Αρχικοποιεί μια νέα παρουσία του`Icon` κλάση από την καθορισμένη ροή δεδομένων. |
-| [Icon](icon/#constructor_5)(string) | Αρχικοποιεί μια νέα παρουσία του`Icon` κλάση από το καθορισμένο όνομα αρχείου. |
-| [Icon](icon/#constructor_1)(Icon, Size) | Αρχικοποιεί μια νέα παρουσία του`Icon` τάξη και προσπαθεί να βρει μια έκδοση του εικονιδίου που ταιριάζει με το ζητούμενο μέγεθος. |
-| [Icon](icon/#constructor_4)(Stream, Size) | Αρχικοποιεί μια νέα παρουσία του`Icon` κλάση του καθορισμένου μεγέθους από την καθορισμένη ροή. |
-| [Icon](icon/#constructor_7)(string, Size) | Αρχικοποιεί μια νέα παρουσία του`Icon` κλάση του καθορισμένου μεγέθους από το καθορισμένο αρχείο. |
-| [Icon](icon/#constructor_8)(Type, string) | Αρχικοποιεί μια νέα παρουσία του`Icon` κλάση από έναν πόρο στο καθορισμένο συγκρότημα. |
-| [Icon](icon/#constructor)(Icon, int, int) | Αρχικοποιεί μια νέα παρουσία του`Icon` τάξη και προσπαθεί να βρει μια έκδοση του εικονιδίου που ταιριάζει με το ζητούμενο μέγεθος.. |
-| [Icon](icon/#constructor_3)(Stream, int, int) | Αρχικοποιεί μια νέα παρουσία του`Icon` κλάση από την καθορισμένη ροή δεδομένων και με το καθορισμένο πλάτος και ύψος. |
-| [Icon](icon/#constructor_6)(string, int, int) | Αρχικοποιεί μια νέα παρουσία του`Icon` κλάση με το καθορισμένο πλάτος και ύψος από το καθορισμένο αρχείο. |
+| [Icon](icon/#constructor_2)(Stream) | Αρχικοποιεί μια νέα παρουσία της κλάσης `Icon` από το καθορισμένο ρεύμα δεδομένων. |
+| [Icon](icon/#constructor_5)(string) | Αρχικοποιεί μια νέα παρουσία της κλάσης `Icon` από το καθορισμένο όνομα αρχείου. |
+| [Icon](icon/#constructor_1)(Icon, Size) | Αρχικοποιεί μια νέα παρουσία της κλάσης `Icon` και προσπαθεί να βρει μια έκδοση του εικονιδίου που ταιριάζει στο ζητούμενο μέγεθος. |
+| [Icon](icon/#constructor_4)(Stream, Size) | Αρχικοποιεί μια νέα παρουσία της κλάσης `Icon` του καθορισμένου μεγέθους από το καθορισμένο ρεύμα. |
+| [Icon](icon/#constructor_7)(string, Size) | Αρχικοποιεί μια νέα παρουσία της κλάσης `Icon` του καθορισμένου μεγέθους από το καθορισμένο αρχείο. |
+| [Icon](icon/#constructor_8)(Type, string) | Αρχικοποιεί μια νέα παρουσία της κλάσης `Icon` από έναν πόρο στην καθορισμένη συναρμολόγηση. |
+| [Icon](icon/#constructor)(Icon, int, int) | Αρχικοποιεί μια νέα παρουσία της κλάσης `Icon` και προσπαθεί να βρει μια έκδοση του εικονιδίου που ταιριάζει στο ζητούμενο μέγεθος.. |
+| [Icon](icon/#constructor_3)(Stream, int, int) | Αρχικοποιεί μια νέα παρουσία της κλάσης `Icon` από το καθορισμένο ρεύμα δεδομένων και με το καθορισμένο πλάτος και ύψος. |
+| [Icon](icon/#constructor_6)(string, int, int) | Αρχικοποιεί μια νέα παρουσία της κλάσης `Icon` με το καθορισμένο πλάτος και ύψος από το καθορισμένο αρχείο. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Handle](../../system.drawing/icon/handle/) { get; } | Παίρνει τη λαβή για αυτόIcon . Αυτό δεν είναι αντίγραφο της λαβής. μην το ελευθερώσεις. |
-| [Height](../../system.drawing/icon/height/) { get; } | Παίρνει το ύψος αυτούIcon . |
-| [Size](../../system.drawing/icon/size/) { get; } | Παίρνει το μέγεθος αυτούIcon . |
-| [Width](../../system.drawing/icon/width/) { get; } | Λαμβάνει το πλάτος αυτούIcon . |
+| [Handle](../../system.drawing/icon/handle/) { get; } | Αποκτά το χειριστήριο για αυτό το Icon. Αυτό δεν είναι αντίγραφο του χειριστηρίου· μην το ελευθερώσετε. |
+| [Height](../../system.drawing/icon/height/) { get; } | Αποκτά το ύψος αυτού του Icon. |
+| [Size](../../system.drawing/icon/size/) { get; } | Αποκτά το μέγεθος αυτού του Icon. |
+| [Width](../../system.drawing/icon/width/) { get; } | Λαμβάνει το πλάτος αυτού του Icon. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | static [ExtractAssociatedIcon](../../system.drawing/icon/extractassociatedicon/)(string) | Επιστρέφει μια αναπαράσταση εικονιδίου μιας εικόνας που περιέχεται στο καθορισμένο αρχείο. |
-| static [FromHandle](../../system.drawing/icon/fromhandle/)(IntPtr) | Δημιουργεί ένα GDI+Icon από την καθορισμένη λαβή των Windows σε ένα εικονίδιο (HICON). |
-| [Clone](../../system.drawing/icon/clone/)() | Κλωνοποιεί τοIcon , δημιουργώντας μια διπλή εικόνα. |
-| [Dispose](../../system.drawing/icon/dispose/)() | Εκτελεί εργασίες που καθορίζονται από την εφαρμογή που σχετίζονται με την απελευθέρωση, την απελευθέρωση ή την επαναφορά μη διαχειριζόμενων πόρων. |
-| [Save](../../system.drawing/icon/save/)(Stream) | Αποθηκεύει αυτόIcon στην καθορισμένη έξοδοStream . |
-| [ToBitmap](../../system.drawing/icon/tobitmap/)() | Μετατρέπει αυτόIcon σε ένα GDI+Bitmap . |
-| override [ToString](../../system.drawing/icon/tostring/)() | Λαμβάνει μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο που περιγράφει τοIcon . |
+| static [FromHandle](../../system.drawing/icon/fromhandle/)(IntPtr) | Δημιουργεί ένα GDI+ Icon από το καθορισμένο Windows handle σε εικονίδιο (HICON). |
+| [Clone](../../system.drawing/icon/clone/)() | Κλωνοποιεί το Icon, δημιουργώντας μια αντίγραφο εικόνας. |
+| [Dispose](../../system.drawing/icon/dispose/)() | Εκτελεί εργασίες ορισμένες από την εφαρμογή που σχετίζονται με την απελευθέρωση, την αποδέσμευση ή την επαναφορά μη διαχειριζόμενων πόρων. |
+| [Save](../../system.drawing/icon/save/)(Stream) | Αποθηκεύει αυτό το Icon στο καθορισμένο ρεύμα εξόδου (Stream). |
+| [ToBitmap](../../system.drawing/icon/tobitmap/)() | Μετατρέπει αυτό το Icon σε GDI+ Bitmap. |
+| override [ToString](../../system.drawing/icon/tostring/)() | Λαμβάνει μια αναγνώσιμη από άνθρωπο συμβολοσειρά που περιγράφει το Icon. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing](../../system.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

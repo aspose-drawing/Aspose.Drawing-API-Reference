@@ -1,28 +1,28 @@
 ---
-title: Pens.LightCyan
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ανοιχτό κυανόPen .
+title: "Pens.LightCyan"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το ανοιχτό κυανό Στυλό"
 type: docs
 weight: 660
 url: /el/net/system.drawing/pens/lightcyan/
 ---
 ## Pens.LightCyan property
 
-Παίρνει το ανοιχτό κυανόPen .
+Λαμβάνει το ανοιχτό κυανό στυλό.
 
 ```csharp
 public static Pen LightCyan { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ανοιχτό κυανόPen .
+Το ανοιχτό κυανό Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

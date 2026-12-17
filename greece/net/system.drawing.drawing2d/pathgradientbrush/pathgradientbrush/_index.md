@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.PathGradientBrush
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPathGradientBrush τάξη με τα καθορισμένα σημεία.
+title: "PathGradientBrush.PathGradientBrush"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής PathGradientBrush. Δημιουργεί μια νέα παρουσία της κλάσης PathGradientBrush με τα καθορισμένα σημεία"
 type: docs
 weight: 10
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ---
 ## PathGradientBrush(PointF[]) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`PathGradientBrush`](../) τάξη με τα καθορισμένα σημεία.
+Δημιουργεί μια νέα παρουσία της κλάσης [`PathGradientBrush`](../) με τα καθορισμένα σημεία.
 
 ```csharp
 public PathGradientBrush(PointF[] points)
@@ -16,20 +16,20 @@ public PathGradientBrush(PointF[] points)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| points | PointF[] | Μια σειρά απόPointF δομές που αντιπροσωπεύουν τα σημεία που αποτελούν τις κορυφές της διαδρομής. |
+| σημεία | PointF[] | Ένας πίνακας δομών PointF που αντιπροσωπεύει τα σημεία που αποτελούν τις κορυφές της διαδρομής. |
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(PointF[], WrapMode) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`PathGradientBrush`](../) τάξη με τα καθορισμένα σημεία και τη λειτουργία αναδίπλωσης.
+Δημιουργεί μια νέα παρουσία της κλάσης [`PathGradientBrush`](../) με τα καθορισμένα σημεία και τη λειτουργία περιτύλιξης.
 
 ```csharp
 public PathGradientBrush(PointF[] points, WrapMode wrapMode)
@@ -37,22 +37,22 @@ public PathGradientBrush(PointF[] points, WrapMode wrapMode)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| points | PointF[] | Μια σειρά απόPointF δομές που αντιπροσωπεύουν τα σημεία που αποτελούν τις κορυφές της διαδρομής. |
-| wrapMode | WrapMode | ΕΝΑWrapMode που καθορίζει πώς σχεδιάζονται γεμίσματα με αυτόPathGradientBrush είναι πλακάκια. |
+| σημεία | PointF[] | Ένας πίνακας δομών PointF που αντιπροσωπεύει τα σημεία που αποτελούν τις κορυφές της διαδρομής. |
+| wrapMode | WrapMode | Μια WrapMode που καθορίζει πώς γεμίσματα που σχεδιάζονται με αυτό το PathGradientBrush επαναλαμβάνονται. |
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * enum [WrapMode](../../wrapmode/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[]) {#constructor_3}
 
-Αρχικοποιεί μια νέα παρουσία του[`PathGradientBrush`](../) τάξη με τα καθορισμένα σημεία.
+Δημιουργεί μια νέα παρουσία της κλάσης [`PathGradientBrush`](../) με τα καθορισμένα σημεία.
 
 ```csharp
 public PathGradientBrush(Point[] points)
@@ -60,20 +60,20 @@ public PathGradientBrush(Point[] points)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| points | Point[] | Μια σειρά απόPoint δομές που αντιπροσωπεύουν τα σημεία που αποτελούν τις κορυφές της διαδρομής. |
+| σημεία | Point[] | Ένας πίνακας δομών Point που αντιπροσωπεύει τα σημεία που αποτελούν τις κορυφές της διαδρομής. |
 
 ### Δείτε επίσης
 
 * struct [Point](../../../system.drawing/point/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[], WrapMode) {#constructor_4}
 
-Αρχικοποιεί μια νέα παρουσία του[`PathGradientBrush`](../) τάξη με τα καθορισμένα σημεία και τη λειτουργία αναδίπλωσης.
+Δημιουργεί μια νέα παρουσία της κλάσης [`PathGradientBrush`](../) με τα καθορισμένα σημεία και τη λειτουργία περιτύλιξης.
 
 ```csharp
 public PathGradientBrush(Point[] points, WrapMode wrapMode)
@@ -81,22 +81,22 @@ public PathGradientBrush(Point[] points, WrapMode wrapMode)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| points | Point[] | Μια σειρά απόPoint δομές που αντιπροσωπεύουν τα σημεία που αποτελούν τις κορυφές της διαδρομής. |
-| wrapMode | WrapMode | ΕΝΑWrapMode που καθορίζει πώς σχεδιάζονται γεμίσματα με αυτόPathGradientBrush είναι πλακάκια. |
+| σημεία | Point[] | Ένας πίνακας δομών Point που αντιπροσωπεύει τα σημεία που αποτελούν τις κορυφές της διαδρομής. |
+| wrapMode | WrapMode | Μια WrapMode που καθορίζει πώς γεμίσματα που σχεδιάζονται με αυτό το PathGradientBrush επαναλαμβάνονται. |
 
 ### Δείτε επίσης
 
 * struct [Point](../../../system.drawing/point/)
 * enum [WrapMode](../../wrapmode/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(GraphicsPath) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`PathGradientBrush`](../) κλάση με την καθορισμένη διαδρομή.
+Δημιουργεί μια νέα παρουσία της κλάσης [`PathGradientBrush`](../) με τη συγκεκριμένη διαδρομή.
 
 ```csharp
 public PathGradientBrush(GraphicsPath path)
@@ -104,13 +104,13 @@ public PathGradientBrush(GraphicsPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | GraphicsPath | οGraphicsPath που ορίζει την περιοχή που συμπληρώνεται από αυτόPathGradientBrush. |
+| path | GraphicsPath | Το GraphicsPath που ορίζει την περιοχή που γεμίζει αυτό το PathGradientBrush. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../../graphicspath/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

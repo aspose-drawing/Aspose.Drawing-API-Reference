@@ -1,14 +1,14 @@
 ---
-title: Class PrintEventArgs
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Printing.PrintEventArgs τάξη. Παρέχει δεδομένα για τοBeginPrint καιEndPrint εκδηλώσεις.
+title: "Κλάση PrintEventArgs"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Printing.PrintEventArgs class. Παρέχει δεδομένα για τα συμβάντα BeginPrint και EndPrint"
 type: docs
-weight: 980
+weight: 940
 url: /el/net/system.drawing.printing/printeventargs/
 ---
 ## PrintEventArgs class
 
-Παρέχει δεδομένα για τοBeginPrint καιEndPrint εκδηλώσεις.
+Παρέχει δεδομένα για τα συμβάντα BeginPrint και EndPrint.
 
 ```csharp
 public class PrintEventArgs
@@ -16,17 +16,17 @@ public class PrintEventArgs
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [PrintEventArgs](printeventargs/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
-### Παρατηρήσεις
+## Παρατηρήσεις
 
-Δεν έχει ακόμη εφαρμοστεί.
+Δεν έχει υλοποιηθεί ακόμη.
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Printing](../../system.drawing.printing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

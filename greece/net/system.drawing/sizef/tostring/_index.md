@@ -1,27 +1,27 @@
 ---
-title: SizeF.ToString
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF μέθοδος. Μετατρέπει τα χαρακτηριστικά αυτούSizeF σε μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο.
+title: "SizeF.ToString"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος SizeF. Μετατρέπει τα χαρακτηριστικά αυτού του SizeF σε αναγνώσιμη αλφαριθμητική συμβολοσειρά"
 type: docs
 weight: 120
 url: /el/net/system.drawing/sizef/tostring/
 ---
 ## SizeF.ToString method
 
-Μετατρέπει τα χαρακτηριστικά αυτού[`SizeF`](../) σε μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο.
+Μετατρέπει τα χαρακτηριστικά αυτού του [`SizeF`](../) σε αναγνώσιμη αλφαριθμητική συμβολοσειρά.
 
 ```csharp
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει αναγνώσιμη από τον άνθρωπο παρουσίαση αυτού του αντικειμένου..
+Αυτή η μέθοδος επιστρέφει μια αναγνώσιμη από άνθρωπο παρουσίαση αυτού του αντικειμένου.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

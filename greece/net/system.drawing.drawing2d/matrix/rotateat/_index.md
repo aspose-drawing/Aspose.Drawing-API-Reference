@@ -1,14 +1,14 @@
 ---
-title: Matrix.RotateAt
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix μέθοδος. Εφαρμόζει δεξιόστροφη περιστροφή σε αυτόν τον Πίνακα γύρω από το σημείο που καθορίζεται στην παράμετρο σημείου και με την προετοιμασία της περιστροφής.
+title: "Matrix.RotateAt"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Matrix. Εφαρμόζει μια δεξιόστροφη περιστροφή σε αυτό το Matrix γύρω από το σημείο που καθορίζεται στην παράμετρο point και προσθέτοντας την περιστροφή."
 type: docs
 weight: 130
 url: /el/net/system.drawing.drawing2d/matrix/rotateat/
 ---
 ## RotateAt(float, PointF) {#rotateat}
 
-Εφαρμόζει δεξιόστροφη περιστροφή σε αυτόν τον Πίνακα γύρω από το σημείο που καθορίζεται στην παράμετρο σημείου, και με την προετοιμασία της περιστροφής.
+Εφαρμόζει μια δεξιόστροφη περιστροφή σε αυτό το Matrix γύρω από το σημείο που καθορίζεται στην παράμετρο point, και προσθέτοντας την περιστροφή στην αρχή.
 
 ```csharp
 public void RotateAt(float angle, PointF point)
@@ -16,21 +16,21 @@ public void RotateAt(float angle, PointF point)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία (έκταση) της περιστροφής, σε μοίρες. |
-| point | PointF | Ένα PointF που αντιπροσωπεύει το κέντρο της περιστροφής. |
+| γωνία | Single | Η γωνία (εύρος) της περιστροφής, σε μοίρες. |
+| σημείο | PointF | Ένα PointF που αντιπροσωπεύει το κέντρο της περιστροφής. |
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateAt(float, PointF, MatrixOrder) {#rotateat_1}
 
-Εφαρμόζει δεξιόστροφη περιστροφή γύρω από το καθορισμένο σημείο σε αυτόν τον πίνακα με την καθορισμένη σειρά.
+Εφαρμόζει μια δεξιόστροφη περιστροφή γύρω από το καθορισμένο σημείο σε αυτό το Matrix με τη καθορισμένη σειρά.
 
 ```csharp
 public void RotateAt(float angle, PointF point, MatrixOrder order)
@@ -38,16 +38,16 @@ public void RotateAt(float angle, PointF point, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία περιστροφής, σε μοίρες. |
-| point | PointF | Ένα PointF που αντιπροσωπεύει το κέντρο της περιστροφής. |
-| order | MatrixOrder | Ένα MatrixOrder που καθορίζει τη σειρά (προσάρτηση ή προσάρτηση) με την οποία εφαρμόζεται η περιστροφή. |
+| γωνία | Single | Η γωνία της περιστροφής, σε μοίρες. |
+| σημείο | PointF | Ένα PointF που αντιπροσωπεύει το κέντρο της περιστροφής. |
+| τάξη | MatrixOrder | Ένα MatrixOrder που καθορίζει τη σειρά (append ή prepend) με την οποία εφαρμόζεται η περιστροφή. |
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

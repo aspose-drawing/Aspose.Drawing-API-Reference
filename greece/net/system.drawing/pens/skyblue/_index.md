@@ -1,28 +1,28 @@
 ---
-title: Pens.SkyBlue
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μπλε του ουρανούPen .
+title: "Pens.SkyBlue"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Παίρνει το γαλάζιο στυλό"
 type: docs
 weight: 1240
 url: /el/net/system.drawing/pens/skyblue/
 ---
 ## Pens.SkyBlue property
 
-Παίρνει το μπλε του ουρανούPen .
+Λαμβάνει το στυλό sky blue.
 
 ```csharp
 public static Pen SkyBlue { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μπλε του ουρανούPen .
+Το γαλάζιο στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

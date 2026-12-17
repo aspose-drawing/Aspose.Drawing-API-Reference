@@ -1,7 +1,7 @@
 ---
-title: RectangleF.Width
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF ιδιοκτησία. Λαμβάνει ή ορίζει το πλάτος αυτής της δομής RectangleF.
+title: "RectangleF.Width"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα RectangleF. Λαμβάνει ή ορίζει το πλάτος αυτής της δομής RectangleF"
 type: docs
 weight: 150
 url: /el/net/system.drawing/rectanglef/width/
@@ -17,7 +17,7 @@ public float Width { get; set; }
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

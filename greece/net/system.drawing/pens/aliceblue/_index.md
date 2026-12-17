@@ -1,28 +1,28 @@
 ---
-title: Pens.AliceBlue
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μπλε της αλίκηςPen .
+title: "Pens.AliceBlue"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Επιστρέφει το alice blue Pen"
 type: docs
 weight: 10
 url: /el/net/system.drawing/pens/aliceblue/
 ---
 ## Pens.AliceBlue property
 
-Παίρνει το μπλε της αλίκηςPen .
+Λαμβάνει το στυλό alice blue.
 
 ```csharp
 public static Pen AliceBlue { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μπλε της ΑλίκηςPen .
+Το alice blue Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

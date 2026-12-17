@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.ScaleTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush μέθοδος. Κλιμακώνει τον τοπικό γεωμετρικό μετασχηματισμό με τα καθορισμένα ποσά. Αυτή η μέθοδος προϋποθέτει τον πίνακα κλιμάκωσης στον μετασχηματισμό.
+title: "PathGradientBrush.ScaleTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush method. Κλιμακώνει τον τοπικό γεωμετρικό μετασχηματισμό κατά τα καθορισμένα ποσά. Αυτή η μέθοδος προσθέτει τον πίνακα κλιμάκωσης στον μετασχηματισμό"
 type: docs
 weight: 150
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/scaletransform/
 ---
 ## ScaleTransform(float, float) {#scaletransform}
 
-Κλιμακώνει τον τοπικό γεωμετρικό μετασχηματισμό με τα καθορισμένα ποσά. Αυτή η μέθοδος προϋποθέτει τον πίνακα κλιμάκωσης στον μετασχηματισμό.
+Κλιμακώνει τη τοπική γεωμετρική μετασχηματισμό κατά τις καθορισμένες ποσότητες. Αυτή η μέθοδος προσθέτει τον πίνακα κλιμάκωσης στην αρχή του μετασχηματισμού.
 
 ```csharp
 public void ScaleTransform(float sx, float sy)
@@ -16,20 +16,20 @@ public void ScaleTransform(float sx, float sy)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| sx | Single | Ο συντελεστής κλίμακας μετασχηματισμού στην κατεύθυνση του άξονα x. |
-| sy | Single | Ο συντελεστής κλίμακας μετασχηματισμού στην κατεύθυνση του άξονα y. |
+| sx | Single | Ο συντελεστής κλίμακας του μετασχηματισμού στην κατεύθυνση του άξονα x. |
+| sy | Single | Ο συντελεστής κλίμακας του μετασχηματισμού στην κατεύθυνση του άξονα y. |
 
 ### Δείτε επίσης
 
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ScaleTransform(float, float, MatrixOrder) {#scaletransform_1}
 
-Κλιμακώνει τον τοπικό γεωμετρικό μετασχηματισμό κατά τα καθορισμένα ποσά με την καθορισμένη σειρά.
+Κλιμακώνει τη τοπική γεωμετρική μετασχηματισμό με τα καθορισμένα ποσά με τη καθορισμένη σειρά.
 
 ```csharp
 public void ScaleTransform(float sx, float sy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void ScaleTransform(float sx, float sy, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| sx | Single | Ο συντελεστής κλίμακας μετασχηματισμού στην κατεύθυνση του άξονα x. |
-| sy | Single | Ο συντελεστής κλίμακας μετασχηματισμού στην κατεύθυνση του άξονα y. |
-| order | MatrixOrder | ΕΝΑMatrixOrder που καθορίζει εάν θα προσαρτηθεί ή θα προστεθεί ο πίνακας κλιμάκωσης. |
+| sx | Single | Ο συντελεστής κλίμακας του μετασχηματισμού στην κατεύθυνση του άξονα x. |
+| sy | Single | Ο συντελεστής κλίμακας του μετασχηματισμού στην κατεύθυνση του άξονα y. |
+| τάξη | MatrixOrder | Ένα MatrixOrder που καθορίζει αν θα προσαρτηθεί ή θα προταθεί η μήτρα κλιμάκωσης. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

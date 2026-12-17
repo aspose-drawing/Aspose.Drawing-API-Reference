@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Round
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle μέθοδος. Μετατρέπει το καθορισμένοRectangleF σε αRectangle με στρογγυλοποίηση τοRectangleF τιμές στις πλησιέστερες ακέραιες τιμές.
+title: "Rectangle.Round"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Rectangle method. Μετατρέπει το καθορισμένο RectangleF σε Rectangle στρογγυλοποιώντας τις τιμές του RectangleF στον πλησιέστερο ακέραιο"
 type: docs
 weight: 70
 url: /el/net/system.drawing/rectangle/round/
 ---
 ## Rectangle.Round method
 
-Μετατρέπει το καθορισμένοRectangleF σε αRectangle με στρογγυλοποίηση τοRectangleF τιμές στις πλησιέστερες ακέραιες τιμές.
+Μετατρέπει το καθορισμένο RectangleF σε Rectangle στρογγυλοποιώντας τις τιμές του RectangleF στο πλησιέστερο ακέραιο.
 
 ```csharp
 public static Rectangle Round(RectangleF value)
@@ -16,17 +16,17 @@ public static Rectangle Round(RectangleF value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | RectangleF | οRectangleF να μετατραπεί. |
+| value | RectangleF | Το RectangleF που θα μετατραπεί. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑRectangle.
+Ένα Rectangle.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

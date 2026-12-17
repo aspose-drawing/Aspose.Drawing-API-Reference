@@ -1,14 +1,14 @@
 ---
-title: FontFamily.IsStyleAvailable
-second_title: Aspose.Drawing for .NET API Reference
-description: FontFamily μέθοδος. Υποδεικνύει εάν το καθορισμένοFontStyle η απαρίθμηση είναι διαθέσιμη.
+title: "FontFamily.IsStyleAvailable"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος FontFamily. Υποδεικνύει εάν η καθορισμένη απαρίθμηση FontStyle είναι διαθέσιμη"
 type: docs
 weight: 140
 url: /el/net/system.drawing/fontfamily/isstyleavailable/
 ---
 ## FontFamily.IsStyleAvailable method
 
-Υποδεικνύει εάν το καθορισμένοFontStyle η απαρίθμηση είναι διαθέσιμη.
+Δείχνει εάν η καθορισμένη απαρίθμηση FontStyle είναι διαθέσιμη.
 
 ```csharp
 public bool IsStyleAvailable(FontStyle style)
@@ -16,17 +16,17 @@ public bool IsStyleAvailable(FontStyle style)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| style | FontStyle | οFontStyle να δοκιμάσω. |
+| στυλ | FontStyle | Το FontStyle για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-αληθεύει εάν το καθορισμένοFontStyle είναι διαθέσιμο; διαφορετικά, ψευδής.
+true εάν το καθορισμένο FontStyle είναι διαθέσιμο· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* χώρος ονομάτων [System.Drawing](../../fontfamily/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

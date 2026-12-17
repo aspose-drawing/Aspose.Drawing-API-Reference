@@ -1,28 +1,28 @@
 ---
-title: Pens.IndianRed
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ινδικό κόκκινοPen .
+title: "Pens.IndianRed"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Παίρνει το ινδικό κόκκινο στυλό"
 type: docs
 weight: 560
 url: /el/net/system.drawing/pens/indianred/
 ---
 ## Pens.IndianRed property
 
-Παίρνει το ινδικό κόκκινοPen .
+Λαμβάνει το ινδικό κόκκινο στυλό.
 
 ```csharp
 public static Pen IndianRed { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ινδικό κόκκινοPen .
+Το ινδικό κόκκινο στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class EncoderParameters
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Imaging.EncoderParameters τάξη. Ενθυλακώνει έναν πίνακα απόEncoderParameter αντικείμενα.
+title: "Class EncoderParameters"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Imaging.EncoderParameters class. Περιλαμβάνει έναν πίνακα αντικειμένων EncoderParameter."
 type: docs
-weight: 710
+weight: 700
 url: /el/net/system.drawing.imaging/encoderparameters/
 ---
 ## EncoderParameters class
 
-Ενθυλακώνει έναν πίνακα απόEncoderParameter αντικείμενα.
+Περιλαμβάνει έναν πίνακα αντικειμένων EncoderParameter.
 
 ```csharp
 public sealed class EncoderParameters : IDisposable
@@ -16,26 +16,26 @@ public sealed class EncoderParameters : IDisposable
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [EncoderParameters](encoderparameters/#constructor)() | Αρχικοποιεί μια νέα παρουσία του`EncoderParameters` κλάση που μπορεί να περιέχει oneEncoderParameter αντικείμενο. |
-| [EncoderParameters](encoderparameters/#constructor_1)(int) | Αρχικοποιεί μια νέα παρουσία του`EncoderParameters` κλάση που μπορεί να περιέχει τον καθορισμένο αριθμό τουEncoderParameter αντικείμενα. |
+| [EncoderParameters](encoderparameters/#constructor)() | Αρχικοποιεί μια νέα παρουσία της κλάσης `EncoderParameters` που μπορεί να περιέχει ένα αντικείμενο EncoderParameter. |
+| [EncoderParameters](encoderparameters/#constructor_1)(int) | Αρχικοποιεί μια νέα παρουσία της κλάσης `EncoderParameters` που μπορεί να περιέχει τον καθορισμένο αριθμό αντικειμένων EncoderParameter. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | Λαμβάνει ή ορίζει έναν πίνακα απόEncoderParameter αντικείμενα. |
+| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | Λαμβάνει ή ορίζει έναν πίνακα αντικειμένων EncoderParameter. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόEncoderParameters αντικείμενο. |
+| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το αντικείμενο EncoderParameters. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Imaging](../../system.drawing.imaging/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

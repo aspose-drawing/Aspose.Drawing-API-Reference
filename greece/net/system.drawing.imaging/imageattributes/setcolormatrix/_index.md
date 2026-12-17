@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetColorMatrix
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes μέθοδος. Ορίζει τον πίνακα προσαρμογής χρώματος για την προεπιλεγμένη κατηγορία.
+title: "ImageAttributes.SetColorMatrix"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ImageAttributes. Ορίζει τη μήτρα προσαρμογής χρώματος για την προεπιλεγμένη κατηγορία"
 type: docs
 weight: 170
 url: /el/net/system.drawing.imaging/imageattributes/setcolormatrix/
@@ -16,14 +16,14 @@ public void SetColorMatrix(ColorMatrix newColorMatrix)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | Η μήτρα προσαρμογής χρώματος. |
+| newColorMatrix | ColorMatrix | Ο πίνακας προσαρμογής χρώματος. |
 
 ### Δείτε επίσης
 
 * class [ColorMatrix](../../colormatrix/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,22 +37,22 @@ public void SetColorMatrix(ColorMatrix newColorMatrix, ColorMatrixFlag flags)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | Η μήτρα προσαρμογής χρώματος. |
-| flags | ColorMatrixFlag | Ένα στοιχείο τουColorMatrixFlagπου καθορίζει τον τύπο της εικόνας και το color που θα επηρεαστεί από τη μήτρα προσαρμογής χρώματος. |
+| newColorMatrix | ColorMatrix | Ο πίνακας προσαρμογής χρώματος. |
+| flags | ColorMatrixFlag | Ένα στοιχείο του ColorMatrixFlag που καθορίζει τον τύπο της εικόνας και του χρώματος που θα επηρεαστούν από τη μήτρα προσαρμογής χρώματος. |
 
 ### Δείτε επίσης
 
 * class [ColorMatrix](../../colormatrix/)
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetColorMatrix(ColorMatrix, ColorMatrixFlag, ColorAdjustType) {#setcolormatrix_2}
 
-Ορίζει τη μήτρα προσαρμογής χρώματος για μια καθορισμένη κατηγορία.
+Ορίζει τον πίνακα προσαρμογής χρώματος για μια καθορισμένη κατηγορία.
 
 ```csharp
 public void SetColorMatrix(ColorMatrix newColorMatrix, ColorMatrixFlag mode, ColorAdjustType type)
@@ -60,9 +60,9 @@ public void SetColorMatrix(ColorMatrix newColorMatrix, ColorMatrixFlag mode, Col
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | Η μήτρα προσαρμογής χρώματος. |
-| mode | ColorMatrixFlag | Ένα στοιχείο τουColorMatrixFlagπου καθορίζει τον τύπο της εικόνας και το color που θα επηρεαστεί από τη μήτρα προσαρμογής χρώματος. |
-| type | ColorAdjustType | Ένα στοιχείο τουColorAdjustType που καθορίζει την κατηγορία για την οποία ορίζεται ο πίνακας προσαρμογής χρώματος. |
+| newColorMatrix | ColorMatrix | Ο πίνακας προσαρμογής χρώματος. |
+| λειτουργία | ColorMatrixFlag | Ένα στοιχείο του ColorMatrixFlag που καθορίζει τον τύπο της εικόνας και του χρώματος που θα επηρεαστούν από τη μήτρα προσαρμογής χρώματος. |
+| τύπος | ColorAdjustType | Ένα στοιχείο του ColorAdjustType που καθορίζει την κατηγορία για την οποία ορίζεται η μήτρα προσαρμογής χρώματος. |
 
 ### Δείτε επίσης
 
@@ -70,7 +70,7 @@ public void SetColorMatrix(ColorMatrix newColorMatrix, ColorMatrixFlag mode, Col
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

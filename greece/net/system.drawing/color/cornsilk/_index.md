@@ -1,27 +1,27 @@
 ---
-title: Color.Cornsilk
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει ένα χρώμα που καθορίζεται από το σύστημα που έχει τιμή ARGB FFFF8DC.
+title: "Color.Cornsilk"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Color. Λαμβάνει ένα χρώμα ορισμένο από το σύστημα που έχει τιμή ARGB FFFFF8DC"
 type: docs
 weight: 190
 url: /el/net/system.drawing/color/cornsilk/
 ---
 ## Color.Cornsilk property
 
-Λαμβάνει ένα χρώμα που καθορίζεται από το σύστημα που έχει τιμή ARGB #FFFF8DC.
+Λαμβάνει ένα χρώμα που ορίζεται από το σύστημα και έχει τιμή ARGB #FFFFF8DC.
 
 ```csharp
 public static Color Cornsilk { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑColor που αντιπροσωπεύει ένα χρώμα που καθορίζεται από το σύστημα.
+Ένα Color που αντιπροσωπεύει ένα χρώμα ορισμένο από το σύστημα.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

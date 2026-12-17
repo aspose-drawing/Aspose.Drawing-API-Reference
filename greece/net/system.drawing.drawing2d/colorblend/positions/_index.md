@@ -1,14 +1,14 @@
 ---
-title: ColorBlend.Positions
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorBlend ιδιοκτησία. Λαμβάνει ή ορίζει τις θέσεις κατά μήκος μιας γραμμής κλίσης.
+title: "ColorBlend.Positions"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ColorBlend ιδιότητα. Λαμβάνει ή ορίζει τις θέσεις κατά μήκος μιας γραμμής διαβάθμισης."
 type: docs
 weight: 30
 url: /el/net/system.drawing.drawing2d/colorblend/positions/
 ---
 ## ColorBlend.Positions property
 
-Λαμβάνει ή ορίζει τις θέσεις κατά μήκος μιας γραμμής κλίσης.
+Λαμβάνει ή ορίζει τις θέσεις κατά μήκος μιας γραμμής διαβάθμισης.
 
 ```csharp
 public float[] Positions { get; set; }
@@ -17,7 +17,7 @@ public float[] Positions { get; set; }
 ### Δείτε επίσης
 
 * class [ColorBlend](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../colorblend/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

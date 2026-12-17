@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Left
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle ιδιοκτησία. Λαμβάνει τη συντεταγμένη x του αριστερού άκρου αυτής της δομής ορθογωνίου.
+title: "Rectangle.Left"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Rectangle property. Λαμβάνει τη συντεταγμένη x της αριστερής άκρης αυτής της δομής Rectangle"
 type: docs
 weight: 130
 url: /el/net/system.drawing/rectangle/left/
 ---
 ## Rectangle.Left property
 
-Λαμβάνει τη συντεταγμένη x του αριστερού άκρου αυτής της δομής ορθογωνίου.
+Λαμβάνει τη συντεταγμένη x της αριστερής άκρης αυτής της δομής Rectangle.
 
 ```csharp
 public int Left { get; }
@@ -17,7 +17,7 @@ public int Left { get; }
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

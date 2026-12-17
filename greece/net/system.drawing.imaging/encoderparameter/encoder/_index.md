@@ -1,14 +1,14 @@
 ---
-title: EncoderParameter.Encoder
-second_title: Aspose.Drawing for .NET API Reference
-description: EncoderParameter ιδιοκτησία. Λαμβάνει ή ορίζει τοEncoder αντικείμενο που σχετίζεται με αυτόEncoderParameter αντικείμενο. ΤοEncoder Το αντικείμενο ενσωματώνει το καθολικά μοναδικό αναγνωριστικό GUID που καθορίζει την κατηγορία για παράδειγμαQuality ColorDepth  ήCompression  της παραμέτρου που είναι αποθηκευμένη σε αυτόEncoderParameter αντικείμενο.
+title: "EncoderParameter.Encoder"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα EncoderParameter. Λαμβάνει ή ορίζει το αντικείμενο Encoder που σχετίζεται με αυτό το αντικείμενο EncoderParameter. Το αντικείμενο Encoder περιλαμβάνει το παγκοσμίως μοναδικό αναγνωριστικό GUID που καθορίζει την κατηγορία, π.χ. Quality, ColorDepth ή Compression, της παραμέτρου που αποθηκεύεται σε αυτό το αντικείμενο EncoderParameter."
 type: docs
 weight: 20
 url: /el/net/system.drawing.imaging/encoderparameter/encoder/
 ---
 ## EncoderParameter.Encoder property
 
-Λαμβάνει ή ορίζει τοEncoder αντικείμενο που σχετίζεται με αυτόEncoderParameter αντικείμενο. ΤοEncoder Το αντικείμενο ενσωματώνει το καθολικά μοναδικό αναγνωριστικό (GUID) που καθορίζει την κατηγορία (για παράδειγμαQuality ,ColorDepth , ήCompression ) της παραμέτρου που είναι αποθηκευμένη σε αυτόEncoderParameter αντικείμενο.
+Λαμβάνει ή ορίζει το αντικείμενο Encoder που συσχετίζεται με αυτό το αντικείμενο EncoderParameter. Το αντικείμενο Encoder περιλαμβάνει το παγκοσμίως μοναδικό αναγνωριστικό (GUID) που καθορίζει την κατηγορία (π.χ. Quality, ColorDepth ή Compression) της παραμέτρου που αποθηκεύεται σε αυτό το αντικείμενο EncoderParameter.
 
 ```csharp
 public Encoder Encoder { get; set; }
@@ -18,7 +18,7 @@ public Encoder Encoder { get; set; }
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoderparameter/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 

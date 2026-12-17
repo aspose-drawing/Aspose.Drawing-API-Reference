@@ -1,27 +1,27 @@
 ---
-title: Color.IsNamedColor
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει αν αυτόColor δομή είναι ένα ονομασμένο χρώμα ή ένα μέλος τουKnownColor απαρίθμηση.
+title: "Color.IsNamedColor"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Color ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η δομή Color είναι ένα ονομαστικό χρώμα ή μέλος της απαρίθμησης KnownColor"
 type: docs
 weight: 1510
 url: /el/net/system.drawing/color/isnamedcolor/
 ---
 ## Color.IsNamedColor property
 
-Λαμβάνει μια τιμή που υποδεικνύει αν αυτόColor δομή είναι ένα ονομασμένο χρώμα ή ένα μέλος του[`KnownColor`](../../knowncolor/) απαρίθμηση.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η δομή Color είναι ένα ονομαστικό χρώμα ή μέλος της απαρίθμησης [`KnownColor`](../../knowncolor/).
 
 ```csharp
 public bool IsNamedColor { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`αληθής` εάν αυτόColor δημιουργήθηκε χρησιμοποιώντας είτε τοString) Η μέθοδος ή ηKnownColor) μέθοδος; σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν αυτό το Color δημιουργήθηκε χρησιμοποιώντας είτε τη μέθοδο String) είτε τη μέθοδο KnownColor)· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

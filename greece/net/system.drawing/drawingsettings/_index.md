@@ -1,14 +1,14 @@
 ---
-title: Class DrawingSettings
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.DrawingSettings τάξη. Επιτρέπει την προσαρμογή της συμπεριφοράς της βιβλιοθήκης σχεδίων σε περίπτωση χρήσης ορισμένων δυνατοτήτων που δεν έχουν ακόμη υλοποιηθεί πλήρως.
+title: "Κλάση DrawingSettings"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κλάση System.Drawing.DrawingSettings. Επιτρέπει την προσαρμογή της συμπεριφοράς της βιβλιοθήκης σχεδίασης σε περίπτωση χρήσης ορισμένων λειτουργιών που δεν έχουν ακόμη υλοποιηθεί πλήρως."
 type: docs
-weight: 490
+weight: 480
 url: /el/net/system.drawing/drawingsettings/
 ---
 ## DrawingSettings class
 
-Επιτρέπει την προσαρμογή της συμπεριφοράς της βιβλιοθήκης σχεδίων σε περίπτωση χρήσης ορισμένων δυνατοτήτων που δεν έχουν ακόμη υλοποιηθεί πλήρως.
+Επιτρέπει την προσαρμογή της συμπεριφοράς της βιβλιοθήκης σχεδίασης σε περίπτωση χρήσης ορισμένων λειτουργιών που δεν έχουν ακόμη υλοποιηθεί πλήρως.
 
 ```csharp
 public static class DrawingSettings
@@ -16,13 +16,13 @@ public static class DrawingSettings
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [StrictMode](../../system.drawing/drawingsettings/strictmode/) { get; set; } | Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν είναι ενεργοποιημένη η πιο αυστηρή σύλληψη μη υλοποιημένων λειτουργιών. |
+| static [StrictMode](../../system.drawing/drawingsettings/strictmode/) { get; set; } | Αποκτά ή ορίζει μια τιμή που υποδεικνύει εάν είναι ενεργοποιημένο το πιο αυστηρό εντοπισμό μη υλοποιημένων λειτουργιών. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing](../../system.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

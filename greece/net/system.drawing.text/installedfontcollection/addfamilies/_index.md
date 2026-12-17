@@ -1,14 +1,14 @@
 ---
-title: InstalledFontCollection.AddFamilies
-second_title: Aspose.Drawing for .NET API Reference
-description: InstalledFontCollection μέθοδος. Προσθέτει οικογένειες στην παγκόσμια συλλογή γραμματοσειρών συστήματος.
+title: "InstalledFontCollection.AddFamilies"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος InstalledFontCollection. Προσθέτει οικογένειες στη συλλογή γραμματοσειρών του παγκόσμιου συστήματος"
 type: docs
 weight: 20
 url: /el/net/system.drawing.text/installedfontcollection/addfamilies/
 ---
 ## InstalledFontCollection.AddFamilies method
 
-Προσθέτει οικογένειες στην παγκόσμια συλλογή γραμματοσειρών συστήματος.
+Προσθέτει οικογένειες στη συλλογή γραμματοσειρών του παγκόσμιου συστήματος.
 
 ```csharp
 public void AddFamilies(FontFamily[] families)
@@ -16,13 +16,13 @@ public void AddFamilies(FontFamily[] families)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| families | FontFamily[] | Οι νέες οικογένειες. |
+| οικογένειες | FontFamily[] | Οι νέες οικογένειες. |
 
 ### Δείτε επίσης
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * class [InstalledFontCollection](../)
-* χώρος ονομάτων [System.Drawing.Text](../../installedfontcollection/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../installedfontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

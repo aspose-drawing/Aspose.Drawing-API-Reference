@@ -1,29 +1,29 @@
 ---
-title: Enum MatrixOrder
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Drawing2D.MatrixOrder αρίθμηση. Καθορίζει τη σειρά για τις πράξεις μετασχηματισμού πίνακα.
+title: "Απαρίθμηση MatrixOrder"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Drawing2D.MatrixOrder enum. Καθορίζει τη σειρά για τις λειτουργίες μετασχηματισμού πίνακα."
 type: docs
 weight: 370
 url: /el/net/system.drawing.drawing2d/matrixorder/
 ---
 ## MatrixOrder enumeration
 
-Καθορίζει τη σειρά για τις πράξεις μετασχηματισμού πίνακα.
+Καθορίζει τη σειρά για τις λειτουργίες μετασχηματισμού πίνακα.
 
 ```csharp
 public enum MatrixOrder
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Prepend | `0` | Η νέα λειτουργία εφαρμόζεται πριν από την παλιά λειτουργία. |
-| Append | `1` | Η νέα λειτουργία εφαρμόζεται μετά την παλιά λειτουργία. |
+| Prepend | `0` | Η νέα λειτουργία εφαρμόζεται πριν από τη παλιά λειτουργία. |
+| Append | `1` | Η νέα λειτουργία εφαρμόζεται μετά τη παλιά λειτουργία. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

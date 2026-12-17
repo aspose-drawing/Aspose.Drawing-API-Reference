@@ -1,14 +1,14 @@
 ---
-title: MetaHeader.Type
-second_title: Aspose.Drawing for .NET API Reference
-description: MetaHeader ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο του συσχετισμένουMetafile αντικείμενο.
+title: "MetaHeader.Type"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα MetaHeader. Λαμβάνει ή ορίζει τον τύπο του σχετικού αντικειμένου Metafile"
 type: docs
 weight: 70
 url: /el/net/system.drawing.imaging/metaheader/type/
 ---
 ## MetaHeader.Type property
 
-Λαμβάνει ή ορίζει τον τύπο του συσχετισμένου[`Metafile`](../../metafile/) αντικείμενο.
+Λαμβάνει ή ορίζει τον τύπο του σχετικού αντικειμένου [`Metafile`](../../metafile/).
 
 ```csharp
 public short Type { get; set; }
@@ -17,7 +17,7 @@ public short Type { get; set; }
 ### Δείτε επίσης
 
 * class [MetaHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metaheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

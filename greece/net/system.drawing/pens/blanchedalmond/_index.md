@@ -1,28 +1,28 @@
 ---
-title: Pens.BlanchedAlmond
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ασπρισμένο αμύγδαλοPen .
+title: "Pens.BlanchedAlmond"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το ανοιχτό αμυγδαλένιο Pen"
 type: docs
 weight: 90
 url: /el/net/system.drawing/pens/blanchedalmond/
 ---
 ## Pens.BlanchedAlmond property
 
-Παίρνει το ασπρισμένο αμύγδαλοPen .
+Λαμβάνει το αποψυγμένο αμύγδαλο Pen.
 
 ```csharp
 public static Pen BlanchedAlmond { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ασπρισμένο αμύγδαλοPen .
+Το ανοιχτό αμυγδαλένιο Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

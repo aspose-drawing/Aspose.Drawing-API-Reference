@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.SurroundColors
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει έναν πίνακα χρωμάτων που αντιστοιχούν στα σημεία στη διαδρομή αυτόPathGradientBrush γεμίζει.
+title: "PathGradientBrush.SurroundColors"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush ιδιότητα. Λαμβάνει ή ορίζει έναν πίνακα χρωμάτων που αντιστοιχούν στα σημεία της διαδρομής που γεμίζει αυτό το PathGradientBrush"
 type: docs
 weight: 80
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/surroundcolors/
 ---
 ## PathGradientBrush.SurroundColors property
 
-Λαμβάνει ή ορίζει έναν πίνακα χρωμάτων που αντιστοιχούν στα σημεία στη διαδρομή αυτόPathGradientBrush γεμίζει.
+Αποκτά ή ορίζει έναν πίνακα χρωμάτων που αντιστοιχούν στα σημεία της διαδρομής που γεμίζει αυτό το PathGradientBrush.
 
 ```csharp
 public Color[] SurroundColors { get; set; }
@@ -18,7 +18,7 @@ public Color[] SurroundColors { get; set; }
 
 * struct [Color](../../../system.drawing/color/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

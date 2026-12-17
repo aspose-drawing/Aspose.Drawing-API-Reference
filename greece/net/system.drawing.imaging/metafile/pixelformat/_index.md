@@ -1,28 +1,28 @@
 ---
-title: Metafile.PixelFormat
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile ιδιοκτησία. Λαμβάνει τη μορφή pixel για αυτόImage .
+title: "Metafile.PixelFormat"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Metafile. Λαμβάνει τη μορφή εικονοστοιχείου για αυτήν την Image"
 type: docs
 weight: 50
 url: /el/net/system.drawing.imaging/metafile/pixelformat/
 ---
 ## Metafile.PixelFormat property
 
-Λαμβάνει τη μορφή pixel για αυτόImage .
+Λαμβάνει τη μορφή εικονοστοιχείου για αυτήν την Image.
 
 ```csharp
 public override PixelFormat PixelFormat { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑPixelFormat που αντιπροσωπεύει τη μορφή pixel για αυτόImage.
+Ένα PixelFormat που αντιπροσωπεύει τη pixel format για αυτό το Image.
 
 ### Δείτε επίσης
 
 * enum [PixelFormat](../../pixelformat/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

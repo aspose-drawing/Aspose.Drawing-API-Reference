@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.RotateTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: TextureBrush μέθοδος. Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό αυτούTextureBrush αντικείμενο με την καθορισμένη ποσότητα. Αυτή η μέθοδος προϋποθέτει την περιστροφή στον μετασχηματισμό.
+title: "TextureBrush.RotateTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος TextureBrush. Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό αυτού του αντικειμένου TextureBrush κατά το καθορισμένο ποσό. Αυτή η μέθοδος προσθέτει την περιστροφή στην αρχή του μετασχηματισμού."
 type: docs
 weight: 80
 url: /el/net/system.drawing/texturebrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό αυτούTextureBrush αντικείμενο με την καθορισμένη ποσότητα. Αυτή η μέθοδος προϋποθέτει την περιστροφή στον μετασχηματισμό.
+Περιστρέφει τη τοπική γεωμετρική μετασχηματισμό αυτού του αντικειμένου TextureBrush κατά το καθορισμένο ποσό. Αυτή η μέθοδος προσθέτει την περιστροφή στην αρχή του μετασχηματισμού.
 
 ```csharp
 public void RotateTransform(float angle)
@@ -16,19 +16,19 @@ public void RotateTransform(float angle)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία περιστροφής. |
+| γωνία | Single | Η γωνία της περιστροφής. |
 
 ### Δείτε επίσης
 
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό αυτούTextureBrush αντικείμενο με το καθορισμένο ποσό με την καθορισμένη σειρά.
+Περιστρέφει τη τοπική γεωμετρική μετασχηματισμό αυτού του αντικειμένου TextureBrush κατά το καθορισμένο ποσό με την καθορισμένη σειρά.
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
@@ -36,14 +36,14 @@ public void RotateTransform(float angle, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία περιστροφής. |
-| order | MatrixOrder | ΕΝΑMatrixOrder απαρίθμηση που καθορίζει εάν θα προσαρτηθεί ή θα προστεθεί ο πίνακας περιστροφής. |
+| γωνία | Single | Η γωνία της περιστροφής. |
+| τάξη | MatrixOrder | Μια απαρίθμηση MatrixOrder που καθορίζει αν θα προσαρτηθεί ή θα προταθεί το μητρώο περιστροφής. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

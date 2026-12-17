@@ -1,14 +1,14 @@
 ---
-title: FontFamily.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: FontFamily μέθοδος. Υποδεικνύει εάν το καθορισμένο αντικείμενο είναι αFontFamily και είναι πανομοιότυπο με αυτόFontFamily .
+title: "FontFamily.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος FontFamily. Υποδεικνύει εάν το καθορισμένο αντικείμενο είναι FontFamily και είναι ταυτόσημο με αυτό το FontFamily"
 type: docs
 weight: 70
 url: /el/net/system.drawing/fontfamily/equals/
 ---
 ## FontFamily.Equals method
 
-Υποδεικνύει εάν το καθορισμένο αντικείμενο είναι αFontFamily και είναι πανομοιότυπο με αυτόFontFamily .
+Δείχνει εάν το καθορισμένο αντικείμενο είναι FontFamily και είναι ταυτόσημο με αυτή τη FontFamily.
 
 ```csharp
 public override bool Equals(object obj)
@@ -18,14 +18,14 @@ public override bool Equals(object obj)
 | --- | --- | --- |
 | obj | Object | Το αντικείμενο προς δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής` αν*obj* είναι έναFontFamily και είναι πανομοιότυπο με αυτόFontFamily ; σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν *obj* είναι FontFamily και είναι ταυτόσημο με αυτό το FontFamily· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [FontFamily](../)
-* χώρος ονομάτων [System.Drawing](../../fontfamily/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

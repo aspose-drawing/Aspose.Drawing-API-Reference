@@ -1,28 +1,28 @@
 ---
-title: Pens.Sienna
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το siennaPen .
+title: "Pens.Sienna"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το σιένα Pen"
 type: docs
 weight: 1220
 url: /el/net/system.drawing/pens/sienna/
 ---
 ## Pens.Sienna property
 
-Παίρνει το siennaPen .
+Λαμβάνει το στυλό sienna.
 
 ```csharp
 public static Pen Sienna { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η σιέναPen .
+Το σιένα Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

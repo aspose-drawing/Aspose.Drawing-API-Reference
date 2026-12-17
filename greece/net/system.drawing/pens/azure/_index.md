@@ -1,28 +1,28 @@
 ---
-title: Pens.Azure
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το γαλάζιοPen .
+title: "Pens.Azure"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το γαλάζιο Pen"
 type: docs
 weight: 50
 url: /el/net/system.drawing/pens/azure/
 ---
 ## Pens.Azure property
 
-Παίρνει το γαλάζιοPen .
+Λαμβάνει το αζουρ Pen.
 
 ```csharp
 public static Pen Azure { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το γαλάζιοPen .
+Το γαλάζιο Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

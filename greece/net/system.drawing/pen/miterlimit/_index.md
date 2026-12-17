@@ -1,14 +1,14 @@
 ---
-title: Pen.MiterLimit
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen ιδιοκτησία. Λαμβάνει ή θέτει το όριο του πάχους της ένωσης σε μια λοξό γωνία.
+title: "Pen.MiterLimit"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pen. Λαμβάνει ή ορίζει το όριο του πάχους της σύνδεσης σε γωνία μιτερ"
 type: docs
 weight: 140
 url: /el/net/system.drawing/pen/miterlimit/
 ---
 ## Pen.MiterLimit property
 
-Λαμβάνει ή θέτει το όριο του πάχους της ένωσης σε μια λοξό γωνία.
+Αποκτά ή ορίζει το όριο του πάχους της σύνδεσης σε μια γωνία μύτης (mitered).
 
 ```csharp
 public float MiterLimit { get; set; }
@@ -17,7 +17,7 @@ public float MiterLimit { get; set; }
 ### Δείτε επίσης
 
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

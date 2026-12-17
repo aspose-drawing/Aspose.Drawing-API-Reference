@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetCellAscent
-second_title: Aspose.Drawing for .NET API Reference
-description: FontFamily μέθοδος. Επιστρέφει την ανάβαση κυψέλης σε μονάδες σχεδιασμού τουFontFamily του καθορισμένου στυλ.
+title: "FontFamily.GetCellAscent"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος FontFamily. Επιστρέφει το cell ascent σε μονάδες σχεδίασης του FontFamily του καθορισμένου στυλ."
 type: docs
 weight: 80
 url: /el/net/system.drawing/fontfamily/getcellascent/
 ---
 ## FontFamily.GetCellAscent method
 
-Επιστρέφει την ανάβαση κυψέλης, σε μονάδες σχεδιασμού, τουFontFamily του καθορισμένου στυλ.
+Επιστρέφει την ανόρθωση κελιού, σε μονάδες σχεδίασης, της FontFamily του καθορισμένου στυλ.
 
 ```csharp
 public int GetCellAscent(FontStyle style)
@@ -16,17 +16,17 @@ public int GetCellAscent(FontStyle style)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| style | FontStyle | ΕΝΑFontStyleπου περιέχει πληροφορίες στυλ για τη γραμματοσειρά. |
+| στυλ | FontStyle | Ένα FontStyle που περιέχει πληροφορίες στυλ για τη γραμματοσειρά. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η ανάβαση των κυττάρων για αυτόFontFamily που χρησιμοποιεί το καθορισμένοFontStyle.
+Το cell ascent για αυτό το FontFamily που χρησιμοποιεί το καθορισμένο FontStyle.
 
 ### Δείτε επίσης
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* χώρος ονομάτων [System.Drawing](../../fontfamily/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

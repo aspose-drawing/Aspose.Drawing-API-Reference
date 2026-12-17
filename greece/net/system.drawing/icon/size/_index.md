@@ -1,28 +1,28 @@
 ---
-title: Icon.Size
-second_title: Aspose.Drawing for .NET API Reference
-description: Icon ιδιοκτησία. Παίρνει το μέγεθος αυτούIcon .
+title: "Icon.Size"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Icon. Λαμβάνει το μέγεθος αυτού του Icon."
 type: docs
 weight: 60
 url: /el/net/system.drawing/icon/size/
 ---
 ## Icon.Size property
 
-Παίρνει το μέγεθος αυτούIcon .
+Αποκτά το μέγεθος αυτού του Icon.
 
 ```csharp
 public Size Size { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-ΑSize δομή που καθορίζει το πλάτος και το ύψος αυτούIcon .
+Μια δομή Size που καθορίζει το πλάτος και το ύψος αυτού του Icon.
 
 ### Δείτε επίσης
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* χώρος ονομάτων [System.Drawing](../../icon/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

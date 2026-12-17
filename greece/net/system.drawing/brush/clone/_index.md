@@ -1,27 +1,27 @@
 ---
-title: Brush.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: Brush μέθοδος. Όταν παρακάμπτεται σε μια παράγωγη κλάση δημιουργείται ένα ακριβές αντίγραφο αυτήςBrush .
+title: "Brush.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Brush. Όταν παρακαμφθεί σε μια κληρονομημένη κλάση, δημιουργεί ένα ακριβές αντίγραφο αυτού του Brush"
 type: docs
 weight: 10
 url: /el/net/system.drawing/brush/clone/
 ---
 ## Brush.Clone method
 
-Όταν παρακάμπτεται σε μια παράγωγη κλάση, δημιουργείται ένα ακριβές αντίγραφο αυτήςBrush .
+Όταν αντικαθίσταται σε μια κληρονομημένη κλάση, δημιουργεί ένα ακριβές αντίγραφο αυτού του Brush.
 
 ```csharp
 public abstract object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το νέοBrush που δημιουργεί αυτή η μέθοδος.
+Το νέο Brush που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * class [Brush](../)
-* χώρος ονομάτων [System.Drawing](../../brush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brush/)
+* assembly [Aspose.Drawing](../../../)
 
 

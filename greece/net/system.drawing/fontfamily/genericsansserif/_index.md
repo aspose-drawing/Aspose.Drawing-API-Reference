@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GenericSansSerif
-second_title: Aspose.Drawing for .NET API Reference
-description: FontFamily ιδιοκτησία. Λαμβάνει ένα γενικό sans serifFontFamily αντικείμενο.
+title: "FontFamily.GenericSansSerif"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα FontFamily. Λαμβάνει ένα γενικό αντικείμενο FontFamily sans serif"
 type: docs
 weight: 30
 url: /el/net/system.drawing/fontfamily/genericsansserif/
 ---
 ## FontFamily.GenericSansSerif property
 
-Λαμβάνει ένα γενικό sans serifFontFamily αντικείμενο.
+Λαμβάνει ένα γενικό αντικείμενο FontFamily sans serif.
 
 ```csharp
 public static FontFamily GenericSansSerif { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑFontFamily αντικείμενο που αντιπροσωπεύει μια γενική γραμματοσειρά sans serif.
+Ένα αντικείμενο FontFamily που αντιπροσωπεύει μια γενική γραμματοσειρά sans serif.
 
 ### Δείτε επίσης
 
 * class [FontFamily](../)
-* χώρος ονομάτων [System.Drawing](../../fontfamily/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

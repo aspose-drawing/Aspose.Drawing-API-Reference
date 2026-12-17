@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Ceiling
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle μέθοδος. Μετατρέπει το καθορισμένοRectangleF δομή σε αRectangle δομή με στρογγυλοποίηση τουRectangleF τιμές στις επόμενες υψηλότερες ακέραιες τιμές.
+title: "Rectangle.Ceiling"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Rectangle. Μετατρέπει τη συγκεκριμένη δομή RectangleF σε δομή Rectangle στρογγυλοποιώντας τις τιμές του RectangleF προς τα επόμενα μεγαλύτερα ακέραια."
 type: docs
 weight: 30
 url: /el/net/system.drawing/rectangle/ceiling/
 ---
 ## Rectangle.Ceiling method
 
-Μετατρέπει το καθορισμένοRectangleF δομή σε αRectangle δομή με στρογγυλοποίηση τουRectangleF τιμές στις επόμενες υψηλότερες ακέραιες τιμές.
+Μετατρέπει τη συγκεκριμένη δομή RectangleF σε δομή Rectangle στρογγυλοποιώντας τις τιμές του RectangleF προς τα επόμενα μεγαλύτερα ακέραια.
 
 ```csharp
 public static Rectangle Ceiling(RectangleF value)
@@ -16,17 +16,17 @@ public static Rectangle Ceiling(RectangleF value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | RectangleF | οRectangleF δομή που θα μετατραπεί. |
+| value | RectangleF | Η δομή RectangleF που θα μετατραπεί. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Επιστρέφει αRectangle.
+Επιστρέφει ένα Rectangle.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

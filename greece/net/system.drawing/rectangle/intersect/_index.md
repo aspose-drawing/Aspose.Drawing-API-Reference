@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Intersect
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle μέθοδος. Επιστρέφει ένα τρίτοRectangle δομή που αντιπροσωπεύει την τομή δύο άλλωνRectangle δομές. Εάν δεν υπάρχει διασταύρωση άδειοRectangle επιστρέφεται.
+title: "Rectangle.Intersect"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Rectangle. Επιστρέφει μια τρίτη δομή Rectangle που αντιπροσωπεύει την τομή δύο άλλων δομών Rectangle. Εάν δεν υπάρχει τομή, επιστρέφεται ένα κενό Rectangle."
 type: docs
 weight: 60
 url: /el/net/system.drawing/rectangle/intersect/
 ---
 ## Intersect(Rectangle, Rectangle)
 
-Επιστρέφει ένα τρίτοRectangle δομή που αντιπροσωπεύει την τομή δύο άλλωνRectangle δομές. Εάν δεν υπάρχει διασταύρωση, άδειοRectangle επιστρέφεται.
+Επιστρέφει μια τρίτη δομή Rectangle που αντιπροσωπεύει τη διατομή δύο άλλων δομών Rectangle. Εάν δεν υπάρχει διατομή, επιστρέφεται ένα κενό Rectangle.
 
 ```csharp
 public static Rectangle Intersect(Rectangle a, Rectangle b)
@@ -16,24 +16,24 @@ public static Rectangle Intersect(Rectangle a, Rectangle b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | Rectangle | Πρώτο παραλληλόγραμμο που τέμνεται. |
-| b | Rectangle | Δεύτερο παραλληλόγραμμο να τέμνεται. |
+| a | Rectangle | Πρώτο ορθογώνιο για τομή. |
+| b | Rectangle | Δεύτερο ορθογώνιο για τομή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑRectangle που αντιπροσωπεύει τη διασταύρωση του*a* και*b*.
+Ένα Rectangle που αντιπροσωπεύει την τομή του *a* και του *b*.
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Rectangle)
 
-Αντικαθιστά αυτόRectangle με τη διασταύρωση του εαυτού του και του καθορισμένουRectangle .
+Αντικαθιστά αυτό το Rectangle με τη διατομή του με τον καθορισμένο Rectangle.
 
 ```csharp
 public void Intersect(Rectangle rect)
@@ -41,12 +41,12 @@ public void Intersect(Rectangle rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | οRectangle με το οποίο να διασταυρωθούν. |
+| rect | Rectangle | Το Rectangle με το οποίο θα γίνει η τομή. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pen.DashStyle
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen ιδιοκτησία. Λαμβάνει ή ορίζει το στυλ που χρησιμοποιείται για τις διακεκομμένες γραμμές που σχεδιάζονται με αυτόPen .
+title: "Pen.DashStyle"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pen. Λαμβάνει ή ορίζει το στυλ που χρησιμοποιείται για διακεκομμένες γραμμές που σχεδιάζονται με αυτό το Pen"
 type: docs
 weight: 110
 url: /el/net/system.drawing/pen/dashstyle/
 ---
 ## Pen.DashStyle property
 
-Λαμβάνει ή ορίζει το στυλ που χρησιμοποιείται για τις διακεκομμένες γραμμές που σχεδιάζονται με αυτόPen .
+Αποκτά ή ορίζει το στυλ που χρησιμοποιείται για τις διακεκομμένες γραμμές που σχεδιάζονται με αυτό το Pen.
 
 ```csharp
 public DashStyle DashStyle { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑDashStyleπου αντιπροσωπεύει το στυλ που χρησιμοποιείται για τις διακεκομμένες γραμμές drawn με αυτόPen.
+Ένα DashStyle που αντιπροσωπεύει το στυλ που χρησιμοποιείται για διακεκομμένες γραμμές που σχεδιάζονται με αυτό το Pen.
 
 ### Δείτε επίσης
 
 * enum [DashStyle](../../../system.drawing.drawing2d/dashstyle/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

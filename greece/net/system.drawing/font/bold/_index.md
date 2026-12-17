@@ -1,14 +1,14 @@
 ---
-title: Font.Bold
-second_title: Aspose.Drawing for .NET API Reference
-description: Font ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει αν αυτόFont είναι τολμηρή.
+title: "Font.Bold"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Font. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η Font είναι έντονη"
 type: docs
 weight: 20
 url: /el/net/system.drawing/font/bold/
 ---
 ## Font.Bold property
 
-Λαμβάνει μια τιμή που υποδεικνύει αν αυτόFont είναι τολμηρή.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η Font είναι έντονη.
 
 ```csharp
 public bool Bold { get; }
@@ -17,7 +17,7 @@ public bool Bold { get; }
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

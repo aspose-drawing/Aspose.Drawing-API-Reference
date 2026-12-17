@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Union
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle μέθοδος. Παίρνει έναRectangle δομή που περιέχει την ένωση δύοRectangle δομές.
+title: "Rectangle.Union"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Rectangle. Λαμβάνει μια δομή Rectangle που περιέχει την ένωση δύο δομών Rectangle."
 type: docs
 weight: 90
 url: /el/net/system.drawing/rectangle/union/
 ---
 ## Rectangle.Union method
 
-Παίρνει έναRectangle δομή που περιέχει την ένωση δύοRectangle δομές.
+Λαμβάνει μια δομή Rectangle που περιέχει την ένωση δύο δομών Rectangle.
 
 ```csharp
 public static Rectangle Union(Rectangle a, Rectangle b)
@@ -16,17 +16,17 @@ public static Rectangle Union(Rectangle a, Rectangle b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | Rectangle | Ένα πρώτο ορθογώνιο προς ένωση. |
-| b | Rectangle | Ένα δεύτερο ορθογώνιο προς ένωση. |
+| a | Rectangle | Ένα πρώτο ορθογώνιο για ένωση. |
+| b | Rectangle | Ένα δεύτερο ορθογώνιο για ένωση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΑRectangle δομή που οριοθετεί την ένωση των δύο[`Rectangle`](../) δομές.
+Μια δομή Rectangle που περιορίζει την ένωση των δύο δομών [`Rectangle`](../).
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

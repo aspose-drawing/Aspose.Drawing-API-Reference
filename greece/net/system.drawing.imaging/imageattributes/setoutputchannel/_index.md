@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetOutputChannel
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes μέθοδος. Ορίζει το κανάλι εξόδου CMYK κυανόματζέντακίτρινομαύρο για την προεπιλεγμένη κατηγορία.
+title: "ImageAttributes.SetOutputChannel"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ImageAttributes. Ορίζει το κανάλι εξόδου CMYK cyanmagentayellowblack για την προεπιλεγμένη κατηγορία"
 type: docs
 weight: 200
 url: /el/net/system.drawing.imaging/imageattributes/setoutputchannel/
@@ -16,14 +16,14 @@ public void SetOutputChannel(ColorChannelFlag flags)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| flags | ColorChannelFlag | Ένα στοιχείο τουColorChannelFlag που καθορίζει το κανάλι εξόδου. |
+| flags | ColorChannelFlag | Ένα στοιχείο του ColorChannelFlag που καθορίζει το κανάλι εξόδου. |
 
 ### Δείτε επίσης
 
 * enum [ColorChannelFlag](../../colorchannelflag/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,15 +37,15 @@ public void SetOutputChannel(ColorChannelFlag flags, ColorAdjustType type)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| flags | ColorChannelFlag | Ένα στοιχείο τουColorChannelFlag που καθορίζει το κανάλι εξόδου. |
-| type | ColorAdjustType | Ένα στοιχείο τουColorAdjustType που καθορίζει την κατηγορία για την οποία έχει οριστεί το κανάλι εξόδου. |
+| flags | ColorChannelFlag | Ένα στοιχείο του ColorChannelFlag που καθορίζει το κανάλι εξόδου. |
+| τύπος | ColorAdjustType | Ένα στοιχείο του ColorAdjustType που καθορίζει την κατηγορία για την οποία έχει οριστεί το κανάλι εξόδου. |
 
 ### Δείτε επίσης
 
 * enum [ColorChannelFlag](../../colorchannelflag/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Matrix.Shear
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix μέθοδος. Εφαρμόζει το καθορισμένο διάνυσμα διάτμησης σε αυτόν τον Πίνακα προσαρτώντας τον μετασχηματισμό διάτμησης.
+title: "Matrix.Shear"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Matrix. Εφαρμόζει το καθορισμένο διάνυσμα shear σε αυτό το Matrix προσθέτοντας τη μετατροπή shear στην αρχή."
 type: docs
 weight: 150
 url: /el/net/system.drawing.drawing2d/matrix/shear/
 ---
 ## Shear(float, float) {#shear}
 
-Εφαρμόζει το καθορισμένο διάνυσμα διάτμησης σε αυτόν τον Πίνακα προσαρτώντας τον μετασχηματισμό διάτμησης.
+Εφαρμόζει το καθορισμένο διάνυσμα παραμόρφωσης σε αυτό το Matrix προσθέτοντας τη μετασχηματισμό shear στην αρχή.
 
 ```csharp
 public void Shear(float shearX, float shearY)
@@ -16,20 +16,20 @@ public void Shear(float shearX, float shearY)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| shearX | Single | Ο οριζόντιος συντελεστής διάτμησης. |
-| shearY | Single | Ο συντελεστής κατακόρυφης διάτμησης. |
+| shearX | Single | Ο οριζόντιος συντελεστής παραμόρφωσης. |
+| shearY | Single | Ο κάθετος συντελεστής παραμόρφωσης. |
 
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Shear(float, float, MatrixOrder) {#shear_1}
 
-Εφαρμόζει το καθορισμένο διάνυσμα διάτμησης σε αυτόν τον πίνακα με την καθορισμένη σειρά.
+Εφαρμόζει το καθορισμένο διάνυσμα παραμόρφωσης σε αυτό το Matrix με τη καθορισμένη σειρά.
 
 ```csharp
 public void Shear(float shearX, float shearY, MatrixOrder order)
@@ -37,15 +37,15 @@ public void Shear(float shearX, float shearY, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| shearX | Single | Ο οριζόντιος συντελεστής διάτμησης. |
-| shearY | Single | Ο συντελεστής κατακόρυφης διάτμησης. |
-| order | MatrixOrder | Ένα MatrixOrder που καθορίζει τη σειρά (προσάρτηση ή προσάρτηση) με την οποία εφαρμόζεται η διάτμηση. |
+| shearX | Single | Ο οριζόντιος συντελεστής παραμόρφωσης. |
+| shearY | Single | Ο κάθετος συντελεστής παραμόρφωσης. |
+| τάξη | MatrixOrder | Ένα MatrixOrder που καθορίζει τη σειρά (append ή prepend) με την οποία εφαρμόζεται η παραμόρφωση. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

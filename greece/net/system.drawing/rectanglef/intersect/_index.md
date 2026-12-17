@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Intersect
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF μέθοδος. Επιστρέφει αRectangleF δομή που αντιπροσωπεύει την τομή δύο ορθογωνίων. Αν δεν υπάρχει τομή και κενόRectangleF επιστρέφεται.
+title: "RectangleF.Intersect"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος RectangleF. Επιστρέφει μια δομή RectangleF που αντιπροσωπεύει τη διατομή δύο ορθογωνίων. Εάν δεν υπάρχει διατομή, επιστρέφεται ένα κενό RectangleF"
 type: docs
 weight: 50
 url: /el/net/system.drawing/rectanglef/intersect/
 ---
 ## Intersect(RectangleF, RectangleF)
 
-Επιστρέφει αRectangleF δομή που αντιπροσωπεύει την τομή δύο ορθογωνίων. Αν δεν υπάρχει τομή, και κενόRectangleF επιστρέφεται.
+Επιστρέφει μια δομή RectangleF που αντιπροσωπεύει την τομή δύο ορθογωνίων. Εάν δεν υπάρχει τομή, επιστρέφεται μια κενή RectangleF.
 
 ```csharp
 public static RectangleF Intersect(RectangleF a, RectangleF b)
@@ -16,24 +16,24 @@ public static RectangleF Intersect(RectangleF a, RectangleF b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | RectangleF | Πρώτο παραλληλόγραμμο που τέμνεται. |
-| b | RectangleF | Δεύτερο παραλληλόγραμμο να τέμνεται. |
+| a | RectangleF | Πρώτο ορθογώνιο για τομή. |
+| b | RectangleF | Δεύτερο ορθογώνιο για τομή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ενα τρίτοRectangleF δομή το μέγεθος της οποίας αντιπροσωπεύει την επικαλυπτόμενη περιοχή των δύο καθορισμένων ορθογωνίων.
+Μια τρίτη δομή RectangleF του οποίου το μέγεθος αντιπροσωπεύει την επικαλυπτόμενη περιοχή των δύο καθορισμένων ορθογωνίων.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(RectangleF)
 
-Αντικαθιστά αυτόRectangleF δομή με την τομή του εαυτού του και του καθορισμένου RectangleF δομή.
+Αντικαθιστά αυτή τη δομή RectangleF με την τομή του εαυτού της και της καθορισμένης δομής RectangleF.
 
 ```csharp
 public void Intersect(RectangleF rect)
@@ -41,12 +41,12 @@ public void Intersect(RectangleF rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | Το παραλληλόγραμμο να τέμνεται. |
+| rect | RectangleF | Το ορθογώνιο για τομή. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

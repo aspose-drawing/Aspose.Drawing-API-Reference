@@ -1,28 +1,28 @@
 ---
-title: Graphics.ClipBounds
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics ιδιοκτησία. Παίρνει έναRectangleF δομή που οριοθετεί την περιοχή αποκοπής αυτούGraphics .
+title: "Graphics.ClipBounds"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Graphics. Λαμβάνει μια δομή RectangleF που ορίζει τα όρια της περιοχής αποκοπής αυτού του Graphics."
 type: docs
 weight: 40
 url: /el/net/system.drawing/graphics/clipbounds/
 ---
 ## Graphics.ClipBounds property
 
-Παίρνει ένα[`RectangleF`](../../rectanglef/) δομή που οριοθετεί την περιοχή αποκοπής αυτού[`Graphics`](../) .
+Λαμβάνει μια δομή [`RectangleF`](../../rectanglef/) που ορίζει τα όρια της περιοχής αποκοπής αυτού του [`Graphics`](../).
 
 ```csharp
 public RectangleF ClipBounds { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το[`RectangleF`](../../rectanglef/) δομή που οριοθετεί την περιοχή αποκοπής αυτού[`Graphics`](../) .
+Η δομή [`RectangleF`](../../rectanglef/) που ορίζει τα όρια της περιοχής αποκοπής αυτού του [`Graphics`](../).
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.MetafileSize
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader ιδιοκτησία. Λαμβάνει το μέγεθος σε byte του συσχετισμένουMetafile .
+title: "MetafileHeader.MetafileSize"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα MetafileHeader. Λαμβάνει το μέγεθος σε bytes του σχετικού Metafile"
 type: docs
 weight: 70
 url: /el/net/system.drawing.imaging/metafileheader/metafilesize/
 ---
 ## MetafileHeader.MetafileSize property
 
-Λαμβάνει το μέγεθος, σε byte, του συσχετισμένου[`Metafile`](../../metafile/) .
+Λαμβάνει το μέγεθος, σε bytes, του σχετικού [`Metafile`](../../metafile/).
 
 ```csharp
 public int MetafileSize { get; }
@@ -17,7 +17,7 @@ public int MetafileSize { get; }
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Division
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF μέθοδος. ΔιαιρείSizeF από αSingle που παράγουνSizeF .
+title: "SizeF.op_Division"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος SizeF. Διαιρεί το SizeF με ένα Single και παράγει SizeF"
 type: docs
 weight: 140
 url: /el/net/system.drawing/sizef/op_division/
 ---
 ## SizeF Division operator
 
-Διαιρεί[`SizeF`](../) από αSingle που παράγουν[`SizeF`](../) .
+Διαιρεί το [`SizeF`](../) με ένα Single και παράγει το [`SizeF`](../).
 
 ```csharp
 public static SizeF operator /(SizeF left, float right)
@@ -16,17 +16,17 @@ public static SizeF operator /(SizeF left, float right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | SizeF | Μέρισμα τύπου[`SizeF`](../). |
-| right | Single | Διαιρέτης τύπουInt32. |
+| left | SizeF | Διαίρετο τύπου [`SizeF`](../). |
+| δεξιά | Single | Διαιρέτης τύπου Int32. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αποτέλεσμα τύπου[`SizeF`](../).
+Αποτέλεσμα τύπου [`SizeF`](../).
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

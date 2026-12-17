@@ -1,27 +1,27 @@
 ---
-title: RegionData.Data
-second_title: Aspose.Drawing for .NET API Reference
-description: RegionData ιδιοκτησία. Λαμβάνει ή ορίζει έναν πίνακα byte που καθορίζει τοRegion αντικείμενο.
+title: "RegionData.Data"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "RegionData ιδιότητα. Λαμβάνει ή ορίζει έναν πίνακα byte που καθορίζει το αντικείμενο Region."
 type: docs
 weight: 10
 url: /el/net/system.drawing.drawing2d/regiondata/data/
 ---
 ## RegionData.Data property
 
-Λαμβάνει ή ορίζει έναν πίνακα byte που καθορίζει τοRegion αντικείμενο.
+Λαμβάνει ή ορίζει έναν πίνακα byte που καθορίζει το αντικείμενο Region.
 
 ```csharp
 public byte[] Data { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένας πίνακας byte που καθορίζει τοRegion αντικείμενο.
+Ένας πίνακας byte που καθορίζει το αντικείμενο Region.
 
 ### Δείτε επίσης
 
 * class [RegionData](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../regiondata/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../regiondata/)
+* assembly [Aspose.Drawing](../../../)
 
 

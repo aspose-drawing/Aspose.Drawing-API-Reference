@@ -1,28 +1,28 @@
 ---
-title: Pens.Honeydew
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μελίτωμαPen .
+title: "Pens.Honeydew"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το στυλό honeydew"
 type: docs
 weight: 540
 url: /el/net/system.drawing/pens/honeydew/
 ---
 ## Pens.Honeydew property
 
-Παίρνει το μελίτωμαPen .
+Λαμβάνει το μελιτζανί στυλό.
 
 ```csharp
 public static Pen Honeydew { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μελίτωμαPen .
+Το στυλό honeydew.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

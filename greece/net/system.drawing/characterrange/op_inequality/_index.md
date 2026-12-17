@@ -1,14 +1,14 @@
 ---
-title: CharacterRange.op_Inequality
-second_title: Aspose.Drawing for .NET API Reference
-description: CharacterRange μέθοδος. Συγκρίνει δύοCharacterRange αντικείμενα. Λαμβάνει μια τιμή που υποδεικνύει εάν οι τιμές First ή Length των δύοCharacterRange τα αντικείμενα δεν είναι ίσα.
+title: "CharacterRange.op_Inequality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "CharacterRange μέθοδος. Συγκρίνει δύο αντικείμενα CharacterRange. Επιστρέφει μια τιμή που υποδεικνύει εάν οι τιμές First ή Length των δύο αντικειμένων CharacterRange δεν είναι ίσες."
 type: docs
 weight: 70
 url: /el/net/system.drawing/characterrange/op_inequality/
 ---
 ## CharacterRange Inequality operator
 
-Συγκρίνει δύοCharacterRange αντικείμενα. Λαμβάνει μια τιμή που υποδεικνύει εάν οι τιμές First ή Length των δύοCharacterRange τα αντικείμενα δεν είναι ίσα.
+Συγκρίνει δύο αντικείμενα CharacterRange. Λαμβάνει μια τιμή που υποδεικνύει εάν οι τιμές First ή Length των δύο αντικειμένων CharacterRange δεν είναι ίσες.
 
 ```csharp
 public static bool operator !=(CharacterRange cr1, CharacterRange cr2)
@@ -16,17 +16,17 @@ public static bool operator !=(CharacterRange cr1, CharacterRange cr2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| cr1 | CharacterRange | ΕΝΑCharacterRange για σύγκριση για ανισότητα. |
-| cr2 | CharacterRange | ΕΝΑCharacterRange για σύγκριση για ανισότητα. |
+| cr1 | CharacterRange | Ένα CharacterRange για σύγκριση ανισότητας. |
+| cr2 | CharacterRange | Ένα CharacterRange για σύγκριση ανισότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής` για να υποδείξετε ότι διαφέρουν είτε οι τιμές First είτε Length των δύο αντικειμένων CharacterRange. σε διαφορετική περίπτωση,`ψευδής` .
+`true` για να υποδείξει ότι είτε οι τιμές First είτε Length των δύο αντικειμένων CharacterRange διαφέρουν· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [CharacterRange](../)
-* χώρος ονομάτων [System.Drawing](../../characterrange/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

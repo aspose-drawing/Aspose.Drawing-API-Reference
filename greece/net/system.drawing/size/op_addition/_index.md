@@ -1,14 +1,14 @@
 ---
-title: Size.op_Addition
-second_title: Aspose.Drawing for .NET API Reference
-description: Size μέθοδος. Προσθέτει το πλάτος και το ύψος του ενόςSize δομή σε πλάτος και ύψος άλλουSize δομή.
+title: "Size.op_Addition"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Size. Προσθέτει το πλάτος και το ύψος μιας δομής Size στο πλάτος και το ύψος μιας άλλης δομής Size."
 type: docs
 weight: 140
 url: /el/net/system.drawing/size/op_addition/
 ---
 ## Size Addition operator
 
-Προσθέτει το πλάτος και το ύψος του ενόςSize δομή σε πλάτος και ύψος άλλουSize δομή.
+Προσθέτει το πλάτος και το ύψος μιας δομής Size στο πλάτος και το ύψος μιας άλλης δομής Size.
 
 ```csharp
 public static Size operator +(Size sz1, Size sz2)
@@ -16,17 +16,17 @@ public static Size operator +(Size sz1, Size sz2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| sz1 | Size | Ο πρώτοςSize να προσθέσω. |
-| sz2 | Size | Το δεύτεροSize να προσθέσω. |
+| sz1 | Μέγεθος | Το πρώτο Size για προσθήκη. |
+| sz2 | Μέγεθος | Το δεύτερο Size για προσθήκη. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑSize δομή που είναι το αποτέλεσμα της πράξης πρόσθεσης.
+Μια δομή Size που είναι το αποτέλεσμα της λειτουργίας πρόσθεσης.
 
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

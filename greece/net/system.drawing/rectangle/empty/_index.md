@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Empty
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle πεδίο. Αντιπροσωπεύει αRectangle δομή με τις ιδιότητές της μη αρχικοποιημένες.
+title: "Rectangle.Empty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Πεδίο Rectangle. Αντιπροσωπεύει μια δομή Rectangle με τις ιδιότητές του αμετάβλητες."
 type: docs
 weight: 20
 url: /el/net/system.drawing/rectangle/empty/
 ---
 ## Rectangle.Empty field
 
-Αντιπροσωπεύει αRectangle δομή με τις ιδιότητές της μη αρχικοποιημένες.
+Αναπαριστά μια δομή Rectangle με τις ιδιότητές της ακαθόριστες.
 
 ```csharp
 public static readonly Rectangle Empty;
@@ -17,7 +17,7 @@ public static readonly Rectangle Empty;
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

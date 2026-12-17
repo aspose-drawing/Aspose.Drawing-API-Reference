@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ButtonHighlight
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα επισήμανσης ενός τρισδιάστατου στοιχείου.
+title: "SystemColors.ButtonHighlight"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemColors. Λαμβάνει μια δομή Color που είναι το χρώμα επισήμανσης ενός στοιχείου 3D"
 type: docs
 weight: 60
 url: /el/net/system.drawing/systemcolors/buttonhighlight/
 ---
 ## SystemColors.ButtonHighlight property
 
-Παίρνει αColor δομή που είναι το χρώμα επισήμανσης ενός τρισδιάστατου στοιχείου.
+Λαμβάνει μια δομή Color που είναι το χρώμα επισήμανσης ενός στοιχείου 3‑Δ.
 
 ```csharp
 public static Color ButtonHighlight { get; }
@@ -18,7 +18,7 @@ public static Color ButtonHighlight { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

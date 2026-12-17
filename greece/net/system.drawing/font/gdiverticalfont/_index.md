@@ -1,27 +1,27 @@
 ---
-title: Font.GdiVerticalFont
-second_title: Aspose.Drawing for .NET API Reference
-description: Font ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει αν αυτόFont προέρχεται από μια κάθετη γραμματοσειρά GDI..
+title: "Font.GdiVerticalFont"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Font. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η Font προέρχεται από μια κάθετη γραμματοσειρά GDI"
 type: docs
 weight: 50
 url: /el/net/system.drawing/font/gdiverticalfont/
 ---
 ## Font.GdiVerticalFont property
 
-Λαμβάνει μια τιμή που υποδεικνύει αν αυτόFont προέρχεται από μια κάθετη γραμματοσειρά GDI..
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η Font προέρχεται από μια κατακόρυφη γραμματοσειρά GDI..
 
 ```csharp
 public bool GdiVerticalFont { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`αληθής` εάν αυτόFont προέρχεται από μια κάθετη γραμματοσειρά GDI. σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν αυτή η Font προέρχεται από μια κάθετη γραμματοσειρά GDI· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

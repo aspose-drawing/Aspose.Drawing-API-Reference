@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Checksum
-second_title: Aspose.Drawing for .NET API Reference
-description: WmfPlaceableFileHeader ιδιοκτησία. Λαμβάνει ή ορίζει την τιμή του αθροίσματος ελέγχου για τις προηγούμενες δέκα WORD s στην κεφαλίδα.
+title: "WmfPlaceableFileHeader.Checksum"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα WmfPlaceableFileHeader. Λαμβάνει ή ορίζει την τιμή αθροίσματος ελέγχου για τα προηγούμενα δέκα WORD στην κεφαλίδα."
 type: docs
 weight: 60
 url: /el/net/system.drawing.imaging/wmfplaceablefileheader/checksum/
 ---
 ## WmfPlaceableFileHeader.Checksum property
 
-Λαμβάνει ή ορίζει την τιμή του αθροίσματος ελέγχου για τις προηγούμενες δέκα WORD s στην κεφαλίδα.
+Λαμβάνει ή ορίζει την τιμή checksum για τα προηγούμενα δέκα WORDs στην κεφαλίδα.
 
 ```csharp
 public short Checksum { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η τιμή αθροίσματος ελέγχου για τα προηγούμενα δέκα WORD s στην κεφαλίδα.
+Η τιμή αθροίσματος ελέγχου για τα προηγούμενα δέκα WORD στην κεφαλίδα.
 
 ### Δείτε επίσης
 
 * class [WmfPlaceableFileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

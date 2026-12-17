@@ -1,28 +1,28 @@
 ---
-title: Pens.LightSalmon
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει τον ελαφρύ σολομόPen .
+title: "Pens.LightSalmon"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens property. Λαμβάνει το ανοιχτό σολομό Pen"
 type: docs
 weight: 710
 url: /el/net/system.drawing/pens/lightsalmon/
 ---
 ## Pens.LightSalmon property
 
-Παίρνει τον ελαφρύ σολομόPen .
+Λαμβάνει το ανοιχτό σολομό στυλό.
 
 ```csharp
 public static Pen LightSalmon { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ο ελαφρύς σολομόςPen .
+Το ανοιχτό σολομό Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

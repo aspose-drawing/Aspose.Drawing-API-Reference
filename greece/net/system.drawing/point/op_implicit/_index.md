@@ -1,14 +1,14 @@
 ---
-title: Point.op_Implicit
-second_title: Aspose.Drawing for .NET API Reference
-description: Point μέθοδος. Μετατρέπει το καθορισμένοPoint δομή σε αPointF δομή.
+title: "Point.op_Implicit"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Point. Μετατρέπει τη δομή Point που καθορίζεται σε δομή PointF"
 type: docs
 weight: 180
 url: /el/net/system.drawing/point/op_implicit/
 ---
 ## Point Implicit operator
 
-Μετατρέπει το καθορισμένοPoint δομή σε αPointF δομή.
+Μετατρέπει τη δομή Point που καθορίζεται σε δομή PointF.
 
 ```csharp
 public static implicit operator PointF(Point p)
@@ -16,17 +16,17 @@ public static implicit operator PointF(Point p)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| p | Point | οPoint να μετατραπεί. |
+| p | Point | Το Point προς μετατροπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οPointF που προκύπτει από τη μετατροπή.
+Το PointF που προκύπτει από τη μετατροπή.
 
 ### Δείτε επίσης
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

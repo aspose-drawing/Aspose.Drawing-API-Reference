@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ScrollBar
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του φόντου μιας γραμμής κύλισης.
+title: "SystemColors.ScrollBar"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemColors. Λαμβάνει μια δομή Color που είναι το χρώμα του φόντου μιας γραμμής κύλισης"
 type: docs
 weight: 300
 url: /el/net/system.drawing/systemcolors/scrollbar/
 ---
 ## SystemColors.ScrollBar property
 
-Παίρνει αColor δομή που είναι το χρώμα του φόντου μιας γραμμής κύλισης.
+Λαμβάνει μια δομή Color που είναι το χρώμα του φόντου μιας γραμμής κύλισης.
 
 ```csharp
 public static Color ScrollBar { get; }
@@ -18,7 +18,7 @@ public static Color ScrollBar { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

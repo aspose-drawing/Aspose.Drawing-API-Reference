@@ -1,28 +1,28 @@
 ---
-title: Pens.Plum
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το δαμάσκηνοPen .
+title: "Pens.Plum"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το δαμασκηνί Pen"
 type: docs
 weight: 1110
 url: /el/net/system.drawing/pens/plum/
 ---
 ## Pens.Plum property
 
-Παίρνει το δαμάσκηνοPen .
+Λαμβάνει το στυλό plum.
 
 ```csharp
 public static Pen Plum { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το δαμάσκηνοPen .
+Το δαμασκηνί Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

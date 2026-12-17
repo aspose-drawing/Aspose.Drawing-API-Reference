@@ -1,14 +1,14 @@
 ---
-title: Size.op_Explicit
-second_title: Aspose.Drawing for .NET API Reference
-description: Size μέθοδος. Μετατρέπει το καθορισμένοSize σε αPoint .
+title: "Size.op_Explicit"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Size. Μετατρέπει το συγκεκριμένο Size σε Point."
 type: docs
 weight: 170
 url: /el/net/system.drawing/size/op_explicit/
 ---
 ## Size Explicit operator
 
-Μετατρέπει το καθορισμένοSize σε αPoint .
+Μετατρέπει το καθορισμένο Size σε Point.
 
 ```csharp
 public static explicit operator Point(Size size)
@@ -16,17 +16,17 @@ public static explicit operator Point(Size size)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| size | Size | οSize μετατρέπω. |
+| size | Μέγεθος | Το Size προς μετατροπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οPoint δομή στην οποία μετατρέπεται αυτός ο τελεστής.
+Η δομή Point στην οποία μετατρέπει αυτός ο τελεστής.
 
 ### Δείτε επίσης
 
 * struct [Point](../../point/)
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

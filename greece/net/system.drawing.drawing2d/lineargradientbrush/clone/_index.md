@@ -1,27 +1,27 @@
 ---
-title: LinearGradientBrush.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: LinearGradientBrush μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούLinearGradientBrush .
+title: "LinearGradientBrush.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος LinearGradientBrush. Δημιουργεί ένα ακριβές αντίγραφο αυτού του LinearGradientBrush."
 type: docs
 weight: 90
 url: /el/net/system.drawing.drawing2d/lineargradientbrush/clone/
 ---
 ## LinearGradientBrush.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτούLinearGradientBrush .
+Δημιουργεί ένα ακριβές αντίγραφο αυτού του LinearGradientBrush.
 
 ```csharp
 public override object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οLinearGradientBrush αυτή η μέθοδος δημιουργεί, χυτεύεται ως αντικείμενο.
+Το LinearGradientBrush που δημιουργεί αυτή η μέθοδος, μετατρεπόμενο σε αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

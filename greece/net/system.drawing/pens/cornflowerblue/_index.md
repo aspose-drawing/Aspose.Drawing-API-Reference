@@ -1,28 +1,28 @@
 ---
-title: Pens.CornflowerBlue
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μπλε του αραβοσίτουPen .
+title: "Pens.CornflowerBlue"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το Pen cornflower blue"
 type: docs
 weight: 180
 url: /el/net/system.drawing/pens/cornflowerblue/
 ---
 ## Pens.CornflowerBlue property
 
-Παίρνει το μπλε του αραβοσίτουPen .
+Λαμβάνει το γαλάζιο γαρίφαλο Pen.
 
 ```csharp
 public static Pen CornflowerBlue { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το γαλάζιο του αραβοσίτουPen .
+Το Pen cornflower blue.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

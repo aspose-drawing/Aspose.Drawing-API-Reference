@@ -1,28 +1,28 @@
 ---
-title: Pens.Maroon
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το βυσσινίPen .
+title: "Pens.Maroon"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens property. Λαμβάνει το σκούρο κόκκινο Pen"
 type: docs
 weight: 810
 url: /el/net/system.drawing/pens/maroon/
 ---
 ## Pens.Maroon property
 
-Παίρνει το βυσσινίPen .
+Λαμβάνει το μαρούνα Πένα.
 
 ```csharp
 public static Pen Maroon { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το βυσσινίPen .
+Το σκούρο κόκκινο Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

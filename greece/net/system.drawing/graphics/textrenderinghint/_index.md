@@ -1,14 +1,14 @@
 ---
-title: Graphics.TextRenderingHint
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics ιδιοκτησία. Λαμβάνει ή ορίζει τη λειτουργία απόδοσης για κείμενο που σχετίζεται με αυτόGraphics .
+title: "Graphics.TextRenderingHint"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Graphics. Λαμβάνει ή ορίζει τη λειτουργία απόδοσης κειμένου που σχετίζεται με αυτό το Graphics."
 type: docs
 weight: 180
 url: /el/net/system.drawing/graphics/textrenderinghint/
 ---
 ## Graphics.TextRenderingHint property
 
-Λαμβάνει ή ορίζει τη λειτουργία απόδοσης για κείμενο που σχετίζεται με αυτόGraphics .
+Λαμβάνει ή ορίζει τη λειτουργία απόδοσης για το κείμενο που σχετίζεται με αυτό το Graphics.
 
 ```csharp
 public TextRenderingHint TextRenderingHint { get; set; }
@@ -18,7 +18,7 @@ public TextRenderingHint TextRenderingHint { get; set; }
 
 * enum [TextRenderingHint](../../../system.drawing.text/textrenderinghint/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

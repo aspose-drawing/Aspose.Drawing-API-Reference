@@ -1,7 +1,7 @@
 ---
-title: Icon.ExtractAssociatedIcon
-second_title: Aspose.Drawing for .NET API Reference
-description: Icon μέθοδος. Επιστρέφει μια αναπαράσταση εικονιδίου μιας εικόνας που περιέχεται στο καθορισμένο αρχείο.
+title: "Icon.ExtractAssociatedIcon"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Icon. Επιστρέφει μια αναπαράσταση εικονιδίου μιας εικόνας που περιέχεται στο καθορισμένο αρχείο"
 type: docs
 weight: 20
 url: /el/net/system.drawing/icon/extractassociatedicon/
@@ -18,14 +18,14 @@ public static Icon ExtractAssociatedIcon(string filePath)
 | --- | --- | --- |
 | filePath | String | Η διαδρομή προς το αρχείο που περιέχει μια εικόνα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οIcon αναπαράσταση της εικόνας που περιέχεται στο καθορισμένο αρχείο.
+Η αναπαράσταση Icon της εικόνας που περιέχεται στο καθορισμένο αρχείο.
 
 ### Δείτε επίσης
 
 * class [Icon](../)
-* χώρος ονομάτων [System.Drawing](../../icon/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

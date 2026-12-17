@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.SubpathCount
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPathIterator ιδιοκτησία. Λαμβάνει τον αριθμό των δευτερευουσών διαδρομών στη διαδρομή.
+title: "GraphicsPathIterator.SubpathCount"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα GraphicsPathIterator. Επιστρέφει τον αριθμό των υποδιαδρομών στη διαδρομή."
 type: docs
 weight: 30
 url: /el/net/system.drawing.drawing2d/graphicspathiterator/subpathcount/
 ---
 ## GraphicsPathIterator.SubpathCount property
 
-Λαμβάνει τον αριθμό των δευτερευουσών διαδρομών στη διαδρομή.
+Λαμβάνει τον αριθμό των υποδιαδρομών στη διαδρομή.
 
 ```csharp
 public int SubpathCount { get; }
@@ -17,7 +17,7 @@ public int SubpathCount { get; }
 ### Δείτε επίσης
 
 * class [GraphicsPathIterator](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

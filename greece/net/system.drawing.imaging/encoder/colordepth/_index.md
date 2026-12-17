@@ -1,14 +1,14 @@
 ---
-title: Encoder.ColorDepth
-second_title: Aspose.Drawing for .NET API Reference
-description: Encoder πεδίο. ΑνEncoder αντικείμενο που έχει αρχικοποιηθεί με το καθολικά μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων χρώματος depth .
+title: "Encoder.ColorDepth"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Πεδίο Encoder. Ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων βάθους χρώματος"
 type: docs
 weight: 30
 url: /el/net/system.drawing.imaging/encoder/colordepth/
 ---
 ## Encoder.ColorDepth field
 
-ΑνEncoder αντικείμενο που έχει αρχικοποιηθεί με το καθολικά μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων χρώματος depth .
+Ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρου του βάθους χρώματος.
 
 ```csharp
 public static readonly Encoder ColorDepth;
@@ -17,7 +17,7 @@ public static readonly Encoder ColorDepth;
 ### Δείτε επίσης
 
 * class [Encoder](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoder/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

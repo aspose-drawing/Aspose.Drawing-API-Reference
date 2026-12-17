@@ -1,28 +1,28 @@
 ---
-title: Pens.Aqua
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το aquaPen .
+title: "Pens.Aqua"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το γαλάζιο Στυλό"
 type: docs
 weight: 30
 url: /el/net/system.drawing/pens/aqua/
 ---
 ## Pens.Aqua property
 
-Παίρνει το aquaPen .
+Λαμβάνει το ακουα Pen.
 
 ```csharp
 public static Pen Aqua { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το aquaPen .
+Το γαλάζιο Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

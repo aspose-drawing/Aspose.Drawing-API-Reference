@@ -1,14 +1,14 @@
 ---
-title: Matrix.OffsetX
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix ιδιοκτησία. Λαμβάνει την τιμή μετάφρασης x την τιμή dx ή το στοιχείο στην τρίτη σειρά και την πρώτη στήλη αυτού του πίνακα.
+title: "Matrix.OffsetX"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Matrix. Επιστρέφει την τιμή μετάφρασης x, την τιμή dx ή το στοιχείο στην τρίτη σειρά και πρώτη στήλη αυτού του Matrix."
 type: docs
 weight: 50
 url: /el/net/system.drawing.drawing2d/matrix/offsetx/
 ---
 ## Matrix.OffsetX property
 
-Λαμβάνει την τιμή μετάφρασης x (την τιμή dx ή το στοιχείο στην τρίτη σειρά και την πρώτη στήλη) αυτού του πίνακα.
+Λαμβάνει την τιμή μετάφρασης x (την τιμή dx ή το στοιχείο στην τρίτη γραμμή και πρώτη στήλη) αυτού του Matrix.
 
 ```csharp
 public float OffsetX { get; }
@@ -17,7 +17,7 @@ public float OffsetX { get; }
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

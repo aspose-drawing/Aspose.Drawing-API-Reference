@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.Blend
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει αBlend που καθορίζει θέσεις και παράγοντες που ορίζουν μια προσαρμοσμένη πτώση για την κλίση.
+title: "PathGradientBrush.Blend"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush ιδιότητα. Λαμβάνει ή ορίζει ένα Blend που καθορίζει θέσεις και παράγοντες που ορίζουν μια προσαρμοσμένη ελάττωση για τη διαβάθμιση"
 type: docs
 weight: 20
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/blend/
 ---
 ## PathGradientBrush.Blend property
 
-Λαμβάνει ή ορίζει αBlend που καθορίζει θέσεις και παράγοντες που ορίζουν μια προσαρμοσμένη πτώση για την κλίση.
+Λαμβάνει ή ορίζει ένα Blend που καθορίζει θέσεις και παράγοντες που ορίζουν μια προσαρμοσμένη εξασθένιση για τη διαβάθμιση.
 
 ```csharp
 public Blend Blend { get; set; }
@@ -18,7 +18,7 @@ public Blend Blend { get; set; }
 
 * class [Blend](../../blend/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

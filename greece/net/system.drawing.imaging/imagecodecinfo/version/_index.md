@@ -1,14 +1,14 @@
 ---
-title: ImageCodecInfo.Version
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageCodecInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό έκδοσης του κωδικοποιητή.
+title: "ImageCodecInfo.Version"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ImageCodecInfo ιδιότητα. Λαμβάνει ή ορίζει τον αριθμό έκδοσης του κωδικοποιητή"
 type: docs
 weight: 90
 url: /el/net/system.drawing.imaging/imagecodecinfo/version/
 ---
 ## ImageCodecInfo.Version property
 
-Λαμβάνει ή ορίζει τον αριθμό έκδοσης του κωδικοποιητή.
+Λαμβάνει ή ορίζει τον αριθμό έκδοσης του codec.
 
 ```csharp
 public int Version { get; set; }
@@ -17,7 +17,7 @@ public int Version { get; set; }
 ### Δείτε επίσης
 
 * class [ImageCodecInfo](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imagecodecinfo/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

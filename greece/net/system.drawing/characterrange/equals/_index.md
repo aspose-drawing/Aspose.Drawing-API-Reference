@@ -1,7 +1,7 @@
 ---
-title: CharacterRange.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: CharacterRange μέθοδος. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο είναι ισοδύναμο με το καθορισμένο αντικείμενο.
+title: "CharacterRange.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος CharacterRange. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο είναι ισοδύναμο με το καθορισμένο αντικείμενο"
 type: docs
 weight: 40
 url: /el/net/system.drawing/characterrange/equals/
@@ -16,16 +16,16 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | Το αντικείμενο σύγκρισης για την ισότητα.. |
+| obj | Object | Το αντικείμενο για σύγκριση ισότητας.. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής` για να υποδείξετε το καθορισμένο αντικείμενο είναι μια παρουσία με την ίδια τιμή First και Length με αυτήν την παρουσία. σε διαφορετική περίπτωση,`ψευδής` .
+`true` για να υποδείξει ότι το καθορισμένο αντικείμενο είναι μια παρουσία με την ίδια τιμή First και Length με αυτήν την παρουσία· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [CharacterRange](../)
-* χώρος ονομάτων [System.Drawing](../../characterrange/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

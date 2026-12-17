@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ActiveCaptionText
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του κειμένου στη γραμμή τίτλου του ενεργού παραθύρου.
+title: "SystemColors.ActiveCaptionText"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου στη γραμμή τίτλου των ενεργών παραθύρων"
 type: docs
 weight: 30
 url: /el/net/system.drawing/systemcolors/activecaptiontext/
 ---
 ## SystemColors.ActiveCaptionText property
 
-Παίρνει αColor δομή που είναι το χρώμα του κειμένου στη γραμμή τίτλου του ενεργού παραθύρου.
+Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου στη γραμμή τίτλου του ενεργού παραθύρου.
 
 ```csharp
 public static Color ActiveCaptionText { get; }
@@ -18,7 +18,7 @@ public static Color ActiveCaptionText { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

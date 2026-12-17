@@ -1,14 +1,14 @@
 ---
-title: Size.op_Implicit
-second_title: Aspose.Drawing for .NET API Reference
-description: Size μέθοδος. Μετατρέπει το καθορισμένοSize σε αSizeF .
+title: "Size.op_Implicit"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Size. Μετατρέπει το καθορισμένο Size σε SizeF"
 type: docs
 weight: 180
 url: /el/net/system.drawing/size/op_implicit/
 ---
 ## Size Implicit operator
 
-Μετατρέπει το καθορισμένοSize σε αSizeF .
+Μετατρέπει το καθορισμένο Size σε SizeF.
 
 ```csharp
 public static implicit operator SizeF(Size p)
@@ -16,17 +16,17 @@ public static implicit operator SizeF(Size p)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| p | Size | οSize μετατρέπω. |
+| p | Μέγεθος | Το Size προς μετατροπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οSizeF δομή στην οποία μετατρέπεται αυτός ο τελεστής.
+Η δομή SizeF στην οποία αυτός ο τελεστής μετατρέπει.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

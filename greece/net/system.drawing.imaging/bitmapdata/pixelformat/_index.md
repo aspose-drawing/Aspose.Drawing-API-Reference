@@ -1,28 +1,28 @@
 ---
-title: BitmapData.PixelFormat
-second_title: Aspose.Drawing for .NET API Reference
-description: BitmapData ιδιοκτησία. Λαμβάνει ή ορίζει τη μορφή των πληροφοριών pixel στοBitmap αντικείμενο που επέστρεψε this BitmapData αντικείμενο.
+title: "BitmapData.PixelFormat"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα BitmapData. Λαμβάνει ή ορίζει τη μορφή των πληροφοριών εικονοστοιχείου στο αντικείμενο Bitmap που επέστρεψε αυτό το αντικείμενο BitmapData"
 type: docs
 weight: 30
 url: /el/net/system.drawing.imaging/bitmapdata/pixelformat/
 ---
 ## BitmapData.PixelFormat property
 
-Λαμβάνει ή ορίζει τη μορφή των πληροφοριών pixel στοBitmap αντικείμενο που επέστρεψε this BitmapData αντικείμενο.
+Λαμβάνει ή ορίζει τη μορφή των πληροφοριών εικονοστοιχείου στο αντικείμενο Bitmap που επέστρεψε αυτό το αντικείμενο BitmapData.
 
 ```csharp
 public PixelFormat PixelFormat { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑPixelFormat που καθορίζει τη μορφή των πληροφοριών pixel στο συσχετισμένο Bitmap αντικείμενο.
+Ένα PixelFormat που καθορίζει τη μορφή των πληροφοριών εικονοστοιχείου στο σχετικό αντικείμενο Bitmap.
 
 ### Δείτε επίσης
 
 * enum [PixelFormat](../../pixelformat/)
 * class [BitmapData](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../bitmapdata/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

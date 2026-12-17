@@ -1,27 +1,27 @@
 ---
-title: GraphicsPath.PointCount
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath ιδιοκτησία. Παίρνει τον αριθμό των στοιχείων στοPathPoints ή τοPathTypes πίνακας.
+title: "GraphicsPath.PointCount"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα GraphicsPath. Επιστρέφει τον αριθμό των στοιχείων στον πίνακα PathPoints ή PathTypes."
 type: docs
 weight: 60
 url: /el/net/system.drawing.drawing2d/graphicspath/pointcount/
 ---
 ## GraphicsPath.PointCount property
 
-Παίρνει τον αριθμό των στοιχείων στοPathPoints ή τοPathTypes πίνακας.
+Ανακτά τον αριθμό των στοιχείων στον πίνακα PathPoints ή PathTypes.
 
 ```csharp
 public int PointCount { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένας ακέραιος που καθορίζει τον αριθμό των στοιχείων στοPathPoints ή τοPathTypes πίνακας.
+Ένας ακέραιος που καθορίζει τον αριθμό των στοιχείων στον πίνακα PathPoints ή PathTypes.
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

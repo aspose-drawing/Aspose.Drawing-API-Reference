@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.First
-second_title: Aspose.Drawing for .NET API Reference
-description: CharacterRange ιδιοκτησία. Παίρνει ή ορίζει τη θέση στη συμβολοσειρά του πρώτου χαρακτήρα αυτούCharacterRange .
+title: "CharacterRange.First"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα CharacterRange. Λαμβάνει ή ορίζει τη θέση στη συμβολοσειρά του πρώτου χαρακτήρα αυτού του CharacterRange"
 type: docs
 weight: 20
 url: /el/net/system.drawing/characterrange/first/
 ---
 ## CharacterRange.First property
 
-Παίρνει ή ορίζει τη θέση στη συμβολοσειρά του πρώτου χαρακτήρα αυτούCharacterRange .
+Λαμβάνει ή ορίζει τη θέση στη συμβολοσειρά του πρώτου χαρακτήρα αυτού του CharacterRange.
 
 ```csharp
 public int First { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η πρώτη θέση αυτούCharacterRange .
+Η πρώτη θέση αυτού του CharacterRange.
 
 ### Δείτε επίσης
 
 * struct [CharacterRange](../)
-* χώρος ονομάτων [System.Drawing](../../characterrange/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.Transform
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει ένα αντίγραφο τουMatrix που ορίζει έναν τοπικό γεωμετρικό μετασχηματισμό για αυτόPathGradientBrush .
+title: "PathGradientBrush.Transform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush property. Λαμβάνει ή ορίζει ένα αντίγραφο του Matrix που ορίζει έναν τοπικό γεωμετρικό μετασχηματισμό για αυτό το PathGradientBrush"
 type: docs
 weight: 90
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/transform/
 ---
 ## PathGradientBrush.Transform property
 
-Λαμβάνει ή ορίζει ένα αντίγραφο τουMatrix που ορίζει έναν τοπικό γεωμετρικό μετασχηματισμό για αυτόPathGradientBrush .
+Αποκτά ή ορίζει ένα αντίγραφο του Matrix που ορίζει μια τοπική γεωμετρική μετασχηματισμό για αυτό το PathGradientBrush.
 
 ```csharp
 public Matrix Transform { get; set; }
@@ -18,7 +18,7 @@ public Matrix Transform { get; set; }
 
 * class [Matrix](../../matrix/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 
