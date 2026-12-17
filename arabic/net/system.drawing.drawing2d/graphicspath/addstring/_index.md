@@ -1,123 +1,123 @@
 ---
-title: AddString
-second_title: Aspose.Drawing لمرجع NET API
-description: يضيف سلسلة نصية إلى هذا المسار .
+title: "GraphicsPath.AddString"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة GraphicsPath. تضيف سلسلة نصية إلى هذا المسار"
 type: docs
 weight: 200
 url: /ar/net/system.drawing.drawing2d/graphicspath/addstring/
 ---
 ## AddString(string, FontFamily, int, float, Point, StringFormat) {#addstring}
 
-يضيف سلسلة نصية إلى هذا المسار .
+يضيف سلسلة نصية إلى هذا المسار.
 
 ```csharp
 public void AddString(string s, FontFamily family, int style, float emSize, Point origin, 
     StringFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| s | String | الString لتضيف. |
-| family | FontFamily | أFontFamily الذي يمثل اسم الخط الذي يتم رسم الاختبار به. |
-| style | Int32 | أFontStyle التعداد الذي يمثل نمط information حول النص (غامق ومائل وما إلى ذلك). هذا يجب أن يلقي على أنه عدد صحيح (انظر رمز المثال لاحقًا في هذا القسم). |
+| s | String | السلسلة النصية المراد إضافتها. |
+| family | FontFamily | كائن FontFamily يمثل اسم الخط الذي يُرسم به النص. |
+| نمط | Int32 | تعداد FontStyle يمثل معلومات النمط حول النص (عريض، مائل، وما إلى ذلك). يجب تحويله إلى عدد صحيح (انظر مثال الشيفرة لاحقًا في هذا القسم). |
 | emSize | Single | ارتفاع مربع EM الذي يحد الحرف. |
-| origin | Point | أPoint التي تمثل النقطة التي يبدأ فيها النص. |
-| format | StringFormat | أStringFormatالتي تحدد معلومات تنسيق النص ، مثل تباعد الأسطر والمحاذاة. |
+| الأصل | Point | كائن Point يمثل النقطة التي يبدأ منها النص. |
+| تنسيق | StringFormat | كائن StringFormat يحدد معلومات تنسيق النص، مثل تباعد الأسطر والمحاذاة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [Point](../../../system.drawing/point)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [Point](../../../system.drawing/point/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddString(string, FontFamily, int, float, PointF, StringFormat) {#addstring_1}
 
-يضيف سلسلة نصية إلى هذا المسار .
+يضيف سلسلة نصية إلى هذا المسار.
 
 ```csharp
 public void AddString(string s, FontFamily family, int style, float emSize, PointF origin, 
     StringFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| s | String | الString لتضيف. |
-| family | FontFamily | أFontFamily الذي يمثل اسم الخط الذي يتم رسم الاختبار به. |
-| style | Int32 | أFontStyle التعداد الذي يمثل نمط information حول النص (غامق ومائل وما إلى ذلك). هذا يجب أن يلقي على أنه عدد صحيح (انظر رمز المثال لاحقًا في هذا القسم). |
+| s | String | السلسلة النصية المراد إضافتها. |
+| family | FontFamily | كائن FontFamily يمثل اسم الخط الذي يُرسم به النص. |
+| نمط | Int32 | تعداد FontStyle يمثل معلومات النمط حول النص (عريض، مائل، وما إلى ذلك). يجب تحويله إلى عدد صحيح (انظر مثال الشيفرة لاحقًا في هذا القسم). |
 | emSize | Single | ارتفاع مربع EM الذي يحد الحرف. |
-| origin | PointF | أPointF التي تمثل النقطة التي يبدأ فيها النص. |
-| format | StringFormat | أStringFormatالتي تحدد معلومات تنسيق النص ، مثل تباعد الأسطر والمحاذاة. |
+| الأصل | PointF | كائن PointF يمثل النقطة التي يبدأ منها النص. |
+| تنسيق | StringFormat | كائن StringFormat يحدد معلومات تنسيق النص، مثل تباعد الأسطر والمحاذاة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [PointF](../../../system.drawing/pointf)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddString(string, FontFamily, int, float, Rectangle, StringFormat) {#addstring_2}
 
-يضيف سلسلة نصية إلى هذا المسار .
+يضيف سلسلة نصية إلى هذا المسار.
 
 ```csharp
 public void AddString(string s, FontFamily family, int style, float emSize, Rectangle layoutRect, 
     StringFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| s | String | الString لتضيف. |
-| family | FontFamily | أFontFamily الذي يمثل اسم الخط الذي يتم رسم الاختبار به. |
-| style | Int32 | أFontStyle التعداد الذي يمثل معلومات النمط حول text (غامق ومائل وما إلى ذلك). يجب أن يتم تحويل هذا إلى عدد صحيح (انظر رمز المثال لاحقًا في هذا القسم). |
+| s | String | السلسلة النصية المراد إضافتها. |
+| family | FontFamily | كائن FontFamily يمثل اسم الخط الذي يُرسم به النص. |
+| نمط | Int32 | تعداد FontStyle يمثل معلومات النمط حول النص (عريض، مائل، وما إلى ذلك). يجب تحويله إلى عدد صحيح (انظر مثال الشيفرة لاحقًا في هذا القسم). |
 | emSize | Single | ارتفاع مربع EM الذي يحد الحرف. |
-| layoutRect | Rectangle | أRectangle يمثل المستطيل الذي يحد النص. |
-| format | StringFormat | أStringFormatالتي تحدد معلومات تنسيق النص ، مثل تباعد الأسطر والمحاذاة. |
+| layoutRect | Rectangle | كائن Rectangle يمثل المستطيل الذي يحد النص. |
+| تنسيق | StringFormat | كائن StringFormat يحدد معلومات تنسيق النص، مثل تباعد الأسطر والمحاذاة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [Rectangle](../../../system.drawing/rectangle)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddString(string, FontFamily, int, float, RectangleF, StringFormat) {#addstring_3}
 
-يضيف سلسلة نصية إلى هذا المسار .
+يضيف سلسلة نصية إلى هذا المسار.
 
 ```csharp
 public void AddString(string s, FontFamily family, int style, float emSize, RectangleF layoutRect, 
     StringFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| s | String | الString لتضيف. |
-| family | FontFamily | أFontFamily الذي يمثل اسم الخط الذي يتم رسم الاختبار به. |
-| style | Int32 | أFontStyle التعداد الذي يمثل معلومات النمط حول text (غامق ومائل وما إلى ذلك). يجب أن يتم تحويل هذا إلى عدد صحيح (انظر رمز المثال لاحقًا في هذا القسم). |
+| s | String | السلسلة النصية المراد إضافتها. |
+| family | FontFamily | كائن FontFamily يمثل اسم الخط الذي يُرسم به النص. |
+| نمط | Int32 | تعداد FontStyle يمثل معلومات النمط حول النص (عريض، مائل، وما إلى ذلك). يجب تحويله إلى عدد صحيح (انظر مثال الشيفرة لاحقًا في هذا القسم). |
 | emSize | Single | ارتفاع مربع EM الذي يحد الحرف. |
-| layoutRect | RectangleF | أRectangleF يمثل المستطيل الذي يحد النص. |
-| format | StringFormat | أStringFormatالتي تحدد معلومات تنسيق النص ، مثل تباعد الأسطر والمحاذاة. |
+| layoutRect | RectangleF | كائن RectangleF يمثل المستطيل الذي يحد النص. |
+| تنسيق | StringFormat | كائن StringFormat يحدد معلومات تنسيق النص، مثل تباعد الأسطر والمحاذاة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

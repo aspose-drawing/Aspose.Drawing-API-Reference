@@ -1,103 +1,103 @@
 ---
-title: FillPolygon
-second_title: Aspose.Drawing لمرجع NET API
-description: يملأ الجزء الداخلي من المضلع المحدد بواسطة مجموعة من النقاط المحددة بواسطة هياكل PointF باستخدام وضع التعبئة المحدد.
+title: "Graphics.FillPolygon"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Graphics. تملأ داخل مضلع معرف بواسطة مصفوفة من النقاط المحددة بواسطة هياكل PointF باستخدام وضع التعبئة المحدد."
 type: docs
 weight: 520
 url: /ar/net/system.drawing/graphics/fillpolygon/
 ---
 ## FillPolygon(Brush, PointF[], FillMode) {#fillpolygon_1}
 
-يملأ الجزء الداخلي من المضلع المحدد بواسطة مجموعة من النقاط المحددة بواسطة هياكل PointF باستخدام وضع التعبئة المحدد.
+يملأ داخل مضلع معرف بمصفوفة من النقاط المحددة بواسطة هياكل PointF باستخدام وضع التعبئة المحدد.
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| brush | Brush | الفرشاة التي تحدد خصائص التعبئة. |
-| points | PointF[] | مصفوفة هياكل PointF تمثل رؤوس المضلع المراد تعبئته. |
-| fillMode | FillMode | عضو في تعداد FillMode الذي يحدد نمط التعبئة. |
+| brush | Brush | Brush الذي يحدد خصائص التعبئة. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF تمثل رؤوس المضلع الذي سيتم تعبئته. |
+| fillMode | FillMode | عضو من تعداد FillMode الذي يحدد نمط التعبئة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, PointF[]) {#fillpolygon}
 
-يملأ الجزء الداخلي من المضلع المحدد بواسطة مصفوفة من النقاط المحددة بواسطةPointF الهياكل .
+يملىء داخل مضلع محدد بمصفوفة من النقاط المحددة بهياكل PointF.
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| brush | Brush | Brush التي تحدد خصائص التعبئة. |
-| points | PointF[] | مصفوفة منPointF الهياكل التي تمثل رؤوس المضلع المراد تعبئته. |
+| brush | Brush | Brush الذي يحدد خصائص التعبئة. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF تمثل رؤوس المضلع الذي سيتم تعبئته. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[]) {#fillpolygon_2}
 
-يملأ الجزء الداخلي من المضلع المحدد بواسطة مصفوفة من النقاط المحددة بواسطةPoint الهياكل .
+يملىء داخل مضلع محدد بمصفوفة من النقاط المحددة بهياكل Point.
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| brush | Brush | Brush التي تحدد خصائص التعبئة. |
-| points | Point[] | مصفوفة منPoint الهياكل التي تمثل رؤوس المضلع المراد تعبئته. |
+| brush | Brush | Brush الذي يحدد خصائص التعبئة. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تمثل رؤوس المضلع للتعبئة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[], FillMode) {#fillpolygon_3}
 
-يملأ الجزء الداخلي من المضلع المحدد بواسطة مصفوفة من النقاط المحددة بواسطةPoint الهياكل باستخدام وضع التعبئة المحدد.
+يملأ داخل مضلع معرف بمصفوفة من النقاط المحددة بواسطة هياكل Point باستخدام وضع التعبئة المحدد.
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| brush | Brush | Brush التي تحدد خصائص التعبئة. |
-| points | Point[] | مصفوفة منPointالهياكل التي تمثل رؤوس المضلع المراد تعبئته. |
-| fillMode | FillMode | عضو في تعداد FillMode الذي يحدد نمط التعبئة. |
+| brush | Brush | Brush الذي يحدد خصائص التعبئة. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تمثل رؤوس المضلع للتعبئة. |
+| fillMode | FillMode | عضو من تعداد FillMode الذي يحدد نمط التعبئة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,76 +1,76 @@
 ---
-title: RectangleF
-second_title: Aspose.Drawing لمرجع NET API
-description: يخزن مجموعة من أربعة أرقام فاصلة عائمة تمثل موقع المستطيل وحجمه . لمزيد من وظائف المنطقة المتقدمة  استخدم كائن المنطقة.
+title: "الهيكل RectangleF"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "System.Drawing.RectangleF struct. يخزن مجموعة من أربعة أعداد عائمة تمثل موقع وحجم المستطيل. لاستخدام وظائف المنطقة المتقدمة استخدم كائن Region"
 type: docs
-weight: 1050
+weight: 1010
 url: /ar/net/system.drawing/rectanglef/
 ---
 ## RectangleF structure
 
-يخزن مجموعة من أربعة أرقام فاصلة عائمة تمثل موقع المستطيل وحجمه . لمزيد من وظائف المنطقة المتقدمة ، استخدم كائن المنطقة.
+يخزن مجموعة من أربعة أعداد عائمة تمثل موقع وحجم المستطيل. للوظائف المتقدمة للمنطقة، استخدم كائن Region.
 
 ```csharp
 public struct RectangleF : IEquatable<RectangleF>
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [RectangleF](rectanglef#constructor_1)(PointF, SizeF) | تهيئة مثيل جديد لبنية RectangleF بالموقع والحجم المحددين. |
-| [RectangleF](rectanglef#constructor)(float, float, float, float) | تهيئة مثيل جديد لبنية RectangleF بالموقع والحجم المحددين. |
+| [RectangleF](rectanglef/#constructor_1)(PointF, SizeF) | يُنشئ مثيلاً جديدًا لهياكل RectangleF بالموقع والحجم المحددين. |
+| [RectangleF](rectanglef/#constructor)(float, float, float, float) | يُنشئ مثيلاً جديدًا لهياكل RectangleF بالموقع والحجم المحددين. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Bottom](../../system.drawing/rectanglef/bottom) { get; } | الحصول على إحداثيات y التي تمثل مجموع Y والارتفاع لبنية RectangleF . |
-| [Height](../../system.drawing/rectanglef/height) { get; set; } | الحصول على أو تحديد ارتفاع بنية RectangleF . |
-| [IsEmpty](../../system.drawing/rectanglef/isempty) { get; } | يحصل على قيمة تشير إلى ما إذا كان ملفWidth أوHeight property من هذاRectangleFبقيمة صفر . |
-| [Left](../../system.drawing/rectanglef/left) { get; } | الحصول على إحداثيات x للحافة اليسرى لهيكل المستطيل F. |
-| [Location](../../system.drawing/rectanglef/location) { get; set; } | الحصول على إحداثيات الزاوية اليسرى العلوية أو تحديدهاRectangleF هيكل . |
-| [Right](../../system.drawing/rectanglef/right) { get; } | الحصول على إحداثيات x التي تمثل مجموع X وعرض بنية RectangleF . |
-| [Size](../../system.drawing/rectanglef/size) { get; set; } | الحصول على أو تحديد حجم هذاRectangleF . |
-| [Top](../../system.drawing/rectanglef/top) { get; } | الحصول على إحداثيات y للحافة العلوية لبنية RectangleF . |
-| [Width](../../system.drawing/rectanglef/width) { get; set; } | الحصول على أو تحديد عرض بنية RectangleF. |
-| [X](../../system.drawing/rectanglef/x) { get; set; } | الحصول على أو تعيين إحداثيات x للركن الأيسر العلوي لبنية RectangleF . |
-| [Y](../../system.drawing/rectanglef/y) { get; set; } | الحصول على أو تعيين إحداثيات x للركن الأيسر العلوي لبنية RectangleF . |
+| [Bottom](../../system.drawing/rectanglef/bottom/) { get; } | يحصل على إحداثي y الذي هو مجموع Y و Height لهذا الهيكل RectangleF. |
+| [Height](../../system.drawing/rectanglef/height/) { get; set; } | يحصل أو يعيّن ارتفاع هذا الهيكل RectangleF. |
+| [IsEmpty](../../system.drawing/rectanglef/isempty/) { get; } | يحصل على قيمة تشير إلى ما إذا كانت خاصية Width أو Height لهذا الهيكل RectangleF تساوي صفر. |
+| [Left](../../system.drawing/rectanglef/left/) { get; } | يحصل على إحداثي x للحافة اليسرى لهذا الهيكل RectangleF. |
+| [Location](../../system.drawing/rectanglef/location/) { get; set; } | يحصل أو يعيّن إحداثيات الزاوية العلوية اليسرى لهذا الهيكل RectangleF. |
+| [Right](../../system.drawing/rectanglef/right/) { get; } | يحصل على إحداثي x الذي هو مجموع X و Width لهذا الهيكل RectangleF. |
+| [Size](../../system.drawing/rectanglef/size/) { get; set; } | يحصل أو يعيّن حجم هذا RectangleF. |
+| [Top](../../system.drawing/rectanglef/top/) { get; } | يحصل على إحداثي y للحافة العلوية لهذا الهيكل RectangleF. |
+| [Width](../../system.drawing/rectanglef/width/) { get; set; } | يحصل أو يعيّن عرض هذا الهيكل RectangleF. |
+| [X](../../system.drawing/rectanglef/x/) { get; set; } | يحصل أو يعيّن إحداثي x للزاوية العلوية اليسرى لهذا الهيكل RectangleF. |
+| [Y](../../system.drawing/rectanglef/y/) { get; set; } | يحصل أو يعيّن إحداثي x للزاوية العلوية اليسرى لهذا الهيكل RectangleF. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| static [FromLTRB](../../system.drawing/rectanglef/fromltrb)(float, float, float, float) | إنشاء هيكل RectangleF مع الزاوية العلوية اليسرى والزاوية اليمنى السفلية في المواقع المحددة . |
-| static [Inflate](../../system.drawing/rectanglef/inflate)(RectangleF, float, float) | إنشاء وإرجاع نسخة مضخمة من المحددRectangleF هيكل . تضخم النسخة بالمقدار المحدد. يبقى المستطيل الأصلي بدون تعديل. |
-| static [Intersect](../../system.drawing/rectanglef/intersect)(RectangleF, RectangleF) | إرجاع أRectangleF الهيكل الذي يمثل تقاطع مستطيلين . إذا لم يكن هناك تقاطع ، وفارغRectangleF تم إرجاعه . |
-| static [Union](../../system.drawing/rectanglef/union)(RectangleF, RectangleF) | لإنشاء أصغر مستطيل ثالث ممكن يمكن أن يحتوي على كلا المستطيلين اللذين يشكلان اتحادًا. |
-| [Contains](../../system.drawing/rectanglef/contains#contains_1)(PointF) | لتحديد ما إذا كانت النقطة المحددة متضمنة في هذاRectangleF هيكل . |
-| [Contains](../../system.drawing/rectanglef/contains#contains_2)(RectangleF) | لتحديد ما إذا كانت المنطقة المستطيلة ممثلة بـ*rect* موجود بالكامل في هذاRectangleF هيكل . |
-| [Contains](../../system.drawing/rectanglef/contains#contains)(float, float) | لتحديد ما إذا كانت النقطة المحددة متضمنة في هذاRectangleF هيكل . |
-| override [Equals](../../system.drawing/rectanglef/equals#equals_1)(object) | تحديد ما إذا كان الملف المحددObject ، يساوي هذا المثال. |
-| [Equals](../../system.drawing/rectanglef/equals#equals)(RectangleF) | اختبارات أخرى[`RectangleF`](../rectanglef) هيكل له نفس الموقع والحجم من هذا[`RectangleF`](../rectanglef) هيكل . |
-| override [GetHashCode](../../system.drawing/rectanglef/gethashcode)() | إرجاع رمز تجزئة لهذا المثال. |
-| [Inflate](../../system.drawing/rectanglef/inflate#inflate_1)(SizeF) | ينفخ هذاRectangleF بالمبلغ المحدد. |
-| [Inflate](../../system.drawing/rectanglef/inflate#inflate)(float, float) | ينفخ هذاRectangleF هيكل بالمبلغ المحدد. |
-| [Intersect](../../system.drawing/rectanglef/intersect)(RectangleF) | يستبدل هذاRectangleF هيكل مع تقاطع نفسه و المحدد RectangleF هيكل . |
-| [IntersectsWith](../../system.drawing/rectanglef/intersectswith)(RectangleF) | لتحديد ما إذا كان هذا المستطيل يتقاطع مع*rect* . |
-| [Offset](../../system.drawing/rectanglef/offset#offset_1)(PointF) | يضبط موقع هذا المستطيل بالمقدار المحدد. |
-| [Offset](../../system.drawing/rectanglef/offset#offset)(float, float) | يضبط موقع هذا المستطيل بالمقدار المحدد. |
-| override [ToString](../../system.drawing/rectanglef/tostring)() | تحويل سمات هذا[`Rectangle`](../rectangle) لسلسلة يمكن للبشر قراءتها. |
-| [operator ==](../../system.drawing/rectanglef/op_equality) | اختبار ما إذا كان اثنانRectangleF الهياكل لها موقع وحجم متساويين. |
-| [implicit operator](../../system.drawing/rectanglef/op_implicit) | تحويل بنية المستطيل المحددة إلى بنية RectangleF. |
-| [operator !=](../../system.drawing/rectanglef/op_inequality) | اختبار ما إذا كان اثنانRectangleF تختلف الهياكل في الموقع أو الحجم. |
+| static [FromLTRB](../../system.drawing/rectanglef/fromltrb/)(float, float, float, float) | ينشئ هيكل RectangleF بزاوية علوية يسرى وزاوية سفلية يمنى في المواقع المحددة. |
+| static [Inflate](../../system.drawing/rectanglef/inflate/)(RectangleF, float, float) | ينشئ ويعيد نسخة موسعة من هيكل RectangleF المحدد. تُوسّع النسخة بالمقدار المحدد. يظل المستطيل الأصلي غير معدل. |
+| static [Intersect](../../system.drawing/rectanglef/intersect/)(RectangleF, RectangleF) | يعيد هيكل RectangleF يمثل تقاطع مستطيلين. إذا لم يكن هناك تقاطع، يتم إرجاع RectangleF فارغ. |
+| static [Union](../../system.drawing/rectanglef/union/)(RectangleF, RectangleF) | ينشئ أصغر مستطيل ثالث ممكن يمكنه احتواء المستطيلين الذين يشكلان اتحادًا. |
+| [Contains](../../system.drawing/rectanglef/contains/#contains_1)(PointF) | يحدد ما إذا كانت النقطة المحددة موجودة داخل هيكل RectangleF هذا. |
+| [Contains](../../system.drawing/rectanglef/contains/#contains_2)(RectangleF) | يحدد ما إذا كانت المنطقة المستطيلة التي يمثلها *rect* موجودة بالكامل داخل هيكل RectangleF هذا. |
+| [Contains](../../system.drawing/rectanglef/contains/#contains)(float, float) | يحدد ما إذا كانت النقطة المحددة موجودة داخل هيكل RectangleF هذا. |
+| override [Equals](../../system.drawing/rectanglef/equals/#equals_1)(object) | يحدد ما إذا كان الكائن المحدد Object يساوي هذه المثيلة. |
+| [Equals](../../system.drawing/rectanglef/equals/#equals)(RectangleF) | يفحص ما إذا كان هيكل `RectangleF` الآخر يملك نفس الموقع والحجم لهذا الهيكل `RectangleF`. |
+| override [GetHashCode](../../system.drawing/rectanglef/gethashcode/)() | يعيد رمز تجزئة لهذه المثيلة. |
+| [Inflate](../../system.drawing/rectanglef/inflate/#inflate_1)(SizeF) | يوسّع هذا RectangleF بالمقدار المحدد. |
+| [Inflate](../../system.drawing/rectanglef/inflate/#inflate)(float, float) | يوسّع هيكل RectangleF هذا بالمقدار المحدد. |
+| [Intersect](../../system.drawing/rectanglef/intersect/)(RectangleF) | يستبدل هيكل RectangleF هذا بتقاطع نفسه مع هيكل RectangleF المحدد. |
+| [IntersectsWith](../../system.drawing/rectanglef/intersectswith/)(RectangleF) | يحدد ما إذا كان هذا المستطيل يتقاطع مع *rect*. |
+| [Offset](../../system.drawing/rectanglef/offset/#offset_1)(PointF) | يضبط موقع هذا المستطيل بالمقدار المحدد. |
+| [Offset](../../system.drawing/rectanglef/offset/#offset)(float, float) | يضبط موقع هذا المستطيل بالمقدار المحدد. |
+| override [ToString](../../system.drawing/rectanglef/tostring/)() | يقوم بتحويل خصائص هذا [`Rectangle`](../rectangle/) إلى سلسلة قابلة للقراءة البشرية. |
+| [operator ==](../../system.drawing/rectanglef/op_equality/) | يفحص ما إذا كان هيكلا RectangleF اثنان لهما موقع وحجم متساويين. |
+| [implicit operator](../../system.drawing/rectanglef/op_implicit/) | يقوم بتحويل هيكل Rectangle المحدد إلى هيكل RectangleF. |
+| [operator !=](../../system.drawing/rectanglef/op_inequality/) | يفحص ما إذا كان هيكلا RectangleF اثنان يختلفان في الموقع أو الحجم. |
 
-## مجالات
+## الحقول
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/rectanglef/empty) | يمثل مثيلاً لملفRectangleF فئة مع أعضائها غير مهيأ. |
+| static readonly [Empty](../../system.drawing/rectanglef/empty/) | يمثل مثيلاً لفئة RectangleF مع الأعضاء غير مهيئين. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing](../../system.drawing)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

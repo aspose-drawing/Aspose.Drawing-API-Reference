@@ -1,0 +1,27 @@
+---
+title: "Color.Magenta"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "خاصية Color. يحصل على لون معرف بالنظام له قيمة ARGB FFFF00FF"
+type: docs
+weight: 800
+url: /ar/net/aspose.drawing/color/magenta/
+---
+## Color.Magenta property
+
+يحصل على لون معرف من النظام له قيمة ARGB #FFFF00FF.
+
+```csharp
+public static Color Magenta { get; }
+```
+
+### قيمة الإرجاع
+
+لون يمثل لونًا معرفًا من النظام.
+
+### انظر أيضًا
+
+* struct [Color](../)
+* namespace [Aspose.Drawing](../../color/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

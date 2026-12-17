@@ -1,119 +1,119 @@
 ---
-title: Save
-second_title: Aspose.Drawing لمرجع NET API
-description: يحفظ هذاImageإلى الملف أو الدفق المحدد.
+title: "Image.Save"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Image. تُحفظ هذه الصورة إلى الملف أو الدفق المحدد"
 type: docs
 weight: 260
 url: /ar/net/system.drawing/image/save/
 ---
 ## Save(string) {#save_2}
 
-يحفظ هذاImageإلى الملف أو الدفق المحدد.
+يحفظ هذه Image إلى الملف أو الدفق المحدد.
 
 ```csharp
 public void Save(string filename)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| filename | String | سلسلة تحتوي على اسم الملف المراد حفظ هذا الملف إليهImage . |
+| اسم الملف | String | سلسلة نصية تحتوي على اسم الملف الذي تُحفظ إليه هذه الصورة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Image](../../image)
-* مساحة الاسم [System.Drawing](../../image)
-* المجسم [Aspose.Drawing](../../../)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(string, ImageFormat) {#save_4}
 
-يحفظ هذاImage إلى الملف المحدد بالتنسيق المحدد.
+يحفظ هذه الصورة إلى الملف المحدد بالتنسيق المحدد.
 
 ```csharp
 public void Save(string filename, ImageFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| filename | String | سلسلة تحتوي على اسم الملف المراد save thisImage. |
-| format | ImageFormat | الImageFormat لهذاImage. |
+| اسم الملف | String | سلسلة نصية تحتوي على اسم الملف الذي تُحفظ إليه هذه الصورة. |
+| تنسيق | ImageFormat | تنسيق ImageFormat لهذه الصورة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [ImageFormat](../../../system.drawing.imaging/imageformat)
-* class [Image](../../image)
-* مساحة الاسم [System.Drawing](../../image)
-* المجسم [Aspose.Drawing](../../../)
+* class [ImageFormat](../../../system.drawing.imaging/imageformat/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(string, ImageCodecInfo, EncoderParameters) {#save_3}
 
-يحفظ هذاImage إلى الملف المحدد ، مع المحددات المحددة للتشفير وتشفير الصور.
+يحفظ هذه الصورة إلى الملف المحدد، باستخدام المشفر المحدد ومعلمات مشفر الصورة.
 
 ```csharp
 public void Save(string filename, ImageCodecInfo encoder, EncoderParameters encoderParams)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| filename | String | سلسلة تحتوي على اسم الملف المراد حفظ هذا الملف إليهImage. |
-| encoder | ImageCodecInfo | الImageCodecInfo لهذاImage. |
-| encoderParams | EncoderParameters | انEncoderParameters لاستخدامها في هذاImage. |
+| اسم الملف | String | سلسلة نصية تحتوي على اسم الملف الذي تُحفظ إليه هذه الصورة. |
+| encoder | ImageCodecInfo | معلومات ImageCodecInfo لهذه الصورة. |
+| encoderParams | EncoderParameters | كائن EncoderParameters لاستخدامه مع هذه الصورة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo)
-* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters)
-* class [Image](../../image)
-* مساحة الاسم [System.Drawing](../../image)
-* المجسم [Aspose.Drawing](../../../)
+* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo/)
+* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(Stream, ImageFormat) {#save_1}
 
-يحفظ هذه الصورة في التدفق المحدد بالتنسيق المحدد.
+يحفظ هذه الصورة إلى الدفق المحدد بالتنسيق المحدد.
 
 ```csharp
 public void Save(Stream stream, ImageFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | الStream حيث سيتم حفظ الصورة. |
-| format | ImageFormat | انImageFormat يحدد تنسيق الصورة المحفوظة. |
+| stream | Stream | الدفق الذي سيتم حفظ الصورة فيه. |
+| تنسيق | ImageFormat | تنسيق ImageFormat يحدد صيغة الصورة المحفوظة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [ImageFormat](../../../system.drawing.imaging/imageformat)
-* class [Image](../../image)
-* مساحة الاسم [System.Drawing](../../image)
-* المجسم [Aspose.Drawing](../../../)
+* class [ImageFormat](../../../system.drawing.imaging/imageformat/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(Stream, ImageCodecInfo, EncoderParameters) {#save}
 
-يحفظ هذه الصورة في التدفق المحدد ، باستخدام معلمات التشفير ومشفّر الصور المحدد.
+يحفظ هذه الصورة إلى الدفق المحدد، باستخدام المشفر المحدد ومعلمات مشفر الصورة.
 
 ```csharp
 public void Save(Stream stream, ImageCodecInfo encoder, EncoderParameters encoderParams)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | الStream حيث سيتم حفظ الصورة. |
-| encoder | ImageCodecInfo | الImageCodecInfo لهذاImage. |
-| encoderParams | EncoderParameters | انEncoderParameters التي تحدد المعلمات المستخدمة بواسطة برنامج ترميز الصور. |
+| stream | Stream | الدفق الذي سيتم حفظ الصورة فيه. |
+| encoder | ImageCodecInfo | معلومات ImageCodecInfo لهذه الصورة. |
+| encoderParams | EncoderParameters | كائن EncoderParameters يحدد المعلمات المستخدمة بواسطة مشفر الصورة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo)
-* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters)
-* class [Image](../../image)
-* مساحة الاسم [System.Drawing](../../image)
-* المجسم [Aspose.Drawing](../../../)
+* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo/)
+* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

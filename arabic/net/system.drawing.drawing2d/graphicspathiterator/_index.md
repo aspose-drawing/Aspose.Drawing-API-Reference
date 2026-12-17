@@ -1,50 +1,50 @@
 ---
-title: GraphicsPathIterator
-second_title: Aspose.Drawing لمرجع NET API
-description: يوفر القدرة على التكرار عبر المسارات الفرعية في ملفGraphicsPath واختبر أنواع الأشكال الموجودة في كل مسار فرعي . لا يمكن توريث هذه الفئة.
+title: "فئة GraphicsPathIterator"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "System.Drawing.Drawing2D.GraphicsPathIterator class. يوفّر القدرة على التنقل عبر المسارات الفرعية في GraphicsPath واختبار أنواع الأشكال الموجودة في كل مسار فرعي. لا يمكن وراثة هذه الفئة"
 type: docs
 weight: 270
 url: /ar/net/system.drawing.drawing2d/graphicspathiterator/
 ---
 ## GraphicsPathIterator class
 
-يوفر القدرة على التكرار عبر المسارات الفرعية في ملفGraphicsPath واختبر أنواع الأشكال الموجودة في كل مسار فرعي . لا يمكن توريث هذه الفئة.
+يوفر القدرة على التنقل عبر المسارات الفرعية في GraphicsPath واختبار أنواع الأشكال الموجودة في كل مسار فرعي. لا يمكن وراثة هذه الفئة.
 
 ```csharp
 public sealed class GraphicsPathIterator : IDisposable
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [GraphicsPathIterator](graphicspathiterator)(GraphicsPath) | يقوم بتهيئة مثيل جديد لملف[`GraphicsPathIterator`](../graphicspathiterator) فئة . |
+| [GraphicsPathIterator](graphicspathiterator/)(GraphicsPath) | ينشئ مثيلًا جديدًا من الفئة `GraphicsPathIterator`. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Count](../../system.drawing.drawing2d/graphicspathiterator/count) { get; } | يحصل على عدد النقاط في المسار . |
-| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount) { get; } | يحصل على عدد المسارات الفرعية في المسار. |
+| [Count](../../system.drawing.drawing2d/graphicspathiterator/count/) { get; } | يحصل على عدد النقاط في المسار. |
+| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount/) { get; } | يحصل على عدد المسارات الفرعية في المسار. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata)(ref PointF[], ref byte[], int, int) | نسخ خاصية GraphicsPath.PathPoints ومصفوفات خاصية GraphicsPath.PathTypes المرتبطة[`GraphicsPath`](../graphicspath) في المصفوفتين المحددتين. |
-| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose)() | تنفيذ مهام محددة بواسطة التطبيق مرتبطة بتحرير الموارد غير المُدارة أو تحريرها أو إعادة تعيينها. |
-| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate)(ref PointF[], ref byte[]) | نسخ خاصية GraphicsPath.PathPoints ومصفوفات خاصية GraphicsPath.PathTypes المرتبطة[`GraphicsPath`](../graphicspath) في المصفوفتين المحددتين. |
-| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve)() | يشير إلى ما إذا كان المسار مرتبطًا بذلك[`GraphicsPathIterator`](../graphicspathiterator) يحتوي على منحنى. |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker#nextmarker_1)(GraphicsPath) | هذا[`GraphicsPathIterator`](../graphicspathiterator) الكائن لديه[`GraphicsPath`](../graphicspath) الكائن المرتبط به . هذه الطريقة تزيد من[`GraphicsPath`](../graphicspath) إلى العلامة التالية في path ونسخ جميع النقاط الموجودة بين العلامة الحالية والعلامة التالية (أو نهاية المسار) إلى ثانية[`GraphicsPath`](../graphicspath) كائن تم تمريره إلى المعلمة. |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker#nextmarker)(out int, out int) | يزيد[`GraphicsPathIterator`](../graphicspathiterator)إلى العلامة التالية في path وإرجاع فهارس البداية والإيقاف عن طريق المعلمات [out] . |
-| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype)(out byte, out int, out int) | الحصول على فهرس البداية وفهرس النهاية للمجموعة التالية من نقاط البيانات التي لها نفس النوع. |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath#nextsubpath_1)(GraphicsPath, out bool) | يحصل على الشكل التالي (المسار الفرعي) من المسار المرتبط بهذا[`GraphicsPathIterator`](../graphicspathiterator) . |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath#nextsubpath)(out int, out int, out bool) | ينقل ملف[`GraphicsPathIterator`](../graphicspathiterator) إلى المسار الفرعي التالي في المسار. يتم تضمين فهرس البداية وفهرس النهاية للمسار الفرعي التالي في المعلمات [الخارج]. |
-| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind)() | ترجيع هذا[`GraphicsPathIterator`](../graphicspathiterator) إلى بداية المسار المرتبط به. |
+| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata/)(ref PointF[], ref byte[], int, int) | ينسخ مصفوفات الخاصيتين GraphicsPath.PathPoints و GraphicsPath.PathTypes من الـ [`GraphicsPath`](../graphicspath/) المرتبط إلى المصفوفتين المحددتين. |
+| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose/)() | ينفّذ مهامًا معرفة من قبل التطبيق مرتبطة بتحرير أو إلغاء أو إعادة ضبط الموارد غير المُدارة. |
+| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate/)(ref PointF[], ref byte[]) | ينسخ مصفوفات الخاصيتين GraphicsPath.PathPoints و GraphicsPath.PathTypes من الـ [`GraphicsPath`](../graphicspath/) المرتبط إلى المصفوفتين المحددتين. |
+| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve/)() | يشير إلى ما إذا كان المسار المرتبط بهذا `GraphicsPathIterator` يحتوي على منحنى. |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker_1)(GraphicsPath) | هذا الكائن `GraphicsPathIterator` يحتوي على كائن [`GraphicsPath`](../graphicspath/) مرتبط به. تقوم هذه الطريقة بزيادة الـ [`GraphicsPath`](../graphicspath/) المرتبط إلى العلامة التالية في مساره وتنسخ جميع النقاط الموجودة بين العلامة الحالية والعلامة التالية (أو نهاية المسار) إلى كائن [`GraphicsPath`](../graphicspath/) ثانٍ يتم تمريره كمعامل. |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker)(out int, out int) | يزيد `GraphicsPathIterator` إلى العلامة التالية في المسار ويعيد فهارس البداية والنهاية عبر معاملات [out]. |
+| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype/)(out byte, out int, out int) | يحصل على فهرس البداية وفهرس النهاية للمجموعة التالية من نقاط البيانات التي جميعها من نفس النوع. |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath_1)(GraphicsPath, out bool) | يحصل على الشكل التالي (المسار الفرعي) من المسار المرتبط بهذا `GraphicsPathIterator`. |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath)(out int, out int, out bool) | ينقل `GraphicsPathIterator` إلى المسار الفرعي التالي في المسار. فهارسا البداية والنهاية للمسار الفرعي التالي موجودان في معاملات [out]. |
+| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind/)() | يعيد هذا `GraphicsPathIterator` إلى بداية مساره المرتبط. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

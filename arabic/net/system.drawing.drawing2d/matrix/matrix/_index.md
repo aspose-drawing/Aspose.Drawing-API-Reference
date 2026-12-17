@@ -1,94 +1,94 @@
 ---
-title: Matrix
-second_title: Aspose.Drawing لمرجع NET API
-description: تهيئة مثيل جديد لفئة Matrix كمصفوفة الهوية.
+title: "Matrix.Matrix"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "منشئ Matrix. يهيئ نسخة جديدة من فئة Matrix كمصفوفة هوية."
 type: docs
 weight: 10
 url: /ar/net/system.drawing.drawing2d/matrix/matrix/
 ---
 ## Matrix() {#constructor}
 
-تهيئة مثيل جديد لفئة Matrix كمصفوفة الهوية.
+يُنشئ مثيلًا جديدًا لفئة Matrix كمصفوفة هوية.
 
 ```csharp
 public Matrix()
 ```
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Matrix](../../matrix)
-* مساحة الاسم [System.Drawing.Drawing2D](../../matrix)
-* المجسم [Aspose.Drawing](../../../)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(float, float, float, float, float, float) {#constructor_1}
 
-تهيئة مثيل جديد لفئة Matrix بالعناصر المحددة.
+يُنشئ مثيلًا جديدًا لفئة Matrix بالعناصر المحددة.
 
 ```csharp
 public Matrix(float m11, float m12, float m21, float m22, float dx, float dy)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| m11 | Single | القيمة الموجودة في الصف الأول والعمود الأول من المصفوفة الجديدة. |
-| m12 | Single | القيمة الموجودة في الصف الأول والعمود الثاني من المصفوفة الجديدة. |
-| m21 | Single | القيمة الموجودة في الصف الثاني والعمود الأول من المصفوفة الجديدة. |
-| m22 | Single | القيمة الموجودة في الصف الثاني والعمود الثاني من المصفوفة الجديدة. |
-| dx | Single | القيمة الموجودة في الصف الثالث والعمود الأول من المصفوفة الجديدة. |
-| dy | Single | القيمة الموجودة في الصف الثالث والعمود الثاني من المصفوفة الجديدة. |
+| m11 | Single | القيمة في الصف الأول والعمود الأول من الـ Matrix الجديد. |
+| m12 | Single | القيمة في الصف الأول والعمود الثاني من الـ Matrix الجديد. |
+| m21 | Single | القيمة في الصف الثاني والعمود الأول من الـ Matrix الجديد. |
+| m22 | Single | القيمة في الصف الثاني والعمود الثاني من الـ Matrix الجديد. |
+| dx | Single | القيمة في الصف الثالث والعمود الأول من الـ Matrix الجديد. |
+| dy | Single | القيمة في الصف الثالث والعمود الثاني من الـ Matrix الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Matrix](../../matrix)
-* مساحة الاسم [System.Drawing.Drawing2D](../../matrix)
-* المجسم [Aspose.Drawing](../../../)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(Rectangle, Point[]) {#constructor_2}
 
-يقوم بتهيئة مثيل جديد لملف[`Matrix`](../../matrix) فئة للتحويل الهندسي المحدد بواسطة المستطيل المحدد ومجموعة من النقاط.
+يهيئ نسخة جديدة من فئة [`Matrix`](../) للتحويل الهندسي المحدد بالمستطيل المحدد ومصفوفة النقاط.
 
 ```csharp
 public Matrix(Rectangle rect, Point[] plgpts)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | Rectangle | أRectangle الهيكل الذي يمثل المستطيل المراد تحويله. |
-| plgpts | Point[] | مجموعة من ثلاثةPoint الهياكل التي تمثل نقاط متوازي الأضلاع التي سيتم تحويل الزوايا العلوية اليسرى واليمنى العلوية والسفلية اليسرى للمستطيل إليها. الزاوية اليمنى السفلية من متوازي الأضلاع متضمنة في الزوايا الثلاث الأولى. |
+| rect | Rectangle | هيكل Rectangle يمثل المستطيل الذي سيتم تحويله. |
+| plgpts | Point[] | مصفوفة من ثلاثة هياكل Point تمثل نقاط متوازي أضلاع تُحول إليه الزوايا العليا اليسرى، العليا اليمنى، والسفلى اليسرى للمستطيل. الزاوية السفلى اليمنى للمتوازي أضلاع تُستنتج من الزوايا الثلاث الأولى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Point](../../../system.drawing/point)
-* class [Matrix](../../matrix)
-* مساحة الاسم [System.Drawing.Drawing2D](../../matrix)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Point](../../../system.drawing/point/)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(RectangleF, PointF[]) {#constructor_3}
 
-يقوم بتهيئة مثيل جديد لملف[`Matrix`](../../matrix) فئة للتحويل الهندسي المحدد بواسطة المستطيل المحدد ومجموعة من النقاط.
+يهيئ نسخة جديدة من فئة [`Matrix`](../) للتحويل الهندسي المحدد بالمستطيل المحدد ومصفوفة النقاط.
 
 ```csharp
 public Matrix(RectangleF rect, PointF[] plgpts)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | RectangleF | أRectangleF الهيكل الذي يمثل المستطيل المراد تحويله. |
-| plgpts | PointF[] | مجموعة من ثلاثةPointF الهياكل التي تمثل نقاط متوازي الأضلاع التي سيتم تحويل الزوايا العلوية اليسرى واليمنى العلوية والسفلية اليسرى للمستطيل إليها. الزاوية اليمنى السفلية من متوازي الأضلاع متضمنة في الزوايا الثلاث الأولى. |
+| rect | RectangleF | بنية RectangleF تمثل المستطيل الذي سيتم تحويله. |
+| plgpts | PointF[] | مصفوفة من ثلاث بنى PointF تمثل نقاط متوازي أضلاع الذي سيتم تحويل الزوايا العلوية اليسرى والعليا اليمنى والسفلية اليسرى للمستطيل إليه. الزاوية السفلية اليمنى لمتوازي الأضلاع مفترضة بناءً على الزوايا الثلاث الأولى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [PointF](../../../system.drawing/pointf)
-* class [Matrix](../../matrix)
-* مساحة الاسم [System.Drawing.Drawing2D](../../matrix)
-* المجسم [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

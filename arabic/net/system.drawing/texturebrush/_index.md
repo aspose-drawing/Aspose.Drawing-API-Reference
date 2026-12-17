@@ -1,57 +1,57 @@
 ---
-title: TextureBrush
-second_title: Aspose.Drawing لمرجع NET API
-description: كل خاصية من فئة TextureBrush هي كائن فرشاة يستخدم صورة لملء الجزء الداخلي للشكل. لا يمكن توريث هذه الفئة .
+title: "الفئة TextureBrush"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "System.Drawing.TextureBrush class. كل خاصية من خصائص TextureBrush class هي كائن Brush يستخدم صورة لملء داخل الشكل. لا يمكن توريث هذه الفئة"
 type: docs
-weight: 1260
+weight: 1210
 url: /ar/net/system.drawing/texturebrush/
 ---
 ## TextureBrush class
 
-كل خاصية من فئة TextureBrush هي كائن فرشاة يستخدم صورة لملء الجزء الداخلي للشكل. لا يمكن توريث هذه الفئة .
+كل خاصية من فئة TextureBrush هي كائن Brush يستخدم صورة لملء داخل الشكل. لا يمكن وراثة هذه الفئة.
 
 ```csharp
 public sealed class TextureBrush : Brush
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [TextureBrush](texturebrush#constructor)(Image) | يقوم بتهيئة مثيل جديد لملف[`TextureBrush`](../texturebrush) فئة تستخدم الصورة المحددة. |
-| [TextureBrush](texturebrush#constructor_3)(Image, RectangleF) | يقوم بتهيئة مثيل جديد لملف[`TextureBrush`](../texturebrush) فئة تستخدم الصورة المحددة ، والمستطيل المحيط. |
-| [TextureBrush](texturebrush#constructor_1)(Image, WrapMode) | يقوم بتهيئة مثيل جديد لملف[`TextureBrush`](../texturebrush) فئة تستخدم الصورة المحددة ووضع الالتفاف. |
-| [TextureBrush](texturebrush#constructor_4)(Image, RectangleF, ImageAttributes) | يقوم بتهيئة مثيل جديد لملف[`TextureBrush`](../texturebrush) فئة تستخدم سمات الصورة المحددة والمستطيل المحيط والصورة. |
-| [TextureBrush](texturebrush#constructor_2)(Image, WrapMode, RectangleF) | يقوم بتهيئة مثيل جديد لملف[`TextureBrush`](../texturebrush) فئة تستخدم الصورة المحددة ووضع الالتفاف والمستطيل المحيط. |
+| [TextureBrush](texturebrush/#constructor)(Image) | يُنشئ نسخة جديدة من الفئة `TextureBrush` التي تستخدم الصورة المحددة. |
+| [TextureBrush](texturebrush/#constructor_3)(Image, RectangleF) | يُنشئ نسخة جديدة من الفئة `TextureBrush` التي تستخدم الصورة المحددة، ومستطيل الحد. |
+| [TextureBrush](texturebrush/#constructor_1)(Image, WrapMode) | يُنشئ نسخة جديدة من الفئة `TextureBrush` التي تستخدم الصورة المحددة ووضع الالتفاف. |
+| [TextureBrush](texturebrush/#constructor_4)(Image, RectangleF, ImageAttributes) | يُنشئ نسخة جديدة من الفئة `TextureBrush` التي تستخدم الصورة المحددة، ومستطيل الحد، وخصائص الصورة. |
+| [TextureBrush](texturebrush/#constructor_2)(Image, WrapMode, RectangleF) | يُنشئ نسخة جديدة من الفئة `TextureBrush` التي تستخدم الصورة المحددة، وضع الالتفاف، ومستطيل الحد. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Image](../../system.drawing/texturebrush/image) { get; } | يحصل على كائن الصورة المرتبط بكائن TextureBrush هذا. |
-| [Transform](../../system.drawing/texturebrush/transform) { get; set; } | الحصول على أو تعيين نسخة من كائن Matrix الذي يحدد تحويلًا هندسيًا محليًا للصورة المرتبط بكائن TextureBrush هذا. |
-| [WrapMode](../../system.drawing/texturebrush/wrapmode) { get; set; } | الحصول على أو تعيين تعداد WrapMode الذي يشير إلى وضع الالتفاف لكائن TextureBrush هذا. |
+| [Image](../../system.drawing/texturebrush/image/) { get; } | يحصل على كائن Image المرتبط بهذا الكائن TextureBrush. |
+| [Transform](../../system.drawing/texturebrush/transform/) { get; set; } | يحصل أو يعيّن نسخة من كائن Matrix الذي يحدد تحويلًا هندسيًا محليًا للصورة المرتبطة بهذا الكائن TextureBrush. |
+| [WrapMode](../../system.drawing/texturebrush/wrapmode/) { get; set; } | يحصل أو يعيّن تعداد WrapMode الذي يحدد وضع الالتفاف لهذا الكائن TextureBrush. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| override [Clone](../../system.drawing/texturebrush/clone)() | لإنشاء نسخة طبق الأصل من هذاTextureBrush الكائن . |
-| [Dispose](../../system.drawing/brush/dispose)() | يقوم بإصدار كافة الموارد المستخدمة بواسطة كائن الفرشاة هذا . |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform#multiplytransform)(Matrix) | يضاعفMatrix يمثل التحويل الهندسي المحلي من هذاTextureBrush كائن من قبل المحددMatrix الكائن عن طريق prepending المحددMatrix الكائن . |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform#multiplytransform_1)(Matrix, MatrixOrder) | يضاعفMatrix يمثل التحويل الهندسي المحلي من هذاTextureBrush كائن من قبل المحددMatrix الكائن بالترتيب المحدد. |
-| [ResetTransform](../../system.drawing/texturebrush/resettransform)() | يعيد تعيين خاصية التحويل لهذاTextureBrush الاعتراض على الهوية. |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform#rotatetransform)(float) | يقوم بتدوير التحويل الهندسي المحلي لهذاTextureBrush بالمقدار المحدد. |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform#rotatetransform_1)(float, MatrixOrder) | يقوم بتدوير التحويل الهندسي المحلي لهذاTextureBrush كائن بالمبلغ المحدد بالترتيب المحدد. |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform#scaletransform)(float, float) | مقياس التحويل الهندسي المحلي لهذاTextureBrush بالكمية المحددة. |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform#scaletransform_1)(float, float, MatrixOrder) | مقياس التحويل الهندسي المحلي لهذاTextureBrush object بالمبالغ المحددة بالترتيب المحدد. |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform#translatetransform)(float, float) | يترجم التحويل الهندسي المحلي لهذاTextureBrushبالأبعاد المحددة . هذه الطريقة تسبق الترجمة للتحويل. |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform#translatetransform_1)(float, float, MatrixOrder) | يترجم التحويل الهندسي المحلي لهذاTextureBrush الكائن بالأبعاد المحددة بالترتيب المحدد . |
+| override [Clone](../../system.drawing/texturebrush/clone/)() | ينشئ نسخة مطابقة تمامًا من هذا الكائن TextureBrush. |
+| [Dispose](../../system.drawing/brush/dispose/)() | يطلق جميع الموارد المستخدمة بواسطة هذا الكائن Brush. |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform)(Matrix) | يضرب كائن Matrix الذي يمثل التحويل الهندسي المحلي لهذا الكائن TextureBrush في كائن Matrix المحدد عن طريق إلحاق كائن Matrix المحدد في البداية. |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | يضرب كائن Matrix الذي يمثل التحويل الهندسي المحلي لهذا الكائن TextureBrush في كائن Matrix المحدد وفق الترتيب المحدد. |
+| [ResetTransform](../../system.drawing/texturebrush/resettransform/)() | يعيد تعيين خاصية Transform لهذا الكائن TextureBrush إلى الهوية. |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform)(float) | يدور التحويل الهندسي المحلي لهذا الكائن TextureBrush بالمقدار المحدد. تُضيف هذه الطريقة الدوران إلى التحويل في البداية. |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | يدور التحويل الهندسي المحلي لهذا الكائن TextureBrush بالمقدار المحدد وفق الترتيب المحدد. |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform)(float, float) | يقوم بتكبير/تصغير التحويل الهندسي المحلي لهذا الكائن TextureBrush بالمقادير المحددة. تُضيف هذه الطريقة مصفوفة التكبير إلى التحويل في البداية. |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | يقوم بتكبير/تصغير التحويل الهندسي المحلي لهذا الكائن TextureBrush بالمقادير المحددة وفق الترتيب المحدد. |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform)(float, float) | ينقل التحويل الهندسي المحلي لهذا الكائن TextureBrush بالأبعاد المحددة. تُضيف هذه الطريقة الإزاحة إلى التحويل في البداية. |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | ينقل التحويل الهندسي المحلي لهذا الكائن TextureBrush بالأبعاد المحددة وفق الترتيب المحدد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../brush)
-* مساحة الاسم [System.Drawing](../../system.drawing)
-* المجسم [Aspose.Drawing](../../)
+* class [Brush](../brush/)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

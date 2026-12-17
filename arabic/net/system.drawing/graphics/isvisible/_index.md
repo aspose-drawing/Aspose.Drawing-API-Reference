@@ -1,211 +1,211 @@
 ---
-title: IsVisible
-second_title: Aspose.Drawing لمرجع NET API
-description: يشير إلى ما إذا كان الملفPointF يتم احتواء الهيكل داخل منطقة المقطع المرئي من هذاGraphics .
+title: "Graphics.IsVisible"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Graphics. تشير إلى ما إذا كانت بنية PointF المحددة موجودة داخل منطقة القص المرئية لهذا Graphics."
 type: docs
 weight: 600
 url: /ar/net/system.drawing/graphics/isvisible/
 ---
 ## IsVisible(PointF) {#isvisible_5}
 
-يشير إلى ما إذا كان الملفPointF يتم احتواء الهيكل داخل منطقة المقطع المرئي من هذاGraphics .
+يشير إلى ما إذا كان هيكل PointF المحدد موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics.
 
 ```csharp
 public bool IsVisible(PointF point)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| point | PointF | PointF هيكل لاختبار الرؤية. |
+| نقطة | PointF | بنية PointF لاختبار الرؤية. |
 
 ### قيمة الإرجاع
 
-`حقيقي` إذا كانت النقطة المحددة بواسطة*point* يتم تضمين المعلمة داخل المقطع المرئي region من هذاGraphics ؛ خلاف ذلك،`خاطئة` .
+`true` إذا كانت النقطة المحددة بواسطة المعامل *point* موجودة داخل منطقة القص المرئية لهذا Graphics؛ وإلا `false`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible_1}
 
-يشير إلى ما إذا كان المستطيل المحدد بواسطة زوج من الإحداثيات والعرض والارتفاع متضمن في منطقة المقطع المرئي من هذاGraphics .
+يشير إلى ما إذا كان المستطيل المحدد بواسطة زوج من الإحداثيات وعرض وارتفاع موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | Int32 | إحداثيات x للركن الأيسر العلوي للمستطيل لاختبار الرؤية. |
-| y | Int32 | إحداثيات y للركن الأيسر العلوي للمستطيل لاختبار الرؤية. |
-| width | Int32 | عرض المستطيل لاختبار الرؤية. |
-| height | Int32 | ارتفاع المستطيل لاختبار الرؤية. |
+| x | Int32 | الإحداثي x للزاوية العلوية اليسرى للمستطيل لاختبار الرؤية. |
+| y | Int32 | الإحداثي y للزاوية العلوية اليسرى للمستطيل لاختبار الرؤية. |
+| العرض | Int32 | عرض المستطيل لاختبار الرؤية. |
+| الارتفاع | Int32 | ارتفاع المستطيل لاختبار الرؤية. |
 
 ### قيمة الإرجاع
 
-`حقيقي` إذا كان المستطيل المحدد بواسطة*x* و*y* و*width* و و*height*يتم تضمين المعلمات داخل منطقة المقطع المرئية لهذاGraphics ؛ خلاف ذلك،`خاطئة` .
+`true` إذا كان المستطيل المحدد بواسطة المعاملات *x*، *y*، *width* و *height* موجودًا داخل منطقة القص المرئية لهذا Graphics؛ وإلا `false`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_6}
 
-يشير إلى ما إذا كان المستطيل المحدد بواسطة ملفRectangle يتم احتواء الهيكل داخل منطقة المقطع المرئي من هذاGraphics .
+يشير إلى ما إذا كان المستطيل المحدد بواسطة هيكل Rectangle موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle هيكل لاختبار الرؤية. |
+| rect | Rectangle | بنية Rectangle لاختبار الرؤية. |
 
 ### قيمة الإرجاع
 
-`حقيقي` إذا كان المستطيل المحدد بواسطة*rect* يتم تضمين المعلمة داخل منطقة المقطع المرئي من هذاGraphics ؛ خلاف ذلك،`خاطئة` .
+`true` إذا كان المستطيل المحدد بواسطة المعامل *rect* موجودًا داخل منطقة القص المرئية لهذا Graphics؛ وإلا، `false`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_3}
 
-يشير إلى ما إذا كان المستطيل المحدد بواسطة زوج من الإحداثيات والعرض والارتفاع متضمن في منطقة المقطع المرئي من هذاGraphics .
+يشير إلى ما إذا كان المستطيل المحدد بواسطة زوج من الإحداثيات وعرض وارتفاع موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | Single | إحداثيات x للركن الأيسر العلوي للمستطيل لاختبار الرؤية. |
-| y | Single | إحداثيات y للركن الأيسر العلوي للمستطيل لاختبار الرؤية. |
-| width | Single | عرض المستطيل لاختبار الرؤية. |
-| height | Single | ارتفاع المستطيل لاختبار الرؤية. |
+| x | Single | الإحداثي x للزاوية العلوية اليسرى للمستطيل لاختبار الرؤية. |
+| y | Single | الإحداثي y للزاوية العلوية اليسرى للمستطيل لاختبار الرؤية. |
+| العرض | Single | عرض المستطيل لاختبار الرؤية. |
+| الارتفاع | Single | ارتفاع المستطيل لاختبار الرؤية. |
 
 ### قيمة الإرجاع
 
-`حقيقي` إذا كان المستطيل المحدد بواسطة*x* و*y* و*width* و و*height*يتم تضمين المعلمات داخل منطقة المقطع المرئية لهذاGraphics ؛ خلاف ذلك،`خاطئة` .
+`true` إذا كان المستطيل المحدد بواسطة المعاملات *x*، *y*، *width* و *height* موجودًا داخل منطقة القص المرئية لهذا Graphics؛ وإلا `false`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_7}
 
-يشير إلى ما إذا كان المستطيل المحدد بواسطة ملفRectangleF يتم احتواء الهيكل داخل منطقة المقطع المرئي من هذاGraphics .
+يشير إلى ما إذا كان المستطيل المحدد بواسطة هيكل RectangleF موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF هيكل لاختبار الرؤية. |
+| rect | RectangleF | بنية RectangleF لاختبار الرؤية. |
 
 ### قيمة الإرجاع
 
-`حقيقي` إذا كان المستطيل المحدد بواسطة*rect* يتم تضمين المعلمة داخل منطقة المقطع المرئي من هذاGraphics ؛ خلاف ذلك،`خاطئة` .
+`true` إذا كان المستطيل المحدد بواسطة المعامل *rect* موجودًا داخل منطقة القص المرئية لهذا Graphics؛ وإلا، `false`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int) {#isvisible}
 
-يشير إلى ما إذا كانت النقطة المحددة بواسطة زوج من الإحداثيات مضمنة في منطقة المقطع المرئية لهذاGraphics .
+يشير إلى ما إذا كانت النقطة المحددة بواسطة زوج من الإحداثيات موجودة داخل منطقة القص المرئية لهذا الكائن Graphics.
 
 ```csharp
 public bool IsVisible(int x, int y)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | Int32 | الإحداثي السيني للنقطة المراد رؤيتها. |
-| y | Int32 | إحداثي ص للنقطة المراد رؤيتها. |
+| x | Int32 | الإحداثي x للنقطة لاختبار الرؤية. |
+| y | Int32 | الإحداثي y للنقطة لاختبار الرؤية. |
 
 ### قيمة الإرجاع
 
-`حقيقي` إذا كانت النقطة المحددة بواسطة*x* و*y* يتم تضمين المعلمات داخل المقطع المرئي region من هذاGraphics ؛ خلاف ذلك،`خاطئة` .
+`true` إذا كانت النقطة المحددة بواسطة المعاملين *x* و *y* موجودة داخل منطقة القص المرئية لهذا Graphics؛ وإلا، `false`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_4}
 
-يشير إلى ما إذا كان الملفPoint يتم احتواء الهيكل داخل منطقة المقطع المرئي من هذاGraphics .
+يشير إلى ما إذا كان هيكل Point المحدد موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics.
 
 ```csharp
 public bool IsVisible(Point point)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| point | Point | Point هيكل لاختبار الرؤية. |
+| نقطة | Point | بنية Point لاختبار الرؤية. |
 
 ### قيمة الإرجاع
 
-`حقيقي` إذا كانت النقطة مضمنة في منطقة المقطع المرئية لهذاGraphics ؛ خلاف ذلك،`خاطئة` .
+`true` إذا كانت النقطة موجودة داخل منطقة القص المرئية لهذا Graphics؛ وإلا، `false`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float) {#isvisible_2}
 
-يشير إلى ما إذا كانت النقطة المحددة بواسطة زوج من الإحداثيات مضمنة في منطقة المقطع المرئية لهذاGraphics .
+يشير إلى ما إذا كانت النقطة المحددة بواسطة زوج من الإحداثيات موجودة داخل منطقة القص المرئية لهذا الكائن Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | Single | الإحداثي السيني للنقطة المراد رؤيتها. |
-| y | Single | إحداثي ص للنقطة المراد رؤيتها. |
+| x | Single | الإحداثي x للنقطة لاختبار الرؤية. |
+| y | Single | الإحداثي y للنقطة لاختبار الرؤية. |
 
 ### قيمة الإرجاع
 
-`حقيقي` إذا كانت النقطة المحددة بواسطة*x* و*y* يتم تضمين المعلمات داخل المقطع المرئي region من هذاGraphics ؛ خلاف ذلك،`خاطئة` .
+`true` إذا كانت النقطة المحددة بواسطة المعاملين *x* و *y* موجودة داخل منطقة القص المرئية لهذا Graphics؛ وإلا، `false`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

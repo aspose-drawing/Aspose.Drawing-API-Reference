@@ -1,155 +1,155 @@
 ---
-title: FillClosedCurve
-second_title: Aspose.Drawing لمرجع NET API
-description: يملأ الجزء الداخلي لمنحنى العمود الفقري المغلق المحدد بواسطة مجموعة من هياكل PointF باستخدام وضع التعبئة والشد المحدد.
+title: "Graphics.FillClosedCurve"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Graphics. تملأ داخل منحنى كاردينال مغلق محدد بواسطة مصفوفة من هياكل PointF باستخدام وضعية التعبئة المحددة والتوتر."
 type: docs
 weight: 480
 url: /ar/net/system.drawing/graphics/fillclosedcurve/
 ---
 ## FillClosedCurve(Brush, PointF[], FillMode, float) {#fillclosedcurve_2}
 
-يملأ الجزء الداخلي لمنحنى العمود الفقري المغلق المحدد بواسطة مجموعة من هياكل PointF باستخدام وضع التعبئة والشد المحدد.
+يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل PointF باستخدام وضع التعبئة المحدد والتوتر.
 
 ```csharp
 public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode, float tension)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
 | brush | Brush | فرشاة تحدد خصائص التعبئة. |
-| points | PointF[] | صفيف من هياكل PointF التي تحدد الشريحة. |
-| fillmode | FillMode | عضو في تعداد FillMode الذي يحدد كيفية ملء المنحنى. |
-| tension | Single | القيمة أكبر من أو تساوي 0.0F التي تحدد شد المنحنى. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF التي تحدد المنحنى. |
+| fillmode | FillMode | عضو في تعداد FillMode الذي يحدد كيفية تعبئة المنحنى. |
+| tension | Single | قيمة أكبر من أو تساوي 0.0F تحدد توتر المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, PointF[]) {#fillclosedcurve}
 
-يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPointF الهياكل .
+يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل PointF.
 
 ```csharp
 public void FillClosedCurve(Brush brush, PointF[] points)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| brush | Brush | Brush التي تحدد خصائص التعبئة. |
-| points | PointF[] | مصفوفة منPointF الهياكل التي تحدد الشريحة. |
+| brush | Brush | Brush الذي يحدد خصائص التعبئة. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF التي تحدد المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, PointF[], FillMode) {#fillclosedcurve_1}
 
-يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPointF الهياكل باستخدام وضع التعبئة المحدد.
+يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل PointF باستخدام وضع التعبئة المحدد.
 
 ```csharp
 public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| brush | Brush | Brush التي تحدد خصائص التعبئة. |
-| points | PointF[] | مصفوفة منPointF الهياكل التي تحدد الشريحة. |
-| fillmode | FillMode | عضو في[`FillMode`](../../../system.drawing.drawing2d/fillmode) التعداد الذي يحدد كيفية ملء المنحنى. |
+| brush | Brush | Brush الذي يحدد خصائص التعبئة. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF التي تحدد المنحنى. |
+| fillmode | FillMode | عضو من تعداد [`FillMode`](../../../system.drawing.drawing2d/fillmode/) الذي يحدد كيفية تعبئة المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, Point[]) {#fillclosedcurve_3}
 
-يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPoint الهياكل .
+يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل Point.
 
 ```csharp
 public void FillClosedCurve(Brush brush, Point[] points)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| brush | Brush | Brush التي تحدد خصائص التعبئة. |
-| points | Point[] | مصفوفة منPoint الهياكل التي تحدد الشريحة. |
+| brush | Brush | Brush الذي يحدد خصائص التعبئة. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تحدد المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, Point[], FillMode) {#fillclosedcurve_4}
 
-يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPoint الهياكل باستخدام وضع التعبئة المحدد.
+يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل Point باستخدام وضع التعبئة المحدد.
 
 ```csharp
 public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| brush | Brush | Brush التي تحدد خصائص التعبئة. |
-| points | Point[] | مصفوفة منPoint الهياكل التي تحدد الشريحة. |
-| fillmode | FillMode | عضو في[`FillMode`](../../../system.drawing.drawing2d/fillmode) التعداد الذي يحدد كيفية ملء المنحنى. |
+| brush | Brush | Brush الذي يحدد خصائص التعبئة. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تحدد المنحنى. |
+| fillmode | FillMode | عضو من تعداد [`FillMode`](../../../system.drawing.drawing2d/fillmode/) الذي يحدد كيفية تعبئة المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, Point[], FillMode, float) {#fillclosedcurve_5}
 
-يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPoint الهياكل باستخدام وضع التعبئة المحدد.
+يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل Point باستخدام وضع التعبئة المحدد.
 
 ```csharp
 public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode, float tension)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| brush | Brush | Brush التي تحدد خصائص التعبئة. |
-| points | Point[] | مصفوفة منPoint الهياكل التي تحدد الشريحة. |
-| fillmode | FillMode | عضو في[`FillMode`](../../../system.drawing.drawing2d/fillmode) التعداد الذي يحدد كيفية ملء المنحنى. |
-| tension | Single | القيمة أكبر من أو تساوي 0.0F التي تحدد شد المنحنى. |
+| brush | Brush | Brush الذي يحدد خصائص التعبئة. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تحدد المنحنى. |
+| fillmode | FillMode | عضو من تعداد [`FillMode`](../../../system.drawing.drawing2d/fillmode/) الذي يحدد كيفية تعبئة المنحنى. |
+| tension | Single | قيمة أكبر من أو تساوي 0.0F تحدد توتر المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

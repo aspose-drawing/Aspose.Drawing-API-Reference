@@ -1,111 +1,111 @@
 ---
-title: Warp
-second_title: Aspose.Drawing لمرجع NET API
-description: يطبق تحويل الالتواء  المحدد بواسطة مستطيل ومتوازي أضلاع  على هذاGraphicsPathsystem.drawing.drawing2d/graphicspath .
+title: "GraphicsPath.Warp"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة GraphicsPath. تطبق تحويل تشويه معرف بواسطة مستطيل ومُعَدل إلى هذا GraphicsPath"
 type: docs
 weight: 350
 url: /ar/net/system.drawing.drawing2d/graphicspath/warp/
 ---
 ## Warp(PointF[], RectangleF) {#warp}
 
-يطبق تحويل الالتواء ، المحدد بواسطة مستطيل ومتوازي أضلاع ، على هذا[`GraphicsPath`](../../graphicspath) .
+تطبق تحويل تشويه، معرف بواسطة مستطيل ومُعَدل، على هذا [`GraphicsPath`](../).
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| destPoints | PointF[] | مصفوفة منPointF الهياكل التي تحدد متوازي الأضلاع الذي يحدده المستطيل*srcRect* يتحول. يمكن أن تحتوي المصفوفة على ثلاثة أو أربعة عناصر. إذا كانت المصفوفة تحتوي على ثلاثة عناصر ، فإن الزاوية اليمنى السفلية من متوازي الأضلاع تكون ضمنية بالنقاط الثلاث الأولى. |
-| srcRect | RectangleF | أRectangleF الذي يمثل المستطيل المحول إلى متوازي الأضلاع المحدد بواسطة*destPoints* . |
+| destPoints | PointF[] | مصفوفة من هياكل PointF التي تحدد مُعَدلًا يتم تحويل المستطيل المحدد بواسطة *srcRect* إليه. يمكن أن تحتوي المصفوفة على ثلاثة أو أربعة عناصر. إذا احتوت المصفوفة على ثلاثة عناصر، فإن الزاوية السفلية اليمنى للمُعَدل تُستنتج من النقاط الثلاث الأولى. |
+| srcRect | RectangleF | كائن RectangleF يمثل المستطيل الذي يتم تحويله إلى المُعَدل المحدد بواسطة *destPoints*. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Warp(PointF[], RectangleF, Matrix) {#warp_1}
 
-يطبق تحويل الالتواء ، المحدد بواسطة مستطيل ومتوازي أضلاع ، على هذا[`GraphicsPath`](../../graphicspath).
+تطبق تحويل تشويه، معرف بواسطة مستطيل ومُعَدل، على هذا [`GraphicsPath`](../).
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| destPoints | PointF[] | مصفوفة منPointF الهياكل التي تحدد متوازي الأضلاع الذي يحدده المستطيل*srcRect* يتحول. يمكن أن تحتوي المصفوفة على ثلاثة أو أربعة عناصر. إذا كانت المصفوفة تحتوي على ثلاثة عناصر ، فإن الزاوية اليمنى السفلية من متوازي الأضلاع تكون ضمنية بالنقاط الثلاث الأولى. |
-| srcRect | RectangleF | أRectangleF الذي يمثل المستطيل المحول إلى متوازي الأضلاع المحدد بواسطة*destPoints* . |
-| matrix | Matrix | أ[`Matrix`](../../matrix) يحدد تحويلًا هندسيًا لتطبيقه على المسار. |
+| destPoints | PointF[] | مصفوفة من هياكل PointF التي تحدد مُعَدلًا يتم تحويل المستطيل المحدد بواسطة *srcRect* إليه. يمكن أن تحتوي المصفوفة على ثلاثة أو أربعة عناصر. إذا احتوت المصفوفة على ثلاثة عناصر، فإن الزاوية السفلية اليمنى للمُعَدل تُستنتج من النقاط الثلاث الأولى. |
+| srcRect | RectangleF | كائن RectangleF يمثل المستطيل الذي يتم تحويله إلى المُعَدل المحدد بواسطة *destPoints*. |
+| matrix | Matrix | كائن [`Matrix`](../../matrix/) يحدد تحويلًا هندسيًا لتطبيقه على المسار. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Warp(PointF[], RectangleF, Matrix, WarpMode) {#warp_2}
 
-يطبق تحويل الالتواء ، المحدد بواسطة مستطيل ومتوازي أضلاع ، على هذا[`GraphicsPath`](../../graphicspath).
+تطبق تحويل تشويه، معرف بواسطة مستطيل ومُعَدل، على هذا [`GraphicsPath`](../).
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMode warpMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| destPoints | PointF[] | مصفوفة منPointF الهياكل التي تحدد متوازي الأضلاع الذي يحدده المستطيل*srcRect* يتحول. يمكن أن تحتوي المصفوفة على ثلاثة أو أربعة عناصر . إذا كانت المصفوفة تحتوي على ثلاثة عناصر ، فسيتم تضمين الزاوية اليمنى السفلية من متوازي الأضلاع في النقاط الثلاث الأولى. |
-| srcRect | RectangleF | أRectangleF الذي يمثل المستطيل المحول إلى متوازي الأضلاع المحدد بواسطة*destPoints* . |
-| matrix | Matrix | أ[`Matrix`](../../matrix) يحدد تحويلًا هندسيًا لتطبيقه على المسار. |
-| warpMode | WarpMode | أ[`WarpMode`](../../warpmode) التعداد الذي يحدد ما إذا كانت عملية الالتواء تستخدم الوضع المنظور أو الوضع ثنائي الخطوط. |
+| destPoints | PointF[] | مصفوفة من هياكل PointF التي تحدد مُعَدلًا يتم تحويل المستطيل المحدد بواسطة *srcRect* إليه. يمكن أن تحتوي المصفوفة على ثلاثة أو أربعة عناصر. إذا احتوت المصفوفة على ثلاثة عناصر، فإن الزاوية السفلية اليمنى للمُعَدل تُستنتج من النقاط الثلاث الأولى. |
+| srcRect | RectangleF | كائن RectangleF يمثل المستطيل الذي يتم تحويله إلى المُعَدل المحدد بواسطة *destPoints*. |
+| matrix | Matrix | كائن [`Matrix`](../../matrix/) يحدد تحويلًا هندسيًا لتطبيقه على المسار. |
+| warpMode | WarpMode | تعداد [`WarpMode`](../../warpmode/) يحدد ما إذا كانت عملية التشويه هذه تستخدم وضع المنظور أو الوضع الثنائي الخط. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* enum [WarpMode](../../warpmode)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* enum [WarpMode](../../warpmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Warp(PointF[], RectangleF, Matrix, WarpMode, float) {#warp_3}
 
-يطبق تحويل الالتواء ، المحدد بواسطة مستطيل ومتوازي أضلاع ، على هذا[`GraphicsPath`](../../graphicspath).
+تطبق تحويل تشويه، معرف بواسطة مستطيل ومُعَدل، على هذا [`GraphicsPath`](../).
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMode warpMode, 
     float flatness)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| destPoints | PointF[] | مصفوفة منPointF الهياكل التي تحدد متوازي الأضلاع الذي يحدده المستطيل*srcRect* يتحول. يمكن أن تحتوي المصفوفة على ثلاثة أو أربعة عناصر . إذا كانت المصفوفة تحتوي على ثلاثة عناصر ، فسيتم تضمين الزاوية اليمنى السفلية من متوازي الأضلاع في النقاط الثلاث الأولى. |
-| srcRect | RectangleF | أRectangleF الذي يمثل المستطيل المحول إلى متوازي الأضلاع المحدد بواسطة*destPoints* . |
-| matrix | Matrix | أ[`Matrix`](../../matrix) يحدد تحويلًا هندسيًا لتطبيقه على المسار. |
-| warpMode | WarpMode | أ[`WarpMode`](../../warpmode) التعداد الذي يحدد ما إذا كانت عملية الالتواء تستخدم الوضع المنظور أو الوضع ثنائي الخطوط. |
-| flatness | Single | قيمة من 0 إلى 1 تحدد مدى استواء المسار الناتج. لمزيد من المعلومات ، راجع[`Flatten`](../flatten) طُرق. |
+| destPoints | PointF[] | مصفوفة من هياكل PointF التي تحدد مُعَدلًا يتم تحويل المستطيل المحدد بواسطة *srcRect* إليه. يمكن أن تحتوي المصفوفة على ثلاثة أو أربعة عناصر. إذا احتوت المصفوفة على ثلاثة عناصر، فإن الزاوية السفلية اليمنى للمُعَدل تُستنتج من النقاط الثلاث الأولى. |
+| srcRect | RectangleF | كائن RectangleF يمثل المستطيل الذي يتم تحويله إلى المُعَدل المحدد بواسطة *destPoints*. |
+| matrix | Matrix | كائن [`Matrix`](../../matrix/) يحدد تحويلًا هندسيًا لتطبيقه على المسار. |
+| warpMode | WarpMode | تعداد [`WarpMode`](../../warpmode/) يحدد ما إذا كانت عملية التشويه هذه تستخدم وضع المنظور أو الوضع الثنائي الخط. |
+| flatness | Single | قيمة من 0 إلى 1 تحدد مدى تسطح المسار الناتج. لمزيد من المعلومات، راجع طرق [`Flatten`](../flatten/). |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* enum [WarpMode](../../warpmode)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* enum [WarpMode](../../warpmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

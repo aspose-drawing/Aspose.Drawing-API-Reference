@@ -1,0 +1,43 @@
+---
+title: "ColorBlend.ColorBlend"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "منشئ ColorBlend. يهيئ مثيلاً جديداً من الفئة ColorBlend"
+type: docs
+weight: 10
+url: /ar/net/aspose.drawing.drawing2d/colorblend/colorblend/
+---
+## ColorBlend() {#constructor}
+
+يهيئ مثيلاً جديداً من الفئة [`ColorBlend`](../).
+
+```csharp
+public ColorBlend()
+```
+
+### انظر أيضًا
+
+* class [ColorBlend](../)
+* namespace [Aspose.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+---
+
+## ColorBlend(int) {#constructor_1}
+
+يهيئ مثيلاً جديداً من الفئة [`ColorBlend`](../) بالعدد المحدد من الألوان والمواضع.
+
+```csharp
+public ColorBlend(int count)
+```
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| count | Int32 | عدد الألوان والمواضع في هذا ColorBlend. |
+
+### انظر أيضًا
+
+* class [ColorBlend](../)
+* namespace [Aspose.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

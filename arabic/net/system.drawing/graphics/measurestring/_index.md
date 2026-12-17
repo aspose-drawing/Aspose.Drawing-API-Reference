@@ -1,214 +1,214 @@
 ---
-title: MeasureString
-second_title: Aspose.Drawing لمرجع NET API
-description: يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont .
+title: "Graphics.MeasureString"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Graphics. تقيس السلسلة المحددة عند رسمها باستخدام Font المحدد."
 type: docs
 weight: 620
 url: /ar/net/system.drawing/graphics/measurestring/
 ---
 ## MeasureString(string, Font) {#measurestring}
 
-يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont .
+يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد.
 
 ```csharp
 public SizeF MeasureString(string text, Font font)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| text | String | سلسلة للقياس. |
-| font | Font | Font التي تحدد تنسيق نص السلسلة. |
+| text | String | السلسلة للقياس. |
+| font | Font | الخط الذي يحدد تنسيق النص للسلسلة. |
 
 ### قيمة الإرجاع
 
-تقوم هذه الطريقة بإرجاع ملفSizeF الهيكل الذي يمثل الحجم ، في الوحدات المحددة بواسطةPageUnit الخاصية ، من السلسلة المحددة بواسطة*text* المعلمة كما تم رسمها مع*font* معامل.
+هذه الطريقة تُرجع هيكل SizeF الذي يمثل الحجم، بالوحدات المحددة بواسطة الخاصية PageUnit، للسلسلة المحددة بواسطة معامل *text* كما تُرسم بمعامل *font*.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF) {#measurestring_4}
 
-يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont .
+يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| text | String | سلسلة للقياس. |
-| font | Font | Font التي تحدد تنسيق نص السلسلة. |
-| layoutArea | SizeF | SizeF هيكل يحدد أقصى مساحة تخطيط للنص. |
+| text | String | السلسلة للقياس. |
+| font | Font | الخط الذي يحدد تنسيق النص للسلسلة. |
+| layoutArea | SizeF | بنية SizeF التي تحدد مساحة التخطيط القصوى للنص. |
 
 ### قيمة الإرجاع
 
-تقوم هذه الطريقة بإرجاع ملفSizeF الهيكل الذي يمثل الحجم ، في الوحدات المحددة بواسطةPageUnit الخاصية ، من السلسلة المحددة بواسطة*text* المعلمة كما تم رسمها مع*font* معامل.
+هذه الطريقة تُرجع هيكل SizeF الذي يمثل الحجم، بالوحدات المحددة بواسطة الخاصية PageUnit، للسلسلة المحددة بواسطة معامل *text* كما تُرسم بمعامل *font*.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int) {#measurestring_1}
 
-يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont .
+يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| text | String | سلسلة للقياس. |
-| font | Font | Font التي تحدد تنسيق نص السلسلة. |
-| width | Int32 | أقصى عرض للسلسلة بالبكسل. |
+| text | String | السلسلة للقياس. |
+| font | Font | الخط الذي يحدد تنسيق النص للسلسلة. |
+| العرض | Int32 | العرض الأقصى للسلسلة بالبكسل. |
 
 ### قيمة الإرجاع
 
-تقوم هذه الطريقة بإرجاع ملفSizeF الهيكل الذي يمثل الحجم ، في الوحدات المحددة بواسطةPageUnit الخاصية ، من السلسلة المحددة بواسطة*text* المعلمة كما تم رسمها مع*font* معامل.
+هذه الطريقة تُرجع هيكل SizeF الذي يمثل الحجم، بالوحدات المحددة بواسطة الخاصية PageUnit، للسلسلة المحددة بواسطة معامل *text* كما تُرسم بمعامل *font*.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, PointF, StringFormat) {#measurestring_3}
 
-يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont ومنسق بالملف المحددStringFormat .
+يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد وتنسيقها باستخدام StringFormat المحدد.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, PointF origin, StringFormat stringFormat)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| text | String | سلسلة للقياس. |
-| font | Font | Fontيحدد تنسيق نص السلسلة. |
-| origin | PointF | PointF الهيكل الذي يمثل الزاوية العلوية اليسرى من السلسلة. |
-| stringFormat | StringFormat | StringFormat التي تمثل معلومات التنسيق ، مثل تباعد الأسطر ، للسلسلة. |
+| text | String | السلسلة للقياس. |
+| font | Font | Font يحدد تنسيق النص للسلسلة. |
+| الأصل | PointF | بنية PointF التي تمثل الزاوية العليا اليسرى للسلسلة. |
+| stringFormat | StringFormat | StringFormat التي تمثل معلومات التنسيق، مثل تباعد الأسطر، للسلسلة. |
 
 ### قيمة الإرجاع
 
-تقوم هذه الطريقة بإرجاع ملفSizeF الهيكل الذي يمثل الحجم ، في الوحدات المحددة بواسطةPageUnit الخاصية ، من السلسلة المحددة بواسطة*text* المعلمة كما تم رسمها مع*font* المعلمة و*stringFormat* معامل.
+هذه الطريقة تُرجع بنية SizeF التي تمثل الحجم، بالوحدات المحددة بواسطة الخاصية PageUnit، للسلسلة المحددة بواسطة معامل *text* كما يتم رسمها باستخدام معامل *font* ومعامل *stringFormat*.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* struct [PointF](../../pointf)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* struct [PointF](../../pointf/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int, StringFormat) {#measurestring_2}
 
-يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont ومنسق بالملف المحددStringFormat .
+يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد وتنسيقها باستخدام StringFormat المحدد.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width, StringFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| text | String | سلسلة للقياس. |
-| font | Font | Font التي تحدد تنسيق نص السلسلة. |
-| width | Int32 | أقصى عرض للسلسلة. |
-| format | StringFormat | StringFormat التي تمثل معلومات التنسيق ، مثل تباعد الأسطر ، للسلسلة. |
+| text | String | السلسلة للقياس. |
+| font | Font | الخط الذي يحدد تنسيق النص للسلسلة. |
+| العرض | Int32 | العرض الأقصى للسلسلة. |
+| تنسيق | StringFormat | StringFormat التي تمثل معلومات التنسيق، مثل تباعد الأسطر، للسلسلة. |
 
 ### قيمة الإرجاع
 
-تقوم هذه الطريقة بإرجاع ملفSizeF الهيكل الذي يمثل الحجم ، في الوحدات المحددة بواسطةPageUnit الخاصية ، من السلسلة المحددة في ملف*text* المعلمة كما تم رسمها مع*font* معلمة و*format* معامل.
+هذه الطريقة تُرجع بنية SizeF التي تمثل الحجم، بالوحدات المحددة بواسطة الخاصية PageUnit، للسلسلة المحددة في معامل *text* كما يتم رسمها باستخدام معامل *font* ومعامل *format*.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat) {#measurestring_5}
 
-يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont ومنسق بالملف المحددStringFormat .
+يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد وتنسيقها باستخدام StringFormat المحدد.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| text | String | سلسلة للقياس. |
-| font | Font | Fontيحدد تنسيق نص السلسلة. |
-| layoutArea | SizeF | SizeF هيكل يحدد أقصى مساحة تخطيط للنص. |
-| stringFormat | StringFormat | StringFormat التي تمثل معلومات التنسيق ، مثل تباعد الأسطر ، للسلسلة. |
+| text | String | السلسلة للقياس. |
+| font | Font | Font يحدد تنسيق النص للسلسلة. |
+| layoutArea | SizeF | بنية SizeF التي تحدد مساحة التخطيط القصوى للنص. |
+| stringFormat | StringFormat | StringFormat التي تمثل معلومات التنسيق، مثل تباعد الأسطر، للسلسلة. |
 
 ### قيمة الإرجاع
 
-تقوم هذه الطريقة بإرجاع ملفSizeF الهيكل الذي يمثل الحجم ، في الوحدات المحددة بواسطةPageUnit الخاصية ، من السلسلة المحددة في ملف*text* المعلمة كما تم رسمها مع*font* معلمة و*stringFormat* معامل.
+هذه الطريقة تُرجع بنية SizeF التي تمثل الحجم، بالوحدات المحددة بواسطة الخاصية PageUnit، للسلسلة المحددة في معامل *text* كما يتم رسمها باستخدام معامل *font* ومعامل *stringFormat*.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat, out int, out int) {#measurestring_6}
 
-يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont ومنسق بالملف المحددStringFormat .
+يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد وتنسيقها باستخدام StringFormat المحدد.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat, 
     out int charactersFitted, out int linesFilled)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| text | String | سلسلة للقياس. |
-| font | Font | Fontيحدد تنسيق نص السلسلة. |
-| layoutArea | SizeF | SizeF هيكل يحدد أقصى مساحة تخطيط للنص. |
-| stringFormat | StringFormat | StringFormat التي تمثل معلومات التنسيق ، مثل تباعد الأسطر ، للسلسلة. |
+| text | String | السلسلة للقياس. |
+| font | Font | Font يحدد تنسيق النص للسلسلة. |
+| layoutArea | SizeF | بنية SizeF التي تحدد مساحة التخطيط القصوى للنص. |
+| stringFormat | StringFormat | StringFormat التي تمثل معلومات التنسيق، مثل تباعد الأسطر، للسلسلة. |
 | charactersFitted | Int32& | عدد الأحرف في السلسلة. |
-| linesFilled | Int32& | عدد سطور النص في السلسلة. |
+| linesFilled | Int32& | عدد أسطر النص في السلسلة. |
 
 ### قيمة الإرجاع
 
-تقوم هذه الطريقة بإرجاع ملفSizeF الهيكل الذي يمثل الحجم ، في الوحدات المحددة بواسطةPageUnit الخاصية ، من السلسلة المحددة في ملف*text* المعلمة كما تم رسمها مع*font* معلمة و*stringFormat* معامل.
+هذه الطريقة تُرجع بنية SizeF التي تمثل الحجم، بالوحدات المحددة بواسطة الخاصية PageUnit، للسلسلة المحددة في معامل *text* كما يتم رسمها باستخدام معامل *font* ومعامل *stringFormat*.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

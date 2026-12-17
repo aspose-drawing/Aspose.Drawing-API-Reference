@@ -1,32 +1,215 @@
 ---
-title: IsVisible
-second_title: Aspose.Drawing لمرجع NET API
-description: يشير إلى ما إذا كانت النقطة المحددة متضمنة في هذاGraphicsPath .
+title: "GraphicsPath.IsVisible"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة GraphicsPath. تشير إلى ما إذا كانت النقطة المحددة موجودة داخل هذا GraphicsPath"
 type: docs
 weight: 290
 url: /ar/net/system.drawing.drawing2d/graphicspath/isvisible/
 ---
-## GraphicsPath.IsVisible method
+## IsVisible(float, float) {#isvisible_2}
 
-يشير إلى ما إذا كانت النقطة المحددة متضمنة في هذاGraphicsPath .
+يشير إلى ما إذا كانت النقطة المحددة موجودة داخل هذا `GraphicsPath`.
+
+```csharp
+public bool IsVisible(float x, float y)
+```
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| x | Single | الإحداثي X للنقطة المراد اختبارها. |
+| y | Single | الإحداثي Y للنقطة المراد اختبارها. |
+
+### قيمة الإرجاع
+
+تُعيد هذه الطريقة `true` إذا كانت النقطة المحددة موجودة داخل هذا GraphicsPath؛ وإلا `false`.
+
+### انظر أيضًا
+
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(float, float, Graphics) {#isvisible_3}
+
+يشير إلى ما إذا كانت النقطة المحددة موجودة داخل هذا `GraphicsPath` باستخدام `Graphics` المحدد.
+
+```csharp
+public bool IsVisible(float x, float y, Graphics graphics)
+```
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| x | Single | الإحداثي X للنقطة المراد اختبارها. |
+| y | Single | الإحداثي Y للنقطة المراد اختبارها. |
+| graphics | Graphics | GraphicsPath الذي يُختبر ظهوره. |
+
+### قيمة الإرجاع
+
+تُعيد هذه الطريقة `true` إذا كانت النقطة المحددة موجودة داخل هذا GraphicsPath؛ وإلا `false`.
+
+### انظر أيضًا
+
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(int, int) {#isvisible}
+
+يشير إلى ما إذا كانت النقطة المحددة موجودة داخل هذا `GraphicsPath`.
+
+```csharp
+public bool IsVisible(int x, int y)
+```
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| x | Int32 | الإحداثي X للنقطة المراد اختبارها. |
+| y | Int32 | الإحداثي Y للنقطة المراد اختبارها. |
+
+### قيمة الإرجاع
+
+تُعيد هذه الطريقة `true` إذا كانت النقطة المحددة موجودة داخل هذا GraphicsPath؛ وإلا `false`.
+
+### انظر أيضًا
+
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(int, int, Graphics) {#isvisible_1}
+
+يشير إلى ما إذا كانت النقطة المحددة موجودة داخل هذا `GraphicsPath` باستخدام `Graphics` المحدد.
+
+```csharp
+public bool IsVisible(int x, int y, Graphics graphics)
+```
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| x | Int32 | الإحداثي X للنقطة المراد اختبارها. |
+| y | Int32 | الإحداثي Y للنقطة المراد اختبارها. |
+| graphics | Graphics | GraphicsPath الذي يُختبر ظهوره. |
+
+### قيمة الإرجاع
+
+تُعيد هذه الطريقة `true` إذا كانت النقطة المحددة موجودة داخل هذا GraphicsPath؛ وإلا `false`.
+
+### انظر أيضًا
+
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(Point) {#isvisible_4}
+
+يشير إلى ما إذا كانت النقطة المحددة موجودة داخل هذا `GraphicsPath`.
+
+```csharp
+public bool IsVisible(Point point)
+```
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| نقطة | Point | نقطة Point تمثل النقطة المراد اختبارها. |
+
+### قيمة الإرجاع
+
+تُعيد هذه الطريقة `true` إذا كانت النقطة المحددة موجودة داخل هذا GraphicsPath؛ وإلا `false`.
+
+### انظر أيضًا
+
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(Point, Graphics) {#isvisible_5}
+
+يشير إلى ما إذا كانت النقطة المحددة موجودة داخل هذا `GraphicsPath` باستخدام `Graphics` المحدد.
+
+```csharp
+public bool IsVisible(Point point, Graphics graphics)
+```
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| نقطة | Point | نقطة Point تمثل النقطة المراد اختبارها. |
+| graphics | Graphics | GraphicsPath الذي يُختبر ظهوره. |
+
+### قيمة الإرجاع
+
+تُعيد هذه الطريقة `true` إذا كانت النقطة المحددة موجودة داخل هذا GraphicsPath؛ وإلا `false`.
+
+### انظر أيضًا
+
+* struct [Point](../../../system.drawing/point/)
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(PointF) {#isvisible_6}
+
+يشير إلى ما إذا كانت النقطة المحددة موجودة داخل هذا `GraphicsPath`.
 
 ```csharp
 public bool IsVisible(PointF point)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| point | PointF | أPointF التي تمثل نقطة الاختبار. |
+| نقطة | PointF | نقطة PointF تمثل النقطة المراد اختبارها. |
 
 ### قيمة الإرجاع
 
-هذه الطريقة ترجع`حقيقي` إذا كانت النقطة المحددة واردة في هذاGraphicsPath ؛ خلاف ذلك،`خاطئة` .
+تُعيد هذه الطريقة `true` إذا كانت النقطة المحددة موجودة داخل هذا GraphicsPath؛ وإلا `false`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+---
+
+## IsVisible(PointF, Graphics) {#isvisible_7}
+
+يشير إلى ما إذا كانت النقطة المحددة موجودة داخل هذا `GraphicsPath` باستخدام `Graphics` المحدد.
+
+```csharp
+public bool IsVisible(PointF point, Graphics graphics)
+```
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| نقطة | PointF | نقطة PointF تمثل النقطة المراد اختبارها. |
+| graphics | Graphics | GraphicsPath الذي يُختبر ظهوره. |
+
+### قيمة الإرجاع
+
+تُعيد هذه الطريقة `true` إذا كانت النقطة المحددة موجودة داخل هذا GraphicsPath؛ وإلا `false`.
+
+### انظر أيضًا
+
+* struct [PointF](../../../system.drawing/pointf/)
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+

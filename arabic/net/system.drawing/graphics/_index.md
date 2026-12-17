@@ -1,14 +1,14 @@
 ---
-title: Graphics
-second_title: Aspose.Drawing لمرجع NET API
-description: يغلف سطح الرسم .
+title: "فئة Graphics"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "فئة System.Drawing.Graphics. تُغلف سطح الرسم"
 type: docs
-weight: 530
+weight: 520
 url: /ar/net/system.drawing/graphics/
 ---
 ## Graphics class
 
-يغلف سطح الرسم .
+يغلف سطح الرسم.
 
 ```csharp
 public class Graphics : IDisposable
@@ -16,234 +16,234 @@ public class Graphics : IDisposable
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Clip](../../system.drawing/graphics/clip) { get; set; } | يحصل أو يحدد أRegion الذي يحد من منطقة الرسم لهذاGraphics . |
-| [ClipBounds](../../system.drawing/graphics/clipbounds) { get; } | يحصل على أ[`RectangleF`](../rectanglef) الهيكل الذي يحد منطقة القطع من هذا[`Graphics`](../graphics) . |
-| [CompositingMode](../../system.drawing/graphics/compositingmode) { get; set; } | الحصول على أو تعيين قيمة تحدد كيفية رسم الصور المركبة لهذاGraphics . |
-| [CompositingQuality](../../system.drawing/graphics/compositingquality) { get; set; } | الحصول على أو تعيين جودة عرض الصور المركبة المرسومة لهذا الغرضGraphics . |
-| [DpiX](../../system.drawing/graphics/dpix) { get; } | يحصل على الدقة الأفقية لهذاGraphics . |
-| [DpiY](../../system.drawing/graphics/dpiy) { get; } | يحصل على الدقة الرأسية لهذاGraphics . |
-| [InterpolationMode](../../system.drawing/graphics/interpolationmode) { get; set; } | الحصول على أو تعيين وضع الاستيفاء المرتبط بهذه الرسومات. |
-| [IsClipEmpty](../../system.drawing/graphics/isclipempty) { get; } | يحصل على قيمة تشير إلى ما إذا كانت منطقة القطع من هذاGraphics فارغ . |
-| [IsVisibleClipEmpty](../../system.drawing/graphics/isvisibleclipempty) { get; } | يحصل على قيمة تشير إلى ما إذا كانت منطقة القطع المرئية من هذاGraphics فارغ . |
-| [PageScale](../../system.drawing/graphics/pagescale) { get; set; } | الحصول على أو تعيين القياس بين وحدات العالم ووحدات الصفحة لهذا الغرضGraphics . |
-| [PageUnit](../../system.drawing/graphics/pageunit) { get; set; } | الحصول على أو تعيين وحدة القياس المستخدمة لإحداثيات الصفحة في هذاGraphics . |
-| [PixelOffsetMode](../../system.drawing/graphics/pixeloffsetmode) { get; set; } | الحصول على أو تعيين قيمة تحدد كيفية إزاحة وحدات البكسل أثناء عرض هذاGraphics . |
-| [RenderingOrigin](../../system.drawing/graphics/renderingorigin) { get; set; } | الحصول على أو تحديد أصل العرض لهذاGraphics للترددات ولفرشاة الفتحات. |
-| [SmoothingMode](../../system.drawing/graphics/smoothingmode) { get; set; } | الحصول على جودة العرض لهذه الرسومات أو تعيينها. |
-| [TextContrast](../../system.drawing/graphics/textcontrast) { get; set; } | الحصول على أو تعيين قيمة تصحيح جاما لعرض النص. |
-| [TextRenderingHint](../../system.drawing/graphics/textrenderinghint) { get; set; } | الحصول على أو تحديد وضع العرض للنص المرتبط بهذاGraphics . |
-| [Transform](../../system.drawing/graphics/transform) { get; set; } | الحصول على أو تعيين نسخة من تحويل العالم الهندسي لهذا الغرضGraphics . |
-| [VisibleClipBounds](../../system.drawing/graphics/visibleclipbounds) { get; } | يحصل على المستطيل المحيط لمنطقة القطع المرئية لهذاGraphics . |
+| [Clip](../../system.drawing/graphics/clip/) { get; set; } | يحصل أو يعيّن منطقة (Region) تحدّ حدود منطقة الرسم لهذه Graphics. |
+| [ClipBounds](../../system.drawing/graphics/clipbounds/) { get; } | يحصل على بنية [`RectangleF`](../rectanglef/) التي تحدّد منطقة القص لهذه `Graphics`. |
+| [CompositingMode](../../system.drawing/graphics/compositingmode/) { get; set; } | يحصل أو يعيّن قيمة تحدد كيفية رسم الصور المركبة إلى هذه Graphics. |
+| [CompositingQuality](../../system.drawing/graphics/compositingquality/) { get; set; } | يحصل أو يعيّن جودة العرض للصور المركبة المرسومة إلى هذه Graphics. |
+| [DpiX](../../system.drawing/graphics/dpix/) { get; } | يحصل على الدقة الأفقية لهذا Graphics. |
+| [DpiY](../../system.drawing/graphics/dpiy/) { get; } | يحصل على الدقة العمودية لهذا Graphics. |
+| [InterpolationMode](../../system.drawing/graphics/interpolationmode/) { get; set; } | يحصل أو يضبط وضع الاستيفاء المرتبط بهذا Graphics. |
+| [IsClipEmpty](../../system.drawing/graphics/isclipempty/) { get; } | يحصل على قيمة تشير إلى ما إذا كانت منطقة القص لهذا Graphics فارغة. |
+| [IsVisibleClipEmpty](../../system.drawing/graphics/isvisibleclipempty/) { get; } | يحصل على قيمة تشير إلى ما إذا كانت منطقة القص المرئية لهذا Graphics فارغة. |
+| [PageScale](../../system.drawing/graphics/pagescale/) { get; set; } | يحصل أو يضبط مقياس التحويل بين وحدات العالم ووحدات الصفحة لهذا Graphics. |
+| [PageUnit](../../system.drawing/graphics/pageunit/) { get; set; } | يحصل أو يضبط وحدة القياس المستخدمة لإحداثيات الصفحة في هذا Graphics. |
+| [PixelOffsetMode](../../system.drawing/graphics/pixeloffsetmode/) { get; set; } | يحصل أو يضبط قيمة تحدد كيفية إزاحة البكسلات أثناء عرض هذا Graphics. |
+| [RenderingOrigin](../../system.drawing/graphics/renderingorigin/) { get; set; } | يحصل أو يضبط أصل العرض لهذا Graphics للتدرج اللوني وللفُرش المتقاطع. |
+| [SmoothingMode](../../system.drawing/graphics/smoothingmode/) { get; set; } | يحصل أو يضبط جودة العرض لهذا Graphics. |
+| [TextContrast](../../system.drawing/graphics/textcontrast/) { get; set; } | يحصل أو يضبط قيمة تصحيح جاما لعرض النص. |
+| [TextRenderingHint](../../system.drawing/graphics/textrenderinghint/) { get; set; } | يحصل أو يضبط وضع العرض للنص المرتبط بهذا Graphics. |
+| [Transform](../../system.drawing/graphics/transform/) { get; set; } | يحصل أو يضبط نسخة من التحويل الهندسي العالمي لهذا Graphics. |
+| [VisibleClipBounds](../../system.drawing/graphics/visibleclipbounds/) { get; } | يحصل على المستطيل المحيط بمنطقة القص المرئية لهذا Graphics. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| static [FromHwnd](../../system.drawing/graphics/fromhwnd)(IntPtr) | ينشئ ملفًا جديدًاGraphics من المقبض المحدد إلى النافذة. |
-| static [FromImage](../../system.drawing/graphics/fromimage)(Image) | لإنشاء رسومات جديدة من الصورة المحددة. |
-| [AddMetafileComment](../../system.drawing/graphics/addmetafilecomment)(byte[]) | يضيف تعليقًا للتيارMetafile . |
-| [BeginContainer](../../system.drawing/graphics/begincontainer#begincontainer)() | يحفظ حاوية رسومات بالحالة الحالية لهذاGraphics ويفتح حاوية رسومات جديدة ويستخدمها. |
-| [BeginContainer](../../system.drawing/graphics/begincontainer#begincontainer_1)(Rectangle, Rectangle, GraphicsUnit) | يحفظ حاوية رسومات بالحالة الحالية لهذاGraphics ويفتح ويستخدم حاوية رسومات جديدة مع تحويل المقياس المحدد. |
-| [BeginContainer](../../system.drawing/graphics/begincontainer#begincontainer_2)(RectangleF, RectangleF, GraphicsUnit) | يحفظ حاوية رسومات بالحالة الحالية لهذاGraphics ويفتح ويستخدم حاوية رسومات جديدة مع تحويل المقياس المحدد. |
-| [Clear](../../system.drawing/graphics/clear)(Color) | يمسح سطح الرسم بالكامل ويملأه بلون الخلفية المحدد. |
-| [CopyFromScreen](../../system.drawing/graphics/copyfromscreen#copyfromscreen_1)(Point, Point, Size) | يقوم بنقل كتلة بت لبيانات اللون ، المقابلة لمستطيل من وحدات البكسل ، من الشاشة إلى سطح رسمGraphics . |
-| [CopyFromScreen](../../system.drawing/graphics/copyfromscreen#copyfromscreen_2)(Point, Point, Size, CopyPixelOperation) | يقوم بنقل كتلة بت لبيانات اللون ، المقابلة لمستطيل من وحدات البكسل ، من الشاشة إلى سطح رسمGraphics . |
-| [CopyFromScreen](../../system.drawing/graphics/copyfromscreen#copyfromscreen)(int, int, int, int, Size, CopyPixelOperation) | يقوم بنقل كتلة بت لبيانات اللون ، المقابلة لمستطيل من وحدات البكسل ، من الشاشة إلى سطح رسمGraphics . |
-| [Dispose](../../system.drawing/graphics/dispose)() | يقوم بإصدار كافة الموارد المستخدمة بواسطة هذه الرسومات . |
-| [DrawArc](../../system.drawing/graphics/drawarc#drawarc_1)(Pen, RectangleF, float, float) | يرسم قوسًا يمثل جزءًا من القطع الناقص المحدد بواسطة بنية RectangleF. |
-| [DrawArc](../../system.drawing/graphics/drawarc#drawarc)(Pen, float, float, float, float, float, float) | يرسم قوسًا يمثل جزءًا من القطع الناقص المحدد بواسطة زوج من الإحداثيات والعرض والارتفاع. |
-| [DrawBezier](../../system.drawing/graphics/drawbezier#drawbezier_1)(Pen, PointF, PointF, PointF, PointF) | يرسم شريحة بيزير محددة بأربعة هياكل PointF . |
-| [DrawBezier](../../system.drawing/graphics/drawbezier#drawbezier)(Pen, float, float, float, float, float, float, float, float) | يرسم شريحة بيزير محددة بأربعة أزواج مرتبة من الإحداثيات التي تمثل النقاط. |
-| [DrawBeziers](../../system.drawing/graphics/drawbeziers#drawbeziers)(Pen, PointF[]) | رسم سلسلة من شرائح بيزيير من مصفوفةPoint الهياكل . |
-| [DrawBeziers](../../system.drawing/graphics/drawbeziers#drawbeziers_1)(Pen, Point[]) | رسم سلسلة من شرائح بيزيير من مصفوفةPointF الهياكل . |
-| [DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve#drawclosedcurve)(Pen, PointF[]) | يرسم شريحة أساسية مغلقة محددة بمجموعة منPointF الهياكل . |
-| [DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve#drawclosedcurve_2)(Pen, Point[]) | يرسم شريحة أساسية مغلقة محددة بمجموعة منPoint الهياكل . |
-| [DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve#drawclosedcurve_1)(Pen, PointF[], float, FillMode) | يرسم خطًا رئيسيًا مغلقًا محددًا بمجموعة من هياكل PointF باستخدام شد محدد. |
-| [DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve#drawclosedcurve_3)(Pen, Point[], float, FillMode) | يرسم شريحة أساسية مغلقة محددة بمجموعة منPoint الهياكل باستخدام التوتر المحدد. |
-| [DrawCurve](../../system.drawing/graphics/drawcurve#drawcurve)(Pen, PointF[]) | يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPointF الهياكل . |
-| [DrawCurve](../../system.drawing/graphics/drawcurve#drawcurve_4)(Pen, Point[]) | يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPoint الهياكل . |
-| [DrawCurve](../../system.drawing/graphics/drawcurve#drawcurve_3)(Pen, PointF[], float) | يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPointF الهياكل باستخدام التوتر المحدد. |
-| [DrawCurve](../../system.drawing/graphics/drawcurve#drawcurve_6)(Pen, Point[], float) | يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPoint الهياكل باستخدام التوتر المحدد. |
-| [DrawCurve](../../system.drawing/graphics/drawcurve#drawcurve_1)(Pen, PointF[], int, int) | يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPointF الهياكل التي تستخدم توترًا محددًا. يبدأ الرسم في الإزاحة من بداية المصفوفة. |
-| [DrawCurve](../../system.drawing/graphics/drawcurve#drawcurve_2)(Pen, PointF[], int, int, float) | يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPointF الهياكل التي تستخدم توترًا محددًا. يبدأ الرسم في الإزاحة من بداية المصفوفة. |
-| [DrawCurve](../../system.drawing/graphics/drawcurve#drawcurve_5)(Pen, Point[], int, int, float) | يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPoint الهياكل التي تستخدم توترًا محددًا. يبدأ الرسم في الإزاحة من بداية المصفوفة. |
-| [DrawEllipse](../../system.drawing/graphics/drawellipse#drawellipse_1)(Pen, RectangleF) | رسم قطع ناقص معرّف بمستطيل إحاطة F. |
-| [DrawEllipse](../../system.drawing/graphics/drawellipse#drawellipse)(Pen, float, float, float, float) | رسم شكل بيضاوي محدد بواسطة مستطيل محيط محدد بواسطة زوج من الإحداثيات وارتفاع وعرض . |
-| [DrawIcon](../../system.drawing/graphics/drawicon#drawicon_1)(Icon, Rectangle) | يرسم الصورة التي يمثلها المحددIcon داخل المنطقة المحددة من قبل أRectangle هيكل . |
-| [DrawIcon](../../system.drawing/graphics/drawicon#drawicon)(Icon, int, int) | يرسم الصورة التي يمثلها المحددIcon في الإحداثيات المحددة. |
-| [DrawIconUnstretched](../../system.drawing/graphics/drawiconunstretched)(Icon, Rectangle) | يرسم الصورة التي يمثلها المحددIcon بدون تحجيم الصورة. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_6)(Image, Point) | رسم الصورة المحددة باستخدام حجمها المادي الأصلي في الموقع المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_7)(Image, PointF) | رسم ملفImage ، باستخدام حجمه الفعلي الأصلي ، في الموقع المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_8)(Image, PointF[]) | رسم ملفImage في الموقع المحدد وبالشكل والحجم المحددين. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_11)(Image, Point[]) | رسم ملفЕ:Image في الموقع المحدد وبالشكل والحجم المحددين. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_14)(Image, Rectangle) | رسم الصورة المحددة في المكان المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_20)(Image, RectangleF) | رسم الصورة المحددة في المكان المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_3)(Image, float, float) | رسم ملفImage ، باستخدام حجمه الفعلي الأصلي ، في الموقع المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage)(Image, int, int) | يرسم الصورة المحددة ، باستخدام حجمها المادي الأصلي ، في الموقع المحدد بواسطة زوج إحداثيات . |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_9)(Image, PointF[], RectangleF, GraphicsUnit) | رسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_12)(Image, Point[], Rectangle, GraphicsUnit) | رسم الجزء المحدد منImage في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_19)(Image, Rectangle, Rectangle, GraphicsUnit) | رسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_21)(Image, RectangleF, RectangleF, GraphicsUnit) | رسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_4)(Image, float, float, float, float) | رسم ملفImage ، باستخدام حجمه الفعلي الأصلي ، في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_5)(Image, float, float, RectangleF, GraphicsUnit) | رسم جزء من الصورة في مكان محدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_1)(Image, int, int, int, int) | رسم الصورة المحددة في المكان المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_2)(Image, int, int, Rectangle, GraphicsUnit) | رسم جزء من الصورة في مكان محدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_10)(Image, PointF[], RectangleF, GraphicsUnit, ImageAttributes) | رسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_13)(Image, Point[], Rectangle, GraphicsUnit, ImageAttributes) | رسم الجزء المحدد منImage في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_17)(Image, Rectangle, float, float, float, float, GraphicsUnit) | رسم الجزء المحدد منImage في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_15)(Image, Rectangle, int, int, int, int, GraphicsUnit) | رسم الجزء المحدد منImage في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_18)(Image, Rectangle, float, float, float, float, GraphicsUnit, ImageAttributes) | رسم الجزء المحدد منImage في الموقع المحدد وبالحجم المحدد. |
-| [DrawImage](../../system.drawing/graphics/drawimage#drawimage_16)(Image, Rectangle, int, int, int, int, GraphicsUnit, ImageAttributes) | رسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
-| [DrawImageUnscaled](../../system.drawing/graphics/drawimageunscaled#drawimageunscaled_2)(Image, Point) | رسم صورة محددة باستخدام حجمها الفعلي الأصلي في مكان محدد. |
-| [DrawImageUnscaled](../../system.drawing/graphics/drawimageunscaled#drawimageunscaled_3)(Image, Rectangle) | رسم صورة محددة باستخدام حجمها الفعلي الأصلي في مكان محدد. |
-| [DrawImageUnscaled](../../system.drawing/graphics/drawimageunscaled#drawimageunscaled)(Image, int, int) | يرسم الصورة المحددة باستخدام حجمها المادي الأصلي في الموقع المحدد بواسطة زوج إحداثيات . |
-| [DrawImageUnscaled](../../system.drawing/graphics/drawimageunscaled#drawimageunscaled_1)(Image, int, int, int, int) | يرسم الصورة المحددة باستخدام حجمها المادي الأصلي في الموقع المحدد بواسطة زوج إحداثيات . |
-| [DrawImageUnscaledAndClipped](../../system.drawing/graphics/drawimageunscaledandclipped)(Image, Rectangle) | يرسم الصورة المحددة دون تغيير الحجم ويقطعها ، إذا لزم الأمر ، لتلائم المستطيل المحدد. |
-| [DrawLine](../../system.drawing/graphics/drawline#drawline_2)(Pen, Point, Point) | يرسم خطًا يربط بين اثنينPoint الهياكل . |
-| [DrawLine](../../system.drawing/graphics/drawline#drawline_3)(Pen, PointF, PointF) | يرسم خطًا يربط بنيتين من طراز PointF . |
-| [DrawLine](../../system.drawing/graphics/drawline#drawline_1)(Pen, float, float, float, float) | يرسم خطًا يربط بين النقطتين المحددتين بواسطة أزواج الإحداثيات. |
-| [DrawLine](../../system.drawing/graphics/drawline#drawline)(Pen, int, int, int, int) | يرسم خطًا يربط بين النقطتين المحددتين بواسطة أزواج الإحداثيات. |
-| [DrawLines](../../system.drawing/graphics/drawlines#drawlines)(Pen, PointF[]) | يرسم سلسلة من مقاطع الخطوط التي تربط صفيفًا من ملفاتPointF الهياكل . |
-| [DrawLines](../../system.drawing/graphics/drawlines#drawlines_1)(Pen, Point[]) | يرسم سلسلة من مقاطع الخطوط التي تربط صفيفًا من ملفاتPoint الهياكل . |
-| [DrawPath](../../system.drawing/graphics/drawpath)(Pen, GraphicsPath) | يرسم مسار رسومات . |
-| [DrawPie](../../system.drawing/graphics/drawpie#drawpie_1)(Pen, RectangleF, float, float) | يرسم شكل دائري محدد بواسطة شكل بيضاوي محدد ببنية RectangleF وخطين نصف قطريين. |
-| [DrawPie](../../system.drawing/graphics/drawpie#drawpie)(Pen, float, float, float, float, float, float) | يرسم شكل دائري محدد بواسطة شكل بيضاوي محدد بواسطة زوج إحداثيات ، وعرض ، وارتفاع ، وخطين نصف قطريين. |
-| [DrawPolygon](../../system.drawing/graphics/drawpolygon#drawpolygon)(Pen, PointF[]) | يرسم مضلعًا محددًا بمصفوفة من هياكل PointF . |
-| [DrawPolygon](../../system.drawing/graphics/drawpolygon#drawpolygon_1)(Pen, Point[]) | يرسم مضلعًا محددًا بمصفوفة منPoint الهياكل . |
-| [DrawRectangle](../../system.drawing/graphics/drawrectangle#drawrectangle_2)(Pen, Rectangle) | رسم مستطيل محدد ببنية مستطيل. |
-| [DrawRectangle](../../system.drawing/graphics/drawrectangle#drawrectangle_1)(Pen, float, float, float, float) | رسم مستطيل محدد بواسطة زوج إحداثيات وعرض وارتفاع. |
-| [DrawRectangle](../../system.drawing/graphics/drawrectangle#drawrectangle)(Pen, int, int, int, int) | رسم مستطيل محدد بواسطة زوج إحداثيات وعرض وارتفاع. |
-| [DrawRectangles](../../system.drawing/graphics/drawrectangles#drawrectangles)(Pen, RectangleF[]) | يرسم سلسلة من المستطيلات المحددة بواسطةRectangleF الهياكل . |
-| [DrawRectangles](../../system.drawing/graphics/drawrectangles#drawrectangles_1)(Pen, Rectangle[]) | يرسم سلسلة من المستطيلات المحددة بواسطةRectangle الهياكل . |
-| [DrawString](../../system.drawing/graphics/drawstring#drawstring_2)(string, Font, Brush, PointF) | رسم السلسلة النصية المحددة بالموقع المحددBrush وFont الكائنات . |
-| [DrawString](../../system.drawing/graphics/drawstring#drawstring_4)(string, Font, Brush, RectangleF) | رسم السلسلة النصية المحددة في المستطيل المحدد بالقيمة المحددةBrush وFont كائنات باستخدام سمات التنسيق المحددةStringFormat . |
-| [DrawString](../../system.drawing/graphics/drawstring#drawstring)(string, Font, Brush, float, float) | رسم السلسلة النصية المحددة بالموقع المحددBrush وFont الكائنات . |
-| [DrawString](../../system.drawing/graphics/drawstring#drawstring_3)(string, Font, Brush, PointF, StringFormat) | رسم السلسلة النصية المحددة بالموقع المحددBrush و Font كائنات باستخدام سمات التنسيق المحددةStringFormat . |
-| [DrawString](../../system.drawing/graphics/drawstring#drawstring_5)(string, Font, Brush, RectangleF, StringFormat) | رسم السلسلة النصية المحددة في المستطيل المحدد بالقيمة المحددةBrush وFont كائنات باستخدام سمات التنسيق المحددةStringFormat . |
-| [DrawString](../../system.drawing/graphics/drawstring#drawstring_1)(string, Font, Brush, float, float, StringFormat) | رسم السلسلة النصية المحددة بالموقع المحددBrush و Font كائنات باستخدام سمات التنسيق المحددةStringFormat . |
-| [EndContainer](../../system.drawing/graphics/endcontainer)(GraphicsContainer) | لإغلاق حاوية الرسومات الحالية واستعادة حالة ذلكGraphics إلى الحالة المحفوظة بواسطة مكالمة إلىBeginContainer طريقة . |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile)(Metafile, Point, EnumerateMetafileProc) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_6)(Metafile, PointF, EnumerateMetafileProc) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_12)(Metafile, PointF[], EnumerateMetafileProc) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_18)(Metafile, Point[], EnumerateMetafileProc) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_24)(Metafile, Rectangle, EnumerateMetafileProc) | يرسل سجلات[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_30)(Metafile, RectangleF, EnumerateMetafileProc) | يرسل سجلات[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_1)(Metafile, Point, EnumerateMetafileProc, IntPtr) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_7)(Metafile, PointF, EnumerateMetafileProc, IntPtr) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_13)(Metafile, PointF[], EnumerateMetafileProc, IntPtr) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_19)(Metafile, Point[], EnumerateMetafileProc, IntPtr) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_25)(Metafile, Rectangle, EnumerateMetafileProc, IntPtr) | يرسل سجلات[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_31)(Metafile, RectangleF, EnumerateMetafileProc, IntPtr) | يرسل سجلات[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_2)(Metafile, Point, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile)، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_3)(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_8)(Metafile, PointF, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_9)(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_14)(Metafile, PointF[], EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_15)(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc) | يرسل السجلات في مستطيل محدد من S.[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_20)(Metafile, Point[], EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في الملف المحدد[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_21)(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_26)(Metafile, Rectangle, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل سجلات[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_27)(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc) | يرسل سجلات المستطيل المحدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_32)(Metafile, RectangleF, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل سجلات[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_33)(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc) | يرسل سجلات المستطيل المحدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_4)(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_10)(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_16)(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_22)(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_28)(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل سجلات المستطيل المحدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_34)(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل سجلات المستطيل المحدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_5)(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile)، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_11)(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile)، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض عند نقطة محددة باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_17)(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_23)(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في مستطيل محدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في متوازي أضلاع محدد باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_29)(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل سجلات المستطيل المحدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد باستخدام سمات الصورة المحددة. |
-| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile#enumeratemetafile_35)(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل سجلات المستطيل المحدد من ملف[`Metafile`](../../system.drawing.imaging/metafile) ، واحدًا تلو الآخر ، إلى طريقة رد الاتصال للعرض في مستطيل محدد باستخدام سمات الصورة المحددة. |
-| [ExcludeClip](../../system.drawing/graphics/excludeclip#excludeclip)(Rectangle) | يحدّث منطقة المقطع لهذاGraphics لاستبعاد المنطقة المحددة بواسطةRectangle |
-| [ExcludeClip](../../system.drawing/graphics/excludeclip#excludeclip_1)(Region) | يحدّث منطقة المقطع لهذاGraphics لاستبعاد المنطقة المحددة بواسطةRegion . |
-| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve#fillclosedcurve)(Brush, PointF[]) | يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPointF الهياكل . |
-| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve#fillclosedcurve_3)(Brush, Point[]) | يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPoint الهياكل . |
-| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve#fillclosedcurve_1)(Brush, PointF[], FillMode) | يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPointF الهياكل باستخدام وضع التعبئة المحدد. |
-| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve#fillclosedcurve_4)(Brush, Point[], FillMode) | يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPoint الهياكل باستخدام وضع التعبئة المحدد. |
-| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve#fillclosedcurve_2)(Brush, PointF[], FillMode, float) | يملأ الجزء الداخلي لمنحنى العمود الفقري المغلق المحدد بواسطة مجموعة من هياكل PointF باستخدام وضع التعبئة والشد المحدد. |
-| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve#fillclosedcurve_5)(Brush, Point[], FillMode, float) | يملأ الجزء الداخلي لمنحنى العمود الفقري الأساسي المحدد بواسطة مصفوفة منPoint الهياكل باستخدام وضع التعبئة المحدد. |
-| [FillEllipse](../../system.drawing/graphics/fillellipse#fillellipse_1)(Brush, RectangleF) | يملأ الجزء الداخلي من القطع الناقص المحدد بواسطة مستطيل محيط محدد بواسطة بنية RectangleF . |
-| [FillEllipse](../../system.drawing/graphics/fillellipse#fillellipse)(Brush, float, float, float, float) | يملأ الجزء الداخلي من القطع الناقص المحدد بواسطة مستطيل محيط محدد بواسطة زوج من الإحداثيات والعرض والارتفاع. |
-| [FillPath](../../system.drawing/graphics/fillpath)(Brush, GraphicsPath) | يملأ الجزء الداخلي لمسار الرسومات . |
-| [FillPie](../../system.drawing/graphics/fillpie#fillpie_2)(Brush, Rectangle, float, float) | يملأ الجزء الداخلي لقسم دائري محدد بواسطة شكل بيضاوي محدد ببنية مستطيل وخطين نصف قطريين. |
-| [FillPie](../../system.drawing/graphics/fillpie#fillpie_1)(Brush, float, float, float, float, float, float) | يملأ الجزء الداخلي لقسم دائري محدد بواسطة شكل بيضاوي محدد بواسطة زوج من الإحداثيات والعرض والارتفاع وخطين نصف قطريين. |
-| [FillPie](../../system.drawing/graphics/fillpie#fillpie)(Brush, int, int, int, int, int, int) | يملأ الجزء الداخلي لقسم دائري محدد بواسطة شكل بيضاوي محدد بواسطة زوج من الإحداثيات والعرض والارتفاع وخطين نصف قطريين. |
-| [FillPolygon](../../system.drawing/graphics/fillpolygon#fillpolygon)(Brush, PointF[]) | يملأ الجزء الداخلي من المضلع المحدد بواسطة مصفوفة من النقاط المحددة بواسطةPointF الهياكل . |
-| [FillPolygon](../../system.drawing/graphics/fillpolygon#fillpolygon_2)(Brush, Point[]) | يملأ الجزء الداخلي من المضلع المحدد بواسطة مصفوفة من النقاط المحددة بواسطةPoint الهياكل . |
-| [FillPolygon](../../system.drawing/graphics/fillpolygon#fillpolygon_1)(Brush, PointF[], FillMode) | يملأ الجزء الداخلي من المضلع المحدد بواسطة مجموعة من النقاط المحددة بواسطة هياكل PointF باستخدام وضع التعبئة المحدد. |
-| [FillPolygon](../../system.drawing/graphics/fillpolygon#fillpolygon_3)(Brush, Point[], FillMode) | يملأ الجزء الداخلي من المضلع المحدد بواسطة مصفوفة من النقاط المحددة بواسطةPoint الهياكل باستخدام وضع التعبئة المحدد. |
-| [FillRectangle](../../system.drawing/graphics/fillrectangle#fillrectangle_1)(Brush, RectangleF) | يملأ الجزء الداخلي من المستطيل المحدد بواسطة بنية RectangleF . |
-| [FillRectangle](../../system.drawing/graphics/fillrectangle#fillrectangle)(Brush, float, float, float, float) | يملأ الجزء الداخلي من المستطيل المحدد بواسطة زوج من الإحداثيات والعرض والارتفاع . |
-| [FillRectangles](../../system.drawing/graphics/fillrectangles#fillrectangles)(Brush, RectangleF[]) | يملأ الأجزاء الداخلية لسلسلة من المستطيلات المحددة بواسطةRectangleF الهياكل . |
-| [FillRectangles](../../system.drawing/graphics/fillrectangles#fillrectangles_1)(Brush, Rectangle[]) | يملأ الأجزاء الداخلية لسلسلة من المستطيلات المحددة بواسطةRectangle الهياكل . |
-| [FillRegion](../../system.drawing/graphics/fillregion)(Brush, Region) | يملأ الجزء الداخلي للمنطقة . |
-| [Flush](../../system.drawing/graphics/flush#flush)() | يفرض تنفيذ جميع عمليات الرسومات المعلقة ويعود على الفور دون انتظار انتهاء العمليات. |
-| [Flush](../../system.drawing/graphics/flush#flush_1)(FlushIntention) | يفرض تنفيذ جميع عمليات الرسومات المعلقة بطريقة الانتظار أو عدم الانتظار ، كما هو محدد ، للعودة قبل انتهاء العمليات. |
-| [GetHdc](../../system.drawing/graphics/gethdc)() | يحصل على المؤشر لسياق الجهاز المرتبط بهذاGraphics . |
-| [GetNearestColor](../../system.drawing/graphics/getnearestcolor)(Color) | يحصل على أقرب لون إلى اللون المحددColor هيكل . |
-| [IntersectClip](../../system.drawing/graphics/intersectclip#intersectclip)(Rectangle) | يحدّث منطقة المقطع لهذاGraphics إلى تقاطع منطقة المقطع الحالية والمحددةRectangle هيكل . |
-| [IntersectClip](../../system.drawing/graphics/intersectclip#intersectclip_1)(RectangleF) | يحدّث منطقة المقطع لهذاGraphics إلى تقاطع منطقة المقطع الحالية والمحددةRectangleF هيكل . |
-| [IntersectClip](../../system.drawing/graphics/intersectclip#intersectclip_2)(Region) | يحدّث منطقة المقطع لهذاGraphics إلى تقاطع منطقة المقطع الحالية والمحددةRegion . |
-| [IsVisible](../../system.drawing/graphics/isvisible#isvisible_4)(Point) | يشير إلى ما إذا كان الملفPoint يتم احتواء الهيكل داخل منطقة المقطع المرئي من هذاGraphics . |
-| [IsVisible](../../system.drawing/graphics/isvisible#isvisible_5)(PointF) | يشير إلى ما إذا كان الملفPointF يتم احتواء الهيكل داخل منطقة المقطع المرئي من هذاGraphics . |
-| [IsVisible](../../system.drawing/graphics/isvisible#isvisible_6)(Rectangle) | يشير إلى ما إذا كان المستطيل المحدد بواسطة ملفRectangle يتم احتواء الهيكل داخل منطقة المقطع المرئي من هذاGraphics . |
-| [IsVisible](../../system.drawing/graphics/isvisible#isvisible_7)(RectangleF) | يشير إلى ما إذا كان المستطيل المحدد بواسطة ملفRectangleF يتم احتواء الهيكل داخل منطقة المقطع المرئي من هذاGraphics . |
-| [IsVisible](../../system.drawing/graphics/isvisible#isvisible_2)(float, float) | يشير إلى ما إذا كانت النقطة المحددة بواسطة زوج من الإحداثيات مضمنة في منطقة المقطع المرئية لهذاGraphics . |
-| [IsVisible](../../system.drawing/graphics/isvisible#isvisible)(int, int) | يشير إلى ما إذا كانت النقطة المحددة بواسطة زوج من الإحداثيات مضمنة في منطقة المقطع المرئية لهذاGraphics . |
-| [IsVisible](../../system.drawing/graphics/isvisible#isvisible_3)(float, float, float, float) | يشير إلى ما إذا كان المستطيل المحدد بواسطة زوج من الإحداثيات والعرض والارتفاع متضمن في منطقة المقطع المرئي من هذاGraphics . |
-| [IsVisible](../../system.drawing/graphics/isvisible#isvisible_1)(int, int, int, int) | يشير إلى ما إذا كان المستطيل المحدد بواسطة زوج من الإحداثيات والعرض والارتفاع متضمن في منطقة المقطع المرئي من هذاGraphics . |
-| [MeasureCharacterRanges](../../system.drawing/graphics/measurecharacterranges)(string, Font, RectangleF, StringFormat) | يحصل على مجموعة منRegion كائنات ، كل منها يحد نطاقًا من مواضع الأحرف داخل السلسلة المحددة. |
-| [MeasureString](../../system.drawing/graphics/measurestring#measurestring)(string, Font) | يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont . |
-| [MeasureString](../../system.drawing/graphics/measurestring#measurestring_1)(string, Font, int) | يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont . |
-| [MeasureString](../../system.drawing/graphics/measurestring#measurestring_4)(string, Font, SizeF) | يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont . |
-| [MeasureString](../../system.drawing/graphics/measurestring#measurestring_2)(string, Font, int, StringFormat) | يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont ومنسق بالملف المحددStringFormat . |
-| [MeasureString](../../system.drawing/graphics/measurestring#measurestring_3)(string, Font, PointF, StringFormat) | يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont ومنسق بالملف المحددStringFormat . |
-| [MeasureString](../../system.drawing/graphics/measurestring#measurestring_5)(string, Font, SizeF, StringFormat) | يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont ومنسق بالملف المحددStringFormat . |
-| [MeasureString](../../system.drawing/graphics/measurestring#measurestring_6)(string, Font, SizeF, StringFormat, out int, out int) | يقيس السلسلة المحددة عند الرسم بالقيمة المحددةFont ومنسق بالملف المحددStringFormat . |
-| [MultiplyTransform](../../system.drawing/graphics/multiplytransform#multiplytransform)(Matrix) | يضاعف التحول العالمي لهذاGraphics وحددMatrix . |
-| [MultiplyTransform](../../system.drawing/graphics/multiplytransform#multiplytransform_1)(Matrix, MatrixOrder) | يضاعف التحول العالمي لهذاGraphics و selected الMatrix بالترتيب المحدد. |
-| [ReleaseHdc](../../system.drawing/graphics/releasehdc#releasehdc)() | يصدر مؤشر سياق الجهاز الذي تم الحصول عليه بواسطة استدعاء سابق لـ GetHdc طريقة هذاGraphics . |
-| [ReleaseHdc](../../system.drawing/graphics/releasehdc#releasehdc_1)(IntPtr) | يصدر مؤشر سياق الجهاز الذي تم الحصول عليه بواسطة استدعاء سابق لـGetHdc طريقة من هذاGraphics . |
-| [ResetClip](../../system.drawing/graphics/resetclip)() | يعيد تعيين منطقة المقطع لهذاGraphics إلى منطقة لانهائية. |
-| [ResetTransform](../../system.drawing/graphics/resettransform)() | يعيد تعيين مصفوفة تحويل العالم لهذاGraphics إلى مصفوفة الهوية. |
-| [Restore](../../system.drawing/graphics/restore)(GraphicsState) | يعيد هذه الحالة[`Graphics`](../graphics) للدولة التي يمثلها أ[`GraphicsState`](../../system.drawing.drawing2d/graphicsstate) . |
-| [RotateTransform](../../system.drawing/graphics/rotatetransform#rotatetransform)(float) | يطبق الاستدارة المحددة على مصفوفة التحويل الخاصة بذلكGraphics . |
-| [RotateTransform](../../system.drawing/graphics/rotatetransform#rotatetransform_1)(float, MatrixOrder) | يطبق الاستدارة المحددة على مصفوفة التحويل الخاصة بذلكGraphics بالترتيب المحدد. |
-| [Save](../../system.drawing/graphics/save)() | يحفظ الوضع الحالي لهذا[`Graphics`](../graphics) ويحدد الحالة المحفوظة بامتداد[`GraphicsState`](../../system.drawing.drawing2d/graphicsstate) . |
-| [ScaleTransform](../../system.drawing/graphics/scaletransform#scaletransform)(float, float) | يطبق عملية القياس المحددة على مصفوفة التحويل الخاصة بذلكGraphics من خلال إلحاق it بمصفوفة تحويل الكائن. |
-| [ScaleTransform](../../system.drawing/graphics/scaletransform#scaletransform_1)(float, float, MatrixOrder) | يطبق عملية القياس المحددة على مصفوفة التحويل الخاصة بذلكGraphics بالترتيب المحدد. |
-| [SetClip](../../system.drawing/graphics/setclip#setclip_2)(Graphics) | يحدد منطقة القطع لهذا[`Graphics`](../graphics) إلى خاصية Clip للملف المحدد[`Graphics`](../graphics) |
-| [SetClip](../../system.drawing/graphics/setclip#setclip)(GraphicsPath) | يحدد منطقة القطع لهذا[`Graphics`](../graphics) إلى المحدد[`GraphicsPath`](../../system.drawing.drawing2d/graphicspath) . |
-| [SetClip](../../system.drawing/graphics/setclip#setclip_4)(Rectangle) | يحدد منطقة القطع لهذا[`Graphics`](../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمستطيل المحدد بواسطة أ[`Rectangle`](../rectangle) هيكل . |
-| [SetClip](../../system.drawing/graphics/setclip#setclip_6)(RectangleF) | يحدد منطقة القطع لهذا[`Graphics`](../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمستطيل المحدد بواسطة أ[`RectangleF`](../rectanglef) هيكل . |
-| [SetClip](../../system.drawing/graphics/setclip#setclip_3)(Graphics, CombineMode) | يحدد منطقة القطع لهذا[`Graphics`](../graphics) إلى نتيجة عملية الجمع المحددة لمنطقة القصاصة الحالية وخاصية المقطع المحدد[`Graphics`](../graphics) . |
-| [SetClip](../../system.drawing/graphics/setclip#setclip_1)(GraphicsPath, CombineMode) | يحدد منطقة القطع لهذا[`Graphics`](../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمحددة[`GraphicsPath`](../../system.drawing.drawing2d/graphicspath) . |
-| [SetClip](../../system.drawing/graphics/setclip#setclip_5)(Rectangle, CombineMode) | يحدد منطقة القطع لهذا[`Graphics`](../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمستطيل المحدد بواسطة أ[`Rectangle`](../rectangle) هيكل . |
-| [SetClip](../../system.drawing/graphics/setclip#setclip_7)(RectangleF, CombineMode) | يحدد منطقة القطع لهذا[`Graphics`](../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمستطيل المحدد بواسطة أ[`RectangleF`](../rectanglef) هيكل . |
-| [SetClip](../../system.drawing/graphics/setclip#setclip_8)(Region, CombineMode) | يحدد منطقة القطع لهذاGraphicsإلى نتيجة العملية المحددة التي تجمع منطقة المقطع الحالية والمحددةRegion . |
-| [TransformPoints](../../system.drawing/graphics/transformpoints#transformpoints)(CoordinateSpace, CoordinateSpace, PointF[]) | يحول مصفوفة من النقاط من مساحة إحداثية إلى أخرى باستخدام العالم الحالي وتحولات الصفحة لهذاGraphics . |
-| [TransformPoints](../../system.drawing/graphics/transformpoints#transformpoints_1)(CoordinateSpace, CoordinateSpace, Point[]) | يحول مصفوفة من النقاط من مساحة إحداثية إلى أخرى باستخدام العالم الحالي وتحولات الصفحة لهذاGraphics . |
-| [TranslateClip](../../system.drawing/graphics/translateclip#translateclip_1)(float, float) | يترجم منطقة القطع الخاصة بهذاGraphics بكميات محددة في الاتجاهين الأفقي والعمودي. |
-| [TranslateClip](../../system.drawing/graphics/translateclip#translateclip)(int, int) | يترجم منطقة القطع الخاصة بهذاGraphics بكميات محددة في الاتجاهين الأفقي والعمودي. |
-| [TranslateTransform](../../system.drawing/graphics/translatetransform#translatetransform)(float, float) | يغير أصل النظام الإحداثي عن طريق إرفاق الترجمة المحددة مسبقًا بمصفوفة التحويل الخاصة بذلكGraphics . |
-| [TranslateTransform](../../system.drawing/graphics/translatetransform#translatetransform_1)(float, float, MatrixOrder) | يغير أصل النظام الإحداثي عن طريق تطبيق الترجمة المحددة على مصفوفة التحويل من هذاGraphics بالترتيب المحدد. |
+| static [FromHwnd](../../system.drawing/graphics/fromhwnd/)(IntPtr) | ينشئ Graphics جديدًا من المقبض المحدد للنافذة. |
+| static [FromImage](../../system.drawing/graphics/fromimage/)(Image) | ينشئ Graphics جديدًا من الصورة المحددة. |
+| [AddMetafileComment](../../system.drawing/graphics/addmetafilecomment/)(byte[]) | يضيف تعليقًا إلى ملف Metafile الحالي. |
+| [BeginContainer](../../system.drawing/graphics/begincontainer/#begincontainer)() | يحفظ حاوية رسومات بالحالة الحالية لهذا Graphics ويفتح ويستخدم حاوية رسومات جديدة. |
+| [BeginContainer](../../system.drawing/graphics/begincontainer/#begincontainer_1)(Rectangle, Rectangle, GraphicsUnit) | يحفظ حاوية رسومات بالحالة الحالية لهذا Graphics ويفتح ويستخدم حاوية رسومات جديدة مع التحويل المقياسي المحدد. |
+| [BeginContainer](../../system.drawing/graphics/begincontainer/#begincontainer_2)(RectangleF, RectangleF, GraphicsUnit) | يحفظ حاوية رسومات بالحالة الحالية لهذا Graphics ويفتح ويستخدم حاوية رسومات جديدة مع التحويل المقياسي المحدد. |
+| [Clear](../../system.drawing/graphics/clear/)(Color) | يمسح سطح الرسم بالكامل ويملأه بلون الخلفية المحدد. |
+| [CopyFromScreen](../../system.drawing/graphics/copyfromscreen/#copyfromscreen_1)(Point, Point, Size) | يؤدي نقل كتلة بت من بيانات اللون، المقابلة لمستطيل من البكسلات، من الشاشة إلى سطح رسم الـGraphics. |
+| [CopyFromScreen](../../system.drawing/graphics/copyfromscreen/#copyfromscreen_2)(Point, Point, Size, CopyPixelOperation) | يؤدي نقل كتلة بت من بيانات اللون، المقابلة لمستطيل من البكسلات، من الشاشة إلى سطح رسم الـGraphics. |
+| [CopyFromScreen](../../system.drawing/graphics/copyfromscreen/#copyfromscreen)(int, int, int, int, Size, CopyPixelOperation) | يؤدي نقل كتلة بت لبيانات اللون، المقابلة لمستطيل من البكسلات، من الشاشة إلى سطح رسم الـGraphics. |
+| [Dispose](../../system.drawing/graphics/dispose/)() | يطلق جميع الموارد المستخدمة من قبل هذا Graphics. |
+| [DrawArc](../../system.drawing/graphics/drawarc/#drawarc_1)(Pen, RectangleF, float, float) | يرسم قوسًا يمثل جزءًا من إهليلج محدد بواسطة بنية RectangleF. |
+| [DrawArc](../../system.drawing/graphics/drawarc/#drawarc)(Pen, float, float, float, float, float, float) | يرسم قوسًا يمثل جزءًا من إهليلج محدد بواسطة زوج من الإحداثيات وعرض وارتفاع. |
+| [DrawBezier](../../system.drawing/graphics/drawbezier/#drawbezier_1)(Pen, PointF, PointF, PointF, PointF) | يرسم منحنى بيزيه معرف بأربع هياكل PointF. |
+| [DrawBezier](../../system.drawing/graphics/drawbezier/#drawbezier)(Pen, float, float, float, float, float, float, float, float) | يرسم منحنى بيزيه معرف بأربع أزواج مرتبة من الإحداثيات تمثل نقاطًا. |
+| [DrawBeziers](../../system.drawing/graphics/drawbeziers/#drawbeziers)(Pen, PointF[]) | يرسم سلسلة من منحنيات بيزيه من مصفوفة من هياكل Point. |
+| [DrawBeziers](../../system.drawing/graphics/drawbeziers/#drawbeziers_1)(Pen, Point[]) | يرسم سلسلة من منحنيات بيزيه من مصفوفة من هياكل PointF. |
+| [DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/#drawclosedcurve)(Pen, PointF[]) | يرسم منحنى كاردينال مغلق معرف بمصفوفة من هياكل PointF. |
+| [DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/#drawclosedcurve_2)(Pen, Point[]) | يرسم منحنى كاردينال مغلق معرف بمصفوفة من هياكل Point. |
+| [DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/#drawclosedcurve_1)(Pen, PointF[], float, FillMode) | يرسم منحنى كاردينال مغلق معرف بمصفوفة من هياكل PointF باستخدام توتر محدد. |
+| [DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/#drawclosedcurve_3)(Pen, Point[], float, FillMode) | يرسم منحنى كاردينال مغلق معرف بمصفوفة من هياكل Point باستخدام توتر محدد. |
+| [DrawCurve](../../system.drawing/graphics/drawcurve/#drawcurve)(Pen, PointF[]) | يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل PointF. |
+| [DrawCurve](../../system.drawing/graphics/drawcurve/#drawcurve_4)(Pen, Point[]) | يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل Point. |
+| [DrawCurve](../../system.drawing/graphics/drawcurve/#drawcurve_3)(Pen, PointF[], float) | يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل PointF باستخدام توتر محدد. |
+| [DrawCurve](../../system.drawing/graphics/drawcurve/#drawcurve_6)(Pen, Point[], float) | يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل Point باستخدام توتر محدد. |
+| [DrawCurve](../../system.drawing/graphics/drawcurve/#drawcurve_1)(Pen, PointF[], int, int) | يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل PointF باستخدام توتر محدد. يبدأ الرسم مع إزاحة عن بداية المصفوفة. |
+| [DrawCurve](../../system.drawing/graphics/drawcurve/#drawcurve_2)(Pen, PointF[], int, int, float) | يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل PointF باستخدام توتر محدد. يبدأ الرسم مع إزاحة عن بداية المصفوفة. |
+| [DrawCurve](../../system.drawing/graphics/drawcurve/#drawcurve_5)(Pen, Point[], int, int, float) | يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل Point باستخدام توتر محدد. يبدأ الرسم مع إزاحة عن بداية المصفوفة. |
+| [DrawEllipse](../../system.drawing/graphics/drawellipse/#drawellipse_1)(Pen, RectangleF) | يرسم إهليلجًا معرفًا بمستطيل محيط من نوع RectangleF. |
+| [DrawEllipse](../../system.drawing/graphics/drawellipse/#drawellipse)(Pen, float, float, float, float) | يرسم إهليلجًا معرفًا بمستطيل محيط محدد بأزواج من الإحداثيات، والارتفاع، والعرض. |
+| [DrawIcon](../../system.drawing/graphics/drawicon/#drawicon_1)(Icon, Rectangle) | يرسم الصورة الممثلة بالأيقونة المحددة داخل المنطقة المحددة بهيكل Rectangle. |
+| [DrawIcon](../../system.drawing/graphics/drawicon/#drawicon)(Icon, int, int) | يرسم الصورة الممثلة بالأيقونة المحددة عند الإحداثيات المحددة. |
+| [DrawIconUnstretched](../../system.drawing/graphics/drawiconunstretched/)(Icon, Rectangle) | يرسم الصورة الممثلة بالأيقونة المحددة دون تحجيم الصورة. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_6)(Image, Point) | يرسم الصورة المحددة، باستخدام حجمها الفيزيائي الأصلي، في الموقع المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_7)(Image, PointF) | يرسم الصورة المحددة، باستخدام حجمها الفيزيائي الأصلي، في الموقع المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_8)(Image, PointF[]) | يرسم الصورة المحددة في الموقع المحدد وبالشكل والحجم المحددين. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_11)(Image, Point[]) | يرسم الصورة المحددة Е:Image في الموقع المحدد وبالشكل والحجم المحددين. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_14)(Image, Rectangle) | يرسم الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_20)(Image, RectangleF) | يرسم الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_3)(Image, float, float) | يرسم الصورة المحددة، باستخدام حجمها الفيزيائي الأصلي، في الموقع المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage)(Image, int, int) | يرسم الصورة المحددة، باستخدام حجمها الفيزيائي الأصلي، في الموقع المحدد بأزواج الإحداثيات. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_9)(Image, PointF[], RectangleF, GraphicsUnit) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_12)(Image, Point[], Rectangle, GraphicsUnit) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_19)(Image, Rectangle, Rectangle, GraphicsUnit) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_21)(Image, RectangleF, RectangleF, GraphicsUnit) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_4)(Image, float, float, float, float) | يرسم الـImage المحدد، باستخدام حجمه الفعلي الأصلي، في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_5)(Image, float, float, RectangleF, GraphicsUnit) | يرسم جزءًا من صورة في موقع محدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_1)(Image, int, int, int, int) | يرسم الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_2)(Image, int, int, Rectangle, GraphicsUnit) | يرسم جزءًا من صورة في موقع محدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_10)(Image, PointF[], RectangleF, GraphicsUnit, ImageAttributes) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_13)(Image, Point[], Rectangle, GraphicsUnit, ImageAttributes) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_17)(Image, Rectangle, float, float, float, float, GraphicsUnit) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_15)(Image, Rectangle, int, int, int, int, GraphicsUnit) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_18)(Image, Rectangle, float, float, float, float, GraphicsUnit, ImageAttributes) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImage](../../system.drawing/graphics/drawimage/#drawimage_16)(Image, Rectangle, int, int, int, int, GraphicsUnit, ImageAttributes) | يرسم الجزء المحدد من الصورة المحددة في الموقع المحدد وبالحجم المحدد. |
+| [DrawImageUnscaled](../../system.drawing/graphics/drawimageunscaled/#drawimageunscaled_2)(Image, Point) | يرسم صورة محددة باستخدام حجمها الفعلي الأصلي في موقع محدد. |
+| [DrawImageUnscaled](../../system.drawing/graphics/drawimageunscaled/#drawimageunscaled_3)(Image, Rectangle) | يرسم صورة محددة باستخدام حجمها الفعلي الأصلي في موقع محدد. |
+| [DrawImageUnscaled](../../system.drawing/graphics/drawimageunscaled/#drawimageunscaled)(Image, int, int) | يرسم الصورة المحددة باستخدام حجمها الفعلي الأصلي في الموقع المحدد بواسطة زوج إحداثيات. |
+| [DrawImageUnscaled](../../system.drawing/graphics/drawimageunscaled/#drawimageunscaled_1)(Image, int, int, int, int) | يرسم الصورة المحددة باستخدام حجمها الفعلي الأصلي في الموقع المحدد بواسطة زوج إحداثيات. |
+| [DrawImageUnscaledAndClipped](../../system.drawing/graphics/drawimageunscaledandclipped/)(Image, Rectangle) | يرسم الصورة المحددة دون تحجيم ويقصها، إذا لزم الأمر، لتناسب المستطيل المحدد. |
+| [DrawLine](../../system.drawing/graphics/drawline/#drawline_2)(Pen, Point, Point) | يرسم خطًا يربط بين هيكلي Point. |
+| [DrawLine](../../system.drawing/graphics/drawline/#drawline_3)(Pen, PointF, PointF) | يرسم خطًا يربط بين هيكلي PointF. |
+| [DrawLine](../../system.drawing/graphics/drawline/#drawline_1)(Pen, float, float, float, float) | يرسم خطًا يربط النقطتين المحددتين بواسطة أزواج الإحداثيات. |
+| [DrawLine](../../system.drawing/graphics/drawline/#drawline)(Pen, int, int, int, int) | يرسم خطًا يربط النقطتين المحددتين بواسطة أزواج الإحداثيات. |
+| [DrawLines](../../system.drawing/graphics/drawlines/#drawlines)(Pen, PointF[]) | يرسم سلسلة من مقاطع الخط التي تربط مصفوفة من هيكلي PointF. |
+| [DrawLines](../../system.drawing/graphics/drawlines/#drawlines_1)(Pen, Point[]) | يرسم سلسلة من مقاطع الخط التي تربط مصفوفة من هيكلي Point. |
+| [DrawPath](../../system.drawing/graphics/drawpath/)(Pen, GraphicsPath) | يرسم GraphicsPath. |
+| [DrawPie](../../system.drawing/graphics/drawpie/#drawpie_1)(Pen, RectangleF, float, float) | يرسم شكل فطيرة معرفًا بواسطة إهليلج محدد بهيكل RectangleF وخطين شعاعيين. |
+| [DrawPie](../../system.drawing/graphics/drawpie/#drawpie)(Pen, float, float, float, float, float, float) | يرسم شكل فطيرة معرفًا بواسطة إهليلج محدد بواسطة زوج إحداثيات، عرض، ارتفاع، وخطين شعاعيين. |
+| [DrawPolygon](../../system.drawing/graphics/drawpolygon/#drawpolygon)(Pen, PointF[]) | يرسم مضلعًا معرفًا بواسطة مصفوفة من هيكلي PointF. |
+| [DrawPolygon](../../system.drawing/graphics/drawpolygon/#drawpolygon_1)(Pen, Point[]) | يرسم مضلعًا معرفًا بواسطة مصفوفة من هيكلي Point. |
+| [DrawRectangle](../../system.drawing/graphics/drawrectangle/#drawrectangle_2)(Pen, Rectangle) | يرسم مستطيلًا محددًا بهيكل Rectangle. |
+| [DrawRectangle](../../system.drawing/graphics/drawrectangle/#drawrectangle_1)(Pen, float, float, float, float) | يرسم مستطيلًا محددًا بواسطة زوج إحداثيات، عرض، وارتفاع. |
+| [DrawRectangle](../../system.drawing/graphics/drawrectangle/#drawrectangle)(Pen, int, int, int, int) | يرسم مستطيلًا محددًا بواسطة زوج إحداثيات، عرض، وارتفاع. |
+| [DrawRectangles](../../system.drawing/graphics/drawrectangles/#drawrectangles)(Pen, RectangleF[]) | يرسم سلسلة من المستطيلات المحددة بهياكل RectangleF. |
+| [DrawRectangles](../../system.drawing/graphics/drawrectangles/#drawrectangles_1)(Pen, Rectangle[]) | يرسم سلسلة من المستطيلات المحددة بهياكل Rectangle. |
+| [DrawString](../../system.drawing/graphics/drawstring/#drawstring_2)(string, Font, Brush, PointF) | يرسم سلسلة النص المحددة في الموقع المحدد باستخدام كائنات Brush و Font المحددة. |
+| [DrawString](../../system.drawing/graphics/drawstring/#drawstring_4)(string, Font, Brush, RectangleF) | يرسم سلسلة النص المحددة في المستطيل المحدد باستخدام كائنات Brush و Font ومع خصائص التنسيق الخاصة بـ StringFormat المحدد. |
+| [DrawString](../../system.drawing/graphics/drawstring/#drawstring)(string, Font, Brush, float, float) | يرسم سلسلة النص المحددة في الموقع المحدد باستخدام كائنات Brush و Font المحددة. |
+| [DrawString](../../system.drawing/graphics/drawstring/#drawstring_3)(string, Font, Brush, PointF, StringFormat) | يرسم سلسلة النص المحددة في الموقع المحدد باستخدام كائنات Brush و Font ومع خصائص التنسيق الخاصة بـ StringFormat المحدد. |
+| [DrawString](../../system.drawing/graphics/drawstring/#drawstring_5)(string, Font, Brush, RectangleF, StringFormat) | يرسم سلسلة النص المحددة في المستطيل المحدد باستخدام كائنات Brush و Font ومع خصائص التنسيق الخاصة بـ StringFormat المحدد. |
+| [DrawString](../../system.drawing/graphics/drawstring/#drawstring_1)(string, Font, Brush, float, float, StringFormat) | يرسم سلسلة النص المحددة في الموقع المحدد باستخدام كائنات Brush و Font ومع خصائص التنسيق الخاصة بـ StringFormat المحدد. |
+| [EndContainer](../../system.drawing/graphics/endcontainer/)(GraphicsContainer) | يغلق حاوية الرسومات الحالية ويستعيد حالة هذا Graphics إلى الحالة التي تم حفظها باستدعاء طريقة BeginContainer. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile)(Metafile, Point, EnumerateMetafileProc) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_6)(Metafile, PointF, EnumerateMetafileProc) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_12)(Metafile, PointF[], EnumerateMetafileProc) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_18)(Metafile, Point[], EnumerateMetafileProc) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_24)(Metafile, Rectangle, EnumerateMetafileProc) | يرسل سجلات الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_30)(Metafile, RectangleF, EnumerateMetafileProc) | يرسل سجلات الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_1)(Metafile, Point, EnumerateMetafileProc, IntPtr) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_7)(Metafile, PointF, EnumerateMetafileProc, IntPtr) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_13)(Metafile, PointF[], EnumerateMetafileProc, IntPtr) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_19)(Metafile, Point[], EnumerateMetafileProc, IntPtr) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_25)(Metafile, Rectangle, EnumerateMetafileProc, IntPtr) | يرسل سجلات الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_31)(Metafile, RectangleF, EnumerateMetafileProc, IntPtr) | يرسل سجلات الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_2)(Metafile, Point, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_3)(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_8)(Metafile, PointF, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_9)(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_14)(Metafile, PointF[], EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_15)(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc) | يرسل السجلات في مستطيل مختار من S[`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_20)(Metafile, Point[], EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_21)(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_26)(Metafile, Rectangle, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل سجلات الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_27)(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc) | يرسل سجلات مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_32)(Metafile, RectangleF, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل سجلات الـ [`Metafile`](../../system.drawing.imaging/metafile/) المحدد، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_33)(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc) | يرسل سجلات مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_4)(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_10)(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_16)(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_22)(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_28)(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل سجلات مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_34)(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) | يرسل سجلات مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_5)(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_11)(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها عند نقطة محددة باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_17)(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_23)(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل السجلات في مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في متوازي أضلاع محدد باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_29)(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل سجلات مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد باستخدام خصائص الصورة المحددة. |
+| [EnumerateMetafile](../../system.drawing/graphics/enumeratemetafile/#enumeratemetafile_35)(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) | يرسل سجلات مستطيل مختار من الـ [`Metafile`](../../system.drawing.imaging/metafile/)، واحدة تلو الأخرى، إلى طريقة رد نداء لعرضها في مستطيل محدد باستخدام خصائص الصورة المحددة. |
+| [ExcludeClip](../../system.drawing/graphics/excludeclip/#excludeclip)(Rectangle) | يحدّث منطقة القص لهذا الـGraphics لاستبعاد المنطقة المحددة بواسطة مستطيل. |
+| [ExcludeClip](../../system.drawing/graphics/excludeclip/#excludeclip_1)(Region) | يحدّث منطقة القص لهذا الـGraphics لاستبعاد المنطقة المحددة بواسطة منطقة. |
+| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/#fillclosedcurve)(Brush, PointF[]) | يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل PointF. |
+| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/#fillclosedcurve_3)(Brush, Point[]) | يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل Point. |
+| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/#fillclosedcurve_1)(Brush, PointF[], FillMode) | يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل PointF باستخدام وضع التعبئة المحدد. |
+| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/#fillclosedcurve_4)(Brush, Point[], FillMode) | يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل Point باستخدام وضع التعبئة المحدد. |
+| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/#fillclosedcurve_2)(Brush, PointF[], FillMode, float) | يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل PointF باستخدام وضع التعبئة المحدد والتوتر. |
+| [FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/#fillclosedcurve_5)(Brush, Point[], FillMode, float) | يملىء داخل منحنى السبلينغ الكاردينال المغلق المحدد بمصفوفة من هياكل Point باستخدام وضع التعبئة المحدد. |
+| [FillEllipse](../../system.drawing/graphics/fillellipse/#fillellipse_1)(Brush, RectangleF) | يملىء داخل إهليلج محدد بواسطة مستطيل محيط محدد بهيكل RectangleF. |
+| [FillEllipse](../../system.drawing/graphics/fillellipse/#fillellipse)(Brush, float, float, float, float) | يملىء داخل إهليلج محدد بواسطة مستطيل محيط يحدده زوج من الإحداثيات، العرض، والارتفاع. |
+| [FillPath](../../system.drawing/graphics/fillpath/)(Brush, GraphicsPath) | يملىء داخل الـGraphicsPath. |
+| [FillPie](../../system.drawing/graphics/fillpie/#fillpie_2)(Brush, Rectangle, float, float) | يملىء داخل قطاع فطيرة محدد بإهليلج يحدده هيكل Rectangle وخطين شعاعيين. |
+| [FillPie](../../system.drawing/graphics/fillpie/#fillpie_1)(Brush, float, float, float, float, float, float) | يملىء داخل قطاع فطيرة محدد بإهليلج يحدده زوج من الإحداثيات، العرض، الارتفاع، وخطين شعاعيين. |
+| [FillPie](../../system.drawing/graphics/fillpie/#fillpie)(Brush, int, int, int, int, int, int) | يملىء داخل قطاع فطيرة محدد بإهليلج يحدده زوج من الإحداثيات، العرض، الارتفاع، وخطين شعاعيين. |
+| [FillPolygon](../../system.drawing/graphics/fillpolygon/#fillpolygon)(Brush, PointF[]) | يملىء داخل مضلع محدد بمصفوفة من النقاط المحددة بهياكل PointF. |
+| [FillPolygon](../../system.drawing/graphics/fillpolygon/#fillpolygon_2)(Brush, Point[]) | يملىء داخل مضلع محدد بمصفوفة من النقاط المحددة بهياكل Point. |
+| [FillPolygon](../../system.drawing/graphics/fillpolygon/#fillpolygon_1)(Brush, PointF[], FillMode) | يملأ داخل مضلع معرف بمصفوفة من النقاط المحددة بواسطة هياكل PointF باستخدام وضع التعبئة المحدد. |
+| [FillPolygon](../../system.drawing/graphics/fillpolygon/#fillpolygon_3)(Brush, Point[], FillMode) | يملأ داخل مضلع معرف بمصفوفة من النقاط المحددة بواسطة هياكل Point باستخدام وضع التعبئة المحدد. |
+| [FillRectangle](../../system.drawing/graphics/fillrectangle/#fillrectangle_1)(Brush, RectangleF) | يملأ داخل مستطيل محدد بواسطة هيكل RectangleF. |
+| [FillRectangle](../../system.drawing/graphics/fillrectangle/#fillrectangle)(Brush, float, float, float, float) | يملأ داخل مستطيل محدد بواسطة زوج من الإحداثيات، وعرض، وارتفاع. |
+| [FillRectangles](../../system.drawing/graphics/fillrectangles/#fillrectangles)(Brush, RectangleF[]) | يملأ داخل مجموعة من المستطيلات المحددة بواسطة هياكل RectangleF. |
+| [FillRectangles](../../system.drawing/graphics/fillrectangles/#fillrectangles_1)(Brush, Rectangle[]) | يملأ داخل مجموعة من المستطيلات المحددة بواسطة هياكل Rectangle. |
+| [FillRegion](../../system.drawing/graphics/fillregion/)(Brush, Region) | يملأ داخل منطقة. |
+| [Flush](../../system.drawing/graphics/flush/#flush)() | يفرض تنفيذ جميع عمليات الرسومات المعلقة ويعود فورًا دون الانتظار لانتهاء العمليات. |
+| [Flush](../../system.drawing/graphics/flush/#flush_1)(FlushIntention) | يفرض تنفيذ جميع عمليات الرسومات المعلقة مع تحديد ما إذا كانت الطريقة تنتظر أو لا تنتظر، كما هو محدد، للعودة قبل انتهاء العمليات. |
+| [GetHdc](../../system.drawing/graphics/gethdc/)() | يحصل على مقبض سياق الجهاز المرتبط بهذا الكائن Graphics. |
+| [GetNearestColor](../../system.drawing/graphics/getnearestcolor/)(Color) | يحصل على أقرب لون إلى هيكل Color المحدد. |
+| [IntersectClip](../../system.drawing/graphics/intersectclip/#intersectclip)(Rectangle) | يقوم بتحديث منطقة القص لهذا الكائن Graphics إلى تقاطع منطقة القص الحالية والهيكل Rectangle المحدد. |
+| [IntersectClip](../../system.drawing/graphics/intersectclip/#intersectclip_1)(RectangleF) | يقوم بتحديث منطقة القص لهذا الكائن Graphics إلى تقاطع منطقة القص الحالية والهيكل RectangleF المحدد. |
+| [IntersectClip](../../system.drawing/graphics/intersectclip/#intersectclip_2)(Region) | يقوم بتحديث منطقة القص لهذا الكائن Graphics إلى تقاطع منطقة القص الحالية والمنطقة المحددة. |
+| [IsVisible](../../system.drawing/graphics/isvisible/#isvisible_4)(Point) | يشير إلى ما إذا كان هيكل Point المحدد موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics. |
+| [IsVisible](../../system.drawing/graphics/isvisible/#isvisible_5)(PointF) | يشير إلى ما إذا كان هيكل PointF المحدد موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics. |
+| [IsVisible](../../system.drawing/graphics/isvisible/#isvisible_6)(Rectangle) | يشير إلى ما إذا كان المستطيل المحدد بواسطة هيكل Rectangle موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics. |
+| [IsVisible](../../system.drawing/graphics/isvisible/#isvisible_7)(RectangleF) | يشير إلى ما إذا كان المستطيل المحدد بواسطة هيكل RectangleF موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics. |
+| [IsVisible](../../system.drawing/graphics/isvisible/#isvisible_2)(float, float) | يشير إلى ما إذا كانت النقطة المحددة بواسطة زوج من الإحداثيات موجودة داخل منطقة القص المرئية لهذا الكائن Graphics. |
+| [IsVisible](../../system.drawing/graphics/isvisible/#isvisible)(int, int) | يشير إلى ما إذا كانت النقطة المحددة بواسطة زوج من الإحداثيات موجودة داخل منطقة القص المرئية لهذا الكائن Graphics. |
+| [IsVisible](../../system.drawing/graphics/isvisible/#isvisible_3)(float, float, float, float) | يشير إلى ما إذا كان المستطيل المحدد بواسطة زوج من الإحداثيات وعرض وارتفاع موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics. |
+| [IsVisible](../../system.drawing/graphics/isvisible/#isvisible_1)(int, int, int, int) | يشير إلى ما إذا كان المستطيل المحدد بواسطة زوج من الإحداثيات وعرض وارتفاع موجودًا داخل منطقة القص المرئية لهذا الكائن Graphics. |
+| [MeasureCharacterRanges](../../system.drawing/graphics/measurecharacterranges/)(string, Font, RectangleF, StringFormat) | يحصل على مصفوفة من كائنات Region، كل منها يحد نطاقًا من مواضع الأحرف داخل السلسلة المحددة. |
+| [MeasureString](../../system.drawing/graphics/measurestring/#measurestring)(string, Font) | يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد. |
+| [MeasureString](../../system.drawing/graphics/measurestring/#measurestring_1)(string, Font, int) | يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد. |
+| [MeasureString](../../system.drawing/graphics/measurestring/#measurestring_4)(string, Font, SizeF) | يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد. |
+| [MeasureString](../../system.drawing/graphics/measurestring/#measurestring_2)(string, Font, int, StringFormat) | يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد وتنسيقها باستخدام StringFormat المحدد. |
+| [MeasureString](../../system.drawing/graphics/measurestring/#measurestring_3)(string, Font, PointF, StringFormat) | يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد وتنسيقها باستخدام StringFormat المحدد. |
+| [MeasureString](../../system.drawing/graphics/measurestring/#measurestring_5)(string, Font, SizeF, StringFormat) | يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد وتنسيقها باستخدام StringFormat المحدد. |
+| [MeasureString](../../system.drawing/graphics/measurestring/#measurestring_6)(string, Font, SizeF, StringFormat, out int, out int) | يقيس السلسلة المحددة عند رسمها باستخدام الخط المحدد وتنسيقها باستخدام StringFormat المحدد. |
+| [MultiplyTransform](../../system.drawing/graphics/multiplytransform/#multiplytransform)(Matrix) | يضرب التحويل العالمي لهذا الكائن Graphics بالمصفوفة المحددة. |
+| [MultiplyTransform](../../system.drawing/graphics/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | يضرب التحويل العالمي لهذا الكائن Graphics بالمصفوفة المحددة بالترتيب المحدد. |
+| [ReleaseHdc](../../system.drawing/graphics/releasehdc/#releasehdc)() | يطلق مقبض سياق الجهاز الذي تم الحصول عليه من استدعاء سابق لطريقة GetHdc لهذا Graphics. |
+| [ReleaseHdc](../../system.drawing/graphics/releasehdc/#releasehdc_1)(IntPtr) | يطلق مقبض سياق الجهاز الذي تم الحصول عليه من استدعاء سابق لطريقة GetHdc لهذا Graphics. |
+| [ResetClip](../../system.drawing/graphics/resetclip/)() | يعيد تعيين منطقة القص لهذا Graphics إلى منطقة لا نهائية. |
+| [ResetTransform](../../system.drawing/graphics/resettransform/)() | يعيد تعيين مصفوفة التحويل العالمية لهذا Graphics إلى مصفوفة الهوية. |
+| [Restore](../../system.drawing/graphics/restore/)(GraphicsState) | يعيد الحالة لهذا `Graphics` إلى الحالة التي يمثلها الـ [`GraphicsState`](../../system.drawing.drawing2d/graphicsstate/). |
+| [RotateTransform](../../system.drawing/graphics/rotatetransform/#rotatetransform)(float) | يطبق الدوران المحدد على مصفوفة التحويل لهذا Graphics. |
+| [RotateTransform](../../system.drawing/graphics/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | يطبق الدوران المحدد على مصفوفة التحويل لهذا Graphics بالترتيب المحدد. |
+| [Save](../../system.drawing/graphics/save/)() | يحفظ الحالة الحالية لهذا `Graphics` ويحدد الحالة المحفوظة باستخدام الـ [`GraphicsState`](../../system.drawing.drawing2d/graphicsstate/). |
+| [ScaleTransform](../../system.drawing/graphics/scaletransform/#scaletransform)(float, float) | يطبق عملية التحجيم المحددة على مصفوفة التحويل لهذا Graphics عن طريق إضافتها مسبقًا إلى مصفوفة تحويل الكائن. |
+| [ScaleTransform](../../system.drawing/graphics/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | يطبق عملية التحجيم المحددة على مصفوفة التحويل لهذا Graphics بالترتيب المحدد. |
+| [SetClip](../../system.drawing/graphics/setclip/#setclip_2)(Graphics) | يضبط منطقة القص لهذا `Graphics` إلى خاصية Clip للـ `Graphics` المحدد. |
+| [SetClip](../../system.drawing/graphics/setclip/#setclip)(GraphicsPath) | يضبط منطقة القص لهذا `Graphics` إلى الـ [`GraphicsPath`](../../system.drawing.drawing2d/graphicspath/) المحددة. |
+| [SetClip](../../system.drawing/graphics/setclip/#setclip_4)(Rectangle) | يضبط منطقة القص لهذا `Graphics` إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمستطيل المحدد بواسطة بنية [`Rectangle`](../rectangle/). |
+| [SetClip](../../system.drawing/graphics/setclip/#setclip_6)(RectangleF) | يضبط منطقة القص لهذا `Graphics` إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمستطيل المحدد بواسطة بنية [`RectangleF`](../rectanglef/). |
+| [SetClip](../../system.drawing/graphics/setclip/#setclip_3)(Graphics, CombineMode) | يضبط منطقة القص لهذا `Graphics` إلى نتيجة عملية الجمع المحددة بين منطقة القص الحالية وخاصية Clip للـ `Graphics` المحدد. |
+| [SetClip](../../system.drawing/graphics/setclip/#setclip_1)(GraphicsPath, CombineMode) | يضبط منطقة القص لهذا `Graphics` إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة [`GraphicsPath`](../../system.drawing.drawing2d/graphicspath/). |
+| [SetClip](../../system.drawing/graphics/setclip/#setclip_5)(Rectangle, CombineMode) | يضبط منطقة القص لهذا `Graphics` إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمستطيل المحدد بواسطة بنية [`Rectangle`](../rectangle/). |
+| [SetClip](../../system.drawing/graphics/setclip/#setclip_7)(RectangleF, CombineMode) | يضبط منطقة القص لهذا `Graphics` إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمستطيل المحدد بواسطة بنية [`RectangleF`](../rectanglef/). |
+| [SetClip](../../system.drawing/graphics/setclip/#setclip_8)(Region, CombineMode) | يضبط منطقة القص لهذا Graphics إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة. |
+| [TransformPoints](../../system.drawing/graphics/transformpoints/#transformpoints)(CoordinateSpace, CoordinateSpace, PointF[]) | يحوّل مصفوفة من النقاط من مساحة إحداثيات إلى أخرى باستخدام التحويلات العالمية والصفحية الحالية لهذا Graphics. |
+| [TransformPoints](../../system.drawing/graphics/transformpoints/#transformpoints_1)(CoordinateSpace, CoordinateSpace, Point[]) | يحوّل مصفوفة من النقاط من مساحة إحداثيات إلى أخرى باستخدام التحويلات العالمية والصفحية الحالية لهذا Graphics. |
+| [TranslateClip](../../system.drawing/graphics/translateclip/#translateclip_1)(float, float) | ينقل منطقة القص لهذا Graphics بمقدارات محددة في الاتجاهين الأفقي والرأسي. |
+| [TranslateClip](../../system.drawing/graphics/translateclip/#translateclip)(int, int) | ينقل منطقة القص لهذا Graphics بمقدارات محددة في الاتجاهين الأفقي والرأسي. |
+| [TranslateTransform](../../system.drawing/graphics/translatetransform/#translatetransform)(float, float) | يغيّر أصل نظام الإحداثيات عن طريق إضافة الترجمة المحددة مسبقًا إلى مصفوفة التحويل لهذا Graphics. |
+| [TranslateTransform](../../system.drawing/graphics/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | يغيّر أصل نظام الإحداثيات عن طريق تطبيق الترجمة المحددة على مصفوفة التحويل لهذا Graphics بالترتيب المحدد. |
 
-## أعضاء آخرون
+## الأعضاء الأخرى
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| delegate [DrawImageAbort](graphics.drawimageabort) | يوفر طريقة رد الاتصال لتقرير متى[`DrawImage`](./drawimage) يجب أن تلغي الطريقة التنفيذ قبل الأوان وتتوقف عن رسم صورة. |
-| delegate [EnumerateMetafileProc](graphics.enumeratemetafileproc) | يوفر طريقة رد الاتصال لـ[`EnumerateMetafile`](./enumeratemetafile) طريقة. |
+| delegate [DrawImageAbort](../../system.drawing/graphics.drawimageabort) | يوفر طريقة رد نداء لتحديد متى يجب أن تُلغي طريقة [`DrawImage`](./drawimage/) التنفيذ مبكرًا وتوقف رسم الصورة. |
+| delegate [EnumerateMetafileProc](../../system.drawing/graphics.enumeratemetafileproc) | يوفر طريقة رد نداء للطريقة [`EnumerateMetafile`](./enumeratemetafile/). |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing](../../system.drawing)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

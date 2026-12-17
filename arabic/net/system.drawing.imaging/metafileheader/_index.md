@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader
-second_title: Aspose.Drawing لمرجع NET API
-description: يحتوي على سمات ملفMetafile . غير قابل للوراثة.
+title: "الفئة MetafileHeader"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "الفئة System.Drawing.Imaging.MetafileHeader. تحتوي على سمات Metafile المرتبط. لا يمكن وراثتها"
 type: docs
-weight: 820
+weight: 810
 url: /ar/net/system.drawing.imaging/metafileheader/
 ---
 ## MetafileHeader class
 
-يحتوي على سمات ملفMetafile . غير قابل للوراثة.
+يحتوي على خصائص ملف Metafile المرتبط. غير قابل للوراثة.
 
 ```csharp
 public sealed class MetafileHeader
@@ -16,35 +16,35 @@ public sealed class MetafileHeader
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Bounds](../../system.drawing.imaging/metafileheader/bounds) { get; } | يحصل على أ[`Rectangle`](../../system.drawing/rectangle) الذي يحد المرتبطة[`Metafile`](../metafile) . |
-| [DpiX](../../system.drawing.imaging/metafileheader/dpix) { get; } | الحصول على دقة الوضوح الأفقية ، بالنقاط في البوصة ، لما يرتبط بها[`Metafile`](../metafile) . |
-| [DpiY](../../system.drawing.imaging/metafileheader/dpiy) { get; } | الحصول على الدقة الرأسية ، بالنقاط في البوصة ، لما يرتبط بها[`Metafile`](../metafile) . |
-| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize) { get; } | الحصول على الحجم بالبايت لملف التعريف المحسن بالإضافة إلى ملف الرأس. |
-| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix) { get; } | يحصل على دقة الوضوح المنطقية الأفقية ، بالنقاط في البوصة ، لما يرتبط بها[`Metafile`](../metafile) . |
-| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy) { get; } | الحصول على الدقة الرأسية المنطقية ، بالنقاط في البوصة ، للمرتبطة[`Metafile`](../metafile) . |
-| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize) { get; } | الحصول على الحجم المرتبط بالبايت[`Metafile`](../metafile) . |
-| [Type](../../system.drawing.imaging/metafileheader/type) { get; } | يحصل على نوع الملف المرتبط[`Metafile`](../metafile) |
-| [Version](../../system.drawing.imaging/metafileheader/version) { get; } | يحصل على رقم الإصدار المرتبط[`Metafile`](../metafile) . |
-| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader) { get; } | الحصول على ملف رأس ملف تعريف Windows (WMF) لملف[`Metafile`](../metafile) . |
+| [Bounds](../../system.drawing.imaging/metafileheader/bounds/) { get; } | يحصل على [`Rectangle`](../../system.drawing/rectangle/) الذي يحد الـ [`Metafile`](../metafile/) المرتبط. |
+| [DpiX](../../system.drawing.imaging/metafileheader/dpix/) { get; } | يحصل على الدقة الأفقية، بالنقاط في البوصة، للـ[`Metafile`](../metafile/) المرتبط. |
+| [DpiY](../../system.drawing.imaging/metafileheader/dpiy/) { get; } | يحصل على الدقة العمودية، بالنقاط في البوصة، للـ[`Metafile`](../metafile/) المرتبط. |
+| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize/) { get; } | يحصل على الحجم، بالبايت، للملف المتعدد الوسائط المحسّن بالإضافة إلى ملف الرأس. |
+| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix/) { get; } | يحصل على الدقة الأفقية المنطقية، بالنقاط في البوصة، للـ[`Metafile`](../metafile/) المرتبط. |
+| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy/) { get; } | يحصل على الدقة العمودية المنطقية، بالنقاط في البوصة، للـ[`Metafile`](../metafile/) المرتبط. |
+| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize/) { get; } | يحصل على الحجم، بالبايت، للـ[`Metafile`](../metafile/) المرتبط. |
+| [Type](../../system.drawing.imaging/metafileheader/type/) { get; } | يحصل على نوع الـ[`Metafile`](../metafile/) المرتبط |
+| [Version](../../system.drawing.imaging/metafileheader/version/) { get; } | يحصل على رقم الإصدار للـ[`Metafile`](../metafile/) المرتبط. |
+| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader/) { get; } | يحصل على ملف رأس ملف Windows metafile (WMF) للـ[`Metafile`](../metafile/) المرتبط. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay)() | إرجاع قيمة تشير إلى ما إذا كان الملف المرتبط[`Metafile`](../metafile) يعتمد على الجهاز. |
-| [IsEmf](../../system.drawing.imaging/metafileheader/isemf)() | إرجاع قيمة تشير إلى ما إذا كان الملف المرتبط[`Metafile`](../metafile) بتنسيق ملف تعريف Windows المحسن. |
-| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus)() | إرجاع قيمة تشير إلى ما إذا كان الملف المرتبط[`Metafile`](../metafile) بتنسيق ملف تعريف محسّن لـ Windows أو بتنسيق زائد ملف تعريف محسّن لـ Windows . |
-| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus)() | إرجاع قيمة تشير إلى ما إذا كان الملف المرتبط[`Metafile`](../metafile) بتنسيق زائد ملف تعريف محسّن لـ Windows . |
-| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual)() | إرجاع قيمة تشير إلى ما إذا كان الملف المرتبط[`Metafile`](../metafile) هو في تنسيق ملف التعريف Dual المحسن. يدعم هذا التنسيق كلاً من التنسيق المحسن والمحسن. |
-| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly)() | إرجاع قيمة تشير إلى ما إذا كان الملف المرتبط[`Metafile`](../metafile) يدعم تنسيق بالإضافة إلى ملف التعريف المحسن لـ Windows . |
-| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf)() | إرجاع قيمة تشير إلى ما إذا كان الملف المرتبط[`Metafile`](../metafile) بتنسيق Windows metafile . |
-| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable)() | إرجاع قيمة تشير إلى ما إذا كان الملف المرتبط[`Metafile`](../metafile)بتنسيق ملف تعريف قابل للتثبيت على نظام التشغيل Windows. |
+| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay/)() | يرجع قيمة تشير إلى ما إذا كان الـ[`Metafile`](../metafile/) المرتبط يعتمد على الجهاز. |
+| [IsEmf](../../system.drawing.imaging/metafileheader/isemf/)() | يرجع قيمة تشير إلى ما إذا كان الـ[`Metafile`](../metafile/) المرتبط بتنسيق Windows enhanced metafile. |
+| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus/)() | يرجع قيمة تشير إلى ما إذا كان الـ[`Metafile`](../metafile/) المرتبط بتنسيق Windows enhanced metafile أو بتنسيق Windows enhanced metafile plus. |
+| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus/)() | يرجع قيمة تشير إلى ما إذا كان الـ[`Metafile`](../metafile/) المرتبط بتنسيق Windows enhanced metafile plus. |
+| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual/)() | يعيد قيمة تشير إلى ما إذا كان الـ[`Metafile`](../metafile/) المرتبط في تنسيق Dual enhanced metafile. يدعم هذا التنسيق كلًا من التنسيق enhanced و التنسيق enhanced plus. |
+| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly/)() | يعيد قيمة تشير إلى ما إذا كان الـ[`Metafile`](../metafile/) المرتبط يدعم فقط تنسيق Windows enhanced metafile plus. |
+| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf/)() | يعيد قيمة تشير إلى ما إذا كان الـ[`Metafile`](../metafile/) المرتبط في تنسيق Windows metafile. |
+| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable/)() | يعيد قيمة تشير إلى ما إذا كان الـ[`Metafile`](../metafile/) المرتبط في تنسيق Windows placeable metafile. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing.Imaging](../../system.drawing.imaging)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

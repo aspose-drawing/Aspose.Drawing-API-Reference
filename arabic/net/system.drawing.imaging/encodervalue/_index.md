@@ -1,51 +1,51 @@
 ---
-title: EncoderValue
-second_title: Aspose.Drawing لمرجع NET API
-description: يُستخدم لتحديد قيمة المعلمة التي تم تمريرها إلى برنامج تشفير صور JPEG أو TIFF عند استخدام EncoderParameters أوEncoderParameters الأساليب .
+title: "التعداد EncoderValue"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "التعداد System.Drawing.Imaging.EncoderValue. يُستخدم لتحديد قيمة المعامل الممررة إلى مشفر صورة JPEG أو TIFF عند استخدام طرق EncoderParameters أو EncoderParameters"
 type: docs
-weight: 720
+weight: 710
 url: /ar/net/system.drawing.imaging/encodervalue/
 ---
 ## EncoderValue enumeration
 
-يُستخدم لتحديد قيمة المعلمة التي تم تمريرها إلى برنامج تشفير صور JPEG أو TIFF عند استخدام EncoderParameters) أوEncoderParameters) الأساليب .
+يُستخدم لتحديد قيمة المعامل التي يتم تمريرها إلى مشفر صورة JPEG أو TIFF عند استخدام طرق EncoderParameters) أو EncoderParameters).
 
 ```csharp
 public enum EncoderValue
 ```
 
-### قيم
+### القيم
 
-| اسم | قيمة | وصف |
+| الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| ColorTypeCMYK | `0` | غير مستخدم في GDI + الإصدار 1.0. |
-| ColorTypeYCCK | `1` | غير مستخدم في GDI + الإصدار 1.0. |
-| CompressionLZW | `2` | يحدد مخطط ضغط LZW. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة الضغط. |
-| CompressionCCITT3 | `3` | يحدد مخطط ضغط CCITT3. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة الضغط. |
-| CompressionCCITT4 | `4` | يحدد مخطط ضغط CCITT4. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة الضغط. |
-| CompressionRle | `5` | يحدد نظام ضغط RLE. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة الضغط. |
-| CompressionNone | `6` | لا يحدد أي ضغط. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة الضغط. |
-| ScanMethodInterlaced | `7` | غير مستخدم في GDI + الإصدار 1.0. |
-| ScanMethodNonInterlaced | `8` | غير مستخدم في GDI + الإصدار 1.0. |
-| VersionGif87 | `9` | غير مستخدم في GDI + الإصدار 1.0. |
-| VersionGif89 | `10` | غير مستخدم في GDI + الإصدار 1.0. |
-| RenderProgressive | `11` | غير مستخدم في GDI + الإصدار 1.0. |
-| RenderNonProgressive | `12` | غير مستخدم في GDI + الإصدار 1.0. |
-| TransformRotate90 | `13` | يحدد أن الصورة سيتم تدويرها في اتجاه عقارب الساعة بمقدار 90 درجة حول مركزها. يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة التحويل. |
-| TransformRotate180 | `14` | يحدد أن الصورة سيتم تدويرها 180 درجة حول مركزها. يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة التحويل. |
-| TransformRotate270 | `15` | يحدد أن الصورة سيتم تدويرها في اتجاه عقارب الساعة بمقدار 270 درجة حول مركزها. يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة التحويل. |
-| TransformFlipHorizontal | `16` | يحدد أن الصورة سيتم قلبها أفقيًا (حول المحور الرأسي). يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة التحويل. |
-| TransformFlipVertical | `17` | يحدد أن الصورة سيتم قلبها رأسيًا (حول المحور الأفقي). يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة التحويل. |
-| MultiFrame | `18` | يحدد أن الصورة بها أكثر من إطار (صفحة). يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة علامة الحفظ. |
-| LastFrame | `19` | يحدد الإطار الأخير في صورة متعددة الإطارات. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة علامة الحفظ. |
-| Flush | `20` | يحدد أنه يجب إغلاق ملف أو دفق متعدد الإطارات. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة علامة الحفظ. |
-| FrameDimensionTime | `21` | غير مستخدم في GDI + الإصدار 1.0. |
-| FrameDimensionResolution | `22` | غير مستخدم في GDI + الإصدار 1.0. |
-| FrameDimensionPage | `23` | يحدد أنه يجب إضافة إطار إلى بُعد الصفحة للصورة. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة علامة الحفظ. |
+| ColorTypeCMYK | `0` | غير مستخدم في GDI+ الإصدار 1.0. |
+| ColorTypeYCCK | `1` | غير مستخدم في GDI+ الإصدار 1.0. |
+| CompressionLZW | `2` | يحدد مخطط ضغط LZW. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة Compression. |
+| CompressionCCITT3 | `3` | يحدد مخطط ضغط CCITT3. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة compression. |
+| CompressionCCITT4 | `4` | يحدد مخطط ضغط CCITT4. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة compression. |
+| CompressionRle | `5` | يحدد مخطط ضغط RLE. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة compression. |
+| CompressionNone | `6` | يحدد عدم وجود ضغط. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة compression. |
+| ScanMethodInterlaced | `7` | غير مستخدم في GDI+ الإصدار 1.0. |
+| ScanMethodNonInterlaced | `8` | غير مستخدم في GDI+ الإصدار 1.0. |
+| VersionGif87 | `9` | غير مستخدم في GDI+ الإصدار 1.0. |
+| VersionGif89 | `10` | غير مستخدم في GDI+ الإصدار 1.0. |
+| RenderProgressive | `11` | غير مستخدم في GDI+ الإصدار 1.0. |
+| RenderNonProgressive | `12` | غير مستخدم في GDI+ الإصدار 1.0. |
+| TransformRotate90 | `13` | يحدد أن الصورة يجب أن تُدوَّر باتجاه عقارب الساعة 90 درجة حول مركزها. يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة transformation. |
+| TransformRotate180 | `14` | يحدد أن الصورة يجب أن تُدوَّر 180 درجة حول مركزها. يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة transformation. |
+| TransformRotate270 | `15` | يحدد أن الصورة يجب أن تُدوَّر باتجاه عقارب الساعة 270 درجة حول مركزها. يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة transformation. |
+| TransformFlipHorizontal | `16` | يحدد أن الصورة يجب أن تُقلب أفقيًا (حول المحور العمودي). يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة transformation. |
+| TransformFlipVertical | `17` | يحدد أن الصورة يجب أن تُقلب عموديًا (حول المحور الأفقي). يمكن تمريره إلى مشفر JPEG كمعامل ينتمي إلى فئة transformation. |
+| MultiFrame | `18` | يحدد أن الصورة تحتوي على أكثر من إطار (صفحة). يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة save flag. |
+| LastFrame | `19` | يحدد الإطار الأخير في صورة متعددة الإطارات. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة save flag. |
+| Flush | `20` | يحدد أنه يجب إغلاق ملف أو تدفق متعدد الإطارات. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة save flag. |
+| FrameDimensionTime | `21` | غير مستخدم في GDI+ الإصدار 1.0. |
+| FrameDimensionResolution | `22` | غير مستخدم في GDI+ الإصدار 1.0. |
+| FrameDimensionPage | `23` | يحدد أنه يجب إضافة إطار إلى أبعاد الصفحة لصورة. يمكن تمريره إلى مشفر TIFF كمعامل ينتمي إلى فئة save flag. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing.Imaging](../../system.drawing.imaging)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

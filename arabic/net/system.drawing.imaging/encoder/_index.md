@@ -1,49 +1,49 @@
 ---
-title: Encoder
-second_title: Aspose.Drawing لمرجع NET API
-description: أنEncoder يقوم الكائن بتغليف المعرف الفريد العام GUID الذي يحدد فئة معلمة أداة ترميز الصورة.
+title: "الفئة Encoder"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "الفئة System.Drawing.Imaging.Encoder. كائن Encoder يُغلف معرفًا فريدًا عالميًا GUID يحدد فئة معامل مشفر الصورة"
 type: docs
-weight: 690
+weight: 680
 url: /ar/net/system.drawing.imaging/encoder/
 ---
 ## Encoder class
 
-أنEncoder يقوم الكائن بتغليف المعرف الفريد العام (GUID) الذي يحدد فئة معلمة أداة ترميز الصورة.
+كائن Encoder يضم معرفًا فريدًا عالميًا (GUID) يحدد فئة معلمة مشفر الصورة.
 
 ```csharp
 public sealed class Encoder
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Encoder](encoder)(Guid) | يقوم بتهيئة مثيل جديد لملف[`Encoder`](../encoder) فئة من المعرف الفريد العام المحدد (GUID) . يحدد GUID فئة معلمة وحدة تشفير الصور. |
+| [Encoder](encoder/)(Guid) | يُنشئ نسخة جديدة من الفئة `Encoder` باستخدام المعرف الفريد العالمي المحدد (GUID). يحدد GUID فئة معامل مشفر الصورة. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Guid](../../system.drawing.imaging/encoder/guid) { get; } | يحصل على معرّف فريد عالميًا (GUID) يعرّف فئة معلمة وحدة تشفير الصور. |
+| [Guid](../../system.drawing.imaging/encoder/guid/) { get; } | يحصل على معرف فريد عالمي (GUID) يحدد فئة معامل مشفر الصورة. |
 
-## مجالات
+## الحقول
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| static readonly [ChrominanceTable](../../system.drawing.imaging/encoder/chrominancetable) | أنEncoder الكائن الذي تمت تهيئته باستخدام المعرف الفريد العام لفئة معلمة جدول التلوين. |
-| static readonly [ColorDepth](../../system.drawing.imaging/encoder/colordepth) | أنEncoder كائن تمت تهيئته باستخدام المعرف الفريد العام لفئة معلمة عمق اللون . |
-| static readonly [Compression](../../system.drawing.imaging/encoder/compression) | أنEncoder الكائن الذي تمت تهيئته باستخدام المعرف الفريد العام لفئة المعلمة compression . |
-| static readonly [LuminanceTable](../../system.drawing.imaging/encoder/luminancetable) | يمثل ملفEncoder كائن تمت تهيئته باستخدام المعرف الفريد العام لفئة معلمة جدول النصوع. |
-| static readonly [Quality](../../system.drawing.imaging/encoder/quality) | يمثل ملفEncoder الكائن الذي تمت تهيئته باستخدام المعرف الفريد العام لفئة معلمة الجودة. |
-| static readonly [RenderMethod](../../system.drawing.imaging/encoder/rendermethod) | يمثل ملفEncoder الكائن الذي تمت تهيئته باستخدام المعرف الفريد العام لفئة معلمة أسلوب العرض. |
-| static readonly [SaveFlag](../../system.drawing.imaging/encoder/saveflag) | يمثل ملفEncoderالكائن الذي تمت تهيئته باستخدام المعرف الفريد العام لفئة معلمة علامة الحفظ. |
-| static readonly [ScanMethod](../../system.drawing.imaging/encoder/scanmethod) | يمثل ملفEncoder كائن تمت تهيئته باستخدام المعرف الفريد العام لفئة معلمة طريقة المسح . |
-| static readonly [Transformation](../../system.drawing.imaging/encoder/transformation) | يمثل ملفEncoder الكائن الذي تمت تهيئته باستخدام المعرف الفريد العام لفئة معلمة التحويل. |
-| static readonly [Version](../../system.drawing.imaging/encoder/version) | يمثل ملفEncoderالكائن الذي تمت تهيئته باستخدام المعرف الفريد العام لفئة معلمة الإصدار. |
+| static readonly [ChrominanceTable](../../system.drawing.imaging/encoder/chrominancetable/) | كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل جدول التشبع اللوني. |
+| static readonly [ColorDepth](../../system.drawing.imaging/encoder/colordepth/) | كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل عمق اللون. |
+| static readonly [Compression](../../system.drawing.imaging/encoder/compression/) | كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل الضغط. |
+| static readonly [LuminanceTable](../../system.drawing.imaging/encoder/luminancetable/) | يمثل كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل جدول الإضاءة. |
+| static readonly [Quality](../../system.drawing.imaging/encoder/quality/) | يمثل كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل الجودة. |
+| static readonly [RenderMethod](../../system.drawing.imaging/encoder/rendermethod/) | يمثل كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل طريقة العرض. |
+| static readonly [SaveFlag](../../system.drawing.imaging/encoder/saveflag/) | يمثل كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل علامة الحفظ. |
+| static readonly [ScanMethod](../../system.drawing.imaging/encoder/scanmethod/) | يمثل كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل طريقة الفحص. |
+| static readonly [Transformation](../../system.drawing.imaging/encoder/transformation/) | يمثل كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل التحويل. |
+| static readonly [Version](../../system.drawing.imaging/encoder/version/) | يمثل كائن Encoder يتم تهيئته باستخدام المعرف الفريد العالمي لفئة معامل الإصدار. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing.Imaging](../../system.drawing.imaging)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

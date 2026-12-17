@@ -1,200 +1,200 @@
 ---
-title: Icon
-second_title: Aspose.Drawing لمرجع NET API
-description: يقوم بتهيئة مثيل جديد لملفIconsystem.drawing/icon فئة من اسم الملف المحدد.
+title: "Icon.Icon"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "منشئ Icon. يهيئ مثيلاً جديدًا من فئة Icon من اسم الملف المحدد"
 type: docs
 weight: 10
 url: /ar/net/system.drawing/icon/icon/
 ---
 ## Icon(string) {#constructor_5}
 
-يقوم بتهيئة مثيل جديد لملف[`Icon`](../../icon) فئة من اسم الملف المحدد.
+يهيئ مثيلاً جديدًا من فئة [`Icon`](../) من اسم الملف المحدد.
 
 ```csharp
 public Icon(string fileName)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | String | الملف المراد تحميل ملفIcon من. |
+| fileName | String | الملف الذي سيتم تحميل Icon منه. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Icon](../../icon)
-* مساحة الاسم [System.Drawing](../../icon)
-* المجسم [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream) {#constructor_2}
 
-يقوم بتهيئة مثيل جديد لملف[`Icon`](../../icon) فئة من دفق البيانات المحدد.
+يهيئ مثيلاً جديدًا من فئة [`Icon`](../) من تدفق البيانات المحدد.
 
 ```csharp
 public Icon(Stream stream)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | دفق البيانات الذي يتم من خلاله تحميل ملفIcon. |
+| stream | Stream | تدفق البيانات الذي سيتم تحميل Icon منه. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Icon](../../icon)
-* مساحة الاسم [System.Drawing](../../icon)
-* المجسم [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, Size) {#constructor_7}
 
-يقوم بتهيئة مثيل جديد لملف[`Icon`](../../icon) فئة بالحجم المحدد من الملف المحدد.
+يهيئ مثيلاً جديدًا من فئة [`Icon`](../) بالحجم المحدد من الملف المحدد.
 
 ```csharp
 public Icon(string fileName, Size size)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | String | اسم ومسار الملف الذي يحتوي على بيانات الرمز. |
-| size | Size | الحجم المطلوب للرمز. |
+| fileName | String | الاسم والمسار إلى الملف الذي يحتوي على بيانات الأيقونة. |
+| الحجم | Size | الحجم المطلوب للأيقونة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Size](../../size)
-* class [Icon](../../icon)
-* مساحة الاسم [System.Drawing](../../icon)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, Size) {#constructor_1}
 
-يقوم بتهيئة مثيل جديد لملف[`Icon`](../../icon) فئة ومحاولات العثور على إصدار من الرمز يطابق الحجم المطلوب.
+يهيئ مثيلاً جديدًا من فئة [`Icon`](../) ويحاول العثور على نسخة من الأيقونة تتطابق مع الحجم المطلوب.
 
 ```csharp
 public Icon(Icon original, Size size)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| original | Icon | الIcon يتم من خلاله تحميل الرمز الجديد الحجم. |
-| size | Size | أSizeالهيكل الذي يحدد ارتفاع وعرض الجديدIcon. |
+| original | Icon | الأيقونة التي سيتم تحميل الأيقونة ذات الحجم الجديد منها. |
+| الحجم | Size | هيكل Size يحدد الارتفاع والعرض للأيقونة الجديدة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Size](../../size)
-* class [Icon](../../icon)
-* مساحة الاسم [System.Drawing](../../icon)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Type, string) {#constructor_8}
 
-يقوم بتهيئة مثيل جديد لملف[`Icon`](../../icon) فئة من مورد في التجميع المحدد.
+يهيئ مثيلاً جديدًا من فئة [`Icon`](../) من مورد في التجميع المحدد.
 
 ```csharp
 public Icon(Type type, string resource)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| type | Type | أType التي تحدد التجميع الذي سيتم البحث فيه عن المورد. |
-| resource | String | اسم المورد المراد تحميله. |
+| نوع | نوع | نوع يحدد التجميع الذي يجب البحث عن المورد فيه. |
+| المورد | String | اسم المورد للتحميل. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Icon](../../icon)
-* مساحة الاسم [System.Drawing](../../icon)
-* المجسم [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, Size) {#constructor_4}
 
-يقوم بتهيئة مثيل جديد لملف[`Icon`](../../icon) فئة بالحجم المحدد من الدفق المحدد.
+يهيئ مثيلاً جديدًا من فئة [`Icon`](../) بالحجم المحدد من التدفق المحدد.
 
 ```csharp
 public Icon(Stream stream, Size size)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | الدفق الذي يحتوي على بيانات الرمز. |
-| size | Size | الحجم المطلوب للرمز. |
+| stream | Stream | التدفق الذي يحتوي على بيانات الأيقونة. |
+| الحجم | Size | الحجم المطلوب للأيقونة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Size](../../size)
-* class [Icon](../../icon)
-* مساحة الاسم [System.Drawing](../../icon)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, int, int) {#constructor_6}
 
-يقوم بتهيئة مثيل جديد لملف[`Icon`](../../icon) فئة بالعرض والارتفاع المحددين من الملف المحدد.
+يهيئ مثيلاً جديدًا من فئة [`Icon`](../) بالعرض والارتفاع المحددين من الملف المحدد.
 
 ```csharp
 public Icon(string fileName, int width, int height)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | String | اسم ومسار الملف الذي يحتوي على ملحقIcon بيانات. |
-| width | Int32 | العرض المطلوب لملفIcon. |
-| height | Int32 | الارتفاع المطلوب منIcon. |
+| fileName | String | الاسم والمسار إلى الملف الذي يحتوي على بيانات Icon. |
+| العرض | Int32 | العرض المطلوب للأيقونة. |
+| الارتفاع | Int32 | الارتفاع المطلوب للأيقونة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Icon](../../icon)
-* مساحة الاسم [System.Drawing](../../icon)
-* المجسم [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, int, int) {#constructor}
 
-يقوم بتهيئة مثيل جديد لملف[`Icon`](../../icon) فئة ومحاولات العثور على نسخة من الرمز يطابق الحجم المطلوب ..
+يهيئ مثيلاً جديدًا من فئة [`Icon`](../) ويحاول العثور على نسخة من الأيقونة تتطابق مع الحجم المطلوب..
 
 ```csharp
 public Icon(Icon original, int width, int height)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| original | Icon | الأيقونة المراد تحميل الحجم المختلف منها. |
-| width | Int32 | عرض الأيقونة الجديدة. |
-| height | Int32 | ارتفاع الأيقونة الجديدة. |
+| original | Icon | الأيقونة التي سيتم تحميل الحجم المختلف منها. |
+| العرض | Int32 | عرض الأيقونة الجديدة. |
+| الارتفاع | Int32 | ارتفاع الأيقونة الجديدة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Icon](../../icon)
-* مساحة الاسم [System.Drawing](../../icon)
-* المجسم [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, int, int) {#constructor_3}
 
-يقوم بتهيئة مثيل جديد لملف[`Icon`](../../icon) فئة من دفق البيانات المحدد وبالعرض والارتفاع المحددين.
+يُنشئ نسخة جديدة من الفئة [`Icon`](../) من دفق البيانات المحدد ومع العرض والارتفاع المحددين.
 
 ```csharp
 public Icon(Stream stream, int width, int height)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | دفق البيانات الذي سيتم تحميل الرمز منه. |
-| width | Int32 | عرض الرمز بالبكسل. |
-| height | Int32 | ارتفاع الرمز بالبكسل. |
+| stream | Stream | دفق البيانات الذي يتم منه تحميل الأيقونة. |
+| العرض | Int32 | العرض، بوحدات البكسل، للأيقونة. |
+| الارتفاع | Int32 | الارتفاع، بوحدات البكسل، للأيقونة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Icon](../../icon)
-* مساحة الاسم [System.Drawing](../../icon)
-* المجسم [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,0 +1,33 @@
+---
+title: "GraphicsPathIterator.Enumerate"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة GraphicsPathIterator. تنسخ خاصية GraphicsPath.PathPoints ومصفوفات خاصية GraphicsPath.PathTypes للـ GraphicsPath المرتبط إلى المصفوفتين المحددتين."
+type: docs
+weight: 60
+url: /ar/net/aspose.drawing.drawing2d/graphicspathiterator/enumerate/
+---
+## GraphicsPathIterator.Enumerate method
+
+تنسخ خاصية GraphicsPath.PathPoints ومصفوفات خاصية GraphicsPath.PathTypes للـ [`GraphicsPath`](../../graphicspath/) المرتبط إلى المصفوفتين المحددتين.
+
+```csharp
+public int Enumerate(ref PointF[] points, ref byte[] types)
+```
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| نقاط | PointF[]& | عند الإرجاع، يحتوي على مصفوفة من هياكل System.Drawing.PointF التي تمثل النقاط في المسار. |
+| أنواع | Byte[]& | عند الإرجاع، يحتوي على مصفوفة من البايتات التي تمثل أنواع النقاط في المسار. |
+
+### قيمة الإرجاع
+
+عدد النقاط المنقولة.
+
+### انظر أيضًا
+
+* struct [PointF](../../../aspose.drawing/pointf/)
+* class [GraphicsPathIterator](../)
+* namespace [Aspose.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+
