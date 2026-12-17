@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkOliveGreen
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το σκούρο πράσινο της ελιάςPen .
+title: "Pens.DarkOliveGreen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το στυλό dark olive green"
 type: docs
 weight: 290
 url: /el/net/system.drawing/pens/darkolivegreen/
 ---
 ## Pens.DarkOliveGreen property
 
-Παίρνει το σκούρο πράσινο της ελιάςPen .
+Λαμβάνει το σκούρο ελαιοπράσινο Pen.
 
 ```csharp
 public static Pen DarkOliveGreen { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το σκούρο λαδίPen .
+Το στυλό dark olive green.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

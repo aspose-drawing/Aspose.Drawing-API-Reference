@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.ScaleTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: TextureBrush μέθοδος. Κλιμακώνει τον τοπικό γεωμετρικό μετασχηματισμό αυτούTextureBrush αντικείμενο με τα καθορισμένα ποσά. Αυτή η μέθοδος προϋποθέτει τον πίνακα κλιμάκωσης στον μετασχηματισμό.
+title: "TextureBrush.ScaleTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος TextureBrush. Κλιμακώνει τη τοπική γεωμετρική μετασχηματισμό του αντικειμένου TextureBrush κατά τα καθορισμένα ποσά. Αυτή η μέθοδος προσθέτει τον πίνακα κλιμάκωσης στον μετασχηματισμό."
 type: docs
 weight: 90
 url: /el/net/system.drawing/texturebrush/scaletransform/
 ---
 ## ScaleTransform(float, float) {#scaletransform}
 
-Κλιμακώνει τον τοπικό γεωμετρικό μετασχηματισμό αυτούTextureBrush αντικείμενο με τα καθορισμένα ποσά. Αυτή η μέθοδος προϋποθέτει τον πίνακα κλιμάκωσης στον μετασχηματισμό.
+Κλιμακώνει τη τοπική γεωμετρική μετασχηματισμό αυτού του αντικειμένου TextureBrush κατά τα καθορισμένα ποσά. Αυτή η μέθοδος προσθέτει τον πίνακα κλιμάκωσης στον μετασχηματισμό.
 
 ```csharp
 public void ScaleTransform(float sx, float sy)
@@ -16,20 +16,20 @@ public void ScaleTransform(float sx, float sy)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| sx | Single | Το ποσό κατά το οποίο θα κλιμακωθεί ο μετασχηματισμός προς την κατεύθυνση x. |
-| sy | Single | Το ποσό κατά το οποίο θα κλιμακωθεί ο μετασχηματισμός προς την κατεύθυνση y. |
+| sx | Single | Το ποσό κατά το οποίο κλιμακώνεται ο μετασχηματισμός στην κατεύθυνση x. |
+| sy | Single | Το ποσό κατά το οποίο κλιμακώνεται ο μετασχηματισμός στην κατεύθυνση y. |
 
 ### Δείτε επίσης
 
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ScaleTransform(float, float, MatrixOrder) {#scaletransform_1}
 
-Κλιμακώνει τον τοπικό γεωμετρικό μετασχηματισμό αυτούTextureBrush αντικείμενο με τα καθορισμένα ποσά με την καθορισμένη σειρά.
+Κλιμακώνει τη τοπική γεωμετρική μετασχηματισμό αυτού του αντικειμένου TextureBrush κατά τα καθορισμένα ποσά με την καθορισμένη σειρά.
 
 ```csharp
 public void ScaleTransform(float sx, float sy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void ScaleTransform(float sx, float sy, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| sx | Single | Το ποσό κατά το οποίο θα κλιμακωθεί ο μετασχηματισμός προς την κατεύθυνση x. |
-| sy | Single | Το ποσό κατά το οποίο θα κλιμακωθεί ο μετασχηματισμός προς την κατεύθυνση y. |
-| order | MatrixOrder | ΕΝΑMatrixOrder απαρίθμηση που καθορίζει εάν θα προσαρτηθεί ή θα προστεθεί ο πίνακας κλιμάκωσης. |
+| sx | Single | Το ποσό κατά το οποίο κλιμακώνεται ο μετασχηματισμός στην κατεύθυνση x. |
+| sy | Single | Το ποσό κατά το οποίο κλιμακώνεται ο μετασχηματισμός στην κατεύθυνση y. |
+| τάξη | MatrixOrder | Μια απαρίθμηση MatrixOrder που καθορίζει αν θα προσαρτηθεί ή θα προταθεί ο πίνακας κλιμάκωσης. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

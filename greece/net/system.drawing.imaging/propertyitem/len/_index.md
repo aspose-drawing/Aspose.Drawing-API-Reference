@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Len
-second_title: Aspose.Drawing for .NET API Reference
-description: PropertyItem ιδιοκτησία. Λαμβάνει ή ορίζει το μήκος σε byte τουValue ιδιοκτησία.
+title: "PropertyItem.Len"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PropertyItem. Αποκτά ή ορίζει το μήκος σε byte της ιδιότητας Value"
 type: docs
 weight: 20
 url: /el/net/system.drawing.imaging/propertyitem/len/
 ---
 ## PropertyItem.Len property
 
-Λαμβάνει ή ορίζει το μήκος (σε byte) του[`Value`](../value/) ιδιοκτησία.
+Αποκτά ή ορίζει το μήκος (σε byte) της ιδιότητας [`Value`](../value/).
 
 ```csharp
 public int Len { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένας ακέραιος που αντιπροσωπεύει το μήκος (σε byte) του[`Value`](../value/) πίνακα byte.
+Ένας ακέραιος που αντιπροσωπεύει το μήκος (σε byte) του πίνακα byte [`Value`](../value/).
 
 ### Δείτε επίσης
 
 * class [PropertyItem](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../propertyitem/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

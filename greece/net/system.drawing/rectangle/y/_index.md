@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Y
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle ιδιοκτησία. Λαμβάνει ή ορίζει τη συντεταγμένη y της επάνω αριστερής γωνίας αυτής της δομής ορθογωνίου.
+title: "Rectangle.Y"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Rectangle. Λαμβάνει ή ορίζει τη συντεταγμένη y της πάνω αριστερής γωνίας αυτής της δομής Rectangle."
 type: docs
 weight: 200
 url: /el/net/system.drawing/rectangle/y/
 ---
 ## Rectangle.Y property
 
-Λαμβάνει ή ορίζει τη συντεταγμένη y της επάνω αριστερής γωνίας αυτής της δομής ορθογωνίου.
+Λαμβάνει ή ορίζει τη συντεταγμένη y της επάνω αριστερής γωνίας αυτής της δομής Rectangle.
 
 ```csharp
 public int Y { get; set; }
@@ -17,7 +17,7 @@ public int Y { get; set; }
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

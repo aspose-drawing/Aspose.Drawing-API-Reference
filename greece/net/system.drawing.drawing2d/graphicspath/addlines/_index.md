@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.AddLines
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath μέθοδος. Προσθέτει μια σειρά από συνδεδεμένα τμήματα γραμμής στο τέλος αυτούGraphicsPath .
+title: "GraphicsPath.AddLines"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPath. Προσθέτει μια σειρά από συνδεδεμένα τμήματα γραμμής στο τέλος αυτού του GraphicsPath."
 type: docs
 weight: 140
 url: /el/net/system.drawing.drawing2d/graphicspath/addlines/
 ---
 ## AddLines(PointF[]) {#addlines}
 
-Προσθέτει μια σειρά από συνδεδεμένα τμήματα γραμμής στο τέλος αυτούGraphicsPath .
+Προσθέτει μια σειρά συνδεδεμένων τμημάτων γραμμής στο τέλος αυτού του GraphicsPath.
 
 ```csharp
 public void AddLines(PointF[] points)
@@ -16,20 +16,20 @@ public void AddLines(PointF[] points)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| points | PointF[] | Μια σειρά απόPointFδομές που αντιπροσωπεύουν τα σημεία που ορίζουν τα τμήματα γραμμής που πρέπει να προστεθούν. |
+| σημεία | PointF[] | Μια σειρά από δομές PointF που αντιπροσωπεύει τα σημεία που ορίζουν τα τμήματα γραμμής προς προσθήκη. |
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddLines(Point[]) {#addlines_1}
 
-Προσθέτει μια σειρά από συνδεδεμένα τμήματα γραμμής στο τέλος αυτούGraphicsPath .
+Προσθέτει μια σειρά συνδεδεμένων τμημάτων γραμμής στο τέλος αυτού του GraphicsPath.
 
 ```csharp
 public void AddLines(Point[] points)
@@ -37,13 +37,13 @@ public void AddLines(Point[] points)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| points | Point[] | Μια σειρά απόPoint δομές που αντιπροσωπεύουν τα σημεία που ορίζουν τα τμήματα γραμμής που πρέπει να προστεθούν. |
+| σημεία | Point[] | Μια σειρά από δομές Point που αντιπροσωπεύει τα σημεία που ορίζουν τα τμήματα γραμμής προς προσθήκη. |
 
 ### Δείτε επίσης
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumSeaGreen
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μέτριο πράσινοPen .
+title: "Pens.MediumSeaGreen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το Pen medium sea green"
 type: docs
 weight: 860
 url: /el/net/system.drawing/pens/mediumseagreen/
 ---
 ## Pens.MediumSeaGreen property
 
-Παίρνει το μέτριο πράσινοPen .
+Λαμβάνει το μεσαίο θαλασσινό πράσινο Πένα.
 
 ```csharp
 public static Pen MediumSeaGreen { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μέτριο θαλασσινό πράσινοPen .
+Το Pen medium sea green.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

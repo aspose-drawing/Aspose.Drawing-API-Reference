@@ -1,14 +1,14 @@
 ---
-title: Metered.SetMeteredKey
-second_title: Aspose.Drawing for .NET API Reference
-description: Metered μέθοδος. Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί
+title: "Metered.SetMeteredKey"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Metered. Ορίζει το δημόσιο και ιδιωτικό κλειδί του metered"
 type: docs
 weight: 30
 url: /el/net/aspose.drawing/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί
+Ορίζει το δημόσιο και ιδιωτικό κλειδί μετρητή
 
 ```csharp
 public void SetMeteredKey(string publicKey, string privateKey)
@@ -22,7 +22,7 @@ public void SetMeteredKey(string publicKey, string privateKey)
 ### Δείτε επίσης
 
 * class [Metered](../)
-* χώρος ονομάτων [Aspose.Drawing](../../metered/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

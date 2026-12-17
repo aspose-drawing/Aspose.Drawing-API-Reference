@@ -1,14 +1,14 @@
 ---
-title: Region.Exclude
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Ενημερώνει αυτόRegion να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνεται με το που έχει καθοριστείRectangleF δομή.
+title: "Region.Exclude"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Ενημερώνει αυτό το Region ώστε να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνει τη δομή RectangleF που έχει καθοριστεί."
 type: docs
 weight: 60
 url: /el/net/system.drawing/region/exclude/
 ---
 ## Exclude(RectangleF) {#exclude_2}
 
-Ενημερώνει αυτόRegion να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνεται με το που έχει καθοριστείRectangleF δομή.
+Ενημερώνει αυτό το Region ώστε να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνει τη καθορισμένη δομή RectangleF.
 
 ```csharp
 public void Exclude(RectangleF rect)
@@ -16,20 +16,20 @@ public void Exclude(RectangleF rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | οRectangleF δομή για να εξαιρεθεί από αυτόRegion. |
+| rect | RectangleF | Η δομή RectangleF για εξαίρεση από αυτό το Region. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Rectangle) {#exclude_1}
 
-Ενημερώνει αυτόRegion να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνεται με το καθορισμένοRectangle δομή.
+Ενημερώνει αυτό το Region ώστε να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνει τη καθορισμένη δομή Rectangle.
 
 ```csharp
 public void Exclude(Rectangle rect)
@@ -37,20 +37,20 @@ public void Exclude(Rectangle rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | οRectangle δομή για να εξαιρεθεί από αυτόRegion. |
+| rect | Rectangle | Η δομή Rectangle για εξαίρεση από αυτό το Region. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(GraphicsPath) {#exclude}
 
-Ενημερώνει αυτόRegion να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνεται με το που έχει καθοριστείGraphicsPath .
+Ενημερώνει αυτό το Region ώστε να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνει το καθορισμένο GraphicsPath.
 
 ```csharp
 public void Exclude(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Exclude(GraphicsPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | GraphicsPath | οGraphicsPath για να εξαιρεθεί από αυτόRegion. |
+| path | GraphicsPath | Το GraphicsPath για εξαίρεση από αυτό το Region. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Region) {#exclude_3}
 
-Ενημερώνει αυτόRegion να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνεται με το καθορισμένοRegion .
+Ενημερώνει αυτό το Region ώστε να περιέχει μόνο το τμήμα του εσωτερικού του που δεν τέμνει το καθορισμένο Region.
 
 ```csharp
 public void Exclude(Region region)
@@ -79,12 +79,12 @@ public void Exclude(Region region)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| region | Region | οRegion για να εξαιρεθεί από αυτόRegion. |
+| region | Region | Το Region για εξαίρεση από αυτό το Region. |
 
 ### Δείτε επίσης
 
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

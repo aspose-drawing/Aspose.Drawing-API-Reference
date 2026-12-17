@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Inflate
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF μέθοδος. Δημιουργεί και επιστρέφει ένα διογκωμένο αντίγραφο του καθορισμένουRectangleF δομή. Το αντίγραφο διογκώνεται κατά το καθορισμένο ποσό. Το αρχικό ορθογώνιο παραμένει αμετάβλητο.
+title: "RectangleF.Inflate"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος RectangleF. Δημιουργεί και επιστρέφει ένα φουσκωμένο αντίγραφο της συγκεκριμένης δομής RectangleF. Το αντίγραφο φουσκώνεται κατά το καθορισμένο ποσό. Το αρχικό ορθογώνιο παραμένει αμετάβλητο."
 type: docs
 weight: 40
 url: /el/net/system.drawing/rectanglef/inflate/
 ---
 ## Inflate(RectangleF, float, float)
 
-Δημιουργεί και επιστρέφει ένα διογκωμένο αντίγραφο του καθορισμένουRectangleF δομή. Το αντίγραφο διογκώνεται κατά το καθορισμένο ποσό. Το αρχικό ορθογώνιο παραμένει αμετάβλητο.
+Δημιουργεί και επιστρέφει ένα διογκωμένο αντίγραφο της συγκεκριμένης δομής RectangleF. Το αντίγραφο διογκώνεται κατά το καθορισμένο ποσό. Το αρχικό ορθογώνιο παραμένει αμετάβλητο.
 
 ```csharp
 public static RectangleF Inflate(RectangleF rect, float x, float y)
@@ -16,25 +16,25 @@ public static RectangleF Inflate(RectangleF rect, float x, float y)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | οRectangleF να αντιγραφεί. Αυτό το ορθογώνιο δεν έχει τροποποιηθεί. |
-| x | Single | Το ποσό για να φουσκώσει το αντίγραφο του ορθογωνίου οριζόντια. |
-| y | Single | Το ποσό για να φουσκώσει το αντίγραφο του ορθογωνίου κατακόρυφα. |
+| rect | RectangleF | Η RectangleF που θα αντιγραφεί. Αυτό το ορθογώνιο δεν τροποποιείται. |
+| x | Single | Το ποσό για φούσκωμα του αντιγράφου του ορθογωνίου οριζόντια. |
+| y | Single | Το ποσό για φούσκωμα του αντιγράφου του ορθογωνίου κάθετα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το φουσκωμένοRectangleF.
+Το φουσκωμένο RectangleF.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(float, float) {#inflate}
 
-Φουσκώνει αυτόRectangleF δομή κατά το καθορισμένο ποσό.
+Μεγεθύνει αυτή τη δομή RectangleF κατά το καθορισμένο ποσό.
 
 ```csharp
 public void Inflate(float x, float y)
@@ -42,20 +42,20 @@ public void Inflate(float x, float y)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Single | Το ποσό για να φουσκώσει αυτόRectangleF δομή οριζόντια. |
-| y | Single | Το ποσό για να φουσκώσει αυτόRectangleF δομή κατακόρυφα. |
+| x | Single | Το ποσό για να φουσκώσει αυτή η δομή RectangleF οριζόντια. |
+| y | Single | Το ποσό για να φουσκώσει αυτή η δομή RectangleF κάθετα. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(SizeF) {#inflate_1}
 
-Φουσκώνει αυτόRectangleF κατά το καθορισμένο ποσό.
+Μεγεθύνει αυτό το RectangleF κατά το καθορισμένο ποσό.
 
 ```csharp
 public void Inflate(SizeF size)
@@ -63,13 +63,13 @@ public void Inflate(SizeF size)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| size | SizeF | Το ποσό για να φουσκώσει αυτό το ορθογώνιο. |
+| size | SizeF | Το ποσό για την επέκταση αυτού του ορθογωνίου. |
 
 ### Δείτε επίσης
 
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

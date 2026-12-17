@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GenericMonospace
-second_title: Aspose.Drawing for .NET API Reference
-description: FontFamily ιδιοκτησία. Αποκτά ένα γενικό μονοδιάστημαFontFamily .
+title: "FontFamily.GenericMonospace"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα FontFamily. Λαμβάνει ένα γενικό monospace FontFamily."
 type: docs
 weight: 20
 url: /el/net/system.drawing/fontfamily/genericmonospace/
 ---
 ## FontFamily.GenericMonospace property
 
-Αποκτά ένα γενικό μονοδιάστημαFontFamily .
+Λαμβάνει μια γενική μονόχωρη FontFamily.
 
 ```csharp
 public static FontFamily GenericMonospace { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑFontFamily που αντιπροσωπεύει μια γενική γραμματοσειρά monospace.
+Ένα FontFamily που αντιπροσωπεύει μια γενική monospace γραμματοσειρά.
 
 ### Δείτε επίσης
 
 * class [FontFamily](../)
-* χώρος ονομάτων [System.Drawing](../../fontfamily/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

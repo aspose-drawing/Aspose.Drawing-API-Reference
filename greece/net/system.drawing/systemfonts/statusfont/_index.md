@@ -1,14 +1,14 @@
 ---
-title: SystemFonts.StatusFont
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemFonts ιδιοκτησία. Παίρνει έναFont που χρησιμοποιείται για την εμφάνιση κειμένου στη γραμμή κατάστασης.
+title: "SystemFonts.StatusFont"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemFonts. Λαμβάνει ένα Font που χρησιμοποιείται για την εμφάνιση κειμένου στη γραμμή κατάστασης"
 type: docs
 weight: 80
 url: /el/net/system.drawing/systemfonts/statusfont/
 ---
 ## SystemFonts.StatusFont property
 
-Παίρνει έναFont που χρησιμοποιείται για την εμφάνιση κειμένου στη γραμμή κατάστασης.
+Λαμβάνει μια Font που χρησιμοποιείται για την εμφάνιση κειμένου στη γραμμή κατάστασης.
 
 ```csharp
 public static Font StatusFont { get; }
@@ -18,7 +18,7 @@ public static Font StatusFont { get; }
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* χώρος ονομάτων [System.Drawing](../../systemfonts/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

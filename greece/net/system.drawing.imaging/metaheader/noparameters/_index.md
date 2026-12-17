@@ -1,14 +1,14 @@
 ---
-title: MetaHeader.NoParameters
-second_title: Aspose.Drawing for .NET API Reference
-description: MetaHeader ιδιοκτησία. Λαμβάνει ή ορίζει τον μέγιστο αριθμό παραμέτρων στοMetafile αντικείμενο. Δεν χρησιμοποιείται. Επιστρέφει πάντα 0.
+title: "MetaHeader.NoParameters"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα MetaHeader. Λαμβάνει ή ορίζει τον μέγιστο αριθμό παραμέτρων στο αντικείμενο Metafile. Δεν χρησιμοποιείται. Πάντα επιστρέφει 0"
 type: docs
 weight: 50
 url: /el/net/system.drawing.imaging/metaheader/noparameters/
 ---
 ## MetaHeader.NoParameters property
 
-Λαμβάνει ή ορίζει τον μέγιστο αριθμό παραμέτρων στο[`Metafile`](../../metafile/) αντικείμενο. Δεν χρησιμοποιείται. Επιστρέφει πάντα 0.
+Λαμβάνει ή ορίζει τον μέγιστο αριθμό παραμέτρων στο αντικείμενο [`Metafile`](../../metafile/). Δεν χρησιμοποιείται. Πάντα επιστρέφει 0.
 
 ```csharp
 public short NoParameters { get; set; }
@@ -17,7 +17,7 @@ public short NoParameters { get; set; }
 ### Δείτε επίσης
 
 * class [MetaHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metaheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

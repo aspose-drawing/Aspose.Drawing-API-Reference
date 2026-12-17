@@ -1,14 +1,14 @@
 ---
-title: AdjustableArrowCap.AdjustableArrowCap
-second_title: Aspose.Drawing for .NET API Reference
-description: AdjustableArrowCap κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουAdjustableArrowCap τάξη.
+title: "AdjustableArrowCap.AdjustableArrowCap"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής AdjustableArrowCap. Αρχικοποιεί μια νέα παρουσία της κλάσης AdjustableArrowCap."
 type: docs
 weight: 10
 url: /el/net/system.drawing.drawing2d/adjustablearrowcap/adjustablearrowcap/
 ---
 ## AdjustableArrowCap(float, float) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`AdjustableArrowCap`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`AdjustableArrowCap`](../).
 
 ```csharp
 public AdjustableArrowCap(float width, float height)
@@ -16,20 +16,20 @@ public AdjustableArrowCap(float width, float height)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| width | Single | Το πλάτος του βέλους. |
-| height | Single | Το ύψος του βέλους. |
+| πλάτος | Single | Το πλάτος του βέλους. |
+| ύψος | Single | Το ύψος του βέλους. |
 
 ### Δείτε επίσης
 
 * class [AdjustableArrowCap](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AdjustableArrowCap(float, float, bool) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`AdjustableArrowCap`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`AdjustableArrowCap`](../).
 
 ```csharp
 public AdjustableArrowCap(float width, float height, bool isFilled)
@@ -37,14 +37,14 @@ public AdjustableArrowCap(float width, float height, bool isFilled)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| width | Single | Το πλάτος του βέλους. |
-| height | Single | Το ύψος του βέλους. |
-| isFilled | Boolean | αλήθεια για να γεμίσει το καπάκι του βέλους. διαφορετικά, ψευδής. |
+| πλάτος | Single | Το πλάτος του βέλους. |
+| ύψος | Single | Το ύψος του βέλους. |
+| isFilled | Boolean | true για να γεμίσετε το κεφάλι του βέλους· διαφορετικά, false. |
 
 ### Δείτε επίσης
 
 * class [AdjustableArrowCap](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

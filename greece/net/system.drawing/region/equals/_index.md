@@ -1,14 +1,14 @@
 ---
-title: Region.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Ελέγχει εάν το καθορισμένοRegion είναι πανομοιότυπο με αυτόRegion στην καθορισμένη επιφάνεια σχεδίασης.
+title: "Region.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Region μέθοδος. Ελέγχει εάν η καθορισμένη Region είναι πανομοιότυπη με αυτή τη Region στην καθορισμένη επιφάνεια σχεδίασης"
 type: docs
 weight: 50
 url: /el/net/system.drawing/region/equals/
 ---
 ## Region.Equals method
 
-Ελέγχει εάν το καθορισμένοRegion είναι πανομοιότυπο με αυτόRegion στην καθορισμένη επιφάνεια σχεδίασης.
+Δοκιμάζει αν το καθορισμένο Region είναι πανομοιότυπο με αυτό το Region στην καθορισμένη επιφάνεια σχεδίασης.
 
 ```csharp
 public bool Equals(Region region, Graphics g)
@@ -16,18 +16,18 @@ public bool Equals(Region region, Graphics g)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| region | Region | οRegion να δοκιμάσω. |
-| g | Graphics | ΕΝΑGraphics που αντιπροσωπεύει μια επιφάνεια σχεδίασης. |
+| region | Region | Η Region προς δοκιμή. |
+| g | Graphics | Ένα Graphics που αντιπροσωπεύει μια επιφάνεια σχεδίασης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-αληθεύει εάν το εσωτερικό της περιοχής είναι πανομοιότυπο με το εσωτερικό αυτής της περιοχής όταν ο μετασχηματισμός που σχετίζεται με το*g* εφαρμόζεται παράμετρος. διαφορετικά, ψευδής.
+αληθές εάν το εσωτερικό της region είναι πανομοιότυπο με το εσωτερικό αυτής της region όταν εφαρμόζεται η μετασχηματισμός που σχετίζεται με την παράμετρο *g*· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

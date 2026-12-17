@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.PathPoints
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath ιδιοκτησία. Παίρνει τα σημεία στη διαδρομή.
+title: "GraphicsPath.PathPoints"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα GraphicsPath. Επιστρέφει τα σημεία στη διαδρομή."
 type: docs
 weight: 40
 url: /el/net/system.drawing.drawing2d/graphicspath/pathpoints/
 ---
 ## GraphicsPath.PathPoints property
 
-Παίρνει τα σημεία στη διαδρομή.
+Ανακτά τα σημεία στη διαδρομή.
 
 ```csharp
 public PointF[] PathPoints { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά απόPointF αντικείμενα που αντιπροσωπεύουν το μονοπάτι.
+Μια σειρά από αντικείμενα PointF που αντιπροσωπεύουν τη διαδρομή.
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Encoder.Transformation
-second_title: Aspose.Drawing for .NET API Reference
-description: Encoder πεδίο. Αντιπροσωπεύει έναEncoder αντικείμενο που έχει αρχικοποιηθεί με το παγκοσμίως μοναδικό identifier για την κατηγορία παραμέτρων μετασχηματισμού.
+title: "Encoder.Transformation"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Πεδίο Encoder. Αντιπροσωπεύει ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων μετασχηματισμού"
 type: docs
 weight: 100
 url: /el/net/system.drawing.imaging/encoder/transformation/
 ---
 ## Encoder.Transformation field
 
-Αντιπροσωπεύει έναEncoder αντικείμενο που έχει αρχικοποιηθεί με το παγκοσμίως μοναδικό identifier για την κατηγορία παραμέτρων μετασχηματισμού.
+Αντιπροσωπεύει ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων μετασχηματισμού.
 
 ```csharp
 public static readonly Encoder Transformation;
@@ -17,7 +17,7 @@ public static readonly Encoder Transformation;
 ### Δείτε επίσης
 
 * class [Encoder](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoder/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

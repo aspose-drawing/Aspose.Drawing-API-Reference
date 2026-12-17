@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkSlateBlue
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το σκούρο μπλε σχιστόλιθοPen .
+title: "Pens.DarkSlateBlue"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το Pen dark slate blue"
 type: docs
 weight: 350
 url: /el/net/system.drawing/pens/darkslateblue/
 ---
 ## Pens.DarkSlateBlue property
 
-Παίρνει το σκούρο μπλε σχιστόλιθοPen .
+Λαμβάνει το σκούρο μπλε σχιστόλιθος Pen.
 
 ```csharp
 public static Pen DarkSlateBlue { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μπλε σκούρο σχιστόλιθοPen .
+Το Pen dark slate blue.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

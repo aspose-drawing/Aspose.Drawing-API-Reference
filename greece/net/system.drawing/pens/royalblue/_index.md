@@ -1,28 +1,28 @@
 ---
-title: Pens.RoyalBlue
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το βασιλικό μπλεPen .
+title: "Pens.RoyalBlue"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το βασιλικό μπλε Στυλό"
 type: docs
 weight: 1160
 url: /el/net/system.drawing/pens/royalblue/
 ---
 ## Pens.RoyalBlue property
 
-Παίρνει το βασιλικό μπλεPen .
+Λαμβάνει το στυλό royal blue.
 
 ```csharp
 public static Pen RoyalBlue { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το βασιλικό μπλεPen .
+Το βασιλικό μπλε Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

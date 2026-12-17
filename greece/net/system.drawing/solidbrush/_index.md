@@ -1,14 +1,14 @@
 ---
-title: Class SolidBrush
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.SolidBrush τάξη. Καθορίζει ένα πινέλο ενός μόνο χρώματος. Τα πινέλα χρησιμοποιούνται για να γεμίσουν σχήματα γραφικών όπως ορθογώνια ελλείψεις πίτες πολύγωνα και μονοπάτια.
+title: "Κλάση SolidBrush"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κλάση System.Drawing.SolidBrush. Ορίζει μια πινέλο ενός ενιαίου χρώματος. Τα πινέλα χρησιμοποιούνται για τη γέμιση γραφικών σχημάτων όπως ορθογώνια, έλλειψη, πίτες, πολύγωνα και διαδρομές."
 type: docs
-weight: 1100
+weight: 1060
 url: /el/net/system.drawing/solidbrush/
 ---
 ## SolidBrush class
 
-Καθορίζει ένα πινέλο ενός μόνο χρώματος. Τα πινέλα χρησιμοποιούνται για να γεμίσουν σχήματα γραφικών, όπως ορθογώνια, ελλείψεις, πίτες, πολύγωνα και μονοπάτια.
+Ορίζει ένα πινέλο ενός μόνο χρώματος. Τα πινέλα χρησιμοποιούνται για τη γέμιση γραφικών σχημάτων, όπως ορθογώνια, έλλειψη, πίτες, πολύγωνα και διαδρομές.
 
 ```csharp
 public class SolidBrush : Brush
@@ -16,27 +16,27 @@ public class SolidBrush : Brush
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SolidBrush](solidbrush/)(Color) | Αρχικοποιεί μια νέα παρουσία του`SolidBrush` τάξη. |
+| [SolidBrush](solidbrush/)(Color) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `SolidBrush`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [Color](../../system.drawing/solidbrush/color/) { get; set; } | Λαμβάνει ή ορίζει το χρώμα αυτού του αντικειμένου SolidBrush. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| override [Clone](../../system.drawing/solidbrush/clone/)() | Δημιουργεί ένα ακριβές αντίγραφο αυτούSolidBrush αντικείμενο. |
+| override [Clone](../../system.drawing/solidbrush/clone/)() | Δημιουργεί ένα ακριβές αντίγραφο αυτού του αντικειμένου SolidBrush. |
 | [Dispose](../../system.drawing/brush/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το αντικείμενο Brush. |
 
 ### Δείτε επίσης
 
 * class [Brush](../brush/)
-* χώρος ονομάτων [System.Drawing](../../system.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

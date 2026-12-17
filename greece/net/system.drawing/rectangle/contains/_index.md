@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Contains
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle μέθοδος. Καθορίζει εάν το καθορισμένο σημείο περιέχεται σε αυτόRectangle δομή.
+title: "Rectangle.Contains"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Rectangle. Καθορίζει εάν το καθορισμένο σημείο περιέχεται μέσα σε αυτή τη δομή Rectangle."
 type: docs
 weight: 210
 url: /el/net/system.drawing/rectangle/contains/
 ---
 ## Contains(int, int) {#contains}
 
-Καθορίζει εάν το καθορισμένο σημείο περιέχεται σε αυτόRectangle δομή.
+Καθορίζει εάν το καθορισμένο σημείο περιέχεται μέσα σε αυτή τη δομή Rectangle.
 
 ```csharp
 public bool Contains(int x, int y)
@@ -16,24 +16,24 @@ public bool Contains(int x, int y)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Int32 | Η συντεταγμένη x του σημείου προς δοκιμή. |
-| y | Int32 | Η συντεταγμένη y του σημείου προς δοκιμή. |
+| x | Int32 | Η συντεταγμένη x του σημείου για δοκιμή. |
+| y | Int32 | Η συντεταγμένη y του σημείου για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν το σημείο που ορίζεται από*x* και*y* περιέχεται σε αυτόRectangle δομή; σε διαφορετική περίπτωση`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν το σημείο που ορίζεται από *x* και *y* περιέχεται σε αυτή τη δομή Rectangle· διαφορετικά `false`.
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(Point) {#contains_1}
 
-Καθορίζει εάν το καθορισμένο σημείο περιέχεται σε αυτόRectangle δομή.
+Καθορίζει εάν το καθορισμένο σημείο περιέχεται μέσα σε αυτή τη δομή Rectangle.
 
 ```csharp
 public bool Contains(Point pt)
@@ -41,24 +41,24 @@ public bool Contains(Point pt)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pt | Point | οPoint να δοκιμάσω. |
+| pt | Point | Το Point για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν το σημείο που αντιπροσωπεύεται από*pt* περιέχεται σε αυτόRectangle δομή; σε διαφορετική περίπτωση`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν το σημείο που αντιπροσωπεύεται από *pt* περιέχεται σε αυτή τη δομή Rectangle· διαφορετικά `false`.
 
 ### Δείτε επίσης
 
 * struct [Point](../../point/)
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(Rectangle) {#contains_2}
 
-Καθορίζει εάν η ορθογώνια περιοχή που αντιπροσωπεύεται από*rect* περιέχεται εξ ολοκλήρου στην ορθογώνια περιοχή που αντιπροσωπεύεται από αυτό[`Rectangle`](../) .
+Καθορίζει εάν η ορθογώνια περιοχή που αντιπροσωπεύεται από *rect* περιέχεται πλήρως μέσα στην ορθογώνια περιοχή που αντιπροσωπεύεται από αυτό το [`Rectangle`](../).
 
 ```csharp
 public bool Contains(Rectangle rect)
@@ -66,16 +66,16 @@ public bool Contains(Rectangle rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | ο[`Rectangle`](../) να δοκιμάσω. |
+| rect | Rectangle | Το [`Rectangle`](../) για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν το ορθογώνιο που αντιπροσωπεύεται από*rect* περιέχεται εξ ολοκλήρου στην ορθογώνια περιοχή που αντιπροσωπεύεται από αυτό[`Rectangle`](../) ; σε διαφορετική περίπτωση`ψευδής`.
+Αυτή η μέθοδος επιστρέφει `true` εάν το rectangle που αντιπροσωπεύεται από *rect* περιέχεται πλήρως μέσα στην ορθογώνια περιοχή που αντιπροσωπεύεται από αυτό το [`Rectangle`](../)· διαφορετικά `false`.
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: StringFormat.Trimming
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat ιδιοκτησία. Λαμβάνει ή ορίζει τοStringTrimming απαρίθμηση για αυτόStringFormat αντικείμενο.
+title: "StringFormat.Trimming"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα StringFormat. Λαμβάνει ή ορίζει την απαρίθμηση StringTrimming για αυτό το αντικείμενο StringFormat."
 type: docs
 weight: 100
 url: /el/net/system.drawing/stringformat/trimming/
 ---
 ## StringFormat.Trimming property
 
-Λαμβάνει ή ορίζει τοStringTrimming απαρίθμηση για αυτόStringFormat αντικείμενο.
+Αποκτά ή ορίζει την απαρίθμηση StringTrimming για αυτό το αντικείμενο StringFormat.
 
 ```csharp
 public StringTrimming Trimming { get; set; }
@@ -18,7 +18,7 @@ public StringTrimming Trimming { get; set; }
 
 * enum [StringTrimming](../../stringtrimming/)
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

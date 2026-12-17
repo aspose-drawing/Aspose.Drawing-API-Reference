@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawLines
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Σχεδιάζει μια σειρά από τμήματα γραμμής που συνδέουν έναν πίνακαPointF δομές.
+title: "Graphics.DrawLines"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Σχεδιάζει μια σειρά από τμήματα γραμμής που συνδέουν έναν πίνακα δομών PointF"
 type: docs
 weight: 380
 url: /el/net/system.drawing/graphics/drawlines/
 ---
 ## DrawLines(Pen, PointF[]) {#drawlines}
 
-Σχεδιάζει μια σειρά από τμήματα γραμμής που συνδέουν έναν πίνακαPointF δομές.
+Σχεδιάζει μια σειρά από τμήματα γραμμής που συνδέουν έναν πίνακα δομών PointF.
 
 ```csharp
 public void DrawLines(Pen pen, PointF[] points)
@@ -17,21 +17,21 @@ public void DrawLines(Pen pen, PointF[] points)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ των τμημάτων γραμμής. |
-| points | PointF[] | Συστοιχία απόPointF δομές που αντιπροσωπεύουν τα σημεία που πρέπει να συνδεθούν. |
+| σημεία | PointF[] | Πίνακας δομών PointF που αντιπροσωπεύει τα σημεία προς σύνδεση. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawLines(Pen, Point[]) {#drawlines_1}
 
-Σχεδιάζει μια σειρά από τμήματα γραμμής που συνδέουν έναν πίνακαPoint δομές.
+Σχεδιάζει μια σειρά από τμήματα γραμμής που συνδέουν έναν πίνακα δομών Point.
 
 ```csharp
 public void DrawLines(Pen pen, Point[] points)
@@ -40,14 +40,14 @@ public void DrawLines(Pen pen, Point[] points)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ των τμημάτων γραμμής. |
-| points | Point[] | Συστοιχία απόPoint δομές που αντιπροσωπεύουν τα σημεία που πρέπει να συνδεθούν. |
+| σημεία | Point[] | Πίνακας δομών Point που αντιπροσωπεύει τα σημεία προς σύνδεση. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

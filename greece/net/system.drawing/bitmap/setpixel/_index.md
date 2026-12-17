@@ -1,14 +1,14 @@
 ---
-title: Bitmap.SetPixel
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap μέθοδος. Ορίζει το χρώμα του καθορισμένου pixel σε αυτόBitmap .
+title: "Bitmap.SetPixel"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Bitmap. Ορίζει το χρώμα του συγκεκριμένου εικονοστοιχείου σε αυτό το Bitmap"
 type: docs
 weight: 180
 url: /el/net/system.drawing/bitmap/setpixel/
 ---
 ## Bitmap.SetPixel method
 
-Ορίζει το χρώμα του καθορισμένου pixel σε αυτόBitmap .
+Ορίζει το χρώμα του καθορισμένου εικονοστοιχείου σε αυτό το `Bitmap`.
 
 ```csharp
 public void SetPixel(int x, int y, Color color)
@@ -16,15 +16,15 @@ public void SetPixel(int x, int y, Color color)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Int32 | Η συντεταγμένη x του εικονοστοιχείου προς ρύθμιση. |
-| y | Int32 | Η συντεταγμένη y του εικονοστοιχείου προς ρύθμιση. |
-| color | Color | ΕΝΑColor δομή που αντιπροσωπεύει το color που θα εκχωρηθεί στο καθορισμένο pixel. |
+| x | Int32 | Η συντεταγμένη x του pixel που θα οριστεί. |
+| y | Int32 | Η συντεταγμένη y του pixel που θα οριστεί. |
+| χρώμα | Color | Μια δομή Color που αντιπροσωπεύει το χρώμα που θα ανατεθεί στο συγκεκριμένο εικονοστοιχείο. |
 
 ### Δείτε επίσης
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

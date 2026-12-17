@@ -1,14 +1,14 @@
 ---
-title: StringFormat.HotkeyPrefix
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat ιδιοκτησία. Λαμβάνει ή ορίζει τοHotkeyPrefixαντικείμενο για αυτόStringFormat αντικείμενο.
+title: "StringFormat.HotkeyPrefix"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα StringFormat. Λαμβάνει ή ορίζει το αντικείμενο HotkeyPrefix για αυτό το αντικείμενο StringFormat."
 type: docs
 weight: 80
 url: /el/net/system.drawing/stringformat/hotkeyprefix/
 ---
 ## StringFormat.HotkeyPrefix property
 
-Λαμβάνει ή ορίζει τοHotkeyPrefixαντικείμενο για αυτόStringFormat αντικείμενο.
+Αποκτά ή ορίζει το αντικείμενο HotkeyPrefix για αυτό το αντικείμενο StringFormat.
 
 ```csharp
 public HotkeyPrefix HotkeyPrefix { get; set; }
@@ -18,7 +18,7 @@ public HotkeyPrefix HotkeyPrefix { get; set; }
 
 * enum [HotkeyPrefix](../../../system.drawing.text/hotkeyprefix/)
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

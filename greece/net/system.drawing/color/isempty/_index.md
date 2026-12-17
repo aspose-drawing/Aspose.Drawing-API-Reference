@@ -1,27 +1,27 @@
 ---
-title: Color.IsEmpty
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει αν αυτόColor η δομή δεν έχει αρχικοποιηθεί.
+title: "Color.IsEmpty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Color. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η δομή Color δεν έχει αρχικοποιηθεί"
 type: docs
 weight: 1490
 url: /el/net/system.drawing/color/isempty/
 ---
 ## Color.IsEmpty property
 
-Λαμβάνει μια τιμή που υποδεικνύει αν αυτόColor η δομή δεν έχει αρχικοποιηθεί.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η δομή Color δεν έχει αρχικοποιηθεί.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Αυτή η ιδιότητα επιστρέφει true εάν αυτό το χρώμα δεν έχει αρχικοποιηθεί. διαφορετικά, ψευδής.
+Αυτή η ιδιότητα επιστρέφει true εάν αυτό το χρώμα δεν έχει αρχικοποιηθεί· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

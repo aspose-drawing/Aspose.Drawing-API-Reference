@@ -1,28 +1,28 @@
 ---
-title: ColorMap.OldColor
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorMap ιδιοκτησία. Λαμβάνει ή ορίζει το υπάρχονColor δομή προς μετατροπή.
+title: "ColorMap.OldColor"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ColorMap. Λαμβάνει ή ορίζει τη υπάρχουσα δομή Color που θα μετατραπεί."
 type: docs
 weight: 30
 url: /el/net/system.drawing.imaging/colormap/oldcolor/
 ---
 ## ColorMap.OldColor property
 
-Λαμβάνει ή ορίζει το υπάρχονColor δομή προς μετατροπή.
+Λαμβάνει ή ορίζει την υπάρχουσα δομή Color που θα μετατραπεί.
 
 ```csharp
 public Color OldColor { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Τα υπαρχονταColor δομή που θα μετατραπεί.
+Η υπάρχουσα δομή Color που θα μετατραπεί.
 
 ### Δείτε επίσης
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorMap](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../colormap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormap/)
+* assembly [Aspose.Drawing](../../../)
 
 

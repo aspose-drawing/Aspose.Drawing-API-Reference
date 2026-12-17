@@ -1,14 +1,14 @@
 ---
-title: RectangleF.op_Inequality
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF μέθοδος. Ελέγχει εάν δύοRectangleF οι δομές διαφέρουν ως προς τη θέση ή το μέγεθος.
+title: "RectangleF.op_Inequality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος RectangleF. Ελέγχει αν δύο δομές RectangleF διαφέρουν στη θέση ή στο μέγεθος"
 type: docs
 weight: 260
 url: /el/net/system.drawing/rectanglef/op_inequality/
 ---
 ## RectangleF Inequality operator
 
-Ελέγχει εάν δύοRectangleF οι δομές διαφέρουν ως προς τη θέση ή το μέγεθος.
+Δοκιμάζει εάν δύο δομές RectangleF διαφέρουν σε θέση ή μέγεθος.
 
 ```csharp
 public static bool operator !=(RectangleF left, RectangleF right)
@@ -16,17 +16,17 @@ public static bool operator !=(RectangleF left, RectangleF right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | RectangleF | οRectangleFδομή που βρίσκεται στα αριστερά του τελεστή ανισότητας. |
-| right | RectangleF | οRectangleF δομή που βρίσκεται στα δεξιά του τελεστή ανισότητας. |
+| αριστερά | RectangleF | Η δομή RectangleF που βρίσκεται στα αριστερά του τελεστή ανισότητας. |
+| δεξιά | RectangleF | Η δομή RectangleF που βρίσκεται στα δεξιά του τελεστή ανισότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτός ο τελεστής επιστρέφει true εάν κάποιο από ταX ,Y , Width , ήHeightιδιότητες των δύοRectangle Οι δομές είναι άνισες. αλλιώς ψευδής.
+Αυτός ο τελεστής επιστρέφει true εάν οποιαδήποτε από τις ιδιότητες X, Y, Width ή Height των δύο δομών Rectangle είναι άνισες· διαφορετικά false.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

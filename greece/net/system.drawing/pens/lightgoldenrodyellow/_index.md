@@ -1,28 +1,28 @@
 ---
-title: Pens.LightGoldenrodYellow
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ανοιχτό χρυσοκίτρινοPen .
+title: "Pens.LightGoldenrodYellow"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το στυλό light goldenrod yellow"
 type: docs
 weight: 670
 url: /el/net/system.drawing/pens/lightgoldenrodyellow/
 ---
 ## Pens.LightGoldenrodYellow property
 
-Παίρνει το ανοιχτό χρυσοκίτρινοPen .
+Λαμβάνει το ανοιχτό κίτρινο χρυσόχορτο στυλό.
 
 ```csharp
 public static Pen LightGoldenrodYellow { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ανοιχτό χρυσοκίτρινοPen .
+Το στυλό light goldenrod yellow.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

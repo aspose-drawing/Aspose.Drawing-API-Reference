@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ControlDark
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα σκιάς ενός τρισδιάστατου στοιχείου.
+title: "SystemColors.ControlDark"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα σκιάς ενός στοιχείου 3Δ"
 type: docs
 weight: 90
 url: /el/net/system.drawing/systemcolors/controldark/
 ---
 ## SystemColors.ControlDark property
 
-Παίρνει αColor δομή που είναι το χρώμα σκιάς ενός τρισδιάστατου στοιχείου.
+Λαμβάνει μια δομή Color που είναι το χρώμα σκιάς ενός στοιχείου 3‑Δ.
 
 ```csharp
 public static Color ControlDark { get; }
@@ -18,7 +18,7 @@ public static Color ControlDark { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

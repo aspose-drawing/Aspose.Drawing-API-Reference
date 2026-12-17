@@ -1,14 +1,14 @@
 ---
-title: Encoder.Encoder
-second_title: Aspose.Drawing for .NET API Reference
-description: Encoder κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουEncoder κλάση από το καθορισμένο καθολικά μοναδικό αναγνωριστικό GUID. Το GUID καθορίζει μια κατηγορία παραμέτρων κωδικοποιητή εικόνας.
+title: "Encoder.Encoder"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής Encoder. Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Encoder από το καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό GUID. Το GUID καθορίζει μια κατηγορία παραμέτρων κωδικοποιητή εικόνας"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/encoder/encoder/
 ---
 ## Encoder constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Encoder`](../) κλάση από το καθορισμένο καθολικά μοναδικό αναγνωριστικό (GUID). Το GUID καθορίζει μια κατηγορία παραμέτρων κωδικοποιητή εικόνας.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`Encoder`](../) από το καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό (GUID). Το GUID καθορίζει μια κατηγορία παραμέτρων κωδικοποιητή εικόνας.
 
 ```csharp
 public Encoder(Guid guid)
@@ -21,7 +21,7 @@ public Encoder(Guid guid)
 ### Δείτε επίσης
 
 * class [Encoder](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoder/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.GetSaturation
-second_title: Aspose.Drawing for .NET API Reference
-description: Color μέθοδος. Λαμβάνει την τιμή κορεσμού huesaturationbrightness HSB για αυτόColor δομή.
+title: "Color.GetSaturation"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Color. Λαμβάνει την τιμή κορεσμού hue-saturation-brightness (HSB) για αυτή τη δομή Color"
 type: docs
 weight: 1590
 url: /el/net/system.drawing/color/getsaturation/
 ---
 ## Color.GetSaturation method
 
-Λαμβάνει την τιμή κορεσμού hue-saturation-brightness (HSB) για αυτόColor δομή.
+Λαμβάνει την τιμή κορεσμού (saturation) του hue‑saturation‑brightness (HSB) για αυτή τη δομή Color.
 
 ```csharp
 public float GetSaturation()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο κορεσμός αυτούColor. Ο κορεσμός κυμαίνεται από 0,0 έως 1,0, όπου το 0,0 είναι η κλίμακα του γκρι και το 1,0 είναι το πιο κορεσμένο.
+Ο κορεσμός αυτού του Color. Ο κορεσμός κυμαίνεται από 0.0 έως 1.0, όπου 0.0 είναι σε κλίμακα του γκρι και 1.0 είναι ο μέγιστος κορεσμός.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

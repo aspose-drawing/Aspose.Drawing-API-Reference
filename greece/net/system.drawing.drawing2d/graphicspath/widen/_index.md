@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.Widen
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath μέθοδος. Προσθέτει ένα επιπλέον περίγραμμα στη διαδρομή.
+title: "GraphicsPath.Widen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPath. Προσθέτει ένα επιπλέον περίγραμμα στη διαδρομή."
 type: docs
 weight: 360
 url: /el/net/system.drawing.drawing2d/graphicspath/widen/
@@ -16,26 +16,26 @@ public void Widen(Pen pen)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | ΕΝΑPen που καθορίζει το πλάτος μεταξύ του αρχικού περιγράμματος της διαδρομής και του νέου περιγράμματος που δημιουργεί αυτή η μέθοδος. |
+| pen | Pen | Ένα Pen που καθορίζει το πλάτος μεταξύ του αρχικού περιγράμματος της διαδρομής και του νέου περιγράμματος που δημιουργεί αυτή η μέθοδος. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotImplementedException | Η μέθοδος δεν εφαρμόστηκε. |
+| NotImplementedException | Η μέθοδος δεν έχει υλοποιηθεί. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix) {#widen_1}
 
-Προσθέτει ένα επιπλέον περίγραμμα στοGraphicsPath .
+Προσθέτει ένα επιπλέον περίγραμμα στο GraphicsPath.
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix)
@@ -43,22 +43,22 @@ public void Widen(Pen pen, Matrix matrix)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | ΕΝΑPen που καθορίζει το πλάτος μεταξύ του αρχικού περιγράμματος της διαδρομής και του νέου περιγράμματος που δημιουργεί αυτή η μέθοδος. |
-| matrix | Matrix | ΕΝΑMatrix που καθορίζει έναν μετασχηματισμό που θα εφαρμοστεί στη διαδρομή πριν από τη διεύρυνση. |
+| pen | Pen | Ένα Pen που καθορίζει το πλάτος μεταξύ του αρχικού περιγράμματος της διαδρομής και του νέου περιγράμματος που δημιουργεί αυτή η μέθοδος. |
+| matrix | Matrix | Μια Μήτρα που καθορίζει έναν μετασχηματισμό προς εφαρμογή στη διαδρομή πριν το διεύρυνμα. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix, float) {#widen_2}
 
-Αντικαθιστά αυτόGraphicsPath με καμπύλες που περικλείουν την περιοχή που γεμίζει όταν αυτή η διαδρομή χαράσσεται από την καθορισμένη πένα.
+Αντικαθιστά αυτό το GraphicsPath με καμπύλες που περιβάλλουν την περιοχή που γεμίζει όταν αυτή η διαδρομή σχεδιάζεται με το καθορισμένο pen.
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix, float flatness)
@@ -66,20 +66,20 @@ public void Widen(Pen pen, Matrix matrix, float flatness)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | ΕΝΑPen που καθορίζει το πλάτος μεταξύ του αρχικού περιγράμματος της διαδρομής και του νέου περιγράμματος που δημιουργεί αυτή η μέθοδος. |
-| matrix | Matrix | ΕΝΑMatrix που καθορίζει έναν μετασχηματισμό που θα εφαρμοστεί στη διαδρομή πριν από τη διεύρυνση. |
-| flatness | Single | Μια τιμή που καθορίζει την επιπεδότητα για τις καμπύλες. |
+| pen | Pen | Ένα Pen που καθορίζει το πλάτος μεταξύ του αρχικού περιγράμματος της διαδρομής και του νέου περιγράμματος που δημιουργεί αυτή η μέθοδος. |
+| matrix | Matrix | Μια Μήτρα που καθορίζει έναν μετασχηματισμό προς εφαρμογή στη διαδρομή πριν το διεύρυνμα. |
+| επίπεδωση | Single | Μια τιμή που καθορίζει την επίπεδωση για τις καμπύλες. |
 
-### Παρατηρήσεις
+## Παρατηρήσεις
 
-MS System. Η υλοποίηση σχεδίασης καλεί την Flatten() μέσα στην Widen() ή χρησιμοποιεί τον ίδιο αλγόριθμο. Η εφαρμογή Aspose.Drawing χρησιμοποιεί τον αλγόριθμο Skia χωρίς να αντικαθιστά τις καμπύλες σε τμήματα γραμμής. Αγνοεί το`ομαλότητα` παράμετρος.
+Η υλοποίηση του MS System.Drawing καλεί τη Flatten() μέσα στη Widen() ή χρησιμοποιεί τον ίδιο αλγόριθμο. Η υλοποίηση του Aspose.Drawing χρησιμοποιεί τον αλγόριθμο Skia χωρίς αντικατάσταση των καμπυλών σε τμήματα γραμμής. Αγνοεί την παράμετρο `flatness`.
 
 ### Δείτε επίσης
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

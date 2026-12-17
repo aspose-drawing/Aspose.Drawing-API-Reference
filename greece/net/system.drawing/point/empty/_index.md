@@ -1,14 +1,14 @@
 ---
-title: Point.Empty
-second_title: Aspose.Drawing for .NET API Reference
-description: Point πεδίο. Αντιπροσωπεύει αPoint που έχειX καιY τιμές ορίστηκαν στο μηδέν.
+title: "Point.Empty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Πεδίο Point. Αντιπροσωπεύει ένα Point που έχει τιμές X και Y μηδέν."
 type: docs
 weight: 20
 url: /el/net/system.drawing/point/empty/
 ---
 ## Point.Empty field
 
-Αντιπροσωπεύει αPoint που έχειX καιY τιμές ορίστηκαν στο μηδέν.
+Αναπαριστά ένα Point του οποίου οι τιμές X και Y είναι μηδέν.
 
 ```csharp
 public static readonly Point Empty;
@@ -17,7 +17,7 @@ public static readonly Point Empty;
 ### Δείτε επίσης
 
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

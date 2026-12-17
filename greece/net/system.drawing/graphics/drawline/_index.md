@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawLine
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Σχεδιάζει μια γραμμή που συνδέει δύοPoint δομές.
+title: "Graphics.DrawLine"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Σχεδιάζει μια γραμμή που συνδέει δύο δομές Point"
 type: docs
 weight: 370
 url: /el/net/system.drawing/graphics/drawline/
 ---
 ## DrawLine(Pen, Point, Point) {#drawline_2}
 
-Σχεδιάζει μια γραμμή που συνδέει δύοPoint δομές.
+Σχεδιάζει μια γραμμή που συνδέει δύο δομές Point.
 
 ```csharp
 public void DrawLine(Pen pen, Point pt1, Point pt2)
@@ -17,16 +17,16 @@ public void DrawLine(Pen pen, Point pt1, Point pt2)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της γραμμής. |
-| pt1 | Point | Point δομή που αντιπροσωπεύει το πρώτο σημείο σύνδεσης. |
-| pt2 | Point | Point δομή που αντιπροσωπεύει το δεύτερο σημείο σύνδεσης. |
+| pt1 | Point | Δομή Point που αντιπροσωπεύει το πρώτο σημείο για σύνδεση. |
+| pt2 | Point | Δομή Point που αντιπροσωπεύει το δεύτερο σημείο για σύνδεση. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -40,7 +40,7 @@ public void DrawLine(Pen pen, int x1, int y1, int x2, int y2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Στυλό που καθορίζει το χρώμα, το πλάτος και το στυλ της γραμμής. |
+| pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της γραμμής. |
 | x1 | Int32 | Η συντεταγμένη x του πρώτου σημείου. |
 | y1 | Int32 | Η συντεταγμένη y του πρώτου σημείου. |
 | x2 | Int32 | Η συντεταγμένη x του δεύτερου σημείου. |
@@ -50,8 +50,8 @@ public void DrawLine(Pen pen, int x1, int y1, int x2, int y2)
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -65,17 +65,17 @@ public void DrawLine(Pen pen, PointF pt1, PointF pt2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Στυλό που καθορίζει το χρώμα, το πλάτος και το στυλ της γραμμής. |
-| pt1 | PointF | Δομή PointF που αντιπροσωπεύει το πρώτο σημείο σύνδεσης. |
-| pt2 | PointF | Δομή PointF που αντιπροσωπεύει το δεύτερο σημείο σύνδεσης. |
+| pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της γραμμής. |
+| pt1 | PointF | Δομή PointF που αντιπροσωπεύει το πρώτο σημείο για σύνδεση. |
+| pt2 | PointF | Δομή PointF που αντιπροσωπεύει το δεύτερο σημείο για σύνδεση. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -89,7 +89,7 @@ public void DrawLine(Pen pen, float x1, float y1, float x2, float y2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Στυλό που καθορίζει το χρώμα, το πλάτος και το στυλ της γραμμής. |
+| pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ της γραμμής. |
 | x1 | Single | Η συντεταγμένη x του πρώτου σημείου. |
 | y1 | Single | Η συντεταγμένη y του πρώτου σημείου. |
 | x2 | Single | Η συντεταγμένη x του δεύτερου σημείου. |
@@ -99,7 +99,7 @@ public void DrawLine(Pen pen, float x1, float y1, float x2, float y2)
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

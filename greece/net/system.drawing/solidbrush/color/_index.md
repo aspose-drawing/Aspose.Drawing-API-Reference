@@ -1,7 +1,7 @@
 ---
-title: SolidBrush.Color
-second_title: Aspose.Drawing for .NET API Reference
-description: SolidBrush ιδιοκτησία. Λαμβάνει ή ορίζει το χρώμα αυτού του αντικειμένου SolidBrush.
+title: "SolidBrush.Color"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SolidBrush ιδιότητα. Λαμβάνει ή ορίζει το χρώμα αυτού του αντικειμένου SolidBrush"
 type: docs
 weight: 20
 url: /el/net/system.drawing/solidbrush/color/
@@ -18,7 +18,7 @@ public Color Color { get; set; }
 
 * struct [Color](../../color/)
 * class [SolidBrush](../)
-* χώρος ονομάτων [System.Drawing](../../solidbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

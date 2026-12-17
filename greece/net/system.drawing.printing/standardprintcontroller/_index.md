@@ -1,9 +1,9 @@
 ---
-title: Class StandardPrintController
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Printing.StandardPrintController τάξη. Καθορίζει έναν ελεγκτή εκτύπωσης που στέλνει πληροφορίες σε έναν εκτυπωτή.
+title: "Κλάση StandardPrintController"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Printing.StandardPrintController class. Καθορίζει έναν ελεγκτή εκτύπωσης που στέλνει πληροφορίες σε έναν εκτυπωτή"
 type: docs
-weight: 1030
+weight: 990
 url: /el/net/system.drawing.printing/standardprintcontroller/
 ---
 ## StandardPrintController class
@@ -16,13 +16,13 @@ public class StandardPrintController
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [StandardPrintController](standardprintcontroller/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Printing](../../system.drawing.printing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

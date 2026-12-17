@@ -1,27 +1,27 @@
 ---
-title: Color.B
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει την μπλε τιμή στοιχείου αυτούColor δομή.
+title: "Color.B"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Color. Λαμβάνει την τιμή του μπλε συστατικού αυτής της δομής Color."
 type: docs
 weight: 1470
 url: /el/net/system.drawing/color/b/
 ---
 ## Color.B property
 
-Λαμβάνει την μπλε τιμή στοιχείου αυτούColor δομή.
+Λαμβάνει την τιμή του συστατικού μπλε αυτής της δομής Color.
 
 ```csharp
 public byte B { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η τιμή του μπλε συστατικού αυτούColor.
+Η τιμή του μπλε συστατικού αυτού του Color.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

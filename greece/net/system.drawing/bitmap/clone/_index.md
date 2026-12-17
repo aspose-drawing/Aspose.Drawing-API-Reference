@@ -1,14 +1,14 @@
 ---
-title: Bitmap.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap μέθοδος. Δημιουργεί ένα αντίγραφο της ενότητας αυτήςBitmap ορίζεται απόRectangle structure και με ένα καθορισμένοPixelFormat απαρίθμηση.
+title: "Bitmap.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Bitmap. Δημιουργεί ένα αντίγραφο του τμήματος αυτού του Bitmap που ορίζεται από τη δομή Rectangle και με μια καθορισμένη απαρίθμηση PixelFormat."
 type: docs
 weight: 100
 url: /el/net/system.drawing/bitmap/clone/
 ---
 ## Clone(Rectangle, PixelFormat) {#clone}
 
-Δημιουργεί ένα αντίγραφο της ενότητας αυτήςBitmap ορίζεται απόRectangle structure και με ένα καθορισμένοPixelFormat απαρίθμηση.
+Δημιουργεί ένα αντίγραφο του τμήματος αυτού του `Bitmap` που ορίζεται από τη δομή Rectangle και με την καθορισμένη απαρίθμηση PixelFormat.
 
 ```csharp
 public Bitmap Clone(Rectangle rect, PixelFormat format)
@@ -16,26 +16,26 @@ public Bitmap Clone(Rectangle rect, PixelFormat format)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | Ορίζει το μέρος αυτούBitmap για αντιγραφή. Οι συντεταγμένες είναι σχετικές με αυτόBitmap. |
-| format | PixelFormat | Καθορίζει τοPixelFormat απαρίθμηση για τον προορισμόBitmap. |
+| rect | Rectangle | Ορίζει το τμήμα αυτού του Bitmap για αντιγραφή. Οι συντεταγμένες είναι σχετικές με αυτό το Bitmap. |
+| μορφή | PixelFormat | Καθορίζει την απαρίθμηση PixelFormat για το Bitmap προορισμού. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το νέοBitmap που δημιουργεί αυτή η μέθοδος.
+Το νέο Bitmap που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../rectangle/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Clone(RectangleF, PixelFormat) {#clone_1}
 
-Δημιουργεί ένα αντίγραφο της ενότητας αυτήςBitmap ορίζεται με ένα καθορισμένοPixelFormat απαρίθμηση.
+Δημιουργεί ένα αντίγραφο του τμήματος αυτού του `Bitmap` που ορίζεται με την καθορισμένη απαρίθμηση PixelFormat.
 
 ```csharp
 public Bitmap Clone(RectangleF rect, PixelFormat format)
@@ -43,26 +43,26 @@ public Bitmap Clone(RectangleF rect, PixelFormat format)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | Ορίζει το μέρος αυτούBitmap να αντιγράψω. |
-| format | PixelFormat | Καθορίζει τοPixelFormat απαρίθμηση για τον προορισμόBitmap. |
+| rect | RectangleF | Ορίζει το τμήμα αυτού του Bitmap για αντιγραφή. |
+| μορφή | PixelFormat | Καθορίζει την απαρίθμηση PixelFormat για το Bitmap προορισμού. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οBitmap που δημιουργεί αυτή η μέθοδος.
+Το Bitmap που δημιουργεί αυτή η μέθοδος.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| OutOfMemoryException | *rect* είναι εκτός των ορίων του bitmap πηγής. |
-| ArgumentException | Το ύψος ή το πλάτος του*rect* είναι 0. |
+| OutOfMemoryException | *rect* είναι εκτός των ορίων του πηγαίου bitmap. |
+| ArgumentException | Το ύψος ή το πλάτος του *rect* είναι 0. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

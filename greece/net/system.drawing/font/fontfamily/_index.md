@@ -1,28 +1,28 @@
 ---
-title: Font.FontFamily
-second_title: Aspose.Drawing for .NET API Reference
-description: Font ιδιοκτησία. Λαμβάνει τοFontFamily συνδέονται με αυτόFont .
+title: "Font.FontFamily"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Font. Λαμβάνει το FontFamily που σχετίζεται με αυτή τη Font."
 type: docs
 weight: 30
 url: /el/net/system.drawing/font/fontfamily/
 ---
 ## Font.FontFamily property
 
-Λαμβάνει τοFontFamily συνδέονται με αυτόFont .
+Λαμβάνει το FontFamily που σχετίζεται με αυτή τη Font.
 
 ```csharp
 public FontFamily FontFamily { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οFontFamily συνδέονται με αυτόFont.
+Το FontFamily που σχετίζεται με αυτή τη Font.
 
 ### Δείτε επίσης
 
 * class [FontFamily](../../fontfamily/)
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: Point μέθοδος. Καθορίζει εάν αυτόPoint περιέχει τις ίδιες συντεταγμένες με τις καθορισμένεςObject .
+title: "Point.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Point. Καθορίζει εάν αυτό το Point περιέχει τις ίδιες συντεταγμένες με το καθορισμένο Object."
 type: docs
 weight: 110
 url: /el/net/system.drawing/point/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Καθορίζει εάν αυτόPoint περιέχει τις ίδιες συντεταγμένες με τις καθορισμένεςObject .
+Καθορίζει εάν αυτό το Point περιέχει τις ίδιες συντεταγμένες με το καθορισμένο Object.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | οObject να δοκιμάσω. |
+| obj | Object | Το αντικείμενο για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής` αν το obj είναι Σημείο και έχει τις ίδιες συντεταγμένες με αυτόPoint .
+`true` εάν το obj είναι Point και έχει τις ίδιες συντεταγμένες με αυτό το Point.
 
 ### Δείτε επίσης
 
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Point) {#equals}
 
-Ελέγχει εάν άλλο[`Point`](../) δομή έχει την ίδια θέση αυτού[`Point`](../) δομή.
+Δοκιμάζει εάν η άλλη δομή [`Point`](../) έχει την ίδια θέση με αυτή τη δομή [`Point`](../).
 
 ```csharp
 public bool Equals(Point other)
@@ -42,14 +42,14 @@ public bool Equals(Point other)
 | --- | --- | --- |
 | other | Point | Άλλο σημείο για δοκιμή |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν άλλο[`Point`](../) δομή και οι ιδιότητές του Χ και Υ είναι ίσες με τις αντίστοιχες ιδιότητες αυτού[`Point`](../) δομή; σε διαφορετική περίπτωση,`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν η άλλη δομή [`Point`](../) και οι ιδιότητές της X και Y είναι ίσες με τις αντίστοιχες ιδιότητες αυτής της δομής [`Point`](../); διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

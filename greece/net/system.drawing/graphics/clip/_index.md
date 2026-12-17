@@ -1,28 +1,28 @@
 ---
-title: Graphics.Clip
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics ιδιοκτησία. Λαμβάνει ή ορίζει αRegion που περιορίζει την περιοχή σχεδίασης αυτούGraphics .
+title: "Graphics.Clip"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Graphics ιδιότητα. Λαμβάνει ή ορίζει μια Region που περιορίζει την περιοχή σχεδίασης αυτού του Graphics"
 type: docs
 weight: 30
 url: /el/net/system.drawing/graphics/clip/
 ---
 ## Graphics.Clip property
 
-Λαμβάνει ή ορίζει αRegion που περιορίζει την περιοχή σχεδίασης αυτούGraphics .
+Αποκτά ή ορίζει μια Region που περιορίζει την περιοχή σχεδίασης αυτού του Graphics.
 
 ```csharp
 public Region Clip { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑRegion που περιορίζει το μέρος αυτούGraphics που είναι προς το παρόν διαθέσιμο για σχέδιο.
+Μια Region που περιορίζει το τμήμα αυτού του Graphics που είναι επί του παρόντος διαθέσιμο για σχεδίαση.
 
 ### Δείτε επίσης
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

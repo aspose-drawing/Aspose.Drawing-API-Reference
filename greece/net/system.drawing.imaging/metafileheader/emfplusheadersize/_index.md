@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.EmfPlusHeaderSize
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader ιδιοκτησία. Λαμβάνει το μέγεθος σε byte του βελτιωμένου μετααρχείου συν αρχείο κεφαλίδας.
+title: "MetafileHeader.EmfPlusHeaderSize"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα MetafileHeader. Λαμβάνει το μέγεθος σε bytes του αρχείου κεφαλίδας enhanced metafile plus"
 type: docs
 weight: 40
 url: /el/net/system.drawing.imaging/metafileheader/emfplusheadersize/
 ---
 ## MetafileHeader.EmfPlusHeaderSize property
 
-Λαμβάνει το μέγεθος, σε byte, του βελτιωμένου μετααρχείου συν αρχείο κεφαλίδας.
+Λαμβάνει το μέγεθος, σε bytes, του βελτιωμένου μετααρχείου μαζί με το αρχείο κεφαλίδας.
 
 ```csharp
 public int EmfPlusHeaderSize { get; }
@@ -17,7 +17,7 @@ public int EmfPlusHeaderSize { get; }
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

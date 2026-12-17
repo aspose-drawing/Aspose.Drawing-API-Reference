@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddLine
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath μέθοδος. Προσθέτει ένα τμήμα γραμμής σε αυτό το GraphicsPath.
+title: "GraphicsPath.AddLine"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPath. Προσθέτει ένα τμήμα γραμμής σε αυτό το GraphicsPath"
 type: docs
 weight: 130
 url: /el/net/system.drawing.drawing2d/graphicspath/addline/
@@ -16,15 +16,15 @@ public void AddLine(PointF pt1, PointF pt2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pt1 | PointF | Ένα PointF που αντιπροσωπεύει το σημείο εκκίνησης της γραμμής. |
+| pt1 | PointF | Ένα PointF που αντιπροσωπεύει το αρχικό σημείο της γραμμής. |
 | pt2 | PointF | Ένα PointF που αντιπροσωπεύει το τελικό σημείο της γραμμής. |
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -38,15 +38,15 @@ public void AddLine(float x1, float y1, float x2, float y2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x1 | Single | Η συντεταγμένη x του σημείου εκκίνησης της ευθείας. |
-| y1 | Single | Η συντεταγμένη y του σημείου εκκίνησης της ευθείας. |
-| x2 | Single | Η συντεταγμένη x του τελικού σημείου της ευθείας. |
-| y2 | Single | Η συντεταγμένη y του τελικού σημείου της ευθείας. |
+| x1 | Single | Η συντεταγμένη x του αρχικού σημείου της γραμμής. |
+| y1 | Single | Η συντεταγμένη y του αρχικού σημείου της γραμμής. |
+| x2 | Single | Η συντεταγμένη x του τελικού σημείου της γραμμής. |
+| y2 | Single | Η συντεταγμένη y του τελικού σημείου της γραμμής. |
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

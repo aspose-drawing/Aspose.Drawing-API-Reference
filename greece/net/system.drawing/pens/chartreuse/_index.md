@@ -1,28 +1,28 @@
 ---
-title: Pens.Chartreuse
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ChartreusePen .
+title: "Pens.Chartreuse"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το χάρτρουζ Pen"
 type: docs
 weight: 150
 url: /el/net/system.drawing/pens/chartreuse/
 ---
 ## Pens.Chartreuse property
 
-Παίρνει το ChartreusePen .
+Λαμβάνει το χάρτρουζ Pen.
 
 ```csharp
 public static Pen Chartreuse { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η ChartreusePen .
+Το χάρτρουζ Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

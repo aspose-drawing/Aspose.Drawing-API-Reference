@@ -1,7 +1,7 @@
 ---
-title: ColorConverter.ConvertFrom
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorConverter μέθοδος. Μετατρέπει από.
+title: "ColorConverter.ConvertFrom"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ColorConverter μέθοδος. Μετατρέπει από"
 type: docs
 weight: 20
 url: /el/net/system.drawing/colorconverter/convertfrom/
@@ -16,21 +16,21 @@ public static object ConvertFrom(CultureInfo culture, object value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| culture | CultureInfo | Η κουλτούρα. |
-| value | Object | Η αξία. |
+| πολιτισμός | CultureInfo | Ο πολιτισμός. |
+| value | Object | Η τιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Επιστρέφει το χρώμα που έχει μετατραπεί.
+Επιστρέφει το μετατρεπόμενο χρώμα.
 
-### Παρατηρήσεις
+## Παρατηρήσεις
 
 Η μέθοδος είναι απλοποιημένη..
 
 ### Δείτε επίσης
 
 * class [ColorConverter](../)
-* χώρος ονομάτων [System.Drawing](../../colorconverter/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colorconverter/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Black
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μαύροPen .
+title: "Pens.Black"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το μαύρο Pen"
 type: docs
 weight: 80
 url: /el/net/system.drawing/pens/black/
 ---
 ## Pens.Black property
 
-Παίρνει το μαύροPen .
+Λαμβάνει το μαύρο Pen.
 
 ```csharp
 public static Pen Black { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μαύροPen .
+Το μαύρο Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

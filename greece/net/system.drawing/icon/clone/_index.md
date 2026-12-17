@@ -1,27 +1,27 @@
 ---
-title: Icon.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: Icon μέθοδος. Κλωνοποιεί τοIcon  δημιουργώντας μια διπλή εικόνα.
+title: "Icon.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Icon. Κλωνοποιεί το Icon δημιουργώντας μια διπλότυπη εικόνα."
 type: docs
 weight: 80
 url: /el/net/system.drawing/icon/clone/
 ---
 ## Icon.Clone method
 
-Κλωνοποιεί τοIcon , δημιουργώντας μια διπλή εικόνα.
+Κλωνοποιεί το Icon, δημιουργώντας μια αντίγραφο εικόνας.
 
 ```csharp
 public object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένα αντικείμενο που μπορεί να μεταφερθεί σε έναIcon .
+Ένα αντικείμενο που μπορεί να μετατραπεί σε Icon.
 
 ### Δείτε επίσης
 
 * class [Icon](../)
-* χώρος ονομάτων [System.Drawing](../../icon/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

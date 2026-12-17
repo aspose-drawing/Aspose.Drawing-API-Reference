@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Location
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle ιδιοκτησία. Λαμβάνει ή ορίζει τις συντεταγμένες της επάνω αριστερής γωνίας αυτούRectangle δομή.
+title: "Rectangle.Location"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Rectangle. Λαμβάνει ή ορίζει τις συντεταγμένες της πάνω αριστερής γωνίας αυτής της δομής Rectangle."
 type: docs
 weight: 140
 url: /el/net/system.drawing/rectangle/location/
 ---
 ## Rectangle.Location property
 
-Λαμβάνει ή ορίζει τις συντεταγμένες της επάνω αριστερής γωνίας αυτούRectangle δομή.
+Λαμβάνει ή ορίζει τις συντεταγμένες της επάνω‑αριστερής γωνίας αυτής της δομής Rectangle.
 
 ```csharp
 public Point Location { get; set; }
@@ -18,7 +18,7 @@ public Point Location { get; set; }
 
 * struct [Point](../../point/)
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

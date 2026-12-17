@@ -1,14 +1,14 @@
 ---
-title: Icon.Save
-second_title: Aspose.Drawing for .NET API Reference
-description: Icon μέθοδος. Αποθηκεύει αυτόIcon στην καθορισμένη έξοδοStream .
+title: "Icon.Save"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Icon. Αποθηκεύει αυτό το Icon στην καθορισμένη ροή εξόδου."
 type: docs
 weight: 100
 url: /el/net/system.drawing/icon/save/
 ---
 ## Icon.Save method
 
-Αποθηκεύει αυτόIcon στην καθορισμένη έξοδοStream .
+Αποθηκεύει αυτό το Icon στο καθορισμένο ρεύμα εξόδου (Stream).
 
 ```csharp
 public void Save(Stream outputStream)
@@ -16,12 +16,12 @@ public void Save(Stream outputStream)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| outputStream | Stream | οStream να αποθηκεύσετε σε. |
+| outputStream | Stream | Η ροή στην οποία θα αποθηκευτεί. |
 
 ### Δείτε επίσης
 
 * class [Icon](../)
-* χώρος ονομάτων [System.Drawing](../../icon/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

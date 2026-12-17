@@ -1,14 +1,14 @@
 ---
-title: SystemColors.MenuBar
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του φόντου μιας γραμμής μενού.
+title: "SystemColors.MenuBar"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα του φόντου μιας γραμμής μενού"
 type: docs
 weight: 270
 url: /el/net/system.drawing/systemcolors/menubar/
 ---
 ## SystemColors.MenuBar property
 
-Παίρνει αColor δομή που είναι το χρώμα του φόντου μιας γραμμής μενού.
+Λαμβάνει μια δομή Color που είναι το χρώμα του φόντου μιας γραμμής μενού.
 
 ```csharp
 public static Color MenuBar { get; }
@@ -18,7 +18,7 @@ public static Color MenuBar { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

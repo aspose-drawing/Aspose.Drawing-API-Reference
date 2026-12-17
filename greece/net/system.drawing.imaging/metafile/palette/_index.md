@@ -1,28 +1,28 @@
 ---
-title: Metafile.Palette
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile ιδιοκτησία. Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτόImage .
+title: "Metafile.Palette"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Metafile. Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτήν την Image."
 type: docs
 weight: 40
 url: /el/net/system.drawing.imaging/metafile/palette/
 ---
 ## Metafile.Palette property
 
-Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτόImage .
+Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτήν την Image.
 
 ```csharp
 public override ColorPalette Palette { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑColorPalette που αντιπροσωπεύει την παλέτα χρωμάτων που χρησιμοποιείται για αυτόImage.
+Μια ColorPalette που αντιπροσωπεύει την παλέτα χρωμάτων που χρησιμοποιείται για αυτήν την Image.
 
 ### Δείτε επίσης
 
 * class [ColorPalette](../../colorpalette/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

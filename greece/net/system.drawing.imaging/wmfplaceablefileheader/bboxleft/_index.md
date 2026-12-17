@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.BboxLeft
-second_title: Aspose.Drawing for .NET API Reference
-description: WmfPlaceableFileHeader ιδιοκτησία. Λαμβάνει ή ορίζει τη συντεταγμένη x της επάνω αριστερής γωνίας του οριοθετημένου ορθογωνίου της εικόνας μετααρχείου στη συσκευή εξόδου.
+title: "WmfPlaceableFileHeader.BboxLeft"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα WmfPlaceableFileHeader. Λαμβάνει ή ορίζει τη συντεταγμένη x της επάνω αριστερής γωνίας του περιοριστικού ορθογωνίου της εικόνας του μεταφαίλου στη συσκευή εξόδου."
 type: docs
 weight: 30
 url: /el/net/system.drawing.imaging/wmfplaceablefileheader/bboxleft/
 ---
 ## WmfPlaceableFileHeader.BboxLeft property
 
-Λαμβάνει ή ορίζει τη συντεταγμένη x της επάνω αριστερής γωνίας του οριοθετημένου ορθογωνίου της εικόνας μετα-αρχείου στη συσκευή εξόδου.
+Λαμβάνει ή ορίζει τη συντεταγμένη x της πάνω αριστερής γωνίας του περιοριστικού ορθογωνίου της εικόνας του metafile στη συσκευή εξόδου.
 
 ```csharp
 public short BboxLeft { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η συντεταγμένη x της επάνω αριστερής γωνίας του οριοθετημένου ορθογωνίου της εικόνας μετα-αρχείου στη συσκευή εξόδου.
+Η συντεταγμένη x της επάνω αριστερής γωνίας του περιοριστικού ορθογωνίου της εικόνας του μεταφαίλου στη συσκευή εξόδου.
 
 ### Δείτε επίσης
 
 * class [WmfPlaceableFileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

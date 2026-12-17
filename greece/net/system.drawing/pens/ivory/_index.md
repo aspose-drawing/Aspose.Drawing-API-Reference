@@ -1,28 +1,28 @@
 ---
-title: Pens.Ivory
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ελεφαντόδοντοPen .
+title: "Pens.Ivory"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το ελεφαντόδοντο Pen"
 type: docs
 weight: 580
 url: /el/net/system.drawing/pens/ivory/
 ---
 ## Pens.Ivory property
 
-Παίρνει το ελεφαντόδοντοPen .
+Λαμβάνει το ελεφαντόδοντο στυλό.
 
 ```csharp
 public static Pen Ivory { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ελεφαντόδοντοPen .
+Το ελεφαντόδοντο Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PointF.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: PointF μέθοδος. Καθορίζει εάν αυτόPointF περιέχει τις ίδιες συντεταγμένες με τις καθορισμένεςObject .
+title: "PointF.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος PointF. Καθορίζει εάν αυτό το PointF περιέχει τις ίδιες συντεταγμένες με το καθορισμένο αντικείμενο"
 type: docs
 weight: 80
 url: /el/net/system.drawing/pointf/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Καθορίζει εάν αυτόPointF περιέχει τις ίδιες συντεταγμένες με τις καθορισμένεςObject .
+Καθορίζει εάν αυτό το PointF περιέχει τις ίδιες συντεταγμένες με το καθορισμένο Object.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | οObject να δοκιμάσω. |
+| obj | Object | Το αντικείμενο για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει true if*obj* είναι έναPointF και έχει τις ίδιες συντεταγμένες με αυτόPoint .
+Αυτή η μέθοδος επιστρέφει true εάν *obj* είναι ένα PointF και έχει τις ίδιες συντεταγμένες με αυτό το Point.
 
 ### Δείτε επίσης
 
 * struct [PointF](../)
-* χώρος ονομάτων [System.Drawing](../../pointf/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(PointF) {#equals}
 
-Ελέγχει εάν άλλο[`PointF`](../) δομή έχει την ίδια θέση αυτού[`PointF`](../) δομή.
+Δοκιμάζει εάν η άλλη δομή [`PointF`](../) έχει την ίδια θέση με αυτή τη δομή [`PointF`](../).
 
 ```csharp
 public bool Equals(PointF other)
@@ -42,14 +42,14 @@ public bool Equals(PointF other)
 | --- | --- | --- |
 | other | PointF | Άλλο σημείο για δοκιμή |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν άλλο[`PointF`](../) δομή και οι ιδιότητές του Χ και Υ είναι ίσες με τις αντίστοιχες ιδιότητες αυτού[`PointF`](../) δομή; σε διαφορετική περίπτωση,`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν η άλλη δομή [`PointF`](../) και οι ιδιότητές της X και Y είναι ίσες με τις αντίστοιχες ιδιότητες αυτής της δομής [`PointF`](../); διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [PointF](../)
-* χώρος ονομάτων [System.Drawing](../../pointf/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

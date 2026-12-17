@@ -1,27 +1,27 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: Aspose.Drawing for .NET API Reference
-description: Metered μέθοδος. Λαμβάνει μέγεθος αρχείου κατανάλωσης.
+title: "Metered.GetConsumptionQuantity"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Metered. Επιστρέφει το μέγεθος του αρχείου κατανάλωσης"
 type: docs
 weight: 50
 url: /el/net/aspose.drawing/metered/getconsumptionquantity/
 ---
 ## Metered.GetConsumptionQuantity method
 
-Λαμβάνει μέγεθος αρχείου κατανάλωσης.
+Λαμβάνει το μέγεθος αρχείου κατανάλωσης.
 
 ```csharp
 public static decimal GetConsumptionQuantity()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Επιστρέφει την ποσότητα κατανάλωσης
 
 ### Δείτε επίσης
 
 * class [Metered](../)
-* χώρος ονομάτων [Aspose.Drawing](../../metered/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

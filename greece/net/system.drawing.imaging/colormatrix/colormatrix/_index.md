@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.ColorMatrix
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorMatrix κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουColorMatrix τάξη.
+title: "ColorMatrix.ColorMatrix"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ColorMatrix κατασκευαστής. Αρχικοποιεί ένα νέο αντικείμενο της κλάσης ColorMatrix"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/colormatrix/colormatrix/
 ---
 ## ColorMatrix() {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`ColorMatrix`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ColorMatrix`](../).
 
 ```csharp
 public ColorMatrix()
@@ -17,14 +17,14 @@ public ColorMatrix()
 ### Δείτε επίσης
 
 * class [ColorMatrix](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../colormatrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorMatrix(float[][]) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`ColorMatrix`](../) κλάση χρησιμοποιώντας τα στοιχεία στον πίνακα specified *newColorMatrix* .
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ColorMatrix`](../) χρησιμοποιώντας τα στοιχεία του καθορισμένου πίνακα *newColorMatrix*.
 
 ```csharp
 public ColorMatrix(float[][] newColorMatrix)
@@ -32,12 +32,12 @@ public ColorMatrix(float[][] newColorMatrix)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| newColorMatrix | Single[][] | Οι τιμές των στοιχείων για το νέοColorMatrix. |
+| newColorMatrix | Single[][] | Οι τιμές των στοιχείων για το νέο ColorMatrix. |
 
 ### Δείτε επίσης
 
 * class [ColorMatrix](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../colormatrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

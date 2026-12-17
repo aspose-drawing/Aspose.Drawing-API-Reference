@@ -1,27 +1,27 @@
 ---
-title: Metafile.GetHenhmetafile
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile μέθοδος. Επιστρέφει μια λαβή των Windows σε βελτιωμένηMetafile .
+title: "Metafile.GetHenhmetafile"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Metafile. Επιστρέφει ένα Windows χειριστή σε ένα βελτιωμένο Metafile."
 type: docs
 weight: 100
 url: /el/net/system.drawing.imaging/metafile/gethenhmetafile/
 ---
 ## Metafile.GetHenhmetafile method
 
-Επιστρέφει μια λαβή των Windows σε βελτιωμένηMetafile .
+Επιστρέφει ένα Windows handle σε ένα βελτιωμένο Metafile.
 
 ```csharp
 public IntPtr GetHenhmetafile()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Βελτιωμένη λαβή των Windows για αυτόMetafile.
+Ένα Windows χειριστή σε αυτό το βελτιωμένο Metafile.
 
 ### Δείτε επίσης
 
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

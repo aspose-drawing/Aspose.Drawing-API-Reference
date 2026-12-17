@@ -1,27 +1,27 @@
 ---
-title: PointF.GetHashCode
-second_title: Aspose.Drawing for .NET API Reference
-description: PointF μέθοδος. Επιστρέφει έναν κωδικό κατακερματισμού για αυτήν την εμφάνιση.
+title: "PointF.GetHashCode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος PointF. Επιστρέφει έναν κωδικό κατακερματισμού για αυτήν την παρουσία."
 type: docs
 weight: 90
 url: /el/net/system.drawing/pointf/gethashcode/
 ---
 ## PointF.GetHashCode method
 
-Επιστρέφει έναν κωδικό κατακερματισμού για αυτήν την εμφάνιση.
+Επιστρέφει έναν κωδικό κατακερματισμού για αυτήν την περίπτωση.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένας κωδικός κατακερματισμού για αυτήν την περίπτωση, κατάλληλος για χρήση σε αλγόριθμους κατακερματισμού και δομές δεδομένων όπως ένας πίνακας κατακερματισμού.
+Κώδικας κατακερματισμού για αυτό το αντικείμενο, κατάλληλος για χρήση σε αλγόριθμους κατακερματισμού και δομές δεδομένων όπως ένας πίνακας κατακερματισμού.
 
 ### Δείτε επίσης
 
 * struct [PointF](../)
-* χώρος ονομάτων [System.Drawing](../../pointf/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

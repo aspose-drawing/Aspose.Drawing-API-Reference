@@ -1,27 +1,27 @@
 ---
-title: Icon.Width
-second_title: Aspose.Drawing for .NET API Reference
-description: Icon ιδιοκτησία. Λαμβάνει το πλάτος αυτούIcon .
+title: "Icon.Width"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Icon. Λαμβάνει το πλάτος αυτού του Icon."
 type: docs
 weight: 70
 url: /el/net/system.drawing/icon/width/
 ---
 ## Icon.Width property
 
-Λαμβάνει το πλάτος αυτούIcon .
+Λαμβάνει το πλάτος αυτού του Icon.
 
 ```csharp
 public int Width { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το πλάτος αυτούIcon .
+Το πλάτος αυτού του Icon.
 
 ### Δείτε επίσης
 
 * class [Icon](../)
-* χώρος ονομάτων [System.Drawing](../../icon/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Encoder.Guid
-second_title: Aspose.Drawing for .NET API Reference
-description: Encoder ιδιοκτησία. Λαμβάνει ένα παγκοσμίως μοναδικό αναγνωριστικό GUID που προσδιορίζει μια κατηγορία παραμέτρων κωδικοποιητή εικόνας.
+title: "Encoder.Guid"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Encoder. Επιστρέφει ένα παγκοσμίως μοναδικό αναγνωριστικό GUID που προσδιορίζει μια κατηγορία παραμέτρων κωδικοποιητή εικόνας"
 type: docs
 weight: 120
 url: /el/net/system.drawing.imaging/encoder/guid/
@@ -17,7 +17,7 @@ public Guid Guid { get; }
 ### Δείτε επίσης
 
 * class [Encoder](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoder/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

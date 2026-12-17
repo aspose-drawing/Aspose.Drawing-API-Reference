@@ -1,14 +1,14 @@
 ---
-title: Matrix.Matrix
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix κατασκευαστής. Αρχικοποιεί μια νέα παρουσία της κλάσης Matrix ως μήτρα ταυτότητας.
+title: "Matrix.Matrix"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής Matrix. Αρχικοποιεί μια νέα παρουσία της κλάσης Matrix ως το μοναδιαίο matrix"
 type: docs
 weight: 10
 url: /el/net/system.drawing.drawing2d/matrix/matrix/
 ---
 ## Matrix() {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Matrix ως μήτρα ταυτότητας.
+Αρχικοποιεί μια νέα παρουσία της κλάσης Matrix ως τον μοναδιαίο πίνακα.
 
 ```csharp
 public Matrix()
@@ -17,8 +17,8 @@ public Matrix()
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -32,24 +32,24 @@ public Matrix(float m11, float m12, float m21, float m22, float dx, float dy)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| m11 | Single | Η τιμή στην πρώτη γραμμή και την πρώτη στήλη του νέου Matrix. |
-| m12 | Single | Η τιμή στην πρώτη γραμμή και τη δεύτερη στήλη του νέου Matrix. |
-| m21 | Single | Η τιμή στη δεύτερη γραμμή και την πρώτη στήλη του νέου Matrix. |
-| m22 | Single | Η τιμή στη δεύτερη γραμμή και τη δεύτερη στήλη του νέου Matrix. |
-| dx | Single | Η τιμή στην τρίτη γραμμή και την πρώτη στήλη του νέου Matrix. |
-| dy | Single | Η τιμή στην τρίτη γραμμή και τη δεύτερη στήλη του νέου Matrix. |
+| m11 | Single | Η τιμή στην πρώτη γραμμή και πρώτη στήλη του νέου Matrix. |
+| m12 | Single | Η τιμή στην πρώτη γραμμή και δεύτερη στήλη του νέου Matrix. |
+| m21 | Single | Η τιμή στη δεύτερη γραμμή και στην πρώτη στήλη του νέου Matrix. |
+| m22 | Single | Η τιμή στη δεύτερη γραμμή και στη δεύτερη στήλη του νέου Matrix. |
+| dx | Single | Η τιμή στην τρίτη γραμμή και στην πρώτη στήλη του νέου Matrix. |
+| dy | Single | Η τιμή στην τρίτη γραμμή και στη δεύτερη στήλη του νέου Matrix. |
 
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(Rectangle, Point[]) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`Matrix`](../) κλάση στον γεωμετρικό μετασχηματισμό που ορίζεται από το καθορισμένο ορθογώνιο και τον πίνακα σημείων.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Matrix`](../) στο γεωμετρικό μετασχηματισμό που ορίζεται από το καθορισμένο ορθογώνιο και τον πίνακα σημείων.
 
 ```csharp
 public Matrix(Rectangle rect, Point[] plgpts)
@@ -57,22 +57,22 @@ public Matrix(Rectangle rect, Point[] plgpts)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | ΕΝΑRectangle δομή που αντιπροσωπεύει το ορθογώνιο που πρόκειται να μετασχηματιστεί. |
-| plgpts | Point[] | Μια συστοιχία τριώνPoint δομές που αντιπροσωπεύουν τα σημεία ενός παραλληλογράμμου στα οποία πρόκειται να μετατραπούν οι άνω-αριστερές, πάνω-δεξιά και κάτω-αριστερές γωνίες του ορθογωνίου. Η κάτω δεξιά γωνία του παραλληλογράμμου υπονοείται από τις τρεις πρώτες γωνίες. |
+| rect | Rectangle | Μια δομή Rectangle που αντιπροσωπεύει το ορθογώνιο που θα μετασχηματιστεί. |
+| plgpts | Point[] | Ένας πίνακας τριών δομών Point που αντιπροσωπεύει τα σημεία ενός παραλληλογράμμου στο οποίο θα μετασχηματιστούν οι άνω-αριστερές, άνω-δεξιές και κάτω-αριστερές γωνίες του ορθογωνίου. Η κάτω-δεξιά γωνία του παραλληλογράμμου προκύπτει από τις πρώτες τρεις γωνίες. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * struct [Point](../../../system.drawing/point/)
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(RectangleF, PointF[]) {#constructor_3}
 
-Αρχικοποιεί μια νέα παρουσία του[`Matrix`](../) κλάση στον γεωμετρικό μετασχηματισμό που ορίζεται από το καθορισμένο ορθογώνιο και τον πίνακα σημείων.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Matrix`](../) στο γεωμετρικό μετασχηματισμό που ορίζεται από το καθορισμένο ορθογώνιο και τον πίνακα σημείων.
 
 ```csharp
 public Matrix(RectangleF rect, PointF[] plgpts)
@@ -80,15 +80,15 @@ public Matrix(RectangleF rect, PointF[] plgpts)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | ΕΝΑRectangleF δομή που αντιπροσωπεύει το ορθογώνιο που πρόκειται να μετασχηματιστεί. |
-| plgpts | PointF[] | Μια συστοιχία τριώνPointF δομές που αντιπροσωπεύουν τα σημεία ενός παραλληλογράμμου στα οποία πρόκειται να μετατραπούν οι άνω-αριστερές, πάνω-δεξιά και κάτω-αριστερές γωνίες του ορθογωνίου. Η κάτω δεξιά γωνία του παραλληλογράμμου υπονοείται από τις τρεις πρώτες γωνίες. |
+| rect | RectangleF | Μια δομή RectangleF που αντιπροσωπεύει το ορθογώνιο που θα μετασχηματιστεί. |
+| plgpts | PointF[] | Ένας πίνακας τριών δομών PointF που αντιπροσωπεύει τα σημεία ενός παραλληλογράμμου στο οποίο θα μετασχηματιστούν οι άνω-αριστερές, άνω-δεξιές και κάτω-αριστερές γωνίες του ορθογωνίου. Η κάτω-δεξιά γωνία του παραλληλογράμμου προκύπτει από τις πρώτες τρεις γωνίες. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

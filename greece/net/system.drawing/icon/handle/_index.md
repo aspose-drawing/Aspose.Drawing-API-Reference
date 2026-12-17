@@ -1,27 +1,27 @@
 ---
-title: Icon.Handle
-second_title: Aspose.Drawing for .NET API Reference
-description: Icon ιδιοκτησία. Παίρνει τη λαβή για αυτόIcon . Αυτό δεν είναι αντίγραφο της λαβής. μην το ελευθερώσεις.
+title: "Icon.Handle"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Icon. Λαμβάνει το handle για αυτό το Icon. Αυτό δεν είναι αντίγραφο του handle, μην το ελευθερώσετε."
 type: docs
 weight: 40
 url: /el/net/system.drawing/icon/handle/
 ---
 ## Icon.Handle property
 
-Παίρνει τη λαβή για αυτόIcon . Αυτό δεν είναι αντίγραφο της λαβής. μην το ελευθερώσεις.
+Αποκτά το χειριστήριο για αυτό το Icon. Αυτό δεν είναι αντίγραφο του χειριστηρίου· μην το ελευθερώσετε.
 
 ```csharp
 public IntPtr Handle { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η λαβή των Windows για το εικονίδιο.
+Το Windows handle για το εικονίδιο.
 
 ### Δείτε επίσης
 
 * class [Icon](../)
-* χώρος ονομάτων [System.Drawing](../../icon/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

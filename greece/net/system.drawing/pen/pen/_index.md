@@ -1,14 +1,14 @@
 ---
-title: Pen.Pen
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPen τάξη με τα καθορισμέναColor .
+title: "Pen.Pen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής Pen. Αρχικοποιεί μια νέα παρουσία της κλάσης Pen με το καθορισμένο Color."
 type: docs
 weight: 10
 url: /el/net/system.drawing/pen/pen/
 ---
 ## Pen(Color) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`Pen`](../) τάξη με τα καθορισμέναColor .
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Pen`](../) με το καθορισμένο Color.
 
 ```csharp
 public Pen(Color color)
@@ -16,20 +16,20 @@ public Pen(Color color)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| color | Color | ΕΝΑColor που καθορίζει τις ιδιότητες πλήρωσης αυτούPen. |
+| χρώμα | Color | Ένα Color που καθορίζει τις ιδιότητες γεμίσματος αυτού του Pen. |
 
 ### Δείτε επίσης
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Brush, float) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Pen με το καθορισμένο Brush και Width.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Pen με το καθορισμένο Brush και Width.
 
 ```csharp
 public Pen(Brush brush, float width)
@@ -37,21 +37,21 @@ public Pen(Brush brush, float width)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| brush | Brush | Ένα πινέλο που καθορίζει τα χαρακτηριστικά αυτού του στυλό. |
-| width | Single | Το πλάτος του νέου στυλό. |
+| brush | Brush | Ένα Brush που καθορίζει τα χαρακτηριστικά αυτού του Pen. |
+| πλάτος | Single | Το πλάτος του νέου Pen. |
 
 ### Δείτε επίσης
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Brush) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`Pen`](../) τάξη με τα καθορισμέναBrush .
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Pen`](../) με το καθορισμένο Brush.
 
 ```csharp
 public Pen(Brush brush)
@@ -59,20 +59,20 @@ public Pen(Brush brush)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| brush | Brush | ΕΝΑBrush που καθορίζει τις ιδιότητες πλήρωσης αυτούPen. |
+| brush | Brush | Ένα Brush που καθορίζει τις ιδιότητες γεμίσματος αυτού του Pen. |
 
 ### Δείτε επίσης
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Color, float) {#constructor_3}
 
-Αρχικοποιεί μια νέα παρουσία της κλάσης Pen με τις καθορισμένες ιδιότητες Color and Width.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Pen με τις καθορισμένες ιδιότητες Color και Width.
 
 ```csharp
 public Pen(Color color, float width)
@@ -80,14 +80,14 @@ public Pen(Color color, float width)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| color | Color | Μια δομή χρώματος που υποδεικνύει το χρώμα αυτού του στυλό. |
-| width | Single | Μια τιμή που υποδεικνύει το πλάτος αυτού του στυλό. |
+| χρώμα | Color | Μια δομή Color που υποδεικνύει το χρώμα αυτού του Pen. |
+| πλάτος | Single | Μια τιμή που υποδεικνύει το πλάτος αυτού του Pen. |
 
 ### Δείτε επίσης
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Matrix.Reset
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix μέθοδος. Επαναφέρει αυτόMatrix να έχουμε τα στοιχεία του πίνακα ταυτότητας.
+title: "Matrix.Reset"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Matrix. Επαναφέρει αυτό το Matrix ώστε να έχει τα στοιχεία του μοναδιαίου matrix."
 type: docs
 weight: 110
 url: /el/net/system.drawing.drawing2d/matrix/reset/
 ---
 ## Matrix.Reset method
 
-Επαναφέρει αυτόMatrix να έχουμε τα στοιχεία του πίνακα ταυτότητας.
+Επαναφέρει αυτόν τον Matrix ώστε να έχει τα στοιχεία του μοναδιαίου πίνακα.
 
 ```csharp
 public void Reset()
@@ -17,7 +17,7 @@ public void Reset()
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

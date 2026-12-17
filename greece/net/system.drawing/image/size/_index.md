@@ -1,28 +1,28 @@
 ---
-title: Image.Size
-second_title: Aspose.Drawing for .NET API Reference
-description: Image ιδιοκτησία. Λαμβάνει το πλάτος και το ύψος σε pixel αυτής της εικόνας.
+title: "Image.Size"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Image. Λαμβάνει το πλάτος και το ύψος σε εικονοστοιχεία αυτής της εικόνας"
 type: docs
 weight: 140
 url: /el/net/system.drawing/image/size/
 ---
 ## Image.Size property
 
-Λαμβάνει το πλάτος και το ύψος, σε pixel, αυτής της εικόνας.
+Λαμβάνει το πλάτος και το ύψος, σε εικονοστοιχεία, αυτής της εικόνας.
 
 ```csharp
 public Size Size { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑSizeδομή που αντιπροσωπεύει το πλάτος και το ύψος, σε pixel, αυτής της εικόνας.
+Μια δομή Size που αντιπροσωπεύει το πλάτος και το ύψος, σε εικονοστοιχεία, αυτής της εικόνας.
 
 ### Δείτε επίσης
 
 * struct [Size](../../size/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

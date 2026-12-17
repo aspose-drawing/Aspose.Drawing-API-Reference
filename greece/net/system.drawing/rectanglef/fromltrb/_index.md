@@ -1,14 +1,14 @@
 ---
-title: RectangleF.FromLTRB
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF μέθοδος. Δημιουργεί μια δομή RectangleF με επάνω αριστερή γωνία και κάτω δεξιά γωνία στις καθορισμένες θέσεις.
+title: "RectangleF.FromLTRB"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος RectangleF. Δημιουργεί μια δομή RectangleF με την επάνω αριστερή γωνία και την κάτω δεξιά γωνία στις καθορισμένες θέσεις"
 type: docs
 weight: 30
 url: /el/net/system.drawing/rectanglef/fromltrb/
 ---
 ## RectangleF.FromLTRB method
 
-Δημιουργεί μια δομή RectangleF με επάνω αριστερή γωνία και κάτω δεξιά γωνία στις καθορισμένες θέσεις.
+Δημιουργεί μια δομή RectangleF με την πάνω αριστερή γωνία και την κάτω δεξιά γωνία στις καθορισμένες θέσεις.
 
 ```csharp
 public static RectangleF FromLTRB(float left, float top, float right, float bottom)
@@ -16,19 +16,19 @@ public static RectangleF FromLTRB(float left, float top, float right, float bott
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Single | Η συντεταγμένη x της επάνω αριστερής γωνίας της ορθογώνιας περιοχής. |
-| top | Single | Η συντεταγμένη y της επάνω αριστερής γωνίας της ορθογώνιας περιοχής. |
-| right | Single | Η συντεταγμένη x της κάτω δεξιάς γωνίας της ορθογώνιας περιοχής. |
-| bottom | Single | Η συντεταγμένη y της κάτω δεξιάς γωνίας της ορθογώνιας περιοχής. |
+| αριστερά | Single | Η συντεταγμένη x της επάνω αριστερής γωνίας της ορθογώνιας περιοχής. |
+| επάνω | Single | Η συντεταγμένη y της επάνω αριστερής γωνίας της ορθογώνιας περιοχής. |
+| δεξιά | Single | Η συντεταγμένη x της κάτω δεξιάς γωνίας της ορθογώνιας περιοχής. |
+| κάτω | Single | Η συντεταγμένη y της κάτω δεξιάς γωνίας της ορθογώνιας περιοχής. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Το νέο RectangleF που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

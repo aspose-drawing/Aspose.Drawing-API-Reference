@@ -1,14 +1,14 @@
 ---
-title: Graphics.MultiplyTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Πολλαπλασιάζει τον παγκόσμιο μετασχηματισμό αυτούGraphics και διευκρίνισε τοMatrix .
+title: "Graphics.MultiplyTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Graphics μέθοδος. Πολλαπλασιάζει τη μετατροπή κόσμου αυτού του Graphics και καθορίζει το Matrix"
 type: docs
 weight: 630
 url: /el/net/system.drawing/graphics/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-Πολλαπλασιάζει τον παγκόσμιο μετασχηματισμό αυτούGraphics και διευκρίνισε τοMatrix .
+Πολλαπλασιάζει τη μετασχηματισμό κόσμου αυτού του Graphics με το καθορισμένο Matrix.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
@@ -16,20 +16,20 @@ public void MultiplyTransform(Matrix matrix)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| matrix | Matrix | 4x4Matrix που πολλαπλασιάζει την παγκόσμια μεταμόρφωση. |
+| matrix | Matrix | 4x4 Matrix που πολλαπλασιάζει τη μετατροπή κόσμου. |
 
 ### Δείτε επίσης
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-Πολλαπλασιάζει τον παγκόσμιο μετασχηματισμό αυτούGraphics και specified τοMatrix με την καθορισμένη σειρά.
+Πολλαπλασιάζει τη μετασχηματισμό κόσμου αυτού του Graphics με το καθορισμένο Matrix με τη συγκεκριμένη σειρά.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
@@ -37,15 +37,15 @@ public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| matrix | Matrix | 4x4Matrix που πολλαπλασιάζει την παγκόσμια μεταμόρφωση. |
-| order | MatrixOrder | Μέλος τουMatrixOrderαπαρίθμηση που καθορίζει τη σειρά του πολλαπλασιασμού. |
+| matrix | Matrix | 4x4 Matrix που πολλαπλασιάζει τη μετατροπή κόσμου. |
+| τάξη | MatrixOrder | Μέλος της απαρίθμησης MatrixOrder που καθορίζει τη σειρά του πολλαπλασιασμού. |
 
 ### Δείτε επίσης
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.ForestGreen
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Πρασινίζει το δάσοςPen .
+title: "Pens.ForestGreen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το πράσινο δάσους Pen"
 type: docs
 weight: 450
 url: /el/net/system.drawing/pens/forestgreen/
 ---
 ## Pens.ForestGreen property
 
-Πρασινίζει το δάσοςPen .
+Λαμβάνει το δασικό πράσινο Pen.
 
 ```csharp
 public static Pen ForestGreen { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το δάσος πράσινοPen .
+Το πράσινο δάσους Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

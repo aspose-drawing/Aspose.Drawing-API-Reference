@@ -1,14 +1,14 @@
 ---
-title: StringFormat.FormatFlags
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat ιδιοκτησία. Λαμβάνει ή ορίζει αStringFormatFlags απαρίθμηση που περιέχει πληροφορίες μορφοποίησης.
+title: "StringFormat.FormatFlags"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "StringFormat ιδιότητα. Επιστρέφει ή ορίζει μια απαρίθμηση StringFormatFlags που περιέχει πληροφορίες μορφοποίησης."
 type: docs
 weight: 70
 url: /el/net/system.drawing/stringformat/formatflags/
 ---
 ## StringFormat.FormatFlags property
 
-Λαμβάνει ή ορίζει αStringFormatFlags απαρίθμηση που περιέχει πληροφορίες μορφοποίησης.
+Αποκτά ή ορίζει μια απαρίθμηση StringFormatFlags που περιέχει πληροφορίες μορφοποίησης.
 
 ```csharp
 public StringFormatFlags FormatFlags { get; set; }
@@ -18,7 +18,7 @@ public StringFormatFlags FormatFlags { get; set; }
 
 * enum [StringFormatFlags](../../stringformatflags/)
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

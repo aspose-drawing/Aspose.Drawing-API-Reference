@@ -1,33 +1,33 @@
 ---
-title: PrinterSettings.ToPage
-second_title: Aspose.Drawing for .NET API Reference
-description: PrinterSettings ιδιοκτησία. Λαμβάνει τον αριθμό της τελευταίας σελίδας προς εκτύπωση.
+title: "PrinterSettings.ToPage"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PrinterSettings. Λαμβάνει τον αριθμό της τελευταίας σελίδας προς εκτύπωση"
 type: docs
 weight: 50
 url: /el/net/system.drawing.printing/printersettings/topage/
 ---
 ## PrinterSettings.ToPage property
 
-Λαμβάνει τον αριθμό της τελευταίας σελίδας προς εκτύπωση.
+Αποκτά τον αριθμό της τελευταίας σελίδας προς εκτύπωση.
 
 ```csharp
 public static int ToPage { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Ο αριθμός της τελευταίας σελίδας προς εκτύπωση.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Η τιμή του`ToPage` Η ιδιότητα είναι μικρότερη από το μηδέν. |
+| ArgumentException | Η τιμή της ιδιότητας `ToPage` είναι μικρότερη του μηδενός. |
 
 ### Δείτε επίσης
 
 * class [PrinterSettings](../)
-* χώρος ονομάτων [System.Drawing.Printing](../../printersettings/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

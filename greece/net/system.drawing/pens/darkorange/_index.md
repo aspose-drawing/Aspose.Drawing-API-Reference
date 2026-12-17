@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkOrange
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το σκούρο πορτοκαλίPen .
+title: "Pens.DarkOrange"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το σκούρο πορτοκαλί Στυλό"
 type: docs
 weight: 300
 url: /el/net/system.drawing/pens/darkorange/
 ---
 ## Pens.DarkOrange property
 
-Παίρνει το σκούρο πορτοκαλίPen .
+Λαμβάνει το σκούρο πορτοκαλί Pen.
 
 ```csharp
 public static Pen DarkOrange { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το σκούρο πορτοκαλίPen .
+Το σκούρο πορτοκαλί Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

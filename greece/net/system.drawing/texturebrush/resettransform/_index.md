@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.ResetTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: TextureBrush μέθοδος. Επαναφέρει την ιδιότητα Transform αυτούTextureBrush αντικείμενο στην ταυτότητα.
+title: "TextureBrush.ResetTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος TextureBrush. Επαναφέρει την ιδιότητα Transform αυτού του αντικειμένου TextureBrush στην ταυτότητα"
 type: docs
 weight: 70
 url: /el/net/system.drawing/texturebrush/resettransform/
 ---
 ## TextureBrush.ResetTransform method
 
-Επαναφέρει την ιδιότητα Transform αυτούTextureBrush αντικείμενο στην ταυτότητα.
+Επαναφέρει την ιδιότητα Transform αυτού του αντικειμένου TextureBrush στην ταυτότητα.
 
 ```csharp
 public void ResetTransform()
@@ -17,7 +17,7 @@ public void ResetTransform()
 ### Δείτε επίσης
 
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

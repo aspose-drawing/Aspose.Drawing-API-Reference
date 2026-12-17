@@ -1,14 +1,14 @@
 ---
-title: Class Brush
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Brush τάξη. Καθορίζει αντικείμενα που χρησιμοποιούνται για να γεμίσουν το εσωτερικό γραφικών σχημάτων όπως ορθογώνια ελλείψεις πίτες πολύγωνα και μονοπάτια.
+title: "Κλάση Brush"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κλάση System.Drawing.Brush. Ορίζει αντικείμενα που χρησιμοποιούνται για τη γέμιση των εσωτερικών περιοχών γραφικών σχημάτων όπως ορθογώνια, έλλειψη, πίτες, πολύγωνα και διαδρομές"
 type: docs
 weight: 50
 url: /el/net/system.drawing/brush/
 ---
 ## Brush class
 
-Καθορίζει αντικείμενα που χρησιμοποιούνται για να γεμίσουν το εσωτερικό γραφικών σχημάτων όπως ορθογώνια, ελλείψεις, πίτες, πολύγωνα και μονοπάτια.
+Ορίζει αντικείμενα που χρησιμοποιούνται για τη γέμιση των εσωτερικών τμημάτων γραφικών σχημάτων όπως ορθογώνια, έλλειψη, pie, πολύγωνα και διαδρομές.
 
 ```csharp
 public abstract class Brush : IDisposable
@@ -16,14 +16,14 @@ public abstract class Brush : IDisposable
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| abstract [Clone](../../system.drawing/brush/clone/)() | Όταν παρακάμπτεται σε μια παράγωγη κλάση, δημιουργείται ένα ακριβές αντίγραφο αυτήςBrush . |
+| abstract [Clone](../../system.drawing/brush/clone/)() | Όταν αντικαθίσταται σε μια κληρονομημένη κλάση, δημιουργεί ένα ακριβές αντίγραφο αυτού του Brush. |
 | [Dispose](../../system.drawing/brush/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το αντικείμενο Brush. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing](../../system.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Image.GetFrameCount
-second_title: Aspose.Drawing for .NET API Reference
-description: Image μέθοδος. Επιστρέφει τον αριθμό των καρέ της καθορισμένης διάστασης.
+title: "Image.GetFrameCount"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Image. Επιστρέφει τον αριθμό των καρέ της καθορισμένης διάστασης."
 type: docs
 weight: 210
 url: /el/net/system.drawing/image/getframecount/
 ---
 ## Image.GetFrameCount method
 
-Επιστρέφει τον αριθμό των καρέ της καθορισμένης διάστασης.
+Επιστρέφει τον αριθμό των πλαισίων της καθορισμένης διάστασης.
 
 ```csharp
 public int GetFrameCount(FrameDimension dimension)
@@ -16,17 +16,17 @@ public int GetFrameCount(FrameDimension dimension)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| dimension | FrameDimension | ΕΝΑFrameDimension που καθορίζει την ταυτότητα του τύπου διάστασης. |
+| dimension | FrameDimension | Ένα FrameDimension που καθορίζει την ταυτότητα του τύπου διάστασης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο αριθμός των πλαισίων στην καθορισμένη διάσταση.
+Ο αριθμός των καρέ στην καθορισμένη διάσταση.
 
 ### Δείτε επίσης
 
 * class [FrameDimension](../../../system.drawing.imaging/framedimension/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

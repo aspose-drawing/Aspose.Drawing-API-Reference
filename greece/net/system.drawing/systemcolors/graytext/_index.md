@@ -1,14 +1,14 @@
 ---
-title: SystemColors.GrayText
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του θαμπού κειμένου.
+title: "SystemColors.GrayText"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemColors. Λαμβάνει μια δομή Color που είναι το χρώμα του εξασθενημένου κειμένου"
 type: docs
 weight: 170
 url: /el/net/system.drawing/systemcolors/graytext/
 ---
 ## SystemColors.GrayText property
 
-Παίρνει αColor δομή που είναι το χρώμα του θαμπού κειμένου.
+Λαμβάνει μια δομή Color που είναι το χρώμα του αμυδρού κειμένου.
 
 ```csharp
 public static Color GrayText { get; }
@@ -18,7 +18,7 @@ public static Color GrayText { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

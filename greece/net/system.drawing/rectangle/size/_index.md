@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Size
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle ιδιοκτησία. Λαμβάνει ή ορίζει το μέγεθος αυτούRectangle .
+title: "Rectangle.Size"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Rectangle property. Λαμβάνει ή ορίζει το μέγεθος αυτού του Rectangle"
 type: docs
 weight: 160
 url: /el/net/system.drawing/rectangle/size/
 ---
 ## Rectangle.Size property
 
-Λαμβάνει ή ορίζει το μέγεθος αυτούRectangle .
+Λαμβάνει ή ορίζει το μέγεθος αυτού του Rectangle.
 
 ```csharp
 public Size Size { get; set; }
@@ -18,7 +18,7 @@ public Size Size { get; set; }
 
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

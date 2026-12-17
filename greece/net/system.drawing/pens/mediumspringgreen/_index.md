@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumSpringGreen
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μεσαίο πράσινο ελατήριοPen .
+title: "Pens.MediumSpringGreen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το medium spring green Pen"
 type: docs
 weight: 880
 url: /el/net/system.drawing/pens/mediumspringgreen/
 ---
 ## Pens.MediumSpringGreen property
 
-Παίρνει το μεσαίο πράσινο ελατήριοPen .
+Λαμβάνει το μεσαίο ανοιξιάτικο πράσινο Πένα.
 
 ```csharp
 public static Pen MediumSpringGreen { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μεσαίο ανοιξιάτικο πράσινοPen .
+Το medium spring green Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

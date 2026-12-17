@@ -1,14 +1,14 @@
 ---
-title: Size.op_Multiply
-second_title: Aspose.Drawing for .NET API Reference
-description: Size μέθοδος. Πολλαπλασιάζει αSize από ένανInt32 που παράγουνSize .
+title: "Size.op_Multiply"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Size. Πολλαπλασιάζει ένα Size με έναν Int32 παράγοντας Size."
 type: docs
 weight: 200
 url: /el/net/system.drawing/size/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-Πολλαπλασιάζει α[`Size`](../) από ένανInt32 που παράγουν[`Size`](../) .
+Πολλαπλασιάζει ένα [`Size`](../) με έναν Int32 παράγοντας [`Size`](../).
 
 ```csharp
 public static Size operator *(int left, Size right)
@@ -16,24 +16,24 @@ public static Size operator *(int left, Size right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Int32 | Πολλαπλασιαστής τύπουInt32. |
-| right | Size | Πολλαπλασιαστής τύπου[`Size`](../). |
+| αριστερά | Int32 | Πολλαπλασιαστής τύπου Int32. |
+| right | Size | Πολλαπλασιαζόμενος τύπου [`Size`](../). |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Προϊόν του τύπου[`Size`](../).
+Προϊόν τύπου [`Size`](../).
 
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-Πολλαπλασιάζεται[`Size`](../) από ένανInt32 που παράγουν[`Size`](../) .
+Πολλαπλασιάζει [`Size`](../) με έναν Int32 παράγοντας [`Size`](../).
 
 ```csharp
 public static Size operator *(Size left, int right)
@@ -41,24 +41,24 @@ public static Size operator *(Size left, int right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Size | Πολλαπλασιαστής τύπου[`Size`](../). |
-| right | Int32 | Πολλαπλασιαστής τύπουInt32. |
+| left | Size | Πολλαπλασιαζόμενος τύπου [`Size`](../). |
+| δεξιά | Int32 | Πολλαπλασιαστής τύπου Int32. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Προϊόν του τύπου[`Size`](../).
+Προϊόν τύπου [`Size`](../).
 
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_2}
 
-Πολλαπλασιάζεται[`Size`](../) από αSingle που παράγουν[`SizeF`](../../sizef/) .
+Πολλαπλασιάζει [`Size`](../) με έναν Single παράγοντας [`SizeF`](../../sizef/).
 
 ```csharp
 public static SizeF operator *(float left, Size right)
@@ -66,25 +66,25 @@ public static SizeF operator *(float left, Size right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Single | Πολλαπλασιαστής τύπουSingle. |
-| right | Size | Πολλαπλασιαστής τύπου[`Size`](../). |
+| αριστερά | Single | Πολλαπλασιαστής τύπου Single. |
+| right | Size | Πολλαπλασιαζόμενος τύπου [`Size`](../). |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Προϊόν του τύπου[`SizeF`](../../sizef/).
+Προϊόν τύπου [`SizeF`](../../sizef/).
 
 ### Δείτε επίσης
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_3}
 
-Πολλαπλασιάζεται[`Size`](../) από αSingle που παράγουν[`SizeF`](../../sizef/) .
+Πολλαπλασιάζει [`Size`](../) με έναν Single παράγοντας [`SizeF`](../../sizef/).
 
 ```csharp
 public static SizeF operator *(Size left, float right)
@@ -92,18 +92,18 @@ public static SizeF operator *(Size left, float right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Size | Πολλαπλασιαστής τύπου[`Size`](../). |
-| right | Single | Πολλαπλασιαστής τύπουSingle. |
+| left | Size | Πολλαπλασιαζόμενος τύπου [`Size`](../). |
+| δεξιά | Single | Πολλαπλασιαστής τύπου Single. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Προϊόν του τύπου[`SizeF`](../../sizef/).
+Προϊόν τύπου [`SizeF`](../../sizef/).
 
 ### Δείτε επίσης
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

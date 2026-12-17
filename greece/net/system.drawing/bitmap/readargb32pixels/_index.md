@@ -1,14 +1,14 @@
 ---
-title: Bitmap.ReadArgb32Pixels
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap μέθοδος. Διαβάζει pixel bitmap σε μορφή ARGB32 σε δεδομένο πίνακα.
+title: "Bitmap.ReadArgb32Pixels"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Bitmap. Διαβάζει τα pixel του bitmap σε μορφή ARGB32 σε έναν δοσμένο πίνακα"
 type: docs
 weight: 150
 url: /el/net/system.drawing/bitmap/readargb32pixels/
 ---
 ## Bitmap.ReadArgb32Pixels method
 
-Διαβάζει pixel bitmap σε μορφή ARGB32 σε δεδομένο πίνακα.
+Διαβάζει εικονοστοιχεία bitmap σε μορφή ARGB32 σε έναν δεδομένο πίνακα.
 
 ```csharp
 public void ReadArgb32Pixels(int[] pixels)
@@ -16,12 +16,12 @@ public void ReadArgb32Pixels(int[] pixels)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pixels | Int32[] | Πίνακας για τοποθέτηση εικονοστοιχείων bitmap. Πρέπει να έχει αρκετή χωρητικότητα. |
+| pixel | Int32[] | Πίνακας για την τοποθέτηση pixel bitmap. Πρέπει να έχει επαρκή χωρητικότητα. |
 
 ### Δείτε επίσης
 
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

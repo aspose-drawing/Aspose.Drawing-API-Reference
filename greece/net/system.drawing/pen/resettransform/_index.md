@@ -1,14 +1,14 @@
 ---
-title: Pen.ResetTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen μέθοδος. Επαναφέρει τον γεωμετρικό πίνακα μετασχηματισμού για αυτόPen στην ταυτότητα.
+title: "Pen.ResetTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Pen. Επαναφέρει τον γεωμετρικό πίνακα μετασχηματισμού για αυτό το Pen στην ταυτότητα."
 type: docs
 weight: 220
 url: /el/net/system.drawing/pen/resettransform/
 ---
 ## Pen.ResetTransform method
 
-Επαναφέρει τον γεωμετρικό πίνακα μετασχηματισμού για αυτόPen στην ταυτότητα.
+Επαναφέρει τον γεωμετρικό πίνακα μετασχηματισμού για αυτό το `Pen` στην ταυτότητα.
 
 ```csharp
 public void ResetTransform()
@@ -17,7 +17,7 @@ public void ResetTransform()
 ### Δείτε επίσης
 
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

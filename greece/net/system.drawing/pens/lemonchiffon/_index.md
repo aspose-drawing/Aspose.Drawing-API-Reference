@@ -1,28 +1,28 @@
 ---
-title: Pens.LemonChiffon
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το σιφόν λεμονιούPen .
+title: "Pens.LemonChiffon"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το λεμονό κρέμα στυλό"
 type: docs
 weight: 630
 url: /el/net/system.drawing/pens/lemonchiffon/
 ---
 ## Pens.LemonChiffon property
 
-Παίρνει το σιφόν λεμονιούPen .
+Λαμβάνει το λεμονόχρωμο σιφόν στυλό.
 
 ```csharp
 public static Pen LemonChiffon { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το σιφόν λεμονιούPen .
+Το λεμονό κρέμα στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

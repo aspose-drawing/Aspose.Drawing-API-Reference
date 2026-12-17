@@ -1,14 +1,14 @@
 ---
-title: Bitmap.RemovePropertyItem
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap μέθοδος. Καταργεί το καθορισμένο στοιχείο ιδιότητας από αυτόImage .
+title: "Bitmap.RemovePropertyItem"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Bitmap. Αφαιρεί το καθορισμένο στοιχείο ιδιότητας από αυτήν την εικόνα"
 type: docs
 weight: 160
 url: /el/net/system.drawing/bitmap/removepropertyitem/
 ---
 ## Bitmap.RemovePropertyItem method
 
-Καταργεί το καθορισμένο στοιχείο ιδιότητας από αυτόImage .
+Αφαιρεί το καθορισμένο στοιχείο ιδιότητας από αυτήν την Image.
 
 ```csharp
 public override void RemovePropertyItem(int propid)
@@ -16,12 +16,12 @@ public override void RemovePropertyItem(int propid)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| propid | Int32 | Το αναγνωριστικό του στοιχείου ιδιότητας προς κατάργηση. |
+| propid | Int32 | Το ID του στοιχείου ιδιότητας για αφαίρεση. |
 
 ### Δείτε επίσης
 
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ImageCodecInfo.SignaturePatterns
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageCodecInfo ιδιοκτησία. Λαμβάνει ή ορίζει έναν δισδιάστατο πίνακα byte που αντιπροσωπεύει την υπογραφή του κωδικοποιητή.
+title: "ImageCodecInfo.SignaturePatterns"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ImageCodecInfo ιδιότητα. Λαμβάνει ή ορίζει έναν δισδιάστατο πίνακα byte που αντιπροσωπεύει την υπογραφή του κωδικοποιητή"
 type: docs
 weight: 80
 url: /el/net/system.drawing.imaging/imagecodecinfo/signaturepatterns/
 ---
 ## ImageCodecInfo.SignaturePatterns property
 
-Λαμβάνει ή ορίζει έναν δισδιάστατο πίνακα byte που αντιπροσωπεύει την υπογραφή του κωδικοποιητή.
+Λαμβάνει ή ορίζει έναν δισδιάστατο πίνακα byte που αντιπροσωπεύει την υπογραφή του codec.
 
 ```csharp
 public byte[][] SignaturePatterns { get; set; }
@@ -17,7 +17,7 @@ public byte[][] SignaturePatterns { get; set; }
 ### Δείτε επίσης
 
 * class [ImageCodecInfo](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imagecodecinfo/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

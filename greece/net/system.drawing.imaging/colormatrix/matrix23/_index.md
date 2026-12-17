@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Matrix23
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorMatrix ιδιοκτησία. Λαμβάνει ή ορίζει το στοιχείο στη δεύτερη γραμμή και την τρίτη στήλη αυτούColorMatrix .
+title: "ColorMatrix.Matrix23"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ColorMatrix. Λαμβάνει ή ορίζει το στοιχείο στη δεύτερη γραμμή και τρίτη στήλη αυτού του ColorMatrix"
 type: docs
 weight: 160
 url: /el/net/system.drawing.imaging/colormatrix/matrix23/
 ---
 ## ColorMatrix.Matrix23 property
 
-Λαμβάνει ή ορίζει το στοιχείο στη δεύτερη γραμμή και την τρίτη στήλη αυτούColorMatrix .
+Αποκτά ή ορίζει το στοιχείο στη δεύτερη γραμμή και τρίτη στήλη αυτού του ColorMatrix.
 
 ```csharp
 public float Matrix23 { get; set; }
@@ -17,7 +17,7 @@ public float Matrix23 { get; set; }
 ### Δείτε επίσης
 
 * class [ColorMatrix](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../colormatrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap.BaseCap
-second_title: Aspose.Drawing for .NET API Reference
-description: CustomLineCap ιδιοκτησία. Λαμβάνει ή ορίζει τοLineCap απαρίθμηση επί της οποίας αυτόCustomLineCap βασίζεται.
+title: "CustomLineCap.BaseCap"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "CustomLineCap ιδιότητα. Λαμβάνει ή ορίζει την απαρίθμηση LineCap στην οποία βασίζεται αυτό το CustomLineCap"
 type: docs
 weight: 20
 url: /el/net/system.drawing.drawing2d/customlinecap/basecap/
 ---
 ## CustomLineCap.BaseCap property
 
-Λαμβάνει ή ορίζει τοLineCap απαρίθμηση επί της οποίας αυτόCustomLineCap βασίζεται.
+Λαμβάνει ή ορίζει την απαρίθμηση LineCap στην οποία βασίζεται αυτό το CustomLineCap.
 
 ```csharp
 public LineCap BaseCap { get; set; }
@@ -18,7 +18,7 @@ public LineCap BaseCap { get; set; }
 
 * enum [LineCap](../../linecap/)
 * class [CustomLineCap](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../customlinecap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.ToOle
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorTranslator μέθοδος. ΜετατρέπειColor δομή σε OLE παρουσίαση χρώματος.
+title: "ColorTranslator.ToOle"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ColorTranslator. Μετατρέπει τη δομή Color σε παρουσία OLE του χρώματος."
 type: docs
 weight: 60
 url: /el/net/system.drawing/colortranslator/toole/
 ---
 ## ColorTranslator.ToOle method
 
-Μετατρέπει[`Color`](../../color/) δομή σε OLE παρουσίαση χρώματος.
+Μετατρέπει τη δομή [`Color`](../../color/) σε παρουσία OLE του χρώματος.
 
 ```csharp
 public static int ToOle(Color c)
@@ -16,17 +16,17 @@ public static int ToOle(Color c)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| c | Color | [`Color`](../../color/) δομή για μετατροπή. |
+| c | Color | Δομή [`Color`](../../color/) προς μετατροπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Τιμή που αντιπροσωπεύει τη μορφή χρώματος OLE.
+Τιμή που αντιπροσωπεύει τη μορφή OLE του χρώματος.
 
 ### Δείτε επίσης
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* χώρος ονομάτων [System.Drawing](../../colortranslator/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Linen
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει τα λευκά είδηPen .
+title: "Pens.Linen"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens property. Λαμβάνει το λινό Pen"
 type: docs
 weight: 790
 url: /el/net/system.drawing/pens/linen/
 ---
 ## Pens.Linen property
 
-Παίρνει τα λευκά είδηPen .
+Λαμβάνει το λινό Πένα.
 
 ```csharp
 public static Pen Linen { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Τα λινάPen .
+Το λινό Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

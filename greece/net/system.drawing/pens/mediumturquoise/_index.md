@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumTurquoise
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μεσαίο τιρκουάζPen .
+title: "Pens.MediumTurquoise"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το μεσαίο τιρκουάζ Στυλό"
 type: docs
 weight: 890
 url: /el/net/system.drawing/pens/mediumturquoise/
 ---
 ## Pens.MediumTurquoise property
 
-Παίρνει το μεσαίο τιρκουάζPen .
+Λαμβάνει το μεσαίο τιρκουάζ Πένα.
 
 ```csharp
 public static Pen MediumTurquoise { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μεσαίο τιρκουάζPen .
+Το μεσαίο τιρκουάζ Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Icon.ToString
-second_title: Aspose.Drawing for .NET API Reference
-description: Icon μέθοδος. Λαμβάνει μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο που περιγράφει τοIcon .
+title: "Icon.ToString"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Icon. Λαμβάνει μια ανθρώπινα αναγνώσιμη συμβολοσειρά που περιγράφει το Icon."
 type: docs
 weight: 120
 url: /el/net/system.drawing/icon/tostring/
 ---
 ## Icon.ToString method
 
-Λαμβάνει μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο που περιγράφει τοIcon .
+Λαμβάνει μια αναγνώσιμη από άνθρωπο συμβολοσειρά που περιγράφει το Icon.
 
 ```csharp
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια συμβολοσειρά που περιγράφει τοIcon .
+Μια συμβολοσειρά που περιγράφει το Icon.
 
 ### Δείτε επίσης
 
 * class [Icon](../)
-* χώρος ονομάτων [System.Drawing](../../icon/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

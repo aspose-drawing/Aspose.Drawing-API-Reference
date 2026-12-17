@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF μέθοδος. Καθορίζει εάν το καθορισμένοObject  ισούται με αυτήν την περίπτωση.
+title: "RectangleF.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος RectangleF. Καθορίζει εάν το καθορισμένο Object είναι ίσο με αυτήν την παρουσία."
 type: docs
 weight: 190
 url: /el/net/system.drawing/rectanglef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Καθορίζει εάν το καθορισμένοObject , ισούται με αυτήν την περίπτωση.
+Καθορίζει εάν το καθορισμένο Object είναι ίσο με αυτήν την περίπτωση.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | οObject για σύγκριση με αυτήν την περίπτωση. |
+| obj | Object | Το Object για σύγκριση με αυτήν την παρουσία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής` εάν το καθορισμένοObject ισούται με αυτήν την περίπτωση. σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν το καθορισμένο Object είναι ίσο με αυτήν την παρουσία· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(RectangleF) {#equals}
 
-Ελέγχει εάν άλλο[`RectangleF`](../) η δομή έχει την ίδια θέση και μέγεθος αυτού[`RectangleF`](../) δομή.
+Δοκιμάζει εάν η άλλη δομή [`RectangleF`](../) έχει την ίδια θέση και μέγεθος με αυτή τη δομή [`RectangleF`](../).
 
 ```csharp
 public bool Equals(RectangleF other)
@@ -40,16 +40,16 @@ public bool Equals(RectangleF other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | RectangleF | Άλλο ορθογώνιο προς δοκιμή |
+| other | RectangleF | Άλλο rectangle για δοκιμή |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν άλλο[`RectangleF`](../) η δομή και οι ιδιότητες X, Y, Width και Height είναι ίσες με τις αντίστοιχες ιδιότητες αυτού[`RectangleF`](../) δομή; σε διαφορετική περίπτωση,`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν η άλλη δομή [`RectangleF`](../) και οι ιδιότητές της X, Y, Width και Height είναι ίσες με τις αντίστοιχες ιδιότητες αυτής της δομής [`RectangleF`](../)· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

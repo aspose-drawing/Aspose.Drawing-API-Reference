@@ -1,14 +1,14 @@
 ---
-title: Metafile.RotateFlip
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile μέθοδος. Αυτή η μέθοδος περιστρέφει αναστρέφει ή περιστρέφει και αναστρέφει τοImage .
+title: "Metafile.RotateFlip"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Metafile. Αυτή η μέθοδος περιστρέφει, αναστρέφει ή περιστρέφει και αναστρέφει την Εικόνα"
 type: docs
 weight: 140
 url: /el/net/system.drawing.imaging/metafile/rotateflip/
 ---
 ## Metafile.RotateFlip method
 
-Αυτή η μέθοδος περιστρέφει, αναστρέφει ή περιστρέφει και αναστρέφει τοImage .
+Αυτή η μέθοδος περιστρέφει, αναστρέφει ή περιστρέφει και αναστρέφει την Image.
 
 ```csharp
 public override void RotateFlip(RotateFlipType rotateFlipType)
@@ -16,13 +16,13 @@ public override void RotateFlip(RotateFlipType rotateFlipType)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rotateFlipType | RotateFlipType | ΕΝΑRotateFlipType μέλος που καθορίζει τον τύπο περιστροφής και αναστροφής που θα εφαρμοστεί στην εικόνα. |
+| rotateFlipType | RotateFlipType | Ένα μέλος RotateFlipType που καθορίζει τον τύπο περιστροφής και ανάστροφης που θα εφαρμοστεί στην εικόνα. |
 
 ### Δείτε επίσης
 
 * enum [RotateFlipType](../../../system.drawing/rotatefliptype/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

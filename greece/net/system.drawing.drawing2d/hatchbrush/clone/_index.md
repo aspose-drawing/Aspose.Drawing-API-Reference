@@ -1,27 +1,27 @@
 ---
-title: HatchBrush.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: HatchBrush μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούHatchBrush αντικείμενο.
+title: "HatchBrush.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος HatchBrush. Δημιουργεί ένα ακριβές αντίγραφο αυτού του αντικειμένου HatchBrush"
 type: docs
 weight: 50
 url: /el/net/system.drawing.drawing2d/hatchbrush/clone/
 ---
 ## HatchBrush.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτούHatchBrush αντικείμενο.
+Δημιουργεί ένα ακριβές αντίγραφο αυτού του αντικειμένου HatchBrush.
 
 ```csharp
 public override object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οHatchBrush αυτή η μέθοδος δημιουργεί, χυτεύεται ως αντικείμενο.
+Το HatchBrush που δημιουργεί αυτή η μέθοδος, μετατρεπόμενο σε αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [HatchBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../hatchbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

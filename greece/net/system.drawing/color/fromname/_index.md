@@ -1,14 +1,14 @@
 ---
-title: Color.FromName
-second_title: Aspose.Drawing for .NET API Reference
-description: Color μέθοδος. Δημιουργεί έναColor δομή από το καθορισμένο όνομα ενός προκαθορισμένου χρώματος.
+title: "Color.FromName"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Color. Δημιουργεί μια δομή Color από το καθορισμένο όνομα ενός προκαθορισμένου χρώματος"
 type: docs
 weight: 1450
 url: /el/net/system.drawing/color/fromname/
 ---
 ## Color.FromName method
 
-Δημιουργεί έναColor δομή από το καθορισμένο όνομα ενός προκαθορισμένου χρώματος.
+Δημιουργεί μια δομή Color από το καθορισμένο όνομα ενός προεγκατεστημένου χρώματος.
 
 ```csharp
 public static Color FromName(string name)
@@ -16,16 +16,16 @@ public static Color FromName(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Μια συμβολοσειρά που είναι το όνομα ενός προκαθορισμένου χρώματος. Τα έγκυρα ονόματα είναι ίδια με τα ονόματα των στοιχείων τουKnownColor απαρίθμηση. |
+| όνομα | String | Μια συμβολοσειρά που είναι το όνομα ενός προκαθορισμένου χρώματος. Έγκυρα ονόματα είναι τα ίδια με τα ονόματα των στοιχείων της απαρίθμησης KnownColor. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οColor που δημιουργεί αυτή η μέθοδος.
+Το Color που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

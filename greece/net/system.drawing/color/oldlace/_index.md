@@ -1,27 +1,27 @@
 ---
-title: Color.OldLace
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει ένα χρώμα που ορίζεται από το σύστημα που έχει τιμή ARGB FFFDF5E6.
+title: "Color.OldLace"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Color ιδιότητα. Λαμβάνει ένα συστημικά ορισμένο χρώμα που έχει τιμή ARGB FFFDF5E6"
 type: docs
 weight: 970
 url: /el/net/system.drawing/color/oldlace/
 ---
 ## Color.OldLace property
 
-Λαμβάνει ένα χρώμα που ορίζεται από το σύστημα που έχει τιμή ARGB #FFFDF5E6.
+Λαμβάνει ένα χρώμα που ορίζεται από το σύστημα και έχει τιμή ARGB #FFFDF5E6.
 
 ```csharp
 public static Color OldLace { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑColor που αντιπροσωπεύει ένα χρώμα που καθορίζεται από το σύστημα.
+Ένα Color που αντιπροσωπεύει ένα χρώμα ορισμένο από το σύστημα.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

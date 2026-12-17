@@ -1,14 +1,14 @@
 ---
-title: StringFormat.LineAlignment
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat ιδιοκτησία. Λαμβάνει ή ορίζει τη στοίχιση γραμμής στο οριζόντιο επίπεδο.
+title: "StringFormat.LineAlignment"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα StringFormat. Λαμβάνει ή ορίζει την ευθυγράμμιση γραμμής στο οριζόντιο επίπεδο."
 type: docs
 weight: 90
 url: /el/net/system.drawing/stringformat/linealignment/
 ---
 ## StringFormat.LineAlignment property
 
-Λαμβάνει ή ορίζει τη στοίχιση γραμμής στο οριζόντιο επίπεδο.
+Αποκτά ή ορίζει την ευθυγράμμιση της γραμμής στο οριζόντιο επίπεδο.
 
 ```csharp
 public StringAlignment LineAlignment { get; set; }
@@ -18,7 +18,7 @@ public StringAlignment LineAlignment { get; set; }
 
 * enum [StringAlignment](../../stringalignment/)
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

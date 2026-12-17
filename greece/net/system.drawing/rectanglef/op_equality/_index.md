@@ -1,14 +1,14 @@
 ---
-title: RectangleF.op_Equality
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF μέθοδος. Ελέγχει εάν δύοRectangleF οι δομές έχουν ίση θέση και μέγεθος.
+title: "RectangleF.op_Equality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος RectangleF. Ελέγχει εάν δύο δομές RectangleF έχουν ίση θέση και μέγεθος"
 type: docs
 weight: 240
 url: /el/net/system.drawing/rectanglef/op_equality/
 ---
 ## RectangleF Equality operator
 
-Ελέγχει εάν δύοRectangleF οι δομές έχουν ίση θέση και μέγεθος.
+Δοκιμάζει εάν δύο δομές RectangleF έχουν ίση θέση και μέγεθος.
 
 ```csharp
 public static bool operator ==(RectangleF left, RectangleF right)
@@ -16,17 +16,17 @@ public static bool operator ==(RectangleF left, RectangleF right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | RectangleF | οRectangleF δομή που βρίσκεται στα αριστερά του τελεστή ισότητας. |
-| right | RectangleF | οRectangleF δομή που βρίσκεται στα δεξιά του τελεστή ισότητας. |
+| αριστερά | RectangleF | Η δομή RectangleF που βρίσκεται στα αριστερά του τελεστή ισότητας. |
+| δεξιά | RectangleF | Η δομή RectangleF που βρίσκεται στα δεξιά του τελεστή ισότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτός ο τελεστής επιστρέφει true εάν τα δύο καθορίζονταιRectangleF οι δομές έχουν ίσο X ,Y ,Width , καιHeight ιδιότητες.
+Αυτός ο τελεστής επιστρέφει `true` εάν οι δύο καθορισμένες δομές RectangleF έχουν ίσες ιδιότητες X, Y, Width και Height.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

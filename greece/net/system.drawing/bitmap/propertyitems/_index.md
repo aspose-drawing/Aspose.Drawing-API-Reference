@@ -1,28 +1,28 @@
 ---
-title: Bitmap.PropertyItems
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap ιδιοκτησία. Λαμβάνει όλα τα στοιχεία ιδιοκτησίας τμήματα μεταδεδομένων που είναι αποθηκευμένα σε αυτόImage .
+title: "Bitmap.PropertyItems"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Bitmap. Λαμβάνει όλα τα τμήματα μεταδεδομένων των στοιχείων ιδιοτήτων που αποθηκεύονται σε αυτήν την εικόνα"
 type: docs
 weight: 70
 url: /el/net/system.drawing/bitmap/propertyitems/
 ---
 ## Bitmap.PropertyItems property
 
-Λαμβάνει όλα τα στοιχεία ιδιοκτησίας (τμήματα μεταδεδομένων) που είναι αποθηκευμένα σε αυτόImage .
+Λαμβάνει όλα τα στοιχεία ιδιοτήτων (τμήματα μεταδεδομένων) που αποθηκεύονται σε αυτήν την Image.
 
 ```csharp
 public override PropertyItem[] PropertyItems { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά από[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) αντικείμενα, ένα για κάθε στοιχείο ιδιότητας που είναι αποθηκευμένο στην εικόνα.
+Ένας πίνακας των [`PropertyItem`](../../../system.drawing.imaging/propertyitem/) αντικειμένων, ένα για κάθε στοιχείο ιδιότητας που αποθηκεύεται στην εικόνα.
 
 ### Δείτε επίσης
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

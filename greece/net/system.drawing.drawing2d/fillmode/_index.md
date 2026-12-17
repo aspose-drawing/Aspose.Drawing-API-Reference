@@ -1,29 +1,29 @@
 ---
-title: Enum FillMode
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Drawing2D.FillMode αρίθμηση. Καθορίζει πώς γεμίζεται το εσωτερικό μιας κλειστής διαδρομής.
+title: "Απαρίθμηση FillMode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Η απαρίθμηση System.Drawing.Drawing2D.FillMode. Καθορίζει πώς γεμίζει το εσωτερικό μιας κλειστής διαδρομής."
 type: docs
 weight: 230
 url: /el/net/system.drawing.drawing2d/fillmode/
 ---
 ## FillMode enumeration
 
-Καθορίζει πώς γεμίζεται το εσωτερικό μιας κλειστής διαδρομής.
+Καθορίζει πώς γεμίζει το εσωτερικό ενός κλειστού μονοπατιού.
 
 ```csharp
 public enum FillMode
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Alternate | `0` | Καθορίζει την εναλλακτική λειτουργία πλήρωσης. |
-| Winding | `1` | Καθορίζει τη λειτουργία πλήρωσης περιέλιξης. |
+| Alternate | `0` | Καθορίζει τη εναλλακτική λειτουργία γεμίσματος. |
+| Winding | `1` | Καθορίζει τη λειτουργία γεμίσματος τύπου winding. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

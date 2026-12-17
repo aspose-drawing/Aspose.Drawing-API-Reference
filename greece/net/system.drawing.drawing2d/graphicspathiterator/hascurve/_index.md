@@ -1,27 +1,27 @@
 ---
-title: GraphicsPathIterator.HasCurve
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPathIterator μέθοδος. Υποδεικνύει εάν η διαδρομή σχετίζεται με αυτόGraphicsPathIterator περιέχει μια καμπύλη.
+title: "GraphicsPathIterator.HasCurve"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "GraphicsPathIterator μέθοδος. Υποδεικνύει εάν η διαδρομή που σχετίζεται με αυτό το GraphicsPathIterator περιέχει καμπύλη"
 type: docs
 weight: 70
 url: /el/net/system.drawing.drawing2d/graphicspathiterator/hascurve/
 ---
 ## GraphicsPathIterator.HasCurve method
 
-Υποδεικνύει εάν η διαδρομή σχετίζεται με αυτό[`GraphicsPathIterator`](../) περιέχει μια καμπύλη.
+Υποδεικνύει εάν η διαδρομή που σχετίζεται με αυτό το [`GraphicsPathIterator`](../) περιέχει καμπύλη.
 
 ```csharp
 public bool HasCurve()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει true εάν η τρέχουσα υποδιαδρομή περιέχει μια καμπύλη. διαφορετικά, ψευδής.
+Αυτή η μέθοδος επιστρέφει true εάν η τρέχουσα υποδιαδρομή περιέχει καμπύλη· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * class [GraphicsPathIterator](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

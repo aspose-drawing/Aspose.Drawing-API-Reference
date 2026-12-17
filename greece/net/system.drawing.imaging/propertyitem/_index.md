@@ -1,14 +1,14 @@
 ---
-title: Class PropertyItem
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Imaging.PropertyItem τάξη. Ενσωματώνει μια ιδιότητα μεταδεδομένων που θα συμπεριληφθεί σε ένα αρχείο εικόνας. Δεν κληρονομείται.
+title: "Κλάση PropertyItem"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κλάση System.Drawing.Imaging.PropertyItem. Συμπυκνώνει μια ιδιότητα μεταδεδομένων που θα συμπεριληφθεί σε αρχείο εικόνας. Δεν είναι κληρονομήσιμη"
 type: docs
-weight: 870
+weight: 850
 url: /el/net/system.drawing.imaging/propertyitem/
 ---
 ## PropertyItem class
 
-Ενσωματώνει μια ιδιότητα μεταδεδομένων που θα συμπεριληφθεί σε ένα αρχείο εικόνας. Δεν κληρονομείται.
+Περιλαμβάνει μια ιδιότητα μεταδεδομένων που θα συμπεριληφθεί σε ένα αρχείο εικόνας. Δεν είναι κληρονομήσιμη.
 
 ```csharp
 public sealed class PropertyItem
@@ -16,16 +16,16 @@ public sealed class PropertyItem
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Id](../../system.drawing.imaging/propertyitem/id/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της ιδιότητας. |
-| [Len](../../system.drawing.imaging/propertyitem/len/) { get; set; } | Λαμβάνει ή ορίζει το μήκος (σε byte) του[`Value`](./value/) ιδιοκτησία. |
-| [Type](../../system.drawing.imaging/propertyitem/type/) { get; set; } | Λαμβάνει ή ορίζει έναν ακέραιο που καθορίζει τον τύπο των δεδομένων που περιέχονται στο[`Value`](./value/) ιδιοκτησία. |
-| [Value](../../system.drawing.imaging/propertyitem/value/) { get; set; } | Λαμβάνει ή ορίζει την τιμή του στοιχείου ιδιότητας. |
+| [Id](../../system.drawing.imaging/propertyitem/id/) { get; set; } | Αποκτά ή ορίζει το ID της ιδιότητας. |
+| [Len](../../system.drawing.imaging/propertyitem/len/) { get; set; } | Αποκτά ή ορίζει το μήκος (σε bytes) της ιδιότητας [`Value`](./value/). |
+| [Type](../../system.drawing.imaging/propertyitem/type/) { get; set; } | Αποκτά ή ορίζει έναν ακέραιο που ορίζει τον τύπο των δεδομένων που περιέχονται στην ιδιότητα [`Value`](./value/). |
+| [Value](../../system.drawing.imaging/propertyitem/value/) { get; set; } | Αποκτά ή ορίζει την τιμή του στοιχείου ιδιότητας. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Imaging](../../system.drawing.imaging/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

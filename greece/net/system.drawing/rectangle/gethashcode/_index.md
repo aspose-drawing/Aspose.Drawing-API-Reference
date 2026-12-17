@@ -1,27 +1,27 @@
 ---
-title: Rectangle.GetHashCode
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle μέθοδος. Επιστρέφει τον κωδικό κατακερματισμού για αυτόRectangle δομή. Για πληροφορίες σχετικά με τη χρήση των κωδικών κατακερματισμού ανατρέξτε στο GetHashCode .
+title: "Rectangle.GetHashCode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Rectangle. Επιστρέφει τον κωδικό κατακερματισμού για αυτή τη δομή Rectangle. Για πληροφορίες σχετικά με τη χρήση των κωδικών κατακερματισμού, δείτε το GetHashCode."
 type: docs
 weight: 230
 url: /el/net/system.drawing/rectangle/gethashcode/
 ---
 ## Rectangle.GetHashCode method
 
-Επιστρέφει τον κωδικό κατακερματισμού για αυτόRectangle δομή. Για πληροφορίες σχετικά με τη χρήση των κωδικών κατακερματισμού, ανατρέξτε στο GetHashCode .
+Επιστρέφει τον κωδικό κατακερματισμού (hash code) για αυτή τη δομή Rectangle. Για πληροφορίες σχετικά με τη χρήση των κωδικών κατακερματισμού, δείτε το GetHashCode .
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένας ακέραιος αριθμός που αντιπροσωπεύει τον κωδικό κατακερματισμού για αυτό το ορθογώνιο.
+Ένας ακέραιος που αντιπροσωπεύει τον κωδικό κατακερματισμού για αυτό το rectangle.
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

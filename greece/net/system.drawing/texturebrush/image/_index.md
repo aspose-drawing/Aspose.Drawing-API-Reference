@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.Image
-second_title: Aspose.Drawing for .NET API Reference
-description: TextureBrush ιδιοκτησία. Λαμβάνει το αντικείμενο εικόνας που σχετίζεται με αυτό το αντικείμενο TextureBrush.
+title: "TextureBrush.Image"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα TextureBrush. Λαμβάνει το αντικείμενο Image που σχετίζεται με αυτό το αντικείμενο TextureBrush."
 type: docs
 weight: 20
 url: /el/net/system.drawing/texturebrush/image/
 ---
 ## TextureBrush.Image property
 
-Λαμβάνει το αντικείμενο εικόνας που σχετίζεται με αυτό το αντικείμενο TextureBrush.
+Αποκτά το αντικείμενο Image που σχετίζεται με αυτό το αντικείμενο TextureBrush.
 
 ```csharp
 public Image Image { get; }
@@ -18,7 +18,7 @@ public Image Image { get; }
 
 * class [Image](../../image/)
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Graphics.GetHdc
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Αντιμετωπίζει το περιβάλλον της συσκευής που σχετίζεται με αυτόGraphics .
+title: "Graphics.GetHdc"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Λαμβάνει το handle του περιβάλλοντος συσκευής που σχετίζεται με αυτό το Graphics."
 type: docs
 weight: 570
 url: /el/net/system.drawing/graphics/gethdc/
 ---
 ## Graphics.GetHdc method
 
-Αντιμετωπίζει το περιβάλλον της συσκευής που σχετίζεται με αυτόGraphics .
+Αποκτά το χειριστήριο του περιβάλλοντος συσκευής που σχετίζεται με αυτό το Graphics.
 
 ```csharp
 public IntPtr GetHdc()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Χειριστείτε το περιβάλλον της συσκευής που σχετίζεται με αυτόGraphics.
+Handle του περιβάλλοντος συσκευής που σχετίζεται με αυτό το Graphics.
 
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

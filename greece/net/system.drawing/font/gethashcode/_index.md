@@ -1,27 +1,27 @@
 ---
-title: Font.GetHashCode
-second_title: Aspose.Drawing for .NET API Reference
-description: Font μέθοδος. Λαμβάνει τον κωδικό κατακερματισμού για αυτόFont .
+title: "Font.GetHashCode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Font. Λαμβάνει τον κωδικό κατακερματισμού για αυτή τη Font"
 type: docs
 weight: 210
 url: /el/net/system.drawing/font/gethashcode/
 ---
 ## Font.GetHashCode method
 
-Λαμβάνει τον κωδικό κατακερματισμού για αυτόFont .
+Λαμβάνει τον κωδικό hash για αυτή τη Font.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο κωδικός κατακερματισμού για αυτόFont .
+Ο κωδικός κατακερματισμού για αυτή τη Font.
 
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

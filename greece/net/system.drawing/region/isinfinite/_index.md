@@ -1,14 +1,14 @@
 ---
-title: Region.IsInfinite
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Ελέγχει εάν αυτόRegion έχει ένα άπειρο εσωτερικό στην καθορισμένη επιφάνεια σχεδίασης.
+title: "Region.IsInfinite"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Region μέθοδος. Ελέγχει εάν αυτή η Region έχει άπειρο εσωτερικό στην καθορισμένη επιφάνεια σχεδίασης"
 type: docs
 weight: 120
 url: /el/net/system.drawing/region/isinfinite/
 ---
 ## Region.IsInfinite method
 
-Ελέγχει εάν αυτόRegion έχει ένα άπειρο εσωτερικό στην καθορισμένη επιφάνεια σχεδίασης.
+Ελέγχει εάν αυτό το Region έχει άπειρο εσωτερικό στην καθορισμένη επιφάνεια σχεδίασης.
 
 ```csharp
 public bool IsInfinite(Graphics g)
@@ -16,17 +16,17 @@ public bool IsInfinite(Graphics g)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| g | Graphics | ΕΝΑGraphics που αντιπροσωπεύει μια επιφάνεια σχεδίασης. |
+| g | Graphics | Ένα Graphics που αντιπροσωπεύει μια επιφάνεια σχεδίασης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-αλήθεια αν το εσωτερικό αυτούRegion είναι άπειρο όταν ο μετασχηματισμός σχετίζεται με*g* εφαρμόζεται; διαφορετικά, ψευδής.
+αληθές εάν το εσωτερικό αυτής της Region είναι άπειρο όταν εφαρμόζεται η μετασχηματισμός που σχετίζεται με *g*· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

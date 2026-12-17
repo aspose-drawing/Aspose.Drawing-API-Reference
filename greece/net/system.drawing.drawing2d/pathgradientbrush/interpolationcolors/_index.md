@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.InterpolationColors
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει αColorBlendπου ορίζει μια πολύχρωμη γραμμική κλίση.
+title: "PathGradientBrush.InterpolationColors"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush property. Λαμβάνει ή ορίζει ένα ColorBlend που ορίζει ένα πολύχρωμο γραμμικό gradient"
 type: docs
 weight: 60
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/interpolationcolors/
 ---
 ## PathGradientBrush.InterpolationColors property
 
-Λαμβάνει ή ορίζει αColorBlendπου ορίζει μια πολύχρωμη γραμμική κλίση.
+Λαμβάνει ή ορίζει ένα ColorBlend που ορίζει μια πολύχρωμη γραμμική διαβάθμιση.
 
 ```csharp
 public ColorBlend InterpolationColors { get; set; }
@@ -18,7 +18,7 @@ public ColorBlend InterpolationColors { get; set; }
 
 * class [ColorBlend](../../colorblend/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

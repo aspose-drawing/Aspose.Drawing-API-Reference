@@ -1,28 +1,28 @@
 ---
-title: Pens.MintCream
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει την κρέμα μένταςPen .
+title: "Pens.MintCream"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το κρεμώδες μέντα Στυλό"
 type: docs
 weight: 920
 url: /el/net/system.drawing/pens/mintcream/
 ---
 ## Pens.MintCream property
 
-Παίρνει την κρέμα μένταςPen .
+Λαμβάνει το κρέμα μέντας Πένα.
 
 ```csharp
 public static Pen MintCream { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η κρέμα μένταςPen .
+Το κρεμώδες μέντα Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

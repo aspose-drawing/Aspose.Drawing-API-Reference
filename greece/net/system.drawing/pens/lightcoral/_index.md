@@ -1,28 +1,28 @@
 ---
-title: Pens.LightCoral
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ελαφρύ κοράλλιPen .
+title: "Pens.LightCoral"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Επιστρέφει το light coral Pen"
 type: docs
 weight: 650
 url: /el/net/system.drawing/pens/lightcoral/
 ---
 ## Pens.LightCoral property
 
-Παίρνει το ελαφρύ κοράλλιPen .
+Λαμβάνει το ανοιχτό κοραλί στυλό.
 
 ```csharp
 public static Pen LightCoral { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ελαφρύ κοράλλιPen .
+Το light coral Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

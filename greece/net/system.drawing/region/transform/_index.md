@@ -1,14 +1,14 @@
 ---
-title: Region.Transform
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Μεταμορφώνει αυτόRegion από τα καθορισμέναMatrix .
+title: "Region.Transform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Μετασχηματίζει αυτό το Region με τον καθορισμένο Matrix."
 type: docs
 weight: 160
 url: /el/net/system.drawing/region/transform/
 ---
 ## Region.Transform method
 
-Μεταμορφώνει αυτόRegion από τα καθορισμέναMatrix .
+Μετασχηματίζει αυτό το Region με τον καθορισμένο Matrix.
 
 ```csharp
 public void Transform(Matrix matrix)
@@ -16,13 +16,13 @@ public void Transform(Matrix matrix)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| matrix | Matrix | οMatrix με το οποίο να μεταμορφωθεί αυτόRegion. |
+| matrix | Matrix | Ο Matrix με τον οποίο θα μετασχηματιστεί αυτό το Region. |
 
 ### Δείτε επίσης
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

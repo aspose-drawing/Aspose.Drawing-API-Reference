@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ButtonFace
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα προσώπου ενός τρισδιάστατου στοιχείου.
+title: "SystemColors.ButtonFace"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα προσώπου ενός στοιχείου 3D"
 type: docs
 weight: 50
 url: /el/net/system.drawing/systemcolors/buttonface/
 ---
 ## SystemColors.ButtonFace property
 
-Παίρνει αColor δομή που είναι το χρώμα προσώπου ενός τρισδιάστατου στοιχείου.
+Λαμβάνει μια δομή Color που είναι το χρώμα προσώπου ενός στοιχείου 3‑Δ.
 
 ```csharp
 public static Color ButtonFace { get; }
@@ -18,7 +18,7 @@ public static Color ButtonFace { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

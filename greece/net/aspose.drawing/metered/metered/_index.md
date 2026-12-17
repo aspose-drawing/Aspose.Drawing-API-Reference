@@ -1,14 +1,14 @@
 ---
-title: Metered.Metered
-second_title: Aspose.Drawing for .NET API Reference
-description: Metered κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMetered τάξη.
+title: "Metered.Metered"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής Metered. Αρχικοποιεί μια νέα παρουσία της κλάσης Metered"
 type: docs
 weight: 10
 url: /el/net/aspose.drawing/metered/metered/
 ---
 ## Metered constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Metered`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Metered`](../).
 
 ```csharp
 public Metered()
@@ -17,7 +17,7 @@ public Metered()
 ### Δείτε επίσης
 
 * class [Metered](../)
-* χώρος ονομάτων [Aspose.Drawing](../../metered/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

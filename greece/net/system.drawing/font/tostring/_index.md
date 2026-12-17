@@ -1,27 +1,27 @@
 ---
-title: Font.ToString
-second_title: Aspose.Drawing for .NET API Reference
-description: Font μέθοδος. Επιστρέφει μια αναπαράσταση συμβολοσειράς αναγνώσιμη από τον άνθρωποFont .
+title: "Font.ToString"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Font. Επιστρέφει μια ανθρώπινα αναγνώσιμη συμβολοσειρά που αντιπροσωπεύει αυτή τη Font."
 type: docs
 weight: 230
 url: /el/net/system.drawing/font/tostring/
 ---
 ## Font.ToString method
 
-Επιστρέφει μια αναπαράσταση συμβολοσειράς αναγνώσιμη από τον άνθρωποFont .
+Επιστρέφει μια αναγνώσιμη από άνθρωπο αναπαράσταση συμβολοσειράς αυτής της Font.
 
 ```csharp
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια συμβολοσειρά που αντιπροσωπεύει αυτόFont .
+Μια συμβολοσειρά που αντιπροσωπεύει αυτή τη Font.
 
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

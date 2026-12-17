@@ -1,28 +1,28 @@
 ---
-title: Pen.PenType
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen ιδιοκτησία. Αποκτά το στυλ των γραμμών που σχεδιάζονται με αυτό το στυλό.
+title: "Pen.PenType"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pen. Λαμβάνει το στυλ των γραμμών που σχεδιάζονται με αυτό το Pen"
 type: docs
 weight: 150
 url: /el/net/system.drawing/pen/pentype/
 ---
 ## Pen.PenType property
 
-Αποκτά το στυλ των γραμμών που σχεδιάζονται με αυτό το στυλό.
+Αποκτά το στυλ των γραμμών που σχεδιάζονται με αυτό το Pen.
 
 ```csharp
 public PenType PenType { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Α`PenType` απαρίθμηση που καθορίζει το στυλ των γραμμών που σχεδιάζονται με αυτό[`Pen`](../) .
+Μια απαρίθμηση `PenType` που καθορίζει το στυλ των γραμμών που σχεδιάζονται με αυτό το [`Pen`](../).
 
 ### Δείτε επίσης
 
 * enum [PenType](../../../system.drawing.drawing2d/pentype/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

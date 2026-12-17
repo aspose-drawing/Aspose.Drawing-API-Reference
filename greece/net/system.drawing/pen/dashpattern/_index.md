@@ -1,27 +1,27 @@
 ---
-title: Pen.DashPattern
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen ιδιοκτησία. Λαμβάνει ή ορίζει μια σειρά από προσαρμοσμένες παύλες και κενά.
+title: "Pen.DashPattern"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pen. Λαμβάνει ή ορίζει έναν πίνακα προσαρμοσμένων παύσεων και κενών"
 type: docs
 weight: 100
 url: /el/net/system.drawing/pen/dashpattern/
 ---
 ## Pen.DashPattern property
 
-Λαμβάνει ή ορίζει μια σειρά από προσαρμοσμένες παύλες και κενά.
+Αποκτά ή ορίζει έναν πίνακα προσαρμοσμένων παύλων και κενών.
 
 ```csharp
 public float[] DashPattern { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένας πίνακας πραγματικών αριθμών που καθορίζει τα μήκη των εναλλασσόμενων παύλων και των διαστημάτων σε διακεκομμένες γραμμές.
+Ένας πίνακας πραγματικών αριθμών που καθορίζει τα μήκη εναλλασσόμενων παύσεων και κενών σε γραμμές με παύλες.
 
 ### Δείτε επίσης
 
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

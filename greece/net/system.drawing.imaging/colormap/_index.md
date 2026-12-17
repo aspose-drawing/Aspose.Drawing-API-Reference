@@ -1,14 +1,14 @@
 ---
-title: Class ColorMap
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Imaging.ColorMap τάξη. Καθορίζει έναν χάρτη για τη μετατροπή χρωμάτων. Αρκετές μέθοδοι τουImageAttributes κλάση adjust χρώματα εικόνας χρησιμοποιώντας έναν πίνακα χρωμάτων ο οποίος είναι ένας πίνακαςColorMap δομές. Δεν κληρονομείται.
+title: "Κλάση ColorMap"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κλάση System.Drawing.Imaging.ColorMap. Ορίζει έναν χάρτη για τη μετατροπή χρωμάτων. Πολλές μέθοδοι της κλάσης ImageAttributes προσαρμόζουν τα χρώματα της εικόνας χρησιμοποιώντας έναν πίνακα colorremap που είναι ένας πίνακας δομών ColorMap. Δεν είναι κληρονομήσιμη"
 type: docs
-weight: 630
+weight: 620
 url: /el/net/system.drawing.imaging/colormap/
 ---
 ## ColorMap class
 
-Καθορίζει έναν χάρτη για τη μετατροπή χρωμάτων. Αρκετές μέθοδοι τουImageAttributes κλάση adjust χρώματα εικόνας χρησιμοποιώντας έναν πίνακα χρωμάτων, ο οποίος είναι ένας πίνακαςColorMap δομές. Δεν κληρονομείται.
+Ορίζει έναν χάρτη για τη μετατροπή χρωμάτων. Πολλές μέθοδοι της κλάσης ImageAttributes προσαρμόζουν τα χρώματα της εικόνας χρησιμοποιώντας έναν πίνακα επαναχαρτογράφησης χρωμάτων, ο οποίος είναι ένας πίνακας δομών ColorMap. Δεν είναι κληρονομήσιμη.
 
 ```csharp
 public sealed class ColorMap
@@ -16,20 +16,20 @@ public sealed class ColorMap
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ColorMap](colormap/)() | Αρχικοποιεί μια νέα παρουσία του`ColorMap` τάξη. |
+| [ColorMap](colormap/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [NewColor](../../system.drawing.imaging/colormap/newcolor/) { get; set; } | Λαμβάνει ή ορίζει το νέοColor δομή στην οποία θα μετατραπεί. |
-| [OldColor](../../system.drawing.imaging/colormap/oldcolor/) { get; set; } | Λαμβάνει ή ορίζει το υπάρχονColor δομή προς μετατροπή. |
+| [NewColor](../../system.drawing.imaging/colormap/newcolor/) { get; set; } | Λαμβάνει ή ορίζει τη νέα δομή Color στην οποία θα γίνει η μετατροπή. |
+| [OldColor](../../system.drawing.imaging/colormap/oldcolor/) { get; set; } | Λαμβάνει ή ορίζει την υπάρχουσα δομή Color που θα μετατραπεί. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Imaging](../../system.drawing.imaging/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

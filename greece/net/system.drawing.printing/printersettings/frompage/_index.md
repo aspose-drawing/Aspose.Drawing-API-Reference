@@ -1,33 +1,33 @@
 ---
-title: PrinterSettings.FromPage
-second_title: Aspose.Drawing for .NET API Reference
-description: PrinterSettings ιδιοκτησία. Λαμβάνει τον αριθμό σελίδας της πρώτης σελίδας προς εκτύπωση.
+title: "PrinterSettings.FromPage"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PrinterSettings. Λαμβάνει τον αριθμό σελίδας της πρώτης σελίδας προς εκτύπωση"
 type: docs
 weight: 30
 url: /el/net/system.drawing.printing/printersettings/frompage/
 ---
 ## PrinterSettings.FromPage property
 
-Λαμβάνει τον αριθμό σελίδας της πρώτης σελίδας προς εκτύπωση.
+Αποκτά τον αριθμό σελίδας της πρώτης σελίδας προς εκτύπωση.
 
 ```csharp
 public static int FromPage { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο αριθμός σελίδας της πρώτης σελίδας που θα εκτυπωθεί.
+Ο αριθμός σελίδας της πρώτης σελίδας προς εκτύπωση.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το`FromPage` η αξία του ακινήτου είναι μικρότερη από το μηδέν. |
+| ArgumentException | Η τιμή της ιδιότητας `FromPage` είναι μικρότερη του μηδενός. |
 
 ### Δείτε επίσης
 
 * class [PrinterSettings](../)
-* χώρος ονομάτων [System.Drawing.Printing](../../printersettings/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Region.GetRegionScans
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Επιστρέφει έναν πίνακα απόRectangleF δομές που προσεγγίζουν αυτόRegion μετά την εφαρμογή του καθορισμένου μετασχηματισμού πίνακα.
+title: "Region.GetRegionScans"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Επιστρέφει έναν πίνακα δομών RectangleF που προσεγγίζουν αυτήν τη Region μετά την εφαρμογή του καθορισμένου μετασχηματισμού matrix."
 type: docs
 weight: 90
 url: /el/net/system.drawing/region/getregionscans/
 ---
 ## Region.GetRegionScans method
 
-Επιστρέφει έναν πίνακα απόRectangleF δομές που προσεγγίζουν αυτόRegion μετά την εφαρμογή του καθορισμένου μετασχηματισμού πίνακα.
+Επιστρέφει έναν πίνακα δομών RectangleF που προσεγγίζουν αυτό το Region μετά την εφαρμογή της καθορισμένης μετασχηματισμού πίνακα.
 
 ```csharp
 public RectangleF[] GetRegionScans(Matrix matrix)
@@ -16,18 +16,18 @@ public RectangleF[] GetRegionScans(Matrix matrix)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| matrix | Matrix | ΕΝΑMatrix που αντιπροσωπεύει έναν γεωμετρικό μετασχηματισμό που εφαρμόζεται στην περιοχή. |
+| matrix | Matrix | Ένα Matrix που αντιπροσωπεύει έναν γεωμετρικό μετασχηματισμό προς εφαρμογή στην περιοχή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά απόRectangleF δομές που προσεγγίζουν αυτόRegion αφού εφαρμοστεί ο καθορισμένος μετασχηματισμός πίνακα.
+Ένας πίνακας δομών RectangleF που προσεγγίζουν αυτήν τη Region μετά την εφαρμογή του καθορισμένου μετασχηματισμού matrix.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Image.GetPixelFormatSize
-second_title: Aspose.Drawing for .NET API Reference
-description: Image μέθοδος. Επιστρέφει το βάθος χρώματος σε αριθμό bit ανά pixel της καθορισμένης μορφής pixel.
+title: "Image.GetPixelFormatSize"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Image μέθοδος. Επιστρέφει το βάθος χρώματος σε αριθμό bit ανά pixel της καθορισμένης μορφής pixel"
 type: docs
 weight: 310
 url: /el/net/system.drawing/image/getpixelformatsize/
 ---
 ## Image.GetPixelFormatSize method
 
-Επιστρέφει το βάθος χρώματος, σε αριθμό bit ανά pixel, της καθορισμένης μορφής pixel.
+Επιστρέφει το βάθος χρώματος, σε αριθμό bits ανά pixel, της καθορισμένης pixel format.
 
 ```csharp
 public static int GetPixelFormatSize(PixelFormat pixfmt)
@@ -16,9 +16,9 @@ public static int GetPixelFormatSize(PixelFormat pixfmt)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pixfmt | PixelFormat | οPixelFormat μέλος που καθορίζει τη μορφή για την οποία θα βρείτε το μέγεθος. |
+| pixfmt | PixelFormat | Το μέλος PixelFormat που καθορίζει τη μορφή για την οποία πρέπει να βρεθεί το μέγεθος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Το βάθος χρώματος της καθορισμένης μορφής pixel.
 
@@ -26,7 +26,7 @@ public static int GetPixelFormatSize(PixelFormat pixfmt)
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

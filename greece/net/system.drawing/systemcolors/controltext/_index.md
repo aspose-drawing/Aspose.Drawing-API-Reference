@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ControlText
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του κειμένου σε ένα τρισδιάστατο στοιχείο.
+title: "SystemColors.ControlText"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου σε ένα στοιχείο 3Δ"
 type: docs
 weight: 130
 url: /el/net/system.drawing/systemcolors/controltext/
 ---
 ## SystemColors.ControlText property
 
-Παίρνει αColor δομή που είναι το χρώμα του κειμένου σε ένα τρισδιάστατο στοιχείο.
+Λαμβάνει μια δομή Color που είναι το χρώμα του κειμένου σε ένα στοιχείο 3‑Δ.
 
 ```csharp
 public static Color ControlText { get; }
@@ -18,7 +18,7 @@ public static Color ControlText { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

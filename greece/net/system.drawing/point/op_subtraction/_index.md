@@ -1,14 +1,14 @@
 ---
-title: Point.op_Subtraction
-second_title: Aspose.Drawing for .NET API Reference
-description: Point μέθοδος. Μεταφράζει αPoint από το αρνητικό ενός δεδομένουSize .
+title: "Point.op_Subtraction"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Point. Μετατοπίζει ένα Point κατά το αρνητικό ενός δεδομένου Size."
 type: docs
 weight: 200
 url: /el/net/system.drawing/point/op_subtraction/
 ---
 ## Point Subtraction operator
 
-Μεταφράζει α[`Point`](../) από το αρνητικό ενός δεδομένου[`Size`](../../size/) .
+Μετατοπίζει ένα [`Point`](../) κατά το αρνητικό ενός δεδομένου [`Size`](../../size/) .
 
 ```csharp
 public static Point operator -(Point pt, Size sz)
@@ -16,18 +16,18 @@ public static Point operator -(Point pt, Size sz)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pt | Point | ο[`Point`](../) να προσθέσω. |
-| sz | Size | ο[`Size`](../../size/) να προσθέσω |
+| pt | Point | Το [`Point`](../) προς προσθήκη. |
+| sz | Size | Το [`Size`](../../size/) προς προσθήκη |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ο[`Point`](../) αυτό είναι το αποτέλεσμα της λειτουργίας μετάφρασης.
+Το [`Point`](../) που είναι το αποτέλεσμα της λειτουργίας μετάφρασης.
 
 ### Δείτε επίσης
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

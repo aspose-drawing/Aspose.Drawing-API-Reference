@@ -1,14 +1,14 @@
 ---
-title: Size.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: Size μέθοδος. Ελέγχει εάν το καθορισμένο αντικείμενο είναι αSize με τις ίδιες διαστάσεις με αυτόSize .
+title: "Size.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Size. Ελέγχει αν το καθορισμένο αντικείμενο είναι ένα Size με τις ίδιες διαστάσεις με αυτό το Size"
 type: docs
 weight: 110
 url: /el/net/system.drawing/size/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Ελέγχει εάν το καθορισμένο αντικείμενο είναι αSize με τις ίδιες διαστάσεις με αυτόSize .
+Δοκιμάζει για να δει εάν το καθορισμένο αντικείμενο είναι ένα Size με τις ίδιες διαστάσεις με αυτό το Size.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | οObject να δοκιμάσω. |
+| obj | Object | Το αντικείμενο για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-αλήθεια αν*obj* είναι έναSize και έχει το ίδιο πλάτος και ύψος με αυτόSize; αλλιώς, ψευδής.
+αληθές εάν *obj* είναι ένα Size και έχει το ίδιο πλάτος και ύψος με αυτό το Size· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Size) {#equals}
 
-Ελέγχει εάν άλλο[`Size`](../) η δομή έχει το ίδιο μέγεθος αυτού[`Size`](../) δομή.
+Δοκιμάζει αν η άλλη δομή [`Size`](../) έχει το ίδιο μέγεθος με αυτή τη δομή [`Size`](../).
 
 ```csharp
 public bool Equals(Size other)
@@ -40,16 +40,16 @@ public bool Equals(Size other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | Size | Άλλο μέγεθος για δοκιμή |
+| other | Μέγεθος | Άλλο μέγεθος για δοκιμή |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν άλλο[`Size`](../) δομή και οι ιδιότητες Πλάτος και Ύψος της είναι ίσες με τις αντίστοιχες ιδιότητες αυτής[`Size`](../) δομή; σε διαφορετική περίπτωση,`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν η άλλη δομή [`Size`](../) και οι ιδιότητες Width και Height της είναι ίσες με τις αντίστοιχες ιδιότητες αυτής της δομής [`Size`](../); διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

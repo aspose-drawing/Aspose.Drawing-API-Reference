@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.RotateTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: LinearGradientBrush μέθοδος. Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά το καθορισμένο ποσό. Αυτή η μέθοδος προϋποθέτει την περιστροφή στον μετασχηματισμό.
+title: "LinearGradientBrush.RotateTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "LinearGradientBrush μέθοδος. Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά το καθορισμένο ποσό. Αυτή η μέθοδος προσθέτει την περιστροφή στην αρχή του μετασχηματισμού."
 type: docs
 weight: 120
 url: /el/net/system.drawing.drawing2d/lineargradientbrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά το καθορισμένο ποσό. Αυτή η μέθοδος προϋποθέτει την περιστροφή στον μετασχηματισμό.
+Περιστρέφει τη τοπική γεωμετρική μετασχηματισμό κατά την καθορισμένη ποσότητα. Αυτή η μέθοδος προσθέτει την περιστροφή στην αρχή του μετασχηματισμού.
 
 ```csharp
 public void RotateTransform(float angle)
@@ -16,19 +16,19 @@ public void RotateTransform(float angle)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία περιστροφής. |
+| γωνία | Single | Η γωνία της περιστροφής. |
 
 ### Δείτε επίσης
 
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-Περιστρέφει τον τοπικό γεωμετρικό μετασχηματισμό κατά το καθορισμένο ποσό με την καθορισμένη σειρά.
+Περιστρέφει τη τοπική γεωμετρική μετασχηματισμό με το καθορισμένο ποσό με τη καθορισμένη σειρά.
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
@@ -36,14 +36,14 @@ public void RotateTransform(float angle, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία περιστροφής. |
-| order | MatrixOrder | ΕΝΑMatrixOrder που καθορίζει εάν θα προσαρτηθεί ή θα προστεθεί ο πίνακας περιστροφής. |
+| γωνία | Single | Η γωνία της περιστροφής. |
+| τάξη | MatrixOrder | Ένα MatrixOrder που καθορίζει αν θα προσαρτηθεί ή θα προταθεί (prepend) ο πίνακας περιστροφής. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Yellow
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το κίτρινοPen .
+title: "Pens.Yellow"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το Pen yellow"
 type: docs
 weight: 1400
 url: /el/net/system.drawing/pens/yellow/
 ---
 ## Pens.Yellow property
 
-Παίρνει το κίτρινοPen .
+Λαμβάνει το κίτρινο στυλό.
 
 ```csharp
 public static Pen Yellow { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το κίτρινοPen .
+Το Pen yellow.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

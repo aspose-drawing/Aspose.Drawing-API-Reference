@@ -1,14 +1,14 @@
 ---
-title: Metafile.RemovePropertyItem
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile μέθοδος. Καταργεί το καθορισμένο στοιχείο ιδιότητας από αυτόImage .
+title: "Metafile.RemovePropertyItem"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Metafile. Αφαιρεί το καθορισμένο στοιχείο ιδιότητας από αυτήν την Image"
 type: docs
 weight: 130
 url: /el/net/system.drawing.imaging/metafile/removepropertyitem/
 ---
 ## Metafile.RemovePropertyItem method
 
-Καταργεί το καθορισμένο στοιχείο ιδιότητας από αυτόImage .
+Αφαιρεί το καθορισμένο στοιχείο ιδιότητας από αυτήν την Image.
 
 ```csharp
 public override void RemovePropertyItem(int propid)
@@ -16,12 +16,12 @@ public override void RemovePropertyItem(int propid)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| propid | Int32 | Το αναγνωριστικό του στοιχείου ιδιότητας προς κατάργηση. |
+| propid | Int32 | Το ID του στοιχείου ιδιότητας για αφαίρεση. |
 
 ### Δείτε επίσης
 
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

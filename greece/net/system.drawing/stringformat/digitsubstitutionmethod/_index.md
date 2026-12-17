@@ -1,28 +1,28 @@
 ---
-title: StringFormat.DigitSubstitutionMethod
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat ιδιοκτησία. Λαμβάνει τη μέθοδο που θα χρησιμοποιηθεί για την αντικατάσταση ψηφίου.
+title: "StringFormat.DigitSubstitutionMethod"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "StringFormat ιδιότητα. Επιστρέφει τη μέθοδο που θα χρησιμοποιηθεί για την αντικατάσταση ψηφίων."
 type: docs
 weight: 60
 url: /el/net/system.drawing/stringformat/digitsubstitutionmethod/
 ---
 ## StringFormat.DigitSubstitutionMethod property
 
-Λαμβάνει τη μέθοδο που θα χρησιμοποιηθεί για την αντικατάσταση ψηφίου.
+Αποκτά τη μέθοδο που θα χρησιμοποιηθεί για την αντικατάσταση ψηφίων.
 
 ```csharp
 public StringDigitSubstitute DigitSubstitutionMethod { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Α[`StringDigitSubstitute`](../../stringdigitsubstitute/)τιμή απαρίθμησης που καθορίζει τον τρόπο αντικατάστασης χαρακτήρων σε μια συμβολοσειρά που δεν μπορεί να εμφανιστεί επειδή δεν υποστηρίζονται από την τρέχουσα γραμματοσειρά.
+Μια τιμή της απαρίθμησης [`StringDigitSubstitute`](../../stringdigitsubstitute/) που καθορίζει πώς να αντικαταστήσετε χαρακτήρες σε μια συμβολοσειρά που δεν μπορεί να εμφανιστεί επειδή δεν υποστηρίζεται από την τρέχουσα γραμματοσειρά.
 
 ### Δείτε επίσης
 
 * enum [StringDigitSubstitute](../../stringdigitsubstitute/)
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

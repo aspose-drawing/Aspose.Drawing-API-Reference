@@ -1,14 +1,14 @@
 ---
-title: Point.Round
-second_title: Aspose.Drawing for .NET API Reference
-description: Point μέθοδος. Μετατρέπει το καθορισμένοPointF σε ένα σημείο σημείο στρογγυλοποιώντας τοPoint τιμές στον πλησιέστερο ακέραιο.
+title: "Point.Round"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Point. Μετατρέπει το καθορισμένο PointF σε αντικείμενο Point στρογγυλοποιώντας τις τιμές Point στον πλησιέστερο ακέραιο."
 type: docs
 weight: 50
 url: /el/net/system.drawing/point/round/
 ---
 ## Point.Round method
 
-Μετατρέπει το καθορισμένοPointF σε ένα σημείο σημείο στρογγυλοποιώντας τοPoint τιμές στον πλησιέστερο ακέραιο.
+Μετατρέπει το καθορισμένο PointF σε αντικείμενο Point στρογγυλοποιώντας τις τιμές του Point στον πλησιέστερο ακέραιο.
 
 ```csharp
 public static Point Round(PointF value)
@@ -16,17 +16,17 @@ public static Point Round(PointF value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | PointF | οPointF μετατρέπω. |
+| value | PointF | Το PointF για μετατροπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οPoint αυτή η μέθοδος μετατρέπεται σε.
+Το Point στο οποίο αυτή η μέθοδος μετατρέπει.
 
 ### Δείτε επίσης
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

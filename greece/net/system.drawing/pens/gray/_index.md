@@ -1,28 +1,28 @@
 ---
-title: Pens.Gray
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το γκριPen .
+title: "Pens.Gray"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το Pen gray"
 type: docs
 weight: 510
 url: /el/net/system.drawing/pens/gray/
 ---
 ## Pens.Gray property
 
-Παίρνει το γκριPen .
+Λαμβάνει το γκρι Pen.
 
 ```csharp
 public static Pen Gray { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το γκριPen .
+Το Pen gray.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

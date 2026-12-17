@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetGamma
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes μέθοδος. Ορίζει την τιμή γάμμα για την προεπιλεγμένη κατηγορία.
+title: "ImageAttributes.SetGamma"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ImageAttributes. Ορίζει την τιμή γάμα για την προεπιλεγμένη κατηγορία"
 type: docs
 weight: 180
 url: /el/net/system.drawing.imaging/imageattributes/setgamma/
@@ -16,13 +16,13 @@ public void SetGamma(float gamma)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| gamma | Single | Η τιμή διόρθωσης γάμμα. |
+| γάμμα | Single | Η τιμή διόρθωσης γάμμα. |
 
 ### Δείτε επίσης
 
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -36,14 +36,14 @@ public void SetGamma(float gamma, ColorAdjustType type)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| gamma | Single | Η τιμή διόρθωσης γάμμα. |
-| type | ColorAdjustType | Ένα στοιχείο τουColorAdjustType απαρίθμηση που καθορίζει την κατηγορία για την οποία έχει οριστεί η τιμή γάμμα. |
+| γάμμα | Single | Η τιμή διόρθωσης γάμμα. |
+| τύπος | ColorAdjustType | Ένα στοιχείο της απαρίθμησης ColorAdjustType που καθορίζει την κατηγορία για την οποία ορίζεται η τιμή γάμα. |
 
 ### Δείτε επίσης
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

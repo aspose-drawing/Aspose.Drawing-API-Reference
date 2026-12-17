@@ -1,27 +1,27 @@
 ---
-title: PageSettings.HardMarginY
-second_title: Aspose.Drawing for .NET API Reference
-description: PageSettings ιδιοκτησία. Λαμβάνει τη συντεταγμένη y σε εκατοστά της ίντσας του σκληρού περιθωρίου στο επάνω μέρος της σελίδας.
+title: "PageSettings.HardMarginY"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PageSettings. Λαμβάνει τη συντεταγμένη y σε εκατοστά του ίντσου του σκληρού περιθωρίου στην κορυφή της σελίδας"
 type: docs
 weight: 40
 url: /el/net/system.drawing.printing/pagesettings/hardmarginy/
 ---
 ## PageSettings.HardMarginY property
 
-Λαμβάνει τη συντεταγμένη y, σε εκατοστά της ίντσας, του σκληρού περιθωρίου στο επάνω μέρος της σελίδας.
+Λαμβάνει τη συντεταγμένη y, σε εκατοστά του ίντσου, του σκληρού περιθωρίου στην κορυφή της σελίδας.
 
 ```csharp
 public float HardMarginY { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η συντεταγμένη y, σε εκατοστά της ίντσας, του σκληρού περιθωρίου στο επάνω μέρος της σελίδας.
+Η συντεταγμένη y, σε εκατοστά του ίντσου, του σκληρού περιθωρίου στην κορυφή της σελίδας.
 
 ### Δείτε επίσης
 
 * class [PageSettings](../)
-* χώρος ονομάτων [System.Drawing.Printing](../../pagesettings/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Image.Tag
-second_title: Aspose.Drawing for .NET API Reference
-description: Image ιδιοκτησία. Λαμβάνει ή ορίζει ένα αντικείμενο που παρέχει πρόσθετα δεδομένα για την εικόνα.
+title: "Image.Tag"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Image. Επιστρέφει ή ορίζει ένα αντικείμενο που παρέχει πρόσθετα δεδομένα για την εικόνα"
 type: docs
 weight: 150
 url: /el/net/system.drawing/image/tag/
 ---
 ## Image.Tag property
 
-Λαμβάνει ή ορίζει ένα αντικείμενο που παρέχει πρόσθετα δεδομένα για την εικόνα.
+Λαμβάνει ή ορίζει ένα αντικείμενο που παρέχει πρόσθετα δεδομένα σχετικά με την εικόνα.
 
 ```csharp
 public object Tag { get; set; }
@@ -17,7 +17,7 @@ public object Tag { get; set; }
 ### Δείτε επίσης
 
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

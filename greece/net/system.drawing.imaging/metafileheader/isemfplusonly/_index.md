@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmfPlusOnly
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένοMetafile supports μόνο το βελτιωμένο μετααρχείο συν των Windows.
+title: "MetafileHeader.IsEmfPlusOnly"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος MetafileHeader. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο Metafile υποστηρίζει μόνο τη μορφή Windows enhanced metafile plus"
 type: docs
 weight: 160
 url: /el/net/system.drawing.imaging/metafileheader/isemfplusonly/
 ---
 ## MetafileHeader.IsEmfPlusOnly method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο[`Metafile`](../../metafile/) supports μόνο το βελτιωμένο μετα-αρχείο συν των Windows.
+Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο [`Metafile`](../../metafile/) υποστηρίζει μόνο τη μορφή Windows enhanced metafile plus.
 
 ```csharp
 public bool IsEmfPlusOnly()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Σωστό εάν το συσχετισμένο[`Metafile`](../../metafile/) υποστηρίζει μόνο τη βελτιωμένη μορφή μετα-αρχείου συν των Windows; διαφορετικά, false.
+Αληθές εάν το συσχετισμένο [`Metafile`](../../metafile/) υποστηρίζει μόνο τη μορφή Windows enhanced metafile plus· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

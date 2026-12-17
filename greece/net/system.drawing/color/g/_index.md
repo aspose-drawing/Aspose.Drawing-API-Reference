@@ -1,27 +1,27 @@
 ---
-title: Color.G
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει την τιμή του πράσινου στοιχείου αυτούColor δομή.
+title: "Color.G"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Color. Λαμβάνει την τιμή του πράσινου συστατικού αυτής της δομής Color"
 type: docs
 weight: 1480
 url: /el/net/system.drawing/color/g/
 ---
 ## Color.G property
 
-Λαμβάνει την τιμή του πράσινου στοιχείου αυτούColor δομή.
+Λαμβάνει την τιμή του συστατικού πράσινου αυτής της δομής Color.
 
 ```csharp
 public byte G { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η τιμή του πράσινου στοιχείου αυτούColor.
+Η τιμή του πράσινου συστατικού αυτής της Color.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

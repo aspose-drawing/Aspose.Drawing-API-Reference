@@ -1,28 +1,28 @@
 ---
-title: Pens.BurlyWood
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το εύσωμο ξύλοPen .
+title: "Pens.BurlyWood"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το καχύπαστο ξύλο Pen"
 type: docs
 weight: 130
 url: /el/net/system.drawing/pens/burlywood/
 ---
 ## Pens.BurlyWood property
 
-Παίρνει το εύσωμο ξύλοPen .
+Λαμβάνει το σκληρό ξύλο Pen.
 
 ```csharp
 public static Pen BurlyWood { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το εύσωμο ξύλοPen .
+Το καχύπαστο ξύλο Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

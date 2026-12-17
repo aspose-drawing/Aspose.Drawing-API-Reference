@@ -1,28 +1,28 @@
 ---
-title: Metafile.PropertyItems
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile ιδιοκτησία. Λαμβάνει όλα τα στοιχεία ιδιοκτησίας τμήματα μεταδεδομένων που είναι αποθηκευμένα σε αυτόImage .
+title: "Metafile.PropertyItems"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Metafile. Λαμβάνει όλα τα στοιχεία ιδιότητας, κομμάτια μεταδεδομένων που αποθηκεύονται σε αυτήν την Image"
 type: docs
 weight: 70
 url: /el/net/system.drawing.imaging/metafile/propertyitems/
 ---
 ## Metafile.PropertyItems property
 
-Λαμβάνει όλα τα στοιχεία ιδιοκτησίας (τμήματα μεταδεδομένων) που είναι αποθηκευμένα σε αυτόImage .
+Λαμβάνει όλα τα στοιχεία ιδιοτήτων (τμήματα μεταδεδομένων) που αποθηκεύονται σε αυτήν την Image.
 
 ```csharp
 public override PropertyItem[] PropertyItems { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια σειρά από[`PropertyItem`](../../propertyitem/) αντικείμενα, ένα για κάθε στοιχείο ιδιότητας που είναι αποθηκευμένο στην εικόνα.
+Μια σειρά από αντικείμενα [`PropertyItem`](../../propertyitem/), ένα για κάθε στοιχείο ιδιότητας που αποθηκεύεται στην εικόνα.
 
 ### Δείτε επίσης
 
 * class [PropertyItem](../../propertyitem/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

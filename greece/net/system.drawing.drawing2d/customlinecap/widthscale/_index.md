@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap.WidthScale
-second_title: Aspose.Drawing for .NET API Reference
-description: CustomLineCap ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό κατά το οποίο θα κλιμακωθεί αυτόCustomLineCap Class αντικείμενο σε σχέση με το πλάτος τουPen αντικείμενο.
+title: "CustomLineCap.WidthScale"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα CustomLineCap. Επιστρέφει ή ορίζει το ποσό με το οποίο κλιμακώνεται αυτό το αντικείμενο CustomLineCap Class σε σχέση με το πλάτος του αντικειμένου Pen."
 type: docs
 weight: 50
 url: /el/net/system.drawing.drawing2d/customlinecap/widthscale/
 ---
 ## CustomLineCap.WidthScale property
 
-Λαμβάνει ή ορίζει το ποσό κατά το οποίο θα κλιμακωθεί αυτόCustomLineCap Class αντικείμενο σε σχέση με το πλάτος τουPen αντικείμενο.
+Λαμβάνει ή ορίζει το ποσό κατά το οποίο θα κλιμακωθεί αυτό το αντικείμενο CustomLineCap Class σε σχέση με το πλάτος του αντικειμένου Pen.
 
 ```csharp
 public float WidthScale { get; set; }
@@ -17,7 +17,7 @@ public float WidthScale { get; set; }
 ### Δείτε επίσης
 
 * class [CustomLineCap](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../customlinecap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

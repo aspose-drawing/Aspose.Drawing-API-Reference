@@ -1,33 +1,33 @@
 ---
-title: Pen.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούPen .
+title: "Pen.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Pen. Δημιουργεί ένα ακριβές αντίγραφο αυτού του Pen"
 type: docs
 weight: 190
 url: /el/net/system.drawing/pen/clone/
 ---
 ## Pen.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτούPen .
+Δημιουργεί ένα ακριβές αντίγραφο αυτού του Pen.
 
 ```csharp
 public object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕναObject που μπορεί να χυθεί σε αPen.
+Ένα Object που μπορεί να μετατραπεί σε Pen.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotImplementedException | Η μέθοδος δεν εφαρμόστηκε. |
+| NotImplementedException | Η μέθοδος δεν έχει υλοποιηθεί. |
 
 ### Δείτε επίσης
 
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

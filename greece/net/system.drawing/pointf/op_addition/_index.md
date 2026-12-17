@@ -1,14 +1,14 @@
 ---
-title: PointF.op_Addition
-second_title: Aspose.Drawing for .NET API Reference
-description: PointF μέθοδος. Μεταφράζει αPointF από ένα δεδομένοSize .
+title: "PointF.op_Addition"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος PointF. Μετατοπίζει ένα PointF κατά ένα δεδομένο Size"
 type: docs
 weight: 110
 url: /el/net/system.drawing/pointf/op_addition/
 ---
 ## operator + {#op_addition}
 
-Μεταφράζει α[`PointF`](../) από ένα δεδομένο[`Size`](../../size/) .
+Μετατοπίζει ένα [`PointF`](../) κατά ένα δεδομένο [`Size`](../../size/) .
 
 ```csharp
 public static PointF operator +(PointF pt, Size sz)
@@ -16,25 +16,25 @@ public static PointF operator +(PointF pt, Size sz)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pt | PointF | ο[`PointF`](../) να προσθέσω. |
-| sz | Size | ο[`Size`](../../size/) να προσθέσω |
+| pt | PointF | Το [`PointF`](../) προς προσθήκη. |
+| sz | Size | Το [`Size`](../../size/) προς προσθήκη |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ο[`PointF`](../) που είναι το αποτέλεσμα της πράξης πρόσθεσης.
+Το [`PointF`](../) που είναι το αποτέλεσμα της λειτουργίας πρόσθεσης.
 
 ### Δείτε επίσης
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* χώρος ονομάτων [System.Drawing](../../pointf/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator + {#op_addition_1}
 
-Μεταφράζει α[`PointF`](../) από ένα δεδομένο[`SizeF`](../../sizef/) .
+Μετατοπίζει ένα [`PointF`](../) κατά ένα δεδομένο [`SizeF`](../../sizef/) .
 
 ```csharp
 public static PointF operator +(PointF pt, SizeF sz)
@@ -42,18 +42,18 @@ public static PointF operator +(PointF pt, SizeF sz)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pt | PointF | ο[`PointF`](../) να προσθέσω. |
-| sz | SizeF | ο[`SizeF`](../../sizef/) να προσθέσω |
+| pt | PointF | Το [`PointF`](../) προς προσθήκη. |
+| sz | SizeF | Το [`SizeF`](../../sizef/) προς προσθήκη |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ο[`PointF`](../) που είναι το αποτέλεσμα της πράξης πρόσθεσης.
+Το [`PointF`](../) που είναι το αποτέλεσμα της λειτουργίας πρόσθεσης.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* χώρος ονομάτων [System.Drawing](../../pointf/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

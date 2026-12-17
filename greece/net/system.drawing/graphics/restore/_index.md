@@ -1,14 +1,14 @@
 ---
-title: Graphics.Restore
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Επαναφέρει την κατάσταση αυτούGraphics στο κράτος που εκπροσωπείται από τον αGraphicsState .
+title: "Graphics.Restore"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Graphics μέθοδος. Επαναφέρει την κατάσταση αυτού του Graphics στην κατάσταση που αντιπροσωπεύεται από ένα GraphicsState"
 type: docs
 weight: 670
 url: /el/net/system.drawing/graphics/restore/
 ---
 ## Graphics.Restore method
 
-Επαναφέρει την κατάσταση αυτού[`Graphics`](../) στο κράτος που εκπροσωπείται από τον α[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+Επαναφέρει την κατάσταση αυτού του [`Graphics`](../) στην κατάσταση που αντιπροσωπεύεται από ένα [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/).
 
 ```csharp
 public void Restore(GraphicsState gstate)
@@ -16,13 +16,13 @@ public void Restore(GraphicsState gstate)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| gstate | GraphicsState | Το Gstate. |
+| gstate | GraphicsState | Το gstate. |
 
 ### Δείτε επίσης
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

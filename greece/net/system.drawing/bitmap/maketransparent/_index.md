@@ -1,14 +1,14 @@
 ---
-title: Bitmap.MakeTransparent
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap μέθοδος. Κάνει το καθορισμένο χρώμα διαφανές για αυτόBitmap .
+title: "Bitmap.MakeTransparent"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Bitmap μέθοδος. Κάνει το καθορισμένο χρώμα διαφανές για αυτό το Bitmap."
 type: docs
 weight: 140
 url: /el/net/system.drawing/bitmap/maketransparent/
 ---
 ## MakeTransparent() {#maketransparent}
 
-Κάνει το καθορισμένο χρώμα διαφανές για αυτόBitmap .
+Κάνει το καθορισμένο χρώμα διαφανές για αυτό το `Bitmap`.
 
 ```csharp
 public void MakeTransparent()
@@ -17,14 +17,14 @@ public void MakeTransparent()
 ### Δείτε επίσης
 
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MakeTransparent(Color) {#maketransparent_1}
 
-Κάνει το καθορισμένο χρώμα διαφανές για αυτόBitmap .
+Κάνει το καθορισμένο χρώμα διαφανές για αυτό το `Bitmap`.
 
 ```csharp
 public void MakeTransparent(Color transparentColor)
@@ -32,20 +32,20 @@ public void MakeTransparent(Color transparentColor)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| transparentColor | Color | οColor δομή που αντιπροσωπεύει το χρώμα για να γίνει διαφανές. |
+| transparentColor | Color | Η δομή Color που αντιπροσωπεύει το χρώμα που θα γίνει διαφανές. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | Η μορφή εικόνας τουBitmap είναι μια μορφή εικονιδίου. |
-| Exception | Η επέμβαση απέτυχε. |
+| InvalidOperationException | Η μορφή εικόνας του Bitmap είναι μορφή εικονιδίου. |
+| Exception | Η λειτουργία απέτυχε. |
 
 ### Δείτε επίσης
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Encoder.ScanMethod
-second_title: Aspose.Drawing for .NET API Reference
-description: Encoder πεδίο. Αντιπροσωπεύει έναEncoder αντικείμενο που έχει αρχικοποιηθεί με το καθολικά μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων scan method .
+title: "Encoder.ScanMethod"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Πεδίο Encoder. Αντιπροσωπεύει ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων μεθόδου σάρωσης"
 type: docs
 weight: 90
 url: /el/net/system.drawing.imaging/encoder/scanmethod/
 ---
 ## Encoder.ScanMethod field
 
-Αντιπροσωπεύει έναEncoder αντικείμενο που έχει αρχικοποιηθεί με το καθολικά μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων scan method .
+Αντιπροσωπεύει ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων μεθόδου σάρωσης.
 
 ```csharp
 public static readonly Encoder ScanMethod;
@@ -17,7 +17,7 @@ public static readonly Encoder ScanMethod;
 ### Δείτε επίσης
 
 * class [Encoder](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoder/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

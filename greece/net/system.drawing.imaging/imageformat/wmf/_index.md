@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Wmf
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageFormat ιδιοκτησία. Λαμβάνει τη μορφή εικόνας μετααρχείου των Windows WMF.
+title: "ImageFormat.Wmf"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ImageFormat. Λαμβάνει τη μορφή Windows metafile WMF"
 type: docs
 weight: 110
 url: /el/net/system.drawing.imaging/imageformat/wmf/
 ---
 ## ImageFormat.Wmf property
 
-Λαμβάνει τη μορφή εικόνας μετα-αρχείου των Windows (WMF).
+Λαμβάνει τη μορφή εικόνας Windows metafile (WMF).
 
 ```csharp
 public static ImageFormat Wmf { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Wmf { get; }
 ### Δείτε επίσης
 
 * class [ImageFormat](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

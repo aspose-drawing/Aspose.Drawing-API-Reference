@@ -1,14 +1,14 @@
 ---
-title: Icon.FromHandle
-second_title: Aspose.Drawing for .NET API Reference
-description: Icon μέθοδος. Δημιουργεί ένα GDIIcon από την καθορισμένη λαβή των Windows σε ένα εικονίδιο HICON.
+title: "Icon.FromHandle"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Icon. Δημιουργεί ένα GDI Icon από το καθορισμένο Windows handle σε ένα εικονίδιο HICON"
 type: docs
 weight: 30
 url: /el/net/system.drawing/icon/fromhandle/
 ---
 ## Icon.FromHandle method
 
-Δημιουργεί ένα GDI+Icon από την καθορισμένη λαβή των Windows σε ένα εικονίδιο (HICON).
+Δημιουργεί ένα GDI+ Icon από το καθορισμένο Windows handle σε εικονίδιο (HICON).
 
 ```csharp
 public static Icon FromHandle(IntPtr handle)
@@ -16,16 +16,16 @@ public static Icon FromHandle(IntPtr handle)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| handle | IntPtr | Μια λαβή των Windows σε ένα εικονίδιο. |
+| χειριστήριο | IntPtr | Ένα Windows χειριστήριο για ένα εικονίδιο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οIcon αυτή η μέθοδος δημιουργεί.
+Το Icon που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * class [Icon](../)
-* χώρος ονομάτων [System.Drawing](../../icon/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

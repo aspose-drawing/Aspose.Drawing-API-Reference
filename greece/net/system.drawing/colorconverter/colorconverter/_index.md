@@ -1,7 +1,7 @@
 ---
-title: ColorConverter.ColorConverter
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorConverter κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "ColorConverter.ColorConverter"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής ColorConverter. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing/colorconverter/colorconverter/
@@ -17,7 +17,7 @@ public ColorConverter()
 ### Δείτε επίσης
 
 * class [ColorConverter](../)
-* χώρος ονομάτων [System.Drawing](../../colorconverter/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colorconverter/)
+* assembly [Aspose.Drawing](../../../)
 
 

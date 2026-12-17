@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Inequality
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF μέθοδος. Ελέγχει εάν δύοSizeF οι δομές είναι διαφορετικές.
+title: "SizeF.op_Inequality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος SizeF. Ελέγχει εάν δύο δομές SizeF είναι διαφορετικές"
 type: docs
 weight: 170
 url: /el/net/system.drawing/sizef/op_inequality/
 ---
 ## SizeF Inequality operator
 
-Ελέγχει εάν δύοSizeF οι δομές είναι διαφορετικές.
+Δοκιμάζει εάν δύο δομές SizeF είναι διαφορετικές.
 
 ```csharp
 public static bool operator !=(SizeF sz1, SizeF sz2)
@@ -16,17 +16,17 @@ public static bool operator !=(SizeF sz1, SizeF sz2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| sz1 | SizeF | οSizeF δομή στα αριστερά του τελεστή ανισότητας. |
-| sz2 | SizeF | οSizeF δομή στα δεξιά του τελεστή ανισότητας. |
+| sz1 | SizeF | Η δομή SizeF στα αριστερά του τελεστή ανισότητας. |
+| sz2 | SizeF | Η δομή SizeF στα δεξιά του τελεστή ανισότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτός ο τελεστής επιστρέφει true if*sz1* και*sz2* differ είτε σε πλάτος είτε σε ύψος. ψευδής αν*sz1* και*sz2* είναι ίσα.
+Αυτός ο τελεστής επιστρέφει true εάν *sz1* και *sz2* διαφέρουν είτε στο πλάτος είτε στο ύψος· false εάν *sz1* και *sz2* είναι ίσα.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

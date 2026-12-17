@@ -1,27 +1,27 @@
 ---
-title: TextureBrush.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: TextureBrush μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούTextureBrush αντικείμενο.
+title: "TextureBrush.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος TextureBrush. Δημιουργεί ένα ακριβές αντίγραφο του αντικειμένου TextureBrush."
 type: docs
 weight: 50
 url: /el/net/system.drawing/texturebrush/clone/
 ---
 ## TextureBrush.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτούTextureBrush αντικείμενο.
+Δημιουργεί ένα ακριβές αντίγραφο αυτού του αντικειμένου TextureBrush.
 
 ```csharp
 public override object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οTextureBrush αντικείμενο που δημιουργεί αυτή η μέθοδος, cast ως anObject αντικείμενο.
+Το αντικείμενο TextureBrush που δημιουργεί αυτή η μέθοδος, μετατρεπόμενο σε αντικείμενο τύπου Object.
 
 ### Δείτε επίσης
 
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

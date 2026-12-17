@@ -1,28 +1,28 @@
 ---
-title: Pens.FloralWhite
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το λουλουδάτο λευκόPen .
+title: "Pens.FloralWhite"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το λευκό λουλουδένιο Στυλό"
 type: docs
 weight: 440
 url: /el/net/system.drawing/pens/floralwhite/
 ---
 ## Pens.FloralWhite property
 
-Παίρνει το λουλουδάτο λευκόPen .
+Λαμβάνει το ανθιστικό λευκό Pen.
 
 ```csharp
 public static Pen FloralWhite { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το λουλουδάτο λευκόPen .
+Το λευκό λουλουδένιο Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

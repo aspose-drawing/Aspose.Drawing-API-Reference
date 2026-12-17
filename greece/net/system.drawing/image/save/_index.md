@@ -1,14 +1,14 @@
 ---
-title: Image.Save
-second_title: Aspose.Drawing for .NET API Reference
-description: Image μέθοδος. Αποθηκεύει αυτόImageστο καθορισμένο αρχείο ή ροή.
+title: "Image.Save"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Image. Αποθηκεύει αυτήν την Image στο συγκεκριμένο αρχείο ή ροή"
 type: docs
 weight: 260
 url: /el/net/system.drawing/image/save/
 ---
 ## Save(string) {#save_2}
 
-Αποθηκεύει αυτόImageστο καθορισμένο αρχείο ή ροή.
+Αποθηκεύει αυτήν την Image στο καθορισμένο αρχείο ή ροή.
 
 ```csharp
 public void Save(string filename)
@@ -16,19 +16,19 @@ public void Save(string filename)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| filename | String | Μια συμβολοσειρά που περιέχει το όνομα του αρχείου στο οποίο αποθηκεύεται αυτόImage . |
+| filename | String | Μια συμβολοσειρά που περιέχει το όνομα του αρχείου στο οποίο θα αποθηκευτεί αυτή η Image. |
 
 ### Δείτε επίσης
 
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(string, ImageFormat) {#save_4}
 
-Αποθηκεύει αυτόImage στο καθορισμένο αρχείο στην καθορισμένη μορφή.
+Αποθηκεύει αυτήν την Image στο καθορισμένο αρχείο στη καθορισμένη μορφή.
 
 ```csharp
 public void Save(string filename, ImageFormat format)
@@ -36,21 +36,21 @@ public void Save(string filename, ImageFormat format)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| filename | String | Μια συμβολοσειρά που περιέχει το όνομα του αρχείου στο οποίο αποθηκεύεται αυτόImage. |
-| format | ImageFormat | οImageFormat για αυτόImage. |
+| filename | String | Μια συμβολοσειρά που περιέχει το όνομα του αρχείου στο οποίο θα αποθηκευτεί αυτή η Image. |
+| μορφή | ImageFormat | Το ImageFormat για αυτήν την Image. |
 
 ### Δείτε επίσης
 
 * class [ImageFormat](../../../system.drawing.imaging/imageformat/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(string, ImageCodecInfo, EncoderParameters) {#save_3}
 
-Αποθηκεύει αυτόImage στο καθορισμένο αρχείο, με τις καθορισμένες παραμέτρους κωδικοποιητή και κωδικοποιητή εικόνας.
+Αποθηκεύει αυτήν την Image στο καθορισμένο αρχείο, με τον καθορισμένο κωδικοποιητή και τις παραμέτρους κωδικοποιητή-εικόνας.
 
 ```csharp
 public void Save(string filename, ImageCodecInfo encoder, EncoderParameters encoderParams)
@@ -58,23 +58,23 @@ public void Save(string filename, ImageCodecInfo encoder, EncoderParameters enco
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| filename | String | Μια συμβολοσειρά που περιέχει το όνομα του αρχείου στο οποίο αποθηκεύεται αυτόImage. |
-| encoder | ImageCodecInfo | οImageCodecInfo για αυτόImage. |
-| encoderParams | EncoderParameters | ΕναEncoderParameters να χρησιμοποιηθεί για αυτόImage. |
+| filename | String | Μια συμβολοσειρά που περιέχει το όνομα του αρχείου στο οποίο θα αποθηκευτεί αυτή η Image. |
+| κωδικοποιητής | ImageCodecInfo | Το ImageCodecInfo για αυτήν την Image. |
+| encoderParams | EncoderParameters | Ένα EncoderParameters για χρήση με αυτήν την Image. |
 
 ### Δείτε επίσης
 
 * class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo/)
 * class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(Stream, ImageFormat) {#save_1}
 
-Αποθηκεύει αυτήν την εικόνα στην καθορισμένη ροή στην καθορισμένη μορφή.
+Αποθηκεύει αυτήν την εικόνα στο καθορισμένο ρεύμα στη καθορισμένη μορφή.
 
 ```csharp
 public void Save(Stream stream, ImageFormat format)
@@ -82,21 +82,21 @@ public void Save(Stream stream, ImageFormat format)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | οStream όπου θα αποθηκευτεί η εικόνα. |
-| format | ImageFormat | ΕναImageFormat που καθορίζει τη μορφή της αποθηκευμένης εικόνας. |
+| stream | Stream | Το Stream όπου η εικόνα θα αποθηκευτεί. |
+| μορφή | ImageFormat | Ένα ImageFormat που καθορίζει τη μορφή της αποθηκευμένης εικόνας. |
 
 ### Δείτε επίσης
 
 * class [ImageFormat](../../../system.drawing.imaging/imageformat/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(Stream, ImageCodecInfo, EncoderParameters) {#save}
 
-Αποθηκεύει αυτήν την εικόνα στην καθορισμένη ροή, με τις καθορισμένες παραμέτρους κωδικοποιητή και κωδικοποιητή εικόνας.
+Αποθηκεύει αυτήν την εικόνα στο καθορισμένο ρεύμα, με τον καθορισμένο κωδικοποιητή και τις παραμέτρους κωδικοποιητή εικόνας.
 
 ```csharp
 public void Save(Stream stream, ImageCodecInfo encoder, EncoderParameters encoderParams)
@@ -104,16 +104,16 @@ public void Save(Stream stream, ImageCodecInfo encoder, EncoderParameters encode
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | οStream όπου θα αποθηκευτεί η εικόνα. |
-| encoder | ImageCodecInfo | οImageCodecInfo για αυτόImage. |
-| encoderParams | EncoderParameters | ΕναEncoderParameters που καθορίζει τις παραμέτρους που χρησιμοποιούνται από τον κωδικοποιητή εικόνας. |
+| stream | Stream | Το Stream όπου η εικόνα θα αποθηκευτεί. |
+| κωδικοποιητής | ImageCodecInfo | Το ImageCodecInfo για αυτήν την Image. |
+| encoderParams | EncoderParameters | Ένα EncoderParameters που καθορίζει τις παραμέτρους που χρησιμοποιεί ο κωδικοποιητής εικόνας. |
 
 ### Δείτε επίσης
 
 * class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo/)
 * class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

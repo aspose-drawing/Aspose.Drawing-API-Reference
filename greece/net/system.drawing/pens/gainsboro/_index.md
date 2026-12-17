@@ -1,28 +1,28 @@
 ---
-title: Pens.Gainsboro
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το gainsboroPen .
+title: "Pens.Gainsboro"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens property. Λαμβάνει το γκέινσμπορο Pen"
 type: docs
 weight: 470
 url: /el/net/system.drawing/pens/gainsboro/
 ---
 ## Pens.Gainsboro property
 
-Παίρνει το gainsboroPen .
+Λαμβάνει το γκέινσμπορο Pen.
 
 ```csharp
 public static Pen Gainsboro { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το gainsboroPen .
+Το γκέινσμπορο Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

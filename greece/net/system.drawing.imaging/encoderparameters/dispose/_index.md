@@ -1,14 +1,14 @@
 ---
-title: EncoderParameters.Dispose
-second_title: Aspose.Drawing for .NET API Reference
-description: EncoderParameters μέθοδος. Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόEncoderParameters αντικείμενο.
+title: "EncoderParameters.Dispose"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος EncoderParameters. Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το αντικείμενο EncoderParameters."
 type: docs
 weight: 30
 url: /el/net/system.drawing.imaging/encoderparameters/dispose/
 ---
 ## EncoderParameters.Dispose method
 
-Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόEncoderParameters αντικείμενο.
+Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτό το αντικείμενο EncoderParameters.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Δείτε επίσης
 
 * class [EncoderParameters](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoderparameters/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 

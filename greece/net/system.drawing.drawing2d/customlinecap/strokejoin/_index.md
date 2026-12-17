@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap.StrokeJoin
-second_title: Aspose.Drawing for .NET API Reference
-description: CustomLineCap ιδιοκτησία. Λαμβάνει ή ορίζει τοLineJoin απαρίθμηση που καθορίζει πώς οι γραμμές που συνθέτουν αυτόCustomLineCap αντικείμενο ενώνονται.
+title: "CustomLineCap.StrokeJoin"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα CustomLineCap. Επιστρέφει ή ορίζει την απαρίθμηση LineJoin που καθορίζει πώς ενώνουνται οι γραμμές που συνθέτουν αυτό το αντικείμενο CustomLineCap."
 type: docs
 weight: 40
 url: /el/net/system.drawing.drawing2d/customlinecap/strokejoin/
 ---
 ## CustomLineCap.StrokeJoin property
 
-Λαμβάνει ή ορίζει τοLineJoin απαρίθμηση που καθορίζει πώς οι γραμμές που συνθέτουν αυτόCustomLineCap αντικείμενο ενώνονται.
+Λαμβάνει ή ορίζει την απαρίθμηση LineJoin που καθορίζει πώς ενώνονται οι γραμμές που συνθέτουν αυτό το αντικείμενο CustomLineCap.
 
 ```csharp
 public LineJoin StrokeJoin { get; set; }
@@ -18,7 +18,7 @@ public LineJoin StrokeJoin { get; set; }
 
 * enum [LineJoin](../../linejoin/)
 * class [CustomLineCap](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../customlinecap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

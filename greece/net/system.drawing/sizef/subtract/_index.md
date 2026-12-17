@@ -1,14 +1,14 @@
 ---
-title: SizeF.Subtract
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF μέθοδος. Αφαιρεί το πλάτος και το ύψος του ενόςSizeF δομή από το πλάτος και το ύψος μιας άλληςSizeF δομή.
+title: "SizeF.Subtract"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος SizeF. Αφαιρεί το πλάτος και το ύψος μιας δομής SizeF από το πλάτος και το ύψος μιας άλλης δομής SizeF."
 type: docs
 weight: 40
 url: /el/net/system.drawing/sizef/subtract/
 ---
 ## SizeF.Subtract method
 
-Αφαιρεί το πλάτος και το ύψος του ενόςSizeF δομή από το πλάτος και το ύψος μιας άλληςSizeF δομή.
+Αφαιρεί το πλάτος και το ύψος μιας δομής SizeF από το πλάτος και το ύψος μιας άλλης δομής SizeF.
 
 ```csharp
 public static SizeF Subtract(SizeF sz1, SizeF sz2)
@@ -16,17 +16,17 @@ public static SizeF Subtract(SizeF sz1, SizeF sz2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| sz1 | SizeF | οSizeF δομή στην αριστερή πλευρά του τελεστή αφαίρεσης. |
-| sz2 | SizeF | οSizeF δομή στη δεξιά πλευρά του τελεστή αφαίρεσης. |
+| sz1 | SizeF | Η δομή SizeF στην αριστερή πλευρά του τελεστή αφαίρεσης. |
+| sz2 | SizeF | Η δομή SizeF στη δεξιά πλευρά του τελεστή αφαίρεσης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑSizeF δομή που είναι αποτέλεσμα της πράξης αφαίρεσης.
+Μια δομή SizeF που είναι αποτέλεσμα της λειτουργίας αφαίρεσης.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.LightPink
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ανοιχτό ροζPen .
+title: "Pens.LightPink"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Παίρνει το ανοιχτό ροζ στυλό"
 type: docs
 weight: 700
 url: /el/net/system.drawing/pens/lightpink/
 ---
 ## Pens.LightPink property
 
-Παίρνει το ανοιχτό ροζPen .
+Λαμβάνει το ανοιχτό ροζ στυλό.
 
 ```csharp
 public static Pen LightPink { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το απαλό ροζPen .
+Το ανοιχτό ροζ στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

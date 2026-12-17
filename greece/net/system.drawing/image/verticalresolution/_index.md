@@ -1,14 +1,14 @@
 ---
-title: Image.VerticalResolution
-second_title: Aspose.Drawing for .NET API Reference
-description: Image ιδιοκτησία. Λαμβάνει την κατακόρυφη ανάλυση σε pixel ανά ίντσα αυτήςImage .
+title: "Image.VerticalResolution"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Image. Λαμβάνει την κάθετη ανάλυση σε pixel ανά ίντσα αυτής της Image"
 type: docs
 weight: 160
 url: /el/net/system.drawing/image/verticalresolution/
 ---
 ## Image.VerticalResolution property
 
-Λαμβάνει την κατακόρυφη ανάλυση, σε pixel ανά ίντσα, αυτήςImage .
+Λαμβάνει την κάθετη ανάλυση, σε εικονοστοιχεία ανά ίντσα, αυτής της Image.
 
 ```csharp
 public float VerticalResolution { get; }
@@ -17,7 +17,7 @@ public float VerticalResolution { get; }
 ### Δείτε επίσης
 
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

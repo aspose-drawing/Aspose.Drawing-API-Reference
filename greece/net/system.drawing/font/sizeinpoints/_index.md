@@ -1,27 +1,27 @@
 ---
-title: Font.SizeInPoints
-second_title: Aspose.Drawing for .NET API Reference
-description: Font ιδιοκτησία. Λαμβάνει το emsize σε πόντους αυτούFont .
+title: "Font.SizeInPoints"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Font. Επιστρέφει το μέγεθος em σε σημεία αυτής της γραμματοσειράς."
 type: docs
 weight: 120
 url: /el/net/system.drawing/font/sizeinpoints/
 ---
 ## Font.SizeInPoints property
 
-Λαμβάνει το em-size, σε πόντους, αυτούFont .
+Λαμβάνει το μέγεθος em, σε σημεία, αυτής της Font.
 
 ```csharp
 public float SizeInPoints { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το em-size, σε σημεία, αυτούFont.
+Το μέγεθος em, σε σημεία, αυτής της γραμματοσειράς.
 
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

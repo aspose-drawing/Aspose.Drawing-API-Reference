@@ -1,27 +1,27 @@
 ---
-title: RectangleF.IsEmpty
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν τοWidth ήHeight ιδιοκτησία αυτούRectangleF έχει τιμή μηδέν.
+title: "RectangleF.IsEmpty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα RectangleF. Επιστρέφει μια τιμή που υποδεικνύει εάν η ιδιότητα Width ή Height αυτής της RectangleF έχει τιμή μηδέν."
 type: docs
 weight: 90
 url: /el/net/system.drawing/rectanglef/isempty/
 ---
 ## RectangleF.IsEmpty property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν τοWidth ήHeight ιδιοκτησία αυτούRectangleF έχει τιμή μηδέν.
+Λαμβάνει μια τιμή που υποδεικνύει εάν η ιδιότητα Width ή Height αυτής της RectangleF έχει τιμή μηδέν.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η ιδιότητα επιστρέφει true εάν τοWidth ήHeight ιδιοκτησία αυτούRectangleF έχει τιμή μηδέν. διαφορετικά, ψευδής.
+Αυτή η ιδιότητα επιστρέφει true εάν η ιδιότητα Width ή Height αυτής της RectangleF έχει τιμή μηδέν· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

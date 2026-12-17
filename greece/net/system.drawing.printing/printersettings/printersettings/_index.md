@@ -1,7 +1,7 @@
 ---
-title: PrinterSettings.PrinterSettings
-second_title: Aspose.Drawing for .NET API Reference
-description: PrinterSettings κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "PrinterSettings.PrinterSettings"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής PrinterSettings. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing.printing/printersettings/printersettings/
@@ -17,7 +17,7 @@ public PrinterSettings()
 ### Δείτε επίσης
 
 * class [PrinterSettings](../)
-* χώρος ονομάτων [System.Drawing.Printing](../../printersettings/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

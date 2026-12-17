@@ -1,28 +1,28 @@
 ---
-title: Color.ToKnownColor
-second_title: Aspose.Drawing for .NET API Reference
-description: Color μέθοδος. Λαμβάνει τοKnownColor αξία αυτούColor δομή.
+title: "Color.ToKnownColor"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Color. Επιστρέφει την τιμή KnownColor αυτής της δομής Color"
 type: docs
 weight: 1610
 url: /el/net/system.drawing/color/toknowncolor/
 ---
 ## Color.ToKnownColor method
 
-Λαμβάνει το[`KnownColor`](../../knowncolor/) αξία αυτούColor δομή.
+Επιστρέφει την τιμή του [`KnownColor`](../../knowncolor/) αυτής της δομής Color.
 
 ```csharp
 public KnownColor ToKnownColor()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένα στοιχείο του[`KnownColor`](../../knowncolor/) απαρίθμηση, εάν ηColor δημιουργείται από ένα προκαθορισμένο χρώμα χρησιμοποιώντας είτε τοString) μέθοδο ή τοFromKnownColor μέθοδος; διαφορετικά, 0.
+Ένα στοιχείο της απαρίθμησης [`KnownColor`](../../knowncolor/), εάν το Color δημιουργείται από προεπιλεγμένο χρώμα χρησιμοποιώντας είτε τη μέθοδο String) είτε τη μέθοδο FromKnownColor· διαφορετικά, 0.
 
 ### Δείτε επίσης
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

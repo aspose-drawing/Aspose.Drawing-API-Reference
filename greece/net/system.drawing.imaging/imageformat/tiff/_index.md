@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Tiff
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageFormat ιδιοκτησία. Λαμβάνει τη μορφή εικόνας με ετικέτα Μορφή αρχείου εικόνας TIFF.
+title: "ImageFormat.Tiff"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ImageFormat ιδιότητα. Παίρνει τη μορφή εικόνας TIFF (Tagged Image File Format)"
 type: docs
 weight: 100
 url: /el/net/system.drawing.imaging/imageformat/tiff/
 ---
 ## ImageFormat.Tiff property
 
-Λαμβάνει τη μορφή εικόνας με ετικέτα Μορφή αρχείου εικόνας (TIFF).
+Λαμβάνει τη μορφή εικόνας Tagged Image File Format (TIFF).
 
 ```csharp
 public static ImageFormat Tiff { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Tiff { get; }
 ### Δείτε επίσης
 
 * class [ImageFormat](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Multiply
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF μέθοδος. ΠολλαπλασιάζεταιSizeF από αSingle που παράγουνSizeF .
+title: "SizeF.op_Multiply"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος SizeF. Πολλαπλασιάζει το SizeF με ένα Single παράγοντας SizeF."
 type: docs
 weight: 180
 url: /el/net/system.drawing/sizef/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-Πολλαπλασιάζεται[`SizeF`](../) από αSingle που παράγουν[`SizeF`](../) .
+Πολλαπλασιάζει το [`SizeF`](../) με ένα Single παράγοντας το [`SizeF`](../).
 
 ```csharp
 public static SizeF operator *(float left, SizeF right)
@@ -16,24 +16,24 @@ public static SizeF operator *(float left, SizeF right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Single | Πολλαπλασιαστής τύπουSingle. |
-| right | SizeF | Πολλαπλασιαστής τύπου[`SizeF`](../). |
+| αριστερά | Single | Πολλαπλασιαστής τύπου Single. |
+| right | SizeF | Πολλαπλασιαστής τύπου [`SizeF`](../). |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Προϊόν του τύπου[`SizeF`](../).
+Αποτέλεσμα τύπου [`SizeF`](../).
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-Πολλαπλασιάζεται[`SizeF`](../) από αSingle που παράγουν[`SizeF`](../) .
+Πολλαπλασιάζει το [`SizeF`](../) με ένα Single παράγοντας το [`SizeF`](../).
 
 ```csharp
 public static SizeF operator *(SizeF left, float right)
@@ -41,17 +41,17 @@ public static SizeF operator *(SizeF left, float right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | SizeF | Πολλαπλασιαστής τύπου[`SizeF`](../). |
-| right | Single | Πολλαπλασιαστής τύπουSingle. |
+| left | SizeF | Πολλαπλασιαστής τύπου [`SizeF`](../). |
+| δεξιά | Single | Πολλαπλασιαστής τύπου Single. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Προϊόν του τύπου[`SizeF`](../).
+Αποτέλεσμα τύπου [`SizeF`](../).
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

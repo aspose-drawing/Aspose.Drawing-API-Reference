@@ -1,28 +1,28 @@
 ---
-title: Pens.DeepPink
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το βαθύ ροζPen .
+title: "Pens.DeepPink"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το στυλό deep pink"
 type: docs
 weight: 390
 url: /el/net/system.drawing/pens/deeppink/
 ---
 ## Pens.DeepPink property
 
-Παίρνει το βαθύ ροζPen .
+Λαμβάνει το βαθύ ροζ Pen.
 
 ```csharp
 public static Pen DeepPink { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το βαθύ ροζPen .
+Το στυλό deep pink.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

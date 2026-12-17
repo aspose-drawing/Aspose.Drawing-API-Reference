@@ -1,14 +1,14 @@
 ---
-title: Color.FromKnownColor
-second_title: Aspose.Drawing for .NET API Reference
-description: Color μέθοδος. Δημιουργεί έναColor δομή από το καθορισμένο προκαθορισμένο χρώμα.
+title: "Color.FromKnownColor"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Color. Δημιουργεί μια δομή Color από το συγκεκριμένο προεπιλεγμένο χρώμα"
 type: docs
 weight: 1440
 url: /el/net/system.drawing/color/fromknowncolor/
 ---
 ## Color.FromKnownColor method
 
-Δημιουργεί έναColor δομή από το καθορισμένο προκαθορισμένο χρώμα.
+Δημιουργεί μια δομή Color από το καθορισμένο προεγκατεστημένο χρώμα.
 
 ```csharp
 public static Color FromKnownColor(KnownColor color)
@@ -16,17 +16,17 @@ public static Color FromKnownColor(KnownColor color)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| color | KnownColor | Ένα στοιχείο τουKnownColor απαρίθμηση. |
+| χρώμα | KnownColor | Ένα στοιχείο της απαρίθμησης KnownColor. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οColor που δημιουργεί αυτή η μέθοδος.
+Το Color που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

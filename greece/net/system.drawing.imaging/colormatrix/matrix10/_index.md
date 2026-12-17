@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Matrix10
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorMatrix ιδιοκτησία. Λαμβάνει ή ορίζει το στοιχείο στην πρώτη γραμμή και στη στήλη 0 μηδέν αυτούColorMatrix .
+title: "ColorMatrix.Matrix10"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ColorMatrix. Λαμβάνει ή ορίζει το στοιχείο στην πρώτη γραμμή και 0 μηδενική στήλη αυτού του ColorMatrix"
 type: docs
 weight: 80
 url: /el/net/system.drawing.imaging/colormatrix/matrix10/
 ---
 ## ColorMatrix.Matrix10 property
 
-Λαμβάνει ή ορίζει το στοιχείο στην πρώτη γραμμή και στη στήλη 0 (μηδέν) αυτούColorMatrix .
+Αποκτά ή ορίζει το στοιχείο στην πρώτη γραμμή και στήλη 0 (μηδέν) αυτού του ColorMatrix.
 
 ```csharp
 public float Matrix10 { get; set; }
@@ -17,7 +17,7 @@ public float Matrix10 { get; set; }
 ### Δείτε επίσης
 
 * class [ColorMatrix](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../colormatrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

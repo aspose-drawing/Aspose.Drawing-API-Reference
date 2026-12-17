@@ -1,28 +1,28 @@
 ---
-title: Pens.MidnightBlue
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μπλε του μεσονυχτίουPen .
+title: "Pens.MidnightBlue"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το σκούρο μπλε Pen"
 type: docs
 weight: 910
 url: /el/net/system.drawing/pens/midnightblue/
 ---
 ## Pens.MidnightBlue property
 
-Παίρνει το μπλε του μεσονυχτίουPen .
+Λαμβάνει το μεσονύχτιο μπλε Πένα.
 
 ```csharp
 public static Pen MidnightBlue { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μπλε του μεσονυχτίουPen .
+Το σκούρο μπλε Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

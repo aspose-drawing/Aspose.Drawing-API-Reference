@@ -1,27 +1,27 @@
 ---
-title: Size.GetHashCode
-second_title: Aspose.Drawing for .NET API Reference
-description: Size μέθοδος. Επιστρέφει έναν κωδικό κατακερματισμού για αυτόSize δομή.
+title: "Size.GetHashCode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Size. Επιστρέφει έναν κωδικό κατακερματισμού για αυτή τη δομή Size."
 type: docs
 weight: 120
 url: /el/net/system.drawing/size/gethashcode/
 ---
 ## Size.GetHashCode method
 
-Επιστρέφει έναν κωδικό κατακερματισμού για αυτόSize δομή.
+Επιστρέφει έναν κωδικό κατακερματισμού για αυτή τη δομή Size.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια ακέραια τιμή που καθορίζει μια τιμή κατακερματισμού για αυτόSize δομή.
+Μια ακέραια τιμή που καθορίζει μια τιμή κατακερματισμού για αυτή τη δομή Size.
 
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

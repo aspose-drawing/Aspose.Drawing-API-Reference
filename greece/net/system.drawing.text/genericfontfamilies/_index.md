@@ -1,30 +1,30 @@
 ---
-title: Enum GenericFontFamilies
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Text.GenericFontFamilies αρίθμηση. Καθορίζει ένα γενικόFontFamily αντικείμενο.
+title: "Απαρίθμηση GenericFontFamilies"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Text.GenericFontFamilies enum. Καθορίζει ένα γενικό αντικείμενο FontFamily"
 type: docs
-weight: 1200
+weight: 1160
 url: /el/net/system.drawing.text/genericfontfamilies/
 ---
 ## GenericFontFamilies enumeration
 
-Καθορίζει ένα γενικόFontFamily αντικείμενο.
+Καθορίζει ένα γενικό αντικείμενο FontFamily.
 
 ```csharp
 public enum GenericFontFamilies
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Serif | `0` | Ένα γενικό SerifFontFamily αντικείμενο. |
-| SansSerif | `1` | Ένα γενόσημο Sans SerifFontFamily αντικείμενο. |
-| Monospace | `2` | Ένα γενικό MonospaceFontFamily αντικείμενο. |
+| Serif | `0` | Ένα γενικό αντικείμενο Serif FontFamily. |
+| SansSerif | `1` | Ένα γενικό αντικείμενο Sans Serif FontFamily. |
+| Monospace | `2` | Ένα γενικό αντικείμενο Monospace FontFamily. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Text](../../system.drawing.text/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

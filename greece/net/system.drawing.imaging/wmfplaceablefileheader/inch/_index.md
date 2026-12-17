@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Inch
-second_title: Aspose.Drawing for .NET API Reference
-description: WmfPlaceableFileHeader ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό των χτυπημάτων ανά ίντσα.
+title: "WmfPlaceableFileHeader.Inch"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα WmfPlaceableFileHeader. Λαμβάνει ή ορίζει τον αριθμό των twips ανά ίντσα"
 type: docs
 weight: 80
 url: /el/net/system.drawing.imaging/wmfplaceablefileheader/inch/
 ---
 ## WmfPlaceableFileHeader.Inch property
 
-Λαμβάνει ή ορίζει τον αριθμό των χτυπημάτων ανά ίντσα.
+Λαμβάνει ή ορίζει τον αριθμό των twips ανά ίντσα.
 
 ```csharp
 public short Inch { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο αριθμός των χτυπημάτων ανά ίντσα.
+Ο αριθμός των twips ανά ίντσα.
 
 ### Δείτε επίσης
 
 * class [WmfPlaceableFileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

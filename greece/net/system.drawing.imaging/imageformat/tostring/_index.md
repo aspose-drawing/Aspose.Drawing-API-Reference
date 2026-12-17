@@ -1,27 +1,27 @@
 ---
-title: ImageFormat.ToString
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageFormat μέθοδος. Μετατρέπει αυτόImageFormat αντικείμενο σε μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο.
+title: "ImageFormat.ToString"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ImageFormat μέθοδος. Μετατρέπει αυτό το αντικείμενο ImageFormat σε μια αναγνώσιμη από άνθρωπο συμβολοσειρά"
 type: docs
 weight: 150
 url: /el/net/system.drawing.imaging/imageformat/tostring/
 ---
 ## ImageFormat.ToString method
 
-Μετατρέπει αυτόImageFormat αντικείμενο σε μια συμβολοσειρά αναγνώσιμη από τον άνθρωπο.
+Μετατρέπει αυτό το αντικείμενο ImageFormat σε αναγνώσιμη από άνθρωπο συμβολοσειρά.
 
 ```csharp
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια συμβολοσειρά που αντιπροσωπεύει αυτόImageFormat αντικείμενο.
+Μια συμβολοσειρά που αντιπροσωπεύει αυτό το αντικείμενο ImageFormat.
 
 ### Δείτε επίσης
 
 * class [ImageFormat](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

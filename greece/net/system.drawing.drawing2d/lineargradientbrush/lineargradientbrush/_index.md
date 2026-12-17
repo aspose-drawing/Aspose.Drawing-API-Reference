@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.LinearGradientBrush
-second_title: Aspose.Drawing for .NET API Reference
-description: LinearGradientBrush κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLinearGradientBrush τάξη με τα καθορισμένα σημεία και χρώματα.
+title: "LinearGradientBrush.LinearGradientBrush"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής LinearGradientBrush. Αρχικοποιεί μια νέα παρουσία της κλάσης LinearGradientBrush με τα καθορισμένα σημεία και χρώματα"
 type: docs
 weight: 10
 url: /el/net/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ---
 ## LinearGradientBrush(PointF, PointF, Color, Color) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`LinearGradientBrush`](../) τάξη με τα καθορισμένα σημεία και χρώματα.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LinearGradientBrush`](../) με τα καθορισμένα σημεία και χρώματα.
 
 ```csharp
 public LinearGradientBrush(PointF point1, PointF point2, Color color1, Color color2)
@@ -16,24 +16,24 @@ public LinearGradientBrush(PointF point1, PointF point2, Color color1, Color col
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| point1 | PointF | ΕΝΑPointF δομή που αντιπροσωπεύει το σημείο εκκίνησης της γραμμικής κλίσης. |
-| point2 | PointF | ΕΝΑPointF δομή που αντιπροσωπεύει το τελικό σημείο της γραμμικής κλίσης. |
-| color1 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το αρχικό χρώμα της γραμμικής κλίσης. |
-| color2 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το τελικό χρώμα της γραμμικής κλίσης. |
+| point1 | PointF | Μια δομή PointF που αντιπροσωπεύει το αρχικό σημείο της γραμμικής διαβάθμισης. |
+| point2 | PointF | Μια δομή PointF που αντιπροσωπεύει το τελικό σημείο της γραμμικής διαβάθμισης. |
+| color1 | Color | Μια δομή Color που αντιπροσωπεύει το αρχικό χρώμα της γραμμικής διαβάθμισης. |
+| color2 | Color | Μια δομή Color που αντιπροσωπεύει το τελικό χρώμα της γραμμικής διαβάθμισης. |
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Point, Point, Color, Color) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`LinearGradientBrush`](../) τάξη με τα καθορισμένα σημεία και χρώματα.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LinearGradientBrush`](../) με τα καθορισμένα σημεία και χρώματα.
 
 ```csharp
 public LinearGradientBrush(Point point1, Point point2, Color color1, Color color2)
@@ -41,24 +41,24 @@ public LinearGradientBrush(Point point1, Point point2, Color color1, Color color
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| point1 | Point | ΕΝΑPoint δομή που αντιπροσωπεύει το σημείο εκκίνησης της γραμμικής κλίσης. |
-| point2 | Point | ΕΝΑPoint δομή που αντιπροσωπεύει το τελικό σημείο της γραμμικής κλίσης. |
-| color1 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το αρχικό χρώμα της γραμμικής κλίσης. |
-| color2 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το τελικό χρώμα της γραμμικής κλίσης. |
+| point1 | Point | Μια δομή Point που αντιπροσωπεύει το αρχικό σημείο της γραμμικής διαβάθμισης. |
+| point2 | Point | Μια δομή Point που αντιπροσωπεύει το τελικό σημείο της γραμμικής διαβάθμισης. |
+| color1 | Color | Μια δομή Color που αντιπροσωπεύει το αρχικό χρώμα της γραμμικής διαβάθμισης. |
+| color2 | Color | Μια δομή Color που αντιπροσωπεύει το τελικό χρώμα της γραμμικής διαβάθμισης. |
 
 ### Δείτε επίσης
 
 * struct [Point](../../../system.drawing/point/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, LinearGradientMode) {#constructor_7}
 
-Αρχικοποιεί μια νέα παρουσία του[`LinearGradientBrush`](../) τάξη που βασίζεται σε ένα ορθογώνιο, χρώματα έναρξης και λήξης και σε λειτουργία προσανατολισμού.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LinearGradientBrush`](../) βασισμένη σε ένα ορθογώνιο, αρχικά και τελικά χρώματα, και μια λειτουργία προσανατολισμού.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, 
@@ -67,10 +67,10 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | ΕΝΑRectangleF δομή που καθορίζει τα όρια της γραμμικής κλίσης. |
-| color1 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
-| color2 | Color | ΕΝΑColorδομή που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
-| linearGradientMode | LinearGradientMode | ΕΝΑLinearGradientMode στοιχείο απαρίθμησης που καθορίζει τον προσανατολισμό της διαβάθμισης. Ο προσανατολισμός καθορίζει τα σημεία έναρξης και τέλους της διαβάθμισης. Για παράδειγμα, το LinearGradientMode.ForwardDiagonal καθορίζει ότι το σημείο εκκίνησης είναι η επάνω αριστερή γωνία του ορθογωνίου και το τελικό σημείο είναι η κάτω δεξιά γωνία του ορθογωνίου. |
+| rect | RectangleF | Μια δομή RectangleF που καθορίζει τα όρια της γραμμικής διαβάθμισης. |
+| color1 | Color | Μια δομή Color που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
+| color2 | Color | Μια δομή Color που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
+| linearGradientMode | LinearGradientMode | Ένα στοιχείο της απαρίθμησης LinearGradientMode που καθορίζει τον προσανατολισμό της διαβάθμισης. Ο προσανατολισμός καθορίζει τα σημεία εκκίνησης και λήξης της διαβάθμισης. Για παράδειγμα, το LinearGradientMode.ForwardDiagonal καθορίζει ότι το σημείο εκκίνησης είναι η επάνω αριστερή γωνία του ορθογωνίου και το σημείο λήξης είναι η κάτω δεξιά γωνία του ορθογωνίου. |
 
 ### Δείτε επίσης
 
@@ -78,14 +78,14 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2,
 * struct [Color](../../../system.drawing/color/)
 * enum [LinearGradientMode](../../lineargradientmode/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, LinearGradientMode) {#constructor_4}
 
-Αρχικοποιεί μια νέα παρουσία του[`LinearGradientBrush`](../) τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και προσανατολισμό.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LinearGradientBrush`](../) με βάση ένα ορθογώνιο, τα χρώματα εκκίνησης και λήξης, και τον προσανατολισμό.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, 
@@ -94,10 +94,10 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | ΕΝΑRectangle δομή που καθορίζει τα όρια της γραμμικής κλίσης. |
-| color1 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
-| color2 | Color | ΕΝΑColorδομή που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
-| linearGradientMode | LinearGradientMode | ΕΝΑLinearGradientMode στοιχείο απαρίθμησης που καθορίζει τον προσανατολισμό της διαβάθμισης. Ο προσανατολισμός καθορίζει τα σημεία έναρξης και τέλους της διαβάθμισης. Για παράδειγμα, το LinearGradientMode.ForwardDiagonal καθορίζει ότι το σημείο εκκίνησης είναι η επάνω αριστερή γωνία του ορθογωνίου και το τελικό σημείο είναι η κάτω δεξιά γωνία του ορθογωνίου. |
+| rect | Rectangle | Μια δομή Rectangle που καθορίζει τα όρια της γραμμικής διαβάθμισης. |
+| color1 | Color | Μια δομή Color που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
+| color2 | Color | Μια δομή Color που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
+| linearGradientMode | LinearGradientMode | Ένα στοιχείο της απαρίθμησης LinearGradientMode που καθορίζει τον προσανατολισμό της διαβάθμισης. Ο προσανατολισμός καθορίζει τα σημεία εκκίνησης και λήξης της διαβάθμισης. Για παράδειγμα, το LinearGradientMode.ForwardDiagonal καθορίζει ότι το σημείο εκκίνησης είναι η επάνω αριστερή γωνία του ορθογωνίου και το σημείο λήξης είναι η κάτω δεξιά γωνία του ορθογωνίου. |
 
 ### Δείτε επίσης
 
@@ -105,14 +105,14 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2,
 * struct [Color](../../../system.drawing/color/)
 * enum [LinearGradientMode](../../lineargradientmode/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float) {#constructor_5}
 
-Αρχικοποιεί μια νέα παρουσία του[`LinearGradientBrush`](../)τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και γωνία προσανατολισμού.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LinearGradientBrush`](../) με βάση ένα ορθογώνιο, τα χρώματα εκκίνησης και λήξης, και μια γωνία προσανατολισμού.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle)
@@ -120,24 +120,24 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float an
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | ΕΝΑRectangleF δομή που καθορίζει τα όρια της γραμμικής κλίσης. |
-| color1 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
-| color2 | Color | ΕΝΑColorδομή που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
-| angle | Single | Η γωνία, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x, της γραμμής προσανατολισμού της κλίσης. |
+| rect | RectangleF | Μια δομή RectangleF που καθορίζει τα όρια της γραμμικής διαβάθμισης. |
+| color1 | Color | Μια δομή Color που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
+| color2 | Color | Μια δομή Color που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
+| γωνία | Single | Η γωνία, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x, της γραμμής προσανατολισμού της διαβάθμισης. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float, bool) {#constructor_6}
 
-Αρχικοποιεί μια νέα παρουσία του[`LinearGradientBrush`](../)τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και γωνία προσανατολισμού.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LinearGradientBrush`](../) με βάση ένα ορθογώνιο, τα χρώματα εκκίνησης και λήξης, και μια γωνία προσανατολισμού.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle, 
@@ -146,25 +146,25 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float an
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | ΕΝΑRectangleF δομή που καθορίζει τα όρια της γραμμικής κλίσης. |
-| color1 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
-| color2 | Color | ΕΝΑColorδομή που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
-| angle | Single | Η γωνία, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x, της γραμμής προσανατολισμού της κλίσης. |
-| isAngleScaleable | Boolean | Ορίστε σε true για να καθορίσετε ότι η γωνία επηρεάζεται από το transform που σχετίζεται με αυτόLinearGradientBrush; αλλιώς, ψευδής. |
+| rect | RectangleF | Μια δομή RectangleF που καθορίζει τα όρια της γραμμικής διαβάθμισης. |
+| color1 | Color | Μια δομή Color που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
+| color2 | Color | Μια δομή Color που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
+| γωνία | Single | Η γωνία, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x, της γραμμής προσανατολισμού της διαβάθμισης. |
+| isAngleScaleable | Boolean | Ορίστε σε true για να καθορίσετε ότι η γωνία επηρεάζεται από τη μετασχηματισμό που σχετίζεται με αυτό το LinearGradientBrush· διαφορετικά, false. |
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`LinearGradientBrush`](../)τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και γωνία προσανατολισμού.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LinearGradientBrush`](../) με βάση ένα ορθογώνιο, τα χρώματα εκκίνησης και λήξης, και μια γωνία προσανατολισμού.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle)
@@ -172,24 +172,24 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float ang
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | ΕΝΑRectangle δομή που καθορίζει τα όρια της γραμμικής κλίσης. |
-| color1 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
-| color2 | Color | ΕΝΑColorδομή που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
-| angle | Single | Η γωνία, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x, της γραμμής προσανατολισμού της κλίσης. |
+| rect | Rectangle | Μια δομή Rectangle που καθορίζει τα όρια της γραμμικής διαβάθμισης. |
+| color1 | Color | Μια δομή Color που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
+| color2 | Color | Μια δομή Color που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
+| γωνία | Single | Η γωνία, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x, της γραμμής προσανατολισμού της διαβάθμισης. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float, bool) {#constructor_3}
 
-Αρχικοποιεί μια νέα παρουσία του[`LinearGradientBrush`](../)τάξη βασισμένη σε ορθογώνιο, χρώματα έναρξης και λήξης και γωνία προσανατολισμού.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LinearGradientBrush`](../) με βάση ένα ορθογώνιο, τα χρώματα εκκίνησης και λήξης, και μια γωνία προσανατολισμού.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle, 
@@ -198,18 +198,18 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float ang
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Rectangle | ΕΝΑRectangle δομή που καθορίζει τα όρια της γραμμικής κλίσης. |
-| color1 | Color | ΕΝΑColor δομή που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
-| color2 | Color | ΕΝΑColorδομή που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
-| angle | Single | Η γωνία, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x, της γραμμής προσανατολισμού της κλίσης. |
-| isAngleScaleable | Boolean | Ορίστε σε true για να καθορίσετε ότι η γωνία επηρεάζεται από τον μετασχηματισμό που σχετίζεται με αυτόLinearGradientBrush; αλλιώς, ψευδής. |
+| rect | Rectangle | Μια δομή Rectangle που καθορίζει τα όρια της γραμμικής διαβάθμισης. |
+| color1 | Color | Μια δομή Color που αντιπροσωπεύει το αρχικό χρώμα για τη διαβάθμιση. |
+| color2 | Color | Μια δομή Color που αντιπροσωπεύει το τελικό χρώμα για τη διαβάθμιση. |
+| γωνία | Single | Η γωνία, μετρημένη σε μοίρες δεξιόστροφα από τον άξονα x, της γραμμής προσανατολισμού της διαβάθμισης. |
+| isAngleScaleable | Boolean | Ορίστε σε true για να καθορίσετε ότι η γωνία επηρεάζεται από τη μετασχηματισμό που σχετίζεται με αυτό το LinearGradientBrush· διαφορετικά, false. |
 
 ### Δείτε επίσης
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

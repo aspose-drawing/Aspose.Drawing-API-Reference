@@ -1,27 +1,27 @@
 ---
-title: Image.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: Image μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούImage .
+title: "Image.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Image. Δημιουργεί ένα ακριβές αντίγραφο αυτού του Image"
 type: docs
 weight: 180
 url: /el/net/system.drawing/image/clone/
 ---
 ## Image.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτούImage .
+Δημιουργεί ένα ακριβές αντίγραφο αυτής της Image.
 
 ```csharp
 public object Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οImage αυτή η μέθοδος δημιουργεί, χυτεύεται ως αντικείμενο.
+Η Image που αυτή η μέθοδος δημιουργεί, μετατρεπόμενη σε αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

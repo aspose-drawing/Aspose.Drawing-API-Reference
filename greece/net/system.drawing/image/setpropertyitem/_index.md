@@ -1,14 +1,14 @@
 ---
-title: Image.SetPropertyItem
-second_title: Aspose.Drawing for .NET API Reference
-description: Image μέθοδος. Αποθηκεύει ένα στοιχείο ιδιότητας κομμάτι μεταδεδομένων σε αυτόImage .
+title: "Image.SetPropertyItem"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Image. Αποθηκεύει ένα στοιχείο ιδιότητας, μέρος των μεταδεδομένων, σε αυτήν την Image"
 type: docs
 weight: 290
 url: /el/net/system.drawing/image/setpropertyitem/
 ---
 ## Image.SetPropertyItem method
 
-Αποθηκεύει ένα στοιχείο ιδιότητας (κομμάτι μεταδεδομένων) σε αυτόImage .
+Αποθηκεύει ένα στοιχείο ιδιότητας (τμήμα μεταδεδομένων) σε αυτήν την Image.
 
 ```csharp
 public abstract void SetPropertyItem(PropertyItem propitem)
@@ -16,13 +16,13 @@ public abstract void SetPropertyItem(PropertyItem propitem)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| propitem | PropertyItem | ο[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) να αποθηκευτεί. |
+| propitem | PropertyItem | Το [`PropertyItem`](../../../system.drawing.imaging/propertyitem/) που θα αποθηκευτεί. |
 
 ### Δείτε επίσης
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

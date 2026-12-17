@@ -1,14 +1,14 @@
 ---
-title: Region.Dispose
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόRegion .
+title: "Region.Dispose"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Απελευθερώνει όλους τους πόρους που χρησιμοποιεί αυτή η Region"
 type: docs
 weight: 40
 url: /el/net/system.drawing/region/dispose/
 ---
 ## Region.Dispose method
 
-Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόRegion .
+Απελευθερώνει όλους τους πόρους που χρησιμοποιεί αυτό το Region.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Δείτε επίσης
 
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

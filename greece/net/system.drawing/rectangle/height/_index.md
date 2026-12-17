@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Height
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle ιδιοκτησία. Λαμβάνει ή ορίζει το ύψος αυτής της δομής Ορθογώνιο.
+title: "Rectangle.Height"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Rectangle. Λαμβάνει ή ορίζει το ύψος αυτής της δομής Rectangle."
 type: docs
 weight: 110
 url: /el/net/system.drawing/rectangle/height/
 ---
 ## Rectangle.Height property
 
-Λαμβάνει ή ορίζει το ύψος αυτής της δομής Ορθογώνιο.
+Λαμβάνει ή ορίζει το ύψος αυτής της δομής Rectangle.
 
 ```csharp
 public int Height { get; set; }
@@ -17,7 +17,7 @@ public int Height { get; set; }
 ### Δείτε επίσης
 
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

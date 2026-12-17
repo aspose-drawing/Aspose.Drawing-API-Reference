@@ -1,14 +1,14 @@
 ---
-title: Size.Height
-second_title: Aspose.Drawing for .NET API Reference
-description: Size ιδιοκτησία. Λαμβάνει ή ορίζει το κατακόρυφο στοιχείο αυτούSize .
+title: "Size.Height"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Size. Λαμβάνει ή ορίζει το κάθετο στοιχείο αυτής της Size"
 type: docs
 weight: 80
 url: /el/net/system.drawing/size/height/
 ---
 ## Size.Height property
 
-Λαμβάνει ή ορίζει το κατακόρυφο στοιχείο αυτούSize .
+Αποκτά ή ορίζει το κάθετο συστατικό αυτής της Size.
 
 ```csharp
 public int Height { get; set; }
@@ -17,7 +17,7 @@ public int Height { get; set; }
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Metafile.RawFormat
-second_title: Aspose.Drawing for .NET API Reference
-description: Metafile ιδιοκτησία. Λαμβάνει τη μορφή αρχείου αυτούImage .
+title: "Metafile.RawFormat"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Metafile. Λαμβάνει τη μορφή αρχείου αυτής της Εικόνας"
 type: docs
 weight: 80
 url: /el/net/system.drawing.imaging/metafile/rawformat/
 ---
 ## Metafile.RawFormat property
 
-Λαμβάνει τη μορφή αρχείου αυτούImage .
+Λαμβάνει τη μορφή αρχείου αυτής της Image.
 
 ```csharp
 public override ImageFormat RawFormat { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-οImageFormat που αντιπροσωπεύει τη μορφή αρχείου αυτούImage.
+Η ImageFormat που αντιπροσωπεύει τη μορφή αρχείου αυτής της Image.
 
 ### Δείτε επίσης
 
 * class [ImageFormat](../../imageformat/)
 * class [Metafile](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafile/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

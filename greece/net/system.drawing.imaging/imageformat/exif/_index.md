@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Exif
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageFormat ιδιοκτησία. Αποκτά τη μορφή αρχείου με δυνατότητα ανταλλαγής εικόνας EXIF.
+title: "ImageFormat.Exif"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ImageFormat. Λαμβάνει τη μορφή Exchangeable Image File EXIF"
 type: docs
 weight: 40
 url: /el/net/system.drawing.imaging/imageformat/exif/
 ---
 ## ImageFormat.Exif property
 
-Αποκτά τη μορφή αρχείου με δυνατότητα ανταλλαγής εικόνας (EXIF).
+Λαμβάνει τη μορφή Exchangeable Image File (EXIF).
 
 ```csharp
 public static ImageFormat Exif { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Exif { get; }
 ### Δείτε επίσης
 
 * class [ImageFormat](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

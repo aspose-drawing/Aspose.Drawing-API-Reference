@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.Rewind
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPathIterator μέθοδος. Επαναφέρει αυτόGraphicsPathIterator στην αρχή της σχετικής διαδρομής του.
+title: "GraphicsPathIterator.Rewind"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPathIterator. Επαναφέρει αυτό το GraphicsPathIterator στην αρχή της συσχετισμένης διαδρομής του."
 type: docs
 weight: 110
 url: /el/net/system.drawing.drawing2d/graphicspathiterator/rewind/
 ---
 ## GraphicsPathIterator.Rewind method
 
-Επαναφέρει αυτό[`GraphicsPathIterator`](../) στην αρχή της σχετικής διαδρομής του.
+Επαναφέρει αυτό το [`GraphicsPathIterator`](../) στην αρχή της συσχετισμένης διαδρομής του.
 
 ```csharp
 public void Rewind()
@@ -17,7 +17,7 @@ public void Rewind()
 ### Δείτε επίσης
 
 * class [GraphicsPathIterator](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

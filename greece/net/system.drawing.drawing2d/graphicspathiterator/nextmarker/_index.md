@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.NextMarker
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPathIterator μέθοδος. Αυξάνει τοGraphicsPathIteratorστον επόμενο δείκτη στο path και επιστρέφει τους δείκτες start και stop μέσω των παραμέτρων out.
+title: "GraphicsPathIterator.NextMarker"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPathIterator. Αυξάνει το GraphicsPathIterator στην επόμενη σήμανση στη διαδρομή και επιστρέφει τους δείκτες έναρξης και λήξης μέσω των out παραμέτρων."
 type: docs
 weight: 80
 url: /el/net/system.drawing.drawing2d/graphicspathiterator/nextmarker/
 ---
 ## NextMarker(out int, out int) {#nextmarker}
 
-Αυξάνει το[`GraphicsPathIterator`](../)στον επόμενο δείκτη στο path και επιστρέφει τους δείκτες start και stop μέσω των παραμέτρων [out].
+Αυξάνει το [`GraphicsPathIterator`](../) στην επόμενη σήμανση στη διαδρομή και επιστρέφει τους δείκτες έναρξης και λήξης μέσω των [out] παραμέτρων.
 
 ```csharp
 public int NextMarker(out int startIndex, out int endIndex)
@@ -16,24 +16,24 @@ public int NextMarker(out int startIndex, out int endIndex)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| startIndex | Int32& | [out] Η ακέραια αναφορά που παρέχεται σε αυτήν την παράμετρο λαμβάνει τον δείκτη του σημείου που ξεκινά μια υποδιαδρομή. |
-| endIndex | Int32& | [έξω] Η ακέραια αναφορά που παρέχεται σε αυτήν την παράμετρο λαμβάνει τον δείκτη του σημείου που τελειώνει την υποδιαδρομή στην οποία οδηγεί το startIndex. |
+| startIndex | Int32& | [out] Η αναφορά ακέραιου που παρέχεται σε αυτήν την παράμετρο λαμβάνει το δείκτη του σημείου που ξεκινά μια υποδιαδρομή. |
+| endIndex | Int32& | [out] Η αναφορά ακέραιου που παρέχεται σε αυτήν την παράμετρο λαμβάνει το δείκτη του σημείου που τελειώνει την υποδιαδρομή στην οποία δείχνει το startIndex. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο αριθμός των σημείων μεταξύ αυτού του δείκτη και του επόμενου.
+Ο αριθμός των σημείων μεταξύ αυτής της σήμανσης και της επόμενης.
 
 ### Δείτε επίσης
 
 * class [GraphicsPathIterator](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## NextMarker(GraphicsPath) {#nextmarker_1}
 
-Αυτό[`GraphicsPathIterator`](../) αντικείμενο έχει α[`GraphicsPath`](../../graphicspath/) αντικείμενο που σχετίζεται με αυτό. Αυτή η μέθοδος αυξάνει το συσχετισμένο[`GraphicsPath`](../../graphicspath/) στον επόμενο δείκτη στο path και αντιγράφει όλα τα σημεία που περιέχονται μεταξύ του τρέχοντος δείκτη και του επόμενου δείκτη (ή στο τέλος της διαδρομής) σε ένα δευτερόλεπτο[`GraphicsPath`](../../graphicspath/) αντικείμενο μεταβιβάστηκε στην παράμετρο.
+Αυτό το αντικείμενο [`GraphicsPathIterator`](../) διαθέτει ένα αντικείμενο [`GraphicsPath`](../../graphicspath/) που του είναι συσχετισμένο. Αυτή η μέθοδος αυξάνει το συσχετισμένο [`GraphicsPath`](../../graphicspath/) στην επόμενη σήμανση στη διαδρομή του και αντιγράφει όλα τα σημεία που περιέχονται μεταξύ της τρέχουσας σήμανσης και της επόμενης σήμανσης (ή του τέλους της διαδρομής) σε ένα δεύτερο αντικείμενο [`GraphicsPath`](../../graphicspath/) που παρέχεται ως παράμετρος.
 
 ```csharp
 public int NextMarker(GraphicsPath path)
@@ -41,17 +41,17 @@ public int NextMarker(GraphicsPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | GraphicsPath | ο[`GraphicsPath`](../../graphicspath/) αντικείμενο στο οποίο θα αντιγραφούν τα σημεία. |
+| path | GraphicsPath | Το αντικείμενο [`GraphicsPath`](../../graphicspath/) στο οποίο θα αντιγραφούν τα σημεία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο αριθμός των σημείων μεταξύ αυτού του δείκτη και του επόμενου.
+Ο αριθμός των σημείων μεταξύ αυτής της σήμανσης και της επόμενης.
 
 ### Δείτε επίσης
 
 * class [GraphicsPath](../../graphicspath/)
 * class [GraphicsPathIterator](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

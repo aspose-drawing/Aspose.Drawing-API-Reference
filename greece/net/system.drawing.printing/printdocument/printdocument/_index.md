@@ -1,7 +1,7 @@
 ---
-title: PrintDocument.PrintDocument
-second_title: Aspose.Drawing for .NET API Reference
-description: PrintDocument κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "PrintDocument.PrintDocument"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής PrintDocument. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing.printing/printdocument/printdocument/
@@ -17,7 +17,7 @@ public PrintDocument()
 ### Δείτε επίσης
 
 * class [PrintDocument](../)
-* χώρος ονομάτων [System.Drawing.Printing](../../printdocument/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printdocument/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Guid
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageFormat ιδιοκτησία. Παίρνει έναGuidδομή που αντιπροσωπεύει αυτόImageFormat αντικείμενο.
+title: "ImageFormat.Guid"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ImageFormat. Λαμβάνει μια δομή Guid που αντιπροσωπεύει αυτό το αντικείμενο ImageFormat"
 type: docs
 weight: 120
 url: /el/net/system.drawing.imaging/imageformat/guid/
 ---
 ## ImageFormat.Guid property
 
-Παίρνει έναGuidδομή που αντιπροσωπεύει αυτόImageFormat αντικείμενο.
+Αποκτά μια δομή Guid που αντιπροσωπεύει αυτό το αντικείμενο ImageFormat.
 
 ```csharp
 public Guid Guid { get; }
@@ -17,7 +17,7 @@ public Guid Guid { get; }
 ### Δείτε επίσης
 
 * class [ImageFormat](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Bitmap.Palette
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap ιδιοκτησία. Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτόImage .
+title: "Bitmap.Palette"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Bitmap. Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτήν την Εικόνα."
 type: docs
 weight: 40
 url: /el/net/system.drawing/bitmap/palette/
 ---
 ## Bitmap.Palette property
 
-Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτόImage .
+Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτήν την Image.
 
 ```csharp
 public override ColorPalette Palette { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑColorPalette που αντιπροσωπεύει την παλέτα χρωμάτων που χρησιμοποιείται για αυτόImage.
+Μια ColorPalette που αντιπροσωπεύει την παλέτα χρωμάτων που χρησιμοποιείται για αυτήν την Image.
 
 ### Δείτε επίσης
 
 * class [ColorPalette](../../../system.drawing.imaging/colorpalette/)
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

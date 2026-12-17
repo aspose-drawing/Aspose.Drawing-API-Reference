@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.Type
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader ιδιοκτησία. Παίρνει τον τύπο του συσχετισμένουMetafile
+title: "MetafileHeader.Type"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα MetafileHeader. Λαμβάνει τον τύπο του σχετικού Metafile"
 type: docs
 weight: 80
 url: /el/net/system.drawing.imaging/metafileheader/type/
 ---
 ## MetafileHeader.Type property
 
-Παίρνει τον τύπο του συσχετισμένου[`Metafile`](../../metafile/)
+Λαμβάνει τον τύπο του σχετικού [`Metafile`](../../metafile/)
 
 ```csharp
 public MetafileType Type { get; }
@@ -18,7 +18,7 @@ public MetafileType Type { get; }
 
 * enum [MetafileType](../../metafiletype/)
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

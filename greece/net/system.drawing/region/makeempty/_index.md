@@ -1,14 +1,14 @@
 ---
-title: Region.MakeEmpty
-second_title: Aspose.Drawing for .NET API Reference
-description: Region μέθοδος. Το Αρχικοποιεί αυτόRegion σε ένα άδειο εσωτερικό.
+title: "Region.MakeEmpty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Region. Αρχικοποιεί αυτή τη Region σε κενό εσωτερικό"
 type: docs
 weight: 140
 url: /el/net/system.drawing/region/makeempty/
 ---
 ## Region.MakeEmpty method
 
-Το Αρχικοποιεί αυτόRegion σε ένα άδειο εσωτερικό.
+Αρχικοποιεί αυτό το Region με κενό εσωτερικό.
 
 ```csharp
 public void MakeEmpty()
@@ -17,7 +17,7 @@ public void MakeEmpty()
 ### Δείτε επίσης
 
 * class [Region](../)
-* χώρος ονομάτων [System.Drawing](../../region/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

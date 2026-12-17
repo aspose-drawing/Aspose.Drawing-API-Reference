@@ -1,27 +1,27 @@
 ---
-title: Point.IsEmpty
-second_title: Aspose.Drawing for .NET API Reference
-description: Point ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει αν αυτό είναιPoint είναι κενό.
+title: "Point.IsEmpty"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Point ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το Point είναι κενό"
 type: docs
 weight: 80
 url: /el/net/system.drawing/point/isempty/
 ---
 ## Point.IsEmpty property
 
-Λαμβάνει μια τιμή που υποδεικνύει αν αυτό είναιPoint είναι κενό.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το Point είναι κενό.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`αληθής` αν και το Χ και το Υ είναι 0. σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν και τα X και Y είναι 0· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

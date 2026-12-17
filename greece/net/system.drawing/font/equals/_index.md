@@ -1,14 +1,14 @@
 ---
-title: Font.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: Font μέθοδος. Υποδεικνύει εάν το καθορισμένο αντικείμενο είναι αFont και έχει το ίδιοFontFamily  GdiVerticalFont GdiCharSet Style Size  καιUnit αξίες ιδιοκτησίας ως αυτόFont .
+title: "Font.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Font. Δείχνει εάν το καθορισμένο αντικείμενο είναι μια Font και έχει τις ίδιες τιμές ιδιοτήτων FontFamily, GdiVerticalFont, GdiCharSet, Style, Size και Unit όπως αυτή η Font"
 type: docs
 weight: 200
 url: /el/net/system.drawing/font/equals/
 ---
 ## Font.Equals method
 
-Υποδεικνύει εάν το καθορισμένο αντικείμενο είναι αFont και έχει το ίδιοFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , καιUnit αξίες ιδιοκτησίας ως αυτόFont .
+Υποδεικνύει εάν το καθορισμένο αντικείμενο είναι μια Font και έχει τις ίδιες τιμές ιδιοτήτων FontFamily, GdiVerticalFont, GdiCharSet, Style, Size και Unit με αυτή τη Font.
 
 ```csharp
 public override bool Equals(object obj)
@@ -18,14 +18,14 @@ public override bool Equals(object obj)
 | --- | --- | --- |
 | obj | Object | Το αντικείμενο προς δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής` αν η παράμετρος obj είναι αFont και έχει το ίδιοFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , καιUnit αξίες ιδιοκτησίας ως αυτόFont ; σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν η παράμετρος obj είναι μια Font και έχει τις ίδιες τιμές ιδιοτήτων FontFamily, GdiVerticalFont, GdiCharSet, Style, Size και Unit όπως αυτή η Font· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

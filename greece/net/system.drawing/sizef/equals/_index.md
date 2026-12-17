@@ -1,14 +1,14 @@
 ---
-title: SizeF.Equals
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF μέθοδος. Ελέγχει εάν το καθορισμένο αντικείμενο είναι αSizeF δομή με τις ίδιες διαστάσεις με αυτήνSizeF δομή.
+title: "SizeF.Equals"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος SizeF. Ελέγχει αν το καθορισμένο αντικείμενο είναι μια δομή SizeF με τις ίδιες διαστάσεις με αυτή τη δομή SizeF"
 type: docs
 weight: 80
 url: /el/net/system.drawing/sizef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Ελέγχει εάν το καθορισμένο αντικείμενο είναι αSizeF δομή με τις ίδιες διαστάσεις με αυτήνSizeF δομή.
+Δοκιμάζει αν το καθορισμένο αντικείμενο είναι μια δομή SizeF με τις ίδιες διαστάσεις όπως αυτή η δομή SizeF.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | οObject να δοκιμάσω. |
+| obj | Object | Το αντικείμενο για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν το αντικείμενο είναι αSizeF και έχει το ίδιο πλάτος και ύψος με αυτό το SizeF. σε διαφορετική περίπτωση,`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν το obj είναι ένα SizeF και έχει το ίδιο πλάτος και ύψος με αυτό το SizeF· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(SizeF) {#equals}
 
-Ελέγχει εάν άλλο[`SizeF`](../) η δομή έχει το ίδιο μέγεθος αυτού[`SizeF`](../) δομή.
+Ελέγχει αν η άλλη δομή [`SizeF`](../) έχει το ίδιο μέγεθος με αυτή τη δομή [`SizeF`](../).
 
 ```csharp
 public bool Equals(SizeF other)
@@ -42,14 +42,14 @@ public bool Equals(SizeF other)
 | --- | --- | --- |
 | other | SizeF | Άλλο μέγεθος για δοκιμή |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν άλλο[`SizeF`](../) δομή και οι ιδιότητες Πλάτος και Ύψος της είναι ίσες με τις αντίστοιχες ιδιότητες αυτής[`SizeF`](../) δομή; σε διαφορετική περίπτωση,`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν η άλλη δομή [`SizeF`](../) και οι ιδιότητες Width και Height της είναι ίσες με τις αντίστοιχες ιδιότητες αυτής της δομής [`SizeF`](../); διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PrivateFontCollection.AddMemoryFont
-second_title: Aspose.Drawing for .NET API Reference
-description: PrivateFontCollection μέθοδος. Προσθέτει μια γραμματοσειρά που περιέχεται στη μνήμη του συστήματος σε αυτόPrivateFontCollection .
+title: "PrivateFontCollection.AddMemoryFont"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος PrivateFontCollection. Προσθέτει μια γραμματοσειρά που βρίσκεται στη μνήμη του συστήματος σε αυτήν την PrivateFontCollection"
 type: docs
 weight: 30
 url: /el/net/system.drawing.text/privatefontcollection/addmemoryfont/
 ---
 ## PrivateFontCollection.AddMemoryFont method
 
-Προσθέτει μια γραμματοσειρά που περιέχεται στη μνήμη του συστήματος σε αυτόPrivateFontCollection .
+Προσθέτει μια γραμματοσειρά που βρίσκεται στη μνήμη του συστήματος σε αυτή τη PrivateFontCollection.
 
 ```csharp
 public void AddMemoryFont(IntPtr memory, int length)
@@ -16,13 +16,13 @@ public void AddMemoryFont(IntPtr memory, int length)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| memory | IntPtr | Η διεύθυνση μνήμης της γραμματοσειράς που θέλετε να προσθέσετε. |
-| length | Int32 | Το μήκος μνήμης της γραμματοσειράς που θέλετε να προσθέσετε. |
+| μνήμη | IntPtr | Η διεύθυνση μνήμης της γραμματοσειράς προς προσθήκη. |
+| μήκος | Int32 | Το μήκος μνήμης της γραμματοσειράς προς προσθήκη. |
 
 ### Δείτε επίσης
 
 * class [PrivateFontCollection](../)
-* χώρος ονομάτων [System.Drawing.Text](../../privatefontcollection/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

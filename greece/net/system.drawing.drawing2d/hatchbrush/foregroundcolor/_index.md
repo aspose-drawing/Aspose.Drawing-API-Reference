@@ -1,14 +1,14 @@
 ---
-title: HatchBrush.ForegroundColor
-second_title: Aspose.Drawing for .NET API Reference
-description: HatchBrush ιδιοκτησία. Παίρνει το χρώμα των γραμμών καταπακτής που σχεδιάζονται με αυτόHatchBrush αντικείμενο.
+title: "HatchBrush.ForegroundColor"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα HatchBrush. Λαμβάνει το χρώμα των γραμμών hatch που σχεδιάζονται από αυτό το αντικείμενο HatchBrush"
 type: docs
 weight: 30
 url: /el/net/system.drawing.drawing2d/hatchbrush/foregroundcolor/
 ---
 ## HatchBrush.ForegroundColor property
 
-Παίρνει το χρώμα των γραμμών καταπακτής που σχεδιάζονται με αυτόHatchBrush αντικείμενο.
+Λαμβάνει το χρώμα των γραμμών διαγράμμισης που σχεδιάζει αυτό το αντικείμενο HatchBrush.
 
 ```csharp
 public Color ForegroundColor { get; }
@@ -18,7 +18,7 @@ public Color ForegroundColor { get; }
 
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../hatchbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

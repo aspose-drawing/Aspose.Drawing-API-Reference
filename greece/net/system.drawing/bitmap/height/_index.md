@@ -1,14 +1,14 @@
 ---
-title: Bitmap.Height
-second_title: Aspose.Drawing for .NET API Reference
-description: Bitmap ιδιοκτησία. Λαμβάνει το ύψος σε pixel αυτού του Bitmap.
+title: "Bitmap.Height"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Bitmap. Λαμβάνει το ύψος σε pixel αυτού του Bitmap"
 type: docs
 weight: 30
 url: /el/net/system.drawing/bitmap/height/
 ---
 ## Bitmap.Height property
 
-Λαμβάνει το ύψος, σε pixel, αυτού του Bitmap.
+Αποκτά το ύψος, σε εικονοστοιχεία, αυτού του Bitmap.
 
 ```csharp
 public override int Height { get; }
@@ -17,7 +17,7 @@ public override int Height { get; }
 ### Δείτε επίσης
 
 * class [Bitmap](../)
-* χώρος ονομάτων [System.Drawing](../../bitmap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

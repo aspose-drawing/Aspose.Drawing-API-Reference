@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawPolygon
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Σχεδιάζει ένα πολύγωνο που ορίζεται από έναν πίνακαPoint δομές.
+title: "Graphics.DrawPolygon"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Σχεδιάζει ένα πολύγωνο που ορίζεται από έναν πίνακα δομών Point."
 type: docs
 weight: 410
 url: /el/net/system.drawing/graphics/drawpolygon/
 ---
 ## DrawPolygon(Pen, Point[]) {#drawpolygon_1}
 
-Σχεδιάζει ένα πολύγωνο που ορίζεται από έναν πίνακαPoint δομές.
+Σχεδιάζει ένα πολύγωνο που ορίζεται από έναν πίνακα δομών Point.
 
 ```csharp
 public void DrawPolygon(Pen pen, Point[] points)
@@ -16,16 +16,16 @@ public void DrawPolygon(Pen pen, Point[] points)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ του πολυγώνου. |
-| points | Point[] | Συστοιχία απόPoint δομές που αντιπροσωπεύουν τις κορυφές του πολυγώνου. |
+| pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ του πολύγωνου. |
+| σημεία | Point[] | Πίνακας δομών Point που αντιπροσωπεύουν τις κορυφές του πολύγωνου. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -39,15 +39,15 @@ public void DrawPolygon(Pen pen, PointF[] points)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pen | Pen | Στυλό που καθορίζει το χρώμα, το πλάτος και το στυλ του πολυγώνου. |
-| points | PointF[] | Πίνακας δομών PointF που αντιπροσωπεύουν τις κορυφές του πολυγώνου. |
+| pen | Pen | Pen που καθορίζει το χρώμα, το πλάτος και το στυλ του πολύγωνου. |
+| σημεία | PointF[] | Πίνακας δομών PointF που αντιπροσωπεύουν τις κορυφές του πολύγωνου. |
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

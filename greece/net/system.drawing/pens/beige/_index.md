@@ -1,28 +1,28 @@
 ---
-title: Pens.Beige
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το μπεζPen .
+title: "Pens.Beige"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Παίρνει το μπεζ στυλό"
 type: docs
 weight: 60
 url: /el/net/system.drawing/pens/beige/
 ---
 ## Pens.Beige property
 
-Παίρνει το μπεζPen .
+Λαμβάνει το μπεζ Pen.
 
 ```csharp
 public static Pen Beige { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το μπεζPen .
+Το μπεζ στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

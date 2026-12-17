@@ -1,28 +1,28 @@
 ---
-title: Graphics.Save
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Αποθηκεύει την τρέχουσα κατάσταση αυτούGraphics και προσδιορίζει την αποθηκευμένη κατάσταση με aGraphicsState .
+title: "Graphics.Save"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Αποθηκεύει την τρέχουσα κατάσταση αυτού του Graphics και ταυτοποιεί την αποθηκευμένη κατάσταση με ένα GraphicsState"
 type: docs
 weight: 690
 url: /el/net/system.drawing/graphics/save/
 ---
 ## Graphics.Save method
 
-Αποθηκεύει την τρέχουσα κατάσταση αυτού[`Graphics`](../) και προσδιορίζει την αποθηκευμένη κατάσταση με a[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+Αποθηκεύει την τρέχουσα κατάσταση αυτού του [`Graphics`](../) και ταυτοποιεί την αποθηκευμένη κατάσταση με ένα [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/).
 
 ```csharp
 public GraphicsState Save()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Επιστρέφει α[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) που αντιπροσωπεύει την αποθηκευμένη κατάσταση αυτού[`Graphics`](../).
+Επιστρέφει ένα [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) που αντιπροσωπεύει την αποθηκευμένη κατάσταση αυτού του [`Graphics`](../).
 
 ### Δείτε επίσης
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

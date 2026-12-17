@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.CenterColor
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει το χρώμα στο κέντρο της κλίσης της διαδρομής.
+title: "PathGradientBrush.CenterColor"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush property. Λαμβάνει ή ορίζει το χρώμα στο κέντρο του gradient της διαδρομής"
 type: docs
 weight: 30
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/centercolor/
 ---
 ## PathGradientBrush.CenterColor property
 
-Λαμβάνει ή ορίζει το χρώμα στο κέντρο της κλίσης της διαδρομής.
+Λαμβάνει ή ορίζει το χρώμα στο κέντρο της διαβάθμισης διαδρομής.
 
 ```csharp
 public Color CenterColor { get; set; }
@@ -18,7 +18,7 @@ public Color CenterColor { get; set; }
 
 * struct [Color](../../../system.drawing/color/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

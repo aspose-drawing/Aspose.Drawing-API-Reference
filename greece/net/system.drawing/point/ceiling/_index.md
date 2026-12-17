@@ -1,14 +1,14 @@
 ---
-title: Point.Ceiling
-second_title: Aspose.Drawing for .NET API Reference
-description: Point μέθοδος. Μετατρέπει αPointF σε αPoint εκτελώντας μια λειτουργία οροφής σε όλες τις συντεταγμένες.
+title: "Point.Ceiling"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Point. Μετατρέπει ένα PointF σε Point εκτελώντας λειτουργία στρογγυλοποίησης προς τα πάνω σε όλες τις συντεταγμένες"
 type: docs
 weight: 40
 url: /el/net/system.drawing/point/ceiling/
 ---
 ## Point.Ceiling method
 
-Μετατρέπει α[`PointF`](../../pointf/) σε α[`Point`](../) εκτελώντας μια λειτουργία οροφής σε όλες τις συντεταγμένες.
+Μετατρέπει ένα [`PointF`](../../pointf/) σε ένα [`Point`](../) εκτελώντας λειτουργία στρογγυλοποίησης προς τα πάνω σε όλες τις συντεταγμένες.
 
 ```csharp
 public static Point Ceiling(PointF value)
@@ -16,17 +16,17 @@ public static Point Ceiling(PointF value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | PointF | ο[`PointF`](../../pointf/) μέχρι το ταβάνι. |
+| value | PointF | Το [`PointF`](../../pointf/) προς στρογγυλοποίηση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ο[`Point`](../) αυτό είναι το αποτέλεσμα της λειτουργίας της οροφής.
+Το [`Point`](../) που είναι το αποτέλεσμα της λειτουργίας στρογγυλοποίησης προς τα πάνω.
 
 ### Δείτε επίσης
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

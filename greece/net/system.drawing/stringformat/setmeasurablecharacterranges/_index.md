@@ -1,14 +1,14 @@
 ---
-title: StringFormat.SetMeasurableCharacterRanges
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat μέθοδος. Καθορίζει έναν πίνακα απόCharacterRange δομές που αντιπροσωπεύουν το εύρος των χαρακτήρων που μετρώνται με μια κλήση στοMeasureCharacterRanges μέθοδος.
+title: "StringFormat.SetMeasurableCharacterRanges"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "StringFormat μέθοδος. Καθορίζει έναν πίνακα δομών CharacterRange που αντιπροσωπεύουν τα εύρη χαρακτήρων που μετρώνται με μια κλήση στη μέθοδο MeasureCharacterRanges method"
 type: docs
 weight: 150
 url: /el/net/system.drawing/stringformat/setmeasurablecharacterranges/
 ---
 ## StringFormat.SetMeasurableCharacterRanges method
 
-Καθορίζει έναν πίνακα απόCharacterRange δομές που αντιπροσωπεύουν το εύρος των χαρακτήρων που μετρώνται με μια κλήση στοMeasureCharacterRanges μέθοδος.
+Καθορίζει έναν πίνακα δομών CharacterRange που αντιπροσωπεύουν τις περιοχές χαρακτήρων που μετρώνται από μια κλήση στη μέθοδο MeasureCharacterRanges.
 
 ```csharp
 public void SetMeasurableCharacterRanges(CharacterRange[] ranges)
@@ -16,13 +16,13 @@ public void SetMeasurableCharacterRanges(CharacterRange[] ranges)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| ranges | CharacterRange[] | Μια σειρά απόCharacterRangeδομές που καθορίζουν το εύρος των χαρακτήρων που μετρώνται με μια κλήση στοMeasureCharacterRanges μέθοδος. |
+| εύρη | CharacterRange[] | Ένας πίνακας δομών CharacterRange που καθορίζει τα εύρη χαρακτήρων που μετρώνται με μια κλήση στη μέθοδο MeasureCharacterRanges. |
 
 ### Δείτε επίσης
 
 * struct [CharacterRange](../../characterrange/)
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: BitmapData.BitmapData
-second_title: Aspose.Drawing for .NET API Reference
-description: BitmapData κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "BitmapData.BitmapData"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής BitmapData. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/bitmapdata/bitmapdata/
@@ -17,7 +17,7 @@ public BitmapData()
 ### Δείτε επίσης
 
 * class [BitmapData](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../bitmapdata/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Enum CompositingQuality
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Drawing2D.CompositingQuality αρίθμηση. Καθορίζει το επίπεδο ποιότητας που θα χρησιμοποιηθεί κατά τη σύνθεση.
+title: "Enum CompositingQuality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Drawing2D.CompositingQuality enum. Καθορίζει το επίπεδο ποιότητας που θα χρησιμοποιηθεί κατά τη σύνθεση"
 type: docs
 weight: 180
 url: /el/net/system.drawing.drawing2d/compositingquality/
@@ -14,9 +14,9 @@ url: /el/net/system.drawing.drawing2d/compositingquality/
 public enum CompositingQuality
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
 | Invalid | `-1` | Μη έγκυρη ποιότητα. |
 | Default | `0` | Προεπιλεγμένη ποιότητα. |
@@ -27,7 +27,7 @@ public enum CompositingQuality
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

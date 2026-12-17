@@ -1,14 +1,14 @@
 ---
-title: Class FontFamily
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.FontFamily τάξη. Ορίζει μια ομάδα προσόψεων τύπων που έχουν παρόμοια βασική σχεδίαση και ορισμένες παραλλαγές στα στυλ. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+title: "Κλάση FontFamily"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κλάση System.Drawing.FontFamily. Ορίζει μια ομάδα γραμματοσειρών που έχουν παρόμοιο βασικό σχέδιο και ορισμένες παραλλαγές σε στυλ. Αυτή η κλάση δεν μπορεί να κληρονομηθεί."
 type: docs
-weight: 510
+weight: 500
 url: /el/net/system.drawing/fontfamily/
 ---
 ## FontFamily class
 
-Ορίζει μια ομάδα προσόψεων τύπων που έχουν παρόμοια βασική σχεδίαση και ορισμένες παραλλαγές στα στυλ. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
+Ορίζει μια ομάδα γραμματοσειρών που έχουν παρόμοιο βασικό σχέδιο και ορισμένες παραλλαγές σε στυλ. Αυτή η κλάση δεν μπορεί να κληρονομηθεί.
 
 ```csharp
 public sealed class FontFamily : IDisposable
@@ -16,38 +16,38 @@ public sealed class FontFamily : IDisposable
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FontFamily](fontfamily/#constructor)(string) | Αρχικοποιεί μια νέα παρουσία του`FontFamily` τάξη με το καθορισμένο όνομα. |
-| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | Αρχικοποιεί μια νέα παρουσία του`FontFamily` τάξη. |
+| [FontFamily](fontfamily/#constructor)(string) | Αρχικοποιεί μια νέα παρουσία της κλάσης `FontFamily` με το καθορισμένο όνομα. |
+| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | Αρχικοποιεί μια νέα παρουσία της κλάσης `FontFamily`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | Αποκτά ένα γενικό μονοδιάστημαFontFamily . |
-| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | Λαμβάνει ένα γενικό sans serifFontFamily αντικείμενο. |
-| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | Παίρνει ένα γενικό σερίφFontFamily . |
-| [Name](../../system.drawing/fontfamily/name/) { get; } | Παίρνει το όνομα αυτούFontFamily . |
-| static [Families](../../system.drawing/fontfamily/families/) { get; } | Παίρνει έναν πίνακα που περιέχει όλα ταFontFamily αντικείμενα που σχετίζονται με το τρέχον περιβάλλον γραφικών. |
+| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | Λαμβάνει μια γενική μονόχωρη FontFamily. |
+| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | Λαμβάνει ένα γενικό αντικείμενο FontFamily sans serif. |
+| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | Λαμβάνει μια γενική serif FontFamily. |
+| [Name](../../system.drawing/fontfamily/name/) { get; } | Λαμβάνει το όνομα αυτής της FontFamily. |
+| static [Families](../../system.drawing/fontfamily/families/) { get; } | Λαμβάνει έναν πίνακα που περιέχει όλα τα αντικείμενα FontFamily που σχετίζονται με το τρέχον πλαίσιο γραφικών. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Dispose](../../system.drawing/fontfamily/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτόFontFamily . |
-| override [Equals](../../system.drawing/fontfamily/equals/)(object) | Υποδεικνύει εάν το καθορισμένο αντικείμενο είναι αFontFamily και είναι πανομοιότυπο με αυτόFontFamily . |
-| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | Επιστρέφει την ανάβαση κυψέλης, σε μονάδες σχεδιασμού, τουFontFamily του καθορισμένου στυλ. |
-| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | Επιστρέφει την κάθοδο του κελιού, σε μονάδες σχεδίασης, τουFontFamily του καθορισμένου στυλ. |
-| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | Λαμβάνει το ύψος, σε μονάδες σχεδίασης γραμματοσειρών, του τετραγώνου EM για το καθορισμένο στυλ. |
-| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | Λαμβάνει έναν κωδικό κατακερματισμού για αυτόFontFamily . |
-| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | Επιστρέφει το διάστιχο, σε μονάδες σχεδίασης, τουFontFamily του καθορισμένου στυλ. Το διάστιχο είναι η κατακόρυφη απόσταση μεταξύ των βασικών γραμμών δύο διαδοχικών γραμμών κειμένου. |
-| [GetName](../../system.drawing/fontfamily/getname/)(int) | Επιστρέφει το όνομα αυτού, στην καθορισμένη γλώσσαFontFamily . |
-| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | Υποδεικνύει εάν το καθορισμένοFontStyle η απαρίθμηση είναι διαθέσιμη. |
+| [Dispose](../../system.drawing/fontfamily/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιεί αυτή η FontFamily. |
+| override [Equals](../../system.drawing/fontfamily/equals/)(object) | Δείχνει εάν το καθορισμένο αντικείμενο είναι FontFamily και είναι ταυτόσημο με αυτή τη FontFamily. |
+| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | Επιστρέφει την ανόρθωση κελιού, σε μονάδες σχεδίασης, της FontFamily του καθορισμένου στυλ. |
+| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | Επιστρέφει την καθοδική απόσταση του κελιού, σε μονάδες σχεδίασης, της FontFamily του καθορισμένου στυλ. |
+| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | Επιστρέφει το ύψος, σε μονάδες σχεδίασης γραμματοσειράς, του τετραγώνου EM για το καθορισμένο στυλ. |
+| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | Λαμβάνει έναν κωδικό κατακερματισμού για αυτή τη FontFamily. |
+| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | Επιστρέφει το διάστιχο, σε μονάδες σχεδίασης, της FontFamily του καθορισμένου στυλ. Το διάστιχο είναι η κάθετη απόσταση μεταξύ των βασικών γραμμών δύο διαδοχικών γραμμών κειμένου. |
+| [GetName](../../system.drawing/fontfamily/getname/)(int) | Επιστρέφει το όνομα, στη καθορισμένη γλώσσα, αυτής της FontFamily. |
+| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | Δείχνει εάν η καθορισμένη απαρίθμηση FontStyle είναι διαθέσιμη. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing](../../system.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

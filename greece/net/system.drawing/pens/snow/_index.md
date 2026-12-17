@@ -1,28 +1,28 @@
 ---
-title: Pens.Snow
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το χιόνιPen .
+title: "Pens.Snow"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το χιονί Pen"
 type: docs
 weight: 1270
 url: /el/net/system.drawing/pens/snow/
 ---
 ## Pens.Snow property
 
-Παίρνει το χιόνιPen .
+Λαμβάνει το στυλό χιονιού.
 
 ```csharp
 public static Pen Snow { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το χιόνιPen .
+Το χιονί Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

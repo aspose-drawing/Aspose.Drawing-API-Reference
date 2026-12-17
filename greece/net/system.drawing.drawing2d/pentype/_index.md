@@ -1,32 +1,32 @@
 ---
-title: Enum PenType
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Drawing2D.PenType αρίθμηση. Καθορίζει τον τύπο γέμισης που χρησιμοποιεί ένα αντικείμενο Pen για να γεμίσει γραμμές.
+title: "Απαρίθμηση PenType"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Απαρίθμηση System.Drawing.Drawing2D.PenType. Καθορίζει τον τύπο γεμίσματος που χρησιμοποιεί ένα αντικείμενο Pen για να γεμίσει γραμμές."
 type: docs
-weight: 430
+weight: 420
 url: /el/net/system.drawing.drawing2d/pentype/
 ---
 ## PenType enumeration
 
-Καθορίζει τον τύπο γέμισης που χρησιμοποιεί ένα αντικείμενο Pen για να γεμίσει γραμμές.
+Καθορίζει τον τύπο γεμίσματος που χρησιμοποιεί ένα αντικείμενο Pen για να γεμίζει γραμμές.
 
 ```csharp
 public enum PenType
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| SolidColor | `0` | Καθορίζει ένα συμπαγές γέμισμα. |
-| HatchFill | `1` | Καθορίζει ένα γέμισμα καταπακτής. |
-| TextureFill | `2` | Καθορίζει ένα γέμισμα υφής bitmap. |
-| PathGradient | `3` | Καθορίζει ένα γέμισμα κλίσης διαδρομής. |
-| LinearGradient | `4` | Καθορίζει ένα γέμισμα γραμμικής κλίσης. |
+| SolidColor | `0` | Καθορίζει μια συμπαγή γέμιση. |
+| HatchFill | `1` | Καθορίζει μια γέμιση διαγράμμισης. |
+| TextureFill | `2` | Καθορίζει μια γέμιση υφής bitmap. |
+| PathGradient | `3` | Καθορίζει μια γέμιση διαβάθμισης διαδρομής. |
+| LinearGradient | `4` | Καθορίζει μια γραμμική γέμιση διαβάθμισης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Font.Height
-second_title: Aspose.Drawing for .NET API Reference
-description: Font ιδιοκτησία. Λαμβάνει το διάστιχο αυτής της γραμματοσειράς.
+title: "Font.Height"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Font. Λαμβάνει το διάστιχο γραμμής αυτής της γραμματοσειράς"
 type: docs
 weight: 60
 url: /el/net/system.drawing/font/height/
 ---
 ## Font.Height property
 
-Λαμβάνει το διάστιχο αυτής της γραμματοσειράς.
+Λαμβάνει το διάστημα γραμμής αυτής της γραμματοσειράς.
 
 ```csharp
 public int Height { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το διάστιχο, σε pixel, αυτής της γραμματοσειράς.
+Το διάστημα γραμμής, σε εικονοστοιχεία, για αυτή τη γραμματοσειρά.
 
 ### Δείτε επίσης
 
 * class [Font](../)
-* χώρος ονομάτων [System.Drawing](../../font/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

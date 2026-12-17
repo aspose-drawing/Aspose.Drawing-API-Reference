@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.CenterPoint
-second_title: Aspose.Drawing for .NET API Reference
-description: PathGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει το κεντρικό σημείο της κλίσης διαδρομής.
+title: "PathGradientBrush.CenterPoint"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "PathGradientBrush property. Λαμβάνει ή ορίζει το κεντρικό σημείο του gradient της διαδρομής"
 type: docs
 weight: 40
 url: /el/net/system.drawing.drawing2d/pathgradientbrush/centerpoint/
 ---
 ## PathGradientBrush.CenterPoint property
 
-Λαμβάνει ή ορίζει το κεντρικό σημείο της κλίσης διαδρομής.
+Λαμβάνει ή ορίζει το κεντρικό σημείο της διαβάθμισης διαδρομής.
 
 ```csharp
 public PointF CenterPoint { get; set; }
@@ -18,7 +18,7 @@ public PointF CenterPoint { get; set; }
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

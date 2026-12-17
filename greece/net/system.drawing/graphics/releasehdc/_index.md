@@ -1,14 +1,14 @@
 ---
-title: Graphics.ReleaseHdc
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Απελευθερώνει μια λαβή περιβάλλοντος συσκευής που λήφθηκε από προηγούμενη κλήση στοGetHdc μέθοδος αυτούGraphics .
+title: "Graphics.ReleaseHdc"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Απελευθερώνει έναν χειριστή περιβάλλοντος συσκευής (device context) που ελήφθη από προηγούμενη κλήση της μεθόδου GetHdc του Graphics"
 type: docs
 weight: 640
 url: /el/net/system.drawing/graphics/releasehdc/
 ---
 ## ReleaseHdc(IntPtr) {#releasehdc_1}
 
-Απελευθερώνει μια λαβή περιβάλλοντος συσκευής που λήφθηκε από προηγούμενη κλήση στοGetHdc μέθοδος αυτούGraphics .
+Απελευθερώνει έναν χειριστή περιβάλλοντος συσκευής που ελήφθη από προηγούμενη κλήση στη μέθοδο GetHdc αυτού του Graphics.
 
 ```csharp
 public void ReleaseHdc(IntPtr hdc)
@@ -16,19 +16,19 @@ public void ReleaseHdc(IntPtr hdc)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| hdc | IntPtr | Χειριστείτε σε ένα περιβάλλον συσκευής που λήφθηκε από μια προηγούμενη κλήση στο theGetHdc μέθοδο αυτούGraphics. |
+| hdc | IntPtr | Χειριστής σε περιβάλλον συσκευής που ελήφθη από προηγούμενη κλήση της μεθόδου GetHdc του Graphics. |
 
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ReleaseHdc() {#releasehdc}
 
-Απελευθερώνει μια λαβή περιβάλλοντος συσκευής που λήφθηκε από μια προηγούμενη κλήση στο τοGetHdc μέθοδο αυτούGraphics .
+Απελευθερώνει έναν χειριστή περιβάλλοντος συσκευής που ελήφθη από προηγούμενη κλήση στη μέθοδο GetHdc αυτού του Graphics.
 
 ```csharp
 public void ReleaseHdc()
@@ -37,7 +37,7 @@ public void ReleaseHdc()
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

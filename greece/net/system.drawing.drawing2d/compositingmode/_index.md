@@ -1,29 +1,29 @@
 ---
-title: Enum CompositingMode
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Drawing2D.CompositingMode αρίθμηση. Καθορίζει πώς συνδυάζονται τα χρώματα πηγής με τα χρώματα φόντου.
+title: "Απαρίθμηση CompositingMode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Απαρίθμηση System.Drawing.Drawing2D.CompositingMode. Καθορίζει πώς τα χρώματα πηγής συνδυάζονται με τα χρώματα φόντου."
 type: docs
 weight: 170
 url: /el/net/system.drawing.drawing2d/compositingmode/
 ---
 ## CompositingMode enumeration
 
-Καθορίζει πώς συνδυάζονται τα χρώματα πηγής με τα χρώματα φόντου.
+Καθορίζει πώς τα χρώματα πηγής συνδυάζονται με τα χρώματα φόντου.
 
 ```csharp
 public enum CompositingMode
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| SourceOver | `0` | Καθορίζει ότι όταν αποδίδεται ένα χρώμα, αναμειγνύεται με το χρώμα φόντου. Η μίξη καθορίζεται από το στοιχείο άλφα του χρώματος που αποδίδεται. |
+| SourceOver | `0` | Καθορίζει ότι όταν αποδίδεται ένα χρώμα, αναμειγνύεται με το χρώμα φόντου. Η ανάμειξη καθορίζεται από το άλφα συστατικό του χρώματος που αποδίδεται. |
 | SourceCopy | `1` | Καθορίζει ότι όταν αποδίδεται ένα χρώμα, αντικαθιστά το χρώμα φόντου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

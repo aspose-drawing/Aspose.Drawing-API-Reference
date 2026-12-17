@@ -1,14 +1,14 @@
 ---
-title: ColorMap.ColorMap
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorMap κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουColorMap τάξη.
+title: "ColorMap.ColorMap"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής ColorMap. Ο προεπιλεγμένος κατασκευαστής."
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/colormap/colormap/
 ---
 ## ColorMap constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ColorMap`](../) τάξη.
+Ο προεπιλεγμένος κατασκευαστής.
 
 ```csharp
 public ColorMap()
@@ -17,7 +17,7 @@ public ColorMap()
 ### Δείτε επίσης
 
 * class [ColorMap](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../colormap/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormap/)
+* assembly [Aspose.Drawing](../../../)
 
 

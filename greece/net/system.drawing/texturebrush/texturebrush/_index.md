@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.TextureBrush
-second_title: Aspose.Drawing for .NET API Reference
-description: TextureBrush κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTextureBrush κλάση που χρησιμοποιεί την καθορισμένη εικόνα.
+title: "TextureBrush.TextureBrush"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής TextureBrush. Αρχικοποιεί μια νέα παρουσία της κλάσης TextureBrush που χρησιμοποιεί την καθορισμένη εικόνα."
 type: docs
 weight: 10
 url: /el/net/system.drawing/texturebrush/texturebrush/
 ---
 ## TextureBrush(Image) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`TextureBrush`](../) κλάση που χρησιμοποιεί την καθορισμένη εικόνα.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`TextureBrush`](../) που χρησιμοποιεί την καθορισμένη εικόνα.
 
 ```csharp
 public TextureBrush(Image bitmap)
@@ -16,26 +16,26 @@ public TextureBrush(Image bitmap)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| bitmap | Image | οImage αντικείμενο με το οποίο αυτόTextureBrush αντικείμενο γεμίζει εσωτερικούς χώρους. |
+| bitmap | Image | Το αντικείμενο Image με το οποίο αυτό το αντικείμενο TextureBrush γεμίζει τα εσωτερικά. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | ο*bitmap* είναι μηδενικό. |
+| ArgumentNullException | Το *bitmap* είναι null. |
 
 ### Δείτε επίσης
 
 * class [Image](../../image/)
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`TextureBrush`](../) κλάση που χρησιμοποιεί την καθορισμένη λειτουργία εικόνας και αναδίπλωσης.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`TextureBrush`](../) που χρησιμοποιεί την καθορισμένη εικόνα και τη λειτουργία περιτύλιξης.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode)
@@ -44,27 +44,27 @@ public TextureBrush(Image image, WrapMode wrapMode)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | image | Image | Η εικόνα. |
-| wrapMode | WrapMode | ΕΝΑWrapMode απαρίθμηση που διευκρινίζει πώς αυτόTextureBrush το αντικείμενο είναι πλακάκι. |
+| wrapMode | WrapMode | Μια απαρίθμηση WrapMode που καθορίζει πώς το αντικείμενο TextureBrush τοποθετείται σε πλακίδια. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | ο*image* είναι μηδενικό. |
+| ArgumentNullException | Η *image* είναι null. |
 
 ### Δείτε επίσης
 
 * class [Image](../../image/)
 * enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode, RectangleF) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`TextureBrush`](../) κλάση που χρησιμοποιεί την καθορισμένη εικόνα, τη λειτουργία αναδίπλωσης και το οριοθετημένο ορθογώνιο.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`TextureBrush`](../) που χρησιμοποιεί την καθορισμένη εικόνα, τη λειτουργία περιτύλιξης και το περιοριστικό ορθογώνιο.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
@@ -73,14 +73,14 @@ public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | image | Image | Η εικόνα. |
-| wrapMode | WrapMode | ΕΝΑWrapMode απαρίθμηση που διευκρινίζει πώς αυτόTextureBrush το αντικείμενο είναι πλακάκι. |
-| dstRect | RectangleF | ΕΝΑRectangleF δομή που αντιπροσωπεύει το οριοθετημένο ορθογώνιο για αυτόTextureBrush αντικείμενο. |
+| wrapMode | WrapMode | Μια απαρίθμηση WrapMode που καθορίζει πώς το αντικείμενο TextureBrush τοποθετείται σε πλακίδια. |
+| dstRect | RectangleF | Μια δομή RectangleF που αντιπροσωπεύει το περιβάλλον ορθογώνιο για αυτό το αντικείμενο TextureBrush. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | ο*image* είναι μηδενικό. |
+| ArgumentNullException | Η *image* είναι null. |
 
 ### Δείτε επίσης
 
@@ -88,14 +88,14 @@ public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
 * enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
 * struct [RectangleF](../../rectanglef/)
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF) {#constructor_3}
 
-Αρχικοποιεί μια νέα παρουσία του[`TextureBrush`](../) κλάση που χρησιμοποιεί την καθορισμένη εικόνα και οριοθέτηση ορθογωνίου.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`TextureBrush`](../) που χρησιμοποιεί την καθορισμένη εικόνα και το περιοριστικό ορθογώνιο.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect)
@@ -103,28 +103,28 @@ public TextureBrush(Image image, RectangleF dstRect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| image | Image | οImage αντικείμενο με το οποίο αυτόTextureBrush αντικείμενο γεμίζει εσωτερικούς χώρους. |
-| dstRect | RectangleF | ΕΝΑRectangleF δομή που αντιπροσωπεύει το οριοθετημένο ορθογώνιο για αυτόTextureBrush αντικείμενο. |
+| image | Image | Το αντικείμενο Image με το οποίο αυτό το αντικείμενο TextureBrush γεμίζει τα εσωτερικά. |
+| dstRect | RectangleF | Μια δομή RectangleF που αντιπροσωπεύει το περιβάλλον ορθογώνιο για αυτό το αντικείμενο TextureBrush. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | ο*image* είναι μηδενικό. |
+| ArgumentNullException | Η *image* είναι null. |
 
 ### Δείτε επίσης
 
 * class [Image](../../image/)
 * struct [RectangleF](../../rectanglef/)
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF, ImageAttributes) {#constructor_4}
 
-Αρχικοποιεί μια νέα παρουσία του[`TextureBrush`](../) κλάση που χρησιμοποιεί τα χαρακτηριστικά εικόνας, οριοθέτησης ορθογωνίου και εικόνας.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`TextureBrush`](../) που χρησιμοποιεί την καθορισμένη εικόνα, το περιοριστικό ορθογώνιο και τα χαρακτηριστικά εικόνας.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
@@ -132,15 +132,15 @@ public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| image | Image | Το αντικείμενο Image με το οποίο αυτό το αντικείμενο TextureBrush γεμίζει εσωτερικούς χώρους. |
-| dstRect | RectangleF | Μια δομή RectangleF που αντιπροσωπεύει το οριοθετημένο ορθογώνιο για αυτό το αντικείμενο TextureBrush. |
-| imageAttr | ImageAttributes | Ένα αντικείμενο ImageAttributes που περιέχει πρόσθετες πληροφορίες σχετικά με το image που χρησιμοποιείται από αυτό το αντικείμενο TextureBrush. |
+| image | Image | Το αντικείμενο Image με το οποίο αυτό το αντικείμενο TextureBrush γεμίζει τα εσωτερικά. |
+| dstRect | RectangleF | Μια δομή RectangleF που αντιπροσωπεύει το περιβάλλον ορθογώνιο για αυτό το αντικείμενο TextureBrush. |
+| imageAttr | ImageAttributes | Ένα αντικείμενο ImageAttributes που περιέχει πρόσθετες πληροφορίες σχετικά με την εικόνα που χρησιμοποιείται από αυτό το αντικείμενο TextureBrush. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | ο*image* είναι μηδενικό. |
+| ArgumentNullException | Η *image* είναι null. |
 
 ### Δείτε επίσης
 
@@ -148,7 +148,7 @@ public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
 * struct [RectangleF](../../rectanglef/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [TextureBrush](../)
-* χώρος ονομάτων [System.Drawing](../../texturebrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

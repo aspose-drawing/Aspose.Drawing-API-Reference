@@ -1,14 +1,14 @@
 ---
-title: SystemColors.Menu
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το χρώμα του φόντου ενός μενού.
+title: "SystemColors.Menu"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "SystemColors ιδιότητα. Λαμβάνει μια δομή Color που είναι το χρώμα του φόντου ενός μενού."
 type: docs
 weight: 260
 url: /el/net/system.drawing/systemcolors/menu/
 ---
 ## SystemColors.Menu property
 
-Παίρνει αColor δομή που είναι το χρώμα του φόντου ενός μενού.
+Λαμβάνει μια δομή Color που είναι το χρώμα του φόντου ενός μενού.
 
 ```csharp
 public static Color Menu { get; }
@@ -18,7 +18,7 @@ public static Color Menu { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

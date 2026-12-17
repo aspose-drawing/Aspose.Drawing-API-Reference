@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Hmf
-second_title: Aspose.Drawing for .NET API Reference
-description: WmfPlaceableFileHeader ιδιοκτησία. Λαμβάνει ή ορίζει τη λαβή του μετααρχείου στη μνήμη.
+title: "WmfPlaceableFileHeader.Hmf"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα WmfPlaceableFileHeader. Λαμβάνει ή ορίζει το χειριστήριο του μεταφαίλου στη μνήμη."
 type: docs
 weight: 70
 url: /el/net/system.drawing.imaging/wmfplaceablefileheader/hmf/
 ---
 ## WmfPlaceableFileHeader.Hmf property
 
-Λαμβάνει ή ορίζει τη λαβή του μετα-αρχείου στη μνήμη.
+Λαμβάνει ή ορίζει το handle του metafile στη μνήμη.
 
 ```csharp
 public short Hmf { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η λαβή του μετααρχείου στη μνήμη.
+Το χειριστήριο του μεταφαίλου στη μνήμη.
 
 ### Δείτε επίσης
 
 * class [WmfPlaceableFileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

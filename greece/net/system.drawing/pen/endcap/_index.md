@@ -1,14 +1,14 @@
 ---
-title: Pen.EndCap
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen ιδιοκτησία. Λαμβάνει ή ορίζει το στυλ κεφαλιού που χρησιμοποιείται στο τέλος των γραμμών που σχεδιάζονται με αυτό το στυλό.
+title: "Pen.EndCap"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pen. Λαμβάνει ή ορίζει το στυλ άκρου που χρησιμοποιείται στο τέλος των γραμμών που σχεδιάζονται με αυτό το Pen"
 type: docs
 weight: 120
 url: /el/net/system.drawing/pen/endcap/
 ---
 ## Pen.EndCap property
 
-Λαμβάνει ή ορίζει το στυλ κεφαλιού που χρησιμοποιείται στο τέλος των γραμμών που σχεδιάζονται με αυτό το στυλό.
+Αποκτά ή ορίζει το στυλ άκρης (cap) που χρησιμοποιείται στο τέλος των γραμμών που σχεδιάζονται με αυτό το Pen.
 
 ```csharp
 public LineCap EndCap { get; set; }
@@ -18,7 +18,7 @@ public LineCap EndCap { get; set; }
 
 * enum [LineCap](../../../system.drawing.drawing2d/linecap/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

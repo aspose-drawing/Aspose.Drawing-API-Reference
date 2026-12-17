@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Stride
-second_title: Aspose.Drawing for .NET API Reference
-description: BitmapData ιδιοκτησία. Λαμβάνει ή ορίζει το πλάτος διασκελισμού ονομάζεται επίσης πλάτος σάρωσης τουBitmap αντικείμενο.
+title: "BitmapData.Stride"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα BitmapData. Λαμβάνει ή ορίζει το πλάτος stride, επίσης γνωστό ως πλάτος σάρωσης, του αντικειμένου Bitmap"
 type: docs
 weight: 50
 url: /el/net/system.drawing.imaging/bitmapdata/stride/
 ---
 ## BitmapData.Stride property
 
-Λαμβάνει ή ορίζει το πλάτος διασκελισμού (ονομάζεται επίσης πλάτος σάρωσης) τουBitmap αντικείμενο.
+Λαμβάνει ή ορίζει το πλάτος stride (επίσης ονομάζεται πλάτος σάρωσης) του αντικειμένου Bitmap.
 
 ```csharp
 public int Stride { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το πλάτος του διασκελισμού, σε byte, τουBitmap αντικείμενο.
+Το πλάτος stride, σε bytes, του αντικειμένου Bitmap.
 
 ### Δείτε επίσης
 
 * class [BitmapData](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../bitmapdata/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

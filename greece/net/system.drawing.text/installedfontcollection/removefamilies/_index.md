@@ -1,14 +1,14 @@
 ---
-title: InstalledFontCollection.RemoveFamilies
-second_title: Aspose.Drawing for .NET API Reference
-description: InstalledFontCollection μέθοδος. Αφαιρεί οικογένειες από την καθολική συλλογή γραμματοσειρών συστήματος.
+title: "InstalledFontCollection.RemoveFamilies"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος InstalledFontCollection. Αφαιρεί οικογένειες από τη συλλογή γραμματοσειρών του παγκόσμιου συστήματος"
 type: docs
 weight: 30
 url: /el/net/system.drawing.text/installedfontcollection/removefamilies/
 ---
 ## InstalledFontCollection.RemoveFamilies method
 
-Αφαιρεί οικογένειες από την καθολική συλλογή γραμματοσειρών συστήματος.
+Αφαιρεί οικογένειες από τη συλλογή γραμματοσειρών του παγκόσμιου συστήματος.
 
 ```csharp
 public void RemoveFamilies(FontFamily[] families)
@@ -16,13 +16,13 @@ public void RemoveFamilies(FontFamily[] families)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| families | FontFamily[] | Οι οικογένειες να αφαιρεθούν. |
+| οικογένειες | FontFamily[] | Οι οικογένειες προς αφαίρεση. |
 
 ### Δείτε επίσης
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * class [InstalledFontCollection](../)
-* χώρος ονομάτων [System.Drawing.Text](../../installedfontcollection/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../installedfontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

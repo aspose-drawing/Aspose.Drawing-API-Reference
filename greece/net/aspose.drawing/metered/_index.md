@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: Aspose.Drawing for .NET API Reference
-description: Aspose.Drawing.Metered τάξη. Παρέχει μεθόδους για να ορίσετε μετρημένο κλειδί.
+title: "Κλάση Metered"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Aspose.Drawing.Metered class. Παρέχει μεθόδους για τον ορισμό κλειδιού μέτρησης."
 type: docs
-weight: 20
+weight: 870
 url: /el/net/aspose.drawing/metered/
 ---
 ## Metered class
 
-Παρέχει μεθόδους για να ορίσετε μετρημένο κλειδί.
+Παρέχει μεθόδους για τον ορισμό κλειδιού με μέτρηση.
 
 ```csharp
 public sealed class Metered : IDisposable
@@ -16,22 +16,22 @@ public sealed class Metered : IDisposable
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Metered](metered/)() | Αρχικοποιεί μια νέα παρουσία του`Metered` τάξη. |
+| [Metered](metered/)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `Metered`. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Dispose](../../aspose.drawing/metered/dispose/)() | Εκτελεί εργασίες που καθορίζονται από την εφαρμογή που σχετίζονται με την απελευθέρωση, την απελευθέρωση ή την επαναφορά μη διαχειριζόμενων πόρων. |
-| [SetMeteredKey](../../aspose.drawing/metered/setmeteredkey/)(string, string) | Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί |
-| static [GetConsumptionCredit](../../aspose.drawing/metered/getconsumptioncredit/)() | Λαμβάνει πίστωση κατανάλωσης. |
-| static [GetConsumptionQuantity](../../aspose.drawing/metered/getconsumptionquantity/)() | Λαμβάνει μέγεθος αρχείου κατανάλωσης. |
+| [Dispose](../../aspose.drawing/metered/dispose/)() | Εκτελεί εργασίες ορισμένες από την εφαρμογή που σχετίζονται με την απελευθέρωση, την αποδέσμευση ή την επαναφορά μη διαχειριζόμενων πόρων. |
+| [SetMeteredKey](../../aspose.drawing/metered/setmeteredkey/)(string, string) | Ορίζει το δημόσιο και ιδιωτικό κλειδί μετρητή |
+| static [GetConsumptionCredit](../../aspose.drawing/metered/getconsumptioncredit/)() | Λαμβάνει το πιστωτικό ποσό κατανάλωσης. |
+| static [GetConsumptionQuantity](../../aspose.drawing/metered/getconsumptionquantity/)() | Λαμβάνει το μέγεθος αρχείου κατανάλωσης. |
 
-### Παραδείγματα
+## Παραδείγματα
 
-Σε αυτό το παράδειγμα, θα γίνει μια προσπάθεια να οριστεί το μετρημένο δημόσιο και ιδιωτικό κλειδί
+Σε αυτό το παράδειγμα, θα γίνει προσπάθεια να οριστεί το δημόσιο και ιδιωτικό κλειδί του μετρητή
 
 ```csharp
 [C#]
@@ -46,7 +46,7 @@ Dim matered As Metered = New Metered
 matered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
-το αρχείο jar του στοιχείου:
+το αρχείο component jar:
 
 ```csharp
 Metered matered = new Metered();
@@ -55,7 +55,7 @@ matered.setMeteredKey("PublicKey", "PrivateKey");
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Drawing](../../aspose.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
 
 

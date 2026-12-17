@@ -1,28 +1,28 @@
 ---
-title: Pens.Thistle
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το γαϊδουράγκαθοPen .
+title: "Pens.Thistle"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Παίρνει το στυλό ακρίδα"
 type: docs
 weight: 1320
 url: /el/net/system.drawing/pens/thistle/
 ---
 ## Pens.Thistle property
 
-Παίρνει το γαϊδουράγκαθοPen .
+Λαμβάνει το στυλό thistle.
 
 ```csharp
 public static Pen Thistle { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το γαϊδουράγκαθοPen .
+Το στυλό ακρίδα.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

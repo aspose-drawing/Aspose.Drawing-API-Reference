@@ -1,14 +1,14 @@
 ---
-title: Point.Truncate
-second_title: Aspose.Drawing for .NET API Reference
-description: Point μέθοδος. Μετατρέπει ένα PointF σε ένα σημείο εκτελώντας μια λειτουργία περικοπής σε όλες τις συντεταγμένες.
+title: "Point.Truncate"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Point. Μετατρέπει ένα PointF σε Point εκτελώντας μια λειτουργία αποκοπής σε όλες τις συντεταγμένες."
 type: docs
 weight: 70
 url: /el/net/system.drawing/point/truncate/
 ---
 ## Point.Truncate method
 
-Μετατρέπει ένα PointF σε ένα σημείο εκτελώντας μια λειτουργία περικοπής σε όλες τις συντεταγμένες.
+Μετατρέπει ένα PointF σε Point εκτελώντας λειτουργία αποκοπής σε όλες τις συντεταγμένες.
 
 ```csharp
 public static Point Truncate(PointF value)
@@ -16,17 +16,17 @@ public static Point Truncate(PointF value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | PointF | ο[`PointF`](../../pointf/) να περικόψει. |
+| value | PointF | Το [`PointF`](../../pointf/) για περικοπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ο[`Point`](../) αυτό είναι το αποτέλεσμα της λειτουργίας περικοπής.
+Το [`Point`](../) που είναι το αποτέλεσμα της λειτουργίας περικοπής.
 
 ### Δείτε επίσης
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* χώρος ονομάτων [System.Drawing](../../point/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

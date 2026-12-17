@@ -1,34 +1,34 @@
 ---
-title: PrinterSettings.PrintRange
-second_title: Aspose.Drawing for .NET API Reference
-description: PrinterSettings ιδιοκτησία. Λαμβάνει τους αριθμούς σελίδων που έχει ορίσει ο χρήστης για εκτύπωση.
+title: "PrinterSettings.PrintRange"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα PrinterSettings. Λαμβάνει τους αριθμούς σελίδων που ο χρήστης έχει καθορίσει για εκτύπωση"
 type: docs
 weight: 40
 url: /el/net/system.drawing.printing/printersettings/printrange/
 ---
 ## PrinterSettings.PrintRange property
 
-Λαμβάνει τους αριθμούς σελίδων που έχει ορίσει ο χρήστης για εκτύπωση.
+Αποκτά τους αριθμούς σελίδων που ο χρήστης έχει καθορίσει για εκτύπωση.
 
 ```csharp
 public static PrintRange PrintRange { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένα από τα`PrintRange` τιμές.
+Μία από τις τιμές του `PrintRange`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidEnumArgumentException | Η αξία του`PrintRange` ιδιοκτησία δεν είναι ένα από τα`PrintRange` αξίες. |
+| InvalidEnumArgumentException | Η τιμή της ιδιότητας `PrintRange` δεν είναι μία από τις τιμές του `PrintRange`. |
 
 ### Δείτε επίσης
 
 * enum [PrintRange](../../printrange/)
 * class [PrinterSettings](../)
-* χώρος ονομάτων [System.Drawing.Printing](../../printersettings/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

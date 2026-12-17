@@ -1,27 +1,27 @@
 ---
-title: SizeF.GetHashCode
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF μέθοδος. Επιστρέφει έναν κωδικό κατακερματισμού για αυτόSizeF δομή.
+title: "SizeF.GetHashCode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος SizeF. Επιστρέφει έναν κωδικό κατακερματισμού για αυτή τη δομή SizeF"
 type: docs
 weight: 90
 url: /el/net/system.drawing/sizef/gethashcode/
 ---
 ## SizeF.GetHashCode method
 
-Επιστρέφει έναν κωδικό κατακερματισμού για αυτόSizeF δομή.
+Επιστρέφει έναν κωδικό κατακερματισμού για αυτή τη δομή SizeF.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Μια ακέραια τιμή που καθορίζει μια τιμή κατακερματισμού για αυτόSizeF δομή.
+Μια ακέραια τιμή που καθορίζει έναν κωδικό κατακερματισμού για αυτή τη δομή SizeF.
 
 ### Δείτε επίσης
 
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

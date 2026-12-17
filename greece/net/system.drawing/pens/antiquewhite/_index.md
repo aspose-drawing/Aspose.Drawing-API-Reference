@@ -1,28 +1,28 @@
 ---
-title: Pens.AntiqueWhite
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το λευκό αντίκαPen .
+title: "Pens.AntiqueWhite"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το στυλό antique white"
 type: docs
 weight: 20
 url: /el/net/system.drawing/pens/antiquewhite/
 ---
 ## Pens.AntiqueWhite property
 
-Παίρνει το λευκό αντίκαPen .
+Λαμβάνει το αρχαίο λευκό Pen.
 
 ```csharp
 public static Pen AntiqueWhite { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το αντίκα λευκόPen .
+Το στυλό antique white.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class ColorPalette
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Imaging.ColorPalette τάξη. Καθορίζει μια σειρά χρωμάτων που συνθέτουν μια χρωματική παλέτα. Τα χρώματα είναι χρώματα ARGB 32 bit. Δεν κληρονομείται.
+title: "Κλάση ColorPalette"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κλάση System.Drawing.Imaging.ColorPalette. Ορίζει έναν πίνακα χρωμάτων που αποτελούν μια παλέτα χρωμάτων. Τα χρώματα είναι 32‑bit χρώματα ARGB. Δεν είναι κληρονομήσιμη."
 type: docs
-weight: 660
+weight: 650
 url: /el/net/system.drawing.imaging/colorpalette/
 ---
 ## ColorPalette class
 
-Καθορίζει μια σειρά χρωμάτων που συνθέτουν μια χρωματική παλέτα. Τα χρώματα είναι χρώματα ARGB 32 bit. Δεν κληρονομείται.
+Ορίζει έναν πίνακα χρωμάτων που αποτελούν μια παλέτα χρωμάτων. Τα χρώματα είναι 32-bit χρώματα ARGB. Δεν είναι κληρονομήσιμα.
 
 ```csharp
 public sealed class ColorPalette
@@ -16,14 +16,14 @@ public sealed class ColorPalette
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Entries](../../system.drawing.imaging/colorpalette/entries/) { get; } | Λαμβάνει έναν πίνακα απόColor δομές. |
-| [Flags](../../system.drawing.imaging/colorpalette/flags/) { get; } | Λαμβάνει μια τιμή που καθορίζει τον τρόπο ερμηνείας των πληροφοριών χρώματος στον πίνακα χρωμάτων. |
+| [Entries](../../system.drawing.imaging/colorpalette/entries/) { get; } | Λαμβάνει έναν πίνακα δομών Color. |
+| [Flags](../../system.drawing.imaging/colorpalette/flags/) { get; } | Λαμβάνει μια τιμή που καθορίζει πώς να ερμηνεύσετε τις πληροφορίες χρώματος στον πίνακα χρωμάτων. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Imaging](../../system.drawing.imaging/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

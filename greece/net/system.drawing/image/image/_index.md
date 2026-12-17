@@ -1,14 +1,14 @@
 ---
-title: Image.Image
-second_title: Aspose.Drawing for .NET API Reference
-description: Image κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουImage τάξη.
+title: "Image.Image"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής Image. Αρχικοποιεί μια νέα παρουσία της κλάσης Image"
 type: docs
 weight: 10
 url: /el/net/system.drawing/image/image/
 ---
 ## Image constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Image`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Image`](../).
 
 ```csharp
 public Image()
@@ -17,7 +17,7 @@ public Image()
 ### Δείτε επίσης
 
 * class [Image](../)
-* χώρος ονομάτων [System.Drawing](../../image/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

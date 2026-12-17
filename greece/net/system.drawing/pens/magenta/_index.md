@@ -1,28 +1,28 @@
 ---
-title: Pens.Magenta
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ματζένταPen .
+title: "Pens.Magenta"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το ματζέντα Pen"
 type: docs
 weight: 800
 url: /el/net/system.drawing/pens/magenta/
 ---
 ## Pens.Magenta property
 
-Παίρνει το ματζένταPen .
+Λαμβάνει το ματζέντα Πένα.
 
 ```csharp
 public static Pen Magenta { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ματζένταPen .
+Το ματζέντα Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

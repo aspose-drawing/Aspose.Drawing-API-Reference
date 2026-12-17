@@ -1,27 +1,27 @@
 ---
-title: StringFormat.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτούStringFormat αντικείμενο.
+title: "StringFormat.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "StringFormat μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτού του αντικειμένου StringFormat."
 type: docs
 weight: 110
 url: /el/net/system.drawing/stringformat/clone/
 ---
 ## StringFormat.Clone method
 
-Δημιουργεί ένα ακριβές αντίγραφο αυτού[`StringFormat`](../) αντικείμενο.
+Δημιουργεί ένα ακριβές αντίγραφο αυτού του αντικειμένου [`StringFormat`](../).
 
 ```csharp
 public StringFormat Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ο[`StringFormat`](../) αντικείμενο που δημιουργεί αυτή η μέθοδος.
+Το αντικείμενο [`StringFormat`](../) που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.TranslateTransform
-second_title: Aspose.Drawing for .NET API Reference
-description: LinearGradientBrush μέθοδος. Μεταφράζει τον τοπικό γεωμετρικό μετασχηματισμό με τις καθορισμένες διαστάσεις. Αυτή η μέθοδος προϋποθέτει τη μετάφραση στον μετασχηματισμό.
+title: "LinearGradientBrush.TranslateTransform"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "LinearGradientBrush μέθοδος. Μετακινεί τον τοπικό γεωμετρικό μετασχηματισμό κατά τις καθορισμένες διαστάσεις. Αυτή η μέθοδος προσθέτει τη μετάφραση στην αρχή του μετασχηματισμού."
 type: docs
 weight: 160
 url: /el/net/system.drawing.drawing2d/lineargradientbrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-Μεταφράζει τον τοπικό γεωμετρικό μετασχηματισμό με τις καθορισμένες διαστάσεις. Αυτή η μέθοδος προϋποθέτει τη μετάφραση στον μετασχηματισμό.
+Μεταφράζει τον τοπικό γεωμετρικό μετασχηματισμό κατά τις καθορισμένες διαστάσεις. Αυτή η μέθοδος προσθέτει την μετάφραση στην αρχή του μετασχηματισμού.
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
@@ -16,20 +16,20 @@ public void TranslateTransform(float dx, float dy)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| dx | Single | Η τιμή της μετάφρασης σε x. |
-| dy | Single | Η αξία της μετάφρασης σε y. |
+| dx | Single | Η τιμή της μετάφρασης στον άξονα x. |
+| dy | Single | Η τιμή της μετάφρασης στον άξονα y. |
 
 ### Δείτε επίσης
 
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-Μεταφράζει τον τοπικό γεωμετρικό μετασχηματισμό με τις καθορισμένες διαστάσεις με την καθορισμένη σειρά.
+Μετατοπίζει τη τοπική γεωμετρική μετασχηματισμό με τις καθορισμένες διαστάσεις με τη καθορισμένη σειρά.
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void TranslateTransform(float dx, float dy, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| dx | Single | Η τιμή της μετάφρασης σε x. |
-| dy | Single | Η αξία της μετάφρασης σε y. |
-| order | MatrixOrder | Η σειρά (προσάρτηση ή προσθήκη) με την οποία θα εφαρμοστεί η μετάφραση. |
+| dx | Single | Η τιμή της μετάφρασης στον άξονα x. |
+| dy | Single | Η τιμή της μετάφρασης στον άξονα y. |
+| τάξη | MatrixOrder | Η τάξη (πρόσθεση ή προσάρτηση) με την οποία εφαρμόζεται η μετάφραση. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

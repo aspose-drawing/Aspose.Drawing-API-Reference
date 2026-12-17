@@ -1,28 +1,28 @@
 ---
-title: Pen.CustomStartCap
-second_title: Aspose.Drawing for .NET API Reference
-description: Pen ιδιοκτησία. Λαμβάνει ή ορίζει ένα προσαρμοσμένο όριο για χρήση στην αρχή των γραμμών που σχεδιάζονται με αυτόPen .
+title: "Pen.CustomStartCap"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pen. Λαμβάνει ή ορίζει μια προσαρμοσμένη άκρη για χρήση στην αρχή των γραμμών που σχεδιάζονται με αυτό το Pen"
 type: docs
 weight: 70
 url: /el/net/system.drawing/pen/customstartcap/
 ---
 ## Pen.CustomStartCap property
 
-Λαμβάνει ή ορίζει ένα προσαρμοσμένο όριο για χρήση στην αρχή των γραμμών που σχεδιάζονται με αυτόPen .
+Αποκτά ή ορίζει μια προσαρμοσμένη άκρη (cap) για χρήση στην αρχή των γραμμών που σχεδιάζονται με αυτό το Pen.
 
 ```csharp
 public CustomLineCap CustomStartCap { get; set; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-ΕΝΑCustomLineCap που αντιπροσωπεύει το καπάκι που χρησιμοποιείται στην αρχή των lines που σχεδιάζονται με αυτόPen.
+Ένα CustomLineCap που αντιπροσωπεύει την άκρη που χρησιμοποιείται στην αρχή των γραμμών που σχεδιάζονται με αυτό το Pen.
 
 ### Δείτε επίσης
 
 * class [CustomLineCap](../../../system.drawing.drawing2d/customlinecap/)
 * class [Pen](../)
-* χώρος ονομάτων [System.Drawing](../../pen/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

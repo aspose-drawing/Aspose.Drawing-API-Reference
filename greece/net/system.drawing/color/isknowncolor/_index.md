@@ -1,27 +1,27 @@
 ---
-title: Color.IsKnownColor
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει αν αυτόColor η δομή είναι ένα προκαθορισμένο χρώμα. Τα προκαθορισμένα χρώματα αντιπροσωπεύονται από τα στοιχεία τουKnownColor απαρίθμηση.
+title: "Color.IsKnownColor"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Color. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η δομή Color είναι ένα προκαθορισμένο χρώμα. Τα προκαθορισμένα χρώματα αντιπροσωπεύονται από τα στοιχεία της απαρίθμησης KnownColor."
 type: docs
 weight: 1500
 url: /el/net/system.drawing/color/isknowncolor/
 ---
 ## Color.IsKnownColor property
 
-Λαμβάνει μια τιμή που υποδεικνύει αν αυτόColor η δομή είναι ένα προκαθορισμένο χρώμα. Τα προκαθορισμένα χρώματα αντιπροσωπεύονται από τα στοιχεία τουKnownColor απαρίθμηση.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η δομή Color είναι προ-ορισμένο χρώμα. Τα προ-ορισμένα χρώματα αντιπροσωπεύονται από τα στοιχεία της απαρίθμησης KnownColor.
 
 ```csharp
 public bool IsKnownColor { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`αληθής` εάν αυτόColor δημιουργήθηκε από ένα προκαθορισμένο χρώμα χρησιμοποιώντας είτε τοString)Η μέθοδος ή ηKnownColor) μέθοδος; σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν αυτό το Color δημιουργήθηκε από προεπιλεγμένο χρώμα χρησιμοποιώντας είτε τη μέθοδο String) είτε τη μέθοδο KnownColor); διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

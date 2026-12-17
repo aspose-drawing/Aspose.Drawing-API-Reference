@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmf
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader μέθοδος. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένοMetafile είναι σε βελτιωμένη μορφή μετααρχείου των Windows.
+title: "MetafileHeader.IsEmf"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος MetafileHeader. Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο Metafile είναι στη μορφή Windows enhanced metafile"
 type: docs
 weight: 120
 url: /el/net/system.drawing.imaging/metafileheader/isemf/
 ---
 ## MetafileHeader.IsEmf method
 
-Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο[`Metafile`](../../metafile/) είναι σε βελτιωμένη μορφή μετα-αρχείου των Windows.
+Επιστρέφει μια τιμή που υποδεικνύει εάν το συσχετισμένο [`Metafile`](../../metafile/) βρίσκεται στη μορφή Windows enhanced metafile.
 
 ```csharp
 public bool IsEmf()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Σωστό εάν το συσχετισμένο[`Metafile`](../../metafile/) είναι σε βελτιωμένη μορφή μετα-αρχείου των Windows. διαφορετικά, ψευδής.
+Αληθές εάν το συσχετισμένο [`Metafile`](../../metafile/) βρίσκεται στη μορφή Windows enhanced metafile· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Encoder.ChrominanceTable
-second_title: Aspose.Drawing for .NET API Reference
-description: Encoder πεδίο. ΑνEncoder αντικείμενο που έχει αρχικοποιηθεί με το παγκοσμίως μοναδικό identifier για την κατηγορία παραμέτρων πίνακα χρωματισμού.
+title: "Encoder.ChrominanceTable"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Πεδίο Encoder. Ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρων πίνακα χρωματικότητας"
 type: docs
 weight: 20
 url: /el/net/system.drawing.imaging/encoder/chrominancetable/
 ---
 ## Encoder.ChrominanceTable field
 
-ΑνEncoder αντικείμενο που έχει αρχικοποιηθεί με το παγκοσμίως μοναδικό identifier για την κατηγορία παραμέτρων πίνακα χρωματισμού.
+Ένα αντικείμενο Encoder που αρχικοποιείται με το παγκοσμίως μοναδικό αναγνωριστικό για την κατηγορία παραμέτρου του πίνακα χρωματικότητας.
 
 ```csharp
 public static readonly Encoder ChrominanceTable;
@@ -17,7 +17,7 @@ public static readonly Encoder ChrominanceTable;
 ### Δείτε επίσης
 
 * class [Encoder](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../encoder/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

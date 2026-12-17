@@ -1,28 +1,28 @@
 ---
-title: Pens.SlateGray
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το γκρι σχιστόλιθοPen .
+title: "Pens.SlateGray"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το slate gray Pen"
 type: docs
 weight: 1260
 url: /el/net/system.drawing/pens/slategray/
 ---
 ## Pens.SlateGray property
 
-Παίρνει το γκρι σχιστόλιθοPen .
+Λαμβάνει το στυλό slate gray.
 
 ```csharp
 public static Pen SlateGray { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ο σχιστόλιθος γκριPen .
+Το slate gray Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

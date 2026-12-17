@@ -1,14 +1,14 @@
 ---
-title: Size.Size
-second_title: Aspose.Drawing for .NET API Reference
-description: Size κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSize struct από το καθορισμένοPoint .
+title: "Size.Size"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής Size. Αρχικοποιεί μια νέα παρουσία της δομής Size από το καθορισμένο Point"
 type: docs
 weight: 10
 url: /el/net/system.drawing/size/size/
 ---
 ## Size(Point) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`Size`](../) struct από το καθορισμένοPoint .
+Αρχικοποιεί μια νέα παρουσία της δομής [`Size`](../) από το καθορισμένο Point.
 
 ```csharp
 public Size(Point pt)
@@ -16,20 +16,20 @@ public Size(Point pt)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pt | Point | οPoint από το οποίο να αρχικοποιηθεί αυτόSize. |
+| pt | Point | Το Point από το οποίο να αρχικοποιήσετε αυτό το Size. |
 
 ### Δείτε επίσης
 
 * struct [Point](../../point/)
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Size(int, int) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`Size`](../) κατασκευή από τις καθορισμένες διαστάσεις.
+Αρχικοποιεί μια νέα παρουσία της δομής [`Size`](../) από τις καθορισμένες διαστάσεις.
 
 ```csharp
 public Size(int width, int height)
@@ -37,13 +37,13 @@ public Size(int width, int height)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| width | Int32 | Το στοιχείο πλάτους του νέουSize. |
-| height | Int32 | Η συνιστώσα ύψους του νέουSize. |
+| πλάτος | Int32 | Το στοιχείο πλάτους του νέου Size. |
+| ύψος | Int32 | Το στοιχείο ύψους του νέου Size. |
 
 ### Δείτε επίσης
 
 * struct [Size](../)
-* χώρος ονομάτων [System.Drawing](../../size/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

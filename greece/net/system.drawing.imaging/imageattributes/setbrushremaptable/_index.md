@@ -1,14 +1,14 @@
 ---
-title: ImageAttributes.SetBrushRemapTable
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageAttributes μέθοδος. Ορίζει τον πίνακα colorremap για την κατηγορία πινέλου.
+title: "ImageAttributes.SetBrushRemapTable"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος ImageAttributes. Ορίζει τον πίνακα επαναχαρτογράφησης χρώματος για την κατηγορία πινέλου"
 type: docs
 weight: 140
 url: /el/net/system.drawing.imaging/imageattributes/setbrushremaptable/
 ---
 ## ImageAttributes.SetBrushRemapTable method
 
-Ορίζει τον πίνακα color-remap για την κατηγορία πινέλου.
+Ορίζει τον πίνακα επαναχαρτογράφησης χρώματος για την κατηγορία πινέλου.
 
 ```csharp
 public void SetBrushRemapTable(ColorMap[] map)
@@ -16,13 +16,13 @@ public void SetBrushRemapTable(ColorMap[] map)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| map | ColorMap[] | Μια σειρά απόColorMap αντικείμενα. |
+| χάρτης | ColorMap[] | Ένας πίνακας αντικειμένων ColorMap. |
 
 ### Δείτε επίσης
 
 * class [ColorMap](../../colormap/)
 * class [ImageAttributes](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageattributes/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

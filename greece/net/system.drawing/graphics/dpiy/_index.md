@@ -1,27 +1,27 @@
 ---
-title: Graphics.DpiY
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics ιδιοκτησία. Λαμβάνει την κατακόρυφη ανάλυση αυτούGraphics .
+title: "Graphics.DpiY"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Graphics. Λαμβάνει την κατακόρυφη ανάλυση αυτού του Graphics"
 type: docs
 weight: 80
 url: /el/net/system.drawing/graphics/dpiy/
 ---
 ## Graphics.DpiY property
 
-Λαμβάνει την κατακόρυφη ανάλυση αυτούGraphics .
+Λαμβάνει την κάθετη ανάλυση αυτού του Graphics.
 
 ```csharp
 public float DpiY { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η τιμή, σε κουκκίδες ανά ίντσα, για την κατακόρυφη ανάλυση που υποστηρίζεται από αυτόGraphics.
+Η τιμή, σε κουκίδες ανά ίντσα, για την κατακόρυφη ανάλυση που υποστηρίζεται από αυτό το Graphics.
 
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

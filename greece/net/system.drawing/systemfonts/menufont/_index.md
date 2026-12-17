@@ -1,14 +1,14 @@
 ---
-title: SystemFonts.MenuFont
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemFonts ιδιοκτησία. Παίρνει έναFont που χρησιμοποιείται για μενού.
+title: "SystemFonts.MenuFont"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemFonts. Λαμβάνει ένα Font που χρησιμοποιείται για μενού"
 type: docs
 weight: 50
 url: /el/net/system.drawing/systemfonts/menufont/
 ---
 ## SystemFonts.MenuFont property
 
-Παίρνει έναFont που χρησιμοποιείται για μενού.
+Λαμβάνει μια γραμματοσειρά (Font) που χρησιμοποιείται για τα μενού.
 
 ```csharp
 public static Font MenuFont { get; }
@@ -18,7 +18,7 @@ public static Font MenuFont { get; }
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* χώρος ονομάτων [System.Drawing](../../systemfonts/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

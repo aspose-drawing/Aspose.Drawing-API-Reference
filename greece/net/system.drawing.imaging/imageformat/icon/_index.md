@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Icon
-second_title: Aspose.Drawing for .NET API Reference
-description: ImageFormat ιδιοκτησία. Λαμβάνει τη μορφή εικόνας του εικονιδίου των Windows.
+title: "ImageFormat.Icon"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα ImageFormat. Λαμβάνει τη μορφή Windows icon"
 type: docs
 weight: 60
 url: /el/net/system.drawing.imaging/imageformat/icon/
 ---
 ## ImageFormat.Icon property
 
-Λαμβάνει τη μορφή εικόνας του εικονιδίου των Windows.
+Λαμβάνει τη μορφή εικόνας Windows icon.
 
 ```csharp
 public static ImageFormat Icon { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Icon { get; }
 ### Δείτε επίσης
 
 * class [ImageFormat](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../imageformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

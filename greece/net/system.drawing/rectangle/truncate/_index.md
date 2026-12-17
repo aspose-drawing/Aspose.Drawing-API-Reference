@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Truncate
-second_title: Aspose.Drawing for .NET API Reference
-description: Rectangle μέθοδος. Μετατρέπει το καθορισμένοRectangleF σε αRectangle περικόπτοντας τοRectangleF τιμές.
+title: "Rectangle.Truncate"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Rectangle. Μετατρέπει το καθορισμένο RectangleF σε Rectangle περικόπτοντας τις τιμές του RectangleF."
 type: docs
 weight: 80
 url: /el/net/system.drawing/rectangle/truncate/
 ---
 ## Rectangle.Truncate method
 
-Μετατρέπει το καθορισμένοRectangleF σε αRectangle περικόπτοντας τοRectangleF τιμές.
+Μετατρέπει το καθορισμένο RectangleF σε Rectangle περικόπτοντας τις τιμές του RectangleF.
 
 ```csharp
 public static Rectangle Truncate(RectangleF value)
@@ -16,17 +16,17 @@ public static Rectangle Truncate(RectangleF value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | RectangleF | οRectangleF να μετατραπεί. |
+| value | RectangleF | Το RectangleF που θα μετατραπεί. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η περικομμένη τιμή τουRectangle .
+Η περικομμένη τιμή του Rectangle.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* χώρος ονομάτων [System.Drawing](../../rectangle/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

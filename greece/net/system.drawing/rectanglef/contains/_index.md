@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Contains
-second_title: Aspose.Drawing for .NET API Reference
-description: RectangleF μέθοδος. Καθορίζει εάν το καθορισμένο σημείο περιέχεται σε αυτόRectangleF δομή.
+title: "RectangleF.Contains"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος RectangleF. Καθορίζει εάν το καθορισμένο σημείο περιέχεται μέσα σε αυτή τη δομή RectangleF."
 type: docs
 weight: 180
 url: /el/net/system.drawing/rectanglef/contains/
 ---
 ## Contains(float, float) {#contains}
 
-Καθορίζει εάν το καθορισμένο σημείο περιέχεται σε αυτόRectangleF δομή.
+Καθορίζει εάν το συγκεκριμένο σημείο περιέχεται μέσα σε αυτή τη δομή RectangleF.
 
 ```csharp
 public bool Contains(float x, float y)
@@ -16,24 +16,24 @@ public bool Contains(float x, float y)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Single | αυτός x-συντεταγμένη του σημείου προς δοκιμή. |
-| y | Single | Η συντεταγμένη y του σημείου προς δοκιμή. |
+| x | Single | η συντεταγμένη x του σημείου για δοκιμή. |
+| y | Single | Η συντεταγμένη y του σημείου για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν το σημείο που ορίζεται από τα x και y περιέχεται σε αυτόRectangleF δομή; σε διαφορετική περίπτωση`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν το σημείο που ορίζεται από x και y περιέχεται μέσα σε αυτή τη δομή RectangleF· διαφορετικά `false`.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(PointF) {#contains_1}
 
-Καθορίζει εάν το καθορισμένο σημείο περιέχεται σε αυτόRectangleF δομή.
+Καθορίζει εάν το συγκεκριμένο σημείο περιέχεται μέσα σε αυτή τη δομή RectangleF.
 
 ```csharp
 public bool Contains(PointF pt)
@@ -41,24 +41,24 @@ public bool Contains(PointF pt)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pt | PointF | οPointF να δοκιμάσω. |
+| pt | PointF | Το PointF για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` εάν το σημείο που αντιπροσωπεύεται από την παράμετρο pt περιέχεται σε αυτόRectangleF δομή; σε διαφορετική περίπτωση`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν το σημείο που αντιπροσωπεύεται από την παράμετρο pt περιέχεται μέσα σε αυτή τη δομή RectangleF· διαφορετικά `false`.
 
 ### Δείτε επίσης
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(RectangleF) {#contains_2}
 
-Καθορίζει εάν η ορθογώνια περιοχή που αντιπροσωπεύεται από*rect* εμπεριέχεται εξ ολοκλήρου σε αυτόRectangleF δομή.
+Καθορίζει εάν η ορθογώνια περιοχή που αντιπροσωπεύεται από *rect* περιέχεται πλήρως μέσα σε αυτή τη δομή RectangleF.
 
 ```csharp
 public bool Contains(RectangleF rect)
@@ -66,16 +66,16 @@ public bool Contains(RectangleF rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RectangleF | οRectangleF να δοκιμάσω. |
+| rect | RectangleF | Το RectangleF για δοκιμή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Αυτή η μέθοδος επιστρέφει`αληθής` αν η ορθογώνια περιοχή που αντιπροσωπεύεται από*rect* περιέχεται εξ ολοκλήρου στην ορθογώνια περιοχή που αντιπροσωπεύεται από αυτόRectangleF ; σε διαφορετική περίπτωση`ψευδής` .
+Αυτή η μέθοδος επιστρέφει `true` εάν η ορθογώνια περιοχή που αντιπροσωπεύεται από *rect* περιέχεται πλήρως μέσα στην ορθογώνια περιοχή που αντιπροσωπεύεται από αυτό το RectangleF· διαφορετικά `false`.
 
 ### Δείτε επίσης
 
 * struct [RectangleF](../)
-* χώρος ονομάτων [System.Drawing](../../rectanglef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

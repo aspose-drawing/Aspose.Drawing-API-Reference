@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.Blend
-second_title: Aspose.Drawing for .NET API Reference
-description: LinearGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει αBlend που καθορίζει θέσεις και παράγοντες που ορίζουν μια πτώση custom για την κλίση.
+title: "LinearGradientBrush.Blend"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "LinearGradientBrush ιδιότητα. Λαμβάνει ή ορίζει ένα Blend που καθορίζει θέσεις και παράγοντες που ορίζουν μια προσαρμοσμένη ελάττωση για τη διαβάθμιση."
 type: docs
 weight: 20
 url: /el/net/system.drawing.drawing2d/lineargradientbrush/blend/
 ---
 ## LinearGradientBrush.Blend property
 
-Λαμβάνει ή ορίζει αBlend που καθορίζει θέσεις και παράγοντες που ορίζουν μια πτώση custom για την κλίση.
+Λαμβάνει ή ορίζει ένα Blend που καθορίζει θέσεις και παράγοντες που ορίζουν μια προσαρμοσμένη εξασθένιση για τη διαβάθμιση.
 
 ```csharp
 public Blend Blend { get; set; }
@@ -18,7 +18,7 @@ public Blend Blend { get; set; }
 
 * class [Blend](../../blend/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

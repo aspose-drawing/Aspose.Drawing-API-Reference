@@ -1,14 +1,14 @@
 ---
-title: StringFormat.Alignment
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat ιδιοκτησία. Λαμβάνει ή ορίζει πληροφορίες στοίχισης κειμένου στο κατακόρυφο επίπεδο.
+title: "StringFormat.Alignment"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα StringFormat. Λαμβάνει ή ορίζει πληροφορίες ευθυγράμμισης κειμένου στον κατακόρυφο άξονα"
 type: docs
 weight: 40
 url: /el/net/system.drawing/stringformat/alignment/
 ---
 ## StringFormat.Alignment property
 
-Λαμβάνει ή ορίζει πληροφορίες στοίχισης κειμένου στο κατακόρυφο επίπεδο.
+Αποκτά ή ορίζει πληροφορίες ευθυγράμμισης κειμένου στο κατακόρυφο επίπεδο.
 
 ```csharp
 public StringAlignment Alignment { get; set; }
@@ -18,7 +18,7 @@ public StringAlignment Alignment { get; set; }
 
 * enum [StringAlignment](../../stringalignment/)
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

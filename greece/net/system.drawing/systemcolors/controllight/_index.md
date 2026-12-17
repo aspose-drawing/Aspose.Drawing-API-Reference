@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ControlLight
-second_title: Aspose.Drawing for .NET API Reference
-description: SystemColors ιδιοκτησία. Παίρνει αColor δομή που είναι το ανοιχτό χρώμα ενός τρισδιάστατου στοιχείου.
+title: "SystemColors.ControlLight"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα SystemColors. Λαμβάνει μια δομή Color που είναι το ανοιχτό χρώμα ενός στοιχείου 3D"
 type: docs
 weight: 110
 url: /el/net/system.drawing/systemcolors/controllight/
 ---
 ## SystemColors.ControlLight property
 
-Παίρνει αColor δομή που είναι το ανοιχτό χρώμα ενός τρισδιάστατου στοιχείου.
+Λαμβάνει μια δομή Color που είναι το φωτεινό χρώμα ενός στοιχείου 3‑Δ.
 
 ```csharp
 public static Color ControlLight { get; }
@@ -18,7 +18,7 @@ public static Color ControlLight { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* χώρος ονομάτων [System.Drawing](../../systemcolors/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

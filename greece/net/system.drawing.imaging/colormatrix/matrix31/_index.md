@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Matrix31
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorMatrix ιδιοκτησία. Λαμβάνει ή ορίζει το στοιχείο στην τρίτη γραμμή και την πρώτη στήλη αυτούColorMatrix .
+title: "ColorMatrix.Matrix31"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ColorMatrix ιδιότητα. Λαμβάνει ή ορίζει το στοιχείο στην τρίτη γραμμή και πρώτη στήλη αυτού του ColorMatrix"
 type: docs
 weight: 190
 url: /el/net/system.drawing.imaging/colormatrix/matrix31/
 ---
 ## ColorMatrix.Matrix31 property
 
-Λαμβάνει ή ορίζει το στοιχείο στην τρίτη γραμμή και την πρώτη στήλη αυτούColorMatrix .
+Αποκτά ή ορίζει το στοιχείο στην τρίτη γραμμή και πρώτη στήλη αυτού του ColorMatrix.
 
 ```csharp
 public float Matrix31 { get; set; }
@@ -17,7 +17,7 @@ public float Matrix31 { get; set; }
 ### Δείτε επίσης
 
 * class [ColorMatrix](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../colormatrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

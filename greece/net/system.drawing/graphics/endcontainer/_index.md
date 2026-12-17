@@ -1,14 +1,14 @@
 ---
-title: Graphics.EndContainer
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Κλείνει το τρέχον κοντέινερ γραφικών και επαναφέρει την κατάσταση αυτούGraphics στην πολιτεία που σώζεται με μια κλήση στοBeginContainer μέθοδος.
+title: "Graphics.EndContainer"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Κλείνει το τρέχον κοντέινερ γραφικών και επαναφέρει την κατάσταση αυτού του Graphics στην κατάσταση που αποθηκεύτηκε από κλήση της μεθόδου BeginContainer method"
 type: docs
 weight: 450
 url: /el/net/system.drawing/graphics/endcontainer/
 ---
 ## Graphics.EndContainer method
 
-Κλείνει το τρέχον κοντέινερ γραφικών και επαναφέρει την κατάσταση αυτούGraphics στην πολιτεία που σώζεται με μια κλήση στοBeginContainer μέθοδος.
+Κλείνει το τρέχον κοντέινερ γραφικών και επαναφέρει την κατάσταση αυτού του Graphics στην κατάσταση που αποθηκεύτηκε από κλήση της μεθόδου BeginContainer.
 
 ```csharp
 public void EndContainer(GraphicsContainer container)
@@ -22,7 +22,7 @@ public void EndContainer(GraphicsContainer container)
 
 * class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.LogicalDpiX
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader ιδιοκτησία. Λαμβάνει τη λογική οριζόντια ανάλυση σε κουκκίδες ανά ίντσα της σχετικήςMetafile .
+title: "MetafileHeader.LogicalDpiX"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "MetafileHeader ιδιότητα. Παίρνει τη λογική οριζόντια ανάλυση σε κουκκίδες ανά ίντσα του συσχετισμένου Metafile"
 type: docs
 weight: 50
 url: /el/net/system.drawing.imaging/metafileheader/logicaldpix/
 ---
 ## MetafileHeader.LogicalDpiX property
 
-Λαμβάνει τη λογική οριζόντια ανάλυση, σε κουκκίδες ανά ίντσα, της σχετικής[`Metafile`](../../metafile/) .
+Παίρνει τη λογική οριζόντια ανάλυση, σε κουκκίδες ανά ίντσα, του συσχετισμένου [`Metafile`](../../metafile/).
 
 ```csharp
 public int LogicalDpiX { get; }
@@ -17,7 +17,7 @@ public int LogicalDpiX { get; }
 ### Δείτε επίσης
 
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

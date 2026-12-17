@@ -1,27 +1,27 @@
 ---
-title: FrameDimension.GetHashCode
-second_title: Aspose.Drawing for .NET API Reference
-description: FrameDimension μέθοδος. Επιστρέφει έναν κωδικό κατακερματισμού για αυτόFrameDimension αντικείμενο.
+title: "FrameDimension.GetHashCode"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος FrameDimension. Επιστρέφει έναν κωδικό κατακερματισμού για αυτό το αντικείμενο FrameDimension."
 type: docs
 weight: 70
 url: /el/net/system.drawing.imaging/framedimension/gethashcode/
 ---
 ## FrameDimension.GetHashCode method
 
-Επιστρέφει έναν κωδικό κατακερματισμού για αυτόFrameDimension αντικείμενο.
+Επιστρέφει έναν κωδικό κατακερματισμού για αυτό το αντικείμενο FrameDimension.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Επιστρέφει μια ακέραια τιμή που είναι ο κωδικός κατακερματισμού αυτούFrameDimension αντικείμενο.
+Επιστρέφει μια ακέραια τιμή που είναι ο κωδικός κατακερματισμού αυτού του αντικειμένου FrameDimension.
 
 ### Δείτε επίσης
 
 * class [FrameDimension](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../framedimension/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

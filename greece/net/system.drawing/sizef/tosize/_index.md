@@ -1,28 +1,28 @@
 ---
-title: SizeF.ToSize
-second_title: Aspose.Drawing for .NET API Reference
-description: SizeF μέθοδος. Μετατρέπει αSizeF δομή σε αSize δομή.
+title: "SizeF.ToSize"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος SizeF. Μετατρέπει μια δομή SizeF σε δομή Size."
 type: docs
 weight: 110
 url: /el/net/system.drawing/sizef/tosize/
 ---
 ## SizeF.ToSize method
 
-Μετατρέπει αSizeF δομή σε αSize δομή.
+Μετατρέπει μια δομή SizeF σε δομή Size.
 
 ```csharp
 public Size ToSize()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Επιστρέφει αSize δομή.
+Επιστρέφει μια δομή Size.
 
 ### Δείτε επίσης
 
 * struct [Size](../../size/)
 * struct [SizeF](../)
-* χώρος ονομάτων [System.Drawing](../../sizef/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

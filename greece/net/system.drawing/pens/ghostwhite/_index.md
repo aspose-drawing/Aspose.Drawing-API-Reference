@@ -1,28 +1,28 @@
 ---
-title: Pens.GhostWhite
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το φάντασμα λευκόPen .
+title: "Pens.GhostWhite"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το λευκό φάντασμα Pen"
 type: docs
 weight: 480
 url: /el/net/system.drawing/pens/ghostwhite/
 ---
 ## Pens.GhostWhite property
 
-Παίρνει το φάντασμα λευκόPen .
+Λαμβάνει το λευκό φάντασμα Pen.
 
 ```csharp
 public static Pen GhostWhite { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το φάντασμα λευκόPen .
+Το λευκό φάντασμα Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.GetLastPoint
-second_title: Aspose.Drawing for .NET API Reference
-description: GraphicsPath μέθοδος. Λαμβάνει το τελευταίο σημείο στον πίνακα PathPoints αυτούGraphicsPath .
+title: "GraphicsPath.GetLastPoint"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος GraphicsPath. Λαμβάνει το τελευταίο σημείο στον πίνακα PathPoints αυτού του GraphicsPath"
 type: docs
 weight: 270
 url: /el/net/system.drawing.drawing2d/graphicspath/getlastpoint/
 ---
 ## GraphicsPath.GetLastPoint method
 
-Λαμβάνει το τελευταίο σημείο στον πίνακα PathPoints αυτού[`GraphicsPath`](../) .
+Λαμβάνει το τελευταίο σημείο στον πίνακα PathPoints αυτού του [`GraphicsPath`](../).
 
 ```csharp
 public PointF GetLastPoint()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το τελευταίο σημείο στον πίνακα PathPoints αυτού[`GraphicsPath`](../).
+Το τελευταίο σημείο στον πίνακα PathPoints αυτού του [`GraphicsPath`](../).
 
 ### Δείτε επίσης
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../graphicspath/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

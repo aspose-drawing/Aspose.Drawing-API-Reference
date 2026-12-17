@@ -1,14 +1,14 @@
 ---
-title: FrameDimension.FrameDimension
-second_title: Aspose.Drawing for .NET API Reference
-description: FrameDimension κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουFrameDimension κλάση χρησιμοποιώντας την καθορισμένη δομή GUID.
+title: "FrameDimension.FrameDimension"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κατασκευαστής FrameDimension. Αρχικοποιεί μια νέα παρουσία της κλάσης FrameDimension χρησιμοποιώντας τη συγκεκριμένη δομή GUID"
 type: docs
 weight: 10
 url: /el/net/system.drawing.imaging/framedimension/framedimension/
 ---
 ## FrameDimension constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`FrameDimension`](../) κλάση χρησιμοποιώντας την καθορισμένη δομή GUID.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`FrameDimension`](../) χρησιμοποιώντας τη συγκεκριμένη δομή GUID.
 
 ```csharp
 public FrameDimension(Guid guid)
@@ -16,12 +16,12 @@ public FrameDimension(Guid guid)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| guid | Guid | Μια δομή GUID που περιέχει ένα GUID για αυτόFrameDimension αντικείμενο. |
+| guid | Guid | Μια δομή GUID που περιέχει ένα GUID για αυτό το αντικείμενο FrameDimension. |
 
 ### Δείτε επίσης
 
 * class [FrameDimension](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../framedimension/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

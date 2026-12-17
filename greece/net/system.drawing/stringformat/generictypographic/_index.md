@@ -1,27 +1,27 @@
 ---
-title: StringFormat.GenericTypographic
-second_title: Aspose.Drawing for .NET API Reference
-description: StringFormat ιδιοκτησία. Λαμβάνει ένα γενικό τυπογραφικόStringFormat αντικείμενο.
+title: "StringFormat.GenericTypographic"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα StringFormat. Λαμβάνει ένα γενικό τυπογραφικό αντικείμενο StringFormat"
 type: docs
 weight: 30
 url: /el/net/system.drawing/stringformat/generictypographic/
 ---
 ## StringFormat.GenericTypographic property
 
-Λαμβάνει ένα γενικό τυπογραφικόStringFormat αντικείμενο.
+Αποκτά ένα γενικό τυπογραφικό αντικείμενο StringFormat.
 
 ```csharp
 public static StringFormat GenericTypographic { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένα γενικό τυπογραφικόStringFormat αντικείμενο.
+Ένα γενικό τυπογραφικό αντικείμενο StringFormat.
 
 ### Δείτε επίσης
 
 * class [StringFormat](../)
-* χώρος ονομάτων [System.Drawing](../../stringformat/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

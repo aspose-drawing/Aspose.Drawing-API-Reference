@@ -1,14 +1,14 @@
 ---
-title: Graphics.AddMetafileComment
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Προσθέτει ένα σχόλιο στο τρέχονMetafile .
+title: "Graphics.AddMetafileComment"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Προσθέτει ένα σχόλιο στο τρέχον Metafile."
 type: docs
 weight: 210
 url: /el/net/system.drawing/graphics/addmetafilecomment/
 ---
 ## Graphics.AddMetafileComment method
 
-Προσθέτει ένα σχόλιο στο τρέχονMetafile .
+Προσθέτει ένα σχόλιο στο τρέχον Metafile.
 
 ```csharp
 public void AddMetafileComment(byte[] data)
@@ -16,12 +16,12 @@ public void AddMetafileComment(byte[] data)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| data | Byte[] | Πίνακας byte που περιέχει το σχόλιο. |
+| δεδομένα | Byte[] | Πίνακας byte που περιέχει το σχόλιο. |
 
 ### Δείτε επίσης
 
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

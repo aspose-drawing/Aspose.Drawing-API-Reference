@@ -1,14 +1,14 @@
 ---
-title: Matrix.Rotate
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix μέθοδος. Prepend σε αυτόMatrix δεξιόστροφη περιστροφή γύρω από την αρχή και κατά την καθορισμένη γωνία.
+title: "Matrix.Rotate"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Matrix. Προσθέτει σε αυτό το Matrix μια δεξιόστροφη περιστροφή γύρω από το αρχικό σημείο και με τη συγκεκριμένη γωνία."
 type: docs
 weight: 120
 url: /el/net/system.drawing.drawing2d/matrix/rotate/
 ---
 ## Rotate(float) {#rotate}
 
-Prepend σε αυτόMatrix δεξιόστροφη περιστροφή, γύρω από την αρχή και κατά την καθορισμένη γωνία.
+Προσθέτει στην αρχή αυτού του Matrix μια δεξιόστροφη περιστροφή, γύρω από το αρχικό σημείο και με τη καθορισμένη γωνία.
 
 ```csharp
 public void Rotate(float angle)
@@ -16,19 +16,19 @@ public void Rotate(float angle)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία περιστροφής, σε μοίρες. |
+| γωνία | Single | Η γωνία της περιστροφής, σε μοίρες. |
 
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Rotate(float, MatrixOrder) {#rotate_1}
 
-Εφαρμόζει δεξιόστροφη περιστροφή ενός ποσού που καθορίζεται στην παράμετρο γωνίας, γύρω από την αρχή (μηδέν συντεταγμένες x και y) για αυτόMatrix .
+Εφαρμόζει μια δεξιόστροφη περιστροφή του ποσού που καθορίζεται στην παράμετρο γωνίας, γύρω από το αρχικό σημείο (μηδενικές συντεταγμένες x και y) για αυτόν τον Matrix.
 
 ```csharp
 public void Rotate(float angle, MatrixOrder order)
@@ -36,14 +36,14 @@ public void Rotate(float angle, MatrixOrder order)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| angle | Single | Η γωνία περιστροφής, σε μοίρες. |
-| order | MatrixOrder | ΕΝΑMatrixOrder που καθορίζει τη σειρά (προσάρτηση ή προσάρτηση) με την οποία εφαρμόζεται η εναλλαγή σε αυτόMatrix. |
+| γωνία | Single | Η γωνία της περιστροφής, σε μοίρες. |
+| τάξη | MatrixOrder | Ένα MatrixOrder που καθορίζει τη σειρά (προσθήκη ή προσάρτηση) με την οποία η περιστροφή εφαρμόζεται σε αυτό το Matrix. |
 
 ### Δείτε επίσης
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

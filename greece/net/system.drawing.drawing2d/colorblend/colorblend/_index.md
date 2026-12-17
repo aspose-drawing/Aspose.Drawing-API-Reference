@@ -1,14 +1,14 @@
 ---
-title: ColorBlend.ColorBlend
-second_title: Aspose.Drawing for .NET API Reference
-description: ColorBlend κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουColorBlend τάξη.
+title: "ColorBlend.ColorBlend"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "ColorBlend κατασκευαστής. Αρχικοποιεί ένα νέο αντικείμενο της κλάσης ColorBlend"
 type: docs
 weight: 10
 url: /el/net/system.drawing.drawing2d/colorblend/colorblend/
 ---
 ## ColorBlend() {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`ColorBlend`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ColorBlend`](../).
 
 ```csharp
 public ColorBlend()
@@ -17,14 +17,14 @@ public ColorBlend()
 ### Δείτε επίσης
 
 * class [ColorBlend](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../colorblend/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorBlend(int) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`ColorBlend`](../)τάξη με τον καθορισμένο αριθμό χρωμάτων και θέσεων.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ColorBlend`](../) με τον καθορισμένο αριθμό χρωμάτων και θέσεων.
 
 ```csharp
 public ColorBlend(int count)
@@ -32,12 +32,12 @@ public ColorBlend(int count)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| count | Int32 | Ο αριθμός των χρωμάτων και των θέσεων σε αυτόColorBlend. |
+| count | Int32 | Ο αριθμός των χρωμάτων και των θέσεων σε αυτό το ColorBlend. |
 
 ### Δείτε επίσης
 
 * class [ColorBlend](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../colorblend/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

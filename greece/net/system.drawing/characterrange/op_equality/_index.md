@@ -1,14 +1,14 @@
 ---
-title: CharacterRange.op_Equality
-second_title: Aspose.Drawing for .NET API Reference
-description: CharacterRange μέθοδος. Συγκρίνει δύοCharacterRange αντικείμενα. Λαμβάνει μια τιμή που υποδεικνύει εάν οι τιμές First και Length των δύοCharacterRange τα αντικείμενα είναι ίσα.
+title: "CharacterRange.op_Equality"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος CharacterRange. Συγκρίνει δύο αντικείμενα CharacterRange. Λαμβάνει μια τιμή που υποδεικνύει εάν οι τιμές First και Length των δύο αντικειμένων CharacterRange είναι ίσες"
 type: docs
 weight: 60
 url: /el/net/system.drawing/characterrange/op_equality/
 ---
 ## CharacterRange Equality operator
 
-Συγκρίνει δύοCharacterRange αντικείμενα. Λαμβάνει μια τιμή που υποδεικνύει εάν οι τιμές First και Length των δύοCharacterRange τα αντικείμενα είναι ίσα.
+Συγκρίνει δύο αντικείμενα CharacterRange. Λαμβάνει μια τιμή που υποδεικνύει εάν οι τιμές First και Length των δύο αντικειμένων CharacterRange είναι ίσες.
 
 ```csharp
 public static bool operator ==(CharacterRange cr1, CharacterRange cr2)
@@ -16,17 +16,17 @@ public static bool operator ==(CharacterRange cr1, CharacterRange cr2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| cr1 | CharacterRange | ΕΝΑCharacterRange για σύγκριση για ισότητα. |
-| cr2 | CharacterRange | ΕΝΑCharacterRange για σύγκριση για ισότητα. |
+| cr1 | CharacterRange | Ένα CharacterRange για σύγκριση ισότητας. |
+| cr2 | CharacterRange | Ένα CharacterRange για σύγκριση ισότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-`αληθής` για να υποδείξετε ότι τα δύο αντικείμενα CharacterRange έχουν τις ίδιες τιμές First και Length. σε διαφορετική περίπτωση,`ψευδής` .
+`true` για να υποδείξει ότι τα δύο αντικείμενα CharacterRange έχουν τις ίδιες τιμές First και Length· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * struct [CharacterRange](../)
-* χώρος ονομάτων [System.Drawing](../../characterrange/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

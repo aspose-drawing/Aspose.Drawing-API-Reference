@@ -1,7 +1,7 @@
 ---
-title: Matrix.Clone
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix μέθοδος. Δημιουργεί ένα ακριβές αντίγραφο αυτού του Matrix.
+title: "Matrix.Clone"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Matrix. Δημιουργεί ένα ακριβές αντίγραφο αυτού του Matrix"
 type: docs
 weight: 70
 url: /el/net/system.drawing.drawing2d/matrix/clone/
@@ -14,14 +14,14 @@ url: /el/net/system.drawing.drawing2d/matrix/clone/
 public Matrix Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Το Matrix που δημιουργεί αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

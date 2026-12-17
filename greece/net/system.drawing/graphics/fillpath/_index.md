@@ -1,7 +1,7 @@
 ---
-title: Graphics.FillPath
-second_title: Aspose.Drawing for .NET API Reference
-description: Graphics μέθοδος. Γεμίζει το εσωτερικό ενός GraphicsPath.
+title: "Graphics.FillPath"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Μέθοδος Graphics. Γεμίζει το εσωτερικό ενός GraphicsPath"
 type: docs
 weight: 500
 url: /el/net/system.drawing/graphics/fillpath/
@@ -16,15 +16,15 @@ public void FillPath(Brush brush, GraphicsPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| brush | Brush | Βούρτσα που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
-| path | GraphicsPath | GraphicsPath που αντιπροσωπεύει τη διαδρομή προς συμπλήρωση. |
+| brush | Brush | Πινέλο που καθορίζει τα χαρακτηριστικά του γεμίσματος. |
+| path | GraphicsPath | GraphicsPath που αντιπροσωπεύει τη διαδρομή προς γέμισμα. |
 
 ### Δείτε επίσης
 
 * class [Brush](../../brush/)
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* χώρος ονομάτων [System.Drawing](../../graphics/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

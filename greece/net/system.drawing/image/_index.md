@@ -1,14 +1,14 @@
 ---
-title: Class Image
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Image τάξη. Μια αφηρημένη βασική κλάση που παρέχει λειτουργικότητα για τις κατώτερες κλάσεις Bitmap και Metafile.
+title: "Κλάση Image"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Κλάση System.Drawing.Image. Μια αφηρημένη βασική κλάση που παρέχει λειτουργικότητα για τις κλάσεις Bitmap και Metafile που προέρχονται από αυτήν."
 type: docs
-weight: 580
+weight: 570
 url: /el/net/system.drawing/image/
 ---
 ## Image class
 
-Μια αφηρημένη βασική κλάση που παρέχει λειτουργικότητα για τις κατώτερες κλάσεις Bitmap και Metafile.
+Μια αφηρημένη βασική κλάση που παρέχει λειτουργικότητα για τις κλάσεις που κληρονομούν από Bitmap και Metafile.
 
 ```csharp
 public abstract class Image : IDisposable
@@ -16,66 +16,66 @@ public abstract class Image : IDisposable
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Image](image/)() | Αρχικοποιεί μια νέα παρουσία του`Image` τάξη. |
+| [Image](image/)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `Image`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Flags](../../system.drawing/image/flags/) { get; } | Παίρνει τον ακέραιο που αντιπροσωπεύει έναν συνδυασμό bitwise του[`ImageFlags`](../../system.drawing.imaging/imageflags/) για αυτήν την εικόνα. |
-| abstract [FrameDimensionsList](../../system.drawing/image/framedimensionslist/) { get; } | Λαμβάνει μια σειρά από GUID που αντιπροσωπεύουν τις διαστάσεις των πλαισίων σε αυτόImage . |
-| abstract [Height](../../system.drawing/image/height/) { get; } | Λαμβάνει το ύψος αυτού, σε pixelImage . |
-| [HorizontalResolution](../../system.drawing/image/horizontalresolution/) { get; } | Λαμβάνει την οριζόντια ανάλυση, σε pixel ανά ίντσα, αυτήςImage . |
-| abstract [Palette](../../system.drawing/image/palette/) { get; set; } | Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτόImage . |
+| [Flags](../../system.drawing/image/flags/) { get; } | Λαμβάνει τον ακέραιο που αντιπροσωπεύει έναν δυαδικό συνδυασμό των [`ImageFlags`](../../system.drawing.imaging/imageflags/) για αυτό το Image. |
+| abstract [FrameDimensionsList](../../system.drawing/image/framedimensionslist/) { get; } | Λαμβάνει έναν πίνακα GUID που αντιπροσωπεύουν τις διαστάσεις των πλαισίων μέσα σε αυτήν την Image. |
+| abstract [Height](../../system.drawing/image/height/) { get; } | Λαμβάνει το ύψος, σε εικονοστοιχεία, αυτής της Image. |
+| [HorizontalResolution](../../system.drawing/image/horizontalresolution/) { get; } | Λαμβάνει την οριζόντια ανάλυση, σε εικονοστοιχεία ανά ίντσα, αυτής της Image. |
+| abstract [Palette](../../system.drawing/image/palette/) { get; set; } | Λαμβάνει ή ορίζει την παλέτα χρωμάτων που χρησιμοποιείται για αυτήν την Image. |
 | [PhysicalDimension](../../system.drawing/image/physicaldimension/) { get; } | Λαμβάνει το πλάτος και το ύψος αυτής της εικόνας. |
-| abstract [PixelFormat](../../system.drawing/image/pixelformat/) { get; } | Λαμβάνει τη μορφή pixel για αυτόImage . |
-| abstract [PropertyIdList](../../system.drawing/image/propertyidlist/) { get; } | Λαμβάνει αναγνωριστικά των στοιχείων ιδιοκτησίας που είναι αποθηκευμένα σε αυτόImage . |
-| abstract [PropertyItems](../../system.drawing/image/propertyitems/) { get; } | Λαμβάνει όλα τα στοιχεία ιδιοκτησίας (τμήματα μεταδεδομένων) που είναι αποθηκευμένα σε αυτόImage . |
-| abstract [RawFormat](../../system.drawing/image/rawformat/) { get; } | Λαμβάνει τη μορφή αρχείου αυτούImage . |
-| [Size](../../system.drawing/image/size/) { get; } | Λαμβάνει το πλάτος και το ύψος, σε pixel, αυτής της εικόνας. |
-| [Tag](../../system.drawing/image/tag/) { get; set; } | Λαμβάνει ή ορίζει ένα αντικείμενο που παρέχει πρόσθετα δεδομένα για την εικόνα. |
-| [VerticalResolution](../../system.drawing/image/verticalresolution/) { get; } | Λαμβάνει την κατακόρυφη ανάλυση, σε pixel ανά ίντσα, αυτήςImage . |
-| abstract [Width](../../system.drawing/image/width/) { get; } | Λαμβάνει το πλάτος, σε pixel, αυτούImage . |
+| abstract [PixelFormat](../../system.drawing/image/pixelformat/) { get; } | Λαμβάνει τη μορφή εικονοστοιχείου για αυτήν την Image. |
+| abstract [PropertyIdList](../../system.drawing/image/propertyidlist/) { get; } | Λαμβάνει τα αναγνωριστικά των στοιχείων ιδιοτήτων που αποθηκεύονται σε αυτήν την Image. |
+| abstract [PropertyItems](../../system.drawing/image/propertyitems/) { get; } | Λαμβάνει όλα τα στοιχεία ιδιοτήτων (τμήματα μεταδεδομένων) που αποθηκεύονται σε αυτήν την Image. |
+| abstract [RawFormat](../../system.drawing/image/rawformat/) { get; } | Λαμβάνει τη μορφή αρχείου αυτής της Image. |
+| [Size](../../system.drawing/image/size/) { get; } | Λαμβάνει το πλάτος και το ύψος, σε εικονοστοιχεία, αυτής της εικόνας. |
+| [Tag](../../system.drawing/image/tag/) { get; set; } | Λαμβάνει ή ορίζει ένα αντικείμενο που παρέχει πρόσθετα δεδομένα σχετικά με την εικόνα. |
+| [VerticalResolution](../../system.drawing/image/verticalresolution/) { get; } | Λαμβάνει την κάθετη ανάλυση, σε εικονοστοιχεία ανά ίντσα, αυτής της Image. |
+| abstract [Width](../../system.drawing/image/width/) { get; } | Λαμβάνει το πλάτος, σε εικονοστοιχεία, αυτής της Image. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [FromFile](../../system.drawing/image/fromfile/)(string) | Δημιουργεί έναImage από το καθορισμένο αρχείο. |
-| static [FromStream](../../system.drawing/image/fromstream/#fromstream)(Stream) | Δημιουργεί έναImageαπό την καθορισμένη ροή δεδομένων. |
-| static [FromStream](../../system.drawing/image/fromstream/#fromstream_1)(Stream, bool) | Δημιουργεί έναImage από την καθορισμένη ροή δεδομένων, προαιρετικά χρησιμοποιώντας πληροφορίες διαχείρισης χρώματος embedded σε αυτήν τη ροή. |
-| [Clone](../../system.drawing/image/clone/)() | Δημιουργεί ένα ακριβές αντίγραφο αυτούImage . |
-| virtual [Dispose](../../system.drawing/image/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτήν την εικόνα. |
-| [GetBounds](../../system.drawing/image/getbounds/)(ref GraphicsUnit) | Λαμβάνει τα όρια της εικόνας στην καθορισμένη μονάδα. |
-| [GetFrameCount](../../system.drawing/image/getframecount/)(FrameDimension) | Επιστρέφει τον αριθμό των καρέ της καθορισμένης διάστασης. |
-| abstract [GetPropertyItem](../../system.drawing/image/getpropertyitem/)(int) | Λαμβάνει το καθορισμένο στοιχείο ιδιότητας από αυτόImage . |
-| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage/)(int, int, GetThumbnailImageAbort, IntPtr) | Επιστρέφει μια μικρογραφία για αυτόImage . |
-| abstract [RemovePropertyItem](../../system.drawing/image/removepropertyitem/)(int) | Καταργεί το καθορισμένο στοιχείο ιδιότητας από αυτόImage . |
-| abstract [RotateFlip](../../system.drawing/image/rotateflip/)(RotateFlipType) | Αυτή η μέθοδος περιστρέφει, αναστρέφει ή περιστρέφει και αναστρέφει τοImage . |
-| [Save](../../system.drawing/image/save/#save_2)(string) | Αποθηκεύει αυτόImageστο καθορισμένο αρχείο ή ροή. |
-| [Save](../../system.drawing/image/save/#save_1)(Stream, ImageFormat) | Αποθηκεύει αυτήν την εικόνα στην καθορισμένη ροή στην καθορισμένη μορφή. |
-| [Save](../../system.drawing/image/save/#save_4)(string, ImageFormat) | Αποθηκεύει αυτόImage στο καθορισμένο αρχείο στην καθορισμένη μορφή. |
-| [Save](../../system.drawing/image/save/#save)(Stream, ImageCodecInfo, EncoderParameters) | Αποθηκεύει αυτήν την εικόνα στην καθορισμένη ροή, με τις καθορισμένες παραμέτρους κωδικοποιητή και κωδικοποιητή εικόνας. |
-| [Save](../../system.drawing/image/save/#save_3)(string, ImageCodecInfo, EncoderParameters) | Αποθηκεύει αυτόImage στο καθορισμένο αρχείο, με τις καθορισμένες παραμέτρους κωδικοποιητή και κωδικοποιητή εικόνας. |
-| [SaveAdd](../../system.drawing/image/saveadd/#saveadd_1)(EncoderParameters) | Προσθέτει ένα πλαίσιο στο αρχείο ή τη ροή που καθορίστηκε σε προηγούμενη κλήση σε αυτήν των μεθόδων Image.Save(...). Χρησιμοποιήστε αυτήν τη μέθοδο για να αποθηκεύσετε επιλεγμένα καρέ από μια εικόνα πολλαπλών καρέ σε μια άλλη εικόνα πολλαπλών καρέ. |
-| [SaveAdd](../../system.drawing/image/saveadd/#saveadd)(Image, EncoderParameters) | Προσθέτει ένα πλαίσιο στο αρχείο ή τη ροή που καθορίστηκε σε προηγούμενη κλήση σε αυτή των μεθόδων Image.Save(...). |
+| static [FromFile](../../system.drawing/image/fromfile/)(string) | Δημιουργεί μια Image από το καθορισμένο αρχείο. |
+| static [FromStream](../../system.drawing/image/fromstream/#fromstream)(Stream) | Δημιουργεί μια Image από τη καθορισμένη ροή δεδομένων. |
+| static [FromStream](../../system.drawing/image/fromstream/#fromstream_1)(Stream, bool) | Δημιουργεί μια Image από τη καθορισμένη ροή δεδομένων, προαιρετικά χρησιμοποιώντας ενσωματωμένες πληροφορίες διαχείρισης χρωμάτων σε αυτή τη ροή. |
+| [Clone](../../system.drawing/image/clone/)() | Δημιουργεί ένα ακριβές αντίγραφο αυτής της Image. |
+| virtual [Dispose](../../system.drawing/image/dispose/)() | Απελευθερώνει όλους τους πόρους που χρησιμοποιούνται από αυτήν την Image. |
+| [GetBounds](../../system.drawing/image/getbounds/)(ref GraphicsUnit) | Λαμβάνει τα όρια της εικόνας στη καθορισμένη μονάδα. |
+| [GetFrameCount](../../system.drawing/image/getframecount/)(FrameDimension) | Επιστρέφει τον αριθμό των πλαισίων της καθορισμένης διάστασης. |
+| abstract [GetPropertyItem](../../system.drawing/image/getpropertyitem/)(int) | Λαμβάνει το καθορισμένο στοιχείο ιδιότητας από αυτήν την Image. |
+| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage/)(int, int, GetThumbnailImageAbort, IntPtr) | Επιστρέφει μια μικρογραφία για αυτήν την Image. |
+| abstract [RemovePropertyItem](../../system.drawing/image/removepropertyitem/)(int) | Αφαιρεί το καθορισμένο στοιχείο ιδιότητας από αυτήν την Image. |
+| abstract [RotateFlip](../../system.drawing/image/rotateflip/)(RotateFlipType) | Αυτή η μέθοδος περιστρέφει, αναστρέφει ή περιστρέφει και αναστρέφει την Image. |
+| [Save](../../system.drawing/image/save/#save_2)(string) | Αποθηκεύει αυτήν την Image στο καθορισμένο αρχείο ή ροή. |
+| [Save](../../system.drawing/image/save/#save_1)(Stream, ImageFormat) | Αποθηκεύει αυτήν την εικόνα στο καθορισμένο ρεύμα στη καθορισμένη μορφή. |
+| [Save](../../system.drawing/image/save/#save_4)(string, ImageFormat) | Αποθηκεύει αυτήν την Image στο καθορισμένο αρχείο στη καθορισμένη μορφή. |
+| [Save](../../system.drawing/image/save/#save)(Stream, ImageCodecInfo, EncoderParameters) | Αποθηκεύει αυτήν την εικόνα στο καθορισμένο ρεύμα, με τον καθορισμένο κωδικοποιητή και τις παραμέτρους κωδικοποιητή εικόνας. |
+| [Save](../../system.drawing/image/save/#save_3)(string, ImageCodecInfo, EncoderParameters) | Αποθηκεύει αυτήν την Image στο καθορισμένο αρχείο, με τον καθορισμένο κωδικοποιητή και τις παραμέτρους κωδικοποιητή-εικόνας. |
+| [SaveAdd](../../system.drawing/image/saveadd/#saveadd_1)(EncoderParameters) | Προσθέτει ένα πλαίσιο στο αρχείο ή ρεύμα που καθορίστηκε σε προηγούμενη κλήση σε μία από τις μεθόδους Image.Save(...). Χρησιμοποιήστε αυτή τη μέθοδο για να αποθηκεύσετε επιλεγμένα πλαίσια από μια εικόνα πολλαπλών πλαισίων σε άλλη εικόνα πολλαπλών πλαισίων. |
+| [SaveAdd](../../system.drawing/image/saveadd/#saveadd)(Image, EncoderParameters) | Προσθέτει ένα πλαίσιο στο αρχείο ή ρεύμα που καθορίστηκε σε προηγούμενη κλήση σε μία από τις μεθόδους Image.Save(...). |
 | [SelectActiveFrame](../../system.drawing/image/selectactiveframe/)(FrameDimension, int) | Επιλέγει το πλαίσιο που καθορίζεται από τη διάσταση και το ευρετήριο. |
-| abstract [SetPropertyItem](../../system.drawing/image/setpropertyitem/)(PropertyItem) | Αποθηκεύει ένα στοιχείο ιδιότητας (κομμάτι μεταδεδομένων) σε αυτόImage . |
-| static [FromHbitmap](../../system.drawing/image/fromhbitmap/)(IntPtr) | Δημιουργεί έναBitmap από μια λαβή σε ένα bitmap GDI. |
-| static [GetPixelFormatSize](../../system.drawing/image/getpixelformatsize/)(PixelFormat) | Επιστρέφει το βάθος χρώματος, σε αριθμό bit ανά pixel, της καθορισμένης μορφής pixel. |
-| static [IsAlphaPixelFormat](../../system.drawing/image/isalphapixelformat/)(PixelFormat) | Επιστρέφει μια τιμή που υποδεικνύει εάν η μορφή pixel για αυτόImage περιέχει πληροφορίες άλφα. |
+| abstract [SetPropertyItem](../../system.drawing/image/setpropertyitem/)(PropertyItem) | Αποθηκεύει ένα στοιχείο ιδιότητας (τμήμα μεταδεδομένων) σε αυτήν την Image. |
+| static [FromHbitmap](../../system.drawing/image/fromhbitmap/)(IntPtr) | Δημιουργεί ένα Bitmap από μια αναφορά σε bitmap GDI. |
+| static [GetPixelFormatSize](../../system.drawing/image/getpixelformatsize/)(PixelFormat) | Επιστρέφει το βάθος χρώματος, σε αριθμό bits ανά pixel, της καθορισμένης pixel format. |
+| static [IsAlphaPixelFormat](../../system.drawing/image/isalphapixelformat/)(PixelFormat) | Επιστρέφει μια τιμή που υποδεικνύει εάν η pixel format για αυτήν την Image περιέχει πληροφορίες άλφα. |
 
-## Άλλα Μέλη
+## Άλλα μέλη
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| delegate [GetThumbnailImageAbort](image.getthumbnailimageabort/) | Παρέχει μια μέθοδο επανάκλησης για τον προσδιορισμό του πότε η[`GetThumbnailImage`](./getthumbnailimage/) Η μέθοδος θα πρέπει να ακυρώσει πρόωρα την εκτέλεση. |
+| delegate [GetThumbnailImageAbort](../../system.drawing/image.getthumbnailimageabort) | Παρέχει μια μέθοδο callback για τον καθορισμό του πότε η μέθοδος [`GetThumbnailImage`](./getthumbnailimage/) πρέπει να ακυρώσει πρόωρα την εκτέλεση. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing](../../system.drawing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Transparent
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το διαφανέςPen .
+title: "Pens.Transparent"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Pens ιδιότητα. Λαμβάνει το διαφανές Στυλό"
 type: docs
 weight: 1340
 url: /el/net/system.drawing/pens/transparent/
 ---
 ## Pens.Transparent property
 
-Παίρνει το διαφανέςPen .
+Λαμβάνει το διαφανές στυλό.
 
 ```csharp
 public static Pen Transparent { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το διάφανοPen .
+Το διαφανές Στυλό.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

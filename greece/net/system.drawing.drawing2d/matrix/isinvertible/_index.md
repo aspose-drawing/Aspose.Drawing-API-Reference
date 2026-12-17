@@ -1,14 +1,14 @@
 ---
-title: Matrix.IsInvertible
-second_title: Aspose.Drawing for .NET API Reference
-description: Matrix ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο πίνακας είναι αντιστρέψιμος.
+title: "Matrix.IsInvertible"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Matrix. Επιστρέφει μια τιμή που υποδεικνύει αν αυτό το Matrix είναι αντιστρέψιμο."
 type: docs
 weight: 40
 url: /el/net/system.drawing.drawing2d/matrix/isinvertible/
 ---
 ## Matrix.IsInvertible property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο πίνακας είναι αντιστρέψιμος.
+Επιστρέφει μια τιμή που υποδεικνύει εάν αυτό το Matrix είναι αντιστρέψιμο.
 
 ```csharp
 public bool IsInvertible { get; }
@@ -17,7 +17,7 @@ public bool IsInvertible { get; }
 ### Δείτε επίσης
 
 * class [Matrix](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../matrix/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

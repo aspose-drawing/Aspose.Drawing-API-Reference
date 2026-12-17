@@ -1,27 +1,27 @@
 ---
-title: Color.A
-second_title: Aspose.Drawing for .NET API Reference
-description: Color ιδιοκτησία. Λαμβάνει την τιμή του στοιχείου άλφα αυτούColor δομή.
+title: "Color.A"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Color. Λαμβάνει την τιμή του συστατικού άλφα αυτής της δομής Color"
 type: docs
 weight: 1460
 url: /el/net/system.drawing/color/a/
 ---
 ## Color.A property
 
-Λαμβάνει την τιμή του στοιχείου άλφα αυτούColor δομή.
+Λαμβάνει την τιμή του συστατικού άλφα αυτής της δομής Color.
 
 ```csharp
 public byte A { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η τιμή του στοιχείου άλφα αυτούColor.
+Η τιμή του συστατικού άλφα αυτής της Color.
 
 ### Δείτε επίσης
 
 * struct [Color](../)
-* χώρος ονομάτων [System.Drawing](../../color/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

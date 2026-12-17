@@ -1,28 +1,28 @@
 ---
-title: Pens.LavenderBlush
-second_title: Aspose.Drawing for .NET API Reference
-description: Pens ιδιοκτησία. Παίρνει το ρουζ λεβάνταςPen .
+title: "Pens.LavenderBlush"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα Pens. Λαμβάνει το λεβάντα ροζ Pen"
 type: docs
 weight: 610
 url: /el/net/system.drawing/pens/lavenderblush/
 ---
 ## Pens.LavenderBlush property
 
-Παίρνει το ρουζ λεβάνταςPen .
+Λαμβάνει το λεβάντα ροδακινί στυλό.
 
 ```csharp
 public static Pen LavenderBlush { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Το ρουζ λεβάνταςPen .
+Το λεβάντα ροζ Pen.
 
 ### Δείτε επίσης
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* χώρος ονομάτων [System.Drawing](../../pens/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

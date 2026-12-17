@@ -1,9 +1,9 @@
 ---
-title: Class PrinterResolution
-second_title: Aspose.Drawing for .NET API Reference
-description: System.Drawing.Printing.PrinterResolution τάξη. Αντιπροσωπεύει την ανάλυση που υποστηρίζεται από έναν εκτυπωτή.
+title: "Κλάση PrinterResolution"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "System.Drawing.Printing.PrinterResolution class. Αντιπροσωπεύει την ανάλυση που υποστηρίζεται από έναν εκτυπωτή"
 type: docs
-weight: 1010
+weight: 970
 url: /el/net/system.drawing.printing/printerresolution/
 ---
 ## PrinterResolution class
@@ -16,20 +16,20 @@ public class PrinterResolution
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [PrinterResolution](printerresolution/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [X](../../system.drawing.printing/printerresolution/x/) { get; set; } | Λαμβάνει ή ρυθμίζει την οριζόντια ανάλυση του εκτυπωτή, σε κουκκίδες ανά ίντσα. |
-| [Y](../../system.drawing.printing/printerresolution/y/) { get; set; } | Λαμβάνει ή ρυθμίζει την κάθετη ανάλυση του εκτυπωτή, σε κουκκίδες ανά ίντσα. |
+| [X](../../system.drawing.printing/printerresolution/x/) { get; set; } | Λαμβάνει ή ορίζει την οριζόντια ανάλυση του εκτυπωτή, σε κουκκίδες ανά ίντσα. |
+| [Y](../../system.drawing.printing/printerresolution/y/) { get; set; } | Λαμβάνει ή ορίζει την κάθετη ανάλυση του εκτυπωτή, σε κουκκίδες ανά ίντσα. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [System.Drawing.Printing](../../system.drawing.printing/)
-* συνέλευση [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

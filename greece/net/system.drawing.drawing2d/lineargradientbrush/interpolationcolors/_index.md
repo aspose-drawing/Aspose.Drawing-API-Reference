@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.InterpolationColors
-second_title: Aspose.Drawing for .NET API Reference
-description: LinearGradientBrush ιδιοκτησία. Λαμβάνει ή ορίζει αColorBlendπου ορίζει μια πολύχρωμη γραμμική κλίση.
+title: "LinearGradientBrush.InterpolationColors"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα LinearGradientBrush. Λαμβάνει ή ορίζει ένα ColorBlend που ορίζει μια πολυχρωματική γραμμική διαβάθμιση."
 type: docs
 weight: 40
 url: /el/net/system.drawing.drawing2d/lineargradientbrush/interpolationcolors/
 ---
 ## LinearGradientBrush.InterpolationColors property
 
-Λαμβάνει ή ορίζει αColorBlendπου ορίζει μια πολύχρωμη γραμμική κλίση.
+Λαμβάνει ή ορίζει ένα ColorBlend που ορίζει μια πολύχρωμη γραμμική διαβάθμιση.
 
 ```csharp
 public ColorBlend InterpolationColors { get; set; }
@@ -18,7 +18,7 @@ public ColorBlend InterpolationColors { get; set; }
 
 * class [ColorBlend](../../colorblend/)
 * class [LinearGradientBrush](../)
-* χώρος ονομάτων [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

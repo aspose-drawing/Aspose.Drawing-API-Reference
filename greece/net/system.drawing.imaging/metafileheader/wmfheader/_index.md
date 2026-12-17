@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.WmfHeader
-second_title: Aspose.Drawing for .NET API Reference
-description: MetafileHeader ιδιοκτησία. Λαμβάνει το αρχείο κεφαλίδας μετααρχείου των Windows WMF για το σχετικόMetafile .
+title: "MetafileHeader.WmfHeader"
+second_title: "Aspose.Drawing για .NET Αναφορά API"
+description: "Ιδιότητα MetafileHeader. Λαμβάνει το αρχείο κεφαλίδας WMF Windows metafile για το σχετικό Metafile"
 type: docs
 weight: 100
 url: /el/net/system.drawing.imaging/metafileheader/wmfheader/
 ---
 ## MetafileHeader.WmfHeader property
 
-Λαμβάνει το αρχείο κεφαλίδας μετα-αρχείου των Windows (WMF) για το σχετικό[`Metafile`](../../metafile/) .
+Λαμβάνει το αρχείο κεφαλίδας Windows metafile (WMF) για το σχετικό [`Metafile`](../../metafile/).
 
 ```csharp
 public MetaHeader WmfHeader { get; }
@@ -18,7 +18,7 @@ public MetaHeader WmfHeader { get; }
 
 * class [MetaHeader](../../metaheader/)
 * class [MetafileHeader](../)
-* χώρος ονομάτων [System.Drawing.Imaging](../../metafileheader/)
-* συνέλευση [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 
