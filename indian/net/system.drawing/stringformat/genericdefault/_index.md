@@ -1,23 +1,23 @@
 ---
-title: StringFormat.GenericDefault
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StringFormat संपत्त. एक समन्य डफ़ल्ट प्रप्त करत हैStringFormat वस्तु.
+title: "StringFormat.GenericDefault"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StringFormat प्रॉपर्टी। एक सामान्य डिफ़ॉल्ट StringFormat ऑब्जेक्ट प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/stringformat/genericdefault/
 ---
 ## StringFormat.GenericDefault property
 
-एक सामान्य डिफ़ॉल्ट प्राप्त करता हैStringFormat वस्तु.
+एक सामान्य डिफ़ॉल्ट StringFormat ऑब्जेक्ट प्राप्त करता है।
 
 ```csharp
 public static StringFormat GenericDefault { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

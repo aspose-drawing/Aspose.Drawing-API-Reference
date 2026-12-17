@@ -1,14 +1,14 @@
 ---
-title: Graphics.FillRectangles
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. द्वर नर्दष्ट आयतं क एक श्रृंखल के अंदरून हस्सं क भरत हैRectangle संरचनएं.
+title: "Graphics.FillRectangles"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। Rectangle संरचनाओं द्वारा निर्दिष्ट आयतों की श्रृंखला के अंदरूनी भाग को भरता है"
 type: docs
 weight: 540
 url: /hi/net/system.drawing/graphics/fillrectangles/
 ---
 ## FillRectangles(Brush, Rectangle[]) {#fillrectangles_1}
 
-द्वारा निर्दिष्ट आयतों की एक श्रृंखला के अंदरूनी हिस्सों को भरता हैRectangle संरचनाएं.
+Rectangle संरचनाओं द्वारा निर्दिष्ट आयतों की एक श्रृंखला के अंदरूनी भाग को भरता है।
 
 ```csharp
 public void FillRectangles(Brush brush, Rectangle[] rects)
@@ -16,22 +16,22 @@ public void FillRectangles(Brush brush, Rectangle[] rects)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| brush | Brush | Brush जो भरण की विशेषताओं को निर्धारित करता है। |
-| rects | Rectangle[] | की श्रंखलाRectangle संरचनाएं जो भरने के लिए आयतों का प्रतिनिधित्व करती हैं। |
+| brush | Brush | Brush जो भराव की विशेषताओं को निर्धारित करता है। |
+| rects | Rectangle[] | भरण के लिए आयतों को दर्शाने वाली Rectangle संरचनाओं की सरणी। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Brush](../../brush/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillRectangles(Brush, RectangleF[]) {#fillrectangles}
 
-द्वारा निर्दिष्ट आयतों की एक श्रृंखला के अंदरूनी हिस्सों को भरता हैRectangleF संरचनाएं.
+RectangleF संरचनाओं द्वारा निर्दिष्ट आयतों की एक श्रृंखला के अंदरूनी भाग को भरता है।
 
 ```csharp
 public void FillRectangles(Brush brush, RectangleF[] rects)
@@ -39,15 +39,15 @@ public void FillRectangles(Brush brush, RectangleF[] rects)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| brush | Brush | Brush जो भरण की विशेषताओं को निर्धारित करता है। |
-| rects | RectangleF[] | की श्रंखलाRectangleF संरचनाएं जो भरने के लिए आयतों का प्रतिनिधित्व करती हैं। |
+| brush | Brush | Brush जो भराव की विशेषताओं को निर्धारित करता है। |
+| rects | RectangleF[] | भरण के लिए आयतों को दर्शाने वाली RectangleF संरचनाओं की सरणी। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Brush](../../brush/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

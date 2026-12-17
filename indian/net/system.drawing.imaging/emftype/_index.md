@@ -1,14 +1,14 @@
 ---
-title: Enum EmfType
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.EmfType एनुम. एन्हंस्ड मेटफ़इल EMF फ़इल में रखे गए रकर्ड क प्रकृत क नर्दष्ट करत है इस गणन क उपयग कई कंस्ट्रक्टरं द्वर कय जत हैMetafile वर्ग.
+title: "Enum EmfType"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.EmfType enum. उन रिकॉर्ड्स की प्रकृति को निर्दिष्ट करता है जो Enhanced Metafile EMF फ़ाइल में रखे जाते हैं। इस एन्यूमरेशन का उपयोग Metafile क्लास के कई कंस्ट्रक्टर्स द्वारा किया जाता है।"
 type: docs
-weight: 680
+weight: 670
 url: /hi/net/system.drawing.imaging/emftype/
 ---
 ## EmfType enumeration
 
-एन्हांस्ड मेटाफ़ाइल (EMF) फ़ाइल में रखे गए रिकॉर्ड की प्रकृति को निर्दिष्ट करता है। इस गणना का उपयोग कई कंस्ट्रक्टरों द्वारा किया जाता हैMetafile वर्ग.
+Enhanced Metafile (EMF) फ़ाइल में रखे जाने वाले रिकॉर्ड्स की प्रकृति को निर्दिष्ट करता है। यह एनेमरेशन Metafile क्लास की कई कंस्ट्रक्टर्स द्वारा उपयोग किया जाता है।
 
 ```csharp
 public enum EmfType
@@ -16,15 +16,15 @@ public enum EmfType
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| EmfOnly | `3` | निर्दिष्ट करता है कि मेटाफ़ाइल में सभी रिकॉर्ड EMF रिकॉर्ड हैं, जिन्हें GDI या GDI+. द्वारा प्रदर्शित किया जा सकता है |
-| EmfPlusOnly | `4` | निर्दिष्ट करता है कि मेटाफ़ाइल में सभी रिकॉर्ड EMF+ रिकॉर्ड हैं, जिन्हें GDI+ द्वारा प्रदर्शित किया जा सकता है लेकिन GDI द्वारा नहीं. |
-| EmfPlusDual | `5` | निर्दिष्ट करता है कि मेटाफ़ाइल में सभी EMF+ रिकॉर्ड एक वैकल्पिक EMF रिकॉर्ड के साथ संबद्ध हैं। प्रकार की मेटाफ़ाइलेंEmfPlusDual GDI या GDI+. द्वारा प्रदर्शित किया जा सकता है |
+| EmfOnly | `3` | निर्दिष्ट करता है कि metafile में सभी रिकॉर्ड EMF रिकॉर्ड हैं, जिन्हें GDI या GDI+ द्वारा प्रदर्शित किया जा सकता है। |
+| EmfPlusOnly | `4` | निर्दिष्ट करता है कि metafile में सभी रिकॉर्ड EMF+ रिकॉर्ड हैं, जिन्हें GDI+ द्वारा प्रदर्शित किया जा सकता है लेकिन GDI द्वारा नहीं। |
+| EmfPlusDual | `5` | निर्दिष्ट करता है कि मेटाफाइल में सभी EMF+ रिकॉर्ड्स एक वैकल्पिक EMF रिकॉर्ड से जुड़े हैं। EmfPlusDual प्रकार के मेटाफाइल को GDI या GDI+ द्वारा प्रदर्शित किया जा सकता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

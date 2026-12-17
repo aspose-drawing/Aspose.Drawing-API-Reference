@@ -1,28 +1,28 @@
 ---
-title: Pens.SlateGray
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. स्लेट ग्रे ह जत हैPen .
+title: "Pens.SlateGray"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। स्लेट ग्रे पेन प्राप्त करता है"
 type: docs
 weight: 1260
 url: /hi/net/system.drawing/pens/slategray/
 ---
 ## Pens.SlateGray property
 
-स्लेट ग्रे हो जाता हैPen .
+स्लेट ग्रे Pen प्राप्त करता है।
 
 ```csharp
 public static Pen SlateGray { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-स्लेट ग्रेPen .
+स्लेट ग्रे पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

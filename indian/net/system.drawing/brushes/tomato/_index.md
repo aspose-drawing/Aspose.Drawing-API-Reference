@@ -1,28 +1,28 @@
 ---
-title: Brushes.Tomato
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Brushes संपत्त. एक सस्टमपरभषत ह जत हैBrush वस्तु
+title: "Brushes.Tomato"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Brushes प्रॉपर्टी. एक सिस्टम-परिभाषित Brush ऑब्जेक्ट प्राप्त करता है."
 type: docs
 weight: 1330
 url: /hi/net/system.drawing/brushes/tomato/
 ---
 ## Brushes.Tomato property
 
-एक सिस्टम-परिभाषित हो जाता है[`Brush`](../../brush/) वस्तु।
+एक सिस्टम-परिभाषित [`Brush`](../../brush/) ऑब्जेक्ट प्राप्त करता है.
 
 ```csharp
 public static Brush Tomato { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-ए[`Brush`](../../brush/) ऑब्जेक्ट सिस्टम-परिभाषित रंग पर सेट है।
+एक [`Brush`](../../brush/) ऑब्जेक्ट जो सिस्टम-परिभाषित रंग पर सेट है.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Brush](../../brush/)
 * class [Brushes](../)
-* नाम स्थान [System.Drawing](../../brushes/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brushes/)
+* assembly [Aspose.Drawing](../../../)
 
 

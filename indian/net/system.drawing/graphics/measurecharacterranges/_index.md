@@ -1,14 +1,14 @@
 ---
-title: Graphics.MeasureCharacterRanges
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. क एक सरण प्रप्त करत हैRegion ऑब्जेक्ट्स जनमें से प्रत्येक नर्दष्ट स्ट्रंग के भतर वर्ण पदं क एक सम क समत करत है
+title: "Graphics.MeasureCharacterRanges"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। निर्दिष्ट स्ट्रिंग के भीतर अक्षर स्थितियों की रेंज को सीमित करने वाले प्रत्येक Region ऑब्जेक्ट का एरे प्राप्त करता है"
 type: docs
 weight: 610
 url: /hi/net/system.drawing/graphics/measurecharacterranges/
 ---
 ## Graphics.MeasureCharacterRanges method
 
-की एक सरणी प्राप्त करता हैRegion ऑब्जेक्ट्स, जिनमें से प्रत्येक निर्दिष्ट स्ट्रिंग के भीतर वर्ण पदों की एक सीमा को सीमित करता है।
+निर्दिष्ट स्ट्रिंग के भीतर अक्षर स्थितियों की सीमा को सीमित करने वाले प्रत्येक Region ऑब्जेक्ट की एक array प्राप्त करता है।
 
 ```csharp
 public Region[] MeasureCharacterRanges(string text, Font font, RectangleF layoutRect, 
@@ -17,23 +17,23 @@ public Region[] MeasureCharacterRanges(string text, Font font, RectangleF layout
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| text | String | मापने के लिए तार। |
-| font | Font | Font जो स्ट्रिंग के टेक्स्ट फॉर्मेट को परिभाषित करता है। |
-| layoutRect | RectangleF | RectangleF संरचना जो स्ट्रिंग के लिए लेआउट आयत निर्दिष्ट करती है। |
-| stringFormat | StringFormat | StringFormat जो स्ट्रिंग के लिए लाइन स्पेसिंग जैसी फ़ॉर्मेटिंग जानकारी का प्रतिनिधित्व करता है। |
+| टेक्स्ट | String | मापने के लिए स्ट्रिंग। |
+| फ़ॉन्ट | फ़ॉन्ट | फ़ॉन्ट जो स्ट्रिंग के टेक्स्ट फ़ॉर्मेट को परिभाषित करता है। |
+| layoutRect | RectangleF | RectangleF स्ट्रक्चर जो स्ट्रिंग के लिए लेआउट आयत को निर्दिष्ट करता है। |
+| stringFormat | StringFormat | StringFormat जो स्ट्रिंग के लिए फ़ॉर्मेटिंग जानकारी, जैसे लाइन स्पेसिंग, को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि की एक सरणी देता हैRegion ऑब्जेक्ट्स, जिनमें से प्रत्येक निर्दिष्ट स्ट्रिंग के भीतर वर्ण पदों की एक सीमा को सीमित करता है।
+यह मेथड Region ऑब्जेक्ट्स का एरे लौटाता है, प्रत्येक निर्दिष्ट स्ट्रिंग के भीतर अक्षर स्थितियों की रेंज को सीमित करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../../region/)
 * class [Font](../../font/)
 * struct [RectangleF](../../rectanglef/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

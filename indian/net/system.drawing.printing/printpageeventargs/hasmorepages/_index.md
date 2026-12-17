@@ -1,27 +1,27 @@
 ---
-title: PrintPageEventArgs.HasMorePages
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PrintPageEventArgs संपत्त. एक मन प्रप्त य सेट करत है ज इंगत करत है क एक अतरक्त पृष्ठ मुद्रत कय जन चहए
+title: "PrintPageEventArgs.HasMorePages"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PrintPageEventArgs प्रॉपर्टी। यह दर्शाने वाला मान प्राप्त या सेट करता है कि क्या अतिरिक्त पृष्ठ प्रिंट किया जाना चाहिए"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.printing/printpageeventargs/hasmorepages/
 ---
 ## PrintPageEventArgs.HasMorePages property
 
-एक मान प्राप्त या सेट करता है जो इंगित करता है कि एक अतिरिक्त पृष्ठ मुद्रित किया जाना चाहिए।
+एक मान को प्राप्त करता है या सेट करता है जो यह दर्शाता है कि अतिरिक्त पेज प्रिंट किया जाना चाहिए या नहीं।
 
 ```csharp
 public bool HasMorePages { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`सत्य`यदि कोई अतिरिक्त पृष्ठ मुद्रित किया जाना चाहिए; अन्यथा झूठा। डिफ़ॉल्ट है`असत्य` .
+`true` यदि अतिरिक्त पृष्ठ प्रिंट किया जाना चाहिए; अन्यथा, `false`। डिफ़ॉल्ट `false` है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PrintPageEventArgs](../)
-* नाम स्थान [System.Drawing.Printing](../../printpageeventargs/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

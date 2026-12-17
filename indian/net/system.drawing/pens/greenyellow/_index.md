@@ -1,28 +1,28 @@
 ---
-title: Pens.GreenYellow
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. हर पल ह जत हैPen .
+title: "Pens.GreenYellow"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। ग्रीन येलो पेन प्राप्त करता है"
 type: docs
 weight: 530
 url: /hi/net/system.drawing/pens/greenyellow/
 ---
 ## Pens.GreenYellow property
 
-हरा पीला हो जाता हैPen .
+ग्रीन येलो पेन प्राप्त करता है।
 
 ```csharp
 public static Pen GreenYellow { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-हरा पीलाPen .
+यह ग्रीन येलो पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

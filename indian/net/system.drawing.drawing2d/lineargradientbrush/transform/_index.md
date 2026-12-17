@@ -1,24 +1,24 @@
 ---
-title: LinearGradientBrush.Transform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: LinearGradientBrush संपत्त. कप प्रप्त य सेट करत हैMatrix ज इसके लए एक स्थनय ज्यमतय ट्रंसफ़र्म क परभषत करत हैLinearGradientBrush .
+title: "LinearGradientBrush.Transform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "LinearGradientBrush प्रॉपर्टी। एक कॉपी Matrix प्राप्त करता है या सेट करता है जो इस LinearGradientBrush के लिए स्थानीय ज्यामितीय ट्रांसफ़ॉर्म को परिभाषित करता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing.drawing2d/lineargradientbrush/transform/
 ---
 ## LinearGradientBrush.Transform property
 
-कॉपी प्राप्त या सेट करता हैMatrix जो इसके लिए एक स्थानीय ज्यामितीय ट्रांसफ़ॉर्म को परिभाषित करता हैLinearGradientBrush .
+इस LinearGradientBrush के लिए स्थानीय ज्यामितीय रूपांतरण को परिभाषित करने वाली कॉपी Matrix को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../matrix/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

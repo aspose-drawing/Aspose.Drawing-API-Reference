@@ -1,27 +1,27 @@
 ---
-title: Graphics.PageScale
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. इसके लए वश्व इकइयं और पृष्ठ इकइयं के बच स्केलंग प्रप्त य सेट करत हैGraphics .
+title: "Graphics.PageScale"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics के लिए विश्व इकाइयों और पृष्ठ इकाइयों के बीच स्केलिंग प्राप्त या सेट करता है।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing/graphics/pagescale/
 ---
 ## Graphics.PageScale property
 
-इसके लिए विश्व इकाइयों और पृष्ठ इकाइयों के बीच स्केलिंग प्राप्त या सेट करता हैGraphics .
+इस Graphics के लिए विश्व इकाइयों और पृष्ठ इकाइयों के बीच स्केलिंग प्राप्त करता है या सेट करता है।
 
 ```csharp
 public float PageScale { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह गुण इसके लिए विश्व इकाइयों और पृष्ठ इकाइयों के बीच स्केलिंग के लिए एक मान निर्दिष्ट करता हैGraphics.
+यह प्रॉपर्टी इस Graphics के लिए विश्व इकाइयों और पृष्ठ इकाइयों के बीच स्केलिंग के मान को निर्दिष्ट करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

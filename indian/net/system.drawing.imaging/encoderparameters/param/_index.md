@@ -1,28 +1,28 @@
 ---
-title: EncoderParameters.Param
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: EncoderParameters संपत्त. क एक सरण प्रप्त य सेट करत हैEncoderParameter वस्तुओं.
+title: "EncoderParameters.Param"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "EncoderParameters प्रॉपर्टी। EncoderParameter ऑब्जेक्ट्स की एक एरे को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.imaging/encoderparameters/param/
 ---
 ## EncoderParameters.Param property
 
-की एक सरणी प्राप्त या सेट करता हैEncoderParameter वस्तुओं.
+EncoderParameter ऑब्जेक्ट्स की एरे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public EncoderParameter[] Param { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-की सरणीEncoderParameter वस्तुओं।
+EncoderParameter ऑब्जेक्ट्स की एरे।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [EncoderParameter](../../encoderparameter/)
 * class [EncoderParameters](../)
-* नाम स्थान [System.Drawing.Imaging](../../encoderparameters/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 

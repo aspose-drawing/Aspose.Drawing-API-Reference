@@ -1,27 +1,27 @@
 ---
-title: Color.IsEmpty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यहColor संरचन अप्ररंभकृत है.
+title: "Color.IsEmpty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color प्रॉपर्टी। एक मान प्राप्त करता है जो दर्शाता है कि यह Color संरचना अप्रारम्भित है"
 type: docs
 weight: 1490
 url: /hi/net/system.drawing/color/isempty/
 ---
 ## Color.IsEmpty property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यहColor संरचना अप्रारंभीकृत है.
+इस Color संरचना के अनइनिशियलाइज़्ड होने का संकेत देने वाला मान प्राप्त करता है।
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-यदि यह रंग अप्रारंभीकृत है तो यह गुण सही हो जाता है; अन्यथा, असत्य.
+यह प्रॉपर्टी true लौटाती है यदि यह रंग अप्रारम्भित है; अन्यथा, false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pen.DashStyle
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen संपत्त. इसके सथ खंच गई धरशय रेखओं के लए उपयग क जने वल शैल क प्रप्त य सेट करत हैPen .
+title: "Pen.DashStyle"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen प्रॉपर्टी. इस पेन से खींची गई डैश्ड लाइनों के लिए उपयोग की जाने वाली शैली को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/pen/dashstyle/
 ---
 ## Pen.DashStyle property
 
-इसके साथ खींची गई धराशायी रेखाओं के लिए उपयोग की जाने वाली शैली को प्राप्त या सेट करता हैPen .
+इस Pen से खींची गई डैश्ड लाइनों के लिए उपयोग की जाने वाली शैली को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public DashStyle DashStyle { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एDashStyleजो इस के साथ खींची गई धराशायी रेखाओं के लिए उपयोग की जाने वाली शैली का प्रतिनिधित्व करता हैPen.
+एक DashStyle जो इस पेन से खींची गई डैश्ड लाइनों के लिए उपयोग की गई शैली का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [DashStyle](../../../system.drawing.drawing2d/dashstyle/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.ImageFormat
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageFormat नर्मत. क एक नय उदहरण प्ररंभ करत हैImageFormat वर्ग नर्दष्ट क उपयग करGuid संरचन.
+title: "ImageFormat.ImageFormat"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageFormat कन्स्ट्रक्टर। निर्दिष्ट Guid स्ट्रक्चर का उपयोग करके ImageFormat क्लास का नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.imaging/imageformat/imageformat/
 ---
 ## ImageFormat constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`ImageFormat`](../) वर्ग निर्दिष्ट का उपयोग करGuid संरचना.
+निर्दिष्ट Guid स्ट्रक्चर का उपयोग करके [`ImageFormat`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public ImageFormat(Guid guid)
@@ -16,12 +16,12 @@ public ImageFormat(Guid guid)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| guid | Guid | Guidसंरचना जो एक विशेष छवि प्रारूप निर्दिष्ट करती है। |
+| guid | Guid | Guid स्ट्रक्चर जो एक विशिष्ट इमेज फ़ॉर्मेट को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageFormat](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

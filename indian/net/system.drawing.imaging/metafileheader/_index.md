@@ -1,14 +1,14 @@
 ---
-title: Class MetafileHeader
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.MetafileHeader कक्ष. में संबद्ध के गुण शमल हैंMetafile . इनहेरट करने यग्य नहं.
+title: "क्लास MetafileHeader"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.MetafileHeader क्लास। संबंधित Metafile के गुणों को सम्मिलित करता है। विरासत में नहीं लिया जा सकता।"
 type: docs
-weight: 820
+weight: 810
 url: /hi/net/system.drawing.imaging/metafileheader/
 ---
 ## MetafileHeader class
 
-में संबद्ध के गुण शामिल हैंMetafile . इनहेरिट करने योग्य नहीं.
+संबंधित Metafile के गुण शामिल करता है। विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class MetafileHeader
@@ -18,33 +18,33 @@ public sealed class MetafileHeader
 
 | नाम | विवरण |
 | --- | --- |
-| [Bounds](../../system.drawing.imaging/metafileheader/bounds/) { get; } | हो जाता है[`Rectangle`](../../system.drawing/rectangle/) जो संबंधित को सीमित करता है[`Metafile`](../metafile/) . |
-| [DpiX](../../system.drawing.imaging/metafileheader/dpix/) { get; } | संबद्ध का क्षैतिज रिज़ॉल्यूशन डॉट्स प्रति इंच में प्राप्त करता है[`Metafile`](../metafile/) . |
-| [DpiY](../../system.drawing.imaging/metafileheader/dpiy/) { get; } | संबंधित का लंबवत रिज़ॉल्यूशन, डॉट्स प्रति इंच में प्राप्त करता है[`Metafile`](../metafile/) . |
-| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize/) { get; } | एन्हांस्ड मेटाफ़ाइल प्लस हेडर फ़ाइल का आकार बाइट्स में प्राप्त करता है। |
-| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix/) { get; } | संबद्ध का डॉट्स प्रति इंच में तार्किक क्षैतिज रिज़ॉल्यूशन प्राप्त करता है[`Metafile`](../metafile/) . |
-| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy/) { get; } | संबद्ध का डॉट्स प्रति इंच में तार्किक वर्टिकल रिज़ॉल्यूशन प्राप्त करता है[`Metafile`](../metafile/) . |
-| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize/) { get; } | संबंधित का आकार बाइट्स में प्राप्त करता है[`Metafile`](../metafile/) . |
-| [Type](../../system.drawing.imaging/metafileheader/type/) { get; } | संबंधित का प्रकार प्राप्त करता है[`Metafile`](../metafile/) |
-| [Version](../../system.drawing.imaging/metafileheader/version/) { get; } | संबद्ध संस्करण संख्या प्राप्त करता है[`Metafile`](../metafile/) . |
-| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader/) { get; } | संबद्ध के लिए Windows मेटाफ़ाइल (WMF) हेडर फ़ाइल प्राप्त करता है[`Metafile`](../metafile/) . |
+| [Bounds](../../system.drawing.imaging/metafileheader/bounds/) { get; } | संबंधित [`Metafile`](../metafile/) को सीमित करने वाला एक [`Rectangle`](../../system.drawing/rectangle/) प्राप्त करता है। |
+| [DpiX](../../system.drawing.imaging/metafileheader/dpix/) { get; } | संबंधित [`Metafile`](../metafile/) की क्षैतिज रिज़ॉल्यूशन (डॉट्स प्रति इंच) प्राप्त करता है। |
+| [DpiY](../../system.drawing.imaging/metafileheader/dpiy/) { get; } | संबंधित [`Metafile`](../metafile/) की लंबवत रिज़ॉल्यूशन (डॉट्स प्रति इंच) प्राप्त करता है। |
+| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize/) { get; } | एन्हांस्ड मेटाफाइल और हेडर फ़ाइल का आकार, बाइट्स में प्राप्त करता है। |
+| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix/) { get; } | संबंधित [`Metafile`](../metafile/) की तार्किक क्षैतिज रिज़ॉल्यूशन (डॉट्स प्रति इंच) प्राप्त करता है। |
+| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy/) { get; } | संबंधित [`Metafile`](../metafile/) की तार्किक लंबवत रिज़ॉल्यूशन (डॉट्स प्रति इंच) प्राप्त करता है। |
+| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize/) { get; } | संबंधित [`Metafile`](../metafile/) का आकार (बाइट्स में) प्राप्त करता है। |
+| [Type](../../system.drawing.imaging/metafileheader/type/) { get; } | संबंधित [`Metafile`](../metafile/) का प्रकार प्राप्त करता है। |
+| [Version](../../system.drawing.imaging/metafileheader/version/) { get; } | संबंधित [`Metafile`](../metafile/) का संस्करण संख्या प्राप्त करता है। |
+| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader/) { get; } | संबंधित [`Metafile`](../metafile/) के लिए Windows metafile (WMF) हेडर फ़ाइल प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay/)() | एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../metafile/) डिवाइस पर निर्भर है. |
-| [IsEmf](../../system.drawing.imaging/metafileheader/isemf/)() | एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../metafile/) Windows उन्नत मेटाफ़ाइल स्वरूप में है. |
-| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus/)() | एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../metafile/) विंडोज एन्हांस्ड मेटाफाइल फॉर्मेट या विंडोज एन्हांस्ड मेटाफाइल प्लस फॉर्मेट में है। |
-| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus/)() | एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../metafile/) विंडोज एन्हांस्ड मेटाफाइल प्लस फॉर्मेट में है। |
-| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual/)() | एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../metafile/) Dual उन्नत मेटाफ़ाइल प्रारूप में है। यह प्रारूप उन्नत और उन्नत प्लस प्रारूप दोनों का समर्थन करता है। |
-| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly/)() | एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../metafile/) समर्थन करता है केवल विंडोज एन्हांस्ड मेटाफाइल प्लस प्रारूप। |
-| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf/)() | एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../metafile/) Windows मेटाफ़ाइल स्वरूप में है. |
-| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable/)() | एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../metafile/)Windows प्लेसेबल मेटाफ़ाइल फ़ॉर्मैट में है. |
+| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay/)() | एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../metafile/) डिवाइस-निर्भर है या नहीं। |
+| [IsEmf](../../system.drawing.imaging/metafileheader/isemf/)() | एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../metafile/) Windows enhanced metafile फ़ॉर्मेट में है या नहीं। |
+| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus/)() | एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../metafile/) Windows enhanced metafile फ़ॉर्मेट में है या Windows enhanced metafile plus फ़ॉर्मेट में है। |
+| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus/)() | एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../metafile/) Windows enhanced metafile plus फ़ॉर्मेट में है या नहीं। |
+| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual/)() | एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../metafile/) Dual enhanced metafile फ़ॉर्मेट में है या नहीं। यह फ़ॉर्मेट enhanced और enhanced plus दोनों फ़ॉर्मेट को समर्थन देता है। |
+| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly/)() | एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../metafile/) केवल Windows enhanced metafile plus फ़ॉर्मेट का समर्थन करता है या नहीं। |
+| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf/)() | एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../metafile/) Windows metafile फ़ॉर्मेट में है या नहीं। |
+| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable/)() | एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../metafile/) Windows placeable metafile फ़ॉर्मेट में है या नहीं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

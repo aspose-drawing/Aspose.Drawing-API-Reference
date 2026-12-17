@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumSeaGreen
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. मध्यम समुद्र हर ह जत हैPen .
+title: "Pens.MediumSeaGreen"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. प्राप्त करता है मीडियम सी ग्रीन Pen"
 type: docs
 weight: 860
 url: /hi/net/system.drawing/pens/mediumseagreen/
 ---
 ## Pens.MediumSeaGreen property
 
-मध्यम समुद्री हरा हो जाता हैPen .
+मीडियम सी ग्रीन पेन प्राप्त करता है.
 
 ```csharp
 public static Pen MediumSeaGreen { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-मध्यम समुद्री हराPen .
+मीडियम सी ग्रीन Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

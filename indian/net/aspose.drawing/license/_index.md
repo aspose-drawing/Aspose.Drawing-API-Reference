@@ -1,35 +1,35 @@
 ---
-title: Class License
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Aspose.Drawing.License कक्ष. घटक क लइसेंस देने के तरके प्रदन करत है
+title: "क्लास License"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Aspose.Drawing.License क्लास। घटक को लाइसेंस करने के लिए मेथड्स प्रदान करता है।"
 type: docs
-weight: 10
+weight: 860
 url: /hi/net/aspose.drawing/license/
 ---
 ## License class
 
-घटक को लाइसेंस देने के तरीके प्रदान करता है।
+घटक को लाइसेंस करने के लिए मेथड प्रदान करता है।
 
 ```csharp
 public class License
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [License](license/)() | इस वर्ग का एक नया उदाहरण आरंभ करता है। |
+| [License](license/)() | इस क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense)(Stream) | घटक को लाइसेंस देता है। |
-| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense_1)(string) | घटक को लाइसेंस देता है। |
+| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense)(Stream) | घटक को लाइसेंस करता है। |
+| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense_1)(string) | घटक को लाइसेंस करता है। |
 
-### उदाहरण
+## उदाहरण
 
-इस उदाहरण में, MyLicense.lic नामक एक लाइसेंस फ़ाइल को फ़ोल्डर में खोजने का प्रयास किया जाएगा जिसमें है घटक, कॉलिंग असेंबली वाले फ़ोल्डर में, एंट्री असेंबली के फ़ोल्डर में और फिर कॉलिंग असेंबली के एम्बेडेड संसाधनों में।
+इस उदाहरण में, घटक वाली फ़ोल्डर, कॉलिंग असेंबली वाली फ़ोल्डर, एंट्री असेंबली वाली फ़ोल्डर और फिर कॉलिंग असेंबली के एम्बेडेड रिसोर्सेज़ में MyLicense.lic नाम की लाइसेंस फ़ाइल खोजने का प्रयास किया जाएगा।
 
 ```csharp
 [C#]
@@ -39,9 +39,9 @@ license.SetLicense("MyLicense.lic");
 
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [Aspose.Drawing](../../aspose.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
 
 

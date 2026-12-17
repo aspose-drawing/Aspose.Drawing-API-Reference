@@ -1,27 +1,27 @@
 ---
-title: SizeF.ToString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. इसक वशेषतओं क परवर्तत करत हैSizeF एक मनव पठनय स्ट्रंग के लए.
+title: "SizeF.ToString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF method. इस SizeF के गुणों को मानव-पठनीय स्ट्रिंग में परिवर्तित करता है."
 type: docs
 weight: 120
 url: /hi/net/system.drawing/sizef/tostring/
 ---
 ## SizeF.ToString method
 
-इसकी विशेषताओं को परिवर्तित करता है[`SizeF`](../) एक मानव पठनीय स्ट्रिंग के लिए.
+इस [`SizeF`](../) के गुणों को मानव-पठनीय स्ट्रिंग में परिवर्तित करता है.
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि इस वस्तु की मानव पठनीय प्रस्तुति लौटाती है..
+यह मेथड इस ऑब्जेक्ट की मानव-पठनीय प्रस्तुति लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

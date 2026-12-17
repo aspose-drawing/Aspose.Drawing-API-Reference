@@ -1,24 +1,24 @@
 ---
-title: SystemColors.AppWorkspace
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemColors संपत्त. ए ह जत हैColor संरचन ज अनुप्रयग कर्यक्षेत्र क रंग है
+title: "SystemColors.AppWorkspace"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemColors प्रॉपर्टी। एक Color संरचना प्राप्त करता है जो एप्लिकेशन कार्यक्षेत्र का रंग है"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/systemcolors/appworkspace/
 ---
 ## SystemColors.AppWorkspace property
 
-ए हो जाता हैColor संरचना जो अनुप्रयोग कार्यक्षेत्र का रंग है।
+एक Color स्ट्रक्चर प्राप्त करता है जो एप्लिकेशन कार्यक्षेत्र का रंग है।
 
 ```csharp
 public static Color AppWorkspace { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* नाम स्थान [System.Drawing](../../systemcolors/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

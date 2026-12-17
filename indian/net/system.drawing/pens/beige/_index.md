@@ -1,28 +1,28 @@
 ---
-title: Pens.Beige
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. मटमैल ह जत हैPen .
+title: "Pens.Beige"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. बेज़ Pen प्राप्त करता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/pens/beige/
 ---
 ## Pens.Beige property
 
-मटमैला हो जाता हैPen .
+beige पेन प्राप्त करता है।
 
 ```csharp
 public static Pen Beige { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-बेजPen .
+यह बेज़ Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

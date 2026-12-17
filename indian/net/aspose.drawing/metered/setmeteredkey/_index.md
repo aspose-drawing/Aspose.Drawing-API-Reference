@@ -1,14 +1,14 @@
 ---
-title: Metered.SetMeteredKey
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metered तरक. सर्वजनक और नज कुंज सेट करत है
+title: "Metered.SetMeteredKey"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metered मेथड। मीटरड पब्लिक और प्राइवेट की सेट करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.drawing/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-सार्वजनिक और निजी कुंजी सेट करता है
+मीटर सार्वजनिक और निजी कुंजी सेट करता है।
 
 ```csharp
 public void SetMeteredKey(string publicKey, string privateKey)
@@ -16,13 +16,13 @@ public void SetMeteredKey(string publicKey, string privateKey)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| publicKey | String | सार्वजनिक कुंजी |
-| privateKey | String | निजी चाबी |
+| publicKey | String | पब्लिक की |
+| privateKey | String | प्राइवेट की |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metered](../)
-* नाम स्थान [Aspose.Drawing](../../metered/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

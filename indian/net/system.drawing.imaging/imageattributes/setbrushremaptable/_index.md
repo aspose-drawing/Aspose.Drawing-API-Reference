@@ -1,14 +1,14 @@
 ---
-title: ImageAttributes.SetBrushRemapTable
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageAttributes तरक. ब्रश श्रेण के लए रंगरमैप तलक सेट करत है
+title: "ImageAttributes.SetBrushRemapTable"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageAttributes मेथड। ब्रश श्रेणी के लिए colorremap टेबल सेट करता है"
 type: docs
 weight: 140
 url: /hi/net/system.drawing.imaging/imageattributes/setbrushremaptable/
 ---
 ## ImageAttributes.SetBrushRemapTable method
 
-ब्रश श्रेणी के लिए रंग-रीमैप तालिका सेट करता है।
+ब्रश श्रेणी के लिए कलर‑रीमैप तालिका सेट करता है।
 
 ```csharp
 public void SetBrushRemapTable(ColorMap[] map)
@@ -16,13 +16,13 @@ public void SetBrushRemapTable(ColorMap[] map)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| map | ColorMap[] | की सरणीColorMap वस्तुओं। |
+| मैप | ColorMap[] | ColorMap ऑब्जेक्ट्स की एक एरे। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorMap](../../colormap/)
 * class [ImageAttributes](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageattributes/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

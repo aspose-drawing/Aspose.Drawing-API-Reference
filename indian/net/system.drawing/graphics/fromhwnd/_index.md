@@ -1,14 +1,14 @@
 ---
-title: Graphics.FromHwnd
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. एक नय बनत हैGraphics नर्दष्ट हैंडल से वंड तक
+title: "Graphics.FromHwnd"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics विधि। निर्दिष्ट हैंडल से एक नई Graphics बनाती है जो एक विंडो के लिए है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/graphics/fromhwnd/
 ---
 ## Graphics.FromHwnd method
 
-एक नया बनाता हैGraphics निर्दिष्ट हैंडल से विंडो तक।
+निर्दिष्ट हैंडल से एक विंडो के लिए नया ग्राफ़िक्स बनाता है।
 
 ```csharp
 public static Graphics FromHwnd(IntPtr hwnd)
@@ -16,16 +16,16 @@ public static Graphics FromHwnd(IntPtr hwnd)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| hwnd | IntPtr | एक खिड़की को संभालो। |
+| hwnd | IntPtr | एक विंडो का हैंडल। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि एक नया लौटाती हैGraphics निर्दिष्ट विंडो हैंडल के लिए।
+यह विधि निर्दिष्ट विंडो हैंडल के लिए एक नई Graphics लौटाती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Rectangle.Bottom
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle संपत्त. yनर्देशंक प्रप्त करत है ज इस आयत संरचन के Y और ऊँचई गुण मनं क यग है
+title: "Rectangle.Bottom"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle प्रॉपर्टी। इस Rectangle संरचना के Y और Height प्रॉपर्टी मानों के योग वाले y-निर्देशांक को प्राप्त करता है।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/rectangle/bottom/
 ---
 ## Rectangle.Bottom property
 
-y-निर्देशांक प्राप्त करता है जो इस आयत संरचना के Y और ऊँचाई गुण मानों का योग है।
+इस Rectangle संरचना के Y और Height गुण मानों के योग का y-निर्देशांक प्राप्त करता है।
 
 ```csharp
 public int Bottom { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

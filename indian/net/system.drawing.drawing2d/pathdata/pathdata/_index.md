@@ -1,7 +1,7 @@
 ---
-title: PathData.PathData
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PathData नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "PathData.PathData"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PathData कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/pathdata/pathdata/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing.drawing2d/pathdata/pathdata/
 public PathData()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PathData](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../pathdata/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

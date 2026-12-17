@@ -1,14 +1,14 @@
 ---
-title: Region.Translate
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. इसके नर्देशंक क ऑफ़सेट करत हैRegion नर्दष्ट रश से.
+title: "Region.Translate"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region विधि। इस Region के निर्देशांक को निर्दिष्ट मात्रा से ऑफसेट करती है।"
 type: docs
 weight: 170
 url: /hi/net/system.drawing/region/translate/
 ---
 ## Translate(float, float) {#translate_1}
 
-इसके निर्देशांक को ऑफ़सेट करता हैRegion निर्दिष्ट राशि से.
+निर्दिष्ट मात्रा द्वारा इस Region के निर्देशांक को ऑफसेट करता है।
 
 ```csharp
 public void Translate(float dx, float dy)
@@ -16,20 +16,20 @@ public void Translate(float dx, float dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | इसकी भरपाई के लिए राशिRegion क्षैतिज रूप से। |
-| dy | Single | इसकी भरपाई के लिए राशिRegion लंबवत। |
+| dx | Single | इस Region को क्षैतिज रूप से ऑफसेट करने की मात्रा। |
+| dy | Single | इस Region को लंबवत रूप से ऑफसेट करने की मात्रा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Translate(int, int) {#translate}
 
-इसके निर्देशांक को ऑफ़सेट करता हैRegion निर्दिष्ट राशि से.
+निर्दिष्ट मात्रा द्वारा इस Region के निर्देशांक को ऑफसेट करता है।
 
 ```csharp
 public void Translate(int dx, int dy)
@@ -37,13 +37,13 @@ public void Translate(int dx, int dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Int32 | इसकी भरपाई के लिए राशिRegion क्षैतिज |
-| dy | Int32 | इसकी भरपाई के लिए राशिRegion लंबवत। |
+| dx | Int32 | इस Region को क्षैतिज रूप से ऑफसेट करने की मात्रा |
+| dy | Int32 | इस Region को लंबवत रूप से ऑफसेट करने की मात्रा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: SystemColors.Menu
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemColors संपत्त. ए ह जत हैColor संरचन ज मेनू क पृष्ठभूम क रंग है
+title: "SystemColors.Menu"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemColors property. मेनू की पृष्ठभूमि का रंग दर्शाने वाली Color संरचना प्राप्त करता है।"
 type: docs
 weight: 260
 url: /hi/net/system.drawing/systemcolors/menu/
 ---
 ## SystemColors.Menu property
 
-ए हो जाता हैColor संरचना जो मेनू की पृष्ठभूमि का रंग है।
+एक Color संरचना प्राप्त करता है जो मेनू की पृष्ठभूमि का रंग है।
 
 ```csharp
 public static Color Menu { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* नाम स्थान [System.Drawing](../../systemcolors/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

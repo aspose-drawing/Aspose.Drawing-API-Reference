@@ -1,14 +1,14 @@
 ---
-title: Image.GetThumbnailImage
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. इसके लए एक थंबनेल लटत हैImage .
+title: "Image.GetThumbnailImage"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image method. इस Image के लिए थंबनेल लौटाता है।"
 type: docs
 weight: 230
 url: /hi/net/system.drawing/image/getthumbnailimage/
 ---
 ## Image.GetThumbnailImage method
 
-इसके लिए एक थंबनेल लौटाता हैImage .
+इस Image के लिए एक थंबनेल लौटाता है।
 
 ```csharp
 public Image GetThumbnailImage(int thumbWidth, int thumbHeight, GetThumbnailImageAbort callback, 
@@ -17,20 +17,20 @@ public Image GetThumbnailImage(int thumbWidth, int thumbHeight, GetThumbnailImag
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| thumbWidth | Int32 | अनुरोधित थंबनेल छवि की चौड़ाई, पिक्सल में। |
+| thumbWidth | Int32 | अनुरोधित थंबनेल छवि की चौड़ाई, पिक्सेल में। |
 | thumbHeight | Int32 | अनुरोधित थंबनेल छवि की ऊँचाई, पिक्सेल में। |
-| callback | GetThumbnailImageAbort | ए[`GetThumbnailImageAbort`](../../image.getthumbnailimageabort/) प्रतिनिधि। नोट आपको एक प्रतिनिधि बनाना होगा और प्रतिनिधि के रूप में एक संदर्भ पास करना होगा*callback* पैरामीटर, लेकिन प्रतिनिधि का उपयोग नहीं किया जाता है। |
-| callbackData | IntPtr | होना चाहिएZero . |
+| callback | GetThumbnailImageAbort | एक [`GetThumbnailImageAbort`](../../image.getthumbnailimageabort/) डेलीगेट। नोट आपको एक डेलीगेट बनाना होगा और डेलीगेट का रेफ़रेंस *callback* पैरामीटर के रूप में पास करना होगा, लेकिन डेलीगेट का उपयोग नहीं किया जाता। |
+| callbackData | IntPtr | शून्य होना चाहिए। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एकImage जो थंबनेल का प्रतिनिधित्व करता है.
+एक Image जो थंबनेल का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * delegate [GetThumbnailImageAbort](../../image.getthumbnailimageabort/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Region.GetRegionScans
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. क एक सरण देत हैRectangleF संरचनएं ज इसक अनुमन लगत हैंRegion नर्दष्ट मैट्रक्स परवर्तन लगू हने के बद
+title: "Region.GetRegionScans"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region विधि। निर्दिष्ट मैट्रिक्स परिवर्तन लागू होने के बाद इस Region का अनुमान लगाने वाली RectangleF संरचनाओं की एक एरे लौटाता है।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/region/getregionscans/
 ---
 ## Region.GetRegionScans method
 
-की एक सरणी देता हैRectangleF संरचनाएं जो इसका अनुमान लगाती हैंRegion निर्दिष्ट मैट्रिक्स परिवर्तन लागू होने के बाद।
+निर्दिष्ट मैट्रिक्स रूपांतरण लागू होने के बाद इस Region का अनुमान लगाने वाले RectangleF संरचनाओं की एक सरणी लौटाता है।
 
 ```csharp
 public RectangleF[] GetRegionScans(Matrix matrix)
@@ -16,18 +16,18 @@ public RectangleF[] GetRegionScans(Matrix matrix)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | एMatrix जो क्षेत्र में लागू करने के लिए एक ज्यामितीय परिवर्तन का प्रतिनिधित्व करता है। |
+| matrix | Matrix | एक Matrix जो Region पर लागू करने के लिए ज्यामितीय परिवर्तन को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-की सरणीRectangleF संरचनाएं जो इसका अनुमान लगाती हैंRegion निर्दिष्ट मैट्रिक्स परिवर्तन लागू होने के बाद।
+निर्दिष्ट मैट्रिक्स परिवर्तन लागू होने के बाद इस Region का अनुमान लगाने वाले RectangleF संरचनाओं की एक सरणी।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

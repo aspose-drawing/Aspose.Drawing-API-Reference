@@ -1,14 +1,14 @@
 ---
-title: RectangleF.IntersectsWith
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. नर्धरत करत है क क्य यह आयत कसके सथ प्रतच्छेद करत हैrect .
+title: "RectangleF.IntersectsWith"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF मेथड। निर्धारित करता है कि यह आयत rect के साथ प्रतिच्छेद करती है या नहीं।"
 type: docs
 weight: 210
 url: /hi/net/system.drawing/rectanglef/intersectswith/
 ---
 ## RectangleF.IntersectsWith method
 
-निर्धारित करता है कि क्या यह आयत किसके साथ प्रतिच्छेद करती है*rect* .
+निर्धारित करता है कि यह आयत *rect* के साथ प्रतिच्छेद करता है या नहीं।
 
 ```csharp
 public bool IntersectsWith(RectangleF rect)
@@ -16,16 +16,16 @@ public bool IntersectsWith(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | परीक्षण करने के लिए आयत। |
+| rect | RectangleF | परीक्षण के लिए आयत। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यदि कोई चौराहा है तो यह विधि सही हो जाती है।
+यदि कोई प्रतिच्छेद हो तो यह मेथड true लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

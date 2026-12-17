@@ -1,14 +1,170 @@
 ---
-title: GraphicsPath.IsVisible
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. इंगत करत है क नर्दष्ट बंदु इसमें शमल है य नहंGraphicsPath .
+title: "GraphicsPath.IsVisible"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर सम्मिलित है या नहीं।"
 type: docs
 weight: 290
 url: /hi/net/system.drawing.drawing2d/graphicspath/isvisible/
 ---
-## GraphicsPath.IsVisible method
+## IsVisible(float, float) {#isvisible_2}
 
-इंगित करता है कि निर्दिष्ट बिंदु इसमें शामिल है या नहींGraphicsPath .
+यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं।
+
+```csharp
+public bool IsVisible(float x, float y)
+```
+
+| पैरामीटर | प्रकार | विवरण |
+| --- | --- | --- |
+| x | Single | परीक्षण करने वाले बिंदु का X निर्देशांक। |
+| y | Single | परीक्षण करने वाले बिंदु का Y निर्देशांक। |
+
+### रिटर्न मान
+
+यह मेथड `true` लौटाता है यदि निर्दिष्ट बिंदु इस GraphicsPath के भीतर सम्मिलित है; अन्यथा, `false`।
+
+### संबंधित देखें
+
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(float, float, Graphics) {#isvisible_3}
+
+निर्दिष्ट ग्राफ़िक्स का उपयोग करके यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं।
+
+```csharp
+public bool IsVisible(float x, float y, Graphics graphics)
+```
+
+| पैरामीटर | प्रकार | विवरण |
+| --- | --- | --- |
+| x | Single | परीक्षण करने वाले बिंदु का X निर्देशांक। |
+| y | Single | परीक्षण करने वाले बिंदु का Y निर्देशांक। |
+| ग्राफ़िक्स | Graphics | जिस GraphicsPath की दृश्यता का परीक्षण करना है। |
+
+### रिटर्न मान
+
+यह मेथड `true` लौटाता है यदि निर्दिष्ट बिंदु इस GraphicsPath के भीतर सम्मिलित है; अन्यथा, `false`।
+
+### संबंधित देखें
+
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(int, int) {#isvisible}
+
+यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं।
+
+```csharp
+public bool IsVisible(int x, int y)
+```
+
+| पैरामीटर | प्रकार | विवरण |
+| --- | --- | --- |
+| x | Int32 | परीक्षण करने वाले बिंदु का X निर्देशांक। |
+| y | Int32 | परीक्षण करने वाले बिंदु का Y निर्देशांक। |
+
+### रिटर्न मान
+
+यह मेथड `true` लौटाता है यदि निर्दिष्ट बिंदु इस GraphicsPath के भीतर सम्मिलित है; अन्यथा, `false`।
+
+### संबंधित देखें
+
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(int, int, Graphics) {#isvisible_1}
+
+निर्दिष्ट ग्राफ़िक्स का उपयोग करके यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं।
+
+```csharp
+public bool IsVisible(int x, int y, Graphics graphics)
+```
+
+| पैरामीटर | प्रकार | विवरण |
+| --- | --- | --- |
+| x | Int32 | परीक्षण करने वाले बिंदु का X निर्देशांक। |
+| y | Int32 | परीक्षण करने वाले बिंदु का Y निर्देशांक। |
+| ग्राफ़िक्स | Graphics | जिस GraphicsPath की दृश्यता का परीक्षण करना है। |
+
+### रिटर्न मान
+
+यह मेथड `true` लौटाता है यदि निर्दिष्ट बिंदु इस GraphicsPath के भीतर सम्मिलित है; अन्यथा, `false`।
+
+### संबंधित देखें
+
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(Point) {#isvisible_4}
+
+यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं।
+
+```csharp
+public bool IsVisible(Point point)
+```
+
+| पैरामीटर | प्रकार | विवरण |
+| --- | --- | --- |
+| बिंदु | Point | एक Point जो परीक्षण करने वाले बिंदु का प्रतिनिधित्व करता है। |
+
+### रिटर्न मान
+
+यह मेथड `true` लौटाता है यदि निर्दिष्ट बिंदु इस GraphicsPath के भीतर सम्मिलित है; अन्यथा, `false`।
+
+### संबंधित देखें
+
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(Point, Graphics) {#isvisible_5}
+
+निर्दिष्ट ग्राफ़िक्स का उपयोग करके यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं।
+
+```csharp
+public bool IsVisible(Point point, Graphics graphics)
+```
+
+| पैरामीटर | प्रकार | विवरण |
+| --- | --- | --- |
+| बिंदु | Point | एक Point जो परीक्षण करने वाले बिंदु का प्रतिनिधित्व करता है। |
+| ग्राफ़िक्स | Graphics | जिस GraphicsPath की दृश्यता का परीक्षण करना है। |
+
+### रिटर्न मान
+
+यह मेथड `true` लौटाता है यदि निर्दिष्ट बिंदु इस GraphicsPath के भीतर सम्मिलित है; अन्यथा, `false`।
+
+### संबंधित देखें
+
+* struct [Point](../../../system.drawing/point/)
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(PointF) {#isvisible_6}
+
+यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं।
 
 ```csharp
 public bool IsVisible(PointF point)
@@ -16,17 +172,44 @@ public bool IsVisible(PointF point)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| point | PointF | एPointF जो परीक्षण के बिंदु का प्रतिनिधित्व करता है। |
+| बिंदु | PointF | एक PointF जो परीक्षण करने वाले बिंदु का प्रतिनिधित्व करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` यदि निर्दिष्ट बिंदु इसमें समाहित हैGraphicsPath ; अन्यथा,`असत्य` .
+यह मेथड `true` लौटाता है यदि निर्दिष्ट बिंदु इस GraphicsPath के भीतर सम्मिलित है; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(PointF, Graphics) {#isvisible_7}
+
+निर्दिष्ट ग्राफ़िक्स का उपयोग करके यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं।
+
+```csharp
+public bool IsVisible(PointF point, Graphics graphics)
+```
+
+| पैरामीटर | प्रकार | विवरण |
+| --- | --- | --- |
+| बिंदु | PointF | एक PointF जो परीक्षण करने वाले बिंदु का प्रतिनिधित्व करता है। |
+| ग्राफ़िक्स | Graphics | जिस GraphicsPath की दृश्यता का परीक्षण करना है। |
+
+### रिटर्न मान
+
+यह मेथड `true` लौटाता है यदि निर्दिष्ट बिंदु इस GraphicsPath के भीतर सम्मिलित है; अन्यथा, `false`।
+
+### संबंधित देखें
+
+* struct [PointF](../../../system.drawing/pointf/)
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

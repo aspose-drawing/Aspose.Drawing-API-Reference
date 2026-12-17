@@ -1,27 +1,27 @@
 ---
-title: Image.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. इस छव द्वर उपयग कए गए सभ संसधनं क रलज़ करत है
+title: "Image.Dispose"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image method. इस Image द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/image/dispose/
 ---
 ## Image.Dispose method
 
-इस छवि द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है।
+इस Image द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है।
 
 ```csharp
 public virtual void Dispose()
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि वास्तव में कुछ नहीं करती है। यह सिर्फ System.Drawing API. के साथ संगतता के लिए है
+यह मेथड वास्तव में कुछ नहीं करता। यह केवल System.Drawing API के साथ संगतता के लिए है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

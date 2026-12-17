@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.Height
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: AdjustableArrowCap संपत्त. एर कैप क ऊंचई प्रप्त य सेट करत है
+title: "AdjustableArrowCap.Height"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "AdjustableArrowCap property. एरो कैप की ऊँचाई प्राप्त करता है या सेट करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.drawing2d/adjustablearrowcap/height/
 ---
 ## AdjustableArrowCap.Height property
 
-एरो कैप की ऊंचाई प्राप्त या सेट करता है।
+तीर कैप की ऊँचाई को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public float Height { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एरो कैप की ऊंचाई।
+एरो कैप की ऊँचाई।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [AdjustableArrowCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

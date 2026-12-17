@@ -1,7 +1,7 @@
 ---
-title: FrameDimension.Page
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FrameDimension संपत्त. पृष्ठ आयम प्रप्त करत है
+title: "FrameDimension.Page"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FrameDimension प्रॉपर्टी। पेज डाइमेंशन को प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.imaging/framedimension/page/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing.imaging/framedimension/page/
 public static FrameDimension Page { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FrameDimension](../)
-* नाम स्थान [System.Drawing.Imaging](../../framedimension/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

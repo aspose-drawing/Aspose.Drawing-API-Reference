@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Information
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemIcons संपत्त. एक ह जत हैIcon ऑब्जेक्ट जसमें सस्टम सूचन आइकन WIN32 IDI_INFORMATION है
+title: "SystemIcons.Information"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemIcons प्रॉपर्टी। एक Icon ऑब्जेक्ट प्राप्त करता है जिसमें सिस्टम सूचना आइकन WIN32 IDI_INFORMATION शामिल है"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/systemicons/information/
 ---
 ## SystemIcons.Information property
 
-एक हो जाता हैIcon ऑब्जेक्ट जिसमें सिस्टम सूचना आइकन (WIN32: IDI_INFORMATION) है।
+सिस्टम सूचना आइकन (WIN32: IDI_INFORMATION) वाला एक Icon ऑब्जेक्ट प्राप्त करता है।
 
 ```csharp
 public static Icon Information { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एकIcon ऑब्जेक्ट जिसमें सिस्टम सूचना आइकन है।
+सिस्टम सूचना आइकन शामिल करने वाला एक Icon ऑब्जेक्ट।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* नाम स्थान [System.Drawing](../../systemicons/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

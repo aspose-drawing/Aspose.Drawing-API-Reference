@@ -1,14 +1,14 @@
 ---
-title: Class ColorPalette
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.ColorPalette कक्ष. रंग पैलेट बनने वले रंगं क एक सरण क परभषत करत है रंग 32बट ARGB रंग हैं इनहेरट करने यग्य नहं.
+title: "क्लास ColorPalette"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.ColorPalette class. एक रंग पैलेट बनाते हुए रंगों की एक एरे को परिभाषित करता है। रंग 32bit ARGB रंग हैं। विरासत में नहीं ले सकता।"
 type: docs
-weight: 660
+weight: 650
 url: /hi/net/system.drawing.imaging/colorpalette/
 ---
 ## ColorPalette class
 
-रंग पैलेट बनाने वाले रंगों की एक सरणी को परिभाषित करता है। रंग 32-बिट ARGB रंग हैं। इनहेरिट करने योग्य नहीं.
+एक रंग पैलेट बनाते हुए रंगों की एक सरणी को परिभाषित करता है। रंग 32-बिट ARGB रंग हैं। विरासत में नहीं मिलते।
 
 ```csharp
 public sealed class ColorPalette
@@ -18,12 +18,12 @@ public sealed class ColorPalette
 
 | नाम | विवरण |
 | --- | --- |
-| [Entries](../../system.drawing.imaging/colorpalette/entries/) { get; } | की एक सरणी प्राप्त करता हैColor संरचनाएं. |
-| [Flags](../../system.drawing.imaging/colorpalette/flags/) { get; } | एक मान प्राप्त करता है जो निर्दिष्ट करता है कि रंगों की सरणी में रंग जानकारी की व्याख्या कैसे करें। |
+| [Entries](../../system.drawing.imaging/colorpalette/entries/) { get; } | Color संरचनाओं की एक सरणी प्राप्त करता है। |
+| [Flags](../../system.drawing.imaging/colorpalette/flags/) { get; } | रंगों की सरणी में रंग जानकारी की व्याख्या कैसे की जाए, यह निर्दिष्ट करने वाला मान प्राप्त करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

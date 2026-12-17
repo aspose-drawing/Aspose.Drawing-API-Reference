@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.DpiX
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: MetafileHeader संपत्त. संबद्ध क क्षैतज रज़ल्यूशन डट्स प्रत इंच में प्रप्त करत हैMetafile .
+title: "MetafileHeader.DpiX"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "MetafileHeader प्रॉपर्टी। संबंधित Metafile की क्षैतिज रेज़ोल्यूशन को डॉट्स प्रति इंच में प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.imaging/metafileheader/dpix/
 ---
 ## MetafileHeader.DpiX property
 
-संबद्ध का क्षैतिज रिज़ॉल्यूशन डॉट्स प्रति इंच में प्राप्त करता है[`Metafile`](../../metafile/) .
+संबंधित [`Metafile`](../../metafile/) की क्षैतिज रेज़ोल्यूशन को डॉट्स प्रति इंच में प्राप्त करता है।
 
 ```csharp
 public float DpiX { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetafileHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafileheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

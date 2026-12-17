@@ -1,14 +1,14 @@
 ---
-title: PointF.op_Subtraction
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PointF तरक. अनुवद करत हैPointF कस दए गए के नकरत्मक द्वरSize .
+title: "PointF.op_Subtraction"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PointF method. दिए गए Size के नकारात्मक द्वारा एक PointF को स्थानांतरित करता है।"
 type: docs
 weight: 140
 url: /hi/net/system.drawing/pointf/op_subtraction/
 ---
 ## operator - {#op_subtraction}
 
-अनुवाद करता है[`PointF`](../) किसी दिए गए के नकारात्मक द्वारा[`Size`](../../size/) .
+एक [`PointF`](../) को दिए गए [`Size`](../../size/) के नकारात्मक द्वारा स्थानांतरित करता है।
 
 ```csharp
 public static PointF operator -(PointF pt, Size sz)
@@ -16,25 +16,25 @@ public static PointF operator -(PointF pt, Size sz)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pt | PointF | [`PointF`](../) जमा करना। |
-| sz | Size | [`Size`](../../size/) जमा करना |
+| pt | PointF | जोड़ने के लिए [`PointF`](../)। |
+| sz | Size | जोड़ने के लिए [`Size`](../../size/) |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-[`PointF`](../) यह अनुवाद ऑपरेशन का परिणाम है।
+वह [`PointF`](../) जो स्थानांतरण ऑपरेशन का परिणाम है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator - {#op_subtraction_1}
 
-अनुवाद करता है[`PointF`](../) किसी दिए गए के नकारात्मक द्वारा[`SizeF`](../../sizef/) .
+एक [`PointF`](../) को दिए गए [`SizeF`](../../sizef/) के नकारात्मक द्वारा स्थानांतरित करता है।
 
 ```csharp
 public static PointF operator -(PointF pt, SizeF sz)
@@ -42,18 +42,18 @@ public static PointF operator -(PointF pt, SizeF sz)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pt | PointF | [`PointF`](../) जमा करना। |
-| sz | SizeF | [`SizeF`](../../sizef/) जमा करना |
+| pt | PointF | जोड़ने के लिए [`PointF`](../)। |
+| sz | SizeF | जोड़ने के लिए [`SizeF`](../../sizef/) |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-[`PointF`](../) यह अनुवाद ऑपरेशन का परिणाम है।
+वह [`PointF`](../) जो स्थानांतरण ऑपरेशन का परिणाम है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

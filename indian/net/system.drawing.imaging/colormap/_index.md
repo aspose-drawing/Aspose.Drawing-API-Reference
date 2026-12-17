@@ -1,35 +1,35 @@
 ---
-title: Class ColorMap
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.ColorMap कक्ष. रंगं क परवर्तत करने के लए मनचत्र क परभषत करत है के कई तरकेImageAttributes रंगरमैप तलक क उपयग करके वर्ग एडजस्ट छव रंग ज क एक सरण हैColorMap संरचनएं वरसत में नहं
+title: "क्लास ColorMap"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.ColorMap क्लास। रंगों को परिवर्तित करने के लिए एक मैप परिभाषित करती है। ImageAttributes क्लास की कई विधियां रंग-रीमैप टेबल का उपयोग करके इमेज रंगों को समायोजित करती हैं, जो ColorMap संरचनाओं की एक एरे है। इनहेरिटेबल नहीं है।"
 type: docs
-weight: 630
+weight: 620
 url: /hi/net/system.drawing.imaging/colormap/
 ---
 ## ColorMap class
 
-रंगों को परिवर्तित करने के लिए मानचित्र को परिभाषित करता है। के कई तरीकेImageAttributes रंग-रीमैप तालिका का उपयोग करके वर्ग एडजस्ट छवि रंग, जो कि एक सरणी हैColorMap संरचनाएं। विरासत में नहीं।
+रंगों को परिवर्तित करने के लिए एक मैप परिभाषित करता है। ImageAttributes क्लास की कई विधियाँ रंग‑रीमैप टेबल का उपयोग करके इमेज रंगों को समायोजित करती हैं, जो ColorMap संरचनाओं की एक एरे है। विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class ColorMap
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [ColorMap](colormap/)() | का एक नया उदाहरण प्रारंभ करता है`ColorMap` कक्षा। |
+| [ColorMap](colormap/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [NewColor](../../system.drawing.imaging/colormap/newcolor/) { get; set; } | नया हो जाता है या सेट करता हैColor संरचना जिसमें कनवर्ट करना है. |
-| [OldColor](../../system.drawing.imaging/colormap/oldcolor/) { get; set; } | मौजूदा को प्राप्त या सेट करता हैColor परिवर्तित करने के लिए संरचना। |
+| [NewColor](../../system.drawing.imaging/colormap/newcolor/) { get; set; } | जिस नए Color संरचना में परिवर्तित करना है, उसे प्राप्त या सेट करता है। |
+| [OldColor](../../system.drawing.imaging/colormap/oldcolor/) { get; set; } | जिस मौजूदा Color संरचना को परिवर्तित किया जाना है, उसे प्राप्त या सेट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

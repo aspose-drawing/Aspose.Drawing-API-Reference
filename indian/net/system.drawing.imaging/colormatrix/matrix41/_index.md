@@ -1,23 +1,23 @@
 ---
-title: ColorMatrix.Matrix41
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorMatrix संपत्त. तत्व क चथ पंक्त और इसके पहले कलम में प्रप्त य सेट करत हैT.ColorMatrix .
+title: "ColorMatrix.Matrix41"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorMatrix प्रॉपर्टी। इस T.ColorMatrix की चौथी पंक्ति और पहले कॉलम पर तत्व को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 240
 url: /hi/net/system.drawing.imaging/colormatrix/matrix41/
 ---
 ## ColorMatrix.Matrix41 property
 
-तत्व को चौथी पंक्ति और इसके पहले कॉलम में प्राप्त या सेट करता हैT:.ColorMatrix .
+इस T:.ColorMatrix की चौथी पंक्ति और पहला स्तंभ में तत्व को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public float Matrix41 { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorMatrix](../)
-* नाम स्थान [System.Drawing.Imaging](../../colormatrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

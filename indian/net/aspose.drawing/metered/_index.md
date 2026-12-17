@@ -1,37 +1,37 @@
 ---
-title: Class Metered
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Aspose.Drawing.Metered कक्ष. मटर्ड कुंज सेट करने के तरके प्रदन करत है
+title: "क्लास Metered"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Aspose.Drawing.Metered क्लास. मीटर की सेट करने के लिए मेथड्स प्रदान करती है"
 type: docs
-weight: 20
+weight: 870
 url: /hi/net/aspose.drawing/metered/
 ---
 ## Metered class
 
-मीटर्ड कुंजी सेट करने के तरीके प्रदान करता है।
+मीटर की कुंजी सेट करने के लिए मेथड प्रदान करता है।
 
 ```csharp
 public sealed class Metered : IDisposable
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [Metered](metered/)() | का एक नया उदाहरण प्रारंभ करता है`Metered` वर्ग. |
+| [Metered](metered/)() | `Metered` क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Dispose](../../aspose.drawing/metered/dispose/)() | अप्रबंधित संसाधनों को मुक्त करने, जारी करने या रीसेट करने से संबंधित एप्लिकेशन-परिभाषित कार्य करता है। |
-| [SetMeteredKey](../../aspose.drawing/metered/setmeteredkey/)(string, string) | सार्वजनिक और निजी कुंजी सेट करता है |
+| [Dispose](../../aspose.drawing/metered/dispose/)() | अनुप्रयोग-परिभाषित कार्यों को निष्पादित करता है जो अनमैनेज्ड संसाधनों को मुक्त करने, जारी करने या रीसेट करने से संबंधित होते हैं। |
+| [SetMeteredKey](../../aspose.drawing/metered/setmeteredkey/)(string, string) | मीटर सार्वजनिक और निजी कुंजी सेट करता है। |
 | static [GetConsumptionCredit](../../aspose.drawing/metered/getconsumptioncredit/)() | उपभोग क्रेडिट प्राप्त करता है। |
 | static [GetConsumptionQuantity](../../aspose.drawing/metered/getconsumptionquantity/)() | उपभोग फ़ाइल आकार प्राप्त करता है। |
 
-### उदाहरण
+## उदाहरण
 
-इस उदाहरण में, मीटर्ड सार्वजनिक और निजी कुंजी सेट करने का प्रयास किया जाएगा
+इस उदाहरण में, मीटर सार्वजनिक और निजी कुंजी सेट करने का प्रयास किया जाएगा।
 
 ```csharp
 [C#]
@@ -46,16 +46,16 @@ Dim matered As Metered = New Metered
 matered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
-घटक जार फ़ाइल:
+घटक jar फ़ाइल:
 
 ```csharp
 Metered matered = new Metered();
 matered.setMeteredKey("PublicKey", "PrivateKey");
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [Aspose.Drawing](../../aspose.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
 
 

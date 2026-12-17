@@ -1,23 +1,23 @@
 ---
-title: ImageFormat.Icon
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageFormat संपत्त. वंडज आइकन छव प्ररूप प्रप्त करत है
+title: "ImageFormat.Icon"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageFormat प्रॉपर्टी। Windows आइकन इमेज फ़ॉर्मेट प्राप्त करता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.imaging/imageformat/icon/
 ---
 ## ImageFormat.Icon property
 
-विंडोज आइकन छवि प्रारूप प्राप्त करता है।
+Windows आइकन इमेज फ़ॉर्मेट प्राप्त करता है।
 
 ```csharp
 public static ImageFormat Icon { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageFormat](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

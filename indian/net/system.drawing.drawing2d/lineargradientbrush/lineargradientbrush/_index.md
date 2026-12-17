@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.LinearGradientBrush
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: LinearGradientBrush नर्मत. क एक नय उदहरण प्ररंभ करत हैLinearGradientBrush वर्ग नर्दष्ट बंदुओं और रंगं के सथ
+title: "LinearGradientBrush.LinearGradientBrush"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "LinearGradientBrush कंस्ट्रक्टर। निर्दिष्ट बिंदुओं और रंगों के साथ LinearGradientBrush क्लास का नया इंस्टेंस प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ---
 ## LinearGradientBrush(PointF, PointF, Color, Color) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearGradientBrush`](../) वर्ग निर्दिष्ट बिंदुओं और रंगों के साथ।
+निर्दिष्ट बिंदुओं और रंगों के साथ [`LinearGradientBrush`](../) क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public LinearGradientBrush(PointF point1, PointF point2, Color color1, Color color2)
@@ -16,24 +16,24 @@ public LinearGradientBrush(PointF point1, PointF point2, Color color1, Color col
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| point1 | PointF | एPointF संरचना जो रैखिक ढाल के शुरुआती बिंदु का प्रतिनिधित्व करती है। |
-| point2 | PointF | एPointF संरचना जो रैखिक ढाल के अंत बिंदु का प्रतिनिधित्व करती है। |
-| color1 | Color | एColor संरचना जो रैखिक ढाल के शुरुआती रंग का प्रतिनिधित्व करती है। |
-| color2 | Color | एColor संरचना जो रैखिक ढाल के अंतिम रंग का प्रतिनिधित्व करती है। |
+| point1 | PointF | एक PointF स्ट्रक्चर जो रैखिक ग्रेडिएंट के प्रारंभ बिंदु को दर्शाता है। |
+| point2 | PointF | एक PointF स्ट्रक्चर जो रैखिक ग्रेडिएंट के समाप्ति बिंदु को दर्शाता है। |
+| color1 | Color | एक Color संरचना जो रैखिक ग्रेडिएंट के प्रारंभिक रंग का प्रतिनिधित्व करती है। |
+| color2 | Color | एक Color संरचना जो रैखिक ग्रेडिएंट के अंतिम रंग का प्रतिनिधित्व करती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Point, Point, Color, Color) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearGradientBrush`](../) वर्ग निर्दिष्ट बिंदुओं और रंगों के साथ।
+निर्दिष्ट बिंदुओं और रंगों के साथ [`LinearGradientBrush`](../) क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public LinearGradientBrush(Point point1, Point point2, Color color1, Color color2)
@@ -41,24 +41,24 @@ public LinearGradientBrush(Point point1, Point point2, Color color1, Color color
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| point1 | Point | एPoint संरचना जो रैखिक ढाल के शुरुआती बिंदु का प्रतिनिधित्व करती है। |
-| point2 | Point | एPoint संरचना जो रैखिक ढाल के अंत बिंदु का प्रतिनिधित्व करती है। |
-| color1 | Color | एColor संरचना जो रैखिक ढाल के शुरुआती रंग का प्रतिनिधित्व करती है। |
-| color2 | Color | एColor संरचना जो रैखिक ढाल के अंतिम रंग का प्रतिनिधित्व करती है। |
+| point1 | Point | एक Point संरचना जो रैखिक ग्रेडिएंट के प्रारंभिक बिंदु का प्रतिनिधित्व करती है। |
+| point2 | Point | एक Point संरचना जो रैखिक ग्रेडिएंट के अंतिम बिंदु का प्रतिनिधित्व करती है। |
+| color1 | Color | एक Color संरचना जो रैखिक ग्रेडिएंट के प्रारंभिक रंग का प्रतिनिधित्व करती है। |
+| color2 | Color | एक Color संरचना जो रैखिक ग्रेडिएंट के अंतिम रंग का प्रतिनिधित्व करती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../../system.drawing/point/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, LinearGradientMode) {#constructor_7}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearGradientBrush`](../) एक आयत पर आधारित वर्ग, शुरू और समाप्त होने वाले रंग, और एक ओरिएंटेशन मोड।
+एक आयत, प्रारंभिक और अंतिम रंग, तथा अभिविन्यास मोड के आधार पर [`LinearGradientBrush`](../) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, 
@@ -67,25 +67,25 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | एRectangleF संरचना जो रैखिक ढाल की सीमा को निर्दिष्ट करती है। |
-| color1 | Color | एColor संरचना जो ढाल के लिए शुरुआती रंग का प्रतिनिधित्व करती है। |
-| color2 | Color | एColorसंरचना जो ढाल के लिए अंतिम रंग का प्रतिनिधित्व करती है। |
-| linearGradientMode | LinearGradientMode | एLinearGradientMode एन्यूमरेशन एलिमेंट जो ग्रेडिएंट के ओरिएंटेशन को निर्दिष्ट करता है। ओरिएंटेशन ग्रेडिएंट के शुरुआती और अंतिम बिंदुओं को निर्धारित करता है। उदाहरण के लिए, LinearGradientMode.ForwardDiagonal निर्दिष्ट करता है कि प्रारंभिक बिंदु आयत का ऊपरी-बाएँ कोना है और अंत बिंदु आयत का निचला-दायाँ कोना है। |
+| rect | RectangleF | एक RectangleF संरचना जो रैखिक ग्रेडिएंट की सीमाएँ निर्दिष्ट करती है। |
+| color1 | Color | एक Color संरचना जो ग्रेडिएंट के प्रारंभिक रंग का प्रतिनिधित्व करती है। |
+| color2 | Color | एक Color संरचना जो ग्रेडिएंट के अंतिम रंग का प्रतिनिधित्व करती है। |
+| linearGradientMode | LinearGradientMode | एक LinearGradientMode enumeration तत्व जो ग्रेडिएंट के अभिविन्यास को निर्दिष्ट करता है। अभिविन्यास ग्रेडिएंट के प्रारंभिक और अंतिम बिंदुओं को निर्धारित करता है। उदाहरण के लिए, LinearGradientMode.ForwardDiagonal यह निर्दिष्ट करता है कि प्रारंभिक बिंदु आयत के ऊपर-बाएँ कोने में है और अंतिम बिंदु नीचे-दाएँ कोने में है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * struct [Color](../../../system.drawing/color/)
 * enum [LinearGradientMode](../../lineargradientmode/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, LinearGradientMode) {#constructor_4}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearGradientBrush`](../) वर्ग एक आयत के आधार पर, प्रारंभ और समाप्त रंग, और अभिविन्यास।
+एक आयत, प्रारंभिक और अंतिम रंग, तथा अभिविन्यास के आधार पर [`LinearGradientBrush`](../) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, 
@@ -94,25 +94,25 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | एRectangle संरचना जो रैखिक ढाल की सीमा को निर्दिष्ट करती है। |
-| color1 | Color | एColor संरचना जो ढाल के लिए शुरुआती रंग का प्रतिनिधित्व करती है। |
-| color2 | Color | एColorसंरचना जो ढाल के लिए अंतिम रंग का प्रतिनिधित्व करती है। |
-| linearGradientMode | LinearGradientMode | एLinearGradientMode एन्यूमरेशन एलिमेंट जो ग्रेडिएंट के ओरिएंटेशन को निर्दिष्ट करता है। ओरिएंटेशन ग्रेडिएंट के शुरुआती और अंतिम बिंदुओं को निर्धारित करता है। उदाहरण के लिए, LinearGradientMode.ForwardDiagonal निर्दिष्ट करता है कि प्रारंभिक बिंदु आयत का ऊपरी-बाएँ कोने है और अंत बिंदु आयत का निचला-दायाँ कोना है। |
+| rect | Rectangle | एक Rectangle संरचना जो रैखिक ग्रेडिएंट की सीमाएँ निर्दिष्ट करती है। |
+| color1 | Color | एक Color संरचना जो ग्रेडिएंट के प्रारंभिक रंग का प्रतिनिधित्व करती है। |
+| color2 | Color | एक Color संरचना जो ग्रेडिएंट के अंतिम रंग का प्रतिनिधित्व करती है। |
+| linearGradientMode | LinearGradientMode | एक LinearGradientMode enumeration तत्व जो ग्रेडिएंट के अभिविन्यास को निर्दिष्ट करता है। अभिविन्यास ग्रेडिएंट के प्रारंभिक और अंतिम बिंदुओं को निर्धारित करता है। उदाहरण के लिए, LinearGradientMode.ForwardDiagonal यह निर्दिष्ट करता है कि प्रारंभिक बिंदु आयत के ऊपर-बाएँ कोने में है और अंतिम बिंदु नीचे-दाएँ कोने में है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * struct [Color](../../../system.drawing/color/)
 * enum [LinearGradientMode](../../lineargradientmode/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float) {#constructor_5}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearGradientBrush`](../)एक आयत के आधार पर वर्ग, शुरू और समाप्त रंग, और एक ओरिएंटेशन कोण।
+एक आयत, प्रारंभिक और अंतिम रंग, तथा अभिविन्यास कोण के आधार पर [`LinearGradientBrush`](../) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle)
@@ -120,24 +120,24 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float an
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | एRectangleF संरचना जो रैखिक ढाल की सीमा को निर्दिष्ट करती है। |
-| color1 | Color | एColor संरचना जो ढाल के लिए शुरुआती रंग का प्रतिनिधित्व करती है। |
-| color2 | Color | एColorसंरचना जो ढाल के लिए अंतिम रंग का प्रतिनिधित्व करती है। |
-| angle | Single | ग्रेडिएंट की ओरिएंटेशन लाइन के x-अक्ष से दक्षिणावर्त डिग्री में मापा गया कोण। |
+| rect | RectangleF | एक RectangleF संरचना जो रैखिक ग्रेडिएंट की सीमाएँ निर्दिष्ट करती है। |
+| color1 | Color | एक Color संरचना जो ग्रेडिएंट के प्रारंभिक रंग का प्रतिनिधित्व करती है। |
+| color2 | Color | एक Color संरचना जो ग्रेडिएंट के अंतिम रंग का प्रतिनिधित्व करती है। |
+| angle | Single | ग्रेडिएंट की अभिविन्यास रेखा का कोण, जो x-अक्ष से घड़ी की दिशा में डिग्री में मापा जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float, bool) {#constructor_6}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearGradientBrush`](../)एक आयत के आधार पर वर्ग, शुरू और समाप्त रंग, और एक ओरिएंटेशन कोण।
+एक आयत, प्रारंभिक और अंतिम रंग, तथा अभिविन्यास कोण के आधार पर [`LinearGradientBrush`](../) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle, 
@@ -146,25 +146,25 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float an
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | एRectangleF संरचना जो रैखिक ढाल की सीमा को निर्दिष्ट करती है। |
-| color1 | Color | एColor संरचना जो ढाल के लिए शुरुआती रंग का प्रतिनिधित्व करती है। |
-| color2 | Color | एColorसंरचना जो ढाल के लिए अंतिम रंग का प्रतिनिधित्व करती है। |
-| angle | Single | ग्रेडिएंट की ओरिएंटेशन लाइन के x-अक्ष से दक्षिणावर्त डिग्री में मापा गया कोण। |
-| isAngleScaleable | Boolean | यह निर्दिष्ट करने के लिए सही पर सेट करें कि कोण इससे जुड़े ट्रांसफ़ॉर्म से प्रभावित हैLinearGradientBrush; अन्यथा झूठा। |
+| rect | RectangleF | एक RectangleF संरचना जो रैखिक ग्रेडिएंट की सीमाएँ निर्दिष्ट करती है। |
+| color1 | Color | एक Color संरचना जो ग्रेडिएंट के प्रारंभिक रंग का प्रतिनिधित्व करती है। |
+| color2 | Color | एक Color संरचना जो ग्रेडिएंट के अंतिम रंग का प्रतिनिधित्व करती है। |
+| angle | Single | ग्रेडिएंट की अभिविन्यास रेखा का कोण, जो x-अक्ष से घड़ी की दिशा में डिग्री में मापा जाता है। |
+| isAngleScaleable | Boolean | true सेट करें यह निर्दिष्ट करने के लिए कि इस LinearGradientBrush से जुड़े ट्रांसफ़ॉर्म द्वारा कोण प्रभावित होता है; अन्यथा, false। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearGradientBrush`](../)एक आयत के आधार पर वर्ग, शुरू और समाप्त रंग, और एक ओरिएंटेशन कोण।
+एक आयत, प्रारंभिक और अंतिम रंग, तथा अभिविन्यास कोण के आधार पर [`LinearGradientBrush`](../) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle)
@@ -172,24 +172,24 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float ang
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | एRectangle संरचना जो रैखिक ढाल की सीमा को निर्दिष्ट करती है। |
-| color1 | Color | एColor संरचना जो ढाल के लिए शुरुआती रंग का प्रतिनिधित्व करती है। |
-| color2 | Color | एColorसंरचना जो ढाल के लिए अंतिम रंग का प्रतिनिधित्व करती है। |
-| angle | Single | ग्रेडिएंट की ओरिएंटेशन लाइन के x-अक्ष से दक्षिणावर्त डिग्री में मापा गया कोण। |
+| rect | Rectangle | एक Rectangle संरचना जो रैखिक ग्रेडिएंट की सीमाएँ निर्दिष्ट करती है। |
+| color1 | Color | एक Color संरचना जो ग्रेडिएंट के प्रारंभिक रंग का प्रतिनिधित्व करती है। |
+| color2 | Color | एक Color संरचना जो ग्रेडिएंट के अंतिम रंग का प्रतिनिधित्व करती है। |
+| angle | Single | ग्रेडिएंट की अभिविन्यास रेखा का कोण, जो x-अक्ष से घड़ी की दिशा में डिग्री में मापा जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float, bool) {#constructor_3}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearGradientBrush`](../)एक आयत के आधार पर वर्ग, शुरू और समाप्त रंग, और एक ओरिएंटेशन कोण।
+एक आयत, प्रारंभिक और अंतिम रंग, तथा अभिविन्यास कोण के आधार पर [`LinearGradientBrush`](../) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle, 
@@ -198,18 +198,18 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float ang
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | एRectangle संरचना जो रैखिक ढाल की सीमा को निर्दिष्ट करती है। |
-| color1 | Color | एColor संरचना जो ढाल के लिए शुरुआती रंग का प्रतिनिधित्व करती है। |
-| color2 | Color | एColorसंरचना जो ढाल के लिए अंतिम रंग का प्रतिनिधित्व करती है। |
-| angle | Single | ग्रेडिएंट की ओरिएंटेशन लाइन के x-अक्ष से दक्षिणावर्त डिग्री में मापा गया कोण। |
-| isAngleScaleable | Boolean | यह निर्दिष्ट करने के लिए सही पर सेट करें कि कोण इसके साथ जुड़े परिवर्तन से प्रभावित हैLinearGradientBrush; अन्यथा झूठा। |
+| rect | Rectangle | एक Rectangle संरचना जो रैखिक ग्रेडिएंट की सीमाएँ निर्दिष्ट करती है। |
+| color1 | Color | एक Color संरचना जो ग्रेडिएंट के प्रारंभिक रंग का प्रतिनिधित्व करती है। |
+| color2 | Color | एक Color संरचना जो ग्रेडिएंट के अंतिम रंग का प्रतिनिधित्व करती है। |
+| angle | Single | ग्रेडिएंट की अभिविन्यास रेखा का कोण, जो x-अक्ष से घड़ी की दिशा में डिग्री में मापा जाता है। |
+| isAngleScaleable | Boolean | true सेट करें यह निर्दिष्ट करने के लिए कि इस LinearGradientBrush से जुड़े ट्रांसफ़ॉर्म द्वारा कोण प्रभावित होता है; अन्यथा, false। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

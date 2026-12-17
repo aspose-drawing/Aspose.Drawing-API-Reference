@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.WinLogo
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemIcons संपत्त. एक ह जत हैIcon ऑब्जेक्ट जसमें वंडज लग आइकन है WIN32 IDI_WINLOGO.
+title: "SystemIcons.WinLogo"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemIcons property. Windows लोगो आइकन WIN32 IDI_WINLOGO को सम्मिलित करने वाला Icon ऑब्जेक्ट प्राप्त करता है"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/systemicons/winlogo/
 ---
 ## SystemIcons.WinLogo property
 
-एक हो जाता हैIcon ऑब्जेक्ट जिसमें विंडोज लोगो आइकन है (WIN32: IDI_WINLOGO).
+Windows लोगो आइकन (WIN32: IDI_WINLOGO) वाला एक Icon ऑब्जेक्ट प्राप्त करता है।
 
 ```csharp
 public static Icon WinLogo { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एकIcon ऑब्जेक्ट जिसमें विनलोगो आइकन है।
+एक Icon ऑब्जेक्ट जिसमें winlogo आइकन सम्मिलित है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* नाम स्थान [System.Drawing](../../systemicons/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

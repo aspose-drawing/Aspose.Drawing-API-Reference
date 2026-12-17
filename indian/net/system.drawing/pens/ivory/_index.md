@@ -1,28 +1,28 @@
 ---
-title: Pens.Ivory
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. हथदंत प्रप्त करत हैPen .
+title: "Pens.Ivory"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। हाथी दांत Pen प्राप्त करता है"
 type: docs
 weight: 580
 url: /hi/net/system.drawing/pens/ivory/
 ---
 ## Pens.Ivory property
 
-हाथीदांत प्राप्त करता हैPen .
+आइवरी पेन प्राप्त करता है।
 
 ```csharp
 public static Pen Ivory { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-हाथी दांतPen .
+यह हाथी दांत Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

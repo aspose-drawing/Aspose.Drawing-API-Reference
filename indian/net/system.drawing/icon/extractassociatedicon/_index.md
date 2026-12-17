@@ -1,14 +1,14 @@
 ---
-title: Icon.ExtractAssociatedIcon
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Icon तरक. एक छव क एक आइकन प्रतनधत्व देत है ज नर्दष्ट फ़इल में नहत है
+title: "Icon.ExtractAssociatedIcon"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Icon मेथड। निर्दिष्ट फ़ाइल में मौजूद छवि का आइकन प्रतिनिधित्व लौटाता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/icon/extractassociatedicon/
 ---
 ## Icon.ExtractAssociatedIcon method
 
-एक छवि का एक आइकन प्रतिनिधित्व देता है जो निर्दिष्ट फ़ाइल में निहित है।
+निर्दिष्ट फ़ाइल में मौजूद छवि का आइकन प्रतिनिधित्व लौटाता है।
 
 ```csharp
 public static Icon ExtractAssociatedIcon(string filePath)
@@ -16,16 +16,16 @@ public static Icon ExtractAssociatedIcon(string filePath)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| filePath | String | छवि वाली फ़ाइल का पथ। |
+| filePath | String | फ़ाइल का वह पथ जो एक छवि रखता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Icon छवि का प्रतिनिधित्व जो निर्दिष्ट फ़ाइल में निहित है।
+निर्दिष्ट फ़ाइल में मौजूद छवि का आइकन प्रतिनिधित्व।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

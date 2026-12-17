@@ -1,14 +1,14 @@
 ---
-title: Rectangle.FromLTRB
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. एक बनत हैRectangle नर्दष्ट बढ़त स्थनं के सथ संरचन.
+title: "Rectangle.FromLTRB"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle विधि। निर्दिष्ट किनारा स्थितियों के साथ एक Rectangle संरचना बनाता है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/rectangle/fromltrb/
 ---
 ## Rectangle.FromLTRB method
 
-एक बनाता हैRectangle निर्दिष्ट बढ़त स्थानों के साथ संरचना.
+निर्दिष्ट किनारे स्थानों के साथ एक Rectangle संरचना बनाता है।
 
 ```csharp
 public static Rectangle FromLTRB(int left, int top, int right, int bottom)
@@ -16,19 +16,19 @@ public static Rectangle FromLTRB(int left, int top, int right, int bottom)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Int32 | इसके ऊपरी-बाएँ कोने का x-निर्देशांकRectangle संरचना। |
-| top | Int32 | इसके ऊपरी-बाएँ कोने का y-निर्देशांकRectangle संरचना। |
-| right | Int32 | इसके निचले-दाएं कोने का x-निर्देशांकRectangle संरचना। |
-| bottom | Int32 | इसके निचले-दाएं कोने का y-निर्देशांकRectangle संरचना। |
+| बाएँ | Int32 | इस Rectangle संरचना के ऊपर-बाएँ कोने का x-निर्देशांक। |
+| ऊपर | Int32 | इस Rectangle संरचना के ऊपर-बाएँ कोने का y-निर्देशांक। |
+| दाएँ | Int32 | इस Rectangle संरचना के नीचे-दाएँ कोने का x-निर्देशांक। |
+| नीचे | Int32 | इस Rectangle संरचना के नीचे-दाएँ कोने का y-निर्देशांक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-नईRectangle कि यह विधि बनाती है।
+यह विधि द्वारा बनाई गई नई Rectangle।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

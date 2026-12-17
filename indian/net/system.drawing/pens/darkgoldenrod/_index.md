@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkGoldenrod
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. डर्क गल्डनरड प्रप्त करत हैPen .
+title: "Pens.DarkGoldenrod"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है यह डार्क गोल्डनरॉड पेन"
 type: docs
 weight: 240
 url: /hi/net/system.drawing/pens/darkgoldenrod/
 ---
 ## Pens.DarkGoldenrod property
 
-डार्क गोल्डनरोड प्राप्त करता हैPen .
+गहरा गोल्डनरॉड पेन प्राप्त करता है।
 
 ```csharp
 public static Pen DarkGoldenrod { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-डार्क गोल्डनरोडPen .
+यह डार्क गोल्डनरॉड पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

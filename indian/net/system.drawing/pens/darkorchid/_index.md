@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkOrchid
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. डर्क आर्कड प्रप्त करत हैPen .
+title: "Pens.DarkOrchid"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। डार्क ऑर्चिड पेन प्राप्त करता है"
 type: docs
 weight: 310
 url: /hi/net/system.drawing/pens/darkorchid/
 ---
 ## Pens.DarkOrchid property
 
-डार्क आर्किड प्राप्त करता हैPen .
+गहरा ऑर्किड पेन प्राप्त करता है।
 
 ```csharp
 public static Pen DarkOrchid { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-डार्क ऑर्किडPen .
+यह डार्क ऑर्चिड पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

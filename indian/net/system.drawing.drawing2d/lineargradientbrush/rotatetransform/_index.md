@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.RotateTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: LinearGradientBrush तरक. नर्दष्ट रश द्वर स्थनय ज्यमतय परवर्तन क घुमत है यह वध रटेशन क परवर्तन के लए पूर्ववत करत है
+title: "LinearGradientBrush.RotateTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "LinearGradientBrush मेथड। स्थानीय ज्यामितीय ट्रांसफ़ॉर्म को निर्दिष्ट मात्रा से घुमाता है। यह मेथड घुमाव को ट्रांसफ़ॉर्म के पहले जोड़ता है।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing.drawing2d/lineargradientbrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-निर्दिष्ट राशि द्वारा स्थानीय ज्यामितीय परिवर्तन को घुमाता है। यह विधि रोटेशन को परिवर्तन के लिए पूर्ववत करती है।
+स्थानीय ज्यामितीय रूपांतरण को निर्दिष्ट मात्रा से घुमाता है। यह विधि घूर्णन को रूपांतरण के पहले जोड़ती है।
 
 ```csharp
 public void RotateTransform(float angle)
@@ -18,17 +18,17 @@ public void RotateTransform(float angle)
 | --- | --- | --- |
 | angle | Single | घूर्णन का कोण। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-निर्दिष्ट क्रम में निर्दिष्ट राशि द्वारा स्थानीय ज्यामितीय परिवर्तन को घुमाता है।
+निर्दिष्ट क्रम में निर्दिष्ट मात्रा द्वारा स्थानीय ज्यामितीय रूपांतरण को घुमाता है।
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
@@ -37,13 +37,13 @@ public void RotateTransform(float angle, MatrixOrder order)
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
 | angle | Single | घूर्णन का कोण। |
-| order | MatrixOrder | एMatrixOrder यह निर्दिष्ट करता है कि रोटेशन मैट्रिक्स को जोड़ना है या नहीं। |
+| order | MatrixOrder | एक MatrixOrder जो यह निर्धारित करता है कि घूर्णन मैट्रिक्स को जोड़ना है या पहले जोड़ना है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Inflate
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. नर्दष्ट क एक बढ़ हुई प्रत बनत है और लटत हैRectangleF structure. प्रत नर्दष्ट रश से फुलय जत है मूल आयत अपरवर्तत रहत है
+title: "RectangleF.Inflate"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF मेथड। निर्दिष्ट RectangleF स्ट्रक्चर की एक फुली हुई कॉपी बनाता और लौटाता है। कॉपी निर्दिष्ट मात्रा से फुली हुई होती है। मूल आयत अपरिवर्तित रहती है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/rectanglef/inflate/
 ---
 ## Inflate(RectangleF, float, float)
 
-निर्दिष्ट की एक बढ़ी हुई प्रति बनाता है और लौटाता हैRectangleF structure. प्रति निर्दिष्ट राशि से फुलाया जाता है। मूल आयत अपरिवर्तित रहता है।
+निर्दिष्ट RectangleF संरचना की एक विस्तारित प्रति बनाता है और लौटाता है। प्रति को निर्दिष्ट मात्रा से विस्तारित किया जाता है। मूल आयत अपरिवर्तित रहती है।
 
 ```csharp
 public static RectangleF Inflate(RectangleF rect, float x, float y)
@@ -16,25 +16,25 @@ public static RectangleF Inflate(RectangleF rect, float x, float y)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF कॉपी किया जाना। यह आयत संशोधित नहीं है। |
-| x | Single | आयत की प्रति को क्षैतिज रूप से फुलाए जाने की मात्रा। |
-| y | Single | आयत की प्रति को लंबवत रूप से फुलाए जाने की मात्रा। |
+| rect | RectangleF | कॉपी की जाने वाली RectangleF। यह आयत संशोधित नहीं की जाती। |
+| x | Single | आयत की प्रति को क्षैतिज रूप से फुलाने की मात्रा। |
+| y | Single | आयत की प्रति को लंबवत रूप से फुलाने की मात्रा। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-फुलाया हुआRectangleF.
+फुली हुई RectangleF।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(float, float) {#inflate}
 
-इसे फुलाता हैRectangleF निर्दिष्ट राशि द्वारा संरचना।
+निर्दिष्ट मात्रा से इस RectangleF संरचना को विस्तारित करता है।
 
 ```csharp
 public void Inflate(float x, float y)
@@ -42,20 +42,20 @@ public void Inflate(float x, float y)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Single | इसे फुलाए जाने की राशिRectangleF संरचना क्षैतिज। |
-| y | Single | इसे फुलाए जाने की राशिRectangleF संरचना लंबवत। |
+| x | Single | इस RectangleF स्ट्रक्चर को क्षैतिज रूप से फुलाने की मात्रा। |
+| y | Single | इस RectangleF स्ट्रक्चर को लंबवत रूप से फुलाने की मात्रा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(SizeF) {#inflate_1}
 
-इसे फुलाता हैRectangleF निर्दिष्ट राशि से.
+निर्दिष्ट मात्रा से इस RectangleF को विस्तारित करता है।
 
 ```csharp
 public void Inflate(SizeF size)
@@ -63,13 +63,13 @@ public void Inflate(SizeF size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| size | SizeF | इस आयत को फुलाने के लिए राशि। |
+| आकार | SizeF | इस आयत को विस्तारित करने की मात्रा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

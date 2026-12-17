@@ -1,23 +1,23 @@
 ---
-title: Rectangle.Empty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle मैदन. एक क प्रतनधत्व करत हैRectangle इसक संपत्तयं के सथ संरचन क छड़ दय गय
+title: "Rectangle.Empty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle field. गुणों को अनइनिशियलाइज़ छोड़कर एक Rectangle संरचना को दर्शाता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/rectangle/empty/
 ---
 ## Rectangle.Empty field
 
-एक का प्रतिनिधित्व करता हैRectangle इसकी संपत्तियों के साथ संरचना को छोड़ दिया गया।
+एक Rectangle संरचना को दर्शाता है जिसकी गुण अनिर्धारित रहे हैं।
 
 ```csharp
 public static readonly Rectangle Empty;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,0 +1,54 @@
+---
+title: "क्लास Metered"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.AsposeDrawing.Metered क्लास। मीटर की सेट करने के लिए मेथड्स प्रदान करता है।"
+type: docs
+weight: 30
+url: /hi/net/system.drawing.asposedrawing/metered/
+---
+## Metered class
+
+मीटर की कुंजी सेट करने के लिए मेथड प्रदान करता है।
+
+```csharp
+public sealed class Metered : IDisposable
+```
+
+## निर्माता
+
+| नाम | विवरण |
+| --- | --- |
+| [Metered](metered/)() | `Metered` क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है। |
+
+## विधियाँ
+
+| नाम | विवरण |
+| --- | --- |
+| [Dispose](../../system.drawing.asposedrawing/metered/dispose/)() | अनुप्रयोग-परिभाषित कार्यों को निष्पादित करता है जो अनमैनेज्ड संसाधनों को मुक्त करने, जारी करने या रीसेट करने से संबंधित होते हैं। |
+| [SetMeteredKey](../../system.drawing.asposedrawing/metered/setmeteredkey/)(string, string) | मीटर सार्वजनिक और निजी कुंजी सेट करता है। |
+| static [GetConsumptionCredit](../../system.drawing.asposedrawing/metered/getconsumptioncredit/)() | उपभोग क्रेडिट प्राप्त करता है। |
+| static [GetConsumptionQuantity](../../system.drawing.asposedrawing/metered/getconsumptionquantity/)() | उपभोग फ़ाइल आकार प्राप्त करता है। |
+
+## उदाहरण
+
+इस उदाहरण में, मीटर सार्वजनिक और निजी कुंजी सेट करने का प्रयास किया जाएगा।
+
+```csharp
+[C#]
+
+Metered matered = new Metered();
+matered.SetMeteredKey("PublicKey", "PrivateKey");
+
+
+[Visual Basic]
+
+Dim matered As Metered = New Metered
+matered.SetMeteredKey("PublicKey", "PrivateKey")
+```
+
+### संबंधित देखें
+
+* namespace [System.Drawing.AsposeDrawing](../../system.drawing.asposedrawing/)
+* assembly [Aspose.Drawing](../../)
+
+

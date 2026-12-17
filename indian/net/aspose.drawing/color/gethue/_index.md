@@ -1,0 +1,27 @@
+---
+title: "Color.GetHue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color method. इस Color संरचना के लिए huesaturationbrightness HSB hue मान डिग्री में प्राप्त करता है"
+type: docs
+weight: 1580
+url: /hi/net/aspose.drawing/color/gethue/
+---
+## Color.GetHue method
+
+इस Color संरचना के लिए ह्यू-सैचुरेशन-ब्राइटनेस (HSB) ह्यू मान, डिग्री में, प्राप्त करता है।
+
+```csharp
+public float GetHue()
+```
+
+### रिटर्न मान
+
+इस Color का ह्यू, डिग्री में। ह्यू को डिग्री में मापा जाता है, 0.0 से 360.0 तक, HSB रंग स्थान में।
+
+### संबंधित देखें
+
+* struct [Color](../)
+* namespace [Aspose.Drawing](../../color/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

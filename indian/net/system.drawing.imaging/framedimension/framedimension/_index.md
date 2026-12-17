@@ -1,14 +1,14 @@
 ---
-title: FrameDimension.FrameDimension
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FrameDimension नर्मत. क एक नय उदहरण प्ररंभ करत हैFrameDimension वर्ग नर्दष्ट GUID संरचन क उपयग कर .
+title: "FrameDimension.FrameDimension"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FrameDimension कंस्ट्रक्टर। निर्दिष्ट GUID संरचना का उपयोग करके FrameDimension क्लास का नया इंस्टेंस प्रारंभ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.imaging/framedimension/framedimension/
 ---
 ## FrameDimension constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`FrameDimension`](../) वर्ग निर्दिष्ट GUID संरचना का उपयोग कर .
+निर्दिष्ट GUID संरचना का उपयोग करके [`FrameDimension`](../) क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public FrameDimension(Guid guid)
@@ -16,12 +16,12 @@ public FrameDimension(Guid guid)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| guid | Guid | एक GUID संरचना जिसमें इसके लिए एक GUID हैFrameDimension वस्तु। |
+| guid | Guid | एक GUID संरचना जो इस FrameDimension ऑब्जेक्ट के लिए GUID समाहित करती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FrameDimension](../)
-* नाम स्थान [System.Drawing.Imaging](../../framedimension/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

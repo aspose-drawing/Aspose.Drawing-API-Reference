@@ -1,14 +1,14 @@
 ---
-title: Matrix.Multiply
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix तरक. इसे गुण करत हैMatrix में नर्दष्ट मैट्रक्स द्वरmatrix पैरमटर नर्दष्ट क आगे बढ़करMatrix .
+title: "Matrix.Multiply"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix विधि। इस मैट्रिक्स को मैट्रिक्स पैरामीटर में निर्दिष्ट मैट्रिक्स द्वारा, निर्दिष्ट मैट्रिक्स को पहले जोड़कर, गुणा करता है।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing.drawing2d/matrix/multiply/
 ---
 ## Multiply(Matrix) {#multiply}
 
-इसे गुणा करता हैMatrix में निर्दिष्ट मैट्रिक्स द्वारा*matrix* पैरामीटर, निर्दिष्ट को आगे बढ़ाकरMatrix .
+इस Matrix को *matrix* पैरामीटर में निर्दिष्ट मैट्रिक्स से गुणा करता है, निर्दिष्ट Matrix को पहले जोड़कर।
 
 ```csharp
 public void Multiply(Matrix matrix)
@@ -16,19 +16,19 @@ public void Multiply(Matrix matrix)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | Matrix जिससे यहMatrix गुणा किया जाना है। |
+| matrix | Matrix | यह मैट्रिक्स जिसके द्वारा इस मैट्रिक्स को गुणा किया जाना है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Multiply(Matrix, MatrixOrder) {#multiply_1}
 
-इसे गुणा करता हैMatrix में निर्दिष्ट मैट्रिक्स द्वारा*matrix* पैरामीटर, और इसमें निर्दिष्ट क्रम में*order* पैरामीटर.
+इस Matrix को *matrix* पैरामीटर में निर्दिष्ट मैट्रिक्स से गुणा करता है, और *order* पैरामीटर में निर्दिष्ट क्रम में।
 
 ```csharp
 public void Multiply(Matrix matrix, MatrixOrder order)
@@ -36,14 +36,14 @@ public void Multiply(Matrix matrix, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | Matrix जिससे यहMatrix गुणा किया जाना है। |
-| order | MatrixOrder | MatrixOrder जो गुणन के क्रम का प्रतिनिधित्व करता है। |
+| matrix | Matrix | यह मैट्रिक्स जिसके द्वारा इस मैट्रिक्स को गुणा किया जाना है। |
+| order | MatrixOrder | गुणन के क्रम का प्रतिनिधित्व करने वाला MatrixOrder। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

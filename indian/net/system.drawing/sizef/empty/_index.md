@@ -1,23 +1,23 @@
 ---
-title: SizeF.Empty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF मैदन. ह जत हैSizeF संरचन जसमें ए हैHeight औरWidth 0. क मन
+title: "SizeF.Empty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF field. वह SizeF संरचना प्राप्त करता है जिसकी Height और Width मान 0 है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/sizef/empty/
 ---
 ## SizeF.Empty field
 
-हो जाता हैSizeF संरचना जिसमें ए हैHeight औरWidth 0. का मान
+एक SizeF संरचना प्राप्त करता है जिसकी ऊँचाई और चौड़ाई का मान 0 है।
 
 ```csharp
 public static readonly SizeF Empty;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

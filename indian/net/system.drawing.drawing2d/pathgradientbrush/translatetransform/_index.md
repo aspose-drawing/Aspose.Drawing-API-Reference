@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.TranslateTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PathGradientBrush तरक. नर्दष्ट अनुवद क स्थनय ज्यमतय रूपंतरण पर लगू करत है यह वध अनुवद क रूपंतरण से पहले जड़ देत है
+title: "PathGradientBrush.TranslateTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PathGradientBrush मेथड। निर्दिष्ट अनुवाद को स्थानीय ज्यामितीय ट्रांसफ़ॉर्म पर लागू करता है। यह मेथड अनुवाद को ट्रांसफ़ॉर्म के पहले जोड़ता है"
 type: docs
 weight: 180
 url: /hi/net/system.drawing.drawing2d/pathgradientbrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-निर्दिष्ट अनुवाद को स्थानीय ज्यामितीय रूपांतरण पर लागू करता है। यह विधि अनुवाद को रूपांतरण से पहले जोड़ देती है।
+निर्दिष्ट अनुवाद को स्थानीय ज्यामितीय ट्रांसफ़ॉर्म पर लागू करता है। यह मेथड अनुवाद को ट्रांसफ़ॉर्म के पहले जोड़ता है।
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
@@ -16,20 +16,20 @@ public void TranslateTransform(float dx, float dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | एक्स में अनुवाद का मूल्य। |
-| dy | Single | वाई में अनुवाद का मूल्य। |
+| dx | Single | x में अनुवाद का मान। |
+| dy | Single | y में अनुवाद का मान। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PathGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-निर्दिष्ट अनुवाद को निर्दिष्ट क्रम में स्थानीय ज्यामितीय परिवर्तन पर लागू करता है।
+निर्दिष्ट क्रम में स्थानीय ज्यामितीय ट्रांसफ़ॉर्म पर निर्दिष्ट अनुवाद लागू करता है।
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void TranslateTransform(float dx, float dy, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | एक्स में अनुवाद का मूल्य। |
-| dy | Single | वाई में अनुवाद का मूल्य। |
-| order | MatrixOrder | वह क्रम (प्रीपेंड या अपेंड) जिसमें अनुवाद लागू करना है। |
+| dx | Single | x में अनुवाद का मान। |
+| dy | Single | y में अनुवाद का मान। |
+| order | MatrixOrder | अनुवाद को लागू करने के क्रम (prepend या append)। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [PathGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

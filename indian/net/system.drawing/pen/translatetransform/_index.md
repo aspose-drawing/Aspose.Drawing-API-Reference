@@ -1,14 +1,14 @@
 ---
-title: Pen.TranslateTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen तरक. नर्दष्ट आयमं द्वर स्थनय ज्यमतय परवर्तन क अनुवद करत है यह वध रूपंतरण के लए अनुवद क आगे बढ़त है
+title: "Pen.TranslateTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen मेथड। निर्दिष्ट आयामों द्वारा स्थानीय ज्यामितीय परिवर्तन को ट्रांसलेट करता है। यह मेथड ट्रांसलेशन को परिवर्तन में पहले जोड़ता है।"
 type: docs
 weight: 260
 url: /hi/net/system.drawing/pen/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-निर्दिष्ट आयामों द्वारा स्थानीय ज्यामितीय परिवर्तन का अनुवाद करता है। यह विधि रूपांतरण के लिए अनुवाद को आगे बढ़ाती है।
+निर्दिष्ट आयामों द्वारा स्थानीय ज्यामितीय परिवर्तन को ट्रांसलेट करता है। यह मेथड ट्रांसलेशन को परिवर्तन के आगे जोड़ता है।
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
@@ -16,20 +16,20 @@ public void TranslateTransform(float dx, float dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | एक्स में अनुवाद का मूल्य। |
-| dy | Single | वाई में अनुवाद का मूल्य। |
+| dx | Single | x में अनुवाद का मान। |
+| dy | Single | y में अनुवाद का मान। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-निर्दिष्ट क्रम में निर्दिष्ट आयामों द्वारा स्थानीय ज्यामितीय परिवर्तन का अनुवाद करता है।
+निर्दिष्ट क्रम में निर्दिष्ट आयामों द्वारा स्थानीय ज्यामितीय परिवर्तन को ट्रांसलेट करता है।
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void TranslateTransform(float dx, float dy, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | एक्स में अनुवाद का मूल्य। |
-| dy | Single | वाई में अनुवाद का मूल्य। |
-| order | MatrixOrder | वह क्रम (प्रीपेंड या अपेंड) जिसमें अनुवाद लागू करना है। |
+| dx | Single | x में अनुवाद का मान। |
+| dy | Single | y में अनुवाद का मान। |
+| order | MatrixOrder | अनुवाद को लागू करने के क्रम (prepend या append)। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

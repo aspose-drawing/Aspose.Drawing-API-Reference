@@ -1,23 +1,23 @@
 ---
-title: Metafile.Height
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metafile संपत्त. इसक ऊंचई पक्सेल में प्रप्त करत हैMetafile .
+title: "Metafile.Height"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metafile प्रॉपर्टी। इस Metafile की पिक्सेल में ऊँचाई प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.imaging/metafile/height/
 ---
 ## Metafile.Height property
 
-इसकी ऊंचाई पिक्सेल में प्राप्त करता हैMetafile .
+इस Metafile की ऊँचाई (पिक्सेल में) प्राप्त करता है।
 
 ```csharp
 public override int Height { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

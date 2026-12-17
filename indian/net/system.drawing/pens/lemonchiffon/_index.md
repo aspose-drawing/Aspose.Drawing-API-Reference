@@ -1,28 +1,28 @@
 ---
-title: Pens.LemonChiffon
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. लेमन शफन मलत हैPen .
+title: "Pens.LemonChiffon"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। लेमन शिफॉन पेन प्राप्त करता है"
 type: docs
 weight: 630
 url: /hi/net/system.drawing/pens/lemonchiffon/
 ---
 ## Pens.LemonChiffon property
 
-लेमन शिफॉन मिलता हैPen .
+लेमन शिफॉन पेन प्राप्त करता है।
 
 ```csharp
 public static Pen LemonChiffon { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-नींबू शिफॉनPen .
+यह लेमन शिफॉन पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

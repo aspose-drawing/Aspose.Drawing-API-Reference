@@ -1,0 +1,23 @@
+---
+title: "ColorMatrix.Matrix44"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorMatrix प्रॉपर्टी। इस ColorMatrix की चौथी पंक्ति और चौथे कॉलम पर तत्व को प्राप्त करता है या सेट करता है।"
+type: docs
+weight: 270
+url: /hi/net/aspose.drawing.imaging/colormatrix/matrix44/
+---
+## ColorMatrix.Matrix44 property
+
+इस ColorMatrix की चौथी पंक्ति और चौथे कॉलम में तत्व को प्राप्त करता है या सेट करता है।
+
+```csharp
+public float Matrix44 { get; set; }
+```
+
+### संबंधित देखें
+
+* class [ColorMatrix](../)
+* namespace [Aspose.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

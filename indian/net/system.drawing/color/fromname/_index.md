@@ -1,14 +1,14 @@
 ---
-title: Color.FromName
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color तरक. एक बनत हैColor पूर्वनर्धरत रंग के नर्दष्ट नम से संरचन
+title: "Color.FromName"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color मेथड। एक Color स्ट्रक्चर बनाता है निर्दिष्ट नाम से पूर्वनिर्धारित रंग का"
 type: docs
 weight: 1450
 url: /hi/net/system.drawing/color/fromname/
 ---
 ## Color.FromName method
 
-एक बनाता हैColor पूर्वनिर्धारित रंग के निर्दिष्ट नाम से संरचना।
+प्री-डिफाइंड रंग के निर्दिष्ट नाम से एक Color संरचना बनाता है।
 
 ```csharp
 public static Color FromName(string name)
@@ -16,16 +16,16 @@ public static Color FromName(string name)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| name | String | एक स्ट्रिंग जो एक पूर्वनिर्धारित रंग का नाम है। वैध नाम के तत्वों के नाम के समान हैंKnownColor गणना। |
+| नाम | String | एक स्ट्रिंग जो पूर्वनिर्धारित रंग का नाम है। वैध नाम KnownColor enumeration के तत्वों के नामों के समान हैं। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Color कि यह विधि बनाती है।
+इस विधि द्वारा निर्मित Color।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

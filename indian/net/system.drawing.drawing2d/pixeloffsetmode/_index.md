@@ -1,14 +1,14 @@
 ---
-title: Enum PixelOffsetMode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.PixelOffsetMode एनुम. नर्दष्ट करत है क रेंडरंग के दरन पक्सेल कैसे ऑफ़सेट हते हैं.
+title: "एनम PixelOffsetMode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.PixelOffsetMode एनम। यह निर्दिष्ट करता है कि रेंडरिंग के दौरान पिक्सेल कैसे ऑफसेट किए जाते हैं।"
 type: docs
-weight: 440
+weight: 430
 url: /hi/net/system.drawing.drawing2d/pixeloffsetmode/
 ---
 ## PixelOffsetMode enumeration
 
-निर्दिष्ट करता है कि रेंडरिंग के दौरान पिक्सेल कैसे ऑफ़सेट होते हैं.
+रेंडरिंग के दौरान पिक्सेल कैसे ऑफ़सेट होते हैं, यह निर्दिष्ट करता है।
 
 ```csharp
 public enum PixelOffsetMode
@@ -16,18 +16,18 @@ public enum PixelOffsetMode
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
 | Invalid | `-1` | एक अमान्य मोड निर्दिष्ट करता है। |
 | Default | `0` | डिफ़ॉल्ट मोड निर्दिष्ट करता है। |
-| HighSpeed | `1` | उच्च गति, निम्न गुणवत्ता प्रतिपादन निर्दिष्ट करता है। |
-| HighQuality | `2` | उच्च गुणवत्ता, कम गति रेंडरिंग निर्दिष्ट करता है। |
-| None | `3` | कोई पिक्सेल ऑफ़सेट निर्दिष्ट नहीं करता है। |
-| Half | `4` | निर्दिष्ट करता है कि उच्च गति एंटीअलियासिंग के लिए क्षैतिज और लंबवत दोनों तरह से पिक्सेल -.5 इकाइयों द्वारा ऑफ़सेट किया जाता है। |
+| HighSpeed | `1` | उच्च गति, कम गुणवत्ता वाली रेंडरिंग निर्दिष्ट करता है। |
+| HighQuality | `2` | उच्च गुणवत्ता, कम गति वाली रेंडरिंग निर्दिष्ट करता है। |
+| None | `3` | कोई पिक्सेल ऑफसेट नहीं निर्दिष्ट करता है। |
+| Half | `4` | निर्दिष्ट करता है कि पिक्सेल को -.5 इकाइयों से, क्षैतिज और लंबवत दोनों दिशा में, उच्च गति एंटीएलियासिंग के लिए ऑफसेट किया जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

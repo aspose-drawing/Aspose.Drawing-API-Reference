@@ -1,14 +1,14 @@
 ---
-title: Rectangle.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. परक्षण करत है क क्य द हैंRectangle संरचनओं क स्थन और आकर समन हत है.
+title: "Rectangle.op_Equality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle method. परीक्षण करता है कि दो Rectangle संरचनाओं का स्थान और आकार समान है या नहीं।"
 type: docs
 weight: 270
 url: /hi/net/system.drawing/rectangle/op_equality/
 ---
 ## Rectangle Equality operator
 
-परीक्षण करता है कि क्या दो हैंRectangle संरचनाओं का स्थान और आकार समान होता है.
+जाँचता है कि दो Rectangle संरचनाओं का स्थान और आकार समान है या नहीं।
 
 ```csharp
 public static bool operator ==(Rectangle left, Rectangle right)
@@ -16,17 +16,17 @@ public static bool operator ==(Rectangle left, Rectangle right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Rectangle | Rectangle संरचना जो समानता ऑपरेटर के बाईं ओर है। |
-| right | Rectangle | Rectangle संरचना जो समानता ऑपरेटर के दाईं ओर है। |
+| बाएँ | Rectangle | समानता ऑपरेटर के बाएँ वाले Rectangle संरचना। |
+| दाएँ | Rectangle | समानता ऑपरेटर के दाएँ वाले Rectangle संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह ऑपरेटर रिटर्न करता है`सत्य` अगर दोRectangle संरचनाओं में समान X, Y, चौड़ाई और ऊँचाई गुण होते हैं।
+यदि दो Rectangle संरचनाओं के X, Y, Width, और Height गुण समान हों तो यह ऑपरेटर `true` लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

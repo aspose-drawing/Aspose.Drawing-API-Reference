@@ -1,14 +1,14 @@
 ---
-title: Image.SetPropertyItem
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. इसमें एक प्रपर्ट आइटम मेटडेट क टुकड़ स्टर करत हैImage .
+title: "Image.SetPropertyItem"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image विधि। इस Image में मेटाडेटा का एक प्रॉपर्टी आइटम संग्रहीत करता है।"
 type: docs
 weight: 290
 url: /hi/net/system.drawing/image/setpropertyitem/
 ---
 ## Image.SetPropertyItem method
 
-इसमें एक प्रॉपर्टी आइटम (मेटाडेटा का टुकड़ा) स्टोर करता हैImage .
+इस Image में एक प्रॉपर्टी आइटम (मेटाडेटा का टुकड़ा) संग्रहीत करता है।
 
 ```csharp
 public abstract void SetPropertyItem(PropertyItem propitem)
@@ -16,13 +16,13 @@ public abstract void SetPropertyItem(PropertyItem propitem)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| propitem | PropertyItem | [`PropertyItem`](../../../system.drawing.imaging/propertyitem/) भंडारण करने के लिए। |
+| propitem | PropertyItem | संग्रहीत करने के लिए [`PropertyItem`](../../../system.drawing.imaging/propertyitem/)। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

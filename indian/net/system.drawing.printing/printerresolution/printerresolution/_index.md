@@ -1,7 +1,7 @@
 ---
-title: PrinterResolution.PrinterResolution
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PrinterResolution नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "PrinterResolution.PrinterResolution"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PrinterResolution कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.printing/printerresolution/printerresolution/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing.printing/printerresolution/printerresolution/
 public PrinterResolution()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PrinterResolution](../)
-* नाम स्थान [System.Drawing.Printing](../../printerresolution/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printerresolution/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Region.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. इसक सटक प्रत बनत हैRegion .
+title: "Region.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। इस Region की एक सटीक प्रति बनाता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/region/clone/
 ---
 ## Region.Clone method
 
-इसकी सटीक प्रति बनाता हैRegion .
+इस Region की सटीक प्रतिलिपि बनाता है।
 
 ```csharp
 public Region Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Region कि यह विधि बनाती है।
+इस मेथड द्वारा निर्मित Region।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

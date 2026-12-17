@@ -1,28 +1,28 @@
 ---
-title: SystemFonts.DialogFont
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemFonts संपत्त. एक फ़न्ट प्रप्त करत है जसे एप्लकेशन डयलग बक्स और फर्म के लए उपयग कर सकते हैं
+title: "SystemFonts.DialogFont"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemFonts प्रॉपर्टी। एक फ़ॉन्ट प्राप्त करता है जिसे एप्लिकेशन डायलॉग बॉक्स और फ़ॉर्म के लिए उपयोग कर सकते हैं।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/systemfonts/dialogfont/
 ---
 ## SystemFonts.DialogFont property
 
-एक फ़ॉन्ट प्राप्त करता है जिसे एप्लिकेशन डायलॉग बॉक्स और फॉर्म के लिए उपयोग कर सकते हैं।
+ऐप्लिकेशन द्वारा संवाद बॉक्स और फ़ॉर्म के लिए उपयोग किया जाने वाला फ़ॉन्ट प्राप्त करता है।
 
 ```csharp
 public static Font DialogFont { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एFont जिसका उपयोग ऑपरेटिंग सिस्टम और सिस्टम की स्थानीय संस्कृति सेटिंग के आधार पर डायलॉग बॉक्स और फॉर्म के लिए किया जा सकता है।
+एक फ़ॉन्ट जो डायलॉग बॉक्स और फ़ॉर्म के लिए उपयोग किया जा सकता है, यह सिस्टम के ऑपरेटिंग सिस्टम और स्थानीय संस्कृति सेटिंग पर निर्भर करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* नाम स्थान [System.Drawing](../../systemfonts/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

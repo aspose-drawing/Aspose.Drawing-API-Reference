@@ -1,28 +1,28 @@
 ---
-title: Pens.ForestGreen
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. जंगल क हरभर बनत हैPen .
+title: "Pens.ForestGreen"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। जंगल हरा Pen प्राप्त करता है"
 type: docs
 weight: 450
 url: /hi/net/system.drawing/pens/forestgreen/
 ---
 ## Pens.ForestGreen property
 
-जंगल को हरा-भरा बनाता हैPen .
+फ़ॉरेस्ट ग्रीन पेन प्राप्त करता है।
 
 ```csharp
 public static Pen ForestGreen { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-जंगल हराPen .
+यह जंगल हरा Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

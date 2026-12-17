@@ -1,7 +1,7 @@
 ---
-title: Class ColorConverter
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.ColorConverter कक्ष. रंगं क एक डेट प्रकर से दूसरे में परवर्तत करत है
+title: "क्लास ColorConverter"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.ColorConverter क्लास। रंगों को एक डेटा प्रकार से दूसरे में परिवर्तित करता है"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/colorconverter/
@@ -14,25 +14,25 @@ url: /hi/net/system.drawing/colorconverter/
 public class ColorConverter
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
 | [ColorConverter](colorconverter/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| static [ConvertFrom](../../system.drawing/colorconverter/convertfrom/)(CultureInfo, object) | से परिवर्तित होता है. |
+| static [ConvertFrom](../../system.drawing/colorconverter/convertfrom/)(CultureInfo, object) | से परिवर्तित करता है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-आसान बनाने के लिए Aspose.Drawing इस वर्ग को सीधे एक्सेस करें।
+Aspose.Drawing इस वर्ग तक सीधे पहुँचता है ताकि सरलता प्रदान की जा सके।
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

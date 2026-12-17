@@ -1,23 +1,23 @@
 ---
-title: MetaHeader.MetaHeader
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: MetaHeader नर्मत. क एक नय उदहरण प्ररंभ करत हैMetaHeader कक्ष
+title: "MetaHeader.MetaHeader"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "MetaHeader कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.imaging/metaheader/metaheader/
 ---
 ## MetaHeader constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`MetaHeader`](../) कक्षा
+डिफ़ॉल्ट कंस्ट्रक्टर।
 
 ```csharp
 public MetaHeader()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetaHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../metaheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

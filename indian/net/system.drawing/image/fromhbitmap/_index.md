@@ -1,14 +1,14 @@
 ---
-title: Image.FromHbitmap
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. एक बनत हैBitmap एक हैंडल से GDI बटमैप तक.
+title: "Image.FromHbitmap"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image method. GDI bitmap के हैंडल से एक Bitmap बनाता है"
 type: docs
 weight: 300
 url: /hi/net/system.drawing/image/fromhbitmap/
 ---
 ## Image.FromHbitmap method
 
-एक बनाता हैBitmap एक हैंडल से GDI बिटमैप तक.
+GDI bitmap के हैंडल से एक Bitmap बनाता है।
 
 ```csharp
 public static Bitmap FromHbitmap(IntPtr hbitmap)
@@ -16,17 +16,17 @@ public static Bitmap FromHbitmap(IntPtr hbitmap)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| hbitmap | IntPtr | वह GDI बिटमैप हैंडल जिससे बनाना हैBitmap . |
+| hbitmap | IntPtr | Bitmap बनाने के लिए GDI bitmap हैंडल। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Bitmap यह विधि बनाती है।
+यह विधि द्वारा निर्मित Bitmap।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Bitmap](../../bitmap/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

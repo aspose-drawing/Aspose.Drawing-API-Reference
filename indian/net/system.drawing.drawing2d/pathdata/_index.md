@@ -1,20 +1,20 @@
 ---
-title: Class PathData
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.PathData कक्ष. में ग्रफकल डेट हत है ज एक बनत हैGraphicsPath वस्तु इस वर्ग क इनहेरट नहं कय ज सकत.
+title: "क्लास PathData"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.PathData क्लास। वह ग्राफिकल डेटा शामिल करता है जो GraphicsPath ऑब्जेक्ट बनाता है। यह क्लास विरासत में नहीं ली जा सकती।"
 type: docs
-weight: 390
+weight: 380
 url: /hi/net/system.drawing.drawing2d/pathdata/
 ---
 ## PathData class
 
-में ग्राफिकल डेटा होता है जो एक बनाता हैGraphicsPath वस्तु। इस वर्ग को इनहेरिट नहीं किया जा सकता.
+GraphicsPath ऑब्जेक्ट को बनाने वाले ग्राफिकल डेटा को शामिल करता है। यह क्लास विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class PathData
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
@@ -24,12 +24,12 @@ public sealed class PathData
 
 | नाम | विवरण |
 | --- | --- |
-| [Points](../../system.drawing.drawing2d/pathdata/points/) { get; set; } | की एक सरणी प्राप्त या सेट करता हैPointF संरचनाएं जो उन बिंदुओं का प्रतिनिधित्व करती हैं जिनके माध्यम से पथ का निर्माण किया जाता है। |
-| [Types](../../system.drawing.drawing2d/pathdata/types/) { get; set; } | पथ में संबंधित बिंदुओं के प्रकार प्राप्त या सेट करता है। |
+| [Points](../../system.drawing.drawing2d/pathdata/points/) { get; set; } | पाथ के निर्माण के बिंदुओं को दर्शाने वाले PointF संरचनाओं की एक एरे को प्राप्त करता है या सेट करता है। |
+| [Types](../../system.drawing.drawing2d/pathdata/types/) { get; set; } | पाथ में संबंधित बिंदुओं के प्रकारों को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

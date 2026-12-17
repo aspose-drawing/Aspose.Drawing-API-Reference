@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumSlateBlue
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. मध्यम स्लेट नल ह जत हैPen .
+title: "Pens.MediumSlateBlue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। मध्यम स्लेट नीला Pen प्राप्त करता है"
 type: docs
 weight: 870
 url: /hi/net/system.drawing/pens/mediumslateblue/
 ---
 ## Pens.MediumSlateBlue property
 
-मध्यम स्लेट नीला हो जाता हैPen .
+मीडियम स्लेट ब्लू पेन प्राप्त करता है.
 
 ```csharp
 public static Pen MediumSlateBlue { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-मध्यम स्लेट नीलाPen .
+यह मध्यम स्लेट नीला Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

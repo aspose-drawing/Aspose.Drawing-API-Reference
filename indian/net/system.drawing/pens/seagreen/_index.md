@@ -1,28 +1,28 @@
 ---
-title: Pens.SeaGreen
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. समुद्र क हरभर बनत हैPen .
+title: "Pens.SeaGreen"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. सी ग्रीन Pen प्राप्त करता है"
 type: docs
 weight: 1200
 url: /hi/net/system.drawing/pens/seagreen/
 ---
 ## Pens.SeaGreen property
 
-समुद्र को हरा-भरा बनाता हैPen .
+सी ग्रीन Pen प्राप्त करता है।
 
 ```csharp
 public static Pen SeaGreen { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-समुद्री हराPen .
+यह सी ग्रीन Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

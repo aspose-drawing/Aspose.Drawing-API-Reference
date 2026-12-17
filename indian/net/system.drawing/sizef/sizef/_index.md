@@ -1,14 +1,14 @@
 ---
-title: SizeF.SizeF
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF नर्मत. नर्दष्ट आयमं से आकरएफ संरचन क एक नय उदहरण प्ररंभ करत है
+title: "SizeF.SizeF"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF constructor. निर्दिष्ट आयामों से SizeF संरचना का नया उदाहरण प्रारंभ करता है."
 type: docs
 weight: 10
 url: /hi/net/system.drawing/sizef/sizef/
 ---
 ## SizeF(float, float) {#constructor}
 
-निर्दिष्ट आयामों से आकारएफ संरचना का एक नया उदाहरण प्रारंभ करता है।
+निर्दिष्ट आयामों से SizeF संरचना का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public SizeF(float width, float height)
@@ -16,20 +16,20 @@ public SizeF(float width, float height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| width | Single | नई साइजएफ संरचना का चौड़ाई घटक। |
-| height | Single | नई साइजएफ संरचना का ऊंचाई घटक। |
+| चौड़ाई | Single | नए SizeF संरचना का चौड़ाई घटक। |
+| ऊँचाई | Single | नए SizeF संरचना का ऊँचाई घटक। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SizeF(PointF) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`SizeF`](../) संरचना.
+[`SizeF`](../) struct का नया उदाहरण प्रारंभ करता है.
 
 ```csharp
 public SizeF(PointF pt)
@@ -37,20 +37,20 @@ public SizeF(PointF pt)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pt | PointF | PointFसंरचना जिससे इसे प्रारंभ करना हैSizeF संरचना। |
+| pt | PointF | इस SizeF संरचना को प्रारंभ करने के लिए PointF संरचना. |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SizeF(SizeF) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`SizeF`](../) संरचना.
+[`SizeF`](../) struct का नया उदाहरण प्रारंभ करता है.
 
 ```csharp
 public SizeF(SizeF size)
@@ -58,12 +58,12 @@ public SizeF(SizeF size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| size | SizeF | SizeF संरचना जिससे नया बनाना हैSizeF संरचना। |
+| आकार | SizeF | नया SizeF संरचना बनाने के लिए SizeF संरचना. |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

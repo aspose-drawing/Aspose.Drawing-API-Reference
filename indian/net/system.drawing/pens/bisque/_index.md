@@ -1,28 +1,28 @@
 ---
-title: Pens.Bisque
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. बस्क मलत हैPen .
+title: "Pens.Bisque"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। बिस्क्यू Pen प्राप्त करता है"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/pens/bisque/
 ---
 ## Pens.Bisque property
 
-बिस्क मिलता हैPen .
+bisque पेन प्राप्त करता है।
 
 ```csharp
 public static Pen Bisque { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-बिस्कPen .
+बिस्क्यू Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Graphics.CompositingQuality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. इसके लए खंच गई कंपज़ट इमेज क रेंडरंग क्वलट प्रप्त य सेट करत हैGraphics .
+title: "Graphics.CompositingQuality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics में खींची गई सम्मिलित छवियों की रेंडरिंग गुणवत्ता को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/graphics/compositingquality/
 ---
 ## Graphics.CompositingQuality property
 
-इसके लिए खींची गई कंपोज़िट इमेज की रेंडरिंग क्वालिटी प्राप्त या सेट करता हैGraphics .
+इस Graphics पर खींची गई संयुक्त छवियों की रेंडरिंग गुणवत्ता प्राप्त करता है या सेट करता है।
 
 ```csharp
 public CompositingQuality CompositingQuality { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह संपत्ति के सदस्य को निर्दिष्ट करती हैCompositingQuality गणना।
+यह प्रॉपर्टी CompositingQuality एनीमरेशन का एक सदस्य निर्दिष्ट करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [CompositingQuality](../../../system.drawing.drawing2d/compositingquality/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

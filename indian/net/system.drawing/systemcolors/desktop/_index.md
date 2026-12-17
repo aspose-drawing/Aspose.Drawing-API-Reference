@@ -1,24 +1,24 @@
 ---
-title: SystemColors.Desktop
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemColors संपत्त. ए ह जत हैColor संरचन ज डेस्कटप क रंग है
+title: "SystemColors.Desktop"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemColors प्रॉपर्टी। एक Color संरचना प्राप्त करता है जो डेस्कटॉप का रंग है"
 type: docs
 weight: 140
 url: /hi/net/system.drawing/systemcolors/desktop/
 ---
 ## SystemColors.Desktop property
 
-ए हो जाता हैColor संरचना जो डेस्कटॉप का रंग है।
+एक Color स्ट्रक्चर प्राप्त करता है जो डेस्कटॉप का रंग है।
 
 ```csharp
 public static Color Desktop { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* नाम स्थान [System.Drawing](../../systemcolors/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

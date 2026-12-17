@@ -1,14 +1,14 @@
 ---
-title: Size.op_Implicit
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. नर्दष्ट क परवर्तत करत हैSize एक के लएSizeF .
+title: "Size.op_Implicit"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। निर्दिष्ट Size को SizeF में परिवर्तित करता है।"
 type: docs
 weight: 180
 url: /hi/net/system.drawing/size/op_implicit/
 ---
 ## Size Implicit operator
 
-निर्दिष्ट को परिवर्तित करता हैSize एक के लिएSizeF .
+निर्दिष्ट Size को SizeF में परिवर्तित करता है।
 
 ```csharp
 public static implicit operator SizeF(Size p)
@@ -16,17 +16,17 @@ public static implicit operator SizeF(Size p)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| p | Size | Size रूपान्तरण करने के लिए। |
+| p | आकार | परिवर्तित करने के लिए Size। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-SizeF संरचना जिसमें यह ऑपरेटर परिवर्तित होता है।
+इस ऑपरेटर द्वारा परिवर्तित किए जाने वाला SizeF संरचना।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

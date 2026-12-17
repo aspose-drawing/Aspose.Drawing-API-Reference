@@ -1,23 +1,23 @@
 ---
-title: ImageAttributes.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageAttributes तरक. इसके द्वर उपयग कए गए सभ संसधनं क जर करत हैImageAttributes वस्तु.
+title: "ImageAttributes.Dispose"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageAttributes मेथड। इस ImageAttributes ऑब्जेक्ट द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing.imaging/imageattributes/dispose/
 ---
 ## ImageAttributes.Dispose method
 
-इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैImageAttributes वस्तु.
+इस ImageAttributes ऑब्जेक्ट द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है।
 
 ```csharp
 public void Dispose()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageAttributes](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageattributes/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

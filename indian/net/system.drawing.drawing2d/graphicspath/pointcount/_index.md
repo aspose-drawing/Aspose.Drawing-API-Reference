@@ -1,27 +1,27 @@
 ---
-title: GraphicsPath.PointCount
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath संपत्त. में तत्वं क संख्य प्रप्त करत हैPathPoints यPathTypes सरण.
+title: "GraphicsPath.PointCount"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath प्रॉपर्टी। PathPoints या PathTypes एरे में तत्वों की संख्या प्राप्त करता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.drawing2d/graphicspath/pointcount/
 ---
 ## GraphicsPath.PointCount property
 
-में तत्वों की संख्या प्राप्त करता हैPathPoints याPathTypes सरणी.
+PathPoints या PathTypes एरे में तत्वों की संख्या प्राप्त करता है।
 
 ```csharp
 public int PointCount { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक पूर्णांक जो तत्वों की संख्या को निर्दिष्ट करता हैPathPoints or दPathTypes सरणी।
+एक इंटीजर जो PathPoints या PathTypes एरे में तत्वों की संख्या निर्दिष्ट करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

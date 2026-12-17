@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Intersect
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. रटर्न एRectangleF संरचन ज द आयतं के प्रतच्छेदन क प्रतनधत्व करत है यद कई चरह नहं है और खल हैRectangleF वपस आ गय है
+title: "RectangleF.Intersect"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF विधि। दो आयतों के प्रतिच्छेदन को दर्शाने वाली RectangleF संरचना लौटाता है। यदि कोई प्रतिच्छेदन नहीं है तो खाली RectangleF लौटाया जाता है।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/rectanglef/intersect/
 ---
 ## Intersect(RectangleF, RectangleF)
 
-रिटर्न एRectangleF संरचना जो दो आयतों के प्रतिच्छेदन का प्रतिनिधित्व करती है। यदि कोई चौराहा नहीं है, और खाली हैRectangleF वापस आ गया है।
+दो आयतों के प्रतिच्छेदन को दर्शाने वाली RectangleF संरचना लौटाता है। यदि कोई प्रतिच्छेदन नहीं है, तो एक खाली RectangleF लौटाया जाता है।
 
 ```csharp
 public static RectangleF Intersect(RectangleF a, RectangleF b)
@@ -16,24 +16,24 @@ public static RectangleF Intersect(RectangleF a, RectangleF b)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| a | RectangleF | प्रतिच्छेद करने वाला पहला आयत। |
-| b | RectangleF | प्रतिच्छेद करने के लिए दूसरा आयत। |
+| a | RectangleF | पहली आयत जिसका प्रतिच्छेदन होना है। |
+| b | RectangleF | दूसरी आयत जिसका प्रतिच्छेदन होना है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक तिहाईRectangleF संरचना जिसका आकार दो निर्दिष्ट आयतों के अतिव्याप्त क्षेत्र का प्रतिनिधित्व करता है।
+एक तीसरी RectangleF संरचना जिसका आकार दो निर्दिष्ट आयतों के ओवरलैप क्षेत्र का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(RectangleF)
 
-इसे बदलता हैRectangleF खुद के प्रतिच्छेदन और निर्दिष्ट के साथ संरचनाRectangleF संरचना.
+इस RectangleF संरचना को स्वयं और निर्दिष्ट RectangleF संरचना के प्रतिच्छेदन से बदलता है।
 
 ```csharp
 public void Intersect(RectangleF rect)
@@ -41,12 +41,12 @@ public void Intersect(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | प्रतिच्छेद करने के लिए आयत। |
+| rect | RectangleF | छेदन के लिए आयत। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

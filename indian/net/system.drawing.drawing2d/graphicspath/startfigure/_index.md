@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.StartFigure
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. मजूद आंकड़े क बंद कए बन एक नय आंकड़ शुरू करत है पथ में जड़े गए सभ बद के बंदु इस नए आंकड़े में जड़े जते हैं
+title: "GraphicsPath.StartFigure"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। वर्तमान फ़िगर को बंद किए बिना एक नया फ़िगर शुरू करता है। पाथ में जोड़े गए सभी बाद के बिंदु इस नए फ़िगर में जोड़े जाते हैं।"
 type: docs
 weight: 330
 url: /hi/net/system.drawing.drawing2d/graphicspath/startfigure/
 ---
 ## GraphicsPath.StartFigure method
 
-मौजूदा आंकड़े को बंद किए बिना एक नया आंकड़ा शुरू करता है। पथ में जोड़े गए सभी बाद के बिंदु इस नए आंकड़े में जोड़े जाते हैं।
+वर्तमान आकृति को बंद किए बिना एक नई आकृति शुरू करता है। पथ में जोड़े गए सभी बाद के बिंदु इस नई आकृति में जोड़ दिए जाते हैं।
 
 ```csharp
 public void StartFigure()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

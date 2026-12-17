@@ -1,24 +1,24 @@
 ---
-title: Graphics.TextRenderingHint
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. इससे जुड़े टेक्स्ट के लए रेंडरंग मड प्रप्त य सेट करत हैGraphics .
+title: "Graphics.TextRenderingHint"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics से जुड़े टेक्स्ट के रेंडरिंग मोड को प्राप्त या सेट करता है।"
 type: docs
 weight: 180
 url: /hi/net/system.drawing/graphics/textrenderinghint/
 ---
 ## Graphics.TextRenderingHint property
 
-इससे जुड़े टेक्स्ट के लिए रेंडरिंग मोड प्राप्त या सेट करता हैGraphics .
+इस Graphics से जुड़े पाठ के लिए रेंडरिंग मोड प्राप्त करता है या सेट करता है।
 
 ```csharp
 public TextRenderingHint TextRenderingHint { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [TextRenderingHint](../../../system.drawing.text/textrenderinghint/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

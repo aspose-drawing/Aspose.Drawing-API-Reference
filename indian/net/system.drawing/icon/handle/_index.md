@@ -1,27 +1,27 @@
 ---
-title: Icon.Handle
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Icon संपत्त. इसके लए हैंडल प्रप्त करत हैIcon . यह हैंडल क कप नहं है इसे खल मत कर.
+title: "Icon.Handle"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Icon प्रॉपर्टी। इस आइकन के हैंडल को प्राप्त करता है। यह हैंडल की कॉपी नहीं है, इसे मुक्त न करें।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/icon/handle/
 ---
 ## Icon.Handle property
 
-इसके लिए हैंडल प्राप्त करता हैIcon . यह हैंडल की कॉपी नहीं है; इसे खाली मत करो.
+इस Icon के हैंडल को प्राप्त करता है। यह हैंडल की प्रतिलिपि नहीं है; इसे मुक्त न करें।
 
 ```csharp
 public IntPtr Handle { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
 आइकन के लिए विंडोज हैंडल।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

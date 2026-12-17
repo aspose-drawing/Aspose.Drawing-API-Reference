@@ -1,14 +1,14 @@
 ---
-title: Point.Subtract
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point तरक. अनुवद करत हैPoint कस दए गए के नकरत्मक द्वरSize .
+title: "Point.Subtract"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point विधि। दिए गए Size के नकारात्मक द्वारा एक Point को स्थानांतरित करता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/point/subtract/
 ---
 ## Point.Subtract method
 
-अनुवाद करता है[`Point`](../) किसी दिए गए के नकारात्मक द्वारा[`Size`](../../size/) .
+दिए गए [`Size`](../../size/) के नकारात्मक द्वारा एक [`Point`](../) को स्थानांतरित करता है।
 
 ```csharp
 public static Point Subtract(Point pt, Size sz)
@@ -16,18 +16,18 @@ public static Point Subtract(Point pt, Size sz)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pt | Point | [`Point`](../) जमा करना। |
-| sz | Size | [`Size`](../../size/) जमा करना |
+| pt | Point | जोड़ने के लिए [`Point`](../)। |
+| sz | Size | जोड़ने के लिए [`Size`](../../size/) |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-[`Point`](../) यह अनुवाद ऑपरेशन का परिणाम है।
+स्थानांतरण ऑपरेशन का परिणाम स्वरूप प्राप्त [`Point`](../)।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

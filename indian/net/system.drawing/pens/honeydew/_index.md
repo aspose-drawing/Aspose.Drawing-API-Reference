@@ -1,28 +1,28 @@
 ---
-title: Pens.Honeydew
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. शहद जैस ह जत हैPen .
+title: "Pens.Honeydew"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। हनीड्यू Pen प्राप्त करता है"
 type: docs
 weight: 540
 url: /hi/net/system.drawing/pens/honeydew/
 ---
 ## Pens.Honeydew property
 
-शहद जैसा हो जाता हैPen .
+हनीड्यू पेन प्राप्त करता है।
 
 ```csharp
 public static Pen Honeydew { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-सुहागरातPen .
+हनीड्यू Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

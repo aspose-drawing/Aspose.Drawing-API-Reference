@@ -1,27 +1,27 @@
 ---
-title: GraphicsPathIterator.HasCurve
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPathIterator तरक. इंगत करत है क इससे जुड़ पथ है य नहंGraphicsPathIterator एक वक्र है.
+title: "GraphicsPathIterator.HasCurve"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPathIterator मेथड। यह दर्शाता है कि इस GraphicsPathIterator से जुड़ा पाथ कर्व रखता है या नहीं"
 type: docs
 weight: 70
 url: /hi/net/system.drawing.drawing2d/graphicspathiterator/hascurve/
 ---
 ## GraphicsPathIterator.HasCurve method
 
-इंगित करता है कि इससे जुड़ा पथ है या नहीं[`GraphicsPathIterator`](../) एक वक्र है.
+यह दर्शाता है कि इस [`GraphicsPathIterator`](../) से जुड़ा पाथ कर्व रखता है या नहीं।
 
 ```csharp
 public bool HasCurve()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यदि वर्तमान उपपथ में वक्र है तो यह विधि सही हो जाती है; अन्यथा झूठा।
+यदि वर्तमान सबपाथ में कर्व है तो यह मेथड true लौटाता है; अन्यथा false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.CornflowerBlue
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. कर्नफ्लवर क नल कर देत हैPen .
+title: "Pens.CornflowerBlue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens property. cornflower blue Pen प्राप्त करता है"
 type: docs
 weight: 180
 url: /hi/net/system.drawing/pens/cornflowerblue/
 ---
 ## Pens.CornflowerBlue property
 
-कॉर्नफ्लावर को नीला कर देता हैPen .
+कॉर्नफ़्लावर नीला पेन प्राप्त करता है।
 
 ```csharp
 public static Pen CornflowerBlue { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-कॉर्नफ्लावर नीलाPen .
+cornflower blue Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

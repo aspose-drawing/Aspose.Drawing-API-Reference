@@ -1,14 +1,14 @@
 ---
-title: Image.IsAlphaPixelFormat
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. एक मन लटत है ज इंगत करत है क इसके लए पक्सेल प्ररूप है य नहंImage अल्फ जनकर शमल है
+title: "Image.IsAlphaPixelFormat"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image method. एक मान लौटाता है जो दर्शाता है कि इस Image के पिक्सेल फ़ॉर्मेट में अल्फा जानकारी है या नहीं"
 type: docs
 weight: 320
 url: /hi/net/system.drawing/image/isalphapixelformat/
 ---
 ## Image.IsAlphaPixelFormat method
 
-एक मान लौटाता है जो इंगित करता है कि इसके लिए पिक्सेल प्रारूप है या नहींImage अल्फा जानकारी शामिल है।
+एक मान लौटाता है जो दर्शाता है कि इस Image के पिक्सेल फ़ॉर्मेट में अल्फा जानकारी है या नहीं।
 
 ```csharp
 public static bool IsAlphaPixelFormat(PixelFormat pixfmt)
@@ -16,17 +16,17 @@ public static bool IsAlphaPixelFormat(PixelFormat pixfmt)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pixfmt | PixelFormat | PixelFormat परीक्षा करना। |
+| pixfmt | PixelFormat | परीक्षण के लिए PixelFormat। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच अगर*pixfmt* अल्फा जानकारी शामिल है; अन्यथा झूठा।
+यदि *pixfmt* में अल्फा जानकारी है तो true; अन्यथा false.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

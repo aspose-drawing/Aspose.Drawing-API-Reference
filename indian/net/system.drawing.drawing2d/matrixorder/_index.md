@@ -1,14 +1,14 @@
 ---
-title: Enum MatrixOrder
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.MatrixOrder एनुम. मैट्रक्स ट्रंसफ़र्म ऑपरेशंस के लए ऑर्डर नर्दष्ट करत है
+title: "एनम MatrixOrder"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.MatrixOrder एनम। मैट्रिक्स ट्रांसफ़ॉर्म ऑपरेशन्स के क्रम को निर्दिष्ट करता है।"
 type: docs
 weight: 370
 url: /hi/net/system.drawing.drawing2d/matrixorder/
 ---
 ## MatrixOrder enumeration
 
-मैट्रिक्स ट्रांसफ़ॉर्म ऑपरेशंस के लिए ऑर्डर निर्दिष्ट करता है।
+मैट्रिक्स परिवर्तन संचालन के क्रम को निर्दिष्ट करता है।
 
 ```csharp
 public enum MatrixOrder
@@ -16,14 +16,14 @@ public enum MatrixOrder
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Prepend | `0` | नया ऑपरेशन पुराने ऑपरेशन से पहले लागू होता है। |
-| Append | `1` | नया ऑपरेशन पुराने ऑपरेशन के बाद लागू किया गया है। |
+| Prepend | `0` | नई ऑपरेशन को पुरानी ऑपरेशन से पहले लागू किया जाता है। |
+| Append | `1` | नई ऑपरेशन को पुरानी ऑपरेशन के बाद लागू किया जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

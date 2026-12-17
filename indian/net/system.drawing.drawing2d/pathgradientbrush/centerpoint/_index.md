@@ -1,24 +1,24 @@
 ---
-title: PathGradientBrush.CenterPoint
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PathGradientBrush संपत्त. पथ ढल क केंद्र बंदु प्रप्त य सेट करत है
+title: "PathGradientBrush.CenterPoint"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PathGradientBrush प्रॉपर्टी। पथ ग्रेडिएंट के केंद्र बिंदु को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 40
 url: /hi/net/system.drawing.drawing2d/pathgradientbrush/centerpoint/
 ---
 ## PathGradientBrush.CenterPoint property
 
-पथ ढाल का केंद्र बिंदु प्राप्त या सेट करता है।
+पथ ग्रेडिएंट के केंद्र बिंदु को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public PointF CenterPoint { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

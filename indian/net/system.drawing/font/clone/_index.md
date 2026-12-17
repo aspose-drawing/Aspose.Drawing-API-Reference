@@ -1,27 +1,27 @@
 ---
-title: Font.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font तरक. इसक सटक प्रत बनत हैFont .
+title: "Font.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font method. इस Font की एक सटीक कॉपी बनाता है"
 type: docs
 weight: 180
 url: /hi/net/system.drawing/font/clone/
 ---
 ## Font.Clone method
 
-इसकी सटीक प्रति बनाता हैFont .
+इस Font की एक सटीक कॉपी बनाता है।
 
 ```csharp
 public Font Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Font यह विधि बनाता है, एक के रूप में डाली जाती हैObject.
+यह विधि द्वारा बनाया गया Font, Object के रूप में कास्ट किया गया।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

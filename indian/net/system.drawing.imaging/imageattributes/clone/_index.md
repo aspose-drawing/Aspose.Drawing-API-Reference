@@ -1,27 +1,27 @@
 ---
-title: ImageAttributes.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageAttributes तरक. इसक सटक प्रत बनत हैImageAttributes वस्तु.
+title: "ImageAttributes.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageAttributes मेथड। इस ImageAttributes ऑब्जेक्ट की एक सटीक प्रति बनाता है।"
 type: docs
 weight: 110
 url: /hi/net/system.drawing.imaging/imageattributes/clone/
 ---
 ## ImageAttributes.Clone method
 
-इसकी सटीक प्रति बनाता हैImageAttributes वस्तु.
+इस ImageAttributes ऑब्जेक्ट की एक सटीक कॉपी बनाता है।
 
 ```csharp
 public object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-ImageAttributes वस्तु यह वर्ग बनाता है, एक वस्तु के रूप में डाली जाती है।
+यह क्लास द्वारा निर्मित ImageAttributes ऑब्जेक्ट, जिसे ऑब्जेक्ट के रूप में कास्ट किया गया है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageAttributes](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageattributes/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

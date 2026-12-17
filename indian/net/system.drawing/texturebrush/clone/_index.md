@@ -1,27 +1,27 @@
 ---
-title: TextureBrush.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: TextureBrush तरक. इसक सटक प्रत बनत हैTextureBrush वस्तु.
+title: "TextureBrush.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "TextureBrush मेथड। इस TextureBrush ऑब्जेक्ट की एक सटीक प्रति बनाता है।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/texturebrush/clone/
 ---
 ## TextureBrush.Clone method
 
-इसकी सटीक प्रति बनाता हैTextureBrush वस्तु.
+इस TextureBrush ऑब्जेक्ट की एक सटीक कॉपी बनाता है।
 
 ```csharp
 public override object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-TextureBrush ऑब्जेक्ट यह विधि बनाता है, एक के रूप में डाली जाती हैObject वस्तु।
+यह TextureBrush ऑब्जेक्ट जो यह मेथड बनाता है, Object ऑब्जेक्ट के रूप में कास्ट किया गया।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [TextureBrush](../)
-* नाम स्थान [System.Drawing](../../texturebrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

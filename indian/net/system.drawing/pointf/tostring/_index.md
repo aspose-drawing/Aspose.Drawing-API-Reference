@@ -1,27 +1,27 @@
 ---
-title: PointF.ToString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PointF तरक. इसक वशेषतओं क परवर्तत करत हैPointF एक मनव पठनय स्ट्रंग के लए.
+title: "PointF.ToString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PointF method. इस PointF की विशेषताओं को मानव‑पठनीय स्ट्रिंग में बदलता है"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/pointf/tostring/
 ---
 ## PointF.ToString method
 
-इसकी विशेषताओं को परिवर्तित करता है[`PointF`](../) एक मानव पठनीय स्ट्रिंग के लिए.
+इस [`PointF`](../) की विशेषताओं को मानव‑पठनीय स्ट्रिंग में बदलता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि इस वस्तु की मानव पठनीय प्रस्तुति लौटाती है..
+यह मेथड इस ऑब्जेक्ट की मानव-पठनीय प्रस्तुति लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

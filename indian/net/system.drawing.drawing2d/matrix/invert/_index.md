@@ -1,23 +1,23 @@
 ---
-title: Matrix.Invert
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix तरक. इस मैट्रक्स क उलट देत है अगर यह उलट है
+title: "Matrix.Invert"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix मेथड। यदि यह इनवर्टेबल है तो इस मैट्रिक्स को उलटता है।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing.drawing2d/matrix/invert/
 ---
 ## Matrix.Invert method
 
-इस मैट्रिक्स को उलट देता है, अगर यह उलटा है।
+यदि यह उलटने योग्य है, तो इस Matrix को उलटता है।
 
 ```csharp
 public void Invert()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Icon.FromHandle
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Icon तरक. एक GDI बनत हैIcon नर्दष्ट वंडज हैंडल से एक आइकन एचआईसओएन तक .
+title: "Icon.FromHandle"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Icon मेथड। निर्दिष्ट Windows हैंडल से एक GDI Icon बनाता है (HICON)।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/icon/fromhandle/
 ---
 ## Icon.FromHandle method
 
-एक GDI+ बनाता हैIcon निर्दिष्ट विंडोज हैंडल से एक आइकन (एचआईसीओएन) तक .
+निर्दिष्ट Windows हैंडल (HICON) से एक GDI+ Icon बनाता है।
 
 ```csharp
 public static Icon FromHandle(IntPtr handle)
@@ -16,16 +16,16 @@ public static Icon FromHandle(IntPtr handle)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| handle | IntPtr | एक आइकन के लिए एक विंडोज हैंडल। |
+| handle | IntPtr | एक Windows हैंडल जो एक आइकन की ओर इशारा करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Icon यह विधि बनाती है।
+इस मेथड द्वारा बनाया गया Icon।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

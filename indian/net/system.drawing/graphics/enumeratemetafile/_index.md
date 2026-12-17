@@ -1,14 +1,14 @@
 ---
-title: Graphics.EnumerateMetafile
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. नर्दष्ट में रकर्ड भेजत हैMetafile नर्दष्ट छव वशेषतओं क उपयग करके नर्दष्ट बंदु पर प्रदर्शत करने के लए कलबैक वध पर एक समय में एक
+title: "Graphics.EnumerateMetafile"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics विधि। निर्दिष्ट Metafile में रिकॉर्ड्स को एक-एक करके एक कॉलबैक मेथड को भेजता है, ताकि निर्दिष्ट बिंदु पर निर्दिष्ट इमेज एट्रिब्यूट्स का उपयोग करके प्रदर्शित किया जा सके।"
 type: docs
 weight: 460
 url: /hi/net/system.drawing/graphics/enumeratemetafile/
 ---
 ## EnumerateMetafile(Metafile, PointF, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_8}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) निर्दिष्ट छवि विशेषताओं का उपयोग करके निर्दिष्ट बिंदु पर प्रदर्शित करने के लिए कॉलबैक विधि पर एक समय में एक।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड्स को एक-एक करके एक कॉलबैक मेथड को भेजता है, ताकि निर्दिष्ट बिंदु पर निर्दिष्ट इमेज एट्रिब्यूट्स का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMetafileProc callback, 
@@ -17,27 +17,27 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMeta
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो खींचे गए Metafile के ऊपरी-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_7}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट बिंदु पर प्रदर्शन के लिए एक कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMetafileProc callback, 
@@ -46,25 +46,25 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMeta
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो खींचे गए Metafile के ऊपरी-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], EnumerateMetafileProc) {#enumeratemetafile_12}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, 
@@ -73,24 +73,24 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | PointF[] | तीन का ऐरे[`PointF`](../../pointf/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | PointF[] | तीन [`PointF`](../../pointf/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, EnumerateMetafileProc) {#enumeratemetafile}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट बिंदु पर प्रदर्शन के लिए एक कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetafileProc callback)
@@ -98,24 +98,24 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetaf
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | Point | [`Point`](../../point/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | Point | [`Point`](../../point/) संरचना जो खींचे गए मेटाफाइल के ऊपर-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_1}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट बिंदु पर प्रदर्शन के लिए एक कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetafileProc callback, 
@@ -124,25 +124,25 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetaf
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | Point | [`Point`](../../point/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | Point | [`Point`](../../point/) संरचना जो खींचे गए मेटाफाइल के ऊपर-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_2}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) निर्दिष्ट छवि विशेषताओं का उपयोग करके निर्दिष्ट बिंदु पर प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड्स को एक-एक करके एक कॉलबैक मेथड को भेजता है, ताकि निर्दिष्ट बिंदु पर निर्दिष्ट इमेज एट्रिब्यूट्स का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetafileProc callback, 
@@ -151,27 +151,27 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetaf
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | Point | [`Point`](../../point/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | Point | [`Point`](../../point/) संरचना जो खींचे गए मेटाफाइल के ऊपर-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, EnumerateMetafileProc) {#enumeratemetafile_30}
 
-निर्दिष्ट के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट आयत में प्रदर्शित करने के लिए एक कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, 
@@ -180,24 +180,24 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [RectangleF](../../rectanglef/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_31}
 
-निर्दिष्ट के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट आयत में प्रदर्शित करने के लिए एक कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, 
@@ -206,25 +206,25 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [RectangleF](../../rectanglef/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_32}
 
-निर्दिष्ट के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) निर्दिष्ट छवि विशेषताओं का उपयोग करके एक निर्दिष्ट आयत में प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, 
@@ -233,27 +233,27 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [RectangleF](../../rectanglef/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, EnumerateMetafileProc) {#enumeratemetafile_24}
 
-निर्दिष्ट के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट आयत में प्रदर्शित करने के लिए एक कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, EnumerateMetafileProc callback)
@@ -261,24 +261,24 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, EnumerateMe
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Rectangle](../../rectangle/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, EnumerateMetafileProc) {#enumeratemetafile_6}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट बिंदु पर प्रदर्शन के लिए एक कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMetafileProc callback)
@@ -286,24 +286,24 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMeta
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो खींचे गए Metafile के ऊपरी-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], EnumerateMetafileProc, IntPtr) {#enumeratemetafile_13}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, 
@@ -312,25 +312,25 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | PointF[] | तीन का ऐरे[`PointF`](../../pointf/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | PointF[] | तीन [`PointF`](../../pointf/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], EnumerateMetafileProc, IntPtr) {#enumeratemetafile_19}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, 
@@ -339,25 +339,25 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | Point[] | तीन का ऐरे[`Point`](../../point/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | Point[] | तीन [`Point`](../../point/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], EnumerateMetafileProc) {#enumeratemetafile_18}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) में रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, EnumerateMetafileProc callback)
@@ -365,24 +365,24 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, EnumerateMe
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | Point[] | तीन का ऐरे[`Point`](../../point/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | Point[] | तीन [`Point`](../../point/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_23}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , निर्दिष्ट छवि विशेषताओं का उपयोग करके निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle srcRect, 
@@ -392,15 +392,15 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | Point[] | तीन का ऐरे[`Point`](../../point/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| unit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | Point[] | तीन [`Point`](../../point/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| unit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
@@ -409,14 +409,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_22}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle srcRect, 
@@ -425,14 +425,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | Point[] | तीन का ऐरे[`Point`](../../point/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | Point[] | तीन [`Point`](../../point/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
@@ -440,14 +440,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_21}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle srcRect, 
@@ -456,13 +456,13 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | Point[] | तीन का ऐरे[`Point`](../../point/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | Point[] | तीन [`Point`](../../point/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
@@ -470,14 +470,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_17}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , निर्दिष्ट छवि विशेषताओं का उपयोग करके निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF srcRect, 
@@ -487,15 +487,15 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | PointF[] | तीन का ऐरे[`PointF`](../../pointf/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| unit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | PointF[] | तीन [`PointF`](../../pointf/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| unit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
@@ -504,14 +504,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_16}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF srcRect, 
@@ -520,14 +520,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | PointF[] | तीन का ऐरे[`PointF`](../../pointf/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | PointF[] | तीन [`PointF`](../../pointf/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
@@ -535,14 +535,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_15}
 
-एस से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए।
+एक चयनित आयत से S[`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF srcRect, 
@@ -551,13 +551,13 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | PointF[] | तीन का ऐरे[`PointF`](../../pointf/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | PointF[] | तीन [`PointF`](../../pointf/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
@@ -565,14 +565,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_29}
 
-से चयनित आयत के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) निर्दिष्ट छवि विशेषताओं का उपयोग करके एक निर्दिष्ट आयत में प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle srcRect, 
@@ -582,15 +582,15 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| unit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| unit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Rectangle](../../rectangle/)
@@ -598,14 +598,14 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_28}
 
-से चयनित आयत के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट आयत में प्रदर्शित करने के लिए एक कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle srcRect, 
@@ -614,28 +614,28 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_27}
 
-से चयनित आयत के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट आयत में प्रदर्शित करने के लिए एक कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle srcRect, 
@@ -644,27 +644,27 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_14}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , निर्दिष्ट छवि विशेषताओं का उपयोग करके निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, 
@@ -673,27 +673,27 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | PointF[] | तीन का ऐरे[`PointF`](../../pointf/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | PointF[] | तीन [`PointF`](../../pointf/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_35}
 
-से चयनित आयत के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) निर्दिष्ट छवि विशेषताओं का उपयोग करके एक निर्दिष्ट आयत में प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF srcRect, 
@@ -703,15 +703,15 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| unit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| unit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [RectangleF](../../rectanglef/)
@@ -719,14 +719,14 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_33}
 
-से चयनित आयत के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट आयत में प्रदर्शित करने के लिए एक कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF srcRect, 
@@ -735,27 +735,27 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_5}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) निर्दिष्ट छवि विशेषताओं का उपयोग करके निर्दिष्ट बिंदु पर प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcRect, 
@@ -765,15 +765,15 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | Point | [`Point`](../../point/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| unit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | Point | [`Point`](../../point/) संरचना जो खींचे गए मेटाफाइल के ऊपर-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| unit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
@@ -782,14 +782,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_4}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट बिंदु पर प्रदर्शन के लिए एक कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcRect, 
@@ -798,14 +798,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | Point | [`Point`](../../point/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | Point | [`Point`](../../point/) संरचना जो खींचे गए मेटाफाइल के ऊपर-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
@@ -813,14 +813,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_3}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट बिंदु पर प्रदर्शन के लिए एक कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcRect, 
@@ -829,13 +829,13 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | Point | [`Point`](../../point/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | Point | [`Point`](../../point/) संरचना जो खींचे गए मेटाफाइल के ऊपर-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| srcRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
@@ -843,14 +843,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_25}
 
-निर्दिष्ट के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट आयत में प्रदर्शित करने के लिए एक कॉलबैक विधि के लिए।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, 
@@ -859,25 +859,25 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | Rectangle | [`RectangleF`](../../rectanglef/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | Rectangle | [`RectangleF`](../../rectanglef/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Rectangle](../../rectangle/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_11}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) निर्दिष्ट छवि विशेषताओं का उपयोग करके निर्दिष्ट बिंदु पर प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF srcRect, 
@@ -887,15 +887,15 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| unit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो खींचे गए Metafile के ऊपरी-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| unit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
@@ -904,14 +904,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_10}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट बिंदु पर प्रदर्शन के लिए एक कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF srcRect, 
@@ -920,14 +920,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो खींचे गए Metafile के ऊपरी-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
@@ -935,14 +935,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_9}
 
-से चयनित आयत में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट बिंदु पर प्रदर्शन के लिए एक कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट बिंदु पर प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF srcRect, 
@@ -951,13 +951,13 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो आरेखित मेटाफ़ाइल के ऊपरी-बाएँ कोने के स्थान को निर्दिष्ट करती है। |
-| srcRect | RectangleF | System.Drawing.RectangleF संरचना जो आकर्षित करने के लिए, उसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के भाग को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoint | PointF | [`PointF`](../../pointf/) संरचना जो खींचे गए Metafile के ऊपरी-बाएँ कोने का स्थान निर्दिष्ट करती है। |
+| srcRect | RectangleF | System.Drawing.RectangleF संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [PointF](../../pointf/)
@@ -965,14 +965,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_20}
 
-निर्दिष्ट में रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , निर्दिष्ट छवि विशेषताओं का उपयोग करके निर्दिष्ट समांतर चतुर्भुज में प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट समानांतर चतुर्भुज में निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, 
@@ -981,27 +981,27 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destPoints | Point[] | तीन का ऐरे[`Point`](../../point/) संरचनाएँ जो एक समांतर चतुर्भुज को परिभाषित करती हैं जो आरेखित मेटाफ़ाइल के आकार और स्थान को निर्धारित करता है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destPoints | Point[] | तीन [`Point`](../../point/) संरचनाओं की सरणी जो एक समानांतर चतुर्भुज को परिभाषित करती हैं जो खींचे गए मेटाफाइल का आकार और स्थान निर्धारित करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_34}
 
-से चयनित आयत के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) , एक समय में एक निर्दिष्ट आयत में प्रदर्शित करने के लिए एक कॉलबैक विधि के लिए।
+एक चयनित आयत से [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF srcRect, 
@@ -1010,28 +1010,28 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो आकर्षित करने के लिए, इसके ऊपरी-बाएँ कोने के सापेक्ष मेटाफ़ाइल के हिस्से को निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्य[`GraphicsUnit`](../../graphicsunit/) गणना जो माप की इकाई को निर्दिष्ट करती है जिसका उपयोग मेटाफ़ाइल के उस भाग को निर्धारित करने के लिए किया जाता है जिसे आयत द्वारा निर्दिष्ट किया गया है*srcRect* पैरामीटर शामिल है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) संरचना जो मेटाफाइल के उस भाग को निर्दिष्ट करती है, जो उसके ऊपर-बाएँ कोने के सापेक्ष है, जिसे खींचना है। |
+| srcUnit | GraphicsUnit | [`GraphicsUnit`](../../graphicsunit/) enumeration का सदस्य जो उस माप इकाई को निर्दिष्ट करता है जिसका उपयोग यह निर्धारित करने के लिए किया जाता है कि मेटाफाइल का वह भाग जो *srcRect* पैरामीटर द्वारा निर्दिष्ट आयत में है, कितना है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_26}
 
-निर्दिष्ट के रिकॉर्ड भेजता है[`Metafile`](../../../system.drawing.imaging/metafile/) निर्दिष्ट छवि विशेषताओं का उपयोग करके एक निर्दिष्ट आयत में प्रदर्शन के लिए कॉलबैक विधि के लिए एक समय में एक।
+निर्दिष्ट [`Metafile`](../../../system.drawing.imaging/metafile/) के रिकॉर्ड को एक-एक करके, एक कॉलबैक मेथड को भेजता है ताकि निर्दिष्ट आयत में निर्दिष्ट छवि विशेषताओं का उपयोग करके प्रदर्शित किया जा सके।
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, 
@@ -1040,20 +1040,20 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) गणना करना। |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींची गई मेटाफ़ाइल के स्थान और आकार को निर्दिष्ट करती है। |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) प्रतिनिधि जो उस विधि को निर्दिष्ट करता है जिसमें मेटाफ़ाइल रिकॉर्ड भेजे जाते हैं। |
-| callbackData | IntPtr | आंतरिक सूचक जो आवश्यक है, लेकिन अनदेखा किया गया। तुम पास हो सकते होZero इस पैरामीटर के लिए। |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) को सूचीबद्ध करने के लिए। |
+| destRect | Rectangle | [`Rectangle`](../../rectangle/) संरचना जो खींचे गए मेटाफाइल का स्थान और आकार निर्दिष्ट करती है। |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) डेलीगेट जो उस मेथड को निर्दिष्ट करता है जहाँ Metafile रिकॉर्ड्स भेजे जाते हैं। |
+| callbackData | IntPtr | आवश्यक लेकिन अनदेखा किया गया आंतरिक पॉइंटर। आप इस पैरामीटर के लिए शून्य पास कर सकते हैं। |
 | imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) जो खींची गई छवि के लिए छवि विशेषता जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../../../system.drawing.imaging/metafile/)
 * struct [Rectangle](../../rectangle/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

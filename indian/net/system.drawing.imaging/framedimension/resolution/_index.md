@@ -1,7 +1,7 @@
 ---
-title: FrameDimension.Resolution
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FrameDimension संपत्त. रज़ल्यूशन आयम प्रप्त करत है
+title: "FrameDimension.Resolution"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FrameDimension प्रॉपर्टी। रिज़ॉल्यूशन डाइमेंशन को प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.imaging/framedimension/resolution/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing.imaging/framedimension/resolution/
 public static FrameDimension Resolution { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FrameDimension](../)
-* नाम स्थान [System.Drawing.Imaging](../../framedimension/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

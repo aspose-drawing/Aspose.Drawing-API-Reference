@@ -1,27 +1,27 @@
 ---
-title: Pen.DashPattern
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen संपत्त. कस्टम डैश और स्पेस क एक सरण प्रप्त य सेट करत है
+title: "Pen.DashPattern"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen property. कस्टम डैश और स्पेस की एक ऐरे को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/pen/dashpattern/
 ---
 ## Pen.DashPattern property
 
-कस्टम डैश और स्पेस की एक सरणी प्राप्त या सेट करता है।
+कस्टम डैश और स्पेस की एक सरणी को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public float[] DashPattern { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-वास्तविक संख्याओं की एक सरणी जो धराशायी रेखाओं में वैकल्पिक डैश और रिक्त स्थान की लंबाई निर्दिष्ट करती है।
+वास्तविक संख्याओं की एक ऐरे जो डैश वाली रेखाओं में वैकल्पिक डैश और स्पेस की लंबाइयों को निर्दिष्ट करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

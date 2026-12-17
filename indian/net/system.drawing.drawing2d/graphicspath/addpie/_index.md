@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.AddPie
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. इस पथ में पई आकर क रूपरेख जड़त है.
+title: "GraphicsPath.AddPie"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। इस पाथ में पाई आकार की रूपरेखा जोड़ता है।"
 type: docs
 weight: 160
 url: /hi/net/system.drawing.drawing2d/graphicspath/addpie/
 ---
 ## AddPie(Rectangle, float, float) {#addpie_1}
 
-इस पथ में पाई आकार की रूपरेखा जोड़ता है.
+इस पथ में पाई आकार की रूपरेखा जोड़ता है।
 
 ```csharp
 public void AddPie(Rectangle rect, float startAngle, float sweepAngle)
@@ -16,22 +16,22 @@ public void AddPie(Rectangle rect, float startAngle, float sweepAngle)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | एक आयत जो उस बाउंडिंग आयत का प्रतिनिधित्व करता है जो उस दीर्घवृत्त को परिभाषित करता है जिससे पाई बनाई गई है। |
-| startAngle | Single | पाई अनुभाग के लिए प्रारंभिक कोण, x-अक्ष से दक्षिणावर्त डिग्री में मापा जाता है। |
-| sweepAngle | Single | startAngle और पाई सेक्शन के अंत के बीच का कोण, startAngle से दक्षिणावर्त डिग्री में मापा जाता है। |
+| rect | Rectangle | एक Rectangle जो बाउंडिंग रेक्टैंगल को दर्शाता है जो उस एलिप्स को परिभाषित करता है जिससे पाई खींची जाती है। |
+| startAngle | Single | पाई सेक्शन के लिए प्रारंभिक कोण, x-अक्ष से घड़ी की दिशा में डिग्री में मापा गया। |
+| sweepAngle | Single | startAngle और पाई सेक्शन के अंत के बीच का कोण, startAngle से घड़ी की दिशा में डिग्री में मापा गया। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddPie(float, float, float, float, float, float) {#addpie}
 
-इस पथ में पाई आकार की रूपरेखा जोड़ता है.
+इस पथ में पाई आकार की रूपरेखा जोड़ता है।
 
 ```csharp
 public void AddPie(float x, float y, float width, float height, float startAngle, float sweepAngle)
@@ -39,17 +39,17 @@ public void AddPie(float x, float y, float width, float height, float startAngle
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Single | बाउंडिंग आयत के ऊपरी-बाएँ कोने का x-निर्देशांक जो उस दीर्घवृत्त को परिभाषित करता है जिससे पाई बनाई गई है। |
-| y | Single | बाउंडिंग आयत के ऊपरी-बाएँ कोने का y-निर्देशांक जो उस दीर्घवृत्त को परिभाषित करता है जिससे पाई बनाई गई है। |
-| width | Single | बाउंडिंग आयत की चौड़ाई जो उस दीर्घवृत्त को परिभाषित करती है जिससे पाई बनाई गई है। |
-| height | Single | उस बाउंडिंग आयत की ऊँचाई जो उस दीर्घवृत्त को परिभाषित करती है जिससे पाई बनाई गई है। |
-| startAngle | Single | पाई अनुभाग के लिए प्रारंभिक कोण, को x-अक्ष से दक्षिणावर्त डिग्री में मापा जाता है। |
-| sweepAngle | Single | startAngle और पाई सेक्शन के अंत के बीच का कोण, startAngle से दक्षिणावर्त डिग्री में मापा जाता है। |
+| x | Single | बाउंडिंग रेक्टैंगल के ऊपरी-बाएँ कोने का x-निर्देशांक, जो उस एलिप्स को परिभाषित करता है जिससे पाई खींची जाती है। |
+| y | Single | बाउंडिंग रेक्टैंगल के ऊपरी-बाएँ कोने का y-निर्देशांक, जो उस एलिप्स को परिभाषित करता है जिससे पाई खींची जाती है। |
+| चौड़ाई | Single | बाउंडिंग रेक्टैंगल की चौड़ाई, जो उस एलिप्स को परिभाषित करता है जिससे पाई खींची जाती है। |
+| ऊँचाई | Single | बाउंडिंग रेक्टैंगल की ऊँचाई, जो उस एलिप्स को परिभाषित करता है जिससे पाई खींची जाती है। |
+| startAngle | Single | पाई सेक्शन के लिए प्रारंभिक कोण, x-अक्ष से घड़ी की दिशा में डिग्री में मापा गया। |
+| sweepAngle | Single | startAngle और पाई सेक्शन के अंत के बीच का कोण, startAngle से घड़ी की दिशा में डिग्री में मापा गया। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

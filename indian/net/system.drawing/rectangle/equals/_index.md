@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. परक्षण करत है क ओबजे एक है य नहंRectangleइस के समन स्थन और आकर के सथ संरचनRectangle संरचन.
+title: "Rectangle.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle मेथड। परीक्षण करता है कि obj एक Rectangle संरचना है जिसमें इस Rectangle संरचना के समान स्थान और आकार है"
 type: docs
 weight: 220
 url: /hi/net/system.drawing/rectangle/equals/
 ---
 ## Equals(object) {#equals_1}
 
-परीक्षण करता है कि ओबीजे एक है या नहींRectangleइस के समान स्थान और आकार के साथ संरचनाRectangle संरचना.
+जाँचता है कि obj इस Rectangle संरचना के समान स्थान और आकार वाला Rectangle संरचना है या नहीं।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | Object परीक्षा करना। |
+| ऑब्जेक्ट | Object | परीक्षण के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` अगर ओबीजे ए हैRectangle संरचना और इसके X, Y, चौड़ाई और ऊँचाई के गुण इसके संगत गुणों के बराबर हैंRectangle संरचना; अन्यथा,`असत्य` .
+यह मेथड `true` लौटाता है यदि obj एक Rectangle संरचना है और उसके X, Y, Width, और Height गुण इस Rectangle संरचना के संबंधित गुणों के बराबर हैं; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Rectangle) {#equals}
 
-परीक्षण करता है कि क्या अन्य[`Rectangle`](../) संरचना में इसका स्थान और आकार समान है[`Rectangle`](../) संरचना.
+परीक्षण करता है कि अन्य [`Rectangle`](../) संरचना का इस [`Rectangle`](../) संरचना के समान स्थान और आकार है या नहीं।
 
 ```csharp
 public bool Equals(Rectangle other)
@@ -42,14 +42,14 @@ public bool Equals(Rectangle other)
 | --- | --- | --- |
 | other | Rectangle | परीक्षण के लिए अन्य आयत |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` अगर कोई और[`Rectangle`](../) संरचना और इसके X, Y, चौड़ाई और ऊँचाई के गुण इसके संगत गुणों के बराबर हैं[`Rectangle`](../) संरचना; अन्यथा,`असत्य` .
+यह मेथड `true` लौटाता है यदि अन्य [`Rectangle`](../) संरचना और उसके X, Y, Width, और Height गुण इस [`Rectangle`](../) संरचना के संबंधित गुणों के बराबर हैं; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.TranslateTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: TextureBrush तरक. इसके स्थनय ज्यमतय परवर्तन क अनुवद करत हैTextureBrushनर्दष्ट आयमं द्वर वस्तु यह वध अनुवद क परवर्तन के लए प्रस्तुत करत है
+title: "TextureBrush.TranslateTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "TextureBrush मेथड। इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट आयामों द्वारा ट्रांसलेट करता है। यह मेथड ट्रांसलेशन को ट्रांसफ़ॉर्मेशन के पहले जोड़ता है।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/texturebrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-इसके स्थानीय ज्यामितीय परिवर्तन का अनुवाद करता हैTextureBrushनिर्दिष्ट आयामों द्वारा वस्तु। यह विधि अनुवाद को परिवर्तन के लिए प्रस्तुत करती है।
+इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट आयामों से ट्रांसलेट करता है। यह मेथड ट्रांसलेशन को ट्रांसफ़ॉर्मेशन के पहले जोड़ता है।
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
@@ -16,20 +16,20 @@ public void TranslateTransform(float dx, float dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | वह आयाम जिसके द्वारा परिवर्तन को x दिशा में बदलना है. |
-| dy | Single | वह आयाम जिसके द्वारा y दिशा में परिवर्तन का अनुवाद करना है। |
+| dx | Single | x दिशा में परिवर्तन को अनुवादित करने के लिए आयाम। |
+| dy | Single | y दिशा में परिवर्तन को अनुवादित करने के लिए आयाम। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [TextureBrush](../)
-* नाम स्थान [System.Drawing](../../texturebrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-इसके स्थानीय ज्यामितीय परिवर्तन का अनुवाद करता हैTextureBrush निर्दिष्ट आयाम द्वारा वस्तु निर्दिष्ट क्रम में।
+इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट क्रम में निर्दिष्ट आयामों से ट्रांसलेट करता है।
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void TranslateTransform(float dx, float dy, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | वह आयाम जिसके द्वारा परिवर्तन को x दिशा में बदलना है. |
-| dy | Single | वह आयाम जिसके द्वारा y दिशा में परिवर्तन का अनुवाद करना है। |
-| order | MatrixOrder | वह क्रम (प्रीपेंड या अपेंड) जिसमें अनुवाद लागू करना है। |
+| dx | Single | x दिशा में परिवर्तन को अनुवादित करने के लिए आयाम। |
+| dy | Single | y दिशा में परिवर्तन को अनुवादित करने के लिए आयाम। |
+| order | MatrixOrder | अनुवाद को लागू करने के क्रम (prepend या append)। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* नाम स्थान [System.Drawing](../../texturebrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

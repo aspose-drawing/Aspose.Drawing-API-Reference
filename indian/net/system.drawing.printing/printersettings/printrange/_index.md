@@ -1,34 +1,34 @@
 ---
-title: PrinterSettings.PrintRange
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PrinterSettings संपत्त. उन पृष्ठ संख्यओं क प्रप्त करत है जन्हें उपयगकर्त ने मुद्रत करने के लए नर्दष्ट कय है
+title: "PrinterSettings.PrintRange"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PrinterSettings प्रॉपर्टी। उपयोगकर्ता द्वारा निर्दिष्ट किए गए प्रिंट होने वाले पेज नंबर प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/system.drawing.printing/printersettings/printrange/
 ---
 ## PrinterSettings.PrintRange property
 
-उन पृष्ठ संख्याओं को प्राप्त करता है जिन्हें उपयोगकर्ता ने मुद्रित करने के लिए निर्दिष्ट किया है।
+उपयोगकर्ता द्वारा निर्दिष्ट किए गए प्रिंट किए जाने वाले पृष्ठ संख्याएँ प्राप्त करता है।
 
 ```csharp
 public static PrintRange PrintRange { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इनमें से एक`PrintRange` मान.
+`PrintRange` मानों में से एक।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidEnumArgumentException | का मूल्य`PrintRange` संपत्ति में से एक नहीं है`PrintRange` मान। |
+| InvalidEnumArgumentException | `PrintRange` प्रॉपर्टी का मान `PrintRange` मानों में से कोई नहीं है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [PrintRange](../../printrange/)
 * class [PrinterSettings](../)
-* नाम स्थान [System.Drawing.Printing](../../printersettings/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: RectangleF.Empty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF मैदन. के एक उदहरण क प्रतनधत्व करत हैRectangleFअपने सदस्यं के सथ कक्ष अप्ररंभकृत.
+title: "RectangleF.Empty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF फ़ील्ड। RectangleF वर्ग की एक ऐसी इंस्टेंस को दर्शाता है जिसकी सदस्य अनइनिशियलाइज़्ड हैं।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/rectanglef/empty/
 ---
 ## RectangleF.Empty field
 
-के एक उदाहरण का प्रतिनिधित्व करता हैRectangleFअपने सदस्यों के साथ कक्षा अप्रारंभीकृत.
+RectangleF वर्ग का एक उदाहरण दर्शाता है जिसमें उसके सदस्य प्रारंभ नहीं किए गए हैं।
 
 ```csharp
 public static readonly RectangleF Empty;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

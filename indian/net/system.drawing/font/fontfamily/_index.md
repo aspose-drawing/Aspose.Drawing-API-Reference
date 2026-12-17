@@ -1,28 +1,28 @@
 ---
-title: Font.FontFamily
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font संपत्त. ह जत हैFontFamily इससे जुड़ हुआ हैFont .
+title: "Font.FontFamily"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font प्रॉपर्टी। इस Font से जुड़ी FontFamily प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/font/fontfamily/
 ---
 ## Font.FontFamily property
 
-हो जाता हैFontFamily इससे जुड़ा हुआ हैFont .
+इस Font से संबंधित FontFamily को प्राप्त करता है।
 
 ```csharp
 public FontFamily FontFamily { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-FontFamily इससे जुड़ा हुआ हैFont.
+इस Font से जुड़ी FontFamily।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../../fontfamily/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: ColorMatrix.ColorMatrix
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorMatrix नर्मत. क एक नय उदहरण प्ररंभ करत हैColorMatrix वर्ग.
+title: "ColorMatrix.ColorMatrix"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorMatrix constructor। ColorMatrix क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.imaging/colormatrix/colormatrix/
 ---
 ## ColorMatrix() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`ColorMatrix`](../) वर्ग.
+एक नया इंस्टेंस इनिशियलाइज़ करता है [`ColorMatrix`](../) क्लास का।
 
 ```csharp
 public ColorMatrix()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorMatrix](../)
-* नाम स्थान [System.Drawing.Imaging](../../colormatrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorMatrix(float[][]) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`ColorMatrix`](../) वर्ग निर्दिष्ट मैट्रिक्स में तत्वों का उपयोग कर*newColorMatrix* .
+निर्दिष्ट मैट्रिक्स *newColorMatrix* के तत्वों का उपयोग करके [`ColorMatrix`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public ColorMatrix(float[][] newColorMatrix)
@@ -32,12 +32,12 @@ public ColorMatrix(float[][] newColorMatrix)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| newColorMatrix | Single[][] | नए के लिए तत्वों के मूल्यColorMatrix. |
+| newColorMatrix | Single[][] | नए ColorMatrix के तत्वों के मान। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorMatrix](../)
-* नाम स्थान [System.Drawing.Imaging](../../colormatrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

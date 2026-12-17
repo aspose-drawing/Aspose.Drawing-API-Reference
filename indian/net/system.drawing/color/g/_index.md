@@ -1,27 +1,27 @@
 ---
-title: Color.G
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. इसक हर घटक मन प्रप्त करत हैColor संरचन.
+title: "Color.G"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color प्रॉपर्टी। इस Color संरचना का हरा घटक मान प्राप्त करता है"
 type: docs
 weight: 1480
 url: /hi/net/system.drawing/color/g/
 ---
 ## Color.G property
 
-इसका हरा घटक मान प्राप्त करता हैColor संरचना.
+इस Color संरचना का हरा घटक मान प्राप्त करता है।
 
 ```csharp
 public byte G { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसका हरा घटक मूल्यColor.
+इस Color का हरा घटक मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

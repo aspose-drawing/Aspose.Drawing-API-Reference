@@ -1,30 +1,30 @@
 ---
-title: GraphicsPath.Flatten
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. इस पथ में प्रत्येक वक्र क कनेक्टेड लइन सेगमेंट के अनुक्रम में परवर्तत करत है
+title: "GraphicsPath.Flatten"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। इस पथ में प्रत्येक वक्र को जुड़े हुए रेखा खंडों की श्रृंखला में परिवर्तित करता है।"
 type: docs
 weight: 250
 url: /hi/net/system.drawing.drawing2d/graphicspath/flatten/
 ---
 ## Flatten() {#flatten}
 
-इस पथ में प्रत्येक वक्र को कनेक्टेड लाइन सेगमेंट के अनुक्रम में परिवर्तित करता है।
+इस पथ में प्रत्येक वक्र को जुड़े हुए रेखा खंडों की श्रृंखला में बदलता है।
 
 ```csharp
 public void Flatten()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Flatten(Matrix) {#flatten_1}
 
-निर्दिष्ट परिवर्तन लागू करता है और फिर इसमें प्रत्येक वक्र को परिवर्तित करता हैGraphicsPath .
+निर्दिष्ट ट्रांसफ़ॉर्म लागू करता है और फिर इस GraphicsPath में प्रत्येक वक्र को बदलता है।
 
 ```csharp
 public void Flatten(Matrix matrix)
@@ -32,20 +32,20 @@ public void Flatten(Matrix matrix)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | एMatrix जिससे इसे रूपांतरित किया जा सकेGraphicsPath समतल करने से पहले। |
+| matrix | Matrix | Flatten करने से पहले इस GraphicsPath को रूपांतरित करने के लिए उपयोग किया जाने वाला Matrix। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Flatten(Matrix, float) {#flatten_2}
 
-इसमें प्रत्येक वक्र को परिवर्तित करता हैGraphicsPath कनेक्टेड लाइन सेगमेंट के अनुक्रम में।
+इस GraphicsPath में प्रत्येक वक्र को जुड़े हुए रेखा खंडों की श्रृंखला में बदलता है।
 
 ```csharp
 public void Flatten(Matrix matrix, float flatness)
@@ -53,14 +53,14 @@ public void Flatten(Matrix matrix, float flatness)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | एMatrix जिससे इसे रूपांतरित किया जा सकेGraphicsPath समतल करने से पहले। |
-| flatness | Single | वक्र और उसके समतल सन्निकटन के बीच अधिकतम अनुमत त्रुटि निर्दिष्ट करता है। 0.25 का मान डिफ़ॉल्ट है। समतलता मान को कम करने से सन्निकटन में रेखा खंडों की संख्या में वृद्धि होगी। |
+| matrix | Matrix | Flatten करने से पहले इस GraphicsPath को रूपांतरित करने के लिए उपयोग किया जाने वाला Matrix। |
+| flatness | Single | वक्र और उसके फ्लैटेड अनुमान के बीच अधिकतम अनुमत त्रुटि निर्दिष्ट करता है। डिफ़ॉल्ट मान 0.25 है। फ्लैटनैस मान को कम करने से अनुमान में रेखा खंडों की संख्या बढ़ जाएगी। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

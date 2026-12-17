@@ -1,14 +1,14 @@
 ---
-title: Bitmap.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap तरक. इसके सेक्शन क कप बनत हैBitmap द्वर परभषतRectangle structure और एक नर्दष्ट के सथPixelFormat गणन.
+title: "Bitmap.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap मेथड। Rectangle संरचना द्वारा परिभाषित इस Bitmap के सेक्शन की एक कॉपी बनाता है और निर्दिष्ट PixelFormat एन्उमरेशन के साथ"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/bitmap/clone/
 ---
 ## Clone(Rectangle, PixelFormat) {#clone}
 
-इसके सेक्शन की कॉपी बनाता हैBitmap द्वारा परिभाषितRectangle structure और एक निर्दिष्ट के साथPixelFormat गणना.
+Rectangle संरचना द्वारा परिभाषित और निर्दिष्ट PixelFormat enumeration के साथ इस `Bitmap` के भाग की एक प्रति बनाता है।
 
 ```csharp
 public Bitmap Clone(Rectangle rect, PixelFormat format)
@@ -16,26 +16,26 @@ public Bitmap Clone(Rectangle rect, PixelFormat format)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | इसके हिस्से को परिभाषित करता हैBitmap कॉपी करने के लिए. निर्देशांक इसके सापेक्ष हैंBitmap. |
-| format | PixelFormat | निर्दिष्ट करता हैPixelFormat the गंतव्य के लिए गणनाBitmap. |
+| rect | Rectangle | कॉपी करने के लिए इस Bitmap का भाग परिभाषित करता है। निर्देशांक इस Bitmap के सापेक्ष होते हैं। |
+| फ़ॉर्मेट | PixelFormat | गंतव्य Bitmap के लिए PixelFormat एन्उमरेशन निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-नईBitmap कि यह विधि बनाती है।
+यह मेथड द्वारा बनाया गया नया Bitmap।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Clone(RectangleF, PixelFormat) {#clone_1}
 
-इसके सेक्शन की कॉपी बनाता हैBitmap एक निर्दिष्ट के साथ परिभाषितPixelFormat गणना.
+निर्दिष्ट PixelFormat enumeration के साथ इस `Bitmap` के भाग की एक प्रति बनाता है।
 
 ```csharp
 public Bitmap Clone(RectangleF rect, PixelFormat format)
@@ -43,26 +43,26 @@ public Bitmap Clone(RectangleF rect, PixelFormat format)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | इसके हिस्से को परिभाषित करता हैBitmap प्रतिलिपि बनाने के लिए। |
-| format | PixelFormat | निर्दिष्ट करता हैPixelFormat गंतव्य के लिए गणनाBitmap. |
+| rect | RectangleF | कॉपी करने के लिए इस Bitmap का भाग परिभाषित करता है। |
+| फ़ॉर्मेट | PixelFormat | गंतव्य Bitmap के लिए PixelFormat एन्उमरेशन निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Bitmap कि यह विधि बनाती है।
+यह मेथड द्वारा बनाया गया Bitmap।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| OutOfMemoryException | *rect* स्रोत बिटमैप सीमा के बाहर है। |
-| ArgumentException | की ऊँचाई या चौड़ाई*rect* 0 है। |
+| OutOfMemoryException | *rect* स्रोत bitmap की सीमाओं के बाहर है। |
+| ArgumentException | *rect* की ऊँचाई या चौड़ाई 0 है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.MediumPurple
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. FF9370DB क ARGB मन वल सस्टमनर्धरत रंग प्रप्त करत है
+title: "Color.MediumPurple"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color प्रॉपर्टी। एक सिस्टम-परिभाषित रंग प्राप्त करता है जिसका ARGB मान FF9370DB है"
 type: docs
 weight: 850
 url: /hi/net/system.drawing/color/mediumpurple/
 ---
 ## Color.MediumPurple property
 
-#FF9370DB का ARGB मान वाला सिस्टम-निर्धारित रंग प्राप्त करता है।
+प्राप्त करता है एक सिस्टम-परिभाषित रंग जिसका ARGB मान #FF9370DB है।
 
 ```csharp
 public static Color MediumPurple { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एColor एक सिस्टम-परिभाषित रंग का प्रतिनिधित्व करना।
+एक Color जो सिस्टम-परिभाषित रंग का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

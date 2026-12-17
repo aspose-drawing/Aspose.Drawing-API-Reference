@@ -1,28 +1,28 @@
 ---
-title: Image.PhysicalDimension
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image संपत्त. इस छव क चड़ई और ऊंचई प्रप्त करत है
+title: "Image.PhysicalDimension"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image प्रॉपर्टी। इस छवि की चौड़ाई और ऊँचाई प्राप्त करता है।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/image/physicaldimension/
 ---
 ## Image.PhysicalDimension property
 
-इस छवि की चौड़ाई और ऊंचाई प्राप्त करता है।
+इस छवि की चौड़ाई और ऊँचाई प्राप्त करता है।
 
 ```csharp
 public SizeF PhysicalDimension { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एSizeF संरचना जो इस की चौड़ाई और ऊंचाई का प्रतिनिधित्व करती हैImage .
+एक SizeF संरचना जो इस Image की चौड़ाई और ऊँचाई का प्रतिनिधित्व करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

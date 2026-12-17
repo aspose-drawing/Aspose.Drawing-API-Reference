@@ -1,23 +1,23 @@
 ---
-title: EncoderParameter.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: EncoderParameter तरक. इसके द्वर उपयग कए गए सभ संसधनं क जर करत हैEncoderParameter वस्तु.
+title: "EncoderParameter.Dispose"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "EncoderParameter मेथड। इस EncoderParameter ऑब्जेक्ट द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing.imaging/encoderparameter/dispose/
 ---
 ## EncoderParameter.Dispose method
 
-इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैEncoderParameter वस्तु.
+इस EncoderParameter ऑब्जेक्ट द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है।
 
 ```csharp
 public void Dispose()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [EncoderParameter](../)
-* नाम स्थान [System.Drawing.Imaging](../../encoderparameter/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 

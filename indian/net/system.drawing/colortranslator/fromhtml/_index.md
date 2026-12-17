@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.FromHtml
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorTranslator तरक. एक HTML रंग प्रतनधत्व क GDI में अनुवद करत हैColor संरचन.
+title: "ColorTranslator.FromHtml"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorTranslator मेथड। HTML रंग प्रतिनिधित्व को GDI Color संरचना में अनुवादित करता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/colortranslator/fromhtml/
 ---
 ## ColorTranslator.FromHtml method
 
-एक HTML रंग प्रतिनिधित्व का GDI+ में अनुवाद करता हैColor संरचना.
+HTML रंग प्रतिनिधित्व को GDI+ Color संरचना में अनुवादित करता है।
 
 ```csharp
 public static Color FromHtml(string htmlColor)
@@ -16,17 +16,17 @@ public static Color FromHtml(string htmlColor)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| htmlColor | String | अनुवाद करने के लिए एचटीएमएल रंग का स्ट्रिंग प्रतिनिधित्व। |
+| htmlColor | String | अनुवाद करने के लिए Html रंग का स्ट्रिंग प्रतिनिधित्व। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Color संरचना जो अनुवादित HTML रंग का प्रतिनिधित्व करती है याEmpty अगर html रंग शून्य है।
+Color संरचना जो अनुवादित HTML रंग का प्रतिनिधित्व करती है या यदि htmlColor null है तो Empty।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* नाम स्थान [System.Drawing](../../colortranslator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

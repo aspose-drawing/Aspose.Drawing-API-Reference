@@ -1,28 +1,28 @@
 ---
-title: Image.Size
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image संपत्त. इस इमेज क चड़ई और ऊंचई पक्सेल में प्रप्त करत है.
+title: "Image.Size"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image प्रॉपर्टी। इस छवि की चौड़ाई और ऊँचाई पिक्सेल में प्राप्त करता है।"
 type: docs
 weight: 140
 url: /hi/net/system.drawing/image/size/
 ---
 ## Image.Size property
 
-इस इमेज की चौड़ाई और ऊंचाई पिक्सेल में प्राप्त करता है.
+इस छवि की चौड़ाई और ऊँचाई, पिक्सेल में, प्राप्त करता है।
 
 ```csharp
 public Size Size { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एSizeसंरचना जो इस छवि की चौड़ाई और ऊंचाई, पिक्सेल में दर्शाती है।
+एक Size संरचना जो इस छवि की चौड़ाई और ऊँचाई, पिक्सेल में, का प्रतिनिधित्व करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

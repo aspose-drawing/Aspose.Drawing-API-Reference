@@ -1,14 +1,14 @@
 ---
-title: Bitmap.WriteArgb32Pixels
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap तरक. पक्सेल क बटमैप में लखत है
+title: "Bitmap.WriteArgb32Pixels"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap मेथड। पिक्सेल को bitmap में लिखता है।"
 type: docs
 weight: 220
 url: /hi/net/system.drawing/bitmap/writeargb32pixels/
 ---
 ## Bitmap.WriteArgb32Pixels method
 
-पिक्सेल को बिटमैप में लिखता है।
+bitmap में पिक्सेल लिखता है।
 
 ```csharp
 public void WriteArgb32Pixels(int[] pixels)
@@ -16,12 +16,12 @@ public void WriteArgb32Pixels(int[] pixels)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pixels | Int32[] | ARGB32 प्रारूप में स्रोत पिक्सेल के साथ सरणी। पर्याप्त लंबाई होनी चाहिए। |
+| पिक्सेल | Int32[] | ARGB32 फ़ॉर्मेट में स्रोत पिक्सेल वाला एरे। पर्याप्त लंबाई होना आवश्यक है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

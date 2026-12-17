@@ -1,28 +1,28 @@
 ---
-title: Pens.Fuchsia
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. फुकय ह जत हैPen .
+title: "Pens.Fuchsia"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। फ़ुशिया Pen प्राप्त करता है"
 type: docs
 weight: 460
 url: /hi/net/system.drawing/pens/fuchsia/
 ---
 ## Pens.Fuchsia property
 
-फुकिया हो जाता हैPen .
+फ़ुशिया पेन प्राप्त करता है।
 
 ```csharp
 public static Pen Fuchsia { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-फ्यूशियाPen .
+यह फ़ुशिया Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

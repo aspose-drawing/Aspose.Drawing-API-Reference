@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Question
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemIcons संपत्त. एक ह जत हैIcon ऑब्जेक्ट जसमें सस्टम प्रश्न आइकन है WIN32 IDI_QUESTION.
+title: "SystemIcons.Question"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemIcons property. सिस्टम प्रश्न आइकन WIN32 IDI_QUESTION को सम्मिलित करने वाला Icon ऑब्जेक्ट प्राप्त करता है"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/systemicons/question/
 ---
 ## SystemIcons.Question property
 
-एक हो जाता हैIcon ऑब्जेक्ट जिसमें सिस्टम प्रश्न आइकन है (WIN32: IDI_QUESTION).
+सिस्टम प्रश्न आइकन (WIN32: IDI_QUESTION) वाला एक Icon ऑब्जेक्ट प्राप्त करता है।
 
 ```csharp
 public static Icon Question { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एकIconऑब्जेक्ट जिसमें सिस्टम प्रश्न आइकन है.
+एक Icon ऑब्जेक्ट जिसमें सिस्टम प्रश्न आइकन सम्मिलित है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* नाम स्थान [System.Drawing](../../systemicons/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Region.GetBounds
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. ह जत हैRectangleF संरचन ज एक आयत क प्रतनधत्व करत है ज इसे समत करत हैRegion क ड्रइंग सतह परGraphics वस्तु.
+title: "Region.GetBounds"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region विधि। एक RectangleF संरचना प्राप्त करता है जो Graphics ऑब्जेक्ट की ड्राइंग सतह पर इस Region को सीमित करने वाले आयत को दर्शाती है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/region/getbounds/
 ---
 ## Region.GetBounds method
 
-हो जाता हैRectangleF संरचना जो एक आयत का प्रतिनिधित्व करती है जो इसे सीमित करती हैRegion की ड्राइंग सतह परGraphics वस्तु.
+Graphics ऑब्जेक्ट की ड्रॉइंग सतह पर इस Region को सीमित करने वाले आयत को दर्शाने वाली RectangleF संरचना प्राप्त करता है।
 
 ```csharp
 public RectangleF GetBounds(Graphics g)
@@ -16,18 +16,18 @@ public RectangleF GetBounds(Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| g | Graphics | Graphics जिस पर यहRegion मुरझाया है। |
+| g | Graphics | Graphics जिस पर यह Region चित्रित किया गया है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एRectangleF संरचना जो इस के लिए बाउंडिंग आयत का प्रतिनिधित्व करती हैRegion निर्दिष्ट ड्राइंग सतह पर।
+एक RectangleF संरचना जो निर्दिष्ट ड्राइंग सतह पर इस Region के बाउंडिंग आयत को दर्शाती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

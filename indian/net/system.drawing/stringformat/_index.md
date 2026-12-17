@@ -1,56 +1,56 @@
 ---
-title: Class StringFormat
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.StringFormat कक्ष. टेक्स्ट लेआउट जनकर जैसे संरेखण अभवन्यस और टैब स्टप डस्प्ले मैनपुलेशन जैसे इलप्सस प्रवष्ट और रष्ट्रय अंक प्रतस्थपन और ओपनटइप सुवधओं क समहत करत है इस वर्ग क इनहेरट नहं कय ज सकत.
+title: "क्लास StringFormat"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.StringFormat क्लास। यह टेक्स्ट लेआउट जानकारी को संलग्न करता है जैसे संरेखण, अभिविन्यास, टैब स्टॉप्स, एलिप्सिस सम्मिलन, राष्ट्रीय अंक प्रतिस्थापन और OpenType सुविधाएँ। इस क्लास को विरासत में नहीं लिया जा सकता।"
 type: docs
-weight: 1130
+weight: 1090
 url: /hi/net/system.drawing/stringformat/
 ---
 ## StringFormat class
 
-टेक्स्ट लेआउट जानकारी (जैसे संरेखण, अभिविन्यास और टैब स्टॉप) डिस्प्ले मैनीपुलेशन (जैसे इलिप्सिस प्रविष्टि और राष्ट्रीय अंक प्रतिस्थापन) और ओपनटाइप सुविधाओं को समाहित करता है। इस वर्ग को इनहेरिट नहीं किया जा सकता.
+पाठ लेआउट जानकारी (जैसे संरेखण, अभिविन्यास और टैब स्टॉप्स) को संलग्न करता है, डिस्प्ले हेरफेर (जैसे एलिप्सिस डालना और राष्ट्रीय अंक प्रतिस्थापन) और OpenType सुविधाएँ। यह क्लास विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class StringFormat : IDisposable
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [StringFormat](stringformat/#constructor)() | का एक नया उदाहरण प्रारंभ करता है`StringFormat` वर्ग. |
-| [StringFormat](stringformat/#constructor_1)(StringFormat) | का एक नया उदाहरण प्रारंभ करता है`StringFormat` class निर्दिष्ट मौजूदा सेStringFormat वस्तु. |
-| [StringFormat](stringformat/#constructor_2)(StringFormatFlags) | का एक नया उदाहरण प्रारंभ करता है`StringFormat`निर्दिष्ट के साथ वर्गStringFormatFlags गणना. |
-| [StringFormat](stringformat/#constructor_3)(StringFormatFlags, int) | का एक नया उदाहरण प्रारंभ करता है`StringFormat` निर्दिष्ट के साथ वर्ग[`StringFormatFlags`](../stringformatflags/) गणना और भाषा. |
+| [StringFormat](stringformat/#constructor)() | `StringFormat` क्लास का एक नया उदाहरण प्रारंभ करता है। |
+| [StringFormat](stringformat/#constructor_1)(StringFormat) | निर्दिष्ट मौजूदा StringFormat ऑब्जेक्ट से `StringFormat` क्लास का एक नया उदाहरण प्रारंभ करता है। |
+| [StringFormat](stringformat/#constructor_2)(StringFormatFlags) | निर्दिष्ट StringFormatFlags एनम के साथ `StringFormat` क्लास का एक नया उदाहरण प्रारंभ करता है। |
+| [StringFormat](stringformat/#constructor_3)(StringFormatFlags, int) | निर्दिष्ट [`StringFormatFlags`](../stringformatflags/) एनम और भाषा के साथ `StringFormat` क्लास का एक नया उदाहरण प्रारंभ करता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| static [GenericDefault](../../system.drawing/stringformat/genericdefault/) { get; } | एक सामान्य डिफ़ॉल्ट प्राप्त करता हैStringFormat वस्तु. |
-| static [GenericTypographic](../../system.drawing/stringformat/generictypographic/) { get; } | एक सामान्य टाइपोग्राफ़िक प्राप्त करता हैStringFormat वस्तु. |
-| [Alignment](../../system.drawing/stringformat/alignment/) { get; set; } | वर्टिकल प्लेन पर टेक्स्ट अलाइनमेंट जानकारी प्राप्त या सेट करता है। |
-| [DigitSubstitutionLanguage](../../system.drawing/stringformat/digitsubstitutionlanguage/) { get; } | उस भाषा को प्राप्त करता है जिसका उपयोग तब किया जाता है जब स्थानीय अंकों को पश्चिमी अंकों के लिए प्रतिस्थापित किया जाता है। |
-| [DigitSubstitutionMethod](../../system.drawing/stringformat/digitsubstitutionmethod/) { get; } | अंक प्रतिस्थापन के लिए उपयोग की जाने वाली विधि प्राप्त करता है। |
-| [FormatFlags](../../system.drawing/stringformat/formatflags/) { get; set; } | हो जाता है या सेट करता हैStringFormatFlags गणना जिसमें स्वरूपण जानकारी है। |
-| [HotkeyPrefix](../../system.drawing/stringformat/hotkeyprefix/) { get; set; } | हो जाता है या सेट करता हैHotkeyPrefixइसके लिए वस्तुStringFormat वस्तु. |
-| [LineAlignment](../../system.drawing/stringformat/linealignment/) { get; set; } | क्षैतिज तल पर रेखा संरेखण प्राप्त या सेट करता है। |
-| [Trimming](../../system.drawing/stringformat/trimming/) { get; set; } | हो जाता है या सेट करता हैStringTrimming इसके लिए गणनाStringFormat वस्तु. |
+| static [GenericDefault](../../system.drawing/stringformat/genericdefault/) { get; } | एक सामान्य डिफ़ॉल्ट StringFormat ऑब्जेक्ट प्राप्त करता है। |
+| static [GenericTypographic](../../system.drawing/stringformat/generictypographic/) { get; } | एक सामान्य टाइपोग्राफिक StringFormat ऑब्जेक्ट प्राप्त करता है। |
+| [Alignment](../../system.drawing/stringformat/alignment/) { get; set; } | ऊर्ध्वाधर तल पर पाठ संरेखण जानकारी प्राप्त करता है या सेट करता है। |
+| [DigitSubstitutionLanguage](../../system.drawing/stringformat/digitsubstitutionlanguage/) { get; } | स्थानीय अंकों को पश्चिमी अंकों से बदलते समय उपयोग की जाने वाली भाषा को प्राप्त करता है। |
+| [DigitSubstitutionMethod](../../system.drawing/stringformat/digitsubstitutionmethod/) { get; } | अंक प्रतिस्थापन के लिए उपयोग की जाने वाली विधि को प्राप्त करता है। |
+| [FormatFlags](../../system.drawing/stringformat/formatflags/) { get; set; } | फ़ॉर्मेटिंग जानकारी वाले StringFormatFlags एनम को प्राप्त करता है या सेट करता है। |
+| [HotkeyPrefix](../../system.drawing/stringformat/hotkeyprefix/) { get; set; } | इस StringFormat ऑब्जेक्ट के लिए HotkeyPrefix ऑब्जेक्ट को प्राप्त करता है या सेट करता है। |
+| [LineAlignment](../../system.drawing/stringformat/linealignment/) { get; set; } | क्षैतिज तल पर पंक्ति संरेखण प्राप्त करता है या सेट करता है। |
+| [Trimming](../../system.drawing/stringformat/trimming/) { get; set; } | इस StringFormat ऑब्जेक्ट के लिए StringTrimming एनम को प्राप्त करता है या सेट करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Clone](../../system.drawing/stringformat/clone/)() | इसकी सटीक प्रति बनाता है`StringFormat` वस्तु। |
-| [Dispose](../../system.drawing/stringformat/dispose/)() | इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैStringFormat वस्तु. |
-| [GetTabStops](../../system.drawing/stringformat/gettabstops/)(out float) | इसके लिए टैब स्टॉप प्राप्त करता हैStringFormat वस्तु. |
-| [SetDigitSubstitution](../../system.drawing/stringformat/setdigitsubstitution/)(int, StringDigitSubstitute) | स्थानीय अंकों को पश्चिमी अंकों के लिए प्रतिस्थापित किए जाने पर उपयोग की जाने वाली भाषा और विधि को निर्दिष्ट करता है। |
-| [SetMeasurableCharacterRanges](../../system.drawing/stringformat/setmeasurablecharacterranges/)(CharacterRange[]) | की एक सरणी निर्दिष्ट करता हैCharacterRange संरचनाएं जो कॉल द्वारा मापे गए वर्णों की श्रेणी का प्रतिनिधित्व करती हैंMeasureCharacterRanges विधि. |
-| [SetTabStops](../../system.drawing/stringformat/settabstops/)(float, float[]) | इसके लिए टैब स्टॉप सेट करता हैStringFormat वस्तु. |
+| [Clone](../../system.drawing/stringformat/clone/)() | इस `StringFormat` ऑब्जेक्ट की एक सटीक प्रति बनाता है। |
+| [Dispose](../../system.drawing/stringformat/dispose/)() | इस StringFormat ऑब्जेक्ट द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है। |
+| [GetTabStops](../../system.drawing/stringformat/gettabstops/)(out float) | इस StringFormat ऑब्जेक्ट के टैब स्टॉप्स प्राप्त करता है। |
+| [SetDigitSubstitution](../../system.drawing/stringformat/setdigitsubstitution/)(int, StringDigitSubstitute) | स्थानीय अंकों को पश्चिमी अंकों से बदलते समय उपयोग की जाने वाली भाषा और विधि को निर्दिष्ट करता है। |
+| [SetMeasurableCharacterRanges](../../system.drawing/stringformat/setmeasurablecharacterranges/)(CharacterRange[]) | एक एरे CharacterRange संरचनाओं को निर्दिष्ट करता है जो उन अक्षर रेंजों का प्रतिनिधित्व करती हैं जिन्हें MeasureCharacterRanges मेथड के कॉल द्वारा मापा जाता है। |
+| [SetTabStops](../../system.drawing/stringformat/settabstops/)(float, float[]) | इस StringFormat ऑब्जेक्ट के लिए टैब स्टॉप्स सेट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

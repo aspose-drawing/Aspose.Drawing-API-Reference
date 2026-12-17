@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.PathData
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath संपत्त. ह जत हैPathData ज इसके लए बंदुओं और प्रकरं क सरणयं क समहत करत हैGraphicsPath
+title: "GraphicsPath.PathData"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath प्रॉपर्टी। इस GraphicsPath के लिए बिंदुओं और प्रकारों के एरे को समाहित करने वाला PathData प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.drawing2d/graphicspath/pathdata/
 ---
 ## GraphicsPath.PathData property
 
-हो जाता हैPathData जो इसके लिए बिंदुओं और प्रकारों की सरणियों को समाहित करता हैGraphicsPath
+इस GraphicsPath के लिए बिंदुओं और प्रकारों के एरेज़ को सम्मिलित करने वाला PathData प्राप्त करता है।
 
 ```csharp
 public PathData PathData { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एPathDataजो इसके लिए बिंदु और प्रकार दोनों के लिए सरणियों को समाहित करता हैGraphicsPath .
+एक PathData जो इस GraphicsPath के बिंदुओं और प्रकारों दोनों के एरे को समाहित करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PathData](../../pathdata/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

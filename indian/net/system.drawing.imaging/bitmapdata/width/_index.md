@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Width
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: BitmapData संपत्त. क पक्सेल चड़ई प्रप्त य सेट करत हैBitmap object. इसे एक स्कैन लइन में पक्सेल क संख्य के रूप में भ मन ज सकत है
+title: "BitmapData.Width"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "BitmapData प्रॉपर्टी। Bitmap ऑब्जेक्ट की पिक्सेल चौड़ाई प्राप्त करता है या सेट करता है। इसे एक स्कैन लाइन में पिक्सेल की संख्या के रूप में भी समझा जा सकता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.imaging/bitmapdata/width/
 ---
 ## BitmapData.Width property
 
-की पिक्सेल चौड़ाई प्राप्त या सेट करता हैBitmap object. इसे एक स्कैन लाइन में पिक्सेल की संख्या के रूप में भी माना जा सकता है।
+Bitmap ऑब्जेक्ट की पिक्सेल चौड़ाई प्राप्त करता है या सेट करता है। इसे एक स्कैन लाइन में पिक्सेल की संख्या के रूप में भी समझा जा सकता है।
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-पिक्सेल की चौड़ाईBitmap वस्तु।
+Bitmap ऑब्जेक्ट की पिक्सेल चौड़ाई।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [BitmapData](../)
-* नाम स्थान [System.Drawing.Imaging](../../bitmapdata/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

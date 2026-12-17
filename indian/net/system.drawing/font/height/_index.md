@@ -1,27 +1,27 @@
 ---
-title: Font.Height
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font संपत्त. इस फन्ट क लइन स्पेसंग प्रप्त करत है
+title: "Font.Height"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font property. इस फ़ॉन्ट की लाइन स्पेसिंग प्राप्त करता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/font/height/
 ---
 ## Font.Height property
 
-इस फॉन्ट की लाइन स्पेसिंग प्राप्त करता है।
+इस फ़ॉन्ट की लाइन स्पेसिंग को प्राप्त करता है।
 
 ```csharp
 public int Height { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-इस फ़ॉन्ट की लाइन स्पेसिंग, पिक्सेल में.
+इस फ़ॉन्ट की लाइन स्पेसिंग, पिक्सेल में।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

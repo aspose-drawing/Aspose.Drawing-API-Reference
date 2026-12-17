@@ -1,14 +1,14 @@
 ---
-title: RectangleF.RectangleF
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF नर्मत. नर्दष्ट स्थन और आकर के सथ आयतएफ संरचन क एक नय उदहरण प्ररंभ करत है
+title: "RectangleF.RectangleF"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF कन्स्ट्रक्टर। निर्दिष्ट स्थान और आकार के साथ RectangleF संरचना का नया उदाहरण प्रारंभ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/rectanglef/rectanglef/
 ---
 ## RectangleF(PointF, SizeF) {#constructor_1}
 
-निर्दिष्ट स्थान और आकार के साथ आयतएफ संरचना का एक नया उदाहरण प्रारंभ करता है।
+निर्दिष्ट स्थिति और आकार के साथ RectangleF संरचना का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public RectangleF(PointF location, SizeF size)
@@ -16,22 +16,22 @@ public RectangleF(PointF location, SizeF size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| location | PointF | एक बिंदुF जो आयताकार क्षेत्र के ऊपरी-बाएँ कोने का प्रतिनिधित्व करता है। |
-| size | SizeF | एक आकारएफ जो आयताकार क्षेत्र की चौड़ाई और ऊंचाई का प्रतिनिधित्व करता है। |
+| स्थान | PointF | एक PointF जो आयताकार क्षेत्र के ऊपर-बाएँ कोने को दर्शाता है। |
+| आकार | SizeF | एक SizeF जो आयताकार क्षेत्र की चौड़ाई और ऊँचाई को दर्शाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RectangleF(float, float, float, float) {#constructor}
 
-निर्दिष्ट स्थान और आकार के साथ आयतएफ संरचना का एक नया उदाहरण प्रारंभ करता है।
+निर्दिष्ट स्थिति और आकार के साथ RectangleF संरचना का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public RectangleF(float x, float y, float width, float height)
@@ -39,15 +39,15 @@ public RectangleF(float x, float y, float width, float height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Single | आयत के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Single | आयत के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| width | Single | आयत की चौड़ाई। |
-| height | Single | आयत की ऊँचाई। |
+| x | Single | आयत के ऊपर-बाएँ कोने का x-निर्देशांक। |
+| y | Single | आयत के ऊपर-बाएँ कोने का y-निर्देशांक। |
+| चौड़ाई | Single | आयत की चौड़ाई। |
+| ऊँचाई | Single | आयत की ऊँचाई। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

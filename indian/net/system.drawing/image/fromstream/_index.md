@@ -1,14 +1,14 @@
 ---
-title: Image.FromStream
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. एक बनत हैImageनर्दष्ट डेट स्ट्रम से.
+title: "Image.FromStream"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image method. निर्दिष्ट डेटा स्ट्रीम से एक Image बनाता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/image/fromstream/
 ---
 ## FromStream(Stream) {#fromstream}
 
-एक बनाता हैImageनिर्दिष्ट डेटा स्ट्रीम से.
+निर्दिष्ट डेटा स्ट्रीम से एक Image बनाता है।
 
 ```csharp
 public static Image FromStream(Stream stream)
@@ -16,23 +16,23 @@ public static Image FromStream(Stream stream)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | एStream जिसमें इसके लिए डेटा हैImage. |
+| stream | Stream | एक Stream जिसमें इस Image के डेटा होते हैं। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Image यह विधि बनाती है।
+इस method द्वारा बनाया गया Image।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromStream(Stream, bool) {#fromstream_1}
 
-एक बनाता हैImage निर्दिष्ट डेटा स्ट्रीम से, वैकल्पिक रूप से उस स्ट्रीम में एम्बेडेड रंग प्रबंधन जानकारी का उपयोग कर रहा है।
+निर्दिष्ट डेटा स्ट्रीम से एक Image बनाता है, वैकल्पिक रूप से उस स्ट्रीम में एम्बेडेड कलर मैनेजमेंट जानकारी का उपयोग करते हुए।
 
 ```csharp
 public static Image FromStream(Stream stream, bool useEmbeddedColorManagement)
@@ -40,17 +40,17 @@ public static Image FromStream(Stream stream, bool useEmbeddedColorManagement)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | एStream जिसमें इसके लिए डेटा हैImage. |
-| useEmbeddedColorManagement | Boolean | डेटा स्ट्रीम में एम्बेडेड रंग प्रबंधन जानकारी का उपयोग करने के लिए सही; अन्यथा, गलत। |
+| stream | Stream | एक Stream जिसमें इस Image के डेटा होते हैं। |
+| useEmbeddedColorManagement | Boolean | डेटा स्ट्रीम में एम्बेडेड कलर मैनेजमेंट जानकारी का उपयोग करने के लिए true; अन्यथा false. |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Image यह विधि बनाती है।
+इस method द्वारा बनाया गया Image।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

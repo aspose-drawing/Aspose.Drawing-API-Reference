@@ -1,27 +1,27 @@
 ---
-title: RegionData.Data
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RegionData संपत्त. बइट्स क एक सरण प्रप्त य सेट करत है ज नर्दष्ट करत हैRegion वस्तु.
+title: "RegionData.Data"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RegionData प्रॉपर्टी। बाइट्स की एक एरे प्राप्त या सेट करता है जो Region ऑब्जेक्ट को निर्दिष्ट करती है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/regiondata/data/
 ---
 ## RegionData.Data property
 
-बाइट्स की एक सरणी प्राप्त या सेट करता है जो निर्दिष्ट करता हैRegion वस्तु.
+Region ऑब्जेक्ट को निर्दिष्ट करने वाले बाइट्स की एरे को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public byte[] Data { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-बाइट्स की एक सरणी जो निर्दिष्ट करती हैRegion वस्तु.
+बाइट्स की एक एरे जो Region ऑब्जेक्ट को निर्दिष्ट करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [RegionData](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../regiondata/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../regiondata/)
+* assembly [Aspose.Drawing](../../../)
 
 

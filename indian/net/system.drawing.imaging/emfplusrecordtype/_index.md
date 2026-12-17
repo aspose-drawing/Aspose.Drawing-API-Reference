@@ -1,14 +1,14 @@
 ---
-title: Enum EmfPlusRecordType
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.EmfPlusRecordType एनुम. ग्रफक कमंड पढ़ने और लखने के लए मेटफइल के सथ उपयग के लए उपलब्ध वधयं क नर्दष्ट करत है
+title: "एनम EmfPlusRecordType"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.EmfPlusRecordType एनम। वह विधियों को निर्दिष्ट करता है जो एक मेटाफाइल के साथ पढ़ने और लिखने के ग्राफिक कमांड्स के लिए उपलब्ध हैं।"
 type: docs
-weight: 670
+weight: 660
 url: /hi/net/system.drawing.imaging/emfplusrecordtype/
 ---
 ## EmfPlusRecordType enumeration
 
-ग्राफिक कमांड पढ़ने और लिखने के लिए मेटाफाइल के साथ उपयोग के लिए उपलब्ध विधियों को निर्दिष्ट करता है।
+ग्राफिक कमांड्स को पढ़ने और लिखने के लिए एक मेटाफाइल के साथ उपयोग के लिए उपलब्ध विधियों को निर्दिष्ट करता है।
 
 ```csharp
 public enum EmfPlusRecordType
@@ -16,265 +16,265 @@ public enum EmfPlusRecordType
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| EmfHeader | `1` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfMin | `1` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyBezier | `2` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolygon | `3` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyline | `4` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyBezierTo | `5` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyLineTo | `6` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyPolyline | `7` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyPolygon | `8` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetWindowExtEx | `9` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetWindowOrgEx | `10` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetViewportExtEx | `11` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetViewportOrgEx | `12` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetBrushOrgEx | `13` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfEof | `14` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetPixelV | `15` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetMapperFlags | `16` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetMapMode | `17` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetBkMode | `18` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetPolyFillMode | `19` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetROP2 | `20` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetStretchBltMode | `21` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetTextAlign | `22` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetColorAdjustment | `23` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetTextColor | `24` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetBkColor | `25` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfOffsetClipRgn | `26` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfMoveToEx | `27` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetMetaRgn | `28` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfExcludeClipRect | `29` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfIntersectClipRect | `30` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfScaleViewportExtEx | `31` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfScaleWindowExtEx | `32` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSaveDC | `33` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfRestoreDC | `34` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetWorldTransform | `35` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfModifyWorldTransform | `36` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSelectObject | `37` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfCreatePen | `38` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfCreateBrushIndirect | `39` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfDeleteObject | `40` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfAngleArc | `41` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfEllipse | `42` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfRectangle | `43` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfRoundRect | `44` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfRoundArc | `45` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfChord | `46` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPie | `47` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSelectPalette | `48` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfCreatePalette | `49` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetPaletteEntries | `50` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfResizePalette | `51` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfRealizePalette | `52` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfExtFloodFill | `53` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfLineTo | `54` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfArcTo | `55` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyDraw | `56` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetArcDirection | `57` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetMiterLimit | `58` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfBeginPath | `59` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfEndPath | `60` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfCloseFigure | `61` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfFillPath | `62` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfStrokeAndFillPath | `63` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfStrokePath | `64` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfFlattenPath | `65` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfWidenPath | `66` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSelectClipPath | `67` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfAbortPath | `68` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfReserved069 | `69` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfGdiComment | `70` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfFillRgn | `71` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfFrameRgn | `72` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfInvertRgn | `73` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPaintRgn | `74` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfExtSelectClipRgn | `75` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfBitBlt | `76` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfStretchBlt | `77` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfMaskBlt | `78` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPlgBlt | `79` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetDIBitsToDevice | `80` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfStretchDIBits | `81` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfExtCreateFontIndirect | `82` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfExtTextOutA | `83` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfExtTextOutW | `84` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyBezier16 | `85` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolygon16 | `86` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyline16 | `87` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyBezierTo16 | `88` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolylineTo16 | `89` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyPolyline16 | `90` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyPolygon16 | `91` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyDraw16 | `92` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfCreateMonoBrush | `93` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfCreateDibPatternBrushPt | `94` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfExtCreatePen | `95` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyTextOutA | `96` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPolyTextOutW | `97` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetIcmMode | `98` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfCreateColorSpace | `99` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetColorSpace | `100` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfDeleteColorSpace | `101` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfGlsRecord | `102` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfGlsBoundedRecord | `103` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPixelFormat | `104` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfDrawEscape | `105` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfExtEscape | `106` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfStartDoc | `107` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSmallTextOut | `108` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfForceUfiMapping | `109` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfNamedEscpae | `110` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfColorCorrectPalette | `111` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetIcmProfileA | `112` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetIcmProfileW | `113` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfAlphaBlend | `114` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetLayout | `115` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfTransparentBlt | `116` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfReserved117 | `117` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfGradientFill | `118` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetLinkedUfis | `119` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfSetTextJustification | `120` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfColorMatchToTargetW | `121` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfCreateColorSpaceW | `122` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfMax | `122` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| EmfPlusRecordBase | `16384` | MSDN लाइब्रेरी के GDI अनुभाग में "उन्नत-प्रारूप मेटाफ़ाइलें" देखें। |
-| Invalid | `16384` | अमान्य डेटा इंगित करता है। |
-| Header | `16385` | एक रिकॉर्ड की पहचान करता है जो EMF+ हैडर है। |
-| Min | `16385` | इस गणना के लिए न्यूनतम मूल्य। |
-| EndOfFile | `16386` | उस रिकॉर्ड की पहचान करता है जो किसी मेटाफ़ाइल के अंतिम EMF+ रिकॉर्ड को चिह्नित करता है. |
-| Comment | `16387` | देखेंAddMetafileComment . |
-| GetDC | `16388` | देखेंGetHdc . |
-| MultiFormatStart | `16389` | एक बहु-प्रारूप अनुभाग की शुरुआत को चिह्नित करता है। |
-| MultiFormatSection | `16390` | एक बहु-प्रारूप अनुभाग को चिह्नित करता है। |
-| MultiFormatEnd | `16391` | एक बहु-प्रारूप अनुभाग के अंत को चिह्नित करता है। |
-| Object | `16392` | एक वस्तु को चिह्नित करता है। |
-| Clear | `16393` | देखेंClear . |
-| FillRects | `16394` | देखेंFillRectangles तरीके. |
-| DrawRects | `16395` | देखेंDrawRectangles तरीके. |
-| FillPolygon | `16396` | देखेंFillPolygon तरीके. |
-| DrawLines | `16397` | देखेंDrawLines तरीके. |
-| FillEllipse | `16398` | देखेंFillEllipse तरीके. |
-| DrawEllipse | `16399` | देखेंDrawEllipse तरीके. |
-| FillPie | `16400` | देखेंFillPie तरीके. |
-| DrawPie | `16401` | देखेंDrawPie तरीके. |
-| DrawArc | `16402` | देखेंDrawArc तरीके. |
-| FillRegion | `16403` | देखेंFillRegion . |
-| FillPath | `16404` | देखेंFillPath . |
-| DrawPath | `16405` | देखेंDrawPath . |
-| FillClosedCurve | `16406` | देखेंFillClosedCurve तरीके. |
-| DrawClosedCurve | `16407` | देखेंDrawClosedCurve तरीके. |
-| DrawCurve | `16408` | देखेंDrawCurve तरीके. |
-| DrawBeziers | `16409` | देखेंDrawBeziers तरीके. |
-| DrawImage | `16410` | देखेंDrawImage तरीके. |
-| DrawImagePoints | `16411` | देखेंDrawImagePoints तरीके. |
-| DrawString | `16412` | देखेंDrawString तरीके. |
-| SetRenderingOrigin | `16413` | देखेंRenderingOrigin . |
-| SetAntiAliasMode | `16414` | देखेंSmoothingMode . |
-| SetTextRenderingHint | `16415` | देखेंTextRenderingHint . |
-| SetTextContrast | `16416` | देखेंTextContrast . |
-| SetInterpolationMode | `16417` | देखेंInterpolationMode . |
-| SetPixelOffsetMode | `16418` | देखेंPixelOffsetMode . |
-| SetCompositingMode | `16419` | देखेंCompositingMode . |
-| SetCompositingQuality | `16420` | देखेंCompositingQuality . |
-| Save | `16421` | देखेंSave . |
-| Restore | `16422` | देखेंRestore . |
-| BeginContainer | `16423` | देखेंBeginContainer तरीके. |
-| BeginContainerNoParams | `16424` | देखेंBeginContainer तरीके. |
-| EndContainer | `16425` | देखेंEndContainer . |
-| SetWorldTransform | `16426` | देखेंTransformPoints तरीके. |
-| ResetWorldTransform | `16427` | देखेंResetTransform . |
-| MultiplyWorldTransform | `16428` | देखेंMultiplyTransform तरीके. |
-| TranslateWorldTransform | `16429` | देखेंTransformPoints तरीके. |
-| ScaleWorldTransform | `16430` | देखेंScaleTransform तरीके. |
-| RotateWorldTransform | `16431` | देखेंRotateTransform तरीके. |
-| SetPageTransform | `16432` | देखेंTransformPoints तरीके. |
-| ResetClip | `16433` | देखेंResetClip . |
-| SetClipRect | `16434` | देखेंSetClip तरीके. |
-| SetClipPath | `16435` | देखेंSetClip तरीके. |
-| SetClipRegion | `16436` | देखेंSetClip तरीके. |
-| OffsetClip | `16437` | देखेंTranslateClip तरीके. |
-| DrawDriverString | `16438` | एक वर्ण स्ट्रिंग, एक स्थान और स्वरूपण जानकारी निर्दिष्ट करता है। |
-| Max | `16438` | इस गणना के लिए अधिकतम मूल्य। |
-| Total | `16439` | आंतरिक रूप से प्रयुक्त। |
-| WmfRecordBase | `65536` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSaveDC | `65566` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfRealizePalette | `65589` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetPalEntries | `65591` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfCreatePalette | `65783` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetBkMode | `65794` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetMapMode | `65795` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetROP2 | `65796` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetRelAbs | `65797` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetPolyFillMode | `65798` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetStretchBltMode | `65799` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetTextCharExtra | `65800` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfRestoreDC | `65831` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfInvertRegion | `65834` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfPaintRegion | `65835` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSelectClipRegion | `65836` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSelectObject | `65837` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetTextAlign | `65838` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfResizePalette | `65849` | निर्दिष्ट मान के आधार पर तार्किक पैलेट के आकार को बढ़ाता या घटाता है। |
-| WmfDibCreatePatternBrush | `65858` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetLayout | `65865` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfDeleteObject | `66032` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfCreatePatternBrush | `66041` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetBkColor | `66049` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetTextColor | `66057` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetTextJustification | `66058` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetWindowOrg | `66059` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetWindowExt | `66060` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetViewportOrg | `66061` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetViewportExt | `66062` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfOffsetWindowOrg | `66063` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfOffsetViewportOrg | `66065` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfLineTo | `66067` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfMoveTo | `66068` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfOffsetCilpRgn | `66080` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfFillRegion | `66088` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetMapperFlags | `66097` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSelectPalette | `66100` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfCreatePenIndirect | `66298` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfCreateFontIndirect | `66299` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfCreateBrushIndirect | `66300` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfPolygon | `66340` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfPolyline | `66341` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfScaleWindowExt | `66576` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfScaleViewportExt | `66578` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfExcludeClipRect | `66581` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfIntersectClipRect | `66582` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfEllipse | `66584` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfFloodFill | `66585` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfRectangle | `66587` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetPixel | `66591` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfFrameRegion | `66601` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfAnimatePalette | `66614` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfTextOut | `66849` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfPolyPolygon | `66872` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfExtFloodFill | `66888` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfRoundRect | `67100` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfPatBlt | `67101` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfEscape | `67110` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfCreateRegion | `67327` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfArc | `67607` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfPie | `67610` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfChord | `67632` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfBitBlt | `67874` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfDibBitBlt | `67904` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfExtTextOut | `68146` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfStretchBlt | `68387` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfDibStretchBlt | `68417` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfSetDibToDev | `68915` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
-| WmfStretchDib | `69443` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-प्रारूप मेटाफ़ाइलें" देखें. |
+| EmfHeader | `1` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfMin | `1` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyBezier | `2` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolygon | `3` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyline | `4` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyBezierTo | `5` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyLineTo | `6` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyPolyline | `7` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyPolygon | `8` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetWindowExtEx | `9` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetWindowOrgEx | `10` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetViewportExtEx | `11` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetViewportOrgEx | `12` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetBrushOrgEx | `13` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfEof | `14` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetPixelV | `15` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetMapperFlags | `16` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetMapMode | `17` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetBkMode | `18` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetPolyFillMode | `19` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetROP2 | `20` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetStretchBltMode | `21` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetTextAlign | `22` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetColorAdjustment | `23` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetTextColor | `24` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetBkColor | `25` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfOffsetClipRgn | `26` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfMoveToEx | `27` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetMetaRgn | `28` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfExcludeClipRect | `29` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfIntersectClipRect | `30` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfScaleViewportExtEx | `31` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfScaleWindowExtEx | `32` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSaveDC | `33` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfRestoreDC | `34` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetWorldTransform | `35` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfModifyWorldTransform | `36` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSelectObject | `37` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfCreatePen | `38` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfCreateBrushIndirect | `39` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfDeleteObject | `40` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfAngleArc | `41` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfEllipse | `42` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfRectangle | `43` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfRoundRect | `44` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfRoundArc | `45` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfChord | `46` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPie | `47` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSelectPalette | `48` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfCreatePalette | `49` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetPaletteEntries | `50` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfResizePalette | `51` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfRealizePalette | `52` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfExtFloodFill | `53` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfLineTo | `54` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfArcTo | `55` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyDraw | `56` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetArcDirection | `57` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetMiterLimit | `58` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfBeginPath | `59` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfEndPath | `60` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfCloseFigure | `61` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfFillPath | `62` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfStrokeAndFillPath | `63` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfStrokePath | `64` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfFlattenPath | `65` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfWidenPath | `66` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSelectClipPath | `67` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfAbortPath | `68` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfReserved069 | `69` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfGdiComment | `70` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfFillRgn | `71` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfFrameRgn | `72` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfInvertRgn | `73` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPaintRgn | `74` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfExtSelectClipRgn | `75` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfBitBlt | `76` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfStretchBlt | `77` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfMaskBlt | `78` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPlgBlt | `79` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetDIBitsToDevice | `80` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfStretchDIBits | `81` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfExtCreateFontIndirect | `82` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfExtTextOutA | `83` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfExtTextOutW | `84` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyBezier16 | `85` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolygon16 | `86` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyline16 | `87` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyBezierTo16 | `88` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolylineTo16 | `89` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyPolyline16 | `90` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyPolygon16 | `91` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyDraw16 | `92` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfCreateMonoBrush | `93` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfCreateDibPatternBrushPt | `94` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfExtCreatePen | `95` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyTextOutA | `96` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPolyTextOutW | `97` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetIcmMode | `98` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfCreateColorSpace | `99` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetColorSpace | `100` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfDeleteColorSpace | `101` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfGlsRecord | `102` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfGlsBoundedRecord | `103` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPixelFormat | `104` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfDrawEscape | `105` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfExtEscape | `106` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfStartDoc | `107` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSmallTextOut | `108` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfForceUfiMapping | `109` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfNamedEscpae | `110` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfColorCorrectPalette | `111` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetIcmProfileA | `112` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetIcmProfileW | `113` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfAlphaBlend | `114` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetLayout | `115` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfTransparentBlt | `116` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfReserved117 | `117` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfGradientFill | `118` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetLinkedUfis | `119` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfSetTextJustification | `120` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfColorMatchToTargetW | `121` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfCreateColorSpaceW | `122` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfMax | `122` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| EmfPlusRecordBase | `16384` | "Enhanced-Format Metafiles" को MSDN लाइब्रेरी के GDI अनुभाग में देखें। |
+| Invalid | `16384` | अवैध डेटा दर्शाता है। |
+| Header | `16385` | एक रिकॉर्ड की पहचान करता है जो EMF+ हेडर है। |
+| Min | `16385` | इस एनीमरेशन का न्यूनतम मान। |
+| EndOfFile | `16386` | एक रिकॉर्ड की पहचान करता है जो मेटाफाइल के अंतिम EMF+ रिकॉर्ड को चिह्नित करता है। |
+| Comment | `16387` | देखें AddMetafileComment। |
+| GetDC | `16388` | देखें GetHdc। |
+| MultiFormatStart | `16389` | एक मल्टीपल-फ़ॉर्मेट सेक्शन की शुरुआत को चिह्नित करता है। |
+| MultiFormatSection | `16390` | एक मल्टीपल-फ़ॉर्मेट सेक्शन को चिह्नित करता है। |
+| MultiFormatEnd | `16391` | एक मल्टीपल-फ़ॉर्मेट सेक्शन के अंत को चिह्नित करता है। |
+| Object | `16392` | एक ऑब्जेक्ट को चिह्नित करता है। |
+| Clear | `16393` | देखें Clear। |
+| FillRects | `16394` | देखें FillRectangles विधियाँ। |
+| DrawRects | `16395` | देखें DrawRectangles विधियाँ। |
+| FillPolygon | `16396` | देखें FillPolygon विधियाँ। |
+| DrawLines | `16397` | देखें DrawLines विधियाँ। |
+| FillEllipse | `16398` | देखें FillEllipse विधियाँ। |
+| DrawEllipse | `16399` | देखें DrawEllipse विधियाँ। |
+| FillPie | `16400` | देखें FillPie विधियाँ। |
+| DrawPie | `16401` | देखें DrawPie विधियाँ। |
+| DrawArc | `16402` | देखें DrawArc विधियाँ। |
+| FillRegion | `16403` | देखें FillRegion। |
+| FillPath | `16404` | देखें FillPath। |
+| DrawPath | `16405` | देखें DrawPath। |
+| FillClosedCurve | `16406` | देखें FillClosedCurve विधियाँ। |
+| DrawClosedCurve | `16407` | देखें DrawClosedCurve विधियाँ। |
+| DrawCurve | `16408` | देखें DrawCurve विधियाँ। |
+| DrawBeziers | `16409` | देखें DrawBeziers विधियाँ। |
+| DrawImage | `16410` | देखें DrawImage विधियाँ। |
+| DrawImagePoints | `16411` | देखें DrawImagePoints विधियाँ। |
+| DrawString | `16412` | देखें DrawString विधियाँ। |
+| SetRenderingOrigin | `16413` | देखें RenderingOrigin. |
+| SetAntiAliasMode | `16414` | देखें SmoothingMode. |
+| SetTextRenderingHint | `16415` | देखें TextRenderingHint. |
+| SetTextContrast | `16416` | देखें TextContrast. |
+| SetInterpolationMode | `16417` | देखें InterpolationMode. |
+| SetPixelOffsetMode | `16418` | देखें PixelOffsetMode. |
+| SetCompositingMode | `16419` | देखें CompositingMode. |
+| SetCompositingQuality | `16420` | देखें CompositingQuality. |
+| Save | `16421` | देखें Save. |
+| Restore | `16422` | देखें Restore. |
+| BeginContainer | `16423` | देखें BeginContainer methods. |
+| BeginContainerNoParams | `16424` | देखें BeginContainer methods. |
+| EndContainer | `16425` | देखें EndContainer. |
+| SetWorldTransform | `16426` | देखें TransformPoints methods. |
+| ResetWorldTransform | `16427` | देखें ResetTransform. |
+| MultiplyWorldTransform | `16428` | देखें MultiplyTransform methods. |
+| TranslateWorldTransform | `16429` | देखें TransformPoints methods. |
+| ScaleWorldTransform | `16430` | देखें ScaleTransform methods. |
+| RotateWorldTransform | `16431` | देखें RotateTransform methods. |
+| SetPageTransform | `16432` | देखें TransformPoints methods. |
+| ResetClip | `16433` | देखें ResetClip. |
+| SetClipRect | `16434` | देखें SetClip methods. |
+| SetClipPath | `16435` | देखें SetClip methods. |
+| SetClipRegion | `16436` | देखें SetClip methods. |
+| OffsetClip | `16437` | देखें TranslateClip methods. |
+| DrawDriverString | `16438` | एक अक्षर स्ट्रिंग, एक स्थान, और स्वरूपण जानकारी निर्दिष्ट करता है। |
+| Max | `16438` | इस एन्यूमरेशन के लिए अधिकतम मान। |
+| Total | `16439` | आंतरिक रूप से उपयोग किया जाता है। |
+| WmfRecordBase | `65536` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSaveDC | `65566` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfRealizePalette | `65589` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetPalEntries | `65591` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfCreatePalette | `65783` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetBkMode | `65794` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetMapMode | `65795` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetROP2 | `65796` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetRelAbs | `65797` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetPolyFillMode | `65798` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetStretchBltMode | `65799` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetTextCharExtra | `65800` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfRestoreDC | `65831` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfInvertRegion | `65834` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfPaintRegion | `65835` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSelectClipRegion | `65836` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSelectObject | `65837` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetTextAlign | `65838` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfResizePalette | `65849` | निर्दिष्ट मान के आधार पर लॉजिकल पैलेट का आकार बढ़ाता या घटाता है। |
+| WmfDibCreatePatternBrush | `65858` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetLayout | `65865` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfDeleteObject | `66032` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfCreatePatternBrush | `66041` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetBkColor | `66049` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetTextColor | `66057` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetTextJustification | `66058` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetWindowOrg | `66059` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetWindowExt | `66060` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetViewportOrg | `66061` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetViewportExt | `66062` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfOffsetWindowOrg | `66063` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfOffsetViewportOrg | `66065` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfLineTo | `66067` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfMoveTo | `66068` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfOffsetCilpRgn | `66080` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfFillRegion | `66088` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetMapperFlags | `66097` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSelectPalette | `66100` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfCreatePenIndirect | `66298` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfCreateFontIndirect | `66299` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfCreateBrushIndirect | `66300` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfPolygon | `66340` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfPolyline | `66341` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfScaleWindowExt | `66576` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfScaleViewportExt | `66578` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfExcludeClipRect | `66581` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfIntersectClipRect | `66582` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfEllipse | `66584` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfFloodFill | `66585` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfRectangle | `66587` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetPixel | `66591` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfFrameRegion | `66601` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfAnimatePalette | `66614` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfTextOut | `66849` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfPolyPolygon | `66872` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfExtFloodFill | `66888` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfRoundRect | `67100` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfPatBlt | `67101` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfEscape | `67110` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfCreateRegion | `67327` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfArc | `67607` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfPie | `67610` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfChord | `67632` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfBitBlt | `67874` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfDibBitBlt | `67904` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfExtTextOut | `68146` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfStretchBlt | `68387` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfDibStretchBlt | `68417` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfSetDibToDev | `68915` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
+| WmfStretchDib | `69443` | MSDN लाइब्रेरी के GDI अनुभाग में "Windows-Format Metafiles" देखें। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

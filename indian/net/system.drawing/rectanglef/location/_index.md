@@ -1,28 +1,28 @@
 ---
-title: RectangleF.Location
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF संपत्त. इसके ऊपरबएँ कने के नर्देशंक प्रप्त य सेट करत हैRectangleF संरचन.
+title: "RectangleF.Location"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF प्रॉपर्टी। इस RectangleF स्ट्रक्चर के ऊपरी-बाएँ कोने के निर्देशांक को प्राप्त या सेट करती है।"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/rectanglef/location/
 ---
 ## RectangleF.Location property
 
-इसके ऊपरी-बाएँ कोने के निर्देशांक प्राप्त या सेट करता हैRectangleF संरचना.
+इस RectangleF संरचना के ऊपर-बाएँ कोने के निर्देशांक प्राप्त करता है या सेट करता है।
 
 ```csharp
 public PointF Location { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एPointF जो इसके ऊपरी-बाएँ कोने का प्रतिनिधित्व करता हैRectangleF संरचना।
+एक PointF जो इस RectangleF स्ट्रक्चर के ऊपरी-बाएँ कोने का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

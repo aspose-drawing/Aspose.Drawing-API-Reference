@@ -1,28 +1,28 @@
 ---
-title: Pens.Transparent
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. परदर्श ह जत हैPen .
+title: "Pens.Transparent"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है पारदर्शी पेन"
 type: docs
 weight: 1340
 url: /hi/net/system.drawing/pens/transparent/
 ---
 ## Pens.Transparent property
 
-पारदर्शी हो जाता हैPen .
+ट्रांसपेरेंट Pen प्राप्त करता है।
 
 ```csharp
 public static Pen Transparent { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-पारदर्शीPen .
+यह पारदर्शी पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

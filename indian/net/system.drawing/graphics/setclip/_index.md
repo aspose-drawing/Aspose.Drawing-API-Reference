@@ -1,14 +1,14 @@
 ---
-title: Graphics.SetClip
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. इसक क्लपंग क्षेत्र सेट करत हैGraphics नर्दष्ट क क्लप संपत्त के लएGraphics
+title: "Graphics.SetClip"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। इस Graphics के क्लिपिंग क्षेत्र को निर्दिष्ट Graphics की Clip प्रॉपर्टी पर सेट करता है।"
 type: docs
 weight: 710
 url: /hi/net/system.drawing/graphics/setclip/
 ---
 ## SetClip(Graphics) {#setclip_2}
 
-इसका क्लिपिंग क्षेत्र सेट करता है[`Graphics`](../) निर्दिष्ट की क्लिप संपत्ति के लिए[`Graphics`](../)
+इस [`Graphics`](../) का क्लिपिंग क्षेत्र निर्दिष्ट [`Graphics`](../) की Clip प्रॉपर्टी पर सेट करता है।
 
 ```csharp
 public void SetClip(Graphics g)
@@ -16,19 +16,19 @@ public void SetClip(Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| g | Graphics | [`Graphics`](../) - क्लिप संपत्ति के स्रोत के लिए। |
+| g | Graphics | यह [`Graphics`](../) - Clip प्रॉपर्टी को स्रोत करने के लिए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Graphics, CombineMode) {#setclip_3}
 
-इसका क्लिपिंग क्षेत्र सेट करता है[`Graphics`](../) वर्तमान क्लिप क्षेत्र के निर्दिष्ट संयोजन संचालन और निर्दिष्ट की क्लिप संपत्ति के परिणाम के लिए[`Graphics`](../) .
+इस [`Graphics`](../) की क्लिपिंग रीजन को निर्दिष्ट संयोजन ऑपरेशन के परिणाम में सेट करता है, जो वर्तमान क्लिप रीजन और निर्दिष्ट [`Graphics`](../) की Clip प्रॉपर्टी को मिलाता है।
 
 ```csharp
 public void SetClip(Graphics g, CombineMode combineMode)
@@ -36,21 +36,21 @@ public void SetClip(Graphics g, CombineMode combineMode)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| g | Graphics | [`Graphics`](../) जो क्लिप क्षेत्र को संयोजित करने के लिए निर्दिष्ट करता है। |
-| combineMode | CombineMode | का सदस्य[`CombineMode`](../../../system.drawing.drawing2d/combinemode/) गणना जो उपयोग करने के लिए संयोजन ऑपरेशन को निर्दिष्ट करती है। |
+| g | Graphics | वह [`Graphics`](../) जो संयोजित करने के लिए क्लिप रीजन निर्दिष्ट करता है। |
+| combineMode | CombineMode | `[`CombineMode`](../../../system.drawing.drawing2d/combinemode/)` enumeration का वह सदस्य जो उपयोग करने के लिए संयोजन ऑपरेशन निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle) {#setclip_4}
 
-इसका क्लिपिंग क्षेत्र सेट करता है[`Graphics`](../) वर्तमान क्लिप क्षेत्र और a द्वारा निर्दिष्ट आयत के संयोजन के निर्दिष्ट ऑपरेशन के परिणाम के लिए[`Rectangle`](../../rectangle/) संरचना.
+इस [`Graphics`](../) की क्लिपिंग रीजन को निर्दिष्ट ऑपरेशन के परिणाम में सेट करता है, जो वर्तमान क्लिप रीजन और एक [`Rectangle`](../../rectangle/) संरचना द्वारा निर्दिष्ट आयत को मिलाता है।
 
 ```csharp
 public void SetClip(Rectangle rect)
@@ -58,20 +58,20 @@ public void SetClip(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | [`Rectangle`](../../rectangle/) गठबंधन करने के लिए संरचना। |
+| rect | Rectangle | संयोजन के लिए [`Rectangle`](../../rectangle/) संरचना। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle, CombineMode) {#setclip_5}
 
-इसका क्लिपिंग क्षेत्र सेट करता है[`Graphics`](../) वर्तमान क्लिप क्षेत्र और a द्वारा निर्दिष्ट आयत के संयोजन के निर्दिष्ट ऑपरेशन के परिणाम के लिए[`Rectangle`](../../rectangle/) संरचना.
+इस [`Graphics`](../) की क्लिपिंग रीजन को निर्दिष्ट ऑपरेशन के परिणाम में सेट करता है, जो वर्तमान क्लिप रीजन और एक [`Rectangle`](../../rectangle/) संरचना द्वारा निर्दिष्ट आयत को मिलाता है।
 
 ```csharp
 public void SetClip(Rectangle rect, CombineMode combineMode)
@@ -79,22 +79,22 @@ public void SetClip(Rectangle rect, CombineMode combineMode)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | [`Rectangle`](../../rectangle/) गठबंधन करने के लिए संरचना। |
-| combineMode | CombineMode | के सदस्य[`CombineMode`](../../../system.drawing.drawing2d/combinemode/) गणना जो उपयोग करने के लिए संयोजन ऑपरेशन को निर्दिष्ट करती है। |
+| rect | Rectangle | संयोजन के लिए [`Rectangle`](../../rectangle/) संरचना। |
+| combineMode | CombineMode | `[`CombineMode`](../../../system.drawing.drawing2d/combinemode/)` enumeration का वह सदस्य जो उपयोग करने के लिए संयोजन ऑपरेशन निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF) {#setclip_6}
 
-इसका क्लिपिंग क्षेत्र सेट करता है[`Graphics`](../) वर्तमान क्लिप क्षेत्र और a द्वारा निर्दिष्ट आयत के संयोजन के निर्दिष्ट ऑपरेशन के परिणाम के लिए[`RectangleF`](../../rectanglef/) संरचना.
+इस [`Graphics`](../) की क्लिपिंग रीजन को निर्दिष्ट ऑपरेशन के परिणाम में सेट करता है, जो वर्तमान क्लिप रीजन और एक [`RectangleF`](../../rectanglef/) संरचना द्वारा निर्दिष्ट आयत को मिलाता है।
 
 ```csharp
 public void SetClip(RectangleF rect)
@@ -102,20 +102,20 @@ public void SetClip(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | [`RectangleF`](../../rectanglef/) गठबंधन करने के लिए संरचना। |
+| rect | RectangleF | संयोजन के लिए [`RectangleF`](../../rectanglef/) संरचना। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF, CombineMode) {#setclip_7}
 
-इसका क्लिपिंग क्षेत्र सेट करता है[`Graphics`](../) वर्तमान क्लिप क्षेत्र और a द्वारा निर्दिष्ट आयत के संयोजन के निर्दिष्ट ऑपरेशन के परिणाम के लिए[`RectangleF`](../../rectanglef/) संरचना.
+इस [`Graphics`](../) की क्लिपिंग रीजन को निर्दिष्ट ऑपरेशन के परिणाम में सेट करता है, जो वर्तमान क्लिप रीजन और एक [`RectangleF`](../../rectanglef/) संरचना द्वारा निर्दिष्ट आयत को मिलाता है।
 
 ```csharp
 public void SetClip(RectangleF rect, CombineMode combineMode)
@@ -123,22 +123,22 @@ public void SetClip(RectangleF rect, CombineMode combineMode)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | [`Rectangle`](../../rectangle/) गठबंधन करने के लिए संरचना। |
-| combineMode | CombineMode | गठबंधन मोड। |
+| rect | RectangleF | संयोजन के लिए [`Rectangle`](../../rectangle/) संरचना। |
+| combineMode | CombineMode | संयोजन मोड। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath) {#setclip}
 
-इसका क्लिपिंग क्षेत्र सेट करता है[`Graphics`](../) निर्दिष्ट करने के लिए[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) .
+इस [`Graphics`](../) की क्लिपिंग रीजन को निर्दिष्ट [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) में सेट करता है।
 
 ```csharp
 public void SetClip(GraphicsPath path)
@@ -146,20 +146,20 @@ public void SetClip(GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) जो नए क्लिप क्षेत्र का प्रतिनिधित्व करता है। |
+| path | GraphicsPath | नया क्लिप रीजन दर्शाने वाला [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/)। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath, CombineMode) {#setclip_1}
 
-इसका क्लिपिंग क्षेत्र सेट करता है[`Graphics`](../) वर्तमान क्लिप क्षेत्र और निर्दिष्ट के संयोजन के निर्दिष्ट ऑपरेशन के परिणाम के लिए[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) .
+इस [`Graphics`](../) की क्लिपिंग रीजन को निर्दिष्ट ऑपरेशन के परिणाम में सेट करता है, जो वर्तमान क्लिप रीजन और निर्दिष्ट [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) को मिलाता है।
 
 ```csharp
 public void SetClip(GraphicsPath path, CombineMode combineMode)
@@ -167,22 +167,22 @@ public void SetClip(GraphicsPath path, CombineMode combineMode)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) गठबंधन करने के लिए.. |
-| combineMode | CombineMode | का सदस्य[`CombineMode`](../../../system.drawing.drawing2d/combinemode/) गणना जो उपयोग करने के लिए संयोजन ऑपरेशन को निर्दिष्ट करती है। |
+| path | GraphicsPath | संयोजन के लिए [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/)। |
+| combineMode | CombineMode | `[`CombineMode`](../../../system.drawing.drawing2d/combinemode/)` enumeration का वह सदस्य जो उपयोग करने के लिए संयोजन ऑपरेशन निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Region, CombineMode) {#setclip_8}
 
-इसका क्लिपिंग क्षेत्र सेट करता हैGraphicsनिर्दिष्ट ऑपरेशन के परिणाम के लिए संयोजन वर्तमान क्लिप क्षेत्र और निर्दिष्टRegion .
+इस Graphics की क्लिपिंग रीजन को निर्दिष्ट ऑपरेशन के परिणाम में सेट करता है, जो वर्तमान क्लिप रीजन और निर्दिष्ट Region को मिलाता है।
 
 ```csharp
 public void SetClip(Region region, CombineMode combineMode)
@@ -190,15 +190,15 @@ public void SetClip(Region region, CombineMode combineMode)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| region | Region | Region गठबंधन करने के लिए। |
-| combineMode | CombineMode | से सदस्यCombineMode गणना जो उपयोग करने के लिए संयोजन ऑपरेशन निर्दिष्ट करती है। |
+| region | Region | संयोजन के लिए रीजन। |
+| combineMode | CombineMode | CombineMode enumeration से वह सदस्य जो उपयोग करने के लिए संयोजन ऑपरेशन निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../../region/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

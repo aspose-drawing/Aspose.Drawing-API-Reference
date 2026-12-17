@@ -1,33 +1,33 @@
 ---
-title: GraphicsPath.PathTypes
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath संपत्त. में संबंधत बंदुओं के प्रकर प्रप्त करत हैPathPoints सरण.
+title: "GraphicsPath.PathTypes"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath प्रॉपर्टी। PathPoints एरे में संबंधित बिंदुओं के प्रकार प्राप्त करता है।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing.drawing2d/graphicspath/pathtypes/
 ---
 ## GraphicsPath.PathTypes property
 
-में संबंधित बिंदुओं के प्रकार प्राप्त करता हैPathPoints सरणी.
+PathPoints एरे में संबंधित बिंदुओं के प्रकारों को प्राप्त करता है।
 
 ```csharp
 public byte[] PathTypes { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-बाइट्स की एक सरणी जो पथ में संबंधित बिंदुओं के प्रकार निर्दिष्ट करती है।
+एक बाइट्स एरे जो पथ में संबंधित बिंदुओं के प्रकार निर्दिष्ट करता है।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
 | ArgumentException | पथ में कोई बिंदु नहीं हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: StringFormat.SetTabStops
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StringFormat तरक. इसके लए टैब स्टप सेट करत हैStringFormat वस्तु.
+title: "StringFormat.SetTabStops"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StringFormat मेथड। इस StringFormat ऑब्जेक्ट के लिए टैब स्टॉप्स सेट करता है"
 type: docs
 weight: 160
 url: /hi/net/system.drawing/stringformat/settabstops/
 ---
 ## StringFormat.SetTabStops method
 
-इसके लिए टैब स्टॉप सेट करता हैStringFormat वस्तु.
+इस StringFormat ऑब्जेक्ट के लिए टैब स्टॉप्स सेट करता है।
 
 ```csharp
 public void SetTabStops(float firstTabOffset, float[] tabStops)
@@ -16,13 +16,13 @@ public void SetTabStops(float firstTabOffset, float[] tabStops)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| firstTabOffset | Single | पाठ की एक पंक्ति की शुरुआत और पहले टैब स्टॉप के बीच रिक्त स्थान की संख्या। |
-| tabStops | Single[] | the Graphics.PageUnit गुण द्वारा निर्दिष्ट इकाइयों में टैब स्टॉप के बीच की दूरी की एक सरणी। |
+| firstTabOffset | Single | पाठ की एक पंक्ति की शुरुआत और पहले टैब स्टॉप के बीच के स्पेस की संख्या। |
+| tabStops | Single[] | Graphics.PageUnit प्रॉपर्टी द्वारा निर्दिष्ट इकाइयों में टैब स्टॉप्स के बीच की दूरी का एक एरे। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

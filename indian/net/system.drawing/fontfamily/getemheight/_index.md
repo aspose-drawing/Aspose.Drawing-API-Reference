@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetEmHeight
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily तरक. नर्दष्ट शैल के लए ईएम वर्ग क फ़न्ट डजइन इकइयं में ऊंचई प्रप्त करत है
+title: "FontFamily.GetEmHeight"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily मेथड. निर्दिष्ट शैली के लिए EM वर्ग की ऊँचाई फ़ॉन्ट डिज़ाइन इकाइयों में प्राप्त करता है"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/fontfamily/getemheight/
 ---
 ## FontFamily.GetEmHeight method
 
-निर्दिष्ट शैली के लिए ईएम वर्ग की फ़ॉन्ट डिजाइन इकाइयों में ऊंचाई प्राप्त करता है।
+निर्दिष्ट शैली के लिए EM वर्ग की ऊँचाई, फ़ॉन्ट डिज़ाइन इकाइयों में, प्राप्त करता है।
 
 ```csharp
 public int GetEmHeight(FontStyle style)
@@ -16,17 +16,17 @@ public int GetEmHeight(FontStyle style)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| style | FontStyle | FontStyle जिसके लिए EM ऊंचाई प्राप्त करना है। |
+| style | FontStyle | जिस FontStyle के लिए EM ऊँचाई प्राप्त करनी है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-ईएम वर्ग की ऊंचाई।
+EM वर्ग की ऊँचाई।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

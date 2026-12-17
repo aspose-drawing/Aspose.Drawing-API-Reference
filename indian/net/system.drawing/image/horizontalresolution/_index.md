@@ -1,23 +1,23 @@
 ---
-title: Image.HorizontalResolution
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image संपत्त. इसक हरजन्टल रजल्यूशन पक्सल प्रत इंच में मलत हैImage .
+title: "Image.HorizontalResolution"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image प्रॉपर्टी। इस Image की क्षैतिज रिज़ॉल्यूशन को पिक्सेल प्रति इंच में प्राप्त करता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/image/horizontalresolution/
 ---
 ## Image.HorizontalResolution property
 
-इसका हॉरिजॉन्टल रिजॉल्यूशन पिक्सल प्रति इंच में मिलता हैImage .
+इस Image का क्षैतिज रिज़ॉल्यूशन, पिक्सेल प्रति इंच में, प्राप्त करता है।
 
 ```csharp
 public float HorizontalResolution { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: Graphics.InterpolationMode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. इस ग्रफ़क्स से जुड़े इंटरपलेशन मड क प्रप्त य सेट करत है
+title: "Graphics.InterpolationMode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics से जुड़ी इंटरपोलेशन मोड को प्राप्त या सेट करती है।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/graphics/interpolationmode/
 ---
 ## Graphics.InterpolationMode property
 
-इस ग्राफ़िक्स से जुड़े इंटरपोलेशन मोड को प्राप्त या सेट करता है।
+इस Graphics से संबंधित इंटरपोलेशन मोड प्राप्त करता है या सेट करता है।
 
 ```csharp
 public InterpolationMode InterpolationMode { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [InterpolationMode](../../../system.drawing.drawing2d/interpolationmode/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

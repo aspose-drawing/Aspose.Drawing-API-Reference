@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumTurquoise
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. मध्यम फ़रज़ प्रप्त करत हैPen .
+title: "Pens.MediumTurquoise"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. मध्यम टर्क्वॉइज़ पेन प्राप्त करता है"
 type: docs
 weight: 890
 url: /hi/net/system.drawing/pens/mediumturquoise/
 ---
 ## Pens.MediumTurquoise property
 
-मध्यम फ़िरोज़ा प्राप्त करता हैPen .
+मीडियम टर्क्वॉइज़ पेन प्राप्त करता है.
 
 ```csharp
 public static Pen MediumTurquoise { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-मध्यम फ़िरोज़ाPen .
+मध्यम टर्क्वॉइज़ पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

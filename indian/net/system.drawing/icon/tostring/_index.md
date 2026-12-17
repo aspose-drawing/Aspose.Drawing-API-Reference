@@ -1,27 +1,27 @@
 ---
-title: Icon.ToString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Icon तरक. एक मनवपठनय स्ट्रंग प्रप्त करत है ज इसक वर्णन करत हैIcon .
+title: "Icon.ToString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Icon मेथड। आइकन का वर्णन करने वाली मानव-पठनीय स्ट्रिंग प्राप्त करता है।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing/icon/tostring/
 ---
 ## Icon.ToString method
 
-एक मानव-पठनीय स्ट्रिंग प्राप्त करता है जो इसका वर्णन करता हैIcon .
+Icon का वर्णन करने वाली मानव-पठनीय स्ट्रिंग प्राप्त करता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक स्ट्रिंग जो इसका वर्णन करती हैIcon .
+एक स्ट्रिंग जो आइकन का वर्णन करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

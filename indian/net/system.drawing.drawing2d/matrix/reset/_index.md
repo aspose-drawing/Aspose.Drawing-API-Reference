@@ -1,23 +1,23 @@
 ---
-title: Matrix.Reset
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix तरक. इसे रसेट करत हैMatrix पहचन मैट्रक्स के तत्वं के लए .
+title: "Matrix.Reset"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix मेथड। इस Matrix को पहचान (identity) मैट्रिक्स के तत्वों के साथ रीसेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/system.drawing.drawing2d/matrix/reset/
 ---
 ## Matrix.Reset method
 
-इसे रीसेट करता हैMatrix पहचान मैट्रिक्स के तत्वों के लिए .
+इस Matrix को पहचान (identity) मैट्रिक्स के तत्वों के साथ रीसेट करता है।
 
 ```csharp
 public void Reset()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

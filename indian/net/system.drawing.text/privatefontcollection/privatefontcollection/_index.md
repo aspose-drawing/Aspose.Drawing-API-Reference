@@ -1,23 +1,23 @@
 ---
-title: PrivateFontCollection.PrivateFontCollection
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PrivateFontCollection नर्मत. क एक नय उदहरण प्ररंभ करत हैPrivateFontCollection वर्ग.
+title: "PrivateFontCollection.PrivateFontCollection"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PrivateFontCollection कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.text/privatefontcollection/privatefontcollection/
 ---
 ## PrivateFontCollection constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`PrivateFontCollection`](../) वर्ग.
+डिफ़ॉल्ट कंस्ट्रक्टर।
 
 ```csharp
 public PrivateFontCollection()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PrivateFontCollection](../)
-* नाम स्थान [System.Drawing.Text](../../privatefontcollection/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

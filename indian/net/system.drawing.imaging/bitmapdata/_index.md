@@ -1,20 +1,20 @@
 ---
-title: Class BitmapData
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.BitmapData कक्ष. बटमैप छव क वशेषतओं क नर्दष्ट करत हैBitmapData वर्ग क उपयग the द्वर कय जत हैLockBits औरUnlockBits के तरकेBitmap कक्ष वरसत में नहं
+title: "क्लास BitmapData"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.BitmapData class. एक बिटमैप इमेज के गुण निर्दिष्ट करता है। BitmapData क्लास को Bitmap क्लास की LockBits और UnlockBits विधियों द्वारा उपयोग किया जाता है। यह विरासत में नहीं लिया जा सकता।"
 type: docs
-weight: 600
+weight: 590
 url: /hi/net/system.drawing.imaging/bitmapdata/
 ---
 ## BitmapData class
 
-बिटमैप छवि की विशेषताओं को निर्दिष्ट करता है।BitmapData वर्ग का उपयोग the द्वारा किया जाता हैLockBits औरUnlockBits के तरीकेBitmap कक्षा। विरासत में नहीं।
+एक बिटमैप इमेज के गुण निर्दिष्ट करता है। BitmapData क्लास Bitmap क्लास की LockBits और UnlockBits विधियों द्वारा उपयोग की जाती है। विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class BitmapData
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
@@ -24,15 +24,15 @@ public sealed class BitmapData
 
 | नाम | विवरण |
 | --- | --- |
-| [Height](../../system.drawing.imaging/bitmapdata/height/) { get; set; } | की पिक्सेल ऊंचाई प्राप्त या सेट करता हैBitmap object. कभी-कभी स्कैन लाइनों की संख्या के रूप में भी जाना जाता है। |
-| [PixelFormat](../../system.drawing.imaging/bitmapdata/pixelformat/) { get; set; } | में पिक्सेल जानकारी का प्रारूप प्राप्त या सेट करता हैBitmap वस्तु जो इस को लौटाती हैBitmapData वस्तु. |
-| [Scan0](../../system.drawing.imaging/bitmapdata/scan0/) { get; set; } | बिटमैप में पहले पिक्सेल डेटा का पता प्राप्त या सेट करता है। इसे बिटमैप में पहली स्कैन लाइन के रूप में भी माना जा सकता है। |
-| [Stride](../../system.drawing.imaging/bitmapdata/stride/) { get; set; } | की स्ट्राइड चौड़ाई (जिसे स्कैन चौड़ाई भी कहा जाता है) प्राप्त या सेट करता हैBitmap वस्तु. |
-| [Width](../../system.drawing.imaging/bitmapdata/width/) { get; set; } | की पिक्सेल चौड़ाई प्राप्त या सेट करता हैBitmap object. इसे एक स्कैन लाइन में पिक्सेल की संख्या के रूप में भी माना जा सकता है। |
+| [Height](../../system.drawing.imaging/bitmapdata/height/) { get; set; } | Bitmap ऑब्जेक्ट की पिक्सेल ऊँचाई प्राप्त करता है या सेट करता है। इसे कभी-कभी स्कैन लाइनों की संख्या के रूप में भी कहा जाता है। |
+| [PixelFormat](../../system.drawing.imaging/bitmapdata/pixelformat/) { get; set; } | Bitmap ऑब्जेक्ट में पिक्सेल जानकारी के स्वरूप को प्राप्त करता है या सेट करता है जो इस BitmapData ऑब्जेक्ट को लौटाता है। |
+| [Scan0](../../system.drawing.imaging/bitmapdata/scan0/) { get; set; } | बिटमैप में पहले पिक्सेल डेटा का पता प्राप्त करता है या सेट करता है। इसे बिटमैप में पहली स्कैन लाइन के रूप में भी समझा जा सकता है। |
+| [Stride](../../system.drawing.imaging/bitmapdata/stride/) { get; set; } | Bitmap ऑब्जेक्ट की स्ट्राइड चौड़ाई (जिसे स्कैन चौड़ाई भी कहा जाता है) प्राप्त करता है या सेट करता है। |
+| [Width](../../system.drawing.imaging/bitmapdata/width/) { get; set; } | Bitmap ऑब्जेक्ट की पिक्सेल चौड़ाई प्राप्त करता है या सेट करता है। इसे एक स्कैन लाइन में पिक्सेल की संख्या के रूप में भी समझा जा सकता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

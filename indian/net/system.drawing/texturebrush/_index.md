@@ -1,57 +1,57 @@
 ---
-title: Class TextureBrush
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.TextureBrush कक्ष. टेक्सचरब्रश वर्ग क प्रत्येक संपत्त एक ब्रश वस्तु है ज एक आकृत के इंटरयर क भरने के लए एक छव क उपयग करत है इस वर्ग क वरसत में नहं लय ज सकत है
+title: "क्लास TextureBrush"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.TextureBrush क्लास। TextureBrush क्लास की प्रत्येक प्रॉपर्टी एक Brush ऑब्जेक्ट है जो किसी आकृति के अंदरूनी भाग को भरने के लिए छवि का उपयोग करता है। इस क्लास को विरासत में नहीं लिया जा सकता।"
 type: docs
-weight: 1260
+weight: 1210
 url: /hi/net/system.drawing/texturebrush/
 ---
 ## TextureBrush class
 
-टेक्सचरब्रश वर्ग की प्रत्येक संपत्ति एक ब्रश वस्तु है जो एक आकृति के इंटीरियर को भरने के लिए एक छवि का उपयोग करती है। इस वर्ग को विरासत में नहीं लिया जा सकता है।
+TextureBrush वर्ग की प्रत्येक प्रॉपर्टी एक Brush ऑब्जेक्ट है जो किसी आकृति के अंदरूनी भाग को भरने के लिए छवि का उपयोग करता है। इस वर्ग को विरासत में नहीं लिया जा सकता।
 
 ```csharp
 public sealed class TextureBrush : Brush
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [TextureBrush](texturebrush/#constructor)(Image) | का एक नया उदाहरण प्रारंभ करता है`TextureBrush` वर्ग जो निर्दिष्ट छवि का उपयोग करता है। |
-| [TextureBrush](texturebrush/#constructor_3)(Image, RectangleF) | का एक नया उदाहरण प्रारंभ करता है`TextureBrush` वह वर्ग जो निर्दिष्ट छवि और बाउंडिंग आयत का उपयोग करता है। |
-| [TextureBrush](texturebrush/#constructor_1)(Image, WrapMode) | का एक नया उदाहरण प्रारंभ करता है`TextureBrush` वर्ग जो निर्दिष्ट छवि और रैप मोड का उपयोग करता है। |
-| [TextureBrush](texturebrush/#constructor_4)(Image, RectangleF, ImageAttributes) | का एक नया उदाहरण प्रारंभ करता है`TextureBrush` वर्ग जो निर्दिष्ट छवि, बाउंडिंग आयत और छवि विशेषताओं का उपयोग करता है। |
-| [TextureBrush](texturebrush/#constructor_2)(Image, WrapMode, RectangleF) | का एक नया उदाहरण प्रारंभ करता है`TextureBrush` वर्ग जो निर्दिष्ट छवि, रैप मोड और बाउंडिंग आयत का उपयोग करता है। |
+| [TextureBrush](texturebrush/#constructor)(Image) | `TextureBrush` क्लास का एक नया इंस्टेंस प्रारंभ करता है जो निर्दिष्ट छवि का उपयोग करता है। |
+| [TextureBrush](texturebrush/#constructor_3)(Image, RectangleF) | `TextureBrush` क्लास का एक नया इंस्टेंस प्रारंभ करता है जो निर्दिष्ट छवि और बाउंडिंग आयत का उपयोग करता है। |
+| [TextureBrush](texturebrush/#constructor_1)(Image, WrapMode) | `TextureBrush` क्लास का एक नया इंस्टेंस प्रारंभ करता है जो निर्दिष्ट छवि और रैप मोड का उपयोग करता है। |
+| [TextureBrush](texturebrush/#constructor_4)(Image, RectangleF, ImageAttributes) | `TextureBrush` क्लास का एक नया इंस्टेंस प्रारंभ करता है जो निर्दिष्ट छवि, बाउंडिंग आयत, और छवि गुणों का उपयोग करता है। |
+| [TextureBrush](texturebrush/#constructor_2)(Image, WrapMode, RectangleF) | `TextureBrush` क्लास का एक नया इंस्टेंस प्रारंभ करता है जो निर्दिष्ट छवि, रैप मोड, और बाउंडिंग आयत का उपयोग करता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Image](../../system.drawing/texturebrush/image/) { get; } | इस टेक्सचरब्रश ऑब्जेक्ट से जुड़ी छवि वस्तु प्राप्त करता है। |
-| [Transform](../../system.drawing/texturebrush/transform/) { get; set; } | मैट्रिक्स ऑब्जेक्ट की एक प्रति प्राप्त या सेट करता है जो इस टेक्सचरब्रश ऑब्जेक्ट से जुड़े image के लिए एक स्थानीय ज्यामितीय परिवर्तन को परिभाषित करता है। |
-| [WrapMode](../../system.drawing/texturebrush/wrapmode/) { get; set; } | एक WrapMode एन्यूमरेशन प्राप्त या सेट करता है जो इस TextureBrush ऑब्जेक्ट के लिए रैप मोड को इंगित करता है। |
+| [Image](../../system.drawing/texturebrush/image/) { get; } | इस TextureBrush ऑब्जेक्ट से जुड़ी Image ऑब्जेक्ट को प्राप्त करता है। |
+| [Transform](../../system.drawing/texturebrush/transform/) { get; set; } | इस TextureBrush ऑब्जेक्ट से जुड़ी छवि के लिए स्थानीय ज्यामितीय परिवर्तन को परिभाषित करने वाले Matrix ऑब्जेक्ट की एक कॉपी प्राप्त करता है या सेट करता है। |
+| [WrapMode](../../system.drawing/texturebrush/wrapmode/) { get; set; } | इस TextureBrush ऑब्जेक्ट के लिए रैप मोड दर्शाने वाला WrapMode एन्यूमरेशन प्राप्त करता है या सेट करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [Clone](../../system.drawing/texturebrush/clone/)() | इसकी सटीक प्रति बनाता हैTextureBrush वस्तु. |
-| [Dispose](../../system.drawing/brush/dispose/)() | इस ब्रश ऑब्जेक्ट द्वारा उपयोग किए जाने वाले सभी संसाधनों को रिलीज़ करता है। |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform)(Matrix) | गुणा करता हैMatrix वस्तु जो इसके स्थानीय ज्यामितीय परिवर्तन का प्रतिनिधित्व करती हैTextureBrush निर्दिष्ट द्वारा वस्तुMatrix निर्दिष्ट prepending द्वारा वस्तुMatrix वस्तु. |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | गुणा करता हैMatrix वस्तु जो इसके स्थानीय ज्यामितीय परिवर्तन का प्रतिनिधित्व करती हैTextureBrush निर्दिष्ट द्वारा वस्तुMatrix निर्दिष्ट क्रम में वस्तु। |
-| [ResetTransform](../../system.drawing/texturebrush/resettransform/)() | इसके ट्रांसफॉर्म गुण को रीसेट करता हैTextureBrush पहचान पर आपत्ति. |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform)(float) | इसके स्थानीय ज्यामितीय परिवर्तन को घुमाता हैTextureBrush निर्दिष्ट राशि द्वारा वस्तु। यह विधि रोटेशन को परिवर्तन से पहले करती है। |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | इसके स्थानीय ज्यामितीय परिवर्तन को घुमाता हैTextureBrush निर्दिष्ट राशि द्वारा वस्तु निर्दिष्ट क्रम में। |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform)(float, float) | इसके स्थानीय ज्यामितीय परिवर्तन को मापता हैTextureBrush निर्दिष्ट राशियों द्वारा वस्तु। यह विधि स्केलिंग मैट्रिक्स को परिवर्तन के लिए तैयार करती है। |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | इसके स्थानीय ज्यामितीय परिवर्तन को मापता हैTextureBrush object निर्दिष्ट मात्रा में निर्दिष्ट क्रम में। |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform)(float, float) | इसके स्थानीय ज्यामितीय परिवर्तन का अनुवाद करता हैTextureBrushनिर्दिष्ट आयामों द्वारा वस्तु। यह विधि अनुवाद को परिवर्तन के लिए प्रस्तुत करती है। |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | इसके स्थानीय ज्यामितीय परिवर्तन का अनुवाद करता हैTextureBrush निर्दिष्ट आयाम द्वारा वस्तु निर्दिष्ट क्रम में। |
+| override [Clone](../../system.drawing/texturebrush/clone/)() | इस TextureBrush ऑब्जेक्ट की एक सटीक कॉपी बनाता है। |
+| [Dispose](../../system.drawing/brush/dispose/)() | इस Brush वस्तु द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है। |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform)(Matrix) | इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय परिवर्तन को दर्शाने वाले Matrix ऑब्जेक्ट को निर्दिष्ट Matrix ऑब्जेक्ट से गुणा करता है, निर्दिष्ट Matrix ऑब्जेक्ट को पहले जोड़कर। |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय परिवर्तन को दर्शाने वाले Matrix ऑब्जेक्ट को निर्दिष्ट क्रम में निर्दिष्ट Matrix ऑब्जेक्ट से गुणा करता है। |
+| [ResetTransform](../../system.drawing/texturebrush/resettransform/)() | इस TextureBrush ऑब्जेक्ट की Transform प्रॉपर्टी को पहचान पर रीसेट करता है। |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform)(float) | इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट मात्रा से घुमाता है। यह मेथड घुमाव को ट्रांसफ़ॉर्मेशन के पहले जोड़ता है। |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट मात्रा के अनुसार निर्दिष्ट क्रम में घुमाता है। |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform)(float, float) | इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट मात्राओं से स्केल करता है। यह मेथड स्केलिंग मैट्रिक्स को ट्रांसफ़ॉर्मेशन के पहले जोड़ता है। |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट क्रम में निर्दिष्ट मात्राओं से स्केल करता है। |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform)(float, float) | इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट आयामों से ट्रांसलेट करता है। यह मेथड ट्रांसलेशन को ट्रांसफ़ॉर्मेशन के पहले जोड़ता है। |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट क्रम में निर्दिष्ट आयामों से ट्रांसलेट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Brush](../brush/)
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

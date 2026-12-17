@@ -1,28 +1,28 @@
 ---
-title: Image.Palette
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image संपत्त. इसके लए उपयग कए जने वले रंग पैलेट क प्रप्त य सेट करत हैImage .
+title: "Image.Palette"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image property. इस Image के लिए उपयोग किए जाने वाले कलर पैलेट को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/image/palette/
 ---
 ## Image.Palette property
 
-इसके लिए उपयोग किए जाने वाले रंग पैलेट को प्राप्त या सेट करता हैImage .
+इस Image के लिए उपयोग की जाने वाली रंग पैलेट को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public abstract ColorPalette Palette { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एColorPalette जो इसके लिए उपयोग किए गए रंग पैलेट का प्रतिनिधित्व करता हैImage.
+एक ColorPalette जो इस Image के लिए उपयोग किए जाने वाले कलर पैलेट को दर्शाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorPalette](../../../system.drawing.imaging/colorpalette/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

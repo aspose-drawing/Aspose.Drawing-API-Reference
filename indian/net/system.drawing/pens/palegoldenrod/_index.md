@@ -1,28 +1,28 @@
 ---
-title: Pens.PaleGoldenrod
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. पल गल्डनरड प्रप्त करत हैPen .
+title: "Pens.PaleGoldenrod"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है यह पेल गोल्डनरॉड पेन"
 type: docs
 weight: 1030
 url: /hi/net/system.drawing/pens/palegoldenrod/
 ---
 ## Pens.PaleGoldenrod property
 
-पीला गोल्डनरोड प्राप्त करता हैPen .
+फीका सुनहरा Pen प्राप्त करता है।
 
 ```csharp
 public static Pen PaleGoldenrod { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-पेल गोल्डनरोडPen .
+यह पेल गोल्डनरॉड पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

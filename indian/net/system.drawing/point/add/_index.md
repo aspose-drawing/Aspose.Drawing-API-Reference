@@ -1,14 +1,14 @@
 ---
-title: Point.Add
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point तरक. नर्दष्ट जड़त हैSize नर्दष्ट करने के लएPoint .
+title: "Point.Add"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point मेथड। निर्दिष्ट Size को निर्दिष्ट Point में जोड़ता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/point/add/
 ---
 ## Point.Add method
 
-निर्दिष्ट जोड़ता हैSize निर्दिष्ट करने के लिएPoint .
+निर्दिष्ट Size को निर्दिष्ट Point में जोड़ता है।
 
 ```csharp
 public static Point Add(Point pt, Size sz)
@@ -16,18 +16,18 @@ public static Point Add(Point pt, Size sz)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pt | Point | Point जमा करना। |
-| sz | Size | Size जमा करना |
+| pt | Point | जोड़ने के लिए Point। |
+| sz | आकार | जोड़ने के लिए Size |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Point यह जोड़ क्रिया का परिणाम है।
+जोड़ ऑपरेशन का परिणाम स्वरूप Point।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

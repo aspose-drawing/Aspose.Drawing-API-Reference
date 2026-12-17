@@ -1,28 +1,28 @@
 ---
-title: StringFormat.DigitSubstitutionMethod
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StringFormat संपत्त. अंक प्रतस्थपन के लए उपयग क जने वल वध प्रप्त करत है
+title: "StringFormat.DigitSubstitutionMethod"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StringFormat प्रॉपर्टी. अंक प्रतिस्थापन के लिए उपयोग की जाने वाली मेथड को प्राप्त करता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/stringformat/digitsubstitutionmethod/
 ---
 ## StringFormat.DigitSubstitutionMethod property
 
-अंक प्रतिस्थापन के लिए उपयोग की जाने वाली विधि प्राप्त करता है।
+अंक प्रतिस्थापन के लिए उपयोग की जाने वाली विधि को प्राप्त करता है।
 
 ```csharp
 public StringDigitSubstitute DigitSubstitutionMethod { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-ए[`StringDigitSubstitute`](../../stringdigitsubstitute/)गणना मान जो निर्दिष्ट करता है कि स्ट्रिंग में वर्णों को कैसे प्रतिस्थापित किया जाए जो प्रदर्शित नहीं किया जा सकता क्योंकि वे वर्तमान फ़ॉन्ट द्वारा समर्थित नहीं हैं।
+एक [`StringDigitSubstitute`](../../stringdigitsubstitute/) एन्हुमरेशन मान जो यह निर्दिष्ट करता है कि वर्तमान फ़ॉन्ट द्वारा समर्थित न होने के कारण प्रदर्शित नहीं हो सकने वाले स्ट्रिंग में अक्षरों को कैसे प्रतिस्थापित किया जाए।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [StringDigitSubstitute](../../stringdigitsubstitute/)
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

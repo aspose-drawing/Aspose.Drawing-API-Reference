@@ -1,23 +1,23 @@
 ---
-title: Image.Width
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image संपत्त. पक्सल में इसक चड़ई प्रप्त करत हैImage .
+title: "Image.Width"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image प्रॉपर्टी। इस Image की पिक्सेल में चौड़ाई प्राप्त करता है"
 type: docs
 weight: 170
 url: /hi/net/system.drawing/image/width/
 ---
 ## Image.Width property
 
-पिक्सल में इसकी चौड़ाई प्राप्त करता हैImage .
+इस Image की चौड़ाई, पिक्सेल में, प्राप्त करता है।
 
 ```csharp
 public abstract int Width { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

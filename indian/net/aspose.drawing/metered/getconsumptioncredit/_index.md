@@ -1,7 +1,7 @@
 ---
-title: Metered.GetConsumptionCredit
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metered तरक. उपभग क्रेडट प्रप्त करत है
+title: "Metered.GetConsumptionCredit"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metered मेथड। कंजम्प्शन क्रेडिट प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.drawing/metered/getconsumptioncredit/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.drawing/metered/getconsumptioncredit/
 public static decimal GetConsumptionCredit()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-खपत की मात्रा लौटाता है
+कंजम्प्शन मात्रा लौटाता है
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metered](../)
-* नाम स्थान [Aspose.Drawing](../../metered/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

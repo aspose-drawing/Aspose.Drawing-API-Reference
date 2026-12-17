@@ -1,28 +1,28 @@
 ---
-title: ColorMap.NewColor
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorMap संपत्त. नय ह जत है य सेट करत हैColor संरचन जसमें कनवर्ट करन है.
+title: "ColorMap.NewColor"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorMap प्रॉपर्टी। कनवर्ट किए जाने वाले नए Color स्ट्रक्चर को प्राप्त या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.imaging/colormap/newcolor/
 ---
 ## ColorMap.NewColor property
 
-नया हो जाता है या सेट करता हैColor संरचना जिसमें कनवर्ट करना है.
+जिस नए Color संरचना में परिवर्तित करना है, उसे प्राप्त या सेट करता है।
 
 ```csharp
 public Color NewColor { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-नईColor संरचना जिसमें परिवर्तित करना है।
+कनवर्ट किए जाने वाला नया Color स्ट्रक्चर।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorMap](../)
-* नाम स्थान [System.Drawing.Imaging](../../colormap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormap/)
+* assembly [Aspose.Drawing](../../../)
 
 

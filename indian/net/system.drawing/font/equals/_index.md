@@ -1,14 +1,14 @@
 ---
-title: Font.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font तरक. इंगत करत है क नर्दष्ट वस्तु एक है य नहंFont और समन हैFontFamily  GdiVerticalFont GdiCharSet Style Size  औरUnit संपत्त मूल्य इस प्रकर हैFont .
+title: "Font.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font method. यह दर्शाता है कि निर्दिष्ट ऑब्जेक्ट एक Font है और इसका FontFamily, GdiVerticalFont, GdiCharSet, Style, Size और Unit प्रॉपर्टी मान इस Font के समान हैं या नहीं"
 type: docs
 weight: 200
 url: /hi/net/system.drawing/font/equals/
 ---
 ## Font.Equals method
 
-इंगित करता है कि निर्दिष्ट वस्तु एक है या नहींFont और समान हैFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , औरUnit संपत्ति मूल्य इस प्रकार हैFont .
+यह दर्शाता है कि निर्दिष्ट ऑब्जेक्ट एक Font है और इस Font के समान FontFamily, GdiVerticalFont, GdiCharSet, Style, Size, और Unit प्रॉपर्टी मान रखता है।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,16 +16,16 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | परीक्षण की जाने वाली वस्तु। |
+| ऑब्जेक्ट | Object | परीक्षण करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`सत्य` अगर ओबीजे पैरामीटर ए हैFont और समान हैFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , औरUnit संपत्ति मूल्य इस प्रकार हैFont ; अन्यथा,`असत्य` .
+`true` यदि obj पैरामीटर एक Font है और इसका FontFamily, GdiVerticalFont, GdiCharSet, Style, Size, और Unit प्रॉपर्टी मान इस Font के समान हैं; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

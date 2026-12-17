@@ -1,28 +1,28 @@
 ---
-title: Pens.PeachPuff
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. पच पफ ह जत हैPen .
+title: "Pens.PeachPuff"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. पीच पफ़ Pen प्राप्त करता है"
 type: docs
 weight: 1080
 url: /hi/net/system.drawing/pens/peachpuff/
 ---
 ## Pens.PeachPuff property
 
-पीच पफ हो जाता हैPen .
+पीच पफ Pen प्राप्त करता है।
 
 ```csharp
 public static Pen PeachPuff { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-पीच पफPen .
+यह पीच पफ़ Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

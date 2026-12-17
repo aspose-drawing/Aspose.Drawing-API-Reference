@@ -1,30 +1,30 @@
 ---
-title: ColorBlend.ColorBlend
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorBlend नर्मत. क एक नय उदहरण प्ररंभ करत हैColorBlend वर्ग.
+title: "ColorBlend.ColorBlend"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorBlend कंस्ट्रक्टर। ColorBlend क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/colorblend/colorblend/
 ---
 ## ColorBlend() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`ColorBlend`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`ColorBlend`](../) क्लास का।
 
 ```csharp
 public ColorBlend()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorBlend](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../colorblend/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorBlend(int) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`ColorBlend`](../)रंग और स्थिति की निर्दिष्ट संख्या के साथ वर्ग।
+निर्दिष्ट रंगों और स्थितियों की संख्या के साथ [`ColorBlend`](../) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public ColorBlend(int count)
@@ -32,12 +32,12 @@ public ColorBlend(int count)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| count | Int32 | इसमें रंगों की संख्या और स्थितिColorBlend. |
+| count | Int32 | इस ColorBlend में रंगों और स्थितियों की संख्या। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorBlend](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../colorblend/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Size.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. यह देखने के लए परक्षण करत है क नर्दष्ट वस्तु a है य नहंSize इसके समन आयम के सथSize .
+title: "Size.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। जाँचता है कि निर्दिष्ट ऑब्जेक्ट Size है और इस Size के समान आयाम रखता है या नहीं।"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/size/equals/
 ---
 ## Equals(object) {#equals_1}
 
-यह देखने के लिए परीक्षण करता है कि निर्दिष्ट वस्तु a है या नहींSize इसके समान आयाम के साथSize .
+जाँचता है कि क्या निर्दिष्ट वस्तु इस Size के समान आयामों वाला Size है।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | Object परीक्षा करना। |
+| ऑब्जेक्ट | Object | परीक्षण के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच अगर*obj* एक हैSize और इसके समान चौड़ाई और ऊंचाई हैSize; अन्यथा झूठा।
+यदि *obj* Size है और इस Size के समान चौड़ाई और ऊँचाई रखता है तो true; अन्यथा false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Size) {#equals}
 
-परीक्षण करता है कि क्या अन्य[`Size`](../) संरचना का इसका आकार समान है[`Size`](../) संरचना.
+जाँचता है कि अन्य [`Size`](../) संरचना का आकार इस [`Size`](../) संरचना के समान है या नहीं।
 
 ```csharp
 public bool Equals(Size other)
@@ -40,16 +40,16 @@ public bool Equals(Size other)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| other | Size | परीक्षण करने के लिए अन्य आकार |
+| other | आकार | परीक्षण के लिए अन्य आकार |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` अगर कोई और[`Size`](../) संरचना और इसकी चौड़ाई और ऊँचाई के गुण इसके संगत गुणों के बराबर हैं[`Size`](../) संरचना; अन्यथा,`असत्य` .
+यह मेथड `true` लौटाता है यदि अन्य [`Size`](../) संरचना और उसकी Width और Height प्रॉपर्टी इस [`Size`](../) संरचना की संबंधित प्रॉपर्टियों के बराबर हों; अन्यथा `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

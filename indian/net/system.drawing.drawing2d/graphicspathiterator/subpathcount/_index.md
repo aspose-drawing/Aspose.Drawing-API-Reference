@@ -1,23 +1,23 @@
 ---
-title: GraphicsPathIterator.SubpathCount
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPathIterator संपत्त. पथ में उपपथं क संख्य प्रप्त करत है
+title: "GraphicsPathIterator.SubpathCount"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPathIterator प्रॉपर्टी। पाथ में सबपाथ की संख्या प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.drawing2d/graphicspathiterator/subpathcount/
 ---
 ## GraphicsPathIterator.SubpathCount property
 
-पथ में उपपथों की संख्या प्राप्त करता है।
+पथ में उपमार्गों की संख्या प्राप्त करता है।
 
 ```csharp
 public int SubpathCount { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

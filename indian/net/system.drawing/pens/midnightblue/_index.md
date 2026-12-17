@@ -1,28 +1,28 @@
 ---
-title: Pens.MidnightBlue
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. आध रत क नल ह जत हैPen .
+title: "Pens.MidnightBlue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। मध्यरात्रि नीला Pen प्राप्त करता है"
 type: docs
 weight: 910
 url: /hi/net/system.drawing/pens/midnightblue/
 ---
 ## Pens.MidnightBlue property
 
-आधी रात को नीला हो जाता हैPen .
+मध्यरात्रि नीला Pen प्राप्त करता है।
 
 ```csharp
 public static Pen MidnightBlue { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-आधी रात नीलाPen .
+यह मध्यरात्रि नीला Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

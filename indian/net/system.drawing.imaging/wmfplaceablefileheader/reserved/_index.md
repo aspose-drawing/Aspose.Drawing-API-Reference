@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Reserved
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: WmfPlaceableFileHeader संपत्त. आरक्षत उपयग न करें.
+title: "WmfPlaceableFileHeader.Reserved"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "WmfPlaceableFileHeader प्रॉपर्टी। Reserved। उपयोग न करें।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing.imaging/wmfplaceablefileheader/reserved/
 ---
 ## WmfPlaceableFileHeader.Reserved property
 
-आरक्षित। उपयोग न करें.
+आरक्षित। उपयोग न करें।
 
 ```csharp
 public int Reserved { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-आरक्षित। का उपयोग न करें।
+Reserved। उपयोग न करें।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [WmfPlaceableFileHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

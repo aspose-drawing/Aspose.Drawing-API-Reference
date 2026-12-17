@@ -1,14 +1,14 @@
 ---
-title: Size.op_Multiply
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. गुण एSize एक के द्वरInt32  उत्पदनSize .
+title: "Size.op_Multiply"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। एक Size को Int32 से गुणा करके Size बनाता है।"
 type: docs
 weight: 200
 url: /hi/net/system.drawing/size/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-गुणा ए[`Size`](../) एक के द्वाराInt32 , उत्पादन[`Size`](../) .
+`[`Size`](../)` को Int32 से गुणा करके `[`Size`](../)` बनाता है।
 
 ```csharp
 public static Size operator *(int left, Size right)
@@ -16,24 +16,24 @@ public static Size operator *(int left, Size right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Int32 | प्रकार का गुणकInt32. |
-| right | Size | प्रकार का गुणक[`Size`](../). |
+| बाएँ | Int32 | Int32 प्रकार का Multiplier। |
+| right | Size | `[`Size`](../)` प्रकार का Multiplicand। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रकार का उत्पाद[`Size`](../).
+`[`Size`](../)` प्रकार का Product।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-गुणा करता है[`Size`](../) एक के द्वाराInt32 , उत्पादन[`Size`](../) .
+`[`Size`](../)` को Int32 से गुणा करके `[`Size`](../)` बनाता है।
 
 ```csharp
 public static Size operator *(Size left, int right)
@@ -41,24 +41,24 @@ public static Size operator *(Size left, int right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Size | प्रकार का गुणक[`Size`](../). |
-| right | Int32 | प्रकार का गुणकInt32. |
+| left | Size | `[`Size`](../)` प्रकार का Multiplicand। |
+| दाएँ | Int32 | Int32 प्रकार का Multiplier। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रकार का उत्पाद[`Size`](../).
+`[`Size`](../)` प्रकार का Product।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_2}
 
-गुणा करता है[`Size`](../) ए द्वाराSingle , उत्पादन[`SizeF`](../../sizef/) .
+`[`Size`](../)` को Single से गुणा करके `[`SizeF`](../../sizef/)` बनाता है।
 
 ```csharp
 public static SizeF operator *(float left, Size right)
@@ -66,25 +66,25 @@ public static SizeF operator *(float left, Size right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Single | प्रकार का गुणकSingle. |
-| right | Size | प्रकार का गुणक[`Size`](../). |
+| बाएँ | Single | Single प्रकार का Multiplier। |
+| right | Size | `[`Size`](../)` प्रकार का Multiplicand। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रकार का उत्पाद[`SizeF`](../../sizef/).
+`[`SizeF`](../../sizef/)` प्रकार का Product।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_3}
 
-गुणा करता है[`Size`](../) ए द्वाराSingle , उत्पादन[`SizeF`](../../sizef/) .
+`[`Size`](../)` को Single से गुणा करके `[`SizeF`](../../sizef/)` बनाता है।
 
 ```csharp
 public static SizeF operator *(Size left, float right)
@@ -92,18 +92,18 @@ public static SizeF operator *(Size left, float right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Size | प्रकार का गुणक[`Size`](../). |
-| right | Single | प्रकार का गुणकSingle. |
+| left | Size | `[`Size`](../)` प्रकार का Multiplicand। |
+| दाएँ | Single | Single प्रकार का Multiplier। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रकार का उत्पाद[`SizeF`](../../sizef/).
+`[`SizeF`](../../sizef/)` प्रकार का Product।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

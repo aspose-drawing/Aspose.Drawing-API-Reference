@@ -1,14 +1,14 @@
 ---
-title: Region.IsEmpty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. परक्षण करत है क क्य यहRegion नर्दष्ट ड्रइंग सतह पर एक खल इंटरयर है
+title: "Region.IsEmpty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। परीक्षण करता है कि क्या यह Region निर्दिष्ट ड्रॉइंग सतह पर खाली आंतरिक भाग रखता है"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/region/isempty/
 ---
 ## Region.IsEmpty method
 
-परीक्षण करता है कि क्या यहRegion निर्दिष्ट ड्राइंग सतह पर एक खाली इंटीरियर है।
+जाँचता है कि क्या इस Region का निर्दिष्ट ड्रॉइंग सतह पर खाली आंतरिक भाग है।
 
 ```csharp
 public bool IsEmpty(Graphics g)
@@ -16,17 +16,17 @@ public bool IsEmpty(Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| g | Graphics | एGraphics जो एक ड्राइंग सतह का प्रतिनिधित्व करता है। |
+| g | Graphics | एक Graphics जो ड्रॉइंग सतह का प्रतिनिधित्व करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है अगर इस का इंटीरियरRegionखाली है जब रूपांतरण संबद्ध के साथ है*g* लागू की गई है; अन्यथा झूठा।
+सही यदि इस Region का आंतरिक भाग खाली है जब *g* से जुड़ी रूपांतरण लागू की जाती है; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

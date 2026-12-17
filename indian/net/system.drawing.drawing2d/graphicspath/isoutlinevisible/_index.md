@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.IsOutlineVisible
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. इंगत करत है क नर्दष्ट बंदु इस क रूपरेख के भतर नचे नहत है य नहंGraphicsPath जब नर्दष्ट के सथ खंच गयPen .
+title: "GraphicsPath.IsOutlineVisible"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath की रूपरेखा के भीतर है या नहीं, जब इसे निर्दिष्ट पेन से खींचा जाता है।"
 type: docs
 weight: 280
 url: /hi/net/system.drawing.drawing2d/graphicspath/isoutlinevisible/
 ---
 ## GraphicsPath.IsOutlineVisible method
 
-इंगित करता है कि निर्दिष्ट बिंदु इस की रूपरेखा के भीतर (नीचे) निहित है या नहींGraphicsPath जब निर्दिष्ट के साथ खींचा गयाPen .
+निर्दिष्ट पेन से चित्रित होने पर यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath की रूपरेखा (के नीचे) के भीतर स्थित है या नहीं।
 
 ```csharp
 public bool IsOutlineVisible(PointF point, Pen pen)
@@ -16,19 +16,19 @@ public bool IsOutlineVisible(PointF point, Pen pen)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| point | PointF | एPointF जो परीक्षण करने के लिए स्थान निर्दिष्ट करता है। |
-| pen | Pen | Pen परीक्षा करना। |
+| बिंदु | PointF | एक PointF जो परीक्षण करने के स्थान को निर्दिष्ट करता है। |
+| पेन | पेन | परीक्षण करने के लिए पेन। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` यदि निर्दिष्ट बिंदु इसकी रूपरेखा के भीतर समाहित हैGraphicsPath जब निर्दिष्ट के साथ खींचा गयाPen ; अन्यथा,`असत्य` .
+यह मेथड `true` लौटाता है यदि निर्दिष्ट बिंदु इस GraphicsPath की रूपरेखा के भीतर है जब इसे निर्दिष्ट पेन से खींचा जाता है; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

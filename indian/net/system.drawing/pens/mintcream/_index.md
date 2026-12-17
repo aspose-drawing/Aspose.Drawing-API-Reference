@@ -1,28 +1,28 @@
 ---
-title: Pens.MintCream
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. मंट क्रम मलत हैPen .
+title: "Pens.MintCream"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. मिंट क्रीम Pen प्राप्त करता है"
 type: docs
 weight: 920
 url: /hi/net/system.drawing/pens/mintcream/
 ---
 ## Pens.MintCream property
 
-मिंट क्रीम मिलती हैPen .
+पुदीना क्रीम Pen प्राप्त करता है।
 
 ```csharp
 public static Pen MintCream { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-मिंट क्रीमPen .
+यह मिंट क्रीम Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

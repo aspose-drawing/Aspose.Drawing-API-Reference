@@ -1,23 +1,23 @@
 ---
-title: ImageCodecInfo.FilenameExtension
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageCodecInfo संपत्त. स्ट्रंग प्रप्त य सेट करत है जसमें कडेक में प्रयुक्त फ़इल नम एक्सटेंशन हत है एक्सटेंशन अर्धवरम से अलग हते हैं
+title: "ImageCodecInfo.FilenameExtension"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageCodecInfo प्रॉपर्टी। कोडेक में उपयोग किए जाने वाले फ़ाइल नाम एक्सटेंशन को शामिल करने वाली स्ट्रिंग को प्राप्त या सेट करती है। एक्सटेंशन सेमीकोलन द्वारा अलग किए गए होते हैं।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.imaging/imagecodecinfo/filenameextension/
 ---
 ## ImageCodecInfo.FilenameExtension property
 
-स्ट्रिंग प्राप्त या सेट करता है जिसमें कोडेक में प्रयुक्त फ़ाइल नाम एक्सटेंशन होता है। एक्सटेंशन अर्धविराम से अलग होते हैं।
+कोडेक में उपयोग किए जाने वाले फ़ाइल नाम एक्सटेंशन(s) को शामिल करने वाली स्ट्रिंग को प्राप्त करता है या सेट करता है। एक्सटेंशन सेमीकोलन द्वारा अलग किए जाते हैं।
 
 ```csharp
 public string FilenameExtension { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageCodecInfo](../)
-* नाम स्थान [System.Drawing.Imaging](../../imagecodecinfo/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

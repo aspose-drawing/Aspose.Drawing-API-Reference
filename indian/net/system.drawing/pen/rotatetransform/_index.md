@@ -1,14 +1,14 @@
 ---
-title: Pen.RotateTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen तरक. नर्दष्ट कण द्वर स्थनय ज्यमतय परवर्तन क घुमत है यह वध रटेशन क परवर्तन से पहले जड़त है
+title: "Pen.RotateTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen मेथड. निर्दिष्ट कोण द्वारा स्थानीय ज्यामितीय परिवर्तन को घुमाता है। यह मेथड घूर्णन को परिवर्तन के पहले जोड़ता है।"
 type: docs
 weight: 230
 url: /hi/net/system.drawing/pen/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-निर्दिष्ट कोण द्वारा स्थानीय ज्यामितीय परिवर्तन को घुमाता है। यह विधि रोटेशन को परिवर्तन से पहले जोड़ती है।
+निर्दिष्ट कोण द्वारा स्थानीय ज्यामितीय परिवर्तन को घुमाता है। यह मेथड घुमाव को परिवर्तन के आगे जोड़ता है।
 
 ```csharp
 public void RotateTransform(float angle)
@@ -18,11 +18,11 @@ public void RotateTransform(float angle)
 | --- | --- | --- |
 | angle | Single | घूर्णन का कोण। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,13 +37,13 @@ public void RotateTransform(float angle, MatrixOrder order)
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
 | angle | Single | घूर्णन का कोण। |
-| order | MatrixOrder | एMatrixOrder यह निर्दिष्ट करता है कि रोटेशन मैट्रिक्स को जोड़ना है या नहीं। |
+| order | MatrixOrder | एक MatrixOrder जो यह निर्धारित करता है कि घूर्णन मैट्रिक्स को जोड़ना है या पहले जोड़ना है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

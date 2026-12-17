@@ -1,23 +1,23 @@
 ---
-title: Matrix.OffsetY
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix संपत्त. y अनुवद मन प्रप्त करत है theडवई इस मैट्रक्स क मूल्य य तसर पंक्त और दूसरे कलम में तत्व .
+title: "Matrix.OffsetY"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix प्रॉपर्टी। y अनुवाद मान (dy मान) या इस Matrix की तीसरी पंक्ति और दूसरे कॉलम में तत्व को प्राप्त करता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.drawing2d/matrix/offsety/
 ---
 ## Matrix.OffsetY property
 
-y अनुवाद मान प्राप्त करता है (the`डीवाई` इस मैट्रिक्स का मूल्य, या तीसरी पंक्ति और दूसरे कॉलम में तत्व) .
+इस Matrix का y translation मान (`dy` मान, या तीसरी पंक्ति और दूसरे कॉलम का तत्व) प्राप्त करता है।
 
 ```csharp
 public float OffsetY { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

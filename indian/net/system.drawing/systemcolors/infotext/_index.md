@@ -1,24 +1,24 @@
 ---
-title: SystemColors.InfoText
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemColors संपत्त. ए ह जत हैColor संरचन ज टूलटप के पठ क रंग है
+title: "SystemColors.InfoText"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemColors प्रॉपर्टी। एक Color संरचना प्राप्त करता है जो टूलटिप के पाठ का रंग है"
 type: docs
 weight: 250
 url: /hi/net/system.drawing/systemcolors/infotext/
 ---
 ## SystemColors.InfoText property
 
-ए हो जाता हैColor संरचना जो टूलटिप के पाठ का रंग है।
+एक Color संरचना प्राप्त करता है जो एक ToolTip के पाठ का रंग है।
 
 ```csharp
 public static Color InfoText { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* नाम स्थान [System.Drawing](../../systemcolors/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

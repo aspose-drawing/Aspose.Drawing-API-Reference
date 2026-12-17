@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Rectangle
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle नर्मत. नर्दष्ट स्थन और आकर के सथ आयत संरचन क एक नय उदहरण आरंभ करत है
+title: "Rectangle.Rectangle"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle constructor. निर्दिष्ट स्थान और आकार के साथ Rectangle संरचना का नया उदाहरण प्रारंभ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/rectangle/rectangle/
 ---
 ## Rectangle(int, int, int, int) {#constructor}
 
-निर्दिष्ट स्थान और आकार के साथ आयत संरचना का एक नया उदाहरण आरंभ करता है।
+निर्दिष्ट स्थान और आकार के साथ Rectangle संरचना का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Rectangle(int x, int y, int width, int height)
@@ -16,22 +16,22 @@ public Rectangle(int x, int y, int width, int height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Int32 | आयत के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Int32 | आयत के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| width | Int32 | आयत की चौड़ाई। |
-| height | Int32 | आयत की ऊँचाई। |
+| x | Int32 | आयत के ऊपर-बाएँ कोने का x-निर्देशांक। |
+| y | Int32 | आयत के ऊपर-बाएँ कोने का y-निर्देशांक। |
+| चौड़ाई | Int32 | आयत की चौड़ाई। |
+| ऊँचाई | Int32 | आयत की ऊँचाई। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Rectangle(Point, Size) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`Rectangle`](../) निर्दिष्ट स्थान और आकार के साथ संरचना।
+निर्दिष्ट स्थान और आकार के साथ [`Rectangle`](../) संरचना का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Rectangle(Point location, Size size)
@@ -39,15 +39,15 @@ public Rectangle(Point location, Size size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| location | Point | एPoint जो आयताकार क्षेत्र के ऊपरी-बाएँ कोने का प्रतिनिधित्व करता है। |
-| size | Size | एSize जो आयताकार क्षेत्र की चौड़ाई और ऊंचाई का प्रतिनिधित्व करता है। |
+| स्थान | Point | एक Point जो आयताकार क्षेत्र के ऊपर-बाएँ कोने का प्रतिनिधित्व करता है। |
+| आकार | आकार | एक Size जो आयताकार क्षेत्र की चौड़ाई और ऊँचाई का प्रतिनिधित्व करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../point/)
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

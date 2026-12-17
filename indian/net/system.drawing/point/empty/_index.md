@@ -1,23 +1,23 @@
 ---
-title: Point.Empty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point मैदन. एक क प्रतनधत्व करत हैPoint क हैX औरY मन शून्य पर सेट.
+title: "Point.Empty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point फ़ील्ड। एक Point को दर्शाता है जिसकी X और Y मान शून्य पर सेट हैं"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/point/empty/
 ---
 ## Point.Empty field
 
-एक का प्रतिनिधित्व करता हैPoint कि हैX औरY मान शून्य पर सेट.
+एक Point को दर्शाता है जिसकी X और Y मान शून्य पर सेट हैं।
 
 ```csharp
 public static readonly Point Empty;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Orchid
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. आर्कड प्रप्त करत हैPen .
+title: "Pens.Orchid"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. ऑरचिड Pen प्राप्त करता है"
 type: docs
 weight: 1020
 url: /hi/net/system.drawing/pens/orchid/
 ---
 ## Pens.Orchid property
 
-आर्किड प्राप्त करता हैPen .
+ऑर्किड Pen प्राप्त करता है।
 
 ```csharp
 public static Pen Orchid { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ऑर्किडPen .
+यह ऑरचिड Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

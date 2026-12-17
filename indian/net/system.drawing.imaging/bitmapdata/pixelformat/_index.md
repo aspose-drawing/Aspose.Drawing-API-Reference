@@ -1,28 +1,28 @@
 ---
-title: BitmapData.PixelFormat
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: BitmapData संपत्त. में पक्सेल जनकर क प्ररूप प्रप्त य सेट करत हैBitmap वस्तु ज इस क लटत हैBitmapData वस्तु.
+title: "BitmapData.PixelFormat"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "BitmapData प्रॉपर्टी। इस BitmapData ऑब्जेक्ट को लौटाने वाले Bitmap ऑब्जेक्ट में पिक्सेल जानकारी के फ़ॉर्मेट को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.imaging/bitmapdata/pixelformat/
 ---
 ## BitmapData.PixelFormat property
 
-में पिक्सेल जानकारी का प्रारूप प्राप्त या सेट करता हैBitmap वस्तु जो इस को लौटाती हैBitmapData वस्तु.
+Bitmap ऑब्जेक्ट में पिक्सेल जानकारी के स्वरूप को प्राप्त करता है या सेट करता है जो इस BitmapData ऑब्जेक्ट को लौटाता है।
 
 ```csharp
 public PixelFormat PixelFormat { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एPixelFormat जो संबद्ध में पिक्सेल जानकारी का प्रारूप निर्दिष्ट करता हैBitmap वस्तु।
+एक PixelFormat जो संबंधित Bitmap ऑब्जेक्ट में पिक्सेल जानकारी के फ़ॉर्मेट को निर्दिष्ट करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [PixelFormat](../../pixelformat/)
 * class [BitmapData](../)
-* नाम स्थान [System.Drawing.Imaging](../../bitmapdata/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

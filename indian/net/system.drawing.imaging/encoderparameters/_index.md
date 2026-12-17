@@ -1,41 +1,41 @@
 ---
-title: Class EncoderParameters
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.EncoderParameters कक्ष. क एक सरण क समहत करत हैEncoderParameter वस्तुओं.
+title: "Class EncoderParameters"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.EncoderParameters class. EncoderParameter ऑब्जेक्ट्स की एक एरे को संलग्न करता है"
 type: docs
-weight: 710
+weight: 700
 url: /hi/net/system.drawing.imaging/encoderparameters/
 ---
 ## EncoderParameters class
 
-की एक सरणी को समाहित करता हैEncoderParameter वस्तुओं.
+EncoderParameter ऑब्जेक्ट्स की एक एरे को समेटे रहता है।
 
 ```csharp
 public sealed class EncoderParameters : IDisposable
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [EncoderParameters](encoderparameters/#constructor)() | का एक नया उदाहरण प्रारंभ करता है`EncoderParameters` वर्ग जिसमें एक हो सकता हैEncoderParameter वस्तु. |
-| [EncoderParameters](encoderparameters/#constructor_1)(int) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameters` वर्ग जिसमें निर्दिष्ट संख्या हो सकती हैEncoderParameter वस्तुओं. |
+| [EncoderParameters](encoderparameters/#constructor)() | एक नया `EncoderParameters` क्लास का इंस्टेंस इनिशियलाइज़ करता है जो एक EncoderParameter ऑब्जेक्ट रख सकता है। |
+| [EncoderParameters](encoderparameters/#constructor_1)(int) | एक नया `EncoderParameters` क्लास का इंस्टेंस इनिशियलाइज़ करता है जो निर्दिष्ट संख्या में EncoderParameter ऑब्जेक्ट्स रख सकता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | की एक सरणी प्राप्त या सेट करता हैEncoderParameter वस्तुओं. |
+| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | EncoderParameter ऑब्जेक्ट्स की एरे प्राप्त करता है या सेट करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैEncoderParameters वस्तु. |
+| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | इस EncoderParameters ऑब्जेक्ट द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

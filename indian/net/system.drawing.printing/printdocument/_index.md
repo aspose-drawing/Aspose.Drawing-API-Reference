@@ -1,32 +1,32 @@
 ---
-title: Class PrintDocument
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Printing.PrintDocument कक्ष. एक पुन प्रयज्य वस्तु क परभषत करत है ज एक प्रंटर क आउटपुट भेजत है जब वंडज फर्म एप्लकेशन से प्रंट कय जत है
+title: "क्लास PrintDocument"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Printing.PrintDocument क्लास। एक पुन: प्रयोज्य ऑब्जेक्ट को परिभाषित करता है जो Windows Forms एप्लिकेशन से प्रिंट करते समय आउटपुट को प्रिंटर को भेजता है।"
 type: docs
-weight: 970
+weight: 930
 url: /hi/net/system.drawing.printing/printdocument/
 ---
 ## PrintDocument class
 
-एक पुन: प्रयोज्य वस्तु को परिभाषित करता है जो एक प्रिंटर को आउटपुट भेजता है, जब विंडोज फॉर्म एप्लिकेशन से प्रिंट किया जाता है।
+Windows Forms एप्लिकेशन से प्रिंट करते समय आउटपुट को प्रिंटर तक भेजने वाली पुन: उपयोग योग्य वस्तु को परिभाषित करता है।
 
 ```csharp
 public class PrintDocument : Component
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
 | [PrintDocument](printdocument/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-अभी तक लागू नहीं। हर कॉल एक उठाएगाNotImplementedException.
+अभी तक लागू नहीं किया गया है। प्रत्येक कॉल पर NotImplementedException उत्पन्न होगा।
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Printing](../../system.drawing.printing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: PrinterSettings.FromPage
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PrinterSettings संपत्त. प्रंट करने के लए पहले पृष्ठ क पृष्ठ संख्य प्रप्त करत है
+title: "PrinterSettings.FromPage"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PrinterSettings प्रॉपर्टी। प्रिंट करने के लिए पहले पृष्ठ का पेज नंबर प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.printing/printersettings/frompage/
 ---
 ## PrinterSettings.FromPage property
 
-प्रिंट करने के लिए पहले पृष्ठ की पृष्ठ संख्या प्राप्त करता है।
+प्रिंट करने के लिए पहले पृष्ठ का पृष्ठ संख्या प्राप्त करता है।
 
 ```csharp
 public static int FromPage { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रिंट करने के लिए पहले पृष्ठ की पृष्ठ संख्या।
+प्रिंट करने के लिए पहले पृष्ठ का पेज नंबर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | द`FromPage` संपत्ति का मूल्य शून्य से कम है। |
+| ArgumentException | `FromPage` प्रॉपर्टी का मान शून्य से कम है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PrinterSettings](../)
-* नाम स्थान [System.Drawing.Printing](../../printersettings/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

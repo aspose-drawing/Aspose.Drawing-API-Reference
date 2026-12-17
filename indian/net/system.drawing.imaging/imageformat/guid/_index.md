@@ -1,23 +1,23 @@
 ---
-title: ImageFormat.Guid
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageFormat संपत्त. ह जत हैGuidसंरचन ज इसक प्रतनधत्व करत हैImageFormat वस्तु.
+title: "ImageFormat.Guid"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageFormat प्रॉपर्टी। एक Guid स्ट्रक्चर प्राप्त करता है जो इस ImageFormat ऑब्जेक्ट का प्रतिनिधित्व करता है"
 type: docs
 weight: 120
 url: /hi/net/system.drawing.imaging/imageformat/guid/
 ---
 ## ImageFormat.Guid property
 
-हो जाता हैGuidसंरचना जो इसका प्रतिनिधित्व करती हैImageFormat वस्तु.
+इस ImageFormat ऑब्जेक्ट का प्रतिनिधित्व करने वाली Guid संरचना प्राप्त करता है।
 
 ```csharp
 public Guid Guid { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageFormat](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

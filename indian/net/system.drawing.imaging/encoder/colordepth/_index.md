@@ -1,23 +1,23 @@
 ---
-title: Encoder.ColorDepth
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Encoder मैदन. एकEncoder रंग गहरई पैरमटर श्रेण के लए वश्व स्तर पर वशष्ट पहचनकर्त के सथ प्ररंभ क गई वस्तु
+title: "Encoder.ColorDepth"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Encoder फ़ील्ड। एक Encoder ऑब्जेक्ट जो रंग गहराई पैरामीटर श्रेणी के लिए ग्लोबली यूनिक आइडेंटिफायर के साथ इनिशियलाइज़ किया गया है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.imaging/encoder/colordepth/
 ---
 ## Encoder.ColorDepth field
 
-एकEncoder रंग गहराई पैरामीटर श्रेणी के लिए विश्व स्तर पर विशिष्ट पहचानकर्ता के साथ प्रारंभ की गई वस्तु
+एक Encoder ऑब्जेक्ट जो कलर डेप्थ पैरामीटर श्रेणी के लिए ग्लोबली यूनिक आइडेंटिफ़ायर से प्रारंभ किया गया है।
 
 ```csharp
 public static readonly Encoder ColorDepth;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Encoder](../)
-* नाम स्थान [System.Drawing.Imaging](../../encoder/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

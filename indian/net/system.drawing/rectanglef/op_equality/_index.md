@@ -1,14 +1,14 @@
 ---
-title: RectangleF.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. परक्षण करत है क क्य द हैंRectangleF संरचनओं क स्थन और आकर समन हत है.
+title: "RectangleF.op_Equality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF विधि। परीक्षण करती है कि क्या दो RectangleF संरचनाओं का स्थान और आकार समान है।"
 type: docs
 weight: 240
 url: /hi/net/system.drawing/rectanglef/op_equality/
 ---
 ## RectangleF Equality operator
 
-परीक्षण करता है कि क्या दो हैंRectangleF संरचनाओं का स्थान और आकार समान होता है.
+परीक्षण करता है कि दो RectangleF संरचनाओं का स्थान और आकार समान है या नहीं।
 
 ```csharp
 public static bool operator ==(RectangleF left, RectangleF right)
@@ -16,17 +16,17 @@ public static bool operator ==(RectangleF left, RectangleF right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | RectangleF | RectangleF संरचना जो समानता ऑपरेटर के बाईं ओर है। |
-| right | RectangleF | RectangleF संरचना जो समानता ऑपरेटर के दाईं ओर है। |
+| बाएँ | RectangleF | समानता ऑपरेटर के बाएँ स्थित RectangleF संरचना। |
+| दाएँ | RectangleF | समानता ऑपरेटर के दाएँ स्थित RectangleF संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यदि दो निर्दिष्ट हैं तो यह ऑपरेटर सत्य लौटाता हैRectangleF संरचनाएं बराबर हैंX ,Y ,Width , औरHeight गुण।
+यह ऑपरेटर true लौटाता है यदि दो निर्दिष्ट RectangleF संरचनाओं के X, Y, Width, और Height गुण समान हों।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

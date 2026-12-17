@@ -1,14 +1,14 @@
 ---
-title: Size.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. परक्षण करत है क क्य द हैंSize संरचनएं भन्न हैं.
+title: "Size.op_Inequality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। परीक्षण करता है कि दो Size संरचनाएँ अलग हैं या नहीं।"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/size/op_inequality/
 ---
 ## Size Inequality operator
 
-परीक्षण करता है कि क्या दो हैंSize संरचनाएं भिन्न हैं.
+जाँचता है कि क्या दो Size संरचनाएँ अलग हैं।
 
 ```csharp
 public static bool operator !=(Size sz1, Size sz2)
@@ -16,17 +16,17 @@ public static bool operator !=(Size sz1, Size sz2)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| sz1 | Size | Size असमानता ऑपरेटर के बाईं ओर संरचना। |
-| sz2 | Size | Size असमानता ऑपरेटर के अधिकार पर संरचना। |
+| sz1 | आकार | असमानता ऑपरेटर के बाएँ पक्ष की Size संरचना। |
+| sz2 | आकार | असमानता ऑपरेटर के दाएँ पक्ष की Size संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच अगर*sz1* और*sz2* चौड़ाई या ऊंचाई में भिन्न; असत्य यदि*sz1* और*sz2* बराबर हैं।
+*sz1* और *sz2* की चौड़ाई या ऊँचाई में अंतर हो तो true; यदि *sz1* और *sz2* समान हों तो false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

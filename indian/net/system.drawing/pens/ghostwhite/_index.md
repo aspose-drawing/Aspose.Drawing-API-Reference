@@ -1,28 +1,28 @@
 ---
-title: Pens.GhostWhite
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. घस्ट व्हइट ह जत हैPen .
+title: "Pens.GhostWhite"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। घोस्ट व्हाइट पेन प्राप्त करता है"
 type: docs
 weight: 480
 url: /hi/net/system.drawing/pens/ghostwhite/
 ---
 ## Pens.GhostWhite property
 
-घोस्ट व्हाइट हो जाता हैPen .
+घोस्ट व्हाइट पेन प्राप्त करता है।
 
 ```csharp
 public static Pen GhostWhite { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-भूत सफेदPen .
+घोस्ट व्हाइट पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RectangleF.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. परक्षण करत है क क्य द हैंRectangleF संरचनएं स्थन य आकर में भन्न हत हैं
+title: "RectangleF.op_Inequality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF विधि। परीक्षण करती है कि क्या दो RectangleF संरचनाएँ स्थान या आकार में भिन्न हैं।"
 type: docs
 weight: 260
 url: /hi/net/system.drawing/rectanglef/op_inequality/
 ---
 ## RectangleF Inequality operator
 
-परीक्षण करता है कि क्या दो हैंRectangleF संरचनाएं स्थान या आकार में भिन्न होती हैं।
+परीक्षण करता है कि दो RectangleF संरचनाओं का स्थान या आकार अलग है या नहीं।
 
 ```csharp
 public static bool operator !=(RectangleF left, RectangleF right)
@@ -16,17 +16,17 @@ public static bool operator !=(RectangleF left, RectangleF right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | RectangleF | RectangleFसंरचना जो असमानता ऑपरेटर के बाईं ओर है। |
-| right | RectangleF | RectangleF संरचना जो असमानता ऑपरेटर के दाईं ओर है। |
+| बाएँ | RectangleF | असमानता ऑपरेटर के बाएँ स्थित RectangleF संरचना। |
+| दाएँ | RectangleF | असमानता ऑपरेटर के दाएँ स्थित RectangleF संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह ऑपरेटर सत्य लौटाता है यदि इनमें से कोई भीX ,Y , Width , याHeightदो के गुणRectangle संरचनाएं असमान हैं; अन्यथा झूठा।
+यह ऑपरेटर true लौटाता है यदि दो Rectangle संरचनाओं के X, Y, Width, या Height गुणों में से कोई भी असमान हो; अन्यथा false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

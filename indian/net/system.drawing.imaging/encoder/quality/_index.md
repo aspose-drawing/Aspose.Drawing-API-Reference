@@ -1,23 +1,23 @@
 ---
-title: Encoder.Quality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Encoder मैदन. एक क प्रतनधत्व करत हैEncoder वस्तु ज गुणवत्त पैरमटर श्रेण के लए वश्व स्तर पर वशष्ट पहचनकर्त के सथ आरंभकृत है
+title: "Encoder.Quality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Encoder फ़ील्ड। एक Encoder ऑब्जेक्ट का प्रतिनिधित्व करता है जो गुणवत्ता पैरामीटर श्रेणी के लिए ग्लोबली यूनिक आइडेंटिफायर के साथ इनिशियलाइज़ किया गया है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.imaging/encoder/quality/
 ---
 ## Encoder.Quality field
 
-एक का प्रतिनिधित्व करता हैEncoder वस्तु जो गुणवत्ता पैरामीटर श्रेणी के लिए विश्व स्तर पर विशिष्ट पहचानकर्ता के साथ आरंभीकृत है।
+एक Encoder ऑब्जेक्ट को दर्शाता है जो क्वालिटी पैरामीटर श्रेणी के लिए ग्लोबली यूनिक आइडेंटिफ़ायर से प्रारंभ किया गया है।
 
 ```csharp
 public static readonly Encoder Quality;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Encoder](../)
-* नाम स्थान [System.Drawing.Imaging](../../encoder/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

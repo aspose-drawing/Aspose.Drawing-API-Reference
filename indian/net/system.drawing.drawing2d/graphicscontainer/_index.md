@@ -1,22 +1,22 @@
 ---
-title: Class GraphicsContainer
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.GraphicsContainer कक्ष. एक ग्रफक्स कंटेनर के आंतरक डेट क प्रतनधत्व करत है इस वर्ग क उपयग कस क स्थत क सहेजते समय कय जत हैGraphics वस्तु क उपयग करनBeginContainer औरEndContainer तरके. इस वर्ग क इनहेरट नहं कय ज सकत है
+title: "Class GraphicsContainer"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.GraphicsContainer क्लास। एक ग्राफ़िक्स कंटेनर के आंतरिक डेटा का प्रतिनिधित्व करती है। यह क्लास तब उपयोग की जाती है जब BeginContainer और EndContainer मेथड्स का उपयोग करके Graphics ऑब्जेक्ट की स्थिति को सहेजा जाता है। यह क्लास विरासत में नहीं ली जा सकती।"
 type: docs
 weight: 250
 url: /hi/net/system.drawing.drawing2d/graphicscontainer/
 ---
 ## GraphicsContainer class
 
-एक ग्राफिक्स कंटेनर के आंतरिक डेटा का प्रतिनिधित्व करता है। इस वर्ग का उपयोग किसी की स्थिति को सहेजते समय किया जाता हैGraphics वस्तु का उपयोग करनाBeginContainer औरEndContainer तरीके. इस वर्ग को इनहेरिट नहीं किया जा सकता है।
+ग्राफिक्स कंटेनर के आंतरिक डेटा का प्रतिनिधित्व करता है। यह क्लास Graphics ऑब्जेक्ट की स्थिति को BeginContainer और EndContainer मेथड्स का उपयोग करके सहेजते समय उपयोग की जाती है। यह क्लास विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class GraphicsContainer
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

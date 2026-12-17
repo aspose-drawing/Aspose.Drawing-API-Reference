@@ -1,27 +1,27 @@
 ---
-title: Color.IsNamedColor
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यहColor संरचन एक नमत रंग य क सदस्य हैKnownColor गणन.
+title: "Color.IsNamedColor"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color प्रॉपर्टी। एक मान प्राप्त करता है जो दर्शाता है कि यह Color संरचना एक नामित रंग है या KnownColor एन्यूमरेशन का सदस्य है"
 type: docs
 weight: 1510
 url: /hi/net/system.drawing/color/isnamedcolor/
 ---
 ## Color.IsNamedColor property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यहColor संरचना एक नामित रंग या का सदस्य है[`KnownColor`](../../knowncolor/) गणना.
+एक मान प्राप्त करता है जो दर्शाता है कि यह Color संरचना एक नामित रंग है या [`KnownColor`](../../knowncolor/) एन्यूमरेशन का सदस्य है।
 
 ```csharp
 public bool IsNamedColor { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`सत्य` यदि यह हो तोColor का उपयोग करके बनाया गया थाString) विधि याKnownColor) तरीका; अन्यथा,`असत्य` .
+`true` यदि यह Color स्ट्रिंग) मेथड या KnownColor) मेथड का उपयोग करके बनाया गया था; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

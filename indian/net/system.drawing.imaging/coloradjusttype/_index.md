@@ -1,14 +1,14 @@
 ---
-title: Enum ColorAdjustType
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.ColorAdjustType एनुम. नर्दष्ट करत है क कन से GDI ऑब्जेक्ट रंग समयजन जनकर क उपयग करते हैं.
+title: "Enum ColorAdjustType"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.ColorAdjustType enum. यह निर्दिष्ट करता है कि कौन से GDI ऑब्जेक्ट्स रंग समायोजन जानकारी का उपयोग करते हैं।"
 type: docs
-weight: 610
+weight: 600
 url: /hi/net/system.drawing.imaging/coloradjusttype/
 ---
 ## ColorAdjustType enumeration
 
-निर्दिष्ट करता है कि कौन से GDI+ ऑब्जेक्ट रंग समायोजन जानकारी का उपयोग करते हैं.
+निर्दिष्ट करता है कि कौन से GDI+ ऑब्जेक्ट्स रंग समायोजन जानकारी का उपयोग करते हैं।
 
 ```csharp
 public enum ColorAdjustType
@@ -16,19 +16,19 @@ public enum ColorAdjustType
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Default | `0` | रंग समायोजन जानकारी जिसका उपयोग उन सभी GDI+ ऑब्जेक्ट्स द्वारा किया जाता है जिनकी अपनी रंग समायोजन जानकारी नहीं होती है. |
-| Bitmap | `1` | के लिए रंग समायोजन जानकारीBitmap वस्तुओं. |
-| Brush | `2` | के लिए रंग समायोजन जानकारीBrush वस्तुओं. |
-| Pen | `3` | के लिए रंग समायोजन जानकारीPen वस्तुओं. |
+| Default | `0` | रंग समायोजन जानकारी जो सभी GDI+ ऑब्जेक्ट्स द्वारा उपयोग की जाती है जिनके पास अपनी स्वयं की रंग समायोजन जानकारी नहीं होती। |
+| Bitmap | `1` | Bitmap ऑब्जेक्ट्स के लिए रंग समायोजन जानकारी। |
+| Brush | `2` | Brush ऑब्जेक्ट्स के लिए रंग समायोजन जानकारी। |
+| Pen | `3` | Pen ऑब्जेक्ट्स के लिए रंग समायोजन जानकारी। |
 | Text | `4` | पाठ के लिए रंग समायोजन जानकारी। |
 | Count | `5` | निर्दिष्ट प्रकारों की संख्या। |
 | Any | `6` | निर्दिष्ट प्रकारों की संख्या। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

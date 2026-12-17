@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.AddBeziers
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. मजूद आकृत में कनेक्टेड क्यूबक बेज़यर कर्व्स क एक क्रम जड़त है
+title: "GraphicsPath.AddBeziers"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। वर्तमान फ़िगर में जुड़े हुए क्यूबिक Bézier कर्व की श्रृंखला जोड़ता है।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing.drawing2d/graphicspath/addbeziers/
 ---
 ## AddBeziers(Point[]) {#addbeziers_1}
 
-मौजूदा आकृति में कनेक्टेड क्यूबिक बेज़ियर कर्व्स का एक क्रम जोड़ता है।
+वर्तमान आकृति में जुड़े हुए क्यूबिक बीज़ियर वक्रों की श्रृंखला जोड़ता है।
 
 ```csharp
 public void AddBeziers(Point[] points)
@@ -16,20 +16,20 @@ public void AddBeziers(Point[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | Point[] | बिन्दु। |
+| बिंदु | Point[] | बिंदु। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddBeziers(PointF[]) {#addbeziers}
 
-मौजूदा आकृति में कनेक्टेड क्यूबिक बेज़ियर कर्व्स का एक क्रम जोड़ता है।
+वर्तमान आकृति में जुड़े हुए क्यूबिक बीज़ियर वक्रों की श्रृंखला जोड़ता है।
 
 ```csharp
 public void AddBeziers(PointF[] points)
@@ -37,13 +37,13 @@ public void AddBeziers(PointF[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | PointF[] | बिन्दु। |
+| बिंदु | PointF[] | बिंदु। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Graphics.Transform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. इसके लए ज्यमतय वश्व परवर्तन क एक प्रत प्रप्त य सेट करत हैGraphics .
+title: "Graphics.Transform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics के लिए ज्यामितीय विश्व परिवर्तन की एक प्रति प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/graphics/transform/
 ---
 ## Graphics.Transform property
 
-इसके लिए ज्यामितीय विश्व परिवर्तन की एक प्रति प्राप्त या सेट करता हैGraphics .
+इस Graphics के लिए ज्यामितीय विश्व परिवर्तन की एक प्रति प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-की एक प्रतिMatrixजो इसके लिए ज्यामितीय विश्व परिवर्तन का प्रतिनिधित्व करता हैGraphics.
+एक Matrix की प्रति जो इस Graphics के लिए ज्यामितीय विश्व परिवर्तन को दर्शाती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

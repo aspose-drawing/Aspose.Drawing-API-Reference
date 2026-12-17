@@ -1,24 +1,24 @@
 ---
-title: Font.Style
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font संपत्त. इसके लए स्टइल क जनकर प्रप्त करत हैFont .
+title: "Font.Style"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font प्रॉपर्टी। इस Font के लिए शैली जानकारी प्राप्त करता है"
 type: docs
 weight: 140
 url: /hi/net/system.drawing/font/style/
 ---
 ## Font.Style property
 
-इसके लिए स्टाइल की जानकारी प्राप्त करता हैFont .
+इस Font के लिए शैली जानकारी प्राप्त करता है।
 
 ```csharp
 public FontStyle Style { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

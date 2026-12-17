@@ -1,27 +1,27 @@
 ---
-title: Color.R
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. इसक लल घटक मन प्रप्त करत हैColor संरचन.
+title: "Color.R"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color प्रॉपर्टी। इस Color संरचना का लाल घटक मान प्राप्त करता है"
 type: docs
 weight: 1540
 url: /hi/net/system.drawing/color/r/
 ---
 ## Color.R property
 
-इसका लाल घटक मान प्राप्त करता हैColor संरचना.
+इस Color संरचना के लाल घटक का मान प्राप्त करता है।
 
 ```csharp
 public byte R { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसका लाल घटक मूल्यColor.
+इस Color का लाल घटक मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

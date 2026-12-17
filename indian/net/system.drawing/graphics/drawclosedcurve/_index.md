@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawClosedCurve
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. एक नर्दष्ट तनव क उपयग करके पइंटएफ संरचनओं क एक सरण द्वर परभषत एक बंद कर्डनल स्पलइन बनत है
+title: "Graphics.DrawClosedCurve"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics विधि। निर्दिष्ट तनाव का उपयोग करके PointF संरचनाओं की एक array द्वारा परिभाषित बंद कार्डिनल स्प्लाइन को खींचती है।"
 type: docs
 weight: 290
 url: /hi/net/system.drawing/graphics/drawclosedcurve/
 ---
 ## DrawClosedCurve(Pen, PointF[], float, FillMode) {#drawclosedcurve_1}
 
-एक निर्दिष्ट तनाव का उपयोग करके पॉइंटएफ संरचनाओं की एक सरणी द्वारा परिभाषित एक बंद कार्डिनल स्पलाइन बनाता है।
+निर्दिष्ट तनाव का उपयोग करके PointF संरचनाओं की एक एरे द्वारा परिभाषित बंद कार्डिनल स्प्लाइन बनाता है।
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fillmode)
@@ -16,25 +16,25 @@ public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fi
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और ऊंचाई को निर्धारित करता है। |
-| points | PointF[] | की श्रंखलाPointF संरचनाएं जो पट्टी को परिभाषित करती हैं। |
-| tension | Single | 0.0F से अधिक या उसके बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
-| fillmode | FillMode | फ़िलमोड गणना का सदस्य जो यह निर्धारित करता है कि वक्र कैसे भरा जाता है। यह पैरामीटर आवश्यक है लेकिन इसे अनदेखा किया जाता है। |
+| पेन | पेन | वक्र के रंग, चौड़ाई और ऊँचाई को निर्धारित करने वाला Pen। |
+| बिंदु | PointF[] | स्प्लाइन को परिभाषित करने वाले PointF संरचनाओं की एरे। |
+| तनाव | Single | 0.0F से बड़ा या बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
+| fillmode | FillMode | FillMode enumeration का सदस्य जो निर्धारित करता है कि वक्र कैसे भरा जाता है। यह पैरामीटर आवश्यक है लेकिन अनदेखा किया जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, PointF[]) {#drawclosedcurve}
 
-एक सरणी द्वारा परिभाषित एक बंद कार्डिनल स्पलाइन बनाता हैPointF संरचनाएं.
+PointF संरचनाओं की एक एरे द्वारा परिभाषित बंद कार्डिनल स्प्लाइन बनाता है।
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points)
@@ -42,22 +42,22 @@ public void DrawClosedCurve(Pen pen, PointF[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen/) जो वक्र के रंग, चौड़ाई और ऊंचाई को निर्धारित करता है। |
-| points | PointF[] | की श्रंखलाPointF संरचनाएं जो पट्टी को परिभाषित करती हैं। |
+| pen | Pen | [`Pen`](../../pen/) जो वक्र के रंग, चौड़ाई और ऊँचाई को निर्धारित करता है। |
+| बिंदु | PointF[] | स्प्लाइन को परिभाषित करने वाले PointF संरचनाओं की एरे। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[], float, FillMode) {#drawclosedcurve_3}
 
-एक सरणी द्वारा परिभाषित एक बंद कार्डिनल स्पलाइन बनाता हैPoint एक निर्दिष्ट तनाव का उपयोग कर संरचनाएं।
+निर्दिष्ट तनाव का उपयोग करके Point संरचनाओं की एक एरे द्वारा परिभाषित बंद कार्डिनल स्प्लाइन बनाता है।
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fillmode)
@@ -65,25 +65,25 @@ public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fil
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और ऊंचाई को निर्धारित करता है। |
-| points | Point[] | की श्रंखलाPoint संरचनाएं जो पट्टी को परिभाषित करती हैं। |
-| tension | Single | 0.0F से अधिक या उसके बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
-| fillmode | FillMode | फ़िलमोड गणना का सदस्य जो यह निर्धारित करता है कि वक्र कैसे भरा जाता है। यह पैरामीटर आवश्यक है लेकिन इसे अनदेखा किया जाता है। |
+| पेन | पेन | वक्र के रंग, चौड़ाई और ऊँचाई को निर्धारित करने वाला Pen। |
+| बिंदु | Point[] | स्प्लाइन को परिभाषित करने वाले Point संरचनाओं की एरे। |
+| तनाव | Single | 0.0F से बड़ा या बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
+| fillmode | FillMode | FillMode enumeration का सदस्य जो निर्धारित करता है कि वक्र कैसे भरा जाता है। यह पैरामीटर आवश्यक है लेकिन अनदेखा किया जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[]) {#drawclosedcurve_2}
 
-एक सरणी द्वारा परिभाषित एक बंद कार्डिनल स्पलाइन बनाता हैPoint संरचनाएं.
+Point संरचनाओं की एक एरे द्वारा परिभाषित बंद कार्डिनल स्प्लाइन बनाता है।
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points)
@@ -91,15 +91,15 @@ public void DrawClosedCurve(Pen pen, Point[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen/) जो वक्र के रंग, चौड़ाई और ऊंचाई को निर्धारित करता है। |
-| points | Point[] | की श्रंखलाPoint संरचनाएं जो पट्टी को परिभाषित करती हैं। |
+| pen | Pen | [`Pen`](../../pen/) जो वक्र के रंग, चौड़ाई और ऊँचाई को निर्धारित करता है। |
+| बिंदु | Point[] | स्प्लाइन को परिभाषित करने वाले Point संरचनाओं की एरे। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

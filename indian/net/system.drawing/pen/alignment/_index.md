@@ -1,28 +1,28 @@
 ---
-title: Pen.Alignment
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen संपत्त. इसके लए संरेखण प्रप्त य सेट करत हैPen .
+title: "Pen.Alignment"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen property. इस Pen के लिए संरेखण को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/pen/alignment/
 ---
 ## Pen.Alignment property
 
-इसके लिए संरेखण प्राप्त या सेट करता हैPen .
+इस Pen के लिए संरेखण प्राप्त करता है या सेट करता है।
 
 ```csharp
 public PenAlignment Alignment { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एPenAlignment जो इसके लिए संरेखण का प्रतिनिधित्व करता हैPen.
+एक PenAlignment जो इस Pen के लिए संरेखण को दर्शाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [PenAlignment](../../../system.drawing.drawing2d/penalignment/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

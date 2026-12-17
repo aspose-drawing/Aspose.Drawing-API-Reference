@@ -1,24 +1,24 @@
 ---
-title: StringFormat.LineAlignment
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StringFormat संपत्त. क्षैतज तल पर रेख संरेखण प्रप्त य सेट करत है
+title: "StringFormat.LineAlignment"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StringFormat प्रॉपर्टी। क्षैतिज तल पर लाइन अलाइनमेंट को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/stringformat/linealignment/
 ---
 ## StringFormat.LineAlignment property
 
-क्षैतिज तल पर रेखा संरेखण प्राप्त या सेट करता है।
+क्षैतिज तल पर पंक्ति संरेखण प्राप्त करता है या सेट करता है।
 
 ```csharp
 public StringAlignment LineAlignment { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [StringAlignment](../../stringalignment/)
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

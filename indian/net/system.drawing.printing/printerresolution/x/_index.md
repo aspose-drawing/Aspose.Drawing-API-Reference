@@ -1,27 +1,27 @@
 ---
-title: PrinterResolution.X
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PrinterResolution संपत्त. डट्स प्रत इंच में क्षैतज प्रंटर रज़ल्यूशन प्रप्त य सेट करत है
+title: "PrinterResolution.X"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PrinterResolution प्रॉपर्टी। हॉरिज़ॉन्टल प्रिंटर रिज़ॉल्यूशन को डॉट्स प्रति इंच में प्राप्त या सेट करता है"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.printing/printerresolution/x/
 ---
 ## PrinterResolution.X property
 
-डॉट्स प्रति इंच में क्षैतिज प्रिंटर रिज़ॉल्यूशन प्राप्त या सेट करता है।
+डॉट्स प्रति इंच में क्षैतिज प्रिंटर रिज़ॉल्यूशन को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int X { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-क्षैतिज प्रिंटर रिज़ॉल्यूशन, डॉट्स प्रति इंच में, यदि!:Kind इसके लिए सेट है!:PrinterResolutionKind.Custom ; अन्यथा, एक dmPrintQuality मान.
+हॉरिज़ॉन्टल प्रिंटर रिज़ॉल्यूशन, डॉट्स प्रति इंच में, यदि !:Kind को !:PrinterResolutionKind.Custom पर सेट किया गया है; अन्यथा, एक dmPrintQuality मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PrinterResolution](../)
-* नाम स्थान [System.Drawing.Printing](../../printerresolution/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printerresolution/)
+* assembly [Aspose.Drawing](../../../)
 
 

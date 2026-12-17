@@ -1,24 +1,24 @@
 ---
-title: SystemColors.GradientActiveCaption
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemColors संपत्त. ए ह जत हैColor संरचन ज एक सक्रय वंड के टइटल बर के रंग ढल में सबसे हल्क रंग है
+title: "SystemColors.GradientActiveCaption"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemColors प्रॉपर्टी। एक Color संरचना प्राप्त करता है जो सक्रिय विंडोज़ शीर्षक बार के रंग ग्रेडिएंट में सबसे हल्का रंग है"
 type: docs
 weight: 150
 url: /hi/net/system.drawing/systemcolors/gradientactivecaption/
 ---
 ## SystemColors.GradientActiveCaption property
 
-ए हो जाता हैColor संरचना जो एक सक्रिय विंडो के टाइटल बार के रंग ढाल में सबसे हल्का रंग है।
+एक Color स्ट्रक्चर प्राप्त करता है जो सक्रिय विंडो की शीर्षक पट्टी के रंग ग्रेडिएंट में सबसे हल्का रंग है।
 
 ```csharp
 public static Color GradientActiveCaption { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* नाम स्थान [System.Drawing](../../systemcolors/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

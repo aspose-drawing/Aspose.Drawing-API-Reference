@@ -1,14 +1,14 @@
 ---
-title: Bitmap.LockBits
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap तरक. तले aBitmap सस्टम मेमर में.
+title: "Bitmap.LockBits"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap मेथड। एक Bitmap को सिस्टम मेमोरी में लॉक करता है।"
 type: docs
 weight: 130
 url: /hi/net/system.drawing/bitmap/lockbits/
 ---
 ## Bitmap.LockBits method
 
-ताले aBitmap सिस्टम मेमोरी में.
+`Bitmap` को सिस्टम मेमोरी में लॉक करता है।
 
 ```csharp
 public BitmapData LockBits(Rectangle rect, ImageLockMode flags, PixelFormat format)
@@ -16,22 +16,22 @@ public BitmapData LockBits(Rectangle rect, ImageLockMode flags, PixelFormat form
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | एRectangle संरचना the के हिस्से को निर्दिष्ट करती हैBitmap बंद करने के लिए। |
-| flags | ImageLockMode | एकImageLockMode गणना के लिए पहुंच स्तर (पढ़ें/लिखें) निर्दिष्ट करेंBitmap. |
-| format | PixelFormat | एPixelFormat गणना इस के डेटा प्रारूप को निर्दिष्ट करती हैBitmap. |
+| rect | Rectangle | एक Rectangle स्ट्रक्चर जो लॉक करने के लिए Bitmap के भाग को निर्दिष्ट करता है। |
+| flags | ImageLockMode | एक ImageLockMode एनेमरेशन जो Bitmap के लिए एक्सेस लेवल (पढ़ना/लिखना) निर्दिष्ट करता है। |
+| फ़ॉर्मेट | PixelFormat | एक PixelFormat एनेमरेशन जो इस Bitmap के डेटा फ़ॉर्मेट को निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एBitmapData इस लॉक ऑपरेशन के बारे में जानकारी युक्त।
+एक BitmapData जिसमें इस लॉक ऑपरेशन की जानकारी होती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [BitmapData](../../../system.drawing.imaging/bitmapdata/)
 * struct [Rectangle](../../rectangle/)
 * enum [ImageLockMode](../../../system.drawing.imaging/imagelockmode/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

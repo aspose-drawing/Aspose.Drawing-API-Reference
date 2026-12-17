@@ -1,20 +1,20 @@
 ---
-title: Class PageSettings
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Printing.PageSettings कक्ष. उन सेटंग्स क नर्दष्ट करत है ज एकल मुद्रत पृष्ठ पर लगू हत हैं
+title: "क्लास PageSettings"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Printing.PageSettings क्लास. एकल प्रिंटेड पेज पर लागू होने वाली सेटिंग्स निर्दिष्ट करता है"
 type: docs
-weight: 960
+weight: 920
 url: /hi/net/system.drawing.printing/pagesettings/
 ---
 ## PageSettings class
 
-उन सेटिंग्स को निर्दिष्ट करता है जो एकल, मुद्रित पृष्ठ पर लागू होती हैं।
+एक एकल, मुद्रित पृष्ठ पर लागू होने वाली सेटिंग्स को निर्दिष्ट करता है।
 
 ```csharp
 public class PageSettings
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
@@ -24,14 +24,14 @@ public class PageSettings
 
 | नाम | विवरण |
 | --- | --- |
-| [Bounds](../../system.drawing.printing/pagesettings/bounds/) { get; } | द्वारा निर्दिष्ट पृष्ठ अभिविन्यास को ध्यान में रखते हुए पृष्ठ का आकार प्राप्त करता है!:PageSettings.Landscape संपत्ति । |
-| [HardMarginX](../../system.drawing.printing/pagesettings/hardmarginx/) { get; } | एक इंच के सौवें हिस्से में x-निर्देशांक प्राप्त करता है, पृष्ठ के बाईं ओर हार्ड मार्जिन का। |
-| [HardMarginY](../../system.drawing.printing/pagesettings/hardmarginy/) { get; } | पृष्ठ के शीर्ष पर हार्ड मार्जिन के एक इंच के सौवें हिस्से में वाई-निर्देशांक प्राप्त करता है। |
-| [PrinterResolution](../../system.drawing.printing/pagesettings/printerresolution/) { get; } | पृष्ठ के लिए प्रिंटर रिज़ॉल्यूशन प्राप्त या सेट करता है। |
+| [Bounds](../../system.drawing.printing/pagesettings/bounds/) { get; } | पृष्ठ का आकार प्राप्त करता है, पृष्ठ अभिविन्यास को ध्यान में रखते हुए जो !:PageSettings.Landscape प्रॉपर्टी द्वारा निर्दिष्ट किया गया है। |
+| [HardMarginX](../../system.drawing.printing/pagesettings/hardmarginx/) { get; } | पृष्ठ के बाएँ तरफ़ हार्ड मार्जिन का x-निर्देशांक, इंच के सैकड़ों हिस्सों में, प्राप्त करता है। |
+| [HardMarginY](../../system.drawing.printing/pagesettings/hardmarginy/) { get; } | पृष्ठ के शीर्ष पर हार्ड मार्जिन का y-निर्देशांक, इंच के सैकड़ों हिस्सों में, प्राप्त करता है। |
+| [PrinterResolution](../../system.drawing.printing/pagesettings/printerresolution/) { get; } | पृष्ठ के लिए प्रिंटर रिज़ॉल्यूशन को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Printing](../../system.drawing.printing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

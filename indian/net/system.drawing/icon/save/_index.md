@@ -1,14 +1,14 @@
 ---
-title: Icon.Save
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Icon तरक. इसे सहेजत हैIcon नर्दष्ट आउटपुट के लएStream .
+title: "Icon.Save"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Icon मेथड। इस आइकन को निर्दिष्ट आउटपुट स्ट्रीम में सहेजता है।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/icon/save/
 ---
 ## Icon.Save method
 
-इसे सहेजता हैIcon निर्दिष्ट आउटपुट के लिएStream .
+इस Icon को निर्दिष्ट आउटपुट स्ट्रीम में सहेजता है।
 
 ```csharp
 public void Save(Stream outputStream)
@@ -16,12 +16,12 @@ public void Save(Stream outputStream)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| outputStream | Stream | Stream सेव करने के लिए। |
+| outputStream | Stream | सहेजने के लिए स्ट्रीम। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Region.IsVisible
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. परक्षण करत है क नर्दष्ट बंदु इसमें नहत है य नहंRegion .
+title: "Region.IsVisible"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। परीक्षण करता है कि निर्दिष्ट बिंदु इस Region के भीतर शामिल है या नहीं।"
 type: docs
 weight: 130
 url: /hi/net/system.drawing/region/isvisible/
 ---
 ## IsVisible(float, float) {#isvisible_3}
 
-परीक्षण करता है कि निर्दिष्ट बिंदु इसमें निहित है या नहींRegion .
+जाँचता है कि क्या निर्दिष्ट बिंदु इस Region के भीतर सम्मिलित है।
 
 ```csharp
 public bool IsVisible(float x, float y)
@@ -16,24 +16,24 @@ public bool IsVisible(float x, float y)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Single | परीक्षण किए जाने वाले बिंदु का x-निर्देशांक। |
-| y | Single | परीक्षण किए जाने वाले बिंदु का y-निर्देशांक। |
+| x | Single | परीक्षण के बिंदु का x-निर्देशांक। |
+| y | Single | परीक्षण बिंदु का y-निर्देशांक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है जब निर्दिष्ट बिंदु इसमें समाहित हैRegion; अन्यथा झूठा।
+सही जब निर्दिष्ट बिंदु इस Region के भीतर शामिल हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF) {#isvisible_9}
 
-परीक्षण करता है कि निर्दिष्ट किया गया है या नहींPointF संरचना इसी में निहित हैRegion .
+जाँचता है कि क्या निर्दिष्ट PointF संरचना इस Region के भीतर सम्मिलित है।
 
 ```csharp
 public bool IsVisible(PointF point)
@@ -41,24 +41,24 @@ public bool IsVisible(PointF point)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| point | PointF | PointF परीक्षण करने के लिए संरचना। |
+| बिंदु | PointF | परीक्षण के लिए PointF संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच जब*point* इसके अंतर्गत निहित हैRegion; अन्यथा झूठा।
+सही जब *point* इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../pointf/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, Graphics) {#isvisible_6}
 
-परीक्षण करता है कि निर्दिष्ट बिंदु इसमें निहित है या नहींRegion निर्दिष्ट का उपयोग करते समय तैयार किया गयाGraphics.
+जाँचता है कि क्या निर्दिष्ट बिंदु इस Region के भीतर सम्मिलित है जब निर्दिष्ट Graphics का उपयोग करके चित्रित किया जाता है।
 
 ```csharp
 public bool IsVisible(float x, float y, Graphics g)
@@ -66,26 +66,26 @@ public bool IsVisible(float x, float y, Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Single | परीक्षण किए जाने वाले बिंदु का x-निर्देशांक। |
-| y | Single | परीक्षण किए जाने वाले बिंदु का y-निर्देशांक। |
-| g | Graphics | एGraphics जो एक ग्राफिक्स संदर्भ का प्रतिनिधित्व करता है। |
+| x | Single | परीक्षण के बिंदु का x-निर्देशांक। |
+| y | Single | परीक्षण बिंदु का y-निर्देशांक। |
+| g | Graphics | एक Graphics जो ग्राफ़िक्स संदर्भ को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है जब निर्दिष्ट बिंदु इसमें समाहित हैRegion; अन्यथा झूठा।
+सही जब निर्दिष्ट बिंदु इस Region के भीतर शामिल हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF, Graphics) {#isvisible_10}
 
-परीक्षण करता है कि निर्दिष्ट किया गया है या नहींPointF संरचना इसी में निहित हैRegion जब निर्दिष्ट का उपयोग करके खींचा जाता हैGraphics .
+जाँचता है कि क्या निर्दिष्ट PointF संरचना इस Region के भीतर सम्मिलित है जब निर्दिष्ट Graphics का उपयोग करके चित्रित किया जाता है।
 
 ```csharp
 public bool IsVisible(PointF point, Graphics g)
@@ -93,26 +93,26 @@ public bool IsVisible(PointF point, Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| point | PointF | PointF परीक्षण करने के लिए संरचना। |
-| g | Graphics | एGraphics जो एक ग्राफिक्स संदर्भ का प्रतिनिधित्व करता है। |
+| बिंदु | PointF | परीक्षण के लिए PointF संरचना। |
+| g | Graphics | एक Graphics जो ग्राफ़िक्स संदर्भ को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच जब*point* इसके अंतर्गत निहित हैRegion; अन्यथा झूठा।
+सही जब *point* इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../pointf/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_4}
 
-परीक्षण करता है कि निर्दिष्ट आयत का कोई भाग इसमें समाहित है या नहींRegion .
+जाँचता है कि क्या निर्दिष्ट rectangle का कोई भाग इस Region के भीतर सम्मिलित है।
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
@@ -120,26 +120,26 @@ public bool IsVisible(float x, float y, float width, float height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Single | परीक्षण करने के लिए आयत के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Single | परीक्षण करने के लिए आयत के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| width | Single | परीक्षण करने के लिए आयत की चौड़ाई। |
-| height | Single | परीक्षण करने के लिए आयत की ऊंचाई। |
+| x | Single | परीक्षण के लिए आयत के ऊपर-बाएँ कोने का x-निर्देशांक। |
+| y | Single | परीक्षण के लिए आयत के ऊपर-बाएँ कोने का y-निर्देशांक। |
+| चौड़ाई | Single | परीक्षण के लिए आयत की चौड़ाई। |
+| ऊँचाई | Single | परीक्षण के लिए आयत की ऊँचाई। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है जब निर्दिष्ट आयत का कोई भी भाग इस के भीतर समाहित हैRegion वस्तु; अन्यथा झूठा।
+सही जब निर्दिष्ट आयत का कोई भी भाग इस Region ऑब्जेक्ट के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_13}
 
-परीक्षण करता है कि निर्दिष्ट का कोई भाग है या नहींRectangleF संरचना इस के भीतर समाहित हैRegion .
+जाँचता है कि क्या निर्दिष्ट RectangleF संरचना का कोई भाग इस Region के भीतर सम्मिलित है।
 
 ```csharp
 public bool IsVisible(RectangleF rect)
@@ -147,24 +147,24 @@ public bool IsVisible(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF परीक्षण करने के लिए संरचना। |
+| rect | RectangleF | परीक्षण के लिए RectangleF संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच जब का कोई हिस्सा*rect* इसके अंतर्गत निहित हैRegion; अन्यथा, असत्य।
+सही जब *rect* का कोई भी भाग इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float, Graphics) {#isvisible_5}
 
-परीक्षण करता है कि निर्दिष्ट आयत का कोई भाग इसमें समाहित है या नहींRegion जब निर्दिष्ट का उपयोग करके खींचा जाता हैGraphics .
+जाँचता है कि क्या निर्दिष्ट rectangle का कोई भाग इस Region के भीतर सम्मिलित है जब निर्दिष्ट Graphics का उपयोग करके चित्रित किया जाता है।
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height, Graphics g)
@@ -172,28 +172,28 @@ public bool IsVisible(float x, float y, float width, float height, Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Single | परीक्षण करने के लिए आयत के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Single | परीक्षण करने के लिए आयत के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| width | Single | परीक्षण करने के लिए आयत की चौड़ाई। |
-| height | Single | परीक्षण करने के लिए आयत की ऊंचाई। |
-| g | Graphics | एGraphics जो एक ग्राफिक्स संदर्भ का प्रतिनिधित्व करता है। |
+| x | Single | परीक्षण के लिए आयत के ऊपर-बाएँ कोने का x-निर्देशांक। |
+| y | Single | परीक्षण के लिए आयत के ऊपर-बाएँ कोने का y-निर्देशांक। |
+| चौड़ाई | Single | परीक्षण के लिए आयत की चौड़ाई। |
+| ऊँचाई | Single | परीक्षण के लिए आयत की ऊँचाई। |
+| g | Graphics | एक Graphics जो ग्राफ़िक्स संदर्भ को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है जब निर्दिष्ट आयत का कोई भी भाग इसमें समाहित हैRegion; अन्यथा, असत्य।
+सही जब निर्दिष्ट आयत का कोई भी भाग इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF, Graphics) {#isvisible_14}
 
-परीक्षण करता है कि निर्दिष्ट का कोई भाग है या नहींRectangleF संरचना इस के भीतर समाहित हैRegion निर्दिष्ट का उपयोग करते समय तैयार किया गयाGraphics .
+जाँचता है कि क्या निर्दिष्ट RectangleF संरचना का कोई भाग इस Region के भीतर सम्मिलित है जब निर्दिष्ट Graphics का उपयोग करके चित्रित किया जाता है।
 
 ```csharp
 public bool IsVisible(RectangleF rect, Graphics g)
@@ -201,26 +201,26 @@ public bool IsVisible(RectangleF rect, Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF परीक्षण करने के लिए संरचना। |
-| g | Graphics | एGraphics जो एक ग्राफिक्स संदर्भ का प्रतिनिधित्व करता है। |
+| rect | RectangleF | परीक्षण के लिए RectangleF संरचना। |
+| g | Graphics | एक Graphics जो ग्राफ़िक्स संदर्भ को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच जब*rect* इसके अंतर्गत निहित हैRegion; अन्यथा, असत्य।
+सही जब *rect* इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, Graphics) {#isvisible_2}
 
-परीक्षण करता है कि निर्दिष्ट बिंदु इसमें निहित है या नहींRegion ऑब्जेक्ट जब निर्दिष्ट का उपयोग करके खींचा जाता हैGraphics वस्तु.
+जाँचता है कि क्या निर्दिष्ट बिंदु इस Region ऑब्जेक्ट के भीतर सम्मिलित है जब निर्दिष्ट Graphics ऑब्जेक्ट का उपयोग करके चित्रित किया जाता है।
 
 ```csharp
 public bool IsVisible(int x, int y, Graphics g)
@@ -228,26 +228,26 @@ public bool IsVisible(int x, int y, Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Int32 | परीक्षण किए जाने वाले बिंदु का x-निर्देशांक। |
-| y | Int32 | परीक्षण किए जाने वाले बिंदु का y-निर्देशांक। |
-| g | Graphics | एGraphics जो एक ग्राफिक्स संदर्भ का प्रतिनिधित्व करता है। |
+| x | Int32 | परीक्षण के बिंदु का x-निर्देशांक। |
+| y | Int32 | परीक्षण बिंदु का y-निर्देशांक। |
+| g | Graphics | एक Graphics जो ग्राफ़िक्स संदर्भ को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है जब निर्दिष्ट बिंदु इसमें समाहित हैRegion; अन्यथा झूठा।
+सही जब निर्दिष्ट बिंदु इस Region के भीतर शामिल हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_7}
 
-परीक्षण करता है कि निर्दिष्ट किया गया है या नहींPoint संरचना इसी में निहित हैRegion .
+जाँचता है कि क्या निर्दिष्ट Point संरचना इस Region के भीतर सम्मिलित है।
 
 ```csharp
 public bool IsVisible(Point point)
@@ -255,24 +255,24 @@ public bool IsVisible(Point point)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| point | Point | Point परीक्षण करने के लिए संरचना। |
+| बिंदु | Point | परीक्षण के लिए Point संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच जब*point* इसके अंतर्गत निहित हैRegion; अन्यथा झूठा।
+सही जब *point* इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../point/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point, Graphics) {#isvisible_8}
 
-परीक्षण करता है कि निर्दिष्ट किया गया है या नहींPoint संरचना इसी में निहित हैRegion जब निर्दिष्ट का उपयोग करके खींचा जाता हैGraphics .
+जाँचता है कि क्या निर्दिष्ट Point संरचना इस Region के भीतर सम्मिलित है जब निर्दिष्ट Graphics का उपयोग करके चित्रित किया जाता है।
 
 ```csharp
 public bool IsVisible(Point point, Graphics g)
@@ -280,26 +280,26 @@ public bool IsVisible(Point point, Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| point | Point | Point परीक्षण करने के लिए संरचना। |
-| g | Graphics | एGraphics जो एक ग्राफिक्स संदर्भ का प्रतिनिधित्व करता है। |
+| बिंदु | Point | परीक्षण के लिए Point संरचना। |
+| g | Graphics | एक Graphics जो ग्राफ़िक्स संदर्भ को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच जब*point* इसके अंतर्गत निहित हैRegion; अन्यथा झूठा।
+सही जब *point* इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../point/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible}
 
-परीक्षण करता है कि निर्दिष्ट आयत का कोई भाग इसमें समाहित है या नहींRegion .
+जाँचता है कि क्या निर्दिष्ट rectangle का कोई भाग इस Region के भीतर सम्मिलित है।
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
@@ -307,26 +307,26 @@ public bool IsVisible(int x, int y, int width, int height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Int32 | परीक्षण करने के लिए आयत के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Int32 | परीक्षण करने के लिए आयत के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| width | Int32 | परीक्षण करने के लिए आयत की चौड़ाई। |
-| height | Int32 | परीक्षण करने के लिए आयत की ऊंचाई। |
+| x | Int32 | परीक्षण के लिए आयत के ऊपर-बाएँ कोने का x-निर्देशांक। |
+| y | Int32 | परीक्षण के लिए आयत के ऊपर-बाएँ कोने का y-निर्देशांक। |
+| चौड़ाई | Int32 | परीक्षण के लिए आयत की चौड़ाई। |
+| ऊँचाई | Int32 | परीक्षण के लिए आयत की ऊँचाई। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है जब निर्दिष्ट आयत का कोई भी भाग इसमें समाहित हैRegion; अन्यथा, असत्य।
+सही जब निर्दिष्ट आयत का कोई भी भाग इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_11}
 
-परीक्षण करता है कि निर्दिष्ट का कोई भाग है या नहींRectangle संरचना इस के भीतर निहित हैRegion .
+जाँचता है कि क्या निर्दिष्ट Rectangle संरचना का कोई भाग इस Region के भीतर सम्मिलित है।
 
 ```csharp
 public bool IsVisible(Rectangle rect)
@@ -334,24 +334,24 @@ public bool IsVisible(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle परीक्षण करने के लिए संरचना। |
+| rect | Rectangle | परीक्षण के लिए Rectangle संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि सत्य लौटाती है जब का कोई भाग*rect* यह के भीतर समाहित हैRegion; अन्यथा झूठा।
+यह विधि सही लौटाती है जब *rect* का कोई भी भाग इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int, Graphics) {#isvisible_1}
 
-परीक्षण करता है कि निर्दिष्ट आयत का कोई भाग इसमें समाहित है या नहींRegion जब draw निर्दिष्ट का उपयोग करGraphics .
+जाँचता है कि क्या निर्दिष्ट rectangle का कोई भाग इस Region के भीतर सम्मिलित है जब निर्दिष्ट Graphics का उपयोग करके चित्रित किया जाता है।
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height, Graphics g)
@@ -359,28 +359,28 @@ public bool IsVisible(int x, int y, int width, int height, Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Int32 | परीक्षण करने के लिए आयत के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Int32 | परीक्षण करने के लिए आयत के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| width | Int32 | परीक्षण करने के लिए आयत की चौड़ाई। |
-| height | Int32 | परीक्षण करने के लिए आयत की ऊंचाई। |
-| g | Graphics | एGraphics जो एक ग्राफिक्स संदर्भ का प्रतिनिधित्व करता है। |
+| x | Int32 | परीक्षण के लिए आयत के ऊपर-बाएँ कोने का x-निर्देशांक। |
+| y | Int32 | परीक्षण के लिए आयत के ऊपर-बाएँ कोने का y-निर्देशांक। |
+| चौड़ाई | Int32 | परीक्षण के लिए आयत की चौड़ाई। |
+| ऊँचाई | Int32 | परीक्षण के लिए आयत की ऊँचाई। |
+| g | Graphics | एक Graphics जो ग्राफ़िक्स संदर्भ को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है जब निर्दिष्ट आयत का कोई भी भाग इसमें समाहित हैRegion; अन्यथा, असत्य।
+सही जब निर्दिष्ट आयत का कोई भी भाग इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle, Graphics) {#isvisible_12}
 
-परीक्षण करता है कि निर्दिष्ट का कोई भाग है या नहींRectangle संरचना इस के भीतर समाहित हैRegion निर्दिष्ट का उपयोग करते समय तैयार किया गयाGraphics .
+जाँचता है कि क्या निर्दिष्ट Rectangle संरचना का कोई भाग इस Region के भीतर सम्मिलित है जब निर्दिष्ट Graphics का उपयोग करके चित्रित किया जाता है।
 
 ```csharp
 public bool IsVisible(Rectangle rect, Graphics g)
@@ -388,19 +388,19 @@ public bool IsVisible(Rectangle rect, Graphics g)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle परीक्षण करने के लिए संरचना। |
-| g | Graphics | एGraphics जो एक ग्राफिक्स संदर्भ का प्रतिनिधित्व करता है। |
+| rect | Rectangle | परीक्षण के लिए Rectangle संरचना। |
+| g | Graphics | एक Graphics जो ग्राफ़िक्स संदर्भ को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है जब का कोई हिस्सा*rect* यह के भीतर समाहित हैRegion; अन्यथा झूठा।
+सही जब *rect* का कोई भी भाग इस Region के भीतर हो; अन्यथा, गलत।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

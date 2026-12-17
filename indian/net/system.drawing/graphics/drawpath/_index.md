@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawPath
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. एक ग्रफ़क्सपथ बनत है.
+title: "Graphics.DrawPath"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। एक GraphicsPath को ड्रॉ करता है।"
 type: docs
 weight: 390
 url: /hi/net/system.drawing/graphics/drawpath/
 ---
 ## Graphics.DrawPath method
 
-एक ग्राफ़िक्सपाथ बनाता है.
+एक GraphicsPath बनाता है।
 
 ```csharp
 public void DrawPath(Pen pen, GraphicsPath path)
@@ -16,15 +16,15 @@ public void DrawPath(Pen pen, GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो पथ के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| path | GraphicsPath | आरेखित करने के लिए ग्राफ़िक्सपथ। |
+| पेन | पेन | पेन जो पाथ का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| path | GraphicsPath | ड्रॉ करने के लिए GraphicsPath। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

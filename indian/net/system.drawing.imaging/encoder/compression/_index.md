@@ -1,23 +1,23 @@
 ---
-title: Encoder.Compression
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Encoder मैदन. एकEncoder ऑब्जेक्ट ज क कंप्रेशन पैरमटर श्रेण के लए वश्व स्तर पर अद्वतय पहचनकर्त के सथ प्ररंभ कय गय है
+title: "Encoder.Compression"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Encoder फ़ील्ड। एक Encoder ऑब्जेक्ट जो संपीड़न पैरामीटर श्रेणी के लिए ग्लोबली यूनिक आइडेंटिफायर के साथ इनिशियलाइज़ किया गया है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing.imaging/encoder/compression/
 ---
 ## Encoder.Compression field
 
-एकEncoder ऑब्जेक्ट जो कि कंप्रेशन पैरामीटर श्रेणी के लिए विश्व स्तर पर अद्वितीय पहचानकर्ता के साथ प्रारंभ किया गया है।
+एक Encoder ऑब्जेक्ट जो कम्प्रेशन पैरामीटर श्रेणी के लिए ग्लोबली यूनिक आइडेंटिफ़ायर से प्रारंभ किया गया है।
 
 ```csharp
 public static readonly Encoder Compression;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Encoder](../)
-* नाम स्थान [System.Drawing.Imaging](../../encoder/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

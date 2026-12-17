@@ -1,24 +1,24 @@
 ---
-title: PathGradientBrush.SurroundColors
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PathGradientBrush संपत्त. पथ में बंदुओं के अनुरूप रंगं क एक सरण प्रप्त य सेट करत हैPathGradientBrush भरत है.
+title: "PathGradientBrush.SurroundColors"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PathGradientBrush प्रॉपर्टी। प्राप्त करता है या सेट करता है रंगों की एक एरे जो उस पथ के बिंदुओं से मेल खाती है जिसे यह PathGradientBrush भरता है"
 type: docs
 weight: 80
 url: /hi/net/system.drawing.drawing2d/pathgradientbrush/surroundcolors/
 ---
 ## PathGradientBrush.SurroundColors property
 
-पथ में बिंदुओं के अनुरूप रंगों की एक सरणी प्राप्त या सेट करता हैPathGradientBrush भरता है.
+उस रंगों की एक एरे प्राप्त करता या सेट करता है जो इस PathGradientBrush द्वारा भरे गए पथ के बिंदुओं से मेल खाते हैं।
 
 ```csharp
 public Color[] SurroundColors { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../../system.drawing/color/)
 * class [PathGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

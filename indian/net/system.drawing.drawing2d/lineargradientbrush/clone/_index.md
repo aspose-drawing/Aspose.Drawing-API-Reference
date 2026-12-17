@@ -1,27 +1,27 @@
 ---
-title: LinearGradientBrush.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: LinearGradientBrush तरक. इसक सटक प्रत बनत हैLinearGradientBrush .
+title: "LinearGradientBrush.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "LinearGradientBrush मेथड। इस LinearGradientBrush की एक सटीक प्रति बनाता है।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing.drawing2d/lineargradientbrush/clone/
 ---
 ## LinearGradientBrush.Clone method
 
-इसकी सटीक प्रति बनाता हैLinearGradientBrush .
+इस LinearGradientBrush की एक सटीक कॉपी बनाता है।
 
 ```csharp
 public override object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-LinearGradientBrush यह विधि वस्तु के रूप में बनाता है, कास्ट करता है।
+यह मेथड द्वारा निर्मित LinearGradientBrush, जिसे ऑब्जेक्ट के रूप में कास्ट किया गया है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Metafile.PropertyIdList
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metafile संपत्त. इसमें संग्रहत संपत्त वस्तुओं क आईड प्रप्त करत हैImage .
+title: "Metafile.PropertyIdList"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metafile प्रॉपर्टी। इस Image में संग्रहीत प्रॉपर्टी आइटम्स के IDs प्राप्त करता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.imaging/metafile/propertyidlist/
 ---
 ## Metafile.PropertyIdList property
 
-इसमें संग्रहीत संपत्ति वस्तुओं की आईडी प्राप्त करता हैImage .
+इस Image में संग्रहीत प्रॉपर्टी आइटम्स के IDs प्राप्त करता है।
 
 ```csharp
 public override int[] PropertyIdList { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-संपत्ति आईडी की एक सरणी, इस छवि में संग्रहीत प्रत्येक संपत्ति आइटम के लिए एक।
+प्रॉपर्टी IDs का एक एरे, इस इमेज में संग्रहीत प्रत्येक प्रॉपर्टी आइटम के लिए एक।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

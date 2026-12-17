@@ -1,14 +1,14 @@
 ---
-title: Bitmap.GetPropertyItem
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap तरक. इससे नर्दष्ट संपत्त आइटम प्रप्त करत हैImage .
+title: "Bitmap.GetPropertyItem"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap method. इस Image से निर्दिष्ट प्रॉपर्टी आइटम प्राप्त करता है।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing/bitmap/getpropertyitem/
 ---
 ## Bitmap.GetPropertyItem method
 
-इससे निर्दिष्ट संपत्ति आइटम प्राप्त करता हैImage .
+इस Image से निर्दिष्ट प्रॉपर्टी आइटम प्राप्त करता है।
 
 ```csharp
 public override PropertyItem GetPropertyItem(int propid)
@@ -16,17 +16,17 @@ public override PropertyItem GetPropertyItem(int propid)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| propid | Int32 | प्राप्त करने के लिए संपत्ति आइटम की आईडी। |
+| प्रॉपिड | Int32 | प्रॉपर्टी आइटम को प्राप्त करने का ID। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) यह विधि मिलती है।
+यह विधि प्राप्त करती है [`PropertyItem`](../../../system.drawing.imaging/propertyitem/)।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

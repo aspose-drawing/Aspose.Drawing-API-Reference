@@ -1,28 +1,28 @@
 ---
-title: Pens.Sienna
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. क सएन मलत हैPen .
+title: "Pens.Sienna"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens property. sienna Pen प्राप्त करता है"
 type: docs
 weight: 1220
 url: /hi/net/system.drawing/pens/sienna/
 ---
 ## Pens.Sienna property
 
-को सिएना मिलता हैPen .
+सिएन्ना Pen प्राप्त करता है।
 
 ```csharp
 public static Pen Sienna { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-सिएनाPen .
+sienna Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

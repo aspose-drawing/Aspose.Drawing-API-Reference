@@ -1,23 +1,23 @@
 ---
-title: Pen.ResetTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen तरक. इसके लए ज्यमतय परवर्तन मैट्रक्स क रसेट करत हैPen पहचन के लए.
+title: "Pen.ResetTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen मेथड। इस Pen के लिए ज्यामितीय ट्रांसफ़ॉर्मेशन मैट्रिक्स को आइडेंटिटी पर रीसेट करता है।"
 type: docs
 weight: 220
 url: /hi/net/system.drawing/pen/resettransform/
 ---
 ## Pen.ResetTransform method
 
-इसके लिए ज्यामितीय परिवर्तन मैट्रिक्स को रीसेट करता हैPen पहचान के लिए.
+इस Pen के ज्यामितीय परिवर्तन मैट्रिक्स को पहचान (identity) पर रीसेट करता है।
 
 ```csharp
 public void ResetTransform()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

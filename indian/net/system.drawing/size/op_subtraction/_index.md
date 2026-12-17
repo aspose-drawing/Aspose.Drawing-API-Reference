@@ -1,14 +1,14 @@
 ---
-title: Size.op_Subtraction
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. एक क चड़ई और ऊंचई घटत हैSize चड़ई और ऊंचई से संरचन अन्यSize संरचन.
+title: "Size.op_Subtraction"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। एक Size संरचना की चौड़ाई और ऊँचाई को दूसरी Size संरचना की चौड़ाई और ऊँचाई से घटाता है।"
 type: docs
 weight: 210
 url: /hi/net/system.drawing/size/op_subtraction/
 ---
 ## Size Subtraction operator
 
-एक की चौड़ाई और ऊंचाई घटाता हैSize चौड़ाई और ऊंचाई से संरचना अन्यSize संरचना.
+एक Size संरचना की चौड़ाई और ऊँचाई को दूसरी Size संरचना की चौड़ाई और ऊँचाई से घटाता है।
 
 ```csharp
 public static Size operator -(Size sz1, Size sz2)
@@ -16,17 +16,17 @@ public static Size operator -(Size sz1, Size sz2)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| sz1 | Size | Size घटाव ऑपरेटर के बाईं ओर संरचना। |
-| sz2 | Size | Size घटाव ऑपरेटर के दाईं ओर संरचना। |
+| sz1 | आकार | घटाव ऑपरेटर के बाएँ पक्ष में स्थित Size संरचना। |
+| sz2 | आकार | घटाव ऑपरेटर के दाएँ पक्ष में स्थित Size संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एSize संरचना जो घटाव ऑपरेशन का परिणाम है।
+एक Size संरचना जो घटाव ऑपरेशन का परिणाम है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

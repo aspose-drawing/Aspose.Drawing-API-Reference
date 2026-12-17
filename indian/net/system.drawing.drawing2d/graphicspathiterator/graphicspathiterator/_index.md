@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.GraphicsPathIterator
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPathIterator नर्मत. क एक नय उदहरण प्ररंभ करत हैGraphicsPathIterator वर्ग.
+title: "GraphicsPathIterator.GraphicsPathIterator"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPathIterator कन्स्ट्रक्टर। GraphicsPathIterator क्लास का नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/graphicspathiterator/graphicspathiterator/
 ---
 ## GraphicsPathIterator constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`GraphicsPathIterator`](../) वर्ग.
+[`GraphicsPathIterator`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public GraphicsPathIterator(GraphicsPath path)
@@ -16,13 +16,13 @@ public GraphicsPathIterator(GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | GraphicsPath वह वस्तु जिसके लिए इस सहायक वर्ग को आरंभीकृत किया जाना है। |
+| path | GraphicsPath | वह GraphicsPath ऑब्जेक्ट जिसके लिए इस हेल्पर क्लास को इनिशियलाइज़ किया जाना है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../graphicspath/)
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

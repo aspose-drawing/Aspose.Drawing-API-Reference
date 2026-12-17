@@ -1,27 +1,27 @@
 ---
-title: Rectangle.ToString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. इसक वशेषतओं क परवर्तत करत हैRectangle एक मनव पठनय स्ट्रंग के लए.
+title: "Rectangle.ToString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle विधि। इस Rectangle की विशेषताओं को मानव-पठनीय स्ट्रिंग में परिवर्तित करता है"
 type: docs
 weight: 260
 url: /hi/net/system.drawing/rectangle/tostring/
 ---
 ## Rectangle.ToString method
 
-इसकी विशेषताओं को परिवर्तित करता है[`Rectangle`](../) एक मानव पठनीय स्ट्रिंग के लिए.
+इस [`Rectangle`](../) की विशेषताओं को मानव-पठनीय स्ट्रिंग में परिवर्तित करता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि इस वस्तु की मानव पठनीय प्रस्तुति लौटाती है..
+यह मेथड इस ऑब्जेक्ट की मानव-पठनीय प्रस्तुति लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

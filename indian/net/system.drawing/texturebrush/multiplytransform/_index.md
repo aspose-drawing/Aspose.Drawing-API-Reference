@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.MultiplyTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: TextureBrush तरक. गुण करत हैMatrix वस्तु ज इसके स्थनय ज्यमतय परवर्तन क प्रतनधत्व करत हैTextureBrush नर्दष्ट द्वर वस्तुMatrix नर्दष्ट prepending द्वर वस्तुMatrix वस्तु.
+title: "TextureBrush.MultiplyTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "TextureBrush मेथड। इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को दर्शाने वाले Matrix ऑब्जेक्ट को निर्दिष्ट Matrix ऑब्जेक्ट द्वारा, निर्दिष्ट Matrix ऑब्जेक्ट को पहले जोड़ते हुए, गुणा करता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/texturebrush/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-गुणा करता हैMatrix वस्तु जो इसके स्थानीय ज्यामितीय परिवर्तन का प्रतिनिधित्व करती हैTextureBrush निर्दिष्ट द्वारा वस्तुMatrix निर्दिष्ट prepending द्वारा वस्तुMatrix वस्तु.
+इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय परिवर्तन को दर्शाने वाले Matrix ऑब्जेक्ट को निर्दिष्ट Matrix ऑब्जेक्ट से गुणा करता है, निर्दिष्ट Matrix ऑब्जेक्ट को पहले जोड़कर।
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
@@ -16,20 +16,20 @@ public void MultiplyTransform(Matrix matrix)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | Matrix वह वस्तु जिसके द्वारा ज्यामितीय परिवर्तन को गुणा करना है। |
+| matrix | Matrix | यह Matrix ऑब्जेक्ट जिससे ज्यामितीय ट्रांसफ़ॉर्मेशन को गुणा किया जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [TextureBrush](../)
-* नाम स्थान [System.Drawing](../../texturebrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-गुणा करता हैMatrix वस्तु जो इसके स्थानीय ज्यामितीय परिवर्तन का प्रतिनिधित्व करती हैTextureBrush निर्दिष्ट द्वारा वस्तुMatrix निर्दिष्ट क्रम में वस्तु।
+इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय परिवर्तन को दर्शाने वाले Matrix ऑब्जेक्ट को निर्दिष्ट क्रम में निर्दिष्ट Matrix ऑब्जेक्ट से गुणा करता है।
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
@@ -37,15 +37,15 @@ public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | Matrix वह वस्तु जिसके द्वारा ज्यामितीय परिवर्तन को गुणा करना है। |
-| order | MatrixOrder | एMatrixOrder गणना जो उस क्रम को निर्दिष्ट करती है जिसमें दो आव्यूहों को गुणा करना है। |
+| matrix | Matrix | यह Matrix ऑब्जेक्ट जिससे ज्यामितीय ट्रांसफ़ॉर्मेशन को गुणा किया जाता है। |
+| order | MatrixOrder | एक MatrixOrder एन्यूमरेशन जो निर्दिष्ट करता है कि दो मैट्रिसेज को किस क्रम में गुणा किया जाए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* नाम स्थान [System.Drawing](../../texturebrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

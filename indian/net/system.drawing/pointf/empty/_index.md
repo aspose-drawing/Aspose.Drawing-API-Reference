@@ -1,23 +1,23 @@
 ---
-title: PointF.Empty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PointF मैदन. के एक नए उदहरण क प्रतनधत्व करत हैPointF सदस्य डेट वल वर्ग अप्ररंभकृत छड़ दय गय.
+title: "PointF.Empty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PointF field. सदस्य डेटा को अनइनिशियलाइज़्ड छोड़ते हुए PointF क्लास का नया उदाहरण दर्शाता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/pointf/empty/
 ---
 ## PointF.Empty field
 
-के एक नए उदाहरण का प्रतिनिधित्व करता हैPointF सदस्‍य डेटा वाला वर्ग अप्रारंभीकृत छोड़ दिया गया.
+PointF क्लास की नई इंस्टेंस का प्रतिनिधित्व करता है जिसमें सदस्य डेटा अनइनिशियलाइज़्ड रहता है।
 
 ```csharp
 public static readonly PointF Empty;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

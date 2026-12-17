@@ -1,24 +1,24 @@
 ---
-title: SystemColors.ButtonFace
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemColors संपत्त. ए ह जत हैColor संरचन ज 3ड तत्व क चेहर रंग है
+title: "SystemColors.ButtonFace"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemColors प्रॉपर्टी। एक Color स्ट्रक्चर प्राप्त करता है जो 3D तत्व का फेस रंग है।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/systemcolors/buttonface/
 ---
 ## SystemColors.ButtonFace property
 
-ए हो जाता हैColor संरचना जो 3-डी तत्व का चेहरा रंग है।
+एक Color स्ट्रक्चर प्राप्त करता है जो 3-D तत्व का फेस रंग है।
 
 ```csharp
 public static Color ButtonFace { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* नाम स्थान [System.Drawing](../../systemcolors/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

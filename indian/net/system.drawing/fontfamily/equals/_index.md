@@ -1,14 +1,14 @@
 ---
-title: FontFamily.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily तरक. इंगत करत है क नर्दष्ट वस्तु एक है य नहंFontFamily और इसके समन हैFontFamily .
+title: "FontFamily.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily मेथड. यह दर्शाता है कि निर्दिष्ट ऑब्जेक्ट एक FontFamily है और यह इस FontFamily के समान है या नहीं"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/fontfamily/equals/
 ---
 ## FontFamily.Equals method
 
-इंगित करता है कि निर्दिष्ट वस्तु एक है या नहींFontFamily और इसके समान हैFontFamily .
+निर्दिष्ट वस्तु एक FontFamily है या नहीं, और क्या यह इस FontFamily के समान है, यह दर्शाता है।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,16 +16,16 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | परीक्षण की जाने वाली वस्तु। |
+| ऑब्जेक्ट | Object | परीक्षण करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`सत्य` अगर*obj* एक हैFontFamily और इसके समान हैFontFamily ; अन्यथा,`असत्य` .
+`true` यदि *obj* एक FontFamily है और यह इस FontFamily के समान है; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

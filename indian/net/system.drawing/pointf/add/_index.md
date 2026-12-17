@@ -1,14 +1,14 @@
 ---
-title: PointF.Add
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PointF तरक. दए गए क अनुवद करत हैPointF एक नर्दष्ट द्वरSizeF .
+title: "PointF.Add"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PointF मेथड। दिए गए PointF को निर्दिष्ट SizeF द्वारा स्थानांतरित करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/pointf/add/
 ---
 ## Add(PointF, Size) {#add}
 
-दिए गए का अनुवाद करता हैPointF एक निर्दिष्ट द्वाराSizeF .
+एक दिए गए PointF को निर्दिष्ट SizeF द्वारा ट्रांसलेट करता है।
 
 ```csharp
 public static PointF Add(PointF orig, Size size)
@@ -16,25 +16,25 @@ public static PointF Add(PointF orig, Size size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| orig | PointF | PointF अनुवाद करने के लिए। |
-| size | Size | Size जो कि निर्देशांक में जोड़ने के लिए संख्या निर्दिष्ट करता है*orig*. |
+| orig | PointF | स्थानांतरित करने के लिए PointF। |
+| आकार | आकार | Size जो *orig* के निर्देशांक में जोड़ने के लिए संख्याएँ निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-अनुवादितPointF .
+स्थानांतरित PointF।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Add(PointF, SizeF) {#add_1}
 
-दिए गए का अनुवाद करता हैPointF एक निर्दिष्ट द्वाराSizeF .
+एक दिए गए PointF को निर्दिष्ट SizeF द्वारा ट्रांसलेट करता है।
 
 ```csharp
 public static PointF Add(PointF orig, SizeF sizeF)
@@ -42,18 +42,18 @@ public static PointF Add(PointF orig, SizeF sizeF)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| orig | PointF | PointF अनुवाद करने के लिए। |
-| sizeF | SizeF | SizeF जो कि निर्देशांक में जोड़ने के लिए संख्या निर्दिष्ट करता है*orig*. |
+| orig | PointF | स्थानांतरित करने के लिए PointF। |
+| sizeF | SizeF | SizeF जो *orig* के निर्देशांक में जोड़ने के लिए संख्याएँ निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-अनुवादितPointF .
+स्थानांतरित PointF।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Contains
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. नर्धरत करत है क नर्दष्ट बंदु इसमें शमल है य नहंRectangleF संरचन.
+title: "RectangleF.Contains"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF मेथड। निर्धारित करता है कि निर्दिष्ट बिंदु इस RectangleF संरचना के भीतर शामिल है या नहीं"
 type: docs
 weight: 180
 url: /hi/net/system.drawing/rectanglef/contains/
 ---
 ## Contains(float, float) {#contains}
 
-निर्धारित करता है कि निर्दिष्ट बिंदु इसमें शामिल है या नहींRectangleF संरचना.
+निर्धारित करता है कि निर्दिष्ट बिंदु इस RectangleF संरचना के भीतर स्थित है या नहीं।
 
 ```csharp
 public bool Contains(float x, float y)
@@ -16,24 +16,24 @@ public bool Contains(float x, float y)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Single | परीक्षण करने के लिए बिंदु का x-निर्देशांक। |
-| y | Single | परीक्षण किए जाने वाले बिंदु का y-निर्देशांक। |
+| x | Single | परीक्षण बिंदु का x-निर्देशांक। |
+| y | Single | परीक्षण बिंदु का y-निर्देशांक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` यदि x और y द्वारा परिभाषित बिंदु इसके भीतर समाहित हैRectangleF संरचना; अन्यथा`असत्य` .
+यह मेथड `true` लौटाता है यदि x और y द्वारा परिभाषित बिंदु इस RectangleF संरचना के भीतर शामिल है; अन्यथा `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(PointF) {#contains_1}
 
-निर्धारित करता है कि निर्दिष्ट बिंदु इसमें शामिल है या नहींRectangleF संरचना.
+निर्धारित करता है कि निर्दिष्ट बिंदु इस RectangleF संरचना के भीतर स्थित है या नहीं।
 
 ```csharp
 public bool Contains(PointF pt)
@@ -41,24 +41,24 @@ public bool Contains(PointF pt)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pt | PointF | PointF परीक्षा करना। |
+| pt | PointF | परीक्षण के लिए PointF। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` यदि पीटी पैरामीटर द्वारा दर्शाया गया बिंदु इसमें समाहित हैRectangleF संरचना; अन्यथा`असत्य` .
+यह मेथड `true` लौटाता है यदि pt पैरामीटर द्वारा प्रतिनिधित्व किया गया बिंदु इस RectangleF संरचना के भीतर शामिल है; अन्यथा `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(RectangleF) {#contains_2}
 
-निर्धारित करता है कि क्या आयताकार क्षेत्र द्वारा दर्शाया गया है*rect* इसी में पूर्णतया निहित हैRectangleF संरचना.
+निर्धारित करता है कि *rect* द्वारा दर्शाया गया आयताकार क्षेत्र पूरी तरह से इस RectangleF संरचना के भीतर समाहित है या नहीं।
 
 ```csharp
 public bool Contains(RectangleF rect)
@@ -66,16 +66,16 @@ public bool Contains(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF परीक्षा करना। |
+| rect | RectangleF | परीक्षण के लिए RectangleF। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` यदि आयताकार क्षेत्र द्वारा दर्शाया गया है*rect* इसके द्वारा दर्शाए गए आयताकार क्षेत्र के भीतर पूरी तरह से समाहित हैRectangleF ; अन्यथा`असत्य` .
+यह मेथड `true` लौटाता है यदि *rect* द्वारा प्रतिनिधित्व किया गया आयताकार क्षेत्र पूरी तरह से इस RectangleF द्वारा प्रतिनिधित्व किए गए आयताकार क्षेत्र के भीतर शामिल है; अन्यथा `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

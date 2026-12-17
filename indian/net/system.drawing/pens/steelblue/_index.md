@@ -1,28 +1,28 @@
 ---
-title: Pens.SteelBlue
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. स्टल क नल कर देत हैPen .
+title: "Pens.SteelBlue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है यह स्टील ब्लू पेन"
 type: docs
 weight: 1290
 url: /hi/net/system.drawing/pens/steelblue/
 ---
 ## Pens.SteelBlue property
 
-स्टील को नीला कर देता हैPen .
+स्टील ब्लू Pen प्राप्त करता है।
 
 ```csharp
 public static Pen SteelBlue { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-स्टील नीलाPen .
+यह स्टील ब्लू पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

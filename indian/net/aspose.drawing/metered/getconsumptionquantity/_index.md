@@ -1,7 +1,7 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metered तरक. उपभग फ़इल आकर प्रप्त करत है
+title: "Metered.GetConsumptionQuantity"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metered मेथड। कंजम्प्शन फ़ाइल साइज प्राप्त करता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.drawing/metered/getconsumptionquantity/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.drawing/metered/getconsumptionquantity/
 public static decimal GetConsumptionQuantity()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-खपत की मात्रा लौटाता है
+कंजम्प्शन मात्रा लौटाता है
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metered](../)
-* नाम स्थान [Aspose.Drawing](../../metered/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

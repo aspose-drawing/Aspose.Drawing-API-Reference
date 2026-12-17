@@ -1,28 +1,28 @@
 ---
-title: Pens.RoyalBlue
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. रयल ब्लू ह जत हैPen .
+title: "Pens.RoyalBlue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. रॉयल ब्लू Pen प्राप्त करता है"
 type: docs
 weight: 1160
 url: /hi/net/system.drawing/pens/royalblue/
 ---
 ## Pens.RoyalBlue property
 
-रॉयल ब्लू हो जाता हैPen .
+रॉयल ब्लू Pen प्राप्त करता है।
 
 ```csharp
 public static Pen RoyalBlue { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-रॉयल ब्लूPen .
+यह रॉयल ब्लू Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

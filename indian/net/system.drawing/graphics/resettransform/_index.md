@@ -1,23 +1,23 @@
 ---
-title: Graphics.ResetTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. इसके वश्व परवर्तन मैट्रक्स क रसेट करत हैGraphics पहचन मैट्रक्स के लए
+title: "Graphics.ResetTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। इस Graphics की विश्व परिवर्तन मैट्रिक्स को पहचान (identity) मैट्रिक्स पर रीसेट करता है।"
 type: docs
 weight: 660
 url: /hi/net/system.drawing/graphics/resettransform/
 ---
 ## Graphics.ResetTransform method
 
-इसके विश्व परिवर्तन मैट्रिक्स को रीसेट करता हैGraphics पहचान मैट्रिक्स के लिए।
+इस Graphics के विश्व परिवर्तन मैट्रिक्स को पहचान (identity) मैट्रिक्स में रीसेट करता है।
 
 ```csharp
 public void ResetTransform()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

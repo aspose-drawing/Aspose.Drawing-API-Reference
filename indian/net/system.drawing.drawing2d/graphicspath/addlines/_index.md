@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.AddLines
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. इसके अंत में कनेक्टेड लइन सेगमेंट क एक श्रृंखल जड़त हैGraphicsPath .
+title: "GraphicsPath.AddLines"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। इस GraphicsPath के अंत में जुड़े हुए रेखा खंडों की एक श्रृंखला जोड़ता है।"
 type: docs
 weight: 140
 url: /hi/net/system.drawing.drawing2d/graphicspath/addlines/
 ---
 ## AddLines(PointF[]) {#addlines}
 
-इसके अंत में कनेक्टेड लाइन सेगमेंट की एक श्रृंखला जोड़ता हैGraphicsPath .
+इस GraphicsPath के अंत में जुड़े हुए रेखा खंडों की श्रृंखला जोड़ता है।
 
 ```csharp
 public void AddLines(PointF[] points)
@@ -16,20 +16,20 @@ public void AddLines(PointF[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | PointF[] | की सरणीPointFसंरचनाएं जो उन बिंदुओं का प्रतिनिधित्व करती हैं जो जोड़ने के लिए रेखा खंडों को परिभाषित करते हैं। |
+| बिंदु | PointF[] | एक एरे जिसमें PointF स्ट्रक्चर होते हैं, जो जोड़ने के लिए रेखा खंडों को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddLines(Point[]) {#addlines_1}
 
-इसके अंत में कनेक्टेड लाइन सेगमेंट की एक श्रृंखला जोड़ता हैGraphicsPath .
+इस GraphicsPath के अंत में जुड़े हुए रेखा खंडों की श्रृंखला जोड़ता है।
 
 ```csharp
 public void AddLines(Point[] points)
@@ -37,13 +37,13 @@ public void AddLines(Point[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | Point[] | की सरणीPoint संरचनाएं जो पॉइंट का प्रतिनिधित्व करती हैं जो जोड़ने के लिए लाइन सेगमेंट को परिभाषित करती हैं। |
+| बिंदु | Point[] | एक एरे जिसमें Point स्ट्रक्चर होते हैं, जो जोड़ने के लिए रेखा खंडों को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: Image.Flags
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image संपत्त. बटवइज़ संयजन क प्रतनधत्व करने वल पूर्णंक प्रप्त करत हैImageFlags इस छव के लए.
+title: "Image.Flags"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image प्रॉपर्टी। इस Image के लिए ImageFlags का बिटवाइज़ संयोजन दर्शाने वाला पूर्णांक प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/image/flags/
 ---
 ## Image.Flags property
 
-बिटवाइज़ संयोजन का प्रतिनिधित्व करने वाला पूर्णांक प्राप्त करता है[`ImageFlags`](../../../system.drawing.imaging/imageflags/) इस छवि के लिए.
+इस Image के लिए [`ImageFlags`](../../../system.drawing.imaging/imageflags/) का बिटवाइज़ संयोजन दर्शाने वाला पूर्णांक प्राप्त करता है।
 
 ```csharp
 public int Flags { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-इस विधि से लौटाया गया पूर्णांक मान योग के अनुरूप होगा[`ImageFlags`](../../../system.drawing.imaging/imageflags/) .
+इस मेथड से लौटाया गया पूर्णांक मान [`ImageFlags`](../../../system.drawing.imaging/imageflags/) के योग के अनुरूप होगा।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| NotImplementedException | सुविधा अभी तक लागू नहीं हुई है |
+| NotImplementedException | यह सुविधा अभी तक लागू नहीं की गई है |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

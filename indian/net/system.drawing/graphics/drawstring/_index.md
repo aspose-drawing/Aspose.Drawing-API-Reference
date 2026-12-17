@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. नर्दष्ट पठ स्ट्रंग क नर्दष्ट आयत में नर्दष्ट के सथ आरेखत करत हैBrush औरFont नर्दष्ट स्वरूपण वशेषतओं क उपयग करके ऑब्जेक्टStringFormat .
+title: "Graphics.DrawString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। निर्दिष्ट ब्रश और फ़ॉन्ट ऑब्जेक्ट्स के साथ, निर्दिष्ट स्ट्रिंगफ़ॉर्मेट के फ़ॉर्मेटिंग एट्रिब्यूट्स का उपयोग करके, निर्दिष्ट आयत में निर्दिष्ट टेक्स्ट स्ट्रिंग को ड्रॉ करता है।"
 type: docs
 weight: 440
 url: /hi/net/system.drawing/graphics/drawstring/
 ---
 ## DrawString(string, Font, Brush, RectangleF) {#drawstring_4}
 
-निर्दिष्ट पाठ स्ट्रिंग को निर्दिष्ट आयत में निर्दिष्ट के साथ आरेखित करता हैBrush औरFont निर्दिष्ट स्वरूपण विशेषताओं का उपयोग करके ऑब्जेक्टStringFormat .
+निर्दिष्ट StringFormat के फ़ॉर्मेटिंग एट्रिब्यूट्स का उपयोग करके निर्दिष्ट ब्रश और फ़ॉन्ट ऑब्जेक्ट्स के साथ निर्दिष्ट आयत में निर्दिष्ट टेक्स्ट स्ट्रिंग को बनाता है।
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle)
@@ -16,25 +16,25 @@ public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectan
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| s | String | खींचने के लिए तार। |
-| font | Font | Font जो स्ट्रिंग के टेक्स्ट फॉर्मेट को परिभाषित करता है। |
-| brush | Brush | Brush जो खींचे गए पाठ के रंग और बनावट को निर्धारित करता है। |
-| layoutRectangle | RectangleF | RectangleF संरचना जो खींचे गए पाठ के स्थान को निर्दिष्ट करती है जो खींचे गए पाठ पर लागू होते हैं। |
+| s | String | ड्रॉ करने के लिए स्ट्रिंग। |
+| फ़ॉन्ट | फ़ॉन्ट | फ़ॉन्ट जो स्ट्रिंग के टेक्स्ट फ़ॉर्मेट को परिभाषित करता है। |
+| brush | Brush | ड्रॉ किए गए टेक्स्ट का रंग और बनावट निर्धारित करने वाला ब्रश। |
+| layoutRectangle | RectangleF | RectangleF संरचना जो ड्रॉ किए गए टेक्स्ट के स्थान को निर्दिष्ट करती है जो ड्रॉ किए गए टेक्स्ट पर लागू होती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF) {#drawstring_2}
 
-निर्दिष्ट पाठ स्ट्रिंग को निर्दिष्ट स्थान पर निर्दिष्ट के साथ आरेखित करता हैBrush औरFont वस्तुओं.
+निर्दिष्ट ब्रश और फ़ॉन्ट ऑब्जेक्ट्स के साथ निर्दिष्ट स्थान पर निर्दिष्ट टेक्स्ट स्ट्रिंग को बनाता है।
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point)
@@ -42,25 +42,25 @@ public void DrawString(string s, Font font, Brush brush, PointF point)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| s | String | खींचने के लिए तार। |
-| font | Font | Font जो स्ट्रिंग के टेक्स्ट फॉर्मेट को परिभाषित करता है। |
-| brush | Brush | Brush जो खींचे गए पाठ के रंग और बनावट को निर्धारित करता है। |
-| point | PointF | PointF संरचना जो खींचे गए पाठ के ऊपरी-बाएँ कोने को निर्दिष्ट करती है। |
+| s | String | ड्रॉ करने के लिए स्ट्रिंग। |
+| फ़ॉन्ट | फ़ॉन्ट | फ़ॉन्ट जो स्ट्रिंग के टेक्स्ट फ़ॉर्मेट को परिभाषित करता है। |
+| brush | Brush | ड्रॉ किए गए टेक्स्ट का रंग और बनावट निर्धारित करने वाला ब्रश। |
+| बिंदु | PointF | PointF संरचना जो ड्रॉ किए गए टेक्स्ट के ऊपर-बाएँ कोने को निर्दिष्ट करती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF, StringFormat) {#drawstring_3}
 
-निर्दिष्ट पाठ स्ट्रिंग को निर्दिष्ट स्थान पर निर्दिष्ट के साथ आरेखित करता हैBrush और Font निर्दिष्ट स्वरूपण विशेषताओं का उपयोग करके ऑब्जेक्टStringFormat .
+निर्दिष्ट StringFormat के फ़ॉर्मेटिंग एट्रिब्यूट्स का उपयोग करके निर्दिष्ट ब्रश और फ़ॉन्ट ऑब्जेक्ट्स के साथ निर्दिष्ट स्थान पर निर्दिष्ट टेक्स्ट स्ट्रिंग को बनाता है।
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point, StringFormat format)
@@ -68,27 +68,27 @@ public void DrawString(string s, Font font, Brush brush, PointF point, StringFor
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| s | String | खींचने के लिए तार। |
-| font | Font | Font जो स्ट्रिंग के टेक्स्ट फॉर्मेट को परिभाषित करता है। |
-| brush | Brush | Brush जो खींचे गए पाठ के रंग और बनावट को निर्धारित करता है। |
-| point | PointF | PointF संरचना जो खींचे गए पाठ के ऊपरी-बाएँ कोने को निर्दिष्ट करती है। |
-| format | StringFormat | StringFormat जो प्रारूपण विशेषताओं को निर्दिष्ट करता है, जैसे पंक्ति रिक्ति और संरेखण, जो खींचे गए पाठ पर लागू होते हैं। |
+| s | String | ड्रॉ करने के लिए स्ट्रिंग। |
+| फ़ॉन्ट | फ़ॉन्ट | फ़ॉन्ट जो स्ट्रिंग के टेक्स्ट फ़ॉर्मेट को परिभाषित करता है। |
+| brush | Brush | ड्रॉ किए गए टेक्स्ट का रंग और बनावट निर्धारित करने वाला ब्रश। |
+| बिंदु | PointF | PointF संरचना जो ड्रॉ किए गए टेक्स्ट के ऊपर-बाएँ कोने को निर्दिष्ट करती है। |
+| फ़ॉर्मेट | StringFormat | StringFormat जो फ़ॉर्मेटिंग गुणों को निर्दिष्ट करता है, जैसे लाइन स्पेसिंग और संरेखण, जो ड्रॉ किए गए टेक्स्ट पर लागू होते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * struct [PointF](../../pointf/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float, StringFormat) {#drawstring_1}
 
-निर्दिष्ट पाठ स्ट्रिंग को निर्दिष्ट स्थान पर निर्दिष्ट के साथ आरेखित करता हैBrush और Font निर्दिष्ट स्वरूपण विशेषताओं का उपयोग करके ऑब्जेक्टStringFormat .
+निर्दिष्ट StringFormat के फ़ॉर्मेटिंग एट्रिब्यूट्स का उपयोग करके निर्दिष्ट ब्रश और फ़ॉन्ट ऑब्जेक्ट्स के साथ निर्दिष्ट स्थान पर निर्दिष्ट टेक्स्ट स्ट्रिंग को बनाता है।
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y, StringFormat format)
@@ -96,27 +96,27 @@ public void DrawString(string s, Font font, Brush brush, float x, float y, Strin
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| s | String | खींचने के लिए तार। |
-| font | Font | Font जो स्ट्रिंग के टेक्स्ट फॉर्मेट को परिभाषित करता है। |
-| brush | Brush | Brush जो खींचे गए पाठ के रंग और बनावट को निर्धारित करता है। |
-| x | Single | खींचे गए पाठ के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Single | खींचे गए पाठ के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| format | StringFormat | StringFormat जो प्रारूपण विशेषताओं को निर्दिष्ट करता है, जैसे पंक्ति रिक्ति और संरेखण, जो खींचे गए पाठ पर लागू होते हैं। |
+| s | String | ड्रॉ करने के लिए स्ट्रिंग। |
+| फ़ॉन्ट | फ़ॉन्ट | फ़ॉन्ट जो स्ट्रिंग के टेक्स्ट फ़ॉर्मेट को परिभाषित करता है। |
+| brush | Brush | ड्रॉ किए गए टेक्स्ट का रंग और बनावट निर्धारित करने वाला ब्रश। |
+| x | Single | ड्रॉ किए गए टेक्स्ट के ऊपर-बाएँ कोने का x-निर्देशांक। |
+| y | Single | ड्रॉ किए गए टेक्स्ट के ऊपर-बाएँ कोने का y-निर्देशांक। |
+| फ़ॉर्मेट | StringFormat | StringFormat जो फ़ॉर्मेटिंग गुणों को निर्दिष्ट करता है, जैसे लाइन स्पेसिंग और संरेखण, जो ड्रॉ किए गए टेक्स्ट पर लागू होते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float) {#drawstring}
 
-निर्दिष्ट पाठ स्ट्रिंग को निर्दिष्ट स्थान पर निर्दिष्ट के साथ आरेखित करता हैBrush औरFont वस्तुओं.
+निर्दिष्ट ब्रश और फ़ॉन्ट ऑब्जेक्ट्स के साथ निर्दिष्ट स्थान पर निर्दिष्ट टेक्स्ट स्ट्रिंग को बनाता है।
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y)
@@ -124,25 +124,25 @@ public void DrawString(string s, Font font, Brush brush, float x, float y)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| s | String | खींचने के लिए तार। |
-| font | Font | Font जो स्ट्रिंग के टेक्स्ट फॉर्मेट को परिभाषित करता है। |
-| brush | Brush | Brush जो खींचे गए पाठ के रंग और बनावट को निर्धारित करता है। |
-| x | Single | खींचे गए पाठ के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Single | खींचे गए पाठ के ऊपरी-बाएँ कोने का y-निर्देशांक। |
+| s | String | ड्रॉ करने के लिए स्ट्रिंग। |
+| फ़ॉन्ट | फ़ॉन्ट | फ़ॉन्ट जो स्ट्रिंग के टेक्स्ट फ़ॉर्मेट को परिभाषित करता है। |
+| brush | Brush | ड्रॉ किए गए टेक्स्ट का रंग और बनावट निर्धारित करने वाला ब्रश। |
+| x | Single | ड्रॉ किए गए टेक्स्ट के ऊपर-बाएँ कोने का x-निर्देशांक। |
+| y | Single | ड्रॉ किए गए टेक्स्ट के ऊपर-बाएँ कोने का y-निर्देशांक। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, RectangleF, StringFormat) {#drawstring_5}
 
-निर्दिष्ट पाठ स्ट्रिंग को निर्दिष्ट आयत में निर्दिष्ट के साथ आरेखित करता हैBrush औरFont निर्दिष्ट स्वरूपण विशेषताओं का उपयोग करके ऑब्जेक्टStringFormat .
+निर्दिष्ट StringFormat के फ़ॉर्मेटिंग एट्रिब्यूट्स का उपयोग करके निर्दिष्ट ब्रश और फ़ॉन्ट ऑब्जेक्ट्स के साथ निर्दिष्ट आयत में निर्दिष्ट टेक्स्ट स्ट्रिंग को बनाता है।
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle, 
@@ -151,20 +151,20 @@ public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectan
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| s | String | खींचने के लिए तार। |
-| font | Font | Font जो स्ट्रिंग के टेक्स्ट फॉर्मेट को परिभाषित करता है। |
-| brush | Brush | Brush जो खींचे गए पाठ के रंग और बनावट को निर्धारित करता है। |
-| layoutRectangle | RectangleF | RectangleF संरचना जो खींचे गए पाठ के स्थान को निर्दिष्ट करती है। |
-| format | StringFormat | StringFormat जो स्वरूपण विशेषताओं को निर्दिष्ट करता है, जैसे रेखा रिक्ति और संरेखण, जो आरेखित पाठ पर लागू होते हैं। |
+| s | String | ड्रॉ करने के लिए स्ट्रिंग। |
+| फ़ॉन्ट | फ़ॉन्ट | फ़ॉन्ट जो स्ट्रिंग के टेक्स्ट फ़ॉर्मेट को परिभाषित करता है। |
+| brush | Brush | ड्रॉ किए गए टेक्स्ट का रंग और बनावट निर्धारित करने वाला ब्रश। |
+| layoutRectangle | RectangleF | RectangleF संरचना जो ड्रॉ किए गए टेक्स्ट के स्थान को निर्दिष्ट करती है। |
+| फ़ॉर्मेट | StringFormat | StringFormat जो फ़ॉर्मेटिंग गुणों को निर्दिष्ट करता है, जैसे लाइन स्पेसिंग और संरेखण, जो ड्रॉ किए गए टेक्स्ट पर लागू होते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * struct [RectangleF](../../rectanglef/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

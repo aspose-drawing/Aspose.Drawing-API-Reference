@@ -1,14 +1,14 @@
 ---
-title: SolidBrush.SolidBrush
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SolidBrush नर्मत. क एक नय उदहरण प्ररंभ करत हैSolidBrush वर्ग.
+title: "SolidBrush.SolidBrush"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SolidBrush कंस्ट्रक्टर। SolidBrush क्लास का एक नया इंस्टेंस प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/solidbrush/solidbrush/
 ---
 ## SolidBrush constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`SolidBrush`](../) वर्ग.
+[`SolidBrush`](../) क्लास का एक नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public SolidBrush(Color color)
@@ -16,13 +16,13 @@ public SolidBrush(Color color)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| color | Color | एक रंग संरचना जो इस ब्रश के रंग का प्रतिनिधित्व करती है। |
+| रंग | Color | एक Color स्ट्रक्चर जो इस ब्रश का रंग दर्शाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SolidBrush](../)
-* नाम स्थान [System.Drawing](../../solidbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

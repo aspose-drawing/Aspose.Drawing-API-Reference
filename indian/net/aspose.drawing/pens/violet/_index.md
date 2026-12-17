@@ -1,0 +1,28 @@
+---
+title: "Pens.Violet"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। बैंगनी Pen प्राप्त करता है"
+type: docs
+weight: 1360
+url: /hi/net/aspose.drawing/pens/violet/
+---
+## Pens.Violet property
+
+वायलेट Pen प्राप्त करता है।
+
+```csharp
+public static Pen Violet { get; }
+```
+
+### Property Value
+
+यह बैंगनी Pen।
+
+### संबंधित देखें
+
+* class [Pen](../../pen/)
+* class [Pens](../)
+* namespace [Aspose.Drawing](../../pens/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

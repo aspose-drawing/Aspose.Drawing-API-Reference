@@ -1,14 +1,14 @@
 ---
-title: Enum FillMode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.FillMode एनुम. नर्दष्ट करत है क बंद पथ क आंतरक भग कैसे भर जत है.
+title: "एनम FillMode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.FillMode एनम। यह निर्दिष्ट करता है कि बंद पथ के अंदर कैसे भरा जाता है।"
 type: docs
 weight: 230
 url: /hi/net/system.drawing.drawing2d/fillmode/
 ---
 ## FillMode enumeration
 
-निर्दिष्ट करता है कि बंद पथ का आंतरिक भाग कैसे भरा जाता है.
+एक बंद पथ के अंदरूनी हिस्से को कैसे भरा जाता है, यह निर्दिष्ट करता है।
 
 ```csharp
 public enum FillMode
@@ -16,14 +16,14 @@ public enum FillMode
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Alternate | `0` | वैकल्पिक भरण मोड निर्दिष्ट करता है. |
-| Winding | `1` | वाइंडिंग फिल मोड निर्दिष्ट करता है। |
+| Alternate | `0` | वैकल्पिक भराव मोड को निर्दिष्ट करता है। |
+| Winding | `1` | वाइंडिंग भराव मोड को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

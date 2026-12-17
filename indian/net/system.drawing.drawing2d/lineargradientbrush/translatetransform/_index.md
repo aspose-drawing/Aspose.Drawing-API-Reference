@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.TranslateTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: LinearGradientBrush तरक. नर्दष्ट आयमं द्वर स्थनय ज्यमतय परवर्तन क अनुवद करत है यह वध अनुवद क परवर्तन से पहले करत है
+title: "LinearGradientBrush.TranslateTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "LinearGradientBrush मेथड। स्थानीय ज्यामितीय ट्रांसफ़ॉर्म को निर्दिष्ट आयामों से अनुवादित करता है। यह मेथड अनुवाद को ट्रांसफ़ॉर्म के पहले जोड़ता है।"
 type: docs
 weight: 160
 url: /hi/net/system.drawing.drawing2d/lineargradientbrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-निर्दिष्ट आयामों द्वारा स्थानीय ज्यामितीय परिवर्तन का अनुवाद करता है। यह विधि अनुवाद को परिवर्तन से पहले करती है।
+निर्दिष्ट आयामों द्वारा स्थानीय ज्यामितीय ट्रांसफ़ॉर्म को अनुवादित करता है। यह विधि अनुवाद को ट्रांसफ़ॉर्म के पहले जोड़ती है।
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
@@ -16,20 +16,20 @@ public void TranslateTransform(float dx, float dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | एक्स में अनुवाद का मूल्य। |
-| dy | Single | वाई में अनुवाद का मूल्य। |
+| dx | Single | x में अनुवाद का मान। |
+| dy | Single | y में अनुवाद का मान। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-निर्दिष्ट क्रम में निर्दिष्ट आयामों द्वारा स्थानीय ज्यामितीय परिवर्तन का अनुवाद करता है।
+निर्दिष्ट क्रम में निर्दिष्ट आयामों द्वारा स्थानीय ज्यामितीय रूपांतरण को ट्रांसलेट करता है।
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void TranslateTransform(float dx, float dy, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | एक्स में अनुवाद का मूल्य। |
-| dy | Single | वाई में अनुवाद का मूल्य। |
-| order | MatrixOrder | वह क्रम (प्रीपेंड या अपेंड) जिसमें अनुवाद लागू करना है। |
+| dx | Single | x में अनुवाद का मान। |
+| dy | Single | y में अनुवाद का मान। |
+| order | MatrixOrder | अनुवाद को लागू करने के क्रम (prepend या append)। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

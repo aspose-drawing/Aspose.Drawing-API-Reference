@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Round
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. नर्दष्ट क परवर्तत करत हैRectangleF एक के लएRectangle रउंडंग द्वरRectangleF मनं क नकटतम पूर्णंक मन.
+title: "Rectangle.Round"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle method. निर्दिष्ट RectangleF को निकटतम पूर्णांक मानों तक गोल करके Rectangle में परिवर्तित करता है"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/rectangle/round/
 ---
 ## Rectangle.Round method
 
-निर्दिष्ट को परिवर्तित करता हैRectangleF एक के लिएRectangle राउंडिंग द्वाराRectangleF मानों को निकटतम पूर्णांक मान.
+निर्दिष्ट RectangleF को Rectangle में बदलता है, RectangleF मानों को निकटतम पूर्णांक में गोल करके।
 
 ```csharp
 public static Rectangle Round(RectangleF value)
@@ -16,17 +16,17 @@ public static Rectangle Round(RectangleF value)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| value | RectangleF | RectangleF परिवर्तित किया जाना है। |
+| value | RectangleF | परिवर्तित किए जाने वाला RectangleF। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एRectangle.
+एक Rectangle।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

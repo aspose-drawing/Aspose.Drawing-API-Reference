@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Checksum
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: WmfPlaceableFileHeader संपत्त. हेडर में पछले दस WORD के लए चेकसम मन प्रप्त य सेट करत है
+title: "WmfPlaceableFileHeader.Checksum"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "WmfPlaceableFileHeader प्रॉपर्टी। हेडर में पिछले दस WORD s के लिए चेकसम मान को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.imaging/wmfplaceablefileheader/checksum/
 ---
 ## WmfPlaceableFileHeader.Checksum property
 
-हेडर में पिछले दस WORD के लिए चेकसम मान प्राप्त या सेट करता है।
+हेडर में पिछले दस WORDs के लिए चेकसम मान प्राप्त करता है या सेट करता है।
 
 ```csharp
 public short Checksum { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-हेडर में पिछले दस WORD के लिए चेकसम मान।
+हेडर में पिछले दस WORD s के लिए चेकसम मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [WmfPlaceableFileHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

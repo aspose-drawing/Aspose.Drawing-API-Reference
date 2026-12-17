@@ -1,27 +1,27 @@
 ---
-title: Metafile.GetHenhmetafile
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metafile तरक. उन्नत करने के लए Windows हैंडल लटत हैMetafile .
+title: "Metafile.GetHenhmetafile"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metafile मेथड। एक enhanced Metafile के लिए Windows हैंडल लौटाता है"
 type: docs
 weight: 100
 url: /hi/net/system.drawing.imaging/metafile/gethenhmetafile/
 ---
 ## Metafile.GetHenhmetafile method
 
-उन्नत करने के लिए Windows हैंडल लौटाता हैMetafile .
+एक एन्हांस्ड Metafile के लिए Windows हैंडल लौटाता है।
 
 ```csharp
 public IntPtr GetHenhmetafile()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसे बढ़ाने के लिए एक विंडोज़ हैंडलMetafile.
+इस enhanced Metafile का Windows हैंडल।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

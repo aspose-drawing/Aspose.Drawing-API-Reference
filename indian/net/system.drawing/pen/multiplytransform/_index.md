@@ -1,14 +1,14 @@
 ---
-title: Pen.MultiplyTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen तरक. इसके लए रूपंतरण मैट्रक्स क गुण करत हैPen नर्दष्ट द्वरMatrix .
+title: "Pen.MultiplyTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen मेथड। इस Pen के परिवर्तन मैट्रिक्स को निर्दिष्ट Matrix द्वारा गुणा करता है।"
 type: docs
 weight: 210
 url: /hi/net/system.drawing/pen/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-इसके लिए रूपांतरण मैट्रिक्स को गुणा करता हैPen निर्दिष्ट द्वाराMatrix .
+निर्दिष्ट मैट्रिक्स द्वारा इस Pen के परिवर्तन मैट्रिक्स को गुणा करता है।
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
@@ -16,20 +16,20 @@ public void MultiplyTransform(Matrix matrix)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | Matrix वस्तु जिसके द्वारा परिवर्तन मैट्रिक्स को गुणा करना है। |
+| matrix | Matrix | परिवर्तन मैट्रिक्स को गुणा करने के लिए Matrix ऑब्जेक्ट। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-इसके लिए रूपांतरण मैट्रिक्स को गुणा करता हैPen निर्दिष्ट द्वाराMatrix निर्दिष्ट क्रम में.
+निर्दिष्ट क्रम में निर्दिष्ट मैट्रिक्स द्वारा इस Pen के परिवर्तन मैट्रिक्स को गुणा करता है।
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
@@ -37,15 +37,15 @@ public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | [`Matrix`](../../../system.drawing.drawing2d/matrix/) जिससे परिवर्तन मैट्रिक्स को गुणा करना है। |
-| order | MatrixOrder | गुणन संक्रिया को करने का क्रम। |
+| matrix | Matrix | परिवर्तन मैट्रिक्स को गुणा करने के लिए [`Matrix`](../../../system.drawing.drawing2d/matrix/)। |
+| order | MatrixOrder | गुणा ऑपरेशन को निष्पादित करने का क्रम। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

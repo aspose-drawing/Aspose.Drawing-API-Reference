@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetName
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily तरक. नर्दष्ट भष में इसक नम लटत हैFontFamily .
+title: "FontFamily.GetName"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily मेथड. इस FontFamily का नाम निर्दिष्ट भाषा में लौटाता है"
 type: docs
 weight: 130
 url: /hi/net/system.drawing/fontfamily/getname/
 ---
 ## FontFamily.GetName method
 
-निर्दिष्ट भाषा में, इसका नाम लौटाता हैFontFamily .
+इस FontFamily का नाम, निर्दिष्ट भाषा में, लौटाता है।
 
 ```csharp
 public string GetName(int language)
@@ -16,16 +16,16 @@ public string GetName(int language)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| language | Int32 | जिस भाषा में नाम दिया गया है। |
+| भाषा | Int32 | वह भाषा जिसमें नाम लौटाया जाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एString जो निर्दिष्ट भाषा में नाम का प्रतिनिधित्व करता है, इसका FontFamily.
+इस FontFamily का नाम, निर्दिष्ट भाषा में, दर्शाने वाली एक स्ट्रिंग।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

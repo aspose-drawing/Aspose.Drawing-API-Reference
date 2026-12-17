@@ -1,28 +1,28 @@
 ---
-title: Image.RawFormat
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image संपत्त. इसक फ़इल स्वरूप प्रप्त करत हैImage .
+title: "Image.RawFormat"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image प्रॉपर्टी। इस Image का फ़ाइल फ़ॉर्मेट प्राप्त करता है।"
 type: docs
 weight: 130
 url: /hi/net/system.drawing/image/rawformat/
 ---
 ## Image.RawFormat property
 
-इसका फ़ाइल स्वरूप प्राप्त करता हैImage .
+इस Image का फ़ाइल फ़ॉर्मेट प्राप्त करता है।
 
 ```csharp
 public abstract ImageFormat RawFormat { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-ImageFormat जो इस के फ़ाइल स्वरूप का प्रतिनिधित्व करता हैImage.
+यह ImageFormat इस Image की फ़ाइल स्वरूप का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageFormat](../../../system.drawing.imaging/imageformat/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

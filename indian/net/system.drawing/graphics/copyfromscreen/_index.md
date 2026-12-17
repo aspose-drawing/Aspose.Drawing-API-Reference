@@ -1,14 +1,14 @@
 ---
-title: Graphics.CopyFromScreen
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. रंग डेट क एक बटब्लक स्थनंतरण करत है पक्सेल के एक आयत के अनुरूप स्क्रन से ड्रइंग सतह तकGraphics .
+title: "Graphics.CopyFromScreen"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics विधि। स्क्रीन से Graphics की ड्राइंग सतह तक पिक्सेल आयत के अनुरूप रंग डेटा का बिटब्लॉक ट्रांसफर करती है।"
 type: docs
 weight: 240
 url: /hi/net/system.drawing/graphics/copyfromscreen/
 ---
 ## CopyFromScreen(Point, Point, Size) {#copyfromscreen_1}
 
-रंग डेटा का एक बिट-ब्लॉक स्थानांतरण करता है, पिक्सेल के एक आयत के अनुरूप, स्क्रीन से ड्राइंग सतह तकGraphics .
+स्क्रीन से ग्राफ़िक्स की ड्रॉइंग सतह तक पिक्सेल के आयत के अनुरूप रंग डेटा का बिट-ब्लॉक ट्रांसफ़र करता है।
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize)
@@ -16,23 +16,23 @@ public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Si
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| upperLeftSource | Point | स्रोत आयत के ऊपरी-बाएँ कोने पर स्थित बिंदु। |
-| upperLeftDestination | Point | गंतव्य आयत के ऊपरी-बाएँ कोने पर स्थित बिंदु। |
-| blockRegionSize | Size | स्थानांतरित किए जाने वाले क्षेत्र का आकार। |
+| upperLeftSource | Point | स्रोत आयत के ऊपरी-बाएँ कोने पर बिंदु। |
+| upperLeftDestination | Point | गंतव्य आयत के ऊपरी-बाएँ कोने पर बिंदु। |
+| blockRegionSize | आकार | ट्रांसफर किए जाने वाले क्षेत्र का आकार। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../point/)
 * struct [Size](../../size/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(int, int, int, int, Size, CopyPixelOperation) {#copyfromscreen}
 
-रंग डेटा का एक बिट-ब्लॉक ट्रांसफर करता है, पिक्सेल के एक आयत के अनुरूप, स्क्रीन से ड्राइंग सतह तकGraphics .
+स्क्रीन से ग्राफ़िक्स की ड्रॉइंग सतह तक पिक्सेल के आयत के अनुरूप रंग डेटा का बिट-ब्लॉक ट्रांसफ़र करता है।
 
 ```csharp
 public void CopyFromScreen(int sourceX, int sourceY, int destinationX, int destinationY, 
@@ -41,26 +41,26 @@ public void CopyFromScreen(int sourceX, int sourceY, int destinationX, int desti
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| sourceX | Int32 | स्रोत आयत के ऊपरी-बाएँ कोने में बिंदु का x-निर्देशांक। |
-| sourceY | Int32 | स्रोत आयत के ऊपरी-बाएँ कोने में बिंदु का y-निर्देशांक। |
-| destinationX | Int32 | गंतव्य आयत के ऊपरी-बाएँ कोने पर बिंदु का x-निर्देशांक। |
-| destinationY | Int32 | गंतव्य आयत के ऊपरी-बाएँ कोने में बिंदु का y-निर्देशांक। |
-| blockRegionSize | Size | स्थानांतरित किए जाने वाले क्षेत्र का आकार। |
-| copyPixelOperation | CopyPixelOperation | निम्न में से एक[`CopyPixelOperation`](../../copypixeloperation/) मान। |
+| sourceX | Int32 | स्रोत आयत के ऊपरी-बाएँ कोने पर स्थित बिंदु का x-निर्देशांक। |
+| sourceY | Int32 | स्रोत आयत के ऊपरी-बाएँ कोने पर स्थित बिंदु का y-निर्देशांक। |
+| destinationX | Int32 | गंतव्य आयत के ऊपरी-बाएँ कोने पर स्थित बिंदु का x-निर्देशांक। |
+| destinationY | Int32 | गंतव्य आयत के ऊपरी-बाएँ कोने पर स्थित बिंदु का y-निर्देशांक। |
+| blockRegionSize | आकार | ट्रांसफर किए जाने वाले क्षेत्र का आकार। |
+| copyPixelOperation | CopyPixelOperation | [`CopyPixelOperation`](../../copypixeloperation/) मानों में से एक। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * enum [CopyPixelOperation](../../copypixeloperation/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(Point, Point, Size, CopyPixelOperation) {#copyfromscreen_2}
 
-रंग डेटा का एक बिट-ब्लॉक स्थानांतरण करता है, पिक्सेल के एक आयत के अनुरूप, स्क्रीन से ड्राइंग सतह तकGraphics .
+स्क्रीन से ग्राफ़िक्स की ड्रॉइंग सतह तक पिक्सेल के आयत के अनुरूप रंग डेटा का बिट-ब्लॉक ट्रांसफ़र करता है।
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize, 
@@ -69,18 +69,18 @@ public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Si
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| upperLeftSource | Point | स्रोत आयत के ऊपरी-बाएँ कोने पर स्थित बिंदु। |
-| upperLeftDestination | Point | गंतव्य आयत के ऊपरी-बाएँ कोने पर स्थित बिंदु। |
-| blockRegionSize | Size | स्थानांतरित किए जाने वाले क्षेत्र का आकार .. |
-| copyPixelOperation | CopyPixelOperation | का नहीं[`CopyPixelOperation`](../../copypixeloperation/) मान। |
+| upperLeftSource | Point | स्रोत आयत के ऊपरी-बाएँ कोने पर बिंदु। |
+| upperLeftDestination | Point | गंतव्य आयत के ऊपरी-बाएँ कोने पर बिंदु। |
+| blockRegionSize | आकार | स्थानांतरण के लिए निर्धारित क्षेत्र का आकार। |
+| copyPixelOperation | CopyPixelOperation | [`CopyPixelOperation`](../../copypixeloperation/) मानों में से एक। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../point/)
 * struct [Size](../../size/)
 * enum [CopyPixelOperation](../../copypixeloperation/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

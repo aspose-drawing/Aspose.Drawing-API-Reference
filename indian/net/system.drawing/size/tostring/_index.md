@@ -1,27 +1,27 @@
 ---
-title: Size.ToString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. इसक वशेषतओं क परवर्तत करत हैSize एक मनव पठनय स्ट्रंग के लए.
+title: "Size.ToString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। इस Size के गुणों को मानव-पठनीय स्ट्रिंग में परिवर्तित करता है।"
 type: docs
 weight: 130
 url: /hi/net/system.drawing/size/tostring/
 ---
 ## Size.ToString method
 
-इसकी विशेषताओं को परिवर्तित करता है[`Size`](../) एक मानव पठनीय स्ट्रिंग के लिए.
+[`Size`](../) के गुणों को मानव-पठनीय स्ट्रिंग में परिवर्तित करता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि इस वस्तु की मानव पठनीय प्रस्तुति लौटाती है..
+यह मेथड इस ऑब्जेक्ट की मानव-पठनीय प्रस्तुति लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

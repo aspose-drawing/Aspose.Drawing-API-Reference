@@ -1,14 +1,14 @@
 ---
-title: Enum HotkeyPrefix
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Text.HotkeyPrefix एनुम. पठ से संबंधत हटकुंज उपसर्गं के लए प्रदर्शन के प्रकर क नर्दष्ट करत है
+title: "एनम HotkeyPrefix"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Text.HotkeyPrefix एनम। यह टेक्स्ट से संबंधित हॉटकी प्रीफ़िक्स के प्रदर्शन प्रकार को निर्दिष्ट करता है।"
 type: docs
-weight: 1210
+weight: 1170
 url: /hi/net/system.drawing.text/hotkeyprefix/
 ---
 ## HotkeyPrefix enumeration
 
-पाठ से संबंधित हॉट-कुंजी उपसर्गों के लिए प्रदर्शन के प्रकार को निर्दिष्ट करता है।
+टेक्स्ट से संबंधित हॉट-की प्रीफ़िक्स के लिए डिस्प्ले प्रकार निर्दिष्ट करता है।
 
 ```csharp
 public enum HotkeyPrefix
@@ -16,15 +16,15 @@ public enum HotkeyPrefix
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| None | `0` | कोई हॉट-कुंजी उपसर्ग नहीं। |
-| Show | `1` | हॉट-कुंजी उपसर्ग प्रदर्शित करें। |
-| Hide | `2` | हॉट-कुंजी उपसर्ग प्रदर्शित न करें। |
+| None | `0` | कोई हॉट-की प्रीफ़िक्स नहीं। |
+| Show | `1` | हॉट-की प्रीफ़िक्स दिखाएँ। |
+| Hide | `2` | हॉट-की प्रीफ़िक्स न दिखाएँ। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Text](../../system.drawing.text/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

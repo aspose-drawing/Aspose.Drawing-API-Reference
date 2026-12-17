@@ -1,28 +1,28 @@
 ---
-title: Pens.IndianRed
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. भरतय लल ह जत हैPen .
+title: "Pens.IndianRed"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. भारतीय लाल पेन प्राप्त करता है."
 type: docs
 weight: 560
 url: /hi/net/system.drawing/pens/indianred/
 ---
 ## Pens.IndianRed property
 
-भारतीय लाल हो जाता हैPen .
+इंडियन रेड पेन प्राप्त करता है।
 
 ```csharp
 public static Pen IndianRed { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-भारतीय लालPen .
+यह भारतीय लाल पेन.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

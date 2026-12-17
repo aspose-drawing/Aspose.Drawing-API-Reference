@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.AddCurve
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. वर्तमन आकृत में एक तख़्त वक्र जड़त है एक कर्डनल स्पलइन वक्र क उपयग कय जत है क्यंक वक्र सरण में प्रत्येक बंदु के मध्यम से यत्र करत है
+title: "GraphicsPath.AddCurve"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। वर्तमान फ़िगर में एक स्प्लाइन कर्व जोड़ता है। एक कार्डिनल स्प्लाइन कर्व का उपयोग किया जाता है क्योंकि कर्व एरे के प्रत्येक बिंदु से होकर गुजरता है।"
 type: docs
 weight: 110
 url: /hi/net/system.drawing.drawing2d/graphicspath/addcurve/
 ---
 ## AddCurve(Point[]) {#addcurve_3}
 
-वर्तमान आकृति में एक तख़्ता वक्र जोड़ता है। एक कार्डिनल स्पलाइन वक्र का उपयोग किया जाता है क्योंकि वक्र सरणी में प्रत्येक बिंदु के माध्यम से यात्रा करता है।
+वर्तमान आकृति में एक स्प्लाइन वक्र जोड़ता है। एक कार्डिनल स्प्लाइन वक्र का उपयोग किया जाता है क्योंकि यह वक्र एरे के प्रत्येक बिंदु से होकर गुजरता है।
 
 ```csharp
 public void AddCurve(Point[] points)
@@ -16,20 +16,20 @@ public void AddCurve(Point[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | Point[] | की सरणीPoint संरचनाएं जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। |
+| बिंदु | Point[] | एक Point संरचनाओं का एरे जो कर्व को परिभाषित करने वाले बिंदुओं को दर्शाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[]) {#addcurve}
 
-वर्तमान आकृति में एक तख़्ता वक्र जोड़ता है। एक कार्डिनल स्पलाइन वक्र का उपयोग किया जाता है क्योंकि वक्र सरणी में प्रत्येक बिंदु के माध्यम से यात्रा करता है।
+वर्तमान आकृति में एक स्प्लाइन वक्र जोड़ता है। एक कार्डिनल स्प्लाइन वक्र का उपयोग किया जाता है क्योंकि यह वक्र एरे के प्रत्येक बिंदु से होकर गुजरता है।
 
 ```csharp
 public void AddCurve(PointF[] points)
@@ -37,20 +37,20 @@ public void AddCurve(PointF[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | PointF[] | की सरणीPointF संरचनाएं जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। |
+| बिंदु | PointF[] | एक एरे जिसमें PointF संरचनाएँ होती हैं जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], float) {#addcurve_2}
 
-वर्तमान आकृति में एक तख़्ता वक्र जोड़ता है।
+वर्तमान आकृति में एक स्प्लाइन वक्र जोड़ता है।
 
 ```csharp
 public void AddCurve(PointF[] points, float tension)
@@ -58,21 +58,21 @@ public void AddCurve(PointF[] points, float tension)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | PointF[] | प्वाइंटएफ संरचनाओं की एक सरणी जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती है। |
-| tension | Single | एक मान जो उस राशि को निर्दिष्ट करता है जो वक्र नियंत्रण बिंदुओं के बीच झुकता है। 1 से अधिक मान अप्रत्याशित परिणाम उत्पन्न करते हैं। |
+| बिंदु | PointF[] | एक एरे जिसमें PointF संरचनाएँ होती हैं जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। |
+| तनाव | Single | एक मान जो नियंत्रक बिंदुओं के बीच वक्र के मुड़ने की मात्रा निर्दिष्ट करता है। 1 से बड़े मान अप्रत्याशित परिणाम उत्पन्न करते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], int, int, float) {#addcurve_1}
 
-वर्तमान आकृति में एक तख़्ता वक्र जोड़ता है।
+वर्तमान आकृति में एक स्प्लाइन वक्र जोड़ता है।
 
 ```csharp
 public void AddCurve(PointF[] points, int offset, int numberOfSegments, float tension)
@@ -80,16 +80,16 @@ public void AddCurve(PointF[] points, int offset, int numberOfSegments, float te
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | PointF[] | की सरणीPointF संरचनाएं जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। |
-| offset | Int32 | में तत्व का सूचकांक*points* सरणी जो वक्र में पहले बिंदु के रूप में उपयोग की जाती है। |
-| numberOfSegments | Int32 | वक्र बनाने के लिए प्रयुक्त खंडों की संख्या। एक खंड को दो बिंदुओं को जोड़ने वाली रेखा के रूप में माना जा सकता है। |
-| tension | Single | एक मान जो उस मात्रा को निर्दिष्ट करता है जो वक्र नियंत्रण बिंदुओं के बीच झुकता है। 1 से अधिक मान अप्रत्याशित परिणाम उत्पन्न करते हैं। |
+| बिंदु | PointF[] | एक एरे जिसमें PointF संरचनाएँ होती हैं जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। |
+| offset | Int32 | *points* एरे में उस तत्व का सूचकांक जो वक्र में पहला बिंदु के रूप में उपयोग किया जाता है। |
+| numberOfSegments | Int32 | वक्र को खींचने के लिए उपयोग किए जाने वाले खंडों की संख्या। एक खंड को दो बिंदुओं को जोड़ने वाली रेखा के रूप में समझा जा सकता है। |
+| तनाव | Single | एक मान जो नियंत्रक बिंदुओं के बीच वक्र के मुड़ने की मात्रा निर्दिष्ट करता है। 1 से बड़े मान अप्रत्याशित परिणाम उत्पन्न करते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

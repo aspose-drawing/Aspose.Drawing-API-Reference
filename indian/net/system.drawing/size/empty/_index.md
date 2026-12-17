@@ -1,23 +1,23 @@
 ---
-title: Size.Empty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size मैदन. ह जत हैSize संरचन जसमें ए हैHeight औरWidth 0. क मन
+title: "Size.Empty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size फ़ील्ड। वह Size संरचना प्राप्त करता है जिसकी Height और Width मान 0 है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/size/empty/
 ---
 ## Size.Empty field
 
-हो जाता हैSize संरचना जिसमें ए हैHeight औरWidth 0. का मान
+एक Size संरचना प्राप्त करता है जिसकी Height और Width मान 0 है।
 
 ```csharp
 public static readonly Size Empty;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: DrawingSettings.StrictMode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: DrawingSettings संपत्त. एक मन प्रप्त करत है य सेट करत है ज इंगत करत है क लगू नहं क गई सुवधओं क अधक सख्त पकड़ सक्षम है य नहं
+title: "DrawingSettings.StrictMode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "DrawingSettings प्रॉपर्टी। यह मान प्राप्त या सेट करता है जो दर्शाता है कि न लागू किए गए फीचर्स की अधिक कड़ी पकड़ सक्षम है या नहीं"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/drawingsettings/strictmode/
 ---
 ## DrawingSettings.StrictMode property
 
-एक मान प्राप्त करता है या सेट करता है जो इंगित करता है कि लागू नहीं की गई सुविधाओं की अधिक सख्त पकड़ सक्षम है या नहीं।
+एक मान प्राप्त करता है या सेट करता है जो यह दर्शाता है कि लागू नहीं की गई सुविधाओं की अधिक कड़ी पकड़ सक्षम है या नहीं।
 
 ```csharp
 public static bool StrictMode { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि सही पर सेट किया गया है, उन सुविधाओं/पैरामीटर का उपयोग करने के मामले में जो वर्तमान कार्यान्वयन में सही ढंग से काम नहीं करते हैं लाइब्रेरी NotImplementedException को फेंक देगी। आरेखण परिणाम GDI+. की तुलना में भिन्न दिखाई दे सकते हैं
+यदि इसे true पर सेट किया जाता है, तो वर्तमान कार्यान्वयन में सही ढंग से काम न करने वाले फीचर्स/पैरामीटरों का उपयोग करने की स्थिति में लाइब्रेरी NotImplementedException फेंकेगी। यदि इसे false पर सेट किया जाता है, तो कुछ पैरामीटरों को अनदेखा किया जा सकता है ताकि उपयोगकर्ता प्रोग्राम को काम करने का अवसर मिले। ऐसे में ड्रॉइंग परिणाम GDI+ की तुलना में अलग दिख सकते हैं।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [DrawingSettings](../)
-* नाम स्थान [System.Drawing](../../drawingsettings/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../drawingsettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

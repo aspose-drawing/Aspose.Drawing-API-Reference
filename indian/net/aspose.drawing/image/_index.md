@@ -1,0 +1,81 @@
+---
+title: "Class Image"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Aspose.Drawing.Image क्लास. एक एब्स्ट्रैक्ट बेस क्लास जो Bitmap और Metafile व्युत्पन्न क्लासों के लिए कार्यक्षमता प्रदान करती है"
+type: docs
+weight: 550
+url: /hi/net/aspose.drawing/image/
+---
+## Image class
+
+एक सारभूत बेस क्लास जो Bitmap और Metafile से उत्पन्न क्लासों के लिए कार्यक्षमता प्रदान करती है।
+
+```csharp
+public abstract class Image : IDisposable
+```
+
+## निर्माता
+
+| नाम | विवरण |
+| --- | --- |
+| [Image](image/)() | `Image` क्लास का एक नया उदाहरण प्रारंभ करता है। |
+
+## गुण
+
+| नाम | विवरण |
+| --- | --- |
+| [Flags](../../aspose.drawing/image/flags/) { get; } | इस Image के लिए [`ImageFlags`](../../aspose.drawing.imaging/imageflags/) के बिटवाइज़ संयोजन को दर्शाने वाला पूर्णांक प्राप्त करता है। |
+| abstract [FrameDimensionsList](../../aspose.drawing/image/framedimensionslist/) { get; } | इस Image के भीतर फ्रेमों के आयामों का प्रतिनिधित्व करने वाले GUIDs की एक सरणी प्राप्त करता है। |
+| abstract [Height](../../aspose.drawing/image/height/) { get; } | इस Image की ऊँचाई, पिक्सेल में, प्राप्त करता है। |
+| [HorizontalResolution](../../aspose.drawing/image/horizontalresolution/) { get; } | इस Image का क्षैतिज रिज़ॉल्यूशन, पिक्सेल प्रति इंच में, प्राप्त करता है। |
+| abstract [Palette](../../aspose.drawing/image/palette/) { get; set; } | इस Image के लिए उपयोग की जाने वाली रंग पैलेट को प्राप्त करता है या सेट करता है। |
+| [PhysicalDimension](../../aspose.drawing/image/physicaldimension/) { get; } | इस छवि की चौड़ाई और ऊँचाई प्राप्त करता है। |
+| abstract [PixelFormat](../../aspose.drawing/image/pixelformat/) { get; } | इस Image के लिए पिक्सेल फ़ॉर्मेट प्राप्त करता है। |
+| abstract [PropertyIdList](../../aspose.drawing/image/propertyidlist/) { get; } | इस Image में संग्रहीत प्रॉपर्टी आइटम्स के IDs प्राप्त करता है। |
+| abstract [PropertyItems](../../aspose.drawing/image/propertyitems/) { get; } | इस Image में संग्रहीत सभी प्रॉपर्टी आइटम्स (मेटाडेटा के टुकड़े) प्राप्त करता है। |
+| abstract [RawFormat](../../aspose.drawing/image/rawformat/) { get; } | इस Image का फ़ाइल फ़ॉर्मेट प्राप्त करता है। |
+| [Size](../../aspose.drawing/image/size/) { get; } | इस छवि की चौड़ाई और ऊँचाई, पिक्सेल में, प्राप्त करता है। |
+| [Tag](../../aspose.drawing/image/tag/) { get; set; } | छवि के बारे में अतिरिक्त डेटा प्रदान करने वाले ऑब्जेक्ट को प्राप्त करता है या सेट करता है। |
+| [VerticalResolution](../../aspose.drawing/image/verticalresolution/) { get; } | इस Image का ऊर्ध्वाधर रिज़ॉल्यूशन, पिक्सेल प्रति इंच में, प्राप्त करता है। |
+| abstract [Width](../../aspose.drawing/image/width/) { get; } | इस Image की चौड़ाई, पिक्सेल में, प्राप्त करता है। |
+
+## विधियाँ
+
+| नाम | विवरण |
+| --- | --- |
+| static [FromFile](../../aspose.drawing/image/fromfile/)(string) | निर्दिष्ट फ़ाइल से एक Image बनाता है। |
+| static [FromStream](../../aspose.drawing/image/fromstream/#fromstream)(Stream) | निर्दिष्ट डेटा स्ट्रीम से एक Image बनाता है। |
+| static [FromStream](../../aspose.drawing/image/fromstream/#fromstream_1)(Stream, bool) | निर्दिष्ट डेटा स्ट्रीम से एक Image बनाता है, वैकल्पिक रूप से उस स्ट्रीम में एम्बेडेड कलर मैनेजमेंट जानकारी का उपयोग करते हुए। |
+| [Clone](../../aspose.drawing/image/clone/)() | इस Image की एक सटीक प्रति बनाता है। |
+| virtual [Dispose](../../aspose.drawing/image/dispose/)() | इस Image द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है। |
+| [GetBounds](../../aspose.drawing/image/getbounds/)(ref GraphicsUnit) | निर्दिष्ट इकाई में छवि की सीमाएँ प्राप्त करता है। |
+| [GetFrameCount](../../aspose.drawing/image/getframecount/)(FrameDimension) | निर्दिष्ट आयाम के फ्रेमों की संख्या लौटाता है। |
+| abstract [GetPropertyItem](../../aspose.drawing/image/getpropertyitem/)(int) | इस Image से निर्दिष्ट प्रॉपर्टी आइटम प्राप्त करता है। |
+| [GetThumbnailImage](../../aspose.drawing/image/getthumbnailimage/)(int, int, GetThumbnailImageAbort, IntPtr) | इस Image के लिए एक थंबनेल लौटाता है। |
+| abstract [RemovePropertyItem](../../aspose.drawing/image/removepropertyitem/)(int) | इस Image से निर्दिष्ट प्रॉपर्टी आइटम को हटाता है। |
+| abstract [RotateFlip](../../aspose.drawing/image/rotateflip/)(RotateFlipType) | यह विधि Image को घुमाती, पलटती, या घुमाती और पलटती है। |
+| [Save](../../aspose.drawing/image/save/#save_2)(string) | इस Image को निर्दिष्ट फ़ाइल या स्ट्रीम में सहेजता है। |
+| [Save](../../aspose.drawing/image/save/#save_1)(Stream, ImageFormat) | इस image को निर्दिष्ट फ़ॉर्मेट में निर्दिष्ट स्ट्रीम में सहेजता है। |
+| [Save](../../aspose.drawing/image/save/#save_4)(string, ImageFormat) | इस Image को निर्दिष्ट फ़ॉर्मेट में निर्दिष्ट फ़ाइल में सहेजता है। |
+| [Save](../../aspose.drawing/image/save/#save)(Stream, ImageCodecInfo, EncoderParameters) | इस image को निर्दिष्ट स्ट्रीम में, निर्दिष्ट एन्कोडर और image एन्कोडर पैरामीटरों के साथ सहेजता है। |
+| [Save](../../aspose.drawing/image/save/#save_3)(string, ImageCodecInfo, EncoderParameters) | इस Image को निर्दिष्ट फ़ाइल में, निर्दिष्ट एन्कोडर और image-encoder पैरामीटरों के साथ सहेजता है। |
+| [SaveAdd](../../aspose.drawing/image/saveadd/#saveadd_1)(EncoderParameters) | पहले किए गए Image.Save(...) मेथड कॉल में निर्दिष्ट फ़ाइल या स्ट्रीम में एक फ्रेम जोड़ता है। इस विधि का उपयोग कई-फ़्रेम वाली image से चयनित फ्रेम को दूसरी कई-फ़्रेम वाली image में सहेजने के लिए करें। |
+| [SaveAdd](../../aspose.drawing/image/saveadd/#saveadd)(Image, EncoderParameters) | पहले किए गए Image.Save(...) मेथड कॉल में निर्दिष्ट फ़ाइल या स्ट्रीम में एक फ्रेम जोड़ता है। |
+| [SelectActiveFrame](../../aspose.drawing/image/selectactiveframe/)(FrameDimension, int) | आयाम और सूचकांक द्वारा निर्दिष्ट फ्रेम का चयन करता है। |
+| abstract [SetPropertyItem](../../aspose.drawing/image/setpropertyitem/)(PropertyItem) | इस Image में एक प्रॉपर्टी आइटम (मेटाडेटा का टुकड़ा) संग्रहीत करता है। |
+| static [FromHbitmap](../../aspose.drawing/image/fromhbitmap/)(IntPtr) | GDI bitmap के हैंडल से एक Bitmap बनाता है। |
+| static [GetPixelFormatSize](../../aspose.drawing/image/getpixelformatsize/)(PixelFormat) | निर्दिष्ट पिक्सेल फ़ॉर्मेट की रंग गहराई, बिट्स प्रति पिक्सेल में, लौटाता है। |
+| static [IsAlphaPixelFormat](../../aspose.drawing/image/isalphapixelformat/)(PixelFormat) | एक मान लौटाता है जो दर्शाता है कि इस Image के पिक्सेल फ़ॉर्मेट में अल्फा जानकारी है या नहीं। |
+
+## अन्य सदस्य
+
+| नाम | विवरण |
+| --- | --- |
+| delegate [GetThumbnailImageAbort](../../aspose.drawing/image.getthumbnailimageabort) | एक कॉलबैक मेथड प्रदान करता है जो निर्धारित करता है कि कब [`GetThumbnailImage`](./getthumbnailimage/) मेथड को पूर्व में निष्पादन रद्द करना चाहिए। |
+
+### संबंधित देखें
+
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
+
+

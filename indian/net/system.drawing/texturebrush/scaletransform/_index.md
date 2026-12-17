@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.ScaleTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: TextureBrush तरक. इसके स्थनय ज्यमतय परवर्तन क मपत हैTextureBrush नर्दष्ट रशयं द्वर वस्तु यह वध स्केलंग मैट्रक्स क परवर्तन के लए तैयर करत है
+title: "TextureBrush.ScaleTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "TextureBrush मेथड। इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट मात्राओं द्वारा स्केल करता है। यह मेथड स्केलिंग मैट्रिक्स को ट्रांसफ़ॉर्मेशन के पहले जोड़ता है।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/texturebrush/scaletransform/
 ---
 ## ScaleTransform(float, float) {#scaletransform}
 
-इसके स्थानीय ज्यामितीय परिवर्तन को मापता हैTextureBrush निर्दिष्ट राशियों द्वारा वस्तु। यह विधि स्केलिंग मैट्रिक्स को परिवर्तन के लिए तैयार करती है।
+इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट मात्राओं से स्केल करता है। यह मेथड स्केलिंग मैट्रिक्स को ट्रांसफ़ॉर्मेशन के पहले जोड़ता है।
 
 ```csharp
 public void ScaleTransform(float sx, float sy)
@@ -16,20 +16,20 @@ public void ScaleTransform(float sx, float sy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| sx | Single | वह राशि जिसके द्वारा x दिशा में परिवर्तन को मापना है। |
-| sy | Single | वह राशि जिसके द्वारा y दिशा में परिवर्तन को मापना है। |
+| sx | Single | x दिशा में रूपांतरण को स्केल करने की मात्रा। |
+| sy | Single | y दिशा में रूपांतरण को स्केल करने की मात्रा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [TextureBrush](../)
-* नाम स्थान [System.Drawing](../../texturebrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ScaleTransform(float, float, MatrixOrder) {#scaletransform_1}
 
-इसके स्थानीय ज्यामितीय परिवर्तन को मापता हैTextureBrush object निर्दिष्ट मात्रा में निर्दिष्ट क्रम में।
+इस TextureBrush ऑब्जेक्ट के स्थानीय ज्यामितीय ट्रांसफ़ॉर्मेशन को निर्दिष्ट क्रम में निर्दिष्ट मात्राओं से स्केल करता है।
 
 ```csharp
 public void ScaleTransform(float sx, float sy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void ScaleTransform(float sx, float sy, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| sx | Single | वह राशि जिसके द्वारा x दिशा में परिवर्तन को मापना है। |
-| sy | Single | वह राशि जिसके द्वारा y दिशा में परिवर्तन को मापना है। |
-| order | MatrixOrder | एMatrixOrder गणना जो निर्दिष्ट करती है कि स्केलिंग मैट्रिक्स को जोड़ना या जोड़ना है या नहीं। |
+| sx | Single | x दिशा में रूपांतरण को स्केल करने की मात्रा। |
+| sy | Single | y दिशा में रूपांतरण को स्केल करने की मात्रा। |
+| order | MatrixOrder | एक MatrixOrder एन्यूमरेशन जो निर्दिष्ट करता है कि स्केलिंग मैट्रिक्स को जोड़ना है या पहले जोड़ना है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* नाम स्थान [System.Drawing](../../texturebrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

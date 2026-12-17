@@ -1,27 +1,27 @@
 ---
-title: Matrix.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix तरक. इस मैट्रक्स क एक सटक प्रत बनत है
+title: "Matrix.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix मेथड। इस मैट्रिक्स की एक सटीक प्रति बनाता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing.drawing2d/matrix/clone/
 ---
 ## Matrix.Clone method
 
-इस मैट्रिक्स की एक सटीक प्रति बनाता है।
+इस Matrix की एक सटीक प्रति बनाता है।
 
 ```csharp
 public Matrix Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-मैट्रिक्स जो यह विधि बनाता है।
+वह Matrix जो यह मेथड बनाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

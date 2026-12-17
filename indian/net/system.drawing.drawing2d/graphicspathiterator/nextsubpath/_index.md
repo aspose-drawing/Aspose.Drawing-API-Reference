@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.NextSubpath
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPathIterator तरक. चलत हैGraphicsPathIterator पथ में अगले उपपथ के लए अगले उपपथ क प्ररंभ अनुक्रमणक और अंत अनुक्रमणक आउट पैरमटर में समहत हैं
+title: "GraphicsPathIterator.NextSubpath"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPathIterator मेथड। GraphicsPathIterator को पाथ में अगले सबपाथ पर ले जाता है। अगले सबपाथ का प्रारंभिक इंडेक्स और समाप्ति इंडेक्स आउट पैरामीटर में शामिल होते हैं।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing.drawing2d/graphicspathiterator/nextsubpath/
 ---
 ## NextSubpath(out int, out int, out bool) {#nextsubpath}
 
-चलता है[`GraphicsPathIterator`](../) पथ में अगले उपपथ के लिए। अगले उपपथ का प्रारंभ अनुक्रमणिका और अंत अनुक्रमणिका [आउट] पैरामीटर में समाहित हैं।
+[`GraphicsPathIterator`](../) को पाथ में अगले सबपाथ पर ले जाता है। अगले सबपाथ का प्रारंभिक इंडेक्स और समाप्ति इंडेक्स [out] पैरामीटर में शामिल होते हैं।
 
 ```csharp
 public int NextSubpath(out int startIndex, out int endIndex, out bool isClosed)
@@ -16,25 +16,25 @@ public int NextSubpath(out int startIndex, out int endIndex, out bool isClosed)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| startIndex | Int32& | [बाहर] अगले उपपथ का प्रारंभिक सूचकांक प्राप्त करता है। |
-| endIndex | Int32& | [बाहर] अगले उपपथ का अंतिम सूचकांक प्राप्त करता है। |
-| isClosed | Boolean& | [बाहर] इंगित करता है कि उपपथ बंद है या नहीं। |
+| startIndex | Int32& | [out] अगले उपपथ के प्रारंभिक सूचकांक को प्राप्त करता है। |
+| endIndex | Int32& | [out] अगले उपपथ के समाप्ति सूचकांक को प्राप्त करता है। |
+| isClosed | Boolean& | [out] दर्शाता है कि उपपथ बंद है या नहीं। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-पुनर्प्राप्त आकृति (उपपथ) में डेटा बिंदुओं की संख्या। यदि पुनर्प्राप्त करने के लिए कोई और आंकड़े नहीं हैं, तो शून्य लौटाया जाता है।
+प्राप्त किए गए फ़िगर (सबपाथ) में डेटा पॉइंट्स की संख्या। यदि और कोई फ़िगर प्राप्त करने के लिए नहीं है, तो शून्य लौटाया जाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## NextSubpath(GraphicsPath, out bool) {#nextsubpath_1}
 
-इसके संबंधित पथ से अगला आंकड़ा (उपपथ) प्राप्त करता है[`GraphicsPathIterator`](../) .
+इस [`GraphicsPathIterator`](../) के जुड़े पाथ से अगले फ़िगर (सबपाथ) को प्राप्त करता है।
 
 ```csharp
 public int NextSubpath(GraphicsPath path, out bool isClosed)
@@ -42,18 +42,18 @@ public int NextSubpath(GraphicsPath path, out bool isClosed)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | ए[`GraphicsPath`](../../graphicspath/) यानी इसके डेटा बिंदुओं को इस पुनरावर्तक के लिए पुनर्प्राप्त आकृति (सबपाथ) के डेटा बिंदुओं से मिलान करने के लिए सेट करना है। |
-| isClosed | Boolean& | [बाहर] इंगित करता है कि वर्तमान उपपथ बंद है या नहीं। यदि आकृति बंद है तो यह सत्य है, अन्यथा यह असत्य है। |
+| path | GraphicsPath | एक [`GraphicsPath`](../../graphicspath/) जिसका डेटा पॉइंट्स इस इटररेटर के लिए प्राप्त किए गए फ़िगर (सबपाथ) के डेटा पॉइंट्स से मेल खाने के लिए सेट किया जाएगा। |
+| isClosed | Boolean& | [out] दर्शाता है कि वर्तमान उपपथ बंद है या नहीं। यदि आकृति बंद है तो यह true है, अन्यथा false। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-पुनर्प्राप्त आकृति (उपपथ) में डेटा बिंदुओं की संख्या। यदि पुनर्प्राप्त करने के लिए कोई और आंकड़े नहीं हैं, तो शून्य लौटाया जाता है।
+प्राप्त किए गए फ़िगर (सबपाथ) में डेटा पॉइंट्स की संख्या। यदि और कोई फ़िगर प्राप्त करने के लिए नहीं है, तो शून्य लौटाया जाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../graphicspath/)
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

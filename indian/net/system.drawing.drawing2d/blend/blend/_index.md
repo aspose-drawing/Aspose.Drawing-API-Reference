@@ -1,30 +1,30 @@
 ---
-title: Blend.Blend
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Blend नर्मत. क एक नय उदहरण प्ररंभ करत हैBlend वर्ग.
+title: "Blend.Blend"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Blend constructor। Blend क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/blend/blend/
 ---
 ## Blend() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`Blend`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`Blend`](../) क्लास का।
 
 ```csharp
 public Blend()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Blend](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../blend/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Blend(int) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`Blend`](../) class कारकों और पदों की निर्दिष्ट संख्या के साथ।
+निर्दिष्ट कारकों और स्थितियों की संख्या के साथ [`Blend`](../) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Blend(int count)
@@ -32,12 +32,12 @@ public Blend(int count)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| count | Int32 | में तत्वों की संख्याFactors औरPositions सरणियाँ। |
+| count | Int32 | Factors और Positions सरणियों में तत्वों की संख्या। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Blend](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../blend/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 

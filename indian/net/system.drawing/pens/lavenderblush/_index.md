@@ -1,28 +1,28 @@
 ---
-title: Pens.LavenderBlush
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. लैवेंडर ब्लश मलत हैPen .
+title: "Pens.LavenderBlush"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens property. lavender blush Pen प्राप्त करता है"
 type: docs
 weight: 610
 url: /hi/net/system.drawing/pens/lavenderblush/
 ---
 ## Pens.LavenderBlush property
 
-लैवेंडर ब्लश मिलता हैPen .
+लैवेंडर ब्लश पेन प्राप्त करता है।
 
 ```csharp
 public static Pen LavenderBlush { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-लैवेंडर ब्लशPen .
+lavender blush Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

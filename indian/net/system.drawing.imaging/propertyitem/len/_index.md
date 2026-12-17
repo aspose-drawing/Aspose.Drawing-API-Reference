@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Len
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PropertyItem संपत्त. क लंबई बइट्स में प्रप्त य सेट करत हैValue संपत्त
+title: "PropertyItem.Len"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PropertyItem प्रॉपर्टी। Value प्रॉपर्टी की बाइट में लंबाई प्राप्त करता है या सेट करता है"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.imaging/propertyitem/len/
 ---
 ## PropertyItem.Len property
 
-की लंबाई (बाइट्स में) प्राप्त या सेट करता है[`Value`](../value/) संपत्ति।
+[`Value`](../value/) प्रॉपर्टी की लंबाई (बाइट में) प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int Len { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक पूर्णांक जो लंबाई (बाइट्स में) का प्रतिनिधित्व करता है[`Value`](../value/) बाइट सरणी।
+एक पूर्णांक जो [`Value`](../value/) बाइट एरे की लंबाई (बाइट में) का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PropertyItem](../)
-* नाम स्थान [System.Drawing.Imaging](../../propertyitem/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

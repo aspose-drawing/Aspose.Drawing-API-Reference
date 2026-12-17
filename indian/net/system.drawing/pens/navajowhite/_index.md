@@ -1,28 +1,28 @@
 ---
-title: Pens.NavajoWhite
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. नवज सफेद ह जत हैPen .
+title: "Pens.NavajoWhite"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. navajo white Pen प्राप्त करता है"
 type: docs
 weight: 950
 url: /hi/net/system.drawing/pens/navajowhite/
 ---
 ## Pens.NavajoWhite property
 
-नवाजो सफेद हो जाता हैPen .
+नवाजो सफेद Pen प्राप्त करता है।
 
 ```csharp
 public static Pen NavajoWhite { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-नवाजो सफेदPen .
+यह navajo white Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

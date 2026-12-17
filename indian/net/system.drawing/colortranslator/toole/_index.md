@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.ToOle
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorTranslator तरक. कनवर्ट करत हैColor रंग क OLE प्रस्तुत के लए संरचन.
+title: "ColorTranslator.ToOle"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorTranslator विधि। Color संरचना को OLE प्रस्तुति में बदलता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/colortranslator/toole/
 ---
 ## ColorTranslator.ToOle method
 
-कनवर्ट करता है[`Color`](../../color/) रंग की OLE प्रस्तुति के लिए संरचना.
+[`Color`](../../color/) संरचना को OLE प्रस्तुति में बदलता है।
 
 ```csharp
 public static int ToOle(Color c)
@@ -16,17 +16,17 @@ public static int ToOle(Color c)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| c | Color | [`Color`](../../color/) कनवर्ट करने के लिए संरचना। |
+| c | Color | [`Color`](../../color/) संरचना को परिवर्तित करने के लिए। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-मान जो रंग के OLE स्वरूप का प्रतिनिधित्व करता है।
+रंग के OLE स्वरूप को दर्शाने वाला मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* नाम स्थान [System.Drawing](../../colortranslator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

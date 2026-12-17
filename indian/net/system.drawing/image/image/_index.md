@@ -1,23 +1,23 @@
 ---
-title: Image.Image
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image नर्मत. क एक नय उदहरण प्ररंभ करत हैImage वर्ग.
+title: "Image.Image"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image कंस्ट्रक्टर। Image क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/image/image/
 ---
 ## Image constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`Image`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`Image`](../) क्लास का।
 
 ```csharp
 public Image()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

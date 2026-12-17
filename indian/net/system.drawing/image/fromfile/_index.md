@@ -1,14 +1,14 @@
 ---
-title: Image.FromFile
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. एक बनत हैImage नर्दष्ट फ़इल से.
+title: "Image.FromFile"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image method. निर्दिष्ट फ़ाइल से एक Image बनाता है"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/image/fromfile/
 ---
 ## Image.FromFile method
 
-एक बनाता हैImage निर्दिष्ट फ़ाइल से.
+निर्दिष्ट फ़ाइल से एक Image बनाता है।
 
 ```csharp
 public static Image FromFile(string filename)
@@ -16,16 +16,16 @@ public static Image FromFile(string filename)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| filename | String | एक स्ट्रिंग जिसमें फ़ाइल का नाम होता है जिससे the बनाना हैImage. |
+| filename | String | एक स्ट्रिंग जिसमें उस फ़ाइल का नाम है जिससे Image बनाना है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Image यह विधि बनाती है।
+इस method द्वारा बनाया गया Image।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

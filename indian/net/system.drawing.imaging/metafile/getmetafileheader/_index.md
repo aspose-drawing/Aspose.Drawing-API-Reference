@@ -1,14 +1,14 @@
 ---
-title: Metafile.GetMetafileHeader
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metafile तरक. लटत हैMetafileHeader नर्दष्ट के सथ संबद्धMetafile .
+title: "Metafile.GetMetafileHeader"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metafile मेथड। निर्दिष्ट Metafile से संबंधित MetafileHeader को लौटाता है।"
 type: docs
 weight: 160
 url: /hi/net/system.drawing.imaging/metafile/getmetafileheader/
 ---
 ## GetMetafileHeader(Stream) {#getmetafileheader}
 
-लौटाता हैMetafileHeader निर्दिष्ट के साथ संबद्धMetafile .
+निर्दिष्ट Metafile से संबंधित MetafileHeader को लौटाता है।
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(Stream stream)
@@ -16,24 +16,24 @@ public static MetafileHeader GetMetafileHeader(Stream stream)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | एStream युक्तMetafile जिसके लिए एक शीर्षलेख प्राप्त किया गया है। |
+| stream | Stream | एक Stream जिसमें वह Metafile है जिसके लिए हेडर प्राप्त किया जाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-दMetafileHeader निर्दिष्ट के साथ संबद्धMetafile .
+निर्दिष्ट Metafile से संबंधित MetafileHeader।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader(string) {#getmetafileheader_1}
 
-लौटाता हैMetafileHeader निर्दिष्ट के साथ संबद्धMetafile .
+निर्दिष्ट Metafile से संबंधित MetafileHeader को लौटाता है।
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(string fileName)
@@ -41,38 +41,38 @@ public static MetafileHeader GetMetafileHeader(string fileName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fileName | String | एString का नाम हैMetafile जिसके लिए एक शीर्षलेख प्राप्त किया गया है। |
+| fileName | String | एक String जिसमें उस Metafile का नाम है जिसके लिए हेडर प्राप्त किया जाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-दMetafileHeader निर्दिष्ट के साथ संबद्धMetafile .
+निर्दिष्ट Metafile से संबंधित MetafileHeader।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader()
 
-लौटाता हैMetafileHeader इससे जुड़ा हुआ हैMetafile .
+इस Metafile से संबंधित MetafileHeader को लौटाता है।
 
 ```csharp
 public MetafileHeader GetMetafileHeader()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-MetafileHeader इससे जुड़ा हुआ हैMetafile.
+इस Metafile से संबंधित MetafileHeader।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

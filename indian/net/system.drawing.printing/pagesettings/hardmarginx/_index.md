@@ -1,27 +1,27 @@
 ---
-title: PageSettings.HardMarginX
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PageSettings संपत्त. एक इंच के सवें हस्से में xनर्देशंक प्रप्त करत है पृष्ठ के बईं ओर हर्ड मर्जन क
+title: "PageSettings.HardMarginX"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PageSettings प्रॉपर्टी। पृष्ठ के बाएँ तरफ़ हार्ड मार्जिन के xकोऑर्डिनेट को इंच के सैकड़ों हिस्सों में प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.printing/pagesettings/hardmarginx/
 ---
 ## PageSettings.HardMarginX property
 
-एक इंच के सौवें हिस्से में x-निर्देशांक प्राप्त करता है, पृष्ठ के बाईं ओर हार्ड मार्जिन का।
+पृष्ठ के बाएँ तरफ़ हार्ड मार्जिन का x-निर्देशांक, इंच के सैकड़ों हिस्सों में, प्राप्त करता है।
 
 ```csharp
 public float HardMarginX { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक्स-निर्देशांक, एक इंच के सौवें हिस्से में, बाएं हाथ के हार्ड मार्जिन का।
+बाएँ‑हाथ हार्ड मार्जिन का x‑कोऑर्डिनेट, इंच के सैकड़ों हिस्सों में।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PageSettings](../)
-* नाम स्थान [System.Drawing.Printing](../../pagesettings/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Metafile.RawFormat
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metafile संपत्त. इसक फ़इल स्वरूप प्रप्त करत हैImage .
+title: "Metafile.RawFormat"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metafile प्रॉपर्टी। इस इमेज का फ़ाइल फ़ॉर्मेट प्राप्त करता है"
 type: docs
 weight: 80
 url: /hi/net/system.drawing.imaging/metafile/rawformat/
 ---
 ## Metafile.RawFormat property
 
-इसका फ़ाइल स्वरूप प्राप्त करता हैImage .
+इस Image का फ़ाइल फ़ॉर्मेट प्राप्त करता है।
 
 ```csharp
 public override ImageFormat RawFormat { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-ImageFormat जो इस के फ़ाइल स्वरूप का प्रतिनिधित्व करता हैImage.
+यह ImageFormat इस Image की फ़ाइल स्वरूप का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageFormat](../../imageformat/)
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

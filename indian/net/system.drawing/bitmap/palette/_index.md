@@ -1,28 +1,28 @@
 ---
-title: Bitmap.Palette
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap संपत्त. इसके लए उपयग कए जने वले रंग पैलेट क प्रप्त य सेट करत हैImage .
+title: "Bitmap.Palette"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap प्रॉपर्टी। इस Image के लिए उपयोग किए जाने वाले कलर पैलेट को प्राप्त या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/bitmap/palette/
 ---
 ## Bitmap.Palette property
 
-इसके लिए उपयोग किए जाने वाले रंग पैलेट को प्राप्त या सेट करता हैImage .
+इस Image के लिए उपयोग की जाने वाली रंग पैलेट को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public override ColorPalette Palette { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एColorPalette जो इसके लिए उपयोग किए गए रंग पैलेट का प्रतिनिधित्व करता हैImage.
+एक ColorPalette जो इस Image के लिए उपयोग किए जाने वाले कलर पैलेट को दर्शाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorPalette](../../../system.drawing.imaging/colorpalette/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

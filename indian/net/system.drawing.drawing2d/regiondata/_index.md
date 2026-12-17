@@ -1,14 +1,14 @@
 ---
-title: Class RegionData
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.RegionData कक्ष. उस डेट क एनकैप्सुलेट करत है ज एक बनत हैRegion वस्तु इस वर्ग क इनहेरट नहं कय ज सकत.
+title: "क्लास RegionData"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.RegionData क्लास। वह डेटा संलग्न करता है जो एक Region ऑब्जेक्ट बनाता है। इस क्लास को विरासत में नहीं लिया जा सकता।"
 type: docs
-weight: 450
+weight: 440
 url: /hi/net/system.drawing.drawing2d/regiondata/
 ---
 ## RegionData class
 
-उस डेटा को एनकैप्सुलेट करता है जो एक बनाता हैRegion वस्तु। इस वर्ग को इनहेरिट नहीं किया जा सकता.
+Region ऑब्जेक्ट को बनाने वाले डेटा को संलग्न करता है। यह क्लास विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class RegionData
@@ -18,11 +18,11 @@ public sealed class RegionData
 
 | नाम | विवरण |
 | --- | --- |
-| [Data](../../system.drawing.drawing2d/regiondata/data/) { get; set; } | बाइट्स की एक सरणी प्राप्त या सेट करता है जो निर्दिष्ट करता हैRegion वस्तु. |
+| [Data](../../system.drawing.drawing2d/regiondata/data/) { get; set; } | Region ऑब्जेक्ट को निर्दिष्ट करने वाले बाइट्स की एरे को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

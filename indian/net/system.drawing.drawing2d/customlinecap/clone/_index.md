@@ -1,27 +1,27 @@
 ---
-title: CustomLineCap.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CustomLineCap तरक. इसक सटक प्रत बनत हैCustomLineCap .
+title: "CustomLineCap.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CustomLineCap method. इस CustomLineCap की एक सटीक प्रति बनाता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.drawing2d/customlinecap/clone/
 ---
 ## CustomLineCap.Clone method
 
-इसकी सटीक प्रति बनाता हैCustomLineCap .
+इस CustomLineCap की एक सटीक प्रति बनाता है।
 
 ```csharp
 public object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-CustomLineCap यह विधि वस्तु के रूप में बनाता है, कास्ट करता है।
+यह विधि द्वारा निर्मित CustomLineCap, जिसे ऑब्जेक्ट के रूप में कास्ट किया गया है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [CustomLineCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../customlinecap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

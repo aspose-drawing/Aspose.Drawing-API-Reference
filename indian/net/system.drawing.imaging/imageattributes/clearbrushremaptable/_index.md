@@ -1,23 +1,23 @@
 ---
-title: ImageAttributes.ClearBrushRemapTable
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageAttributes तरक. इसक ब्रश रंगरमैप तलक सफ़ करत हैImageAttributes वस्तु.
+title: "ImageAttributes.ClearBrushRemapTable"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageAttributes मेथड। इस ImageAttributes ऑब्जेक्ट की ब्रश colorremap टेबल को क्लियर करता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.imaging/imageattributes/clearbrushremaptable/
 ---
 ## ImageAttributes.ClearBrushRemapTable method
 
-इसकी ब्रश रंग-रीमैप तालिका साफ़ करता हैImageAttributes वस्तु.
+इस ImageAttributes ऑब्जेक्ट की ब्रश कलर-रीमैप टेबल को साफ़ करता है।
 
 ```csharp
 public void ClearBrushRemapTable()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageAttributes](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageattributes/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

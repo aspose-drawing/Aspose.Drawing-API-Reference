@@ -1,14 +1,14 @@
 ---
-title: CharacterRange.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CharacterRange तरक. द क तुलन करत हैCharacterRange वस्तुओं एक मन प्रप्त करत है ज इंगत करत है क दनं क पहल य लंबई मन है य नहंCharacterRange वस्तुएं बरबर नहं हैं
+title: "CharacterRange.op_Inequality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CharacterRange मेथड। दो CharacterRange ऑब्जेक्ट्स की तुलना करता है। यह एक मान लौटाता है जो दर्शाता है कि दो CharacterRange ऑब्जेक्ट्स के First या Length मान समान नहीं हैं या नहीं।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/characterrange/op_inequality/
 ---
 ## CharacterRange Inequality operator
 
-दो की तुलना करता हैCharacterRange वस्तुओं। एक मान प्राप्त करता है जो इंगित करता है कि दोनों का पहला या लंबाई मान है या नहींCharacterRange वस्तुएं बराबर नहीं हैं।
+दो CharacterRange ऑब्जेक्ट्स की तुलना करता है। एक मान प्राप्त करता है जो दर्शाता है कि दो CharacterRange ऑब्जेक्ट्स के First या Length मान असमान हैं या नहीं।
 
 ```csharp
 public static bool operator !=(CharacterRange cr1, CharacterRange cr2)
@@ -16,17 +16,17 @@ public static bool operator !=(CharacterRange cr1, CharacterRange cr2)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| cr1 | CharacterRange | एCharacterRange असमानता के लिए तुलना करने के लिए। |
-| cr2 | CharacterRange | एCharacterRange असमानता के लिए तुलना करने के लिए। |
+| cr1 | CharacterRange | असमानता की तुलना के लिए एक CharacterRange। |
+| cr2 | CharacterRange | असमानता की तुलना के लिए एक CharacterRange। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`सत्य` दो कैरेक्टररेंज ऑब्जेक्ट्स के पहले या लंबाई मानों को अलग-अलग इंगित करने के लिए; अन्यथा,`असत्य` .
+`true` यह दर्शाने के लिए कि दो CharacterRange ऑब्जेक्ट्स के First या Length मान अलग हैं; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [CharacterRange](../)
-* नाम स्थान [System.Drawing](../../characterrange/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

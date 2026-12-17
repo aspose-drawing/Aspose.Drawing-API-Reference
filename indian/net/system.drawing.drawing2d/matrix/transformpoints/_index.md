@@ -1,14 +1,14 @@
 ---
-title: Matrix.TransformPoints
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix तरक. इसके द्वर दर्शए गए ज्यमतय परवर्तन क लगू करत हैMatrix बंदुओं क एक नर्दष्ट सरण के लए
+title: "Matrix.TransformPoints"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix मेथड। इस Matrix द्वारा प्रतिनिधित्व किए गए ज्यामितीय ट्रांसफ़ॉर्म को निर्दिष्ट बिंदुओं की एक array पर लागू करता है।"
 type: docs
 weight: 160
 url: /hi/net/system.drawing.drawing2d/matrix/transformpoints/
 ---
 ## TransformPoints(PointF[]) {#transformpoints}
 
-इसके द्वारा दर्शाए गए ज्यामितीय परिवर्तन को लागू करता हैMatrix बिंदुओं की एक निर्दिष्ट सरणी के लिए।
+इस Matrix द्वारा प्रतिनिधित्व किए गए ज्यामितीय रूपांतरण को निर्दिष्ट बिंदुओं के एरे पर लागू करता है।
 
 ```csharp
 public void TransformPoints(PointF[] pts)
@@ -16,20 +16,20 @@ public void TransformPoints(PointF[] pts)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pts | PointF[] | की सरणीPointF संरचनाएं जो बदलने के लिए बिंदुओं का प्रतिनिधित्व करती हैं। |
+| pts | PointF[] | एक एरे जिसमें PointF संरचनाएँ हैं जो परिवर्तित करने के लिए बिंदुओं का प्रतिनिधित्व करती हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TransformPoints(Point[]) {#transformpoints_1}
 
-इसके द्वारा दर्शाए गए ज्यामितीय परिवर्तन को लागू करता हैMatrix बिंदुओं की एक निर्दिष्ट सरणी के लिए।
+इस Matrix द्वारा प्रतिनिधित्व किए गए ज्यामितीय रूपांतरण को निर्दिष्ट बिंदुओं के एरे पर लागू करता है।
 
 ```csharp
 public void TransformPoints(Point[] pts)
@@ -37,13 +37,13 @@ public void TransformPoints(Point[] pts)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pts | Point[] | की सरणीPoint संरचनाएं जो बदलने के लिए बिंदुओं का प्रतिनिधित्व करती हैं। |
+| pts | Point[] | एक एरे जिसमें Point संरचनाएँ हैं जो परिवर्तित करने के लिए बिंदुओं का प्रतिनिधित्व करती हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../../system.drawing/point/)
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

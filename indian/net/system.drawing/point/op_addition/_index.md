@@ -1,14 +1,14 @@
 ---
-title: Point.op_Addition
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point तरक. अनुवद करत हैPoint एक दए गए द्वरSize .
+title: "Point.op_Addition"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point मेथड। एक Point को दिए गए Size द्वारा ट्रांसलेट करता है"
 type: docs
 weight: 150
 url: /hi/net/system.drawing/point/op_addition/
 ---
 ## Point Addition operator
 
-अनुवाद करता है[`Point`](../) एक दिए गए द्वारा[`Size`](../../size/) .
+एक [`Point`](../) को दिए गए [`Size`](../../size/) द्वारा ट्रांसलेट करता है।
 
 ```csharp
 public static Point operator +(Point pt, Size sz)
@@ -16,18 +16,18 @@ public static Point operator +(Point pt, Size sz)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pt | Point | [`Point`](../) जमा करना। |
-| sz | Size | [`Size`](../../size/) जमा करना |
+| pt | Point | जोड़ने के लिए [`Point`](../)। |
+| sz | Size | जोड़ने के लिए [`Size`](../../size/) |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-[`Point`](../) यह जोड़ क्रिया का परिणाम है।
+जोड़ ऑपरेशन का परिणाम स्वरूप [`Point`](../)।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

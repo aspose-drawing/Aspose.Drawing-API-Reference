@@ -1,24 +1,24 @@
 ---
-title: SystemColors.MenuHighlight
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemColors संपत्त. ए ह जत हैColor संरचन ज मेनू आइटम क हइलइट करने के लए उपयग कय जने वल रंग है जब मेनू एक फ्लैट मेनू के रूप में दखई देत है
+title: "SystemColors.MenuHighlight"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemColors प्रॉपर्टी। एक Color स्ट्रक्चर प्राप्त करता है जो मेनू को फ्लैट मेनू के रूप में दिखाने पर मेनू आइटम को हाइलाइट करने के लिए उपयोग किया जाता है।"
 type: docs
 weight: 280
 url: /hi/net/system.drawing/systemcolors/menuhighlight/
 ---
 ## SystemColors.MenuHighlight property
 
-ए हो जाता हैColor संरचना जो मेनू आइटम को हाइलाइट करने के लिए उपयोग किया जाने वाला रंग है जब मेनू एक फ्लैट मेनू के रूप में दिखाई देता है।
+एक Color संरचना प्राप्त करता है जो मेनू आइटम्स को उजागर करने के लिए उपयोग किया जाने वाला रंग है जब मेनू एक फ्लैट मेनू के रूप में प्रदर्शित होता है।
 
 ```csharp
 public static Color MenuHighlight { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* नाम स्थान [System.Drawing](../../systemcolors/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

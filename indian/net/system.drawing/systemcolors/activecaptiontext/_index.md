@@ -1,24 +1,24 @@
 ---
-title: SystemColors.ActiveCaptionText
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemColors संपत्त. ए ह जत हैColor संरचन ज सक्रय वंड के टइटल बर में टेक्स्ट क रंग है
+title: "SystemColors.ActiveCaptionText"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemColors प्रॉपर्टी। एक Color स्ट्रक्चर प्राप्त करता है जो सक्रिय विंडोज़ शीर्षक बार में टेक्स्ट का रंग है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/systemcolors/activecaptiontext/
 ---
 ## SystemColors.ActiveCaptionText property
 
-ए हो जाता हैColor संरचना जो सक्रिय विंडो के टाइटल बार में टेक्स्ट का रंग है।
+एक Color स्ट्रक्चर प्राप्त करता है जो सक्रिय विंडो की शीर्षक पट्टी में पाठ का रंग है।
 
 ```csharp
 public static Color ActiveCaptionText { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* नाम स्थान [System.Drawing](../../systemcolors/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

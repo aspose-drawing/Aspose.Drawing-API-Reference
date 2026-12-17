@@ -1,27 +1,27 @@
 ---
-title: Graphics.IsVisibleClipEmpty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य इसक दृश्य क्लपंग क्षेत्र हैGraphics खल है.
+title: "Graphics.IsVisibleClipEmpty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics के दृश्यमान क्लिपिंग रीजन के खाली होने का संकेत देने वाला मान प्राप्त करता है"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/graphics/isvisibleclipempty/
 ---
 ## Graphics.IsVisibleClipEmpty property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या इसका दृश्य क्लिपिंग क्षेत्र हैGraphics खाली है.
+एक मान प्राप्त करता है जो यह दर्शाता है कि इस Graphics का दृश्यमान क्लिपिंग क्षेत्र खाली है या नहीं।
 
 ```csharp
 public bool IsVisibleClipEmpty { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`सत्य` यदि इस के क्लिपिंग क्षेत्र का दृश्य भाग[`Graphics`](../) खाली है; अन्यथा,`असत्य` .
+`true` यदि इस [`Graphics`](../) के क्लिपिंग रीजन का दृश्यमान भाग खाली है; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

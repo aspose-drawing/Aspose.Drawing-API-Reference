@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawCurve
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. क एक नर्दष्ट सरण के मध्यम से एक कर्डनल स्पलइन बनत हैPointF संरचनएं.
+title: "Graphics.DrawCurve"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। निर्दिष्ट PointF संरचनाओं की एरे के माध्यम से एक कार्डिनल स्प्लाइन बनाता है।"
 type: docs
 weight: 300
 url: /hi/net/system.drawing/graphics/drawcurve/
 ---
 ## DrawCurve(Pen, PointF[]) {#drawcurve}
 
-की एक निर्दिष्ट सरणी के माध्यम से एक कार्डिनल स्पलाइन बनाता हैPointF संरचनाएं.
+निर्दिष्ट PointF संरचनाओं की एरे के माध्यम से कार्डिनल स्प्लाइन बनाता है।
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points)
@@ -16,22 +16,22 @@ public void DrawCurve(Pen pen, PointF[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| points | PointF[] | की श्रंखलाPointF संरचनाएं जो पट्टी को परिभाषित करती हैं। |
+| पेन | पेन | पेन जो कर्व का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| बिंदु | PointF[] | स्प्लाइन को परिभाषित करने वाले PointF संरचनाओं की एरे। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[]) {#drawcurve_4}
 
-की एक निर्दिष्ट सरणी के माध्यम से एक कार्डिनल स्पलाइन बनाता हैPoint संरचनाएं.
+निर्दिष्ट Point संरचनाओं की एरे के माध्यम से कार्डिनल स्प्लाइन बनाता है।
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points)
@@ -39,22 +39,22 @@ public void DrawCurve(Pen pen, Point[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| points | Point[] | की श्रंखलाPoint संरचनाएं जो पट्टी को परिभाषित करती हैं। |
+| पेन | पेन | पेन जो कर्व का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| बिंदु | Point[] | स्प्लाइन को परिभाषित करने वाले Point संरचनाओं की एरे। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], float) {#drawcurve_6}
 
-की एक निर्दिष्ट सरणी के माध्यम से एक कार्डिनल स्पलाइन बनाता हैPoint एक निर्दिष्ट तनाव का उपयोग कर संरचनाएं।
+निर्दिष्ट तनाव का उपयोग करके निर्दिष्ट Point संरचनाओं की एरे के माध्यम से कार्डिनल स्प्लाइन बनाता है।
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, float tension)
@@ -62,23 +62,23 @@ public void DrawCurve(Pen pen, Point[] points, float tension)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| points | Point[] | की श्रंखलाPoint संरचनाएं जो पट्टी को परिभाषित करती हैं। |
-| tension | Single | 0.0F से अधिक या उसके बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
+| पेन | पेन | पेन जो कर्व का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| बिंदु | Point[] | स्प्लाइन को परिभाषित करने वाले Point संरचनाओं की एरे। |
+| तनाव | Single | 0.0F से बड़ा या बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int) {#drawcurve_1}
 
-की एक निर्दिष्ट सरणी के माध्यम से एक कार्डिनल स्पलाइन बनाता हैPointF एक निर्दिष्ट तनाव का उपयोग कर संरचनाएं। आरेखण सरणी की शुरुआत से ऑफ़सेट प्रारंभ होता है.
+निर्दिष्ट तनाव का उपयोग करके निर्दिष्ट PointF संरचनाओं की एरे के माध्यम से कार्डिनल स्प्लाइन बनाता है। ड्रॉइंग एरे की शुरुआत से ऑफ़सेट होकर शुरू होती है।
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments)
@@ -86,24 +86,24 @@ public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| points | PointF[] | की श्रंखलाPointF संरचनाएं जो पट्टी को परिभाषित करती हैं। |
-| offset | Int32 | बिंदु पैरामीटर की सरणी में पहले तत्व से वक्र में प्रारंभिक बिंदु तक ऑफसेट। |
-| numberOfSegments | Int32 | वक्र में शामिल करने के लिए प्रारंभिक बिंदु के बाद खंडों की संख्या। |
+| पेन | पेन | पेन जो कर्व का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| बिंदु | PointF[] | स्प्लाइन को परिभाषित करने वाले PointF संरचनाओं की एरे। |
+| offset | Int32 | पॉइंट्स पैरामीटर की एरे के पहले तत्व से वक्र के प्रारंभिक बिंदु तक का ऑफसेट। |
+| numberOfSegments | Int32 | वक्र में शामिल करने के लिए प्रारंभिक बिंदु के बाद के सेगमेंट्स की संख्या। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int, float) {#drawcurve_2}
 
-की एक निर्दिष्ट सरणी के माध्यम से एक कार्डिनल स्पलाइन बनाता हैPointF एक निर्दिष्ट तनाव का उपयोग कर संरचनाएं। आरेखण सरणी की शुरुआत से ऑफ़सेट प्रारंभ होता है.
+निर्दिष्ट तनाव का उपयोग करके निर्दिष्ट PointF संरचनाओं की एरे के माध्यम से कार्डिनल स्प्लाइन बनाता है। ड्रॉइंग एरे की शुरुआत से ऑफ़सेट होकर शुरू होती है।
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments, float tension)
@@ -111,25 +111,25 @@ public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| points | PointF[] | की श्रंखलाPointF संरचनाएं जो पट्टी को परिभाषित करती हैं। |
-| offset | Int32 | बिंदु पैरामीटर की सरणी में पहले तत्व से वक्र में प्रारंभिक बिंदु तक ऑफसेट। |
-| numberOfSegments | Int32 | वक्र में शामिल करने के लिए प्रारंभिक बिंदु के बाद खंडों की संख्या। |
-| tension | Single | 0.0F से अधिक या उसके बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
+| पेन | पेन | पेन जो कर्व का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| बिंदु | PointF[] | स्प्लाइन को परिभाषित करने वाले PointF संरचनाओं की एरे। |
+| offset | Int32 | पॉइंट्स पैरामीटर की एरे के पहले तत्व से वक्र के प्रारंभिक बिंदु तक का ऑफसेट। |
+| numberOfSegments | Int32 | वक्र में शामिल करने के लिए प्रारंभिक बिंदु के बाद के सेगमेंट्स की संख्या। |
+| तनाव | Single | 0.0F से बड़ा या बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], int, int, float) {#drawcurve_5}
 
-की एक निर्दिष्ट सरणी के माध्यम से एक कार्डिनल स्पलाइन बनाता हैPoint एक निर्दिष्ट तनाव का उपयोग कर संरचनाएं। आरेखण सरणी की शुरुआत से ऑफ़सेट प्रारंभ होता है.
+निर्दिष्ट टेंशन का उपयोग करके Point संरचनाओं की निर्दिष्ट सरणी के माध्यम से एक कार्डिनल स्प्लाइन बनाता है। चित्रण सरणी की शुरुआत से ऑफ़सेट होकर शुरू होता है।
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, int offset, int numberOfSegments, float tension)
@@ -137,25 +137,25 @@ public void DrawCurve(Pen pen, Point[] points, int offset, int numberOfSegments,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| points | Point[] | की श्रंखलाPoint संरचनाएं जो पट्टी को परिभाषित करती हैं। |
-| offset | Int32 | बिंदु पैरामीटर की सरणी में पहले तत्व से वक्र में प्रारंभिक बिंदु तक ऑफसेट। |
-| numberOfSegments | Int32 | वक्र में शामिल करने के लिए प्रारंभिक बिंदु के बाद खंडों की संख्या। |
-| tension | Single | 0.0F से अधिक या उसके बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
+| पेन | पेन | पेन जो कर्व का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| बिंदु | Point[] | स्प्लाइन को परिभाषित करने वाले Point संरचनाओं की एरे। |
+| offset | Int32 | पॉइंट्स पैरामीटर की एरे के पहले तत्व से वक्र के प्रारंभिक बिंदु तक का ऑफसेट। |
+| numberOfSegments | Int32 | वक्र में शामिल करने के लिए प्रारंभिक बिंदु के बाद के सेगमेंट्स की संख्या। |
+| तनाव | Single | 0.0F से बड़ा या बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], float) {#drawcurve_3}
 
-की एक निर्दिष्ट सरणी के माध्यम से एक कार्डिनल स्पलाइन बनाता हैPointF एक निर्दिष्ट तनाव का उपयोग कर संरचनाएं।
+निर्दिष्ट तनाव का उपयोग करके निर्दिष्ट PointF संरचनाओं की एरे के माध्यम से कार्डिनल स्प्लाइन बनाता है।
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, float tension)
@@ -163,16 +163,16 @@ public void DrawCurve(Pen pen, PointF[] points, float tension)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| points | PointF[] | की श्रंखलाPointF संरचनाएं जो पट्टी को परिभाषित करती हैं। |
-| tension | Single | 0.0F से अधिक या उसके बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
+| पेन | पेन | पेन जो कर्व का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| बिंदु | PointF[] | स्प्लाइन को परिभाषित करने वाले PointF संरचनाओं की एरे। |
+| तनाव | Single | 0.0F से बड़ा या बराबर मान जो वक्र के तनाव को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FontFamily.FontFamily
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily नर्मत. क एक नय उदहरण प्ररंभ करत हैFontFamily वर्ग नर्दष्ट नम के सथ.
+title: "FontFamily.FontFamily"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily कंस्ट्रक्टर। निर्दिष्ट नाम के साथ FontFamily क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/fontfamily/fontfamily/
 ---
 ## FontFamily(string) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`FontFamily`](../) वर्ग निर्दिष्ट नाम के साथ.
+निर्दिष्ट नाम के साथ [`FontFamily`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public FontFamily(string name)
@@ -16,19 +16,19 @@ public FontFamily(string name)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| name | String | नवीन का नाम[`FontFamily`](../). |
+| name | String | नए [`FontFamily`](../) का नाम। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FontFamily(string, FontCollection) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`FontFamily`](../) वर्ग.
+[`FontFamily`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public FontFamily(string name, FontCollection fontCollection)
@@ -36,14 +36,14 @@ public FontFamily(string name, FontCollection fontCollection)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| name | String | फ़ॉन्ट परिवार का नाम। |
+| नाम | String | फ़ॉन्ट परिवार का नाम। |
 | fontCollection | FontCollection | फ़ॉन्ट संग्रह। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontCollection](../../../system.drawing.text/fontcollection/)
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

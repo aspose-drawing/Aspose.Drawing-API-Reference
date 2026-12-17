@@ -1,7 +1,7 @@
 ---
-title: Color.DarkKhaki
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. एक सस्टमपरभषत रंग प्रप्त करत है जसक ARGB मन FFBDB76B है
+title: "Color.DarkKhaki"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color प्रॉपर्टी। प्राप्त करता है एक सिस्टम-परिभाषित रंग जिसका ARGB मान FFBDB76B है।"
 type: docs
 weight: 270
 url: /hi/net/system.drawing/color/darkkhaki/
@@ -14,14 +14,14 @@ url: /hi/net/system.drawing/color/darkkhaki/
 public static Color DarkKhaki { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एColor एक सिस्टम-परिभाषित रंग का प्रतिनिधित्व करना।
+एक Color जो सिस्टम-परिभाषित रंग का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

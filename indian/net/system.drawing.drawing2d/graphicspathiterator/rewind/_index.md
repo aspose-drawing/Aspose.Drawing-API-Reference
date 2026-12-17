@@ -1,23 +1,23 @@
 ---
-title: GraphicsPathIterator.Rewind
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPathIterator तरक. इसे रवइंड करत हैGraphicsPathIterator इसके संबद्ध पथ क शुरुआत के लए
+title: "GraphicsPathIterator.Rewind"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPathIterator मेथड। इस GraphicsPathIterator को उसके संबंधित पाथ की शुरुआत में रीवाइंड करता है"
 type: docs
 weight: 110
 url: /hi/net/system.drawing.drawing2d/graphicspathiterator/rewind/
 ---
 ## GraphicsPathIterator.Rewind method
 
-इसे रिवाइंड करता है[`GraphicsPathIterator`](../) इसके संबद्ध पथ की शुरुआत के लिए।
+इस [`GraphicsPathIterator`](../) को उसके संबंधित पाथ की शुरुआत में रीवाइंड करता है।
 
 ```csharp
 public void Rewind()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 
