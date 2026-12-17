@@ -1,27 +1,27 @@
 ---
-title: Color.BlanchedAlmond
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFFFEBCD.
+title: "Color.BlanchedAlmond"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem dengan nilai ARGB FFFFEBCD"
 type: docs
 weight: 90
 url: /id/net/system.drawing/color/blanchedalmond/
 ---
 ## Color.BlanchedAlmond property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFFFEBCD.
+Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB #FFFFEBCD.
 
 ```csharp
 public static Color BlanchedAlmond { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

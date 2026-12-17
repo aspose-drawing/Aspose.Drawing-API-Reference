@@ -1,32 +1,32 @@
 ---
-title: Point.op_Inequality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Membandingkan duaPoint objek. Hasil menentukan apakah nilainilai dariX atauY properties dari keduanyaPoint objek tidak sama.
+title: "Point.op_Inequality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Membandingkan dua objek Point. Hasilnya menentukan apakah nilai properti X atau Y dari dua objek Point tidak sama."
 type: docs
 weight: 190
 url: /id/net/system.drawing/point/op_inequality/
 ---
 ## Point Inequality operator
 
-Membandingkan duaPoint objek. Hasil menentukan apakah nilai-nilai dariX atauY properties dari keduanyaPoint objek tidak sama.
+Membandingkan dua objek Point. Hasilnya menentukan apakah nilai properti X atau Y dari kedua objek Point tersebut tidak sama.
 
 ```csharp
 public static bool operator !=(Point left, Point right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Point | PertamaPoint untuk membandingkan. |
-| right | Point | KeduaPoint untuk membandingkan. |
+| kiri | Point | Point pertama untuk dibandingkan. |
+| kanan | Point | Point kedua untuk dibandingkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar jika nilai-nilai baik dariX properti atauY properties dari*left* Dan*right* berbeda; jika tidak, salah.
+true jika nilai properti X atau Y dari *left* dan *right* berbeda; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

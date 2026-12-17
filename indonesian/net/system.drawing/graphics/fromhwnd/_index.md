@@ -1,31 +1,31 @@
 ---
-title: Graphics.FromHwnd
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Membuat yang baruGraphics dari pegangan yang ditentukan ke jendela.
+title: "Graphics.FromHwnd"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Membuat Graphics baru dari handle yang ditentukan ke sebuah jendela"
 type: docs
 weight: 10
 url: /id/net/system.drawing/graphics/fromhwnd/
 ---
 ## Graphics.FromHwnd method
 
-Membuat yang baruGraphics dari pegangan yang ditentukan ke jendela.
+Membuat Graphics baru dari handle yang ditentukan ke sebuah jendela.
 
 ```csharp
 public static Graphics FromHwnd(IntPtr hwnd)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| hwnd | IntPtr | Pegangan ke jendela. |
+| hwnd | IntPtr | Handle ke sebuah jendela. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan yang baruGraphics untuk pegangan jendela yang ditentukan.
+Metode ini mengembalikan Graphics baru untuk handle jendela yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

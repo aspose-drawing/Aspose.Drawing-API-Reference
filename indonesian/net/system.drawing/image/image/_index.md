@@ -1,23 +1,23 @@
 ---
-title: Image.Image
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image konstruktor. Menginisialisasi instance baru dariImage kelas.
+title: "Image.Image"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor Image. Menginisialisasi instance baru dari kelas Image."
 type: docs
 weight: 10
 url: /id/net/system.drawing/image/image/
 ---
 ## Image constructor
 
-Menginisialisasi instance baru dari[`Image`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Image`](../).
 
 ```csharp
 public Image()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

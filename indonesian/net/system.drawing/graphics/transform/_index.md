@@ -1,28 +1,28 @@
 ---
-title: Graphics.Transform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapatkan atau menyetel salinan transformasi dunia geometris untuk iniGraphics .
+title: "Graphics.Transform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan atau mengatur salinan transformasi dunia geometris untuk Graphics ini"
 type: docs
 weight: 190
 url: /id/net/system.drawing/graphics/transform/
 ---
 ## Graphics.Transform property
 
-Mendapatkan atau menyetel salinan transformasi dunia geometris untuk iniGraphics .
+Mendapatkan atau mengatur salinan transformasi dunia geometris untuk Graphics ini.
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Salinan dariMatrixyang mewakili transformasi dunia geometris untuk iniGraphics.
+Salinan Matrix yang merepresentasikan transformasi dunia geometris untuk Graphics ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

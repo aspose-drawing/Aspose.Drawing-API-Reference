@@ -1,27 +1,27 @@
 ---
-title: ImageAttributes.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Membuat salinan persis dari iniImageAttributes objek.
+title: "ImageAttributes.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Membuat salinan persis dari objek ImageAttributes ini."
 type: docs
 weight: 110
 url: /id/net/system.drawing.imaging/imageattributes/clone/
 ---
 ## ImageAttributes.Clone method
 
-Membuat salinan persis dari iniImageAttributes objek.
+Membuat salinan persis dari objek ImageAttributes ini.
 
 ```csharp
 public object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuImageAttributes objek yang dibuat kelas ini, dilemparkan sebagai objek.
+Objek ImageAttributes yang dibuat kelas ini, dikast sebagai objek.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

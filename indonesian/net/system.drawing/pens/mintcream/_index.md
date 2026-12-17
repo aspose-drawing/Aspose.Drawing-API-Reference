@@ -1,28 +1,28 @@
 ---
-title: Pens.MintCream
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat krim mintPen .
+title: "Pens.MintCream"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen krim mint."
 type: docs
 weight: 920
 url: /id/net/system.drawing/pens/mintcream/
 ---
 ## Pens.MintCream property
 
-Mendapat krim mintPen .
+Mendapatkan Pen krim mint.
 
 ```csharp
 public static Pen MintCream { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Krim mintPen .
+Pen krim mint.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

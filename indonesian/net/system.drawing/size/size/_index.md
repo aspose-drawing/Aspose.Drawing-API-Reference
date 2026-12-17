@@ -1,49 +1,49 @@
 ---
-title: Size.Size
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size konstruktor. Menginisialisasi instance baru dariSize struct dari yang ditentukanPoint .
+title: "Size.Size"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor Size. Menginisialisasi instance baru dari struct Size dari Point yang ditentukan"
 type: docs
 weight: 10
 url: /id/net/system.drawing/size/size/
 ---
 ## Size(Point) {#constructor_1}
 
-Menginisialisasi instance baru dari[`Size`](../) struct dari yang ditentukanPoint .
+Menginisialisasi instance baru dari struct [`Size`](../) dari Point yang ditentukan.
 
 ```csharp
 public Size(Point pt)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | Point | ItuPoint dari mana untuk menginisialisasi iniSize. |
+| pt | Point | Titik dari mana untuk menginisialisasi Size ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Size(int, int) {#constructor}
 
-Menginisialisasi instance baru dari[`Size`](../) struct dari dimensi yang ditentukan.
+Menginisialisasi instance baru dari struct [`Size`](../) dengan dimensi yang ditentukan.
 
 ```csharp
 public Size(int width, int height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| width | Int32 | Komponen lebar yang baruSize. |
-| height | Int32 | Komponen ketinggian yang baruSize. |
+| lebar | Int32 | Komponen lebar dari Size baru. |
+| tinggi | Int32 | Komponen tinggi dari Size baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

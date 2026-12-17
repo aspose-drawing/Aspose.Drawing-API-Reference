@@ -1,28 +1,28 @@
 ---
-title: Pens.Moccasin
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat moccasinPen .
+title: "Pens.Moccasin"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen moccasin."
 type: docs
 weight: 940
 url: /id/net/system.drawing/pens/moccasin/
 ---
 ## Pens.Moccasin property
 
-Mendapat moccasinPen .
+Mendapatkan Pen moccasin.
 
 ```csharp
 public static Pen Moccasin { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Sepatu sandalPen .
+Pen moccasin.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

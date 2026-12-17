@@ -1,24 +1,24 @@
 ---
-title: MetafileHeader.Bounds
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader Properti. Mendapat aRectangle yang membatasi yang terkaitMetafile .
+title: "MetafileHeader.Bounds"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetafileHeader. Mendapatkan Rectangle yang membatasi Metafile terkait."
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/metafileheader/bounds/
 ---
 ## MetafileHeader.Bounds property
 
-Mendapat a[`Rectangle`](../../../system.drawing/rectangle/) yang membatasi yang terkait[`Metafile`](../../metafile/) .
+Mendapatkan [`Rectangle`](../../../system.drawing/rectangle/) yang membatasi [`Metafile`](../../metafile/).
 
 ```csharp
 public Rectangle Bounds { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

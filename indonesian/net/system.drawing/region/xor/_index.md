@@ -1,90 +1,90 @@
 ---
-title: Region.Xor
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Memperbarui iniRegion ke serikat dikurangi persimpangan itu sendiri dengan yang ditentukanRectangleF struktur.
+title: "Region.Xor"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Memperbarui Region ini menjadi gabungan dikurangi irisan dirinya dengan struktur RectangleF yang ditentukan"
 type: docs
 weight: 190
 url: /id/net/system.drawing/region/xor/
 ---
 ## Xor(RectangleF) {#xor_2}
 
-Memperbarui iniRegion ke serikat dikurangi persimpangan itu sendiri dengan yang ditentukanRectangleF struktur.
+Memperbarui Region ini menjadi gabungan dikurangi irisan dirinya dengan struktur RectangleF yang ditentukan.
 
 ```csharp
 public void Xor(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ItuRectangleF struktur keGraphicsPath) dengan iniRegion. |
+| rect | RectangleF | Struktur RectangleF ke GraphicsPath) dengan Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Rectangle) {#xor_1}
 
-Memperbarui iniRegion ke serikat dikurangi persimpangan itu sendiri dengan the ditentukanRectangle struktur.
+Memperbarui Region ini menjadi gabungan dikurangi irisan dirinya dengan struktur Rectangle yang ditentukan.
 
 ```csharp
 public void Xor(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ItuRectangle struktur keXor dengan iniRegion. |
+| rect | Rectangle | Struktur Rectangle untuk Xor dengan Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(GraphicsPath) {#xor}
 
-Memperbarui iniRegion ke serikat dikurangi persimpangan itu sendiri dengan the ditentukanGraphicsPath .
+Memperbarui Region ini menjadi gabungan dikurangi irisan dirinya dengan GraphicsPath yang ditentukan.
 
 ```csharp
 public void Xor(GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | ItuGraphicsPath keXor dengan iniRegion. |
+| path | GraphicsPath | GraphicsPath untuk Xor dengan Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Region) {#xor_3}
 
-Memperbarui iniRegion ke serikat dikurangi persimpangan itu sendiri dengan the ditentukanRegion .
+Memperbarui Region ini menjadi gabungan dikurangi irisan dirinya dengan Region yang ditentukan.
 
 ```csharp
 public void Xor(Region region)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| region | Region | ItuRegion keXor dengan iniRegion. |
+| region | Region | Region untuk Xor dengan Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

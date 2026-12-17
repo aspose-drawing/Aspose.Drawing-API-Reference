@@ -1,24 +1,24 @@
 ---
-title: Font.Style
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font Properti. Mendapat informasi gaya untuk iniFont .
+title: "Font.Style"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Font. Mendapatkan informasi gaya untuk Font ini"
 type: docs
 weight: 140
 url: /id/net/system.drawing/font/style/
 ---
 ## Font.Style property
 
-Mendapat informasi gaya untuk iniFont .
+Mendapatkan informasi gaya untuk Font ini.
 
 ```csharp
 public FontStyle Style { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

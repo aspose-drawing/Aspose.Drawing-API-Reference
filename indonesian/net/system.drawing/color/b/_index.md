@@ -1,27 +1,27 @@
 ---
-title: Color.B
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapat nilai komponen biru iniColor struktur.
+title: "Color.B"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan nilai komponen biru dari struktur Color ini"
 type: docs
 weight: 1470
 url: /id/net/system.drawing/color/b/
 ---
 ## Color.B property
 
-Mendapat nilai komponen biru iniColor struktur.
+Mendapatkan nilai komponen biru dari struktur Color ini.
 
 ```csharp
 public byte B { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai komponen biru iniColor.
+Nilai komponen biru dari Color ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,55 +1,55 @@
 ---
-title: RectangleF.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Menentukan apakah yang ditentukanObject  sama dengan instance ini.
+title: "RectangleF.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Menentukan apakah Object yang ditentukan sama dengan instance ini"
 type: docs
 weight: 190
 url: /id/net/system.drawing/rectanglef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Menentukan apakah yang ditentukanObject , sama dengan instance ini.
+Menentukan apakah Objek yang ditentukan, sama dengan instance ini.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| obj | Object | ItuObject untuk membandingkan dengan contoh ini. |
+| obj | Object | Objek untuk dibandingkan dengan instance ini. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika ditentukanObject sama dengan contoh ini; jika tidak,`PALSU` .
+`true` jika Object yang ditentukan sama dengan instance ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(RectangleF) {#equals}
 
-Tes apakah lainnya[`RectangleF`](../) struktur memiliki lokasi dan ukuran yang sama ini[`RectangleF`](../) struktur.
+Menguji apakah struktur lain [`RectangleF`](../) memiliki lokasi dan ukuran yang sama dengan struktur [`RectangleF`](../) ini.
 
 ```csharp
 public bool Equals(RectangleF other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | other | RectangleF | Persegi panjang lain untuk diuji |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika lainnya[`RectangleF`](../) struktur dan properti X, Y, Lebar, dan Tingginya sama dengan properti yang sesuai dari ini[`RectangleF`](../) struktur; jika tidak,`PALSU` .
+Metode ini mengembalikan `true` jika struktur lain [`RectangleF`](../) dan properti X, Y, Width, serta Height‑nya sama dengan properti yang bersesuaian pada struktur [`RectangleF`](../) ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

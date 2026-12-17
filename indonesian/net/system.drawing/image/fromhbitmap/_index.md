@@ -1,32 +1,32 @@
 ---
-title: Image.FromHbitmap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Membuat aBitmap dari pegangan ke bitmap GDI.
+title: "Image.FromHbitmap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Image. Membuat Bitmap dari handle ke bitmap GDI"
 type: docs
 weight: 300
 url: /id/net/system.drawing/image/fromhbitmap/
 ---
 ## Image.FromHbitmap method
 
-Membuat aBitmap dari pegangan ke bitmap GDI.
+Membuat Bitmap dari handle ke bitmap GDI.
 
 ```csharp
 public static Bitmap FromHbitmap(IntPtr hbitmap)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| hbitmap | IntPtr | Pegangan bitmap GDI untuk membuatBitmap . |
+| hbitmap | IntPtr | Handle bitmap GDI yang digunakan untuk membuat Bitmap. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuBitmap metode ini menciptakan.
+Bitmap yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Bitmap](../../bitmap/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

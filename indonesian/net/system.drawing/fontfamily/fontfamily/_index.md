@@ -1,49 +1,49 @@
 ---
-title: FontFamily.FontFamily
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily konstruktor. Menginisialisasi instance baru dariFontFamily kelas dengan nama yang ditentukan.
+title: "FontFamily.FontFamily"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor FontFamily. Menginisialisasi instance baru dari kelas FontFamily dengan nama yang ditentukan"
 type: docs
 weight: 10
 url: /id/net/system.drawing/fontfamily/fontfamily/
 ---
 ## FontFamily(string) {#constructor}
 
-Menginisialisasi instance baru dari[`FontFamily`](../) kelas dengan nama yang ditentukan.
+Menginisialisasi instance baru dari kelas [`FontFamily`](../) dengan nama yang ditentukan.
 
 ```csharp
 public FontFamily(string name)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| name | String | Nama yang baru[`FontFamily`](../). |
+| name | String | Nama dari [`FontFamily`](../) yang baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FontFamily(string, FontCollection) {#constructor_1}
 
-Menginisialisasi instance baru dari[`FontFamily`](../) kelas.
+Menginisialisasi instance baru dari kelas [`FontFamily`](../).
 
 ```csharp
 public FontFamily(string name, FontCollection fontCollection)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| name | String | Nama keluarga font. |
+| nama | String | Nama keluarga font. |
 | fontCollection | FontCollection | Koleksi font. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontCollection](../../../system.drawing.text/fontcollection/)
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

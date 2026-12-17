@@ -1,7 +1,7 @@
 ---
-title: Color.Gainsboro
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFDCDCDC.
+title: "Color.Gainsboro"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mengambil warna yang didefinisikan sistem dengan nilai ARGB FFDCDCDC"
 type: docs
 weight: 470
 url: /id/net/system.drawing/color/gainsboro/
@@ -14,14 +14,14 @@ Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFDCDCDC.
 public static Color Gainsboro { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

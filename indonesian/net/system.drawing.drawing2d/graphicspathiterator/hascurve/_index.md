@@ -1,27 +1,27 @@
 ---
-title: GraphicsPathIterator.HasCurve
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPathIterator metode. Menunjukkan apakah jalur terkait dengan iniGraphicsPathIterator berisi kurva.
+title: "GraphicsPathIterator.HasCurve"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPathIterator. Menunjukkan apakah jalur yang terkait dengan GraphicsPathIterator ini mengandung kurva."
 type: docs
 weight: 70
 url: /id/net/system.drawing.drawing2d/graphicspathiterator/hascurve/
 ---
 ## GraphicsPathIterator.HasCurve method
 
-Menunjukkan apakah jalur terkait dengan ini[`GraphicsPathIterator`](../) berisi kurva.
+Menunjukkan apakah jalur yang terkait dengan [`GraphicsPathIterator`](../) ini mengandung kurva.
 
 ```csharp
 public bool HasCurve()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan true jika subpath saat ini berisi kurva; jika tidak, salah.
+Metode ini mengembalikan true jika subpath saat ini mengandung kurva; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPathIterator](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

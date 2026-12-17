@@ -1,9 +1,9 @@
 ---
-title: Enum GraphicsUnit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.GraphicsUnit enum. Menentukan satuan ukuran untuk data yang diberikan.
+title: "Enum GraphicsUnit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Enum System.Drawing.GraphicsUnit. Menentukan satuan ukuran untuk data yang diberikan."
 type: docs
-weight: 560
+weight: 550
 url: /id/net/system.drawing/graphicsunit/
 ---
 ## GraphicsUnit enumeration
@@ -16,7 +16,7 @@ public enum GraphicsUnit
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
 | World | `0` | Menentukan satuan sistem koordinat dunia sebagai satuan ukuran. |
 | Display | `1` | Menentukan satuan ukuran perangkat tampilan. Biasanya piksel untuk tampilan video, dan 1/100 inci untuk printer. |
@@ -26,9 +26,9 @@ public enum GraphicsUnit
 | Document | `5` | Menentukan satuan dokumen (1/300 inci) sebagai satuan ukuran. |
 | Millimeter | `6` | Menentukan milimeter sebagai satuan ukuran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

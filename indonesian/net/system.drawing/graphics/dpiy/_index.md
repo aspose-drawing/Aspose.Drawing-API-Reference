@@ -1,27 +1,27 @@
 ---
-title: Graphics.DpiY
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat resolusi vertikal dari iniGraphics .
+title: "Graphics.DpiY"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan resolusi vertikal dari Graphics ini"
 type: docs
 weight: 80
 url: /id/net/system.drawing/graphics/dpiy/
 ---
 ## Graphics.DpiY property
 
-Mendapat resolusi vertikal dari iniGraphics .
+Mendapatkan resolusi vertikal dari Graphics ini.
 
 ```csharp
 public float DpiY { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai, dalam titik per inci, untuk resolusi vertikal yang didukung oleh iniGraphics.
+Nilai, dalam dot per inci, untuk resolusi vertikal yang didukung oleh Graphics ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

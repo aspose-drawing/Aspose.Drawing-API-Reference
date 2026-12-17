@@ -1,28 +1,28 @@
 ---
-title: Metered.SetMeteredKey
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metered metode. Menetapkan kunci publik dan pribadi terukur
+title: "Metered.SetMeteredKey"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metered method. Menetapkan kunci publik dan privat yang diukur"
 type: docs
 weight: 30
 url: /id/net/aspose.drawing/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-Menetapkan kunci publik dan pribadi terukur
+Mengatur kunci publik dan privat yang bermeter.
 
 ```csharp
 public void SetMeteredKey(string publicKey, string privateKey)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | publicKey | String | kunci publik |
-| privateKey | String | kunci pribadi |
+| privateKey | String | kunci privat |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metered](../)
-* ruang nama [Aspose.Drawing](../../metered/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

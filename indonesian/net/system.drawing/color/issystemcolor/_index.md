@@ -1,27 +1,27 @@
 ---
-title: Color.IsSystemColor
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapat nilai yang menunjukkan apakah iniColor struktur adalah warna sistem. Warna sistem adalah warna yang digunakan dalam elemen tampilan Windows. Warna sistem diwakili oleh elemenKnownColor pencacahan.
+title: "Color.IsSystemColor"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan nilai yang menunjukkan apakah struktur Color ini adalah warna sistem. Warna sistem adalah warna yang digunakan dalam elemen tampilan Windows. Warna sistem direpresentasikan oleh elemen-elemen enumerasi KnownColor."
 type: docs
 weight: 1520
 url: /id/net/system.drawing/color/issystemcolor/
 ---
 ## Color.IsSystemColor property
 
-Mendapat nilai yang menunjukkan apakah iniColor struktur adalah warna sistem. Warna sistem adalah warna yang digunakan dalam elemen tampilan Windows. Warna sistem diwakili oleh elemen[`KnownColor`](../../knowncolor/) pencacahan.
+Mendapatkan nilai yang menunjukkan apakah struktur Color ini adalah warna sistem. Warna sistem adalah warna yang digunakan dalam elemen tampilan Windows. Warna sistem direpresentasikan oleh elemen-elemen dari enumerasi [`KnownColor`](../../knowncolor/).
 
 ```csharp
 public bool IsSystemColor { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`BENAR` jika iniColor dibuat dari warna sistem dengan menggunakan salah satu dariString) Metode atauKnownColor) metode; jika tidak,`PALSU` .
+`true` jika Color ini dibuat dari warna sistem dengan menggunakan metode String) atau metode KnownColor); jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

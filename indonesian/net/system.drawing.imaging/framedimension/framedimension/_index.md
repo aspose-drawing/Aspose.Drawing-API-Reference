@@ -1,27 +1,27 @@
 ---
-title: FrameDimension.FrameDimension
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FrameDimension konstruktor. Menginisialisasi instance baru dariFrameDimension kelas menggunakan struktur GUID yang ditentukan.
+title: "FrameDimension.FrameDimension"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor FrameDimension. Menginisialisasi instance baru dari kelas FrameDimension menggunakan struktur GUID yang ditentukan."
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/framedimension/framedimension/
 ---
 ## FrameDimension constructor
 
-Menginisialisasi instance baru dari[`FrameDimension`](../) kelas menggunakan struktur GUID yang ditentukan.
+Menginisialisasi instance baru dari kelas [`FrameDimension`](../) menggunakan struktur GUID yang ditentukan.
 
 ```csharp
 public FrameDimension(Guid guid)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| guid | Guid | Struktur GUID yang berisi GUID untuk iniFrameDimension obyek. |
+| guid | Guid | Struktur GUID yang berisi GUID untuk objek FrameDimension ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FrameDimension](../)
-* ruang nama [System.Drawing.Imaging](../../framedimension/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

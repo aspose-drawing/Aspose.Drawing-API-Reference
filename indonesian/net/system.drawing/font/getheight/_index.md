@@ -1,76 +1,76 @@
 ---
-title: Font.GetHeight
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font metode. Mengembalikan spasi baris dalam piksel dari font ini.
+title: "Font.GetHeight"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Font. Mengembalikan jarak baris dalam piksel untuk font ini"
 type: docs
 weight: 220
 url: /id/net/system.drawing/font/getheight/
 ---
 ## GetHeight() {#getheight}
 
-Mengembalikan spasi baris, dalam piksel, dari font ini.
+Mengembalikan jarak baris, dalam piksel, dari font ini.
 
 ```csharp
 public float GetHeight()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Penspasian baris, dalam piksel, dari font ini.
+Jarak baris, dalam piksel, dari font ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetHeight(Graphics) {#getheight_2}
 
-Mengembalikan spasi baris, dalam unit saat ini dari yang ditentukanGraphics , dari font ini.
+Mengembalikan jarak baris, dalam satuan saat ini dari Graphics yang ditentukan, dari font ini.
 
 ```csharp
 public float GetHeight(Graphics graphics)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| graphics | Graphics | AGraphics yang memegang resolusi vertikal, dalam titik per inci, perangkat tampilan serta pengaturan untuk unit halaman dan skala halaman. |
+| grafik | Graphics | Sebuah Graphics yang menyimpan resolusi vertikal, dalam titik per inci, dari perangkat tampilan serta pengaturan untuk satuan halaman dan skala halaman. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Penspasian baris, dalam piksel, dari font ini.
+Jarak baris, dalam piksel, dari font ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../../graphics/)
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetHeight(float) {#getheight_1}
 
-Mengembalikan tinggi, dalam piksel, dari iniFontsaat ditarik ke perangkat dengan resolusi vertikal yang ditentukan.
+Mengembalikan tinggi, dalam piksel, dari Font ini ketika digambar pada perangkat dengan resolusi vertikal yang ditentukan.
 
 ```csharp
 public float GetHeight(float dpi)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dpi | Single | Resolusi vertikal, dalam titik per inci, digunakan untuk menghitung tinggi font. |
+| dpi | Single | Resolusi vertikal, dalam titik per inci, yang digunakan untuk menghitung tinggi font. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Ketinggian, dalam piksel, dari iniFont.
+Tinggi, dalam piksel, dari Font ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

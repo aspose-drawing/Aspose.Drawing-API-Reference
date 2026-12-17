@@ -1,24 +1,24 @@
 ---
-title: HatchBrush.ForegroundColor
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: HatchBrush Properti. Mendapat warna garis penetasan yang digambar oleh iniHatchBrush objek.
+title: "HatchBrush.ForegroundColor"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti HatchBrush. Mendapatkan warna garis hatch yang digambar oleh objek HatchBrush ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing.drawing2d/hatchbrush/foregroundcolor/
 ---
 ## HatchBrush.ForegroundColor property
 
-Mendapat warna garis penetasan yang digambar oleh iniHatchBrush objek.
+Mendapatkan warna garis hatch yang digambar oleh objek HatchBrush ini.
 
 ```csharp
 public Color ForegroundColor { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../hatchbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,90 +1,90 @@
 ---
-title: Region.Exclude
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Memperbarui iniRegion berisi hanya bagian interiornya yang tidak bersinggungan dengan yang ditentukanRectangleF struktur.
+title: "Region.Exclude"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Memperbarui Region ini sehingga hanya berisi bagian interiornya yang tidak beririsan dengan struktur RectangleF yang ditentukan"
 type: docs
 weight: 60
 url: /id/net/system.drawing/region/exclude/
 ---
 ## Exclude(RectangleF) {#exclude_2}
 
-Memperbarui iniRegion berisi hanya bagian interiornya yang tidak bersinggungan dengan yang ditentukanRectangleF struktur.
+Memperbarui Region ini untuk berisi hanya bagian interiornya yang tidak berpotongan dengan struktur RectangleF yang ditentukan.
 
 ```csharp
 public void Exclude(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ItuRectangleF struktur untuk dikecualikan dari iniRegion. |
+| rect | RectangleF | Struktur RectangleF untuk dikecualikan dari Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Rectangle) {#exclude_1}
 
-Memperbarui iniRegion berisi hanya bagian interiornya yang tidak berpotongan dengan yang ditentukanRectangle struktur.
+Memperbarui Region ini untuk berisi hanya bagian interiornya yang tidak berpotongan dengan struktur Rectangle yang ditentukan.
 
 ```csharp
 public void Exclude(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ItuRectangle struktur untuk dikecualikan dari iniRegion. |
+| rect | Rectangle | Struktur Rectangle untuk dikecualikan dari Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(GraphicsPath) {#exclude}
 
-Memperbarui iniRegion berisi hanya bagian interiornya yang tidak bersinggungan dengan yang ditentukanGraphicsPath .
+Memperbarui Region ini untuk berisi hanya bagian interiornya yang tidak berpotongan dengan GraphicsPath yang ditentukan.
 
 ```csharp
 public void Exclude(GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | ItuGraphicsPath untuk mengecualikan dari iniRegion. |
+| path | GraphicsPath | GraphicsPath untuk dikecualikan dari Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Region) {#exclude_3}
 
-Memperbarui iniRegion berisi hanya bagian interiornya yang tidak berpotongan dengan yang ditentukanRegion .
+Memperbarui Region ini untuk berisi hanya bagian interiornya yang tidak berpotongan dengan Region yang ditentukan.
 
 ```csharp
 public void Exclude(Region region)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| region | Region | ItuRegion untuk mengecualikan dari iniRegion. |
+| region | Region | Region untuk dikecualikan dari Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

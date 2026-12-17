@@ -1,49 +1,49 @@
 ---
-title: Matrix.Multiply
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix metode. Kalikan iniMatrix dengan matriks yang ditentukan dalammatrix parameter dengan menambahkan yang ditentukanMatrix .
+title: "Matrix.Multiply"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Matrix. Mengalikan Matrix ini dengan matriks yang ditentukan dalam parameter matrix dengan menambahkan Matrix yang ditentukan di depan."
 type: docs
 weight: 100
 url: /id/net/system.drawing.drawing2d/matrix/multiply/
 ---
 ## Multiply(Matrix) {#multiply}
 
-Kalikan iniMatrix dengan matriks yang ditentukan dalam*matrix* parameter, dengan menambahkan yang ditentukanMatrix .
+Mengalikan Matrix ini dengan matriks yang ditentukan dalam parameter *matrix*, dengan menambahkan Matrix yang ditentukan di depan.
 
 ```csharp
 public void Multiply(Matrix matrix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | ItuMatrix dengan mana iniMatrix adalah untuk dikalikan. |
+| matrix | Matrix | Matrix yang akan digunakan untuk mengalikan Matrix ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Multiply(Matrix, MatrixOrder) {#multiply_1}
 
-Kalikan iniMatrix dengan matriks yang ditentukan dalam*matrix* parameter, dan dalam urutan yang ditentukan dalam*order* parameter.
+Mengalikan Matrix ini dengan matriks yang ditentukan dalam parameter *matrix*, dan dalam urutan yang ditentukan dalam parameter *order*.
 
 ```csharp
 public void Multiply(Matrix matrix, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | ItuMatrix dengan mana iniMatrix adalah untuk dikalikan. |
-| order | MatrixOrder | ItuMatrixOrder yang mewakili urutan perkalian. |
+| matrix | Matrix | Matrix yang akan digunakan untuk mengalikan Matrix ini. |
+| urutan | MatrixOrder | MatrixOrder yang mewakili urutan perkalian. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

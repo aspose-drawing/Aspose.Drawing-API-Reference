@@ -1,32 +1,32 @@
 ---
-title: Image.GetFrameCount
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Mengembalikan jumlah bingkai dari dimensi yang ditentukan.
+title: "Image.GetFrameCount"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Image. Mengembalikan jumlah frame dari dimensi yang ditentukan."
 type: docs
 weight: 210
 url: /id/net/system.drawing/image/getframecount/
 ---
 ## Image.GetFrameCount method
 
-Mengembalikan jumlah bingkai dari dimensi yang ditentukan.
+Mengembalikan jumlah frame dari dimensi yang ditentukan.
 
 ```csharp
 public int GetFrameCount(FrameDimension dimension)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dimension | FrameDimension | AFrameDimension yang menentukan identitas jenis dimensi. |
+| dimension | FrameDimension | Sebuah FrameDimension yang menentukan identitas tipe dimensi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Jumlah bingkai dalam dimensi yang ditentukan.
+Jumlah frame dalam dimensi yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FrameDimension](../../../system.drawing.imaging/framedimension/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

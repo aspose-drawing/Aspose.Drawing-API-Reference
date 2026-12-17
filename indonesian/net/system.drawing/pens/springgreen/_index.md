@@ -1,28 +1,28 @@
 ---
-title: Pens.SpringGreen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat musim semi hijauPen .
+title: "Pens.SpringGreen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen hijau musim semi"
 type: docs
 weight: 1280
 url: /id/net/system.drawing/pens/springgreen/
 ---
 ## Pens.SpringGreen property
 
-Mendapat musim semi hijauPen .
+Mendapatkan Pen berwarna hijau semi.
 
 ```csharp
 public static Pen SpringGreen { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Musim semi hijauPen .
+Pen hijau musim semi.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

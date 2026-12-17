@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkRed
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat warna merah tuaPen .
+title: "Pens.DarkRed"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen merah tua."
 type: docs
 weight: 320
 url: /id/net/system.drawing/pens/darkred/
 ---
 ## Pens.DarkRed property
 
-Mendapat warna merah tuaPen .
+Mendapatkan pena merah gelap.
 
 ```csharp
 public static Pen DarkRed { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Merah tuaPen .
+Pen merah tua.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

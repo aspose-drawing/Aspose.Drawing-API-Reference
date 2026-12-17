@@ -1,28 +1,28 @@
 ---
-title: Graphics.Clear
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menghapus seluruh permukaan gambar dan mengisinya dengan warna latar yang ditentukan.
+title: "Graphics.Clear"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menghapus seluruh permukaan gambar dan mengisinya dengan warna latar belakang yang ditentukan."
 type: docs
 weight: 230
 url: /id/net/system.drawing/graphics/clear/
 ---
 ## Graphics.Clear method
 
-Menghapus seluruh permukaan gambar dan mengisinya dengan warna latar yang ditentukan.
+Menghapus seluruh permukaan gambar dan mengisinya dengan warna latar belakang yang ditentukan.
 
 ```csharp
 public void Clear(Color color)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| color | Color | Struktur warna yang mewakili warna latar belakang permukaan gambar. |
+| warna | Color | Struktur Color yang mewakili warna latar belakang permukaan gambar. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

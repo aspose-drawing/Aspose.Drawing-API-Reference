@@ -1,7 +1,7 @@
 ---
-title: PrinterResolution.PrinterResolution
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrinterResolution konstruktor. Konstruktor default.
+title: "PrinterResolution.PrinterResolution"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor PrinterResolution. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing.printing/printerresolution/printerresolution/
@@ -14,10 +14,10 @@ Konstruktor default.
 public PrinterResolution()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrinterResolution](../)
-* ruang nama [System.Drawing.Printing](../../printerresolution/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printerresolution/)
+* assembly [Aspose.Drawing](../../../)
 
 

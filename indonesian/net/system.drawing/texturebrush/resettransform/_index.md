@@ -1,23 +1,23 @@
 ---
-title: TextureBrush.ResetTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: TextureBrush metode. Mereset properti Transform iniTextureBrush menolak identitas.
+title: "TextureBrush.ResetTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode TextureBrush. Mengatur ulang properti Transform dari objek TextureBrush ini ke identitas"
 type: docs
 weight: 70
 url: /id/net/system.drawing/texturebrush/resettransform/
 ---
 ## TextureBrush.ResetTransform method
 
-Mereset properti Transform iniTextureBrush menolak identitas.
+Mengatur ulang properti Transform dari objek TextureBrush ini ke identitas.
 
 ```csharp
 public void ResetTransform()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

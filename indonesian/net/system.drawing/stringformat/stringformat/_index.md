@@ -1,86 +1,86 @@
 ---
-title: StringFormat.StringFormat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat konstruktor. Menginisialisasi instance baru dariStringFormat kelas.
+title: "StringFormat.StringFormat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor StringFormat. Menginisialisasi sebuah instance baru dari kelas StringFormat"
 type: docs
 weight: 10
 url: /id/net/system.drawing/stringformat/stringformat/
 ---
 ## StringFormat() {#constructor}
 
-Menginisialisasi instance baru dari[`StringFormat`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`StringFormat`](../).
 
 ```csharp
 public StringFormat()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormat) {#constructor_1}
 
-Menginisialisasi instance baru dari[`StringFormat`](../) class dari yang ditentukan yang adaStringFormat objek.
+Menginisialisasi sebuah instance baru dari kelas [`StringFormat`](../) dari objek StringFormat yang sudah ada yang ditentukan.
 
 ```csharp
 public StringFormat(StringFormat format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| format | StringFormat | ItuStringFormat object untuk menginisialisasi yang baruStringFormat obyek. |
+| format | StringFormat | Objek StringFormat yang akan digunakan untuk menginisialisasi objek StringFormat baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormatFlags, int) {#constructor_3}
 
-Menginisialisasi instance baru dari[`StringFormat`](../) kelas dengan yang ditentukan[`StringFormatFlags`](../../stringformatflags/) pencacahan dan bahasa.
+Menginisialisasi sebuah instance baru dari kelas [`StringFormat`](../) dengan enumerasi [`StringFormatFlags`](../../stringformatflags/) dan bahasa yang ditentukan.
 
 ```csharp
 public StringFormat(StringFormatFlags options, int language)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| options | StringFormatFlags | Itu[`StringFormatFlags`](../../stringformatflags/) enumerasi untuk yang baru[`StringFormat`](../) obyek. |
-| language | Int32 | Nilai yang menunjukkan bahasa teks. |
+| options | StringFormatFlags | Enumerasi [`StringFormatFlags`](../../stringformatflags/) untuk objek [`StringFormat`](../) yang baru. |
+| bahasa | Int32 | Nilai yang menunjukkan bahasa teks. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [StringFormatFlags](../../stringformatflags/)
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormatFlags) {#constructor_2}
 
-Menginisialisasi instance baru dari[`StringFormat`](../)kelas dengan yang ditentukan StringFormatFlags pencacahan.
+Menginisialisasi sebuah instance baru dari kelas [`StringFormat`](../) dengan enumerasi StringFormatFlags yang ditentukan.
 
 ```csharp
 public StringFormat(StringFormatFlags options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| options | StringFormatFlags | ItuStringFormatFlags pencacahan untuk new StringFormat obyek. |
+| opsi | StringFormatFlags | Enumerasi StringFormatFlags untuk objek StringFormat yang baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [StringFormatFlags](../../stringformatflags/)
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

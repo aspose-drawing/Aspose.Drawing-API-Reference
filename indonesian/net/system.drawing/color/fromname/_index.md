@@ -1,31 +1,31 @@
 ---
-title: Color.FromName
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Membuat aColor struktur dari nama yang ditentukan dari warna yang telah ditentukan.
+title: "Color.FromName"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Color metode. Membuat struktur Color dari nama yang ditentukan dari warna yang telah didefinisikan sebelumnya"
 type: docs
 weight: 1450
 url: /id/net/system.drawing/color/fromname/
 ---
 ## Color.FromName method
 
-Membuat aColor struktur dari nama yang ditentukan dari warna yang telah ditentukan.
+Membuat struktur Color dari nama warna yang telah ditentukan.
 
 ```csharp
 public static Color FromName(string name)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| name | String | String yang merupakan nama dari warna yang telah ditentukan. Nama yang valid sama dengan nama elemen elemenKnownColor pencacahan. |
+| nama | String | String yang merupakan nama warna yang telah ditentukan sebelumnya. Nama yang valid sama dengan nama elemen dari enumerasi KnownColor. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuColor yang dibuat oleh metode ini.
+Color yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

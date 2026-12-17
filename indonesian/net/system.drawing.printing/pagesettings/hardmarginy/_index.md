@@ -1,27 +1,27 @@
 ---
-title: PageSettings.HardMarginY
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PageSettings Properti. Mendapat koordinat y dalam seperseratus inci dari margin keras di bagian atas halaman.
+title: "PageSettings.HardMarginY"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PageSettings. Mendapatkan koordinat y dalam satu per seratus inci dari margin keras di bagian atas halaman."
 type: docs
 weight: 40
 url: /id/net/system.drawing.printing/pagesettings/hardmarginy/
 ---
 ## PageSettings.HardMarginY property
 
-Mendapat koordinat y, dalam seperseratus inci, dari margin keras di bagian atas halaman.
+Mendapatkan koordinat y, dalam satuan per seratus inci, dari margin keras di bagian atas halaman.
 
 ```csharp
 public float HardMarginY { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koordinat y, dalam seperseratus inci, dari margin keras di bagian atas halaman.
+Koordinat y, dalam satu per seratus inci, dari margin keras di bagian atas halaman.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PageSettings](../)
-* ruang nama [System.Drawing.Printing](../../pagesettings/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

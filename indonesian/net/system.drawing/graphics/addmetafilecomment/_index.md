@@ -1,27 +1,27 @@
 ---
-title: Graphics.AddMetafileComment
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menambahkan komentar ke arusMetafile .
+title: "Graphics.AddMetafileComment"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menambahkan komentar ke Metafile saat ini."
 type: docs
 weight: 210
 url: /id/net/system.drawing/graphics/addmetafilecomment/
 ---
 ## Graphics.AddMetafileComment method
 
-Menambahkan komentar ke arusMetafile .
+Menambahkan komentar ke Metafile saat ini.
 
 ```csharp
 public void AddMetafileComment(byte[] data)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | data | Byte[] | Array byte yang berisi komentar. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

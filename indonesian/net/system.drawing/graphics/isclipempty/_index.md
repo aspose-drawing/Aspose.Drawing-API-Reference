@@ -1,27 +1,27 @@
 ---
-title: Graphics.IsClipEmpty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat nilai yang menunjukkan apakah wilayah kliping iniGraphics kosong.
+title: "Graphics.IsClipEmpty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan nilai yang menunjukkan apakah wilayah kliping dari Graphics ini kosong"
 type: docs
 weight: 100
 url: /id/net/system.drawing/graphics/isclipempty/
 ---
 ## Graphics.IsClipEmpty property
 
-Mendapat nilai yang menunjukkan apakah wilayah kliping iniGraphics kosong.
+Mendapatkan nilai yang menunjukkan apakah wilayah pemotongan dari Graphics ini kosong.
 
 ```csharp
 public bool IsClipEmpty { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`BENAR` jika wilayah kliping iniGraphics kosong; jika tidak,`PALSU` .
+`true` jika wilayah kliping dari Graphics ini kosong; sebaliknya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

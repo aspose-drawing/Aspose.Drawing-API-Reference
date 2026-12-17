@@ -1,14 +1,14 @@
 ---
-title: Enum WarpMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.WarpMode enum. Menentukan jenis transformasi warp yang diterapkan di aWarp metode.
+title: "Enum WarpMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.DrawingD2.WarpMode enum. Menentukan jenis transformasi warp yang diterapkan dalam metode Warp"
 type: docs
-weight: 470
+weight: 460
 url: /id/net/system.drawing.drawing2d/warpmode/
 ---
 ## WarpMode enumeration
 
-Menentukan jenis transformasi warp yang diterapkan di aWarp metode.
+Menyatakan jenis transformasi warp yang diterapkan dalam metode Warp.
 
 ```csharp
 public enum WarpMode
@@ -16,14 +16,14 @@ public enum WarpMode
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| Perspective | `0` | Menentukan warp perspektif. |
-| Bilinear | `1` | Menentukan bilinear warp. |
+| Perspective | `0` | Menyatakan warp perspektif. |
+| Bilinear | `1` | Menyatakan warp bilinear. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Graphics.VisibleClipBounds
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat persegi panjang pembatas dari wilayah kliping yang terlihat dari iniGraphics .
+title: "Graphics.VisibleClipBounds"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan persegi panjang pembatas dari wilayah pemotongan yang terlihat pada Graphics ini"
 type: docs
 weight: 200
 url: /id/net/system.drawing/graphics/visibleclipbounds/
 ---
 ## Graphics.VisibleClipBounds property
 
-Mendapat persegi panjang pembatas dari wilayah kliping yang terlihat dari iniGraphics .
+Mendapatkan persegi panjang pembatas dari wilayah pemotongan yang terlihat pada Graphics ini.
 
 ```csharp
 public RectangleF VisibleClipBounds { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-ARectangleF struktur yang mewakili persegi panjang pembatas untuk wilayah kliping yang terlihat iniGraphics .
+Struktur RectangleF yang mewakili persegi panjang pembatas untuk wilayah pemotongan yang terlihat pada Graphics ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

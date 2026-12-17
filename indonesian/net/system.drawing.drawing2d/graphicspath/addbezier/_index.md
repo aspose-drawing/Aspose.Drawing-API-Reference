@@ -1,45 +1,45 @@
 ---
-title: GraphicsPath.AddBezier
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan kurva Bézier kubik ke angka saat ini.
+title: "GraphicsPath.AddBezier"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan kurva Bézier kubik ke figur saat ini"
 type: docs
 weight: 80
 url: /id/net/system.drawing.drawing2d/graphicspath/addbezier/
 ---
 ## AddBezier(PointF, PointF, PointF, PointF) {#addbezier_1}
 
-Menambahkan kurva Bézier kubik ke angka saat ini.
+Menambahkan kurva Bézier kubik ke figure saat ini.
 
 ```csharp
 public void AddBezier(PointF pt1, PointF pt2, PointF pt3, PointF pt4)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt1 | PointF | PointF yang mewakili titik awal kurva. |
-| pt2 | PointF | PointF yang mewakili titik kontrol pertama untuk kurva. |
-| pt3 | PointF | PointF yang mewakili titik kontrol kedua untuk kurva. |
-| pt4 | PointF | PointF yang mewakili titik akhir kurva. |
+| pt1 | PointF | Sebuah PointF yang mewakili titik awal kurva. |
+| pt2 | PointF | Sebuah PointF yang mewakili titik kontrol pertama untuk kurva. |
+| pt3 | PointF | Sebuah PointF yang mewakili titik kontrol kedua untuk kurva. |
+| pt4 | PointF | Sebuah PointF yang mewakili titik akhir kurva. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddBezier(float, float, float, float, float, float, float, float) {#addbezier}
 
-Menambahkan kurva Bézier kubik ke angka saat ini.
+Menambahkan kurva Bézier kubik ke figure saat ini.
 
 ```csharp
 public void AddBezier(float x1, float y1, float x2, float y2, float x3, float y3, float x4, 
     float y4)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | x1 | Single | Koordinat x dari titik awal kurva. |
 | y1 | Single | Koordinat y dari titik awal kurva. |
@@ -47,13 +47,13 @@ public void AddBezier(float x1, float y1, float x2, float y2, float x3, float y3
 | y2 | Single | Koordinat y dari titik kontrol pertama untuk kurva. |
 | x3 | Single | Koordinat x dari titik kontrol kedua untuk kurva. |
 | y3 | Single | Koordinat y dari titik kontrol kedua untuk kurva. |
-| x4 | Single | Koordinat x titik akhir kurva. |
+| x4 | Single | Koordinat x dari titik akhir kurva. |
 | y4 | Single | Koordinat y dari titik akhir kurva. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

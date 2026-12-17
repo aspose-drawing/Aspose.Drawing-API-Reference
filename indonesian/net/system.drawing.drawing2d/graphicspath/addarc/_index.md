@@ -1,55 +1,55 @@
 ---
-title: GraphicsPath.AddArc
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan busur elips ke angka saat ini.
+title: "GraphicsPath.AddArc"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan busur elips ke figur saat ini."
 type: docs
 weight: 70
 url: /id/net/system.drawing.drawing2d/graphicspath/addarc/
 ---
 ## AddArc(RectangleF, float, float) {#addarc_1}
 
-Menambahkan busur elips ke angka saat ini.
+Menambahkan busur elips ke figure saat ini.
 
 ```csharp
 public void AddArc(RectangleF rect, float startAngle, float sweepAngle)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF yang merepresentasikan batas persegi panjang elips tempat busur diambil. |
+| rect | RectangleF | Sebuah RectangleF yang mewakili batas persegi panjang elips tempat busur diambil. |
 | startAngle | Single | Sudut awal busur, diukur dalam derajat searah jarum jam dari sumbu x. |
 | sweepAngle | Single | Sudut antara startAngle dan akhir busur. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddArc(float, float, float, float, float, float) {#addarc}
 
-Menambahkan busur elips ke angka saat ini.
+Menambahkan busur elips ke figure saat ini.
 
 ```csharp
 public void AddArc(float x, float y, float width, float height, float startAngle, float sweepAngle)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | x | Single | Koordinat x. |
 | y | Single | Koordinat y. |
-| width | Single | Lebar. |
-| height | Single | Ketinggian. |
+| lebar | Single | Lebar. |
+| tinggi | Single | Tinggi. |
 | startAngle | Single | Sudut awal. |
 | sweepAngle | Single | Sudut sapuan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

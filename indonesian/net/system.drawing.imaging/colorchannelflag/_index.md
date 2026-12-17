@@ -1,14 +1,14 @@
 ---
-title: Enum ColorChannelFlag
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Imaging.ColorChannelFlag enum. Menentukan masingmasing saluran dalam ruang warna CMYK sian magenta kuning hitam. Pencacahan ini digunakan olehSetOutputChannel metode.
+title: "Enum ColorChannelFlag"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Imaging.ColorChannelFlag enum. Menentukan saluran individual dalam ruang warna CMYK cyan magenta yellow black. Enumerasi ini digunakan oleh metode SetOutputChannel."
 type: docs
-weight: 620
+weight: 610
 url: /id/net/system.drawing.imaging/colorchannelflag/
 ---
 ## ColorChannelFlag enumeration
 
-Menentukan masing-masing saluran dalam ruang warna CMYK (sian, magenta, kuning, hitam). Pencacahan ini digunakan oleh[`SetOutputChannel`](../imageattributes/setoutputchannel/) metode.
+Menentukan saluran individual dalam ruang warna CMYK (cyan, magenta, yellow, black). Enumerasi ini digunakan oleh metode [`SetOutputChannel`](../imageattributes/setoutputchannel/).
 
 ```csharp
 public enum ColorChannelFlag
@@ -16,17 +16,17 @@ public enum ColorChannelFlag
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
 | ColorChannelC | `0` | Saluran warna cyan. |
 | ColorChannelM | `1` | Saluran warna magenta. |
 | ColorChannelY | `2` | Saluran warna kuning. |
 | ColorChannelK | `3` | Saluran warna hitam. |
-| ColorChannelLast | `4` | Saluran yang dipilih terakhir harus digunakan. |
+| ColorChannelLast | `4` | Saluran terakhir yang dipilih harus digunakan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

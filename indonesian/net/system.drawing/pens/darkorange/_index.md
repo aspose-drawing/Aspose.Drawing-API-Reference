@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkOrange
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat warna oranye tuaPen .
+title: "Pens.DarkOrange"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen oranye gelap"
 type: docs
 weight: 300
 url: /id/net/system.drawing/pens/darkorange/
 ---
 ## Pens.DarkOrange property
 
-Mendapat warna oranye tuaPen .
+Mendapatkan pena oranye gelap.
 
 ```csharp
 public static Pen DarkOrange { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Oranye gelapPen .
+Pen oranye gelap.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

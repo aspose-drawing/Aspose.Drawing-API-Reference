@@ -1,24 +1,24 @@
 ---
-title: CustomLineCap.StrokeJoin
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: CustomLineCap Properti. Mendapat atau menyetelLineJoin pencacahan yang menentukan bagaimana baris yang compose iniCustomLineCap objek digabungkan.
+title: "CustomLineCap.StrokeJoin"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti CustomLineCap. Mendapatkan atau mengatur enumerasi LineJoin yang menentukan bagaimana garis-garis yang membentuk objek CustomLineCap ini digabungkan."
 type: docs
 weight: 40
 url: /id/net/system.drawing.drawing2d/customlinecap/strokejoin/
 ---
 ## CustomLineCap.StrokeJoin property
 
-Mendapat atau menyetelLineJoin pencacahan yang menentukan bagaimana baris yang compose iniCustomLineCap objek digabungkan.
+Mendapatkan atau mengatur enumerasi LineJoin yang menentukan bagaimana garis-garis yang menyusun objek CustomLineCap ini digabungkan.
 
 ```csharp
 public LineJoin StrokeJoin { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [LineJoin](../../linejoin/)
 * class [CustomLineCap](../)
-* ruang nama [System.Drawing.Drawing2D](../../customlinecap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

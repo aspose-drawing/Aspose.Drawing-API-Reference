@@ -1,27 +1,27 @@
 ---
-title: GraphicsPath.PointCount
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath Properti. Mendapat jumlah elemen diPathPoints atauPathTypes larik.
+title: "GraphicsPath.PointCount"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "GraphicsPath property. Mendapatkan jumlah elemen dalam array PathPoints atau PathTypes."
 type: docs
 weight: 60
 url: /id/net/system.drawing.drawing2d/graphicspath/pointcount/
 ---
 ## GraphicsPath.PointCount property
 
-Mendapat jumlah elemen diPathPoints atauPathTypes larik.
+Mendapatkan jumlah elemen dalam array PathPoints atau PathTypes.
 
 ```csharp
 public int PointCount { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Bilangan bulat yang menentukan jumlah elemen dalamPathPoints or ituPathTypes Himpunan.
+Sebuah integer yang menentukan jumlah elemen dalam array PathPoints atau PathTypes.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

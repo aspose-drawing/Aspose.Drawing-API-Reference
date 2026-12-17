@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumSlateBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat slate berwarna biruPen .
+title: "Pens.MediumSlateBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen biru batu tulis sedang"
 type: docs
 weight: 870
 url: /id/net/system.drawing/pens/mediumslateblue/
 ---
 ## Pens.MediumSlateBlue property
 
-Mendapat slate berwarna biruPen .
+Mendapatkan Pen medium slate blue.
 
 ```csharp
 public static Pen MediumSlateBlue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Batu tulis sedang berwarna biruPen .
+Pen biru batu tulis sedang.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

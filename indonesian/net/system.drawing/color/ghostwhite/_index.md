@@ -1,7 +1,7 @@
 ---
-title: Color.GhostWhite
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFF8F8FF.
+title: "Color.GhostWhite"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem dengan nilai ARGB FFF8F8FF"
 type: docs
 weight: 480
 url: /id/net/system.drawing/color/ghostwhite/
@@ -14,14 +14,14 @@ Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFF8F8FF.
 public static Color GhostWhite { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

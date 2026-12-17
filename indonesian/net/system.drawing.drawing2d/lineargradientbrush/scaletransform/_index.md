@@ -1,51 +1,51 @@
 ---
-title: LinearGradientBrush.ScaleTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush metode. Menskalakan transformasi geometris lokal dengan jumlah yang ditentukan. Metode ini menambahkan matriks skala ke transformasi.
+title: "LinearGradientBrush.ScaleTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode LinearGradientBrush. Menskalakan transformasi geometris lokal sebesar jumlah yang ditentukan. Metode ini menambahkan matrix skala ke depan transformasi."
 type: docs
 weight: 130
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/scaletransform/
 ---
 ## ScaleTransform(float, float) {#scaletransform}
 
-Menskalakan transformasi geometris lokal dengan jumlah yang ditentukan. Metode ini menambahkan matriks skala ke transformasi.
+Menskala transformasi geometris lokal dengan jumlah yang ditentukan. Metode ini menambahkan matriks skala ke depan transformasi.
 
 ```csharp
 public void ScaleTransform(float sx, float sy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sx | Single | Jumlah yang digunakan untuk menskalakan transformasi dalam arah sumbu x. |
-| sy | Single | Jumlah yang digunakan untuk menskalakan transformasi dalam arah sumbu y. |
+| sx | Single | Jumlah skala transformasi pada arah sumbu x. |
+| sy | Single | Jumlah skala transformasi pada arah sumbu y. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ScaleTransform(float, float, MatrixOrder) {#scaletransform_1}
 
-Menskalakan transformasi geometris lokal dengan jumlah yang ditentukan dalam urutan yang ditentukan.
+Menskalakan transformasi geometrik lokal dengan jumlah yang ditentukan dalam urutan yang ditentukan.
 
 ```csharp
 public void ScaleTransform(float sx, float sy, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sx | Single | Jumlah yang digunakan untuk menskalakan transformasi dalam arah sumbu x. |
-| sy | Single | Jumlah yang digunakan untuk menskalakan transformasi dalam arah sumbu y. |
-| order | MatrixOrder | AMatrixOrder yang menentukan apakah akan menambahkan atau menambahkan matriks penskalaan. |
+| sx | Single | Jumlah skala transformasi pada arah sumbu x. |
+| sy | Single | Jumlah skala transformasi pada arah sumbu y. |
+| urutan | MatrixOrder | Sebuah MatrixOrder yang menentukan apakah akan menambahkan (append) atau menempatkan di depan (prepend) matriks skala. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

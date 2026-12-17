@@ -1,81 +1,81 @@
 ---
-title: Rectangle.Contains
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Menentukan apakah titik yang ditentukan terkandung di dalamnyaRectangle struktur.
+title: "Rectangle.Contains"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Menentukan apakah titik yang ditentukan berada di dalam struktur Rectangle ini."
 type: docs
 weight: 210
 url: /id/net/system.drawing/rectangle/contains/
 ---
 ## Contains(int, int) {#contains}
 
-Menentukan apakah titik yang ditentukan terkandung di dalamnyaRectangle struktur.
+Menentukan apakah titik yang ditentukan berada di dalam struktur Rectangle ini.
 
 ```csharp
 public bool Contains(int x, int y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | x | Int32 | Koordinat x dari titik yang akan diuji. |
 | y | Int32 | Koordinat y dari titik yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika titik ditentukan oleh*x* Dan*y* terkandung di dalamnyaRectangle struktur ; jika tidak`PALSU` .
+Metode ini mengembalikan `true` jika titik yang didefinisikan oleh *x* dan *y* berada di dalam struktur Rectangle ini; jika tidak `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(Point) {#contains_1}
 
-Menentukan apakah titik yang ditentukan terkandung di dalamnyaRectangle struktur.
+Menentukan apakah titik yang ditentukan berada di dalam struktur Rectangle ini.
 
 ```csharp
 public bool Contains(Point pt)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | Point | ItuPoint untuk mengetes. |
+| pt | Point | Point yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika titik diwakili oleh*pt* terkandung di dalamnyaRectangle struktur; jika tidak`PALSU` .
+Metode ini mengembalikan `true` jika titik yang direpresentasikan oleh *pt* berada di dalam struktur Rectangle ini; jika tidak `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(Rectangle) {#contains_2}
 
-Menentukan apakah wilayah persegi panjang diwakili oleh*rect* seluruhnya terkandung dalam wilayah persegi panjang yang diwakili oleh ini[`Rectangle`](../) .
+Menentukan apakah wilayah persegi panjang yang direpresentasikan oleh *rect* sepenuhnya berada di dalam wilayah persegi panjang yang direpresentasikan oleh [`Rectangle`](../) ini.
 
 ```csharp
 public bool Contains(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | Itu[`Rectangle`](../) untuk mengetes. |
+| rect | Rectangle | [`Rectangle`](../) yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika persegi panjang diwakili oleh*rect* seluruhnya terkandung dalam wilayah persegi panjang yang diwakili oleh ini[`Rectangle`](../) ; jika tidak`PALSU`.
+Metode ini mengembalikan `true` jika persegi panjang yang direpresentasikan oleh *rect* sepenuhnya berada di dalam wilayah persegi panjang yang direpresentasikan oleh [`Rectangle`](../) ini; jika tidak `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

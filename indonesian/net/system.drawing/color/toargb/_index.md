@@ -1,27 +1,27 @@
 ---
-title: Color.ToArgb
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Mendapat nilai ARGB 32bit dari struktur Warna ini.
+title: "Color.ToArgb"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Mendapatkan nilai ARGB 32‑bit dari struktur Color ini"
 type: docs
 weight: 1600
 url: /id/net/system.drawing/color/toargb/
 ---
 ## Color.ToArgb method
 
-Mendapat nilai ARGB 32-bit dari struktur Warna ini.
+Mendapatkan nilai ARGB 32-bit dari struktur Color ini.
 
 ```csharp
 public int ToArgb()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai ARGB 32-bit dari Warna ini.
+Nilai ARGB 32‑bit dari Color ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

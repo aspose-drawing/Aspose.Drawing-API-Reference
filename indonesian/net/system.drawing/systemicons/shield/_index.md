@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Shield
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemIcons Properti. Mendapat objek Ikon yang berisi ikon perisai.
+title: "SystemIcons.Shield"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemIcons. Mendapatkan objek Icon yang berisi ikon perisai"
 type: docs
 weight: 90
 url: /id/net/system.drawing/systemicons/shield/
 ---
 ## SystemIcons.Shield property
 
-Mendapat objek Ikon yang berisi ikon perisai.
+Mendapatkan objek Icon yang berisi ikon perisai.
 
 ```csharp
 public static Icon Shield { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Objek Ikon yang berisi ikon perisai.
+Objek Icon yang berisi ikon perisai.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* ruang nama [System.Drawing](../../systemicons/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

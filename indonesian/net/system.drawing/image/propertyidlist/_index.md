@@ -1,27 +1,27 @@
 ---
-title: Image.PropertyIdList
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapat ID dari item properti yang disimpan di siniImage .
+title: "Image.PropertyIdList"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mendapatkan ID dari item properti yang disimpan dalam Image ini."
 type: docs
 weight: 110
 url: /id/net/system.drawing/image/propertyidlist/
 ---
 ## Image.PropertyIdList property
 
-Mendapat ID dari item properti yang disimpan di siniImage .
+Mendapatkan ID dari item properti yang disimpan dalam Image ini.
 
 ```csharp
 public abstract int[] PropertyIdList { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Larik ID properti, satu untuk setiap item properti yang disimpan dalam gambar ini.
+Array dari ID properti, satu untuk setiap item properti yang disimpan dalam gambar ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

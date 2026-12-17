@@ -1,24 +1,24 @@
 ---
-title: SystemColors.ButtonHighlight
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemColors Properti. Mendapat aColor struktur yang merupakan warna sorotan elemen 3D.
+title: "SystemColors.ButtonHighlight"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemColors. Mengembalikan struktur Color yang merupakan warna sorotan elemen 3D"
 type: docs
 weight: 60
 url: /id/net/system.drawing/systemcolors/buttonhighlight/
 ---
 ## SystemColors.ButtonHighlight property
 
-Mendapat aColor struktur yang merupakan warna sorotan elemen 3-D.
+Mendapatkan struktur Color yang merupakan warna sorotan dari elemen 3-D.
 
 ```csharp
 public static Color ButtonHighlight { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* ruang nama [System.Drawing](../../systemcolors/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

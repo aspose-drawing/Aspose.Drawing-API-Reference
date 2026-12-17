@@ -1,28 +1,28 @@
 ---
-title: Image.RawFormat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapat format file iniImage .
+title: "Image.RawFormat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mendapatkan format file dari Image ini"
 type: docs
 weight: 130
 url: /id/net/system.drawing/image/rawformat/
 ---
 ## Image.RawFormat property
 
-Mendapat format file iniImage .
+Mendapatkan format file dari Image ini.
 
 ```csharp
 public abstract ImageFormat RawFormat { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuImageFormat yang mewakili format file iniImage.
+ImageFormat yang mewakili format file dari Image ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../../../system.drawing.imaging/imageformat/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

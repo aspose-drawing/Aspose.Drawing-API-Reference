@@ -1,24 +1,24 @@
 ---
-title: LinearGradientBrush.Blend
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush Properti. Mendapat atau menyetel aBlend yang menentukan posisi dan faktor yang menentukan falloff custom untuk gradien.
+title: "LinearGradientBrush.Blend"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti LinearGradientBrush. Mendapatkan atau mengatur Blend yang menentukan posisi dan faktor yang mendefinisikan penurunan khusus untuk gradien."
 type: docs
 weight: 20
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/blend/
 ---
 ## LinearGradientBrush.Blend property
 
-Mendapat atau menyetel aBlend yang menentukan posisi dan faktor yang menentukan falloff custom untuk gradien.
+Mendapatkan atau mengatur Blend yang menentukan posisi dan faktor yang mendefinisikan penurunan khusus untuk gradien.
 
 ```csharp
 public Blend Blend { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Blend](../../blend/)
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

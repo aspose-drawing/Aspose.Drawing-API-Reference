@@ -1,28 +1,28 @@
 ---
-title: PageSettings.Bounds
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PageSettings Properti. Mendapatkan ukuran halaman dengan mempertimbangkan orientasi halaman yang ditentukan olehPageSettings.Landscape properti .
+title: "PageSettings.Bounds"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PageSettings. Mendapatkan ukuran halaman dengan memperhitungkan orientasi halaman yang ditentukan oleh properti PageSettings.Landscape."
 type: docs
 weight: 20
 url: /id/net/system.drawing.printing/pagesettings/bounds/
 ---
 ## PageSettings.Bounds property
 
-Mendapatkan ukuran halaman, dengan mempertimbangkan orientasi halaman yang ditentukan oleh!:PageSettings.Landscape properti .
+Mendapatkan ukuran halaman, dengan memperhitungkan orientasi halaman yang ditentukan oleh properti !:PageSettings.Landscape.
 
 ```csharp
 public Rectangle Bounds { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ARectangle yang mewakili panjang dan lebar, dalam seperseratus inci, halaman.
+Sebuah Rectangle yang mewakili panjang dan lebar, dalam satu per seratus inci, dari halaman.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [PageSettings](../)
-* ruang nama [System.Drawing.Printing](../../pagesettings/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Color.PaleTurquoise
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFAFEEEE.
+title: "Color.PaleTurquoise"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFAFEEEE"
 type: docs
 weight: 1050
 url: /id/net/system.drawing/color/paleturquoise/
@@ -14,14 +14,14 @@ Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFAFEEEE.
 public static Color PaleTurquoise { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

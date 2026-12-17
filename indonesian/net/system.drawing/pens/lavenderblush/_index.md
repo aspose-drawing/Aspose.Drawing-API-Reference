@@ -1,28 +1,28 @@
 ---
-title: Pens.LavenderBlush
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan perona pipi lavenderPen .
+title: "Pens.LavenderBlush"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen lavender blush"
 type: docs
 weight: 610
 url: /id/net/system.drawing/pens/lavenderblush/
 ---
 ## Pens.LavenderBlush property
 
-Mendapatkan perona pipi lavenderPen .
+Mendapatkan Pen merah muda lavender.
 
 ```csharp
 public static Pen LavenderBlush { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Perona pipi lavenderPen .
+Pen lavender blush.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

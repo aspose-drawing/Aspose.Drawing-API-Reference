@@ -1,28 +1,28 @@
 ---
-title: Pens.CadetBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat kadet biruPen .
+title: "Pens.CadetBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen cadet blue"
 type: docs
 weight: 140
 url: /id/net/system.drawing/pens/cadetblue/
 ---
 ## Pens.CadetBlue property
 
-Mendapat kadet biruPen .
+Mendapatkan Pen cadet blue.
 
 ```csharp
 public static Pen CadetBlue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Kadet biruPen .
+Pen cadet blue.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

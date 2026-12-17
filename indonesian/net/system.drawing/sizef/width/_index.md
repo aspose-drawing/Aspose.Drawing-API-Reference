@@ -1,23 +1,23 @@
 ---
-title: SizeF.Width
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF Properti. Mendapat atau menyetel komponen horizontal dari struktur SizeF ini.
+title: "SizeF.Width"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SizeF. Mendapatkan atau mengatur komponen horizontal dari struktur SizeF ini"
 type: docs
 weight: 70
 url: /id/net/system.drawing/sizef/width/
 ---
 ## SizeF.Width property
 
-Mendapat atau menyetel komponen horizontal dari struktur SizeF ini.
+Mendapatkan atau mengatur komponen horizontal dari struktur SizeF ini.
 
 ```csharp
 public float Width { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

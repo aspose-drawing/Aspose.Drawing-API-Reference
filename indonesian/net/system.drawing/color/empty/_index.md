@@ -1,23 +1,23 @@
 ---
-title: Color.Empty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color bidang. Merupakan warna yang null.
+title: "Color.Empty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Field Color. Mewakili warna yang bernilai null"
 type: docs
 weight: 1420
 url: /id/net/system.drawing/color/empty/
 ---
 ## Color.Empty field
 
-Merupakan warna yang null.
+Mewakili warna yang bernilai null.
 
 ```csharp
 public static readonly Color Empty;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

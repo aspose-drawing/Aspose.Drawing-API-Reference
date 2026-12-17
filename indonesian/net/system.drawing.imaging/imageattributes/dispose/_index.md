@@ -1,23 +1,23 @@
 ---
-title: ImageAttributes.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Merilis semua sumber daya yang digunakan oleh iniImageAttributes objek.
+title: "ImageAttributes.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Membebaskan semua sumber daya yang digunakan oleh objek ImageAttributes ini."
 type: docs
 weight: 120
 url: /id/net/system.drawing.imaging/imageattributes/dispose/
 ---
 ## ImageAttributes.Dispose method
 
-Merilis semua sumber daya yang digunakan oleh iniImageAttributes objek.
+Melepaskan semua sumber daya yang digunakan oleh objek ImageAttributes ini.
 
 ```csharp
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,49 +1,49 @@
 ---
-title: TextureBrush.RotateTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: TextureBrush metode. Memutar transformasi geometris lokal iniTextureBrush objek dengan jumlah yang ditentukan. Metode ini menambahkan rotasi ke transformasi.
+title: "TextureBrush.RotateTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode TextureBrush. Memutar transformasi geometrik lokal dari objek TextureBrush ini sebesar jumlah yang ditentukan. Metode ini menambahkan rotasi ke depan pada transformasi."
 type: docs
 weight: 80
 url: /id/net/system.drawing/texturebrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Memutar transformasi geometris lokal iniTextureBrush objek dengan jumlah yang ditentukan. Metode ini menambahkan rotasi ke transformasi.
+Memutar transformasi geometrik lokal dari objek TextureBrush ini sebesar jumlah yang ditentukan. Metode ini menambahkan rotasi ke transformasi di awal.
 
 ```csharp
 public void RotateTransform(float angle)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut rotasi. |
+| sudut | Single | Sudut rotasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-Memutar transformasi geometris lokal iniTextureBrush objek dengan jumlah yang ditentukan dalam urutan yang ditentukan.
+Memutar transformasi geometrik lokal dari objek TextureBrush ini sebesar jumlah yang ditentukan dalam urutan yang ditentukan.
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut rotasi. |
-| order | MatrixOrder | AMatrixOrder pencacahan yang menentukan apakah akan menambahkan atau menambahkan matriks rotasi. |
+| sudut | Single | Sudut rotasi. |
+| urutan | MatrixOrder | Sebuah enumerasi MatrixOrder yang menentukan apakah akan menambahkan atau menyisipkan matriks rotasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

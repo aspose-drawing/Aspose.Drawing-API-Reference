@@ -1,24 +1,24 @@
 ---
-title: Rectangle.Size
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle Properti. Mendapat atau menyetel ukuran iniRectangle .
+title: "Rectangle.Size"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Rectangle. Mendapatkan atau mengatur ukuran Rectangle ini"
 type: docs
 weight: 160
 url: /id/net/system.drawing/rectangle/size/
 ---
 ## Rectangle.Size property
 
-Mendapat atau menyetel ukuran iniRectangle .
+Menampilkan atau mengatur ukuran Rectangle ini.
 
 ```csharp
 public Size Size { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

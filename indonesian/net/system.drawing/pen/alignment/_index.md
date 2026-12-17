@@ -1,28 +1,28 @@
 ---
-title: Pen.Alignment
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel perataan untuk iniPen .
+title: "Pen.Alignment"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur perataan untuk Pen ini."
 type: docs
 weight: 20
 url: /id/net/system.drawing/pen/alignment/
 ---
 ## Pen.Alignment property
 
-Mendapat atau menyetel perataan untuk iniPen .
+Mendapatkan atau mengatur perataan untuk Pen ini.
 
 ```csharp
 public PenAlignment Alignment { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-APenAlignment yang mewakili keselarasan untuk iniPen.
+Sebuah PenAlignment yang mewakili perataan untuk Pen ini.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [PenAlignment](../../../system.drawing.drawing2d/penalignment/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

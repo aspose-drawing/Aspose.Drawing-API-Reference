@@ -1,32 +1,32 @@
 ---
-title: Rectangle.op_Inequality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Menguji apakah duaRectangle struktur berbeda dalam lokasi atau ukuran.
+title: "Rectangle.op_Inequality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Menguji apakah dua struktur Rectangle berbeda dalam lokasi atau ukuran"
 type: docs
 weight: 280
 url: /id/net/system.drawing/rectangle/op_inequality/
 ---
 ## Rectangle Inequality operator
 
-Menguji apakah duaRectangle struktur berbeda dalam lokasi atau ukuran.
+Menguji apakah dua struktur Rectangle berbeda dalam lokasi atau ukuran.
 
 ```csharp
 public static bool operator !=(Rectangle left, Rectangle right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Rectangle | ItuRectanglestruktur yang ada di sebelah kiri operator pertidaksamaan. |
-| right | Rectangle | ItuRectangle struktur yang berada di sebelah kanan operator pertidaksamaan. |
+| kiri | Rectangle | Struktur Rectangle yang berada di sebelah kiri operator ketidaksamaan. |
+| kanan | Rectangle | Struktur Rectangle yang berada di sebelah kanan operator ketidaksamaan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Operator ini kembali`BENAR` jika salah satu dari properti X, Y, Lebar atau Tinggi dari keduanyaRectangle struktur tidak sama; jika tidak`PALSU` .
+Operator ini mengembalikan `true` jika salah satu properti X, Y, Width, atau Height dari dua struktur Rectangle tidak sama; jika tidak `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

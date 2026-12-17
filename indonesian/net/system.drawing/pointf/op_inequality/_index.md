@@ -1,7 +1,7 @@
 ---
-title: PointF.op_Inequality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF metode. Menentukan apakah koordinat titik yang ditentukan tidak sama.
+title: "PointF.op_Inequality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode PointF. Menentukan apakah koordinat titik yang ditentukan tidak sama"
 type: docs
 weight: 130
 url: /id/net/system.drawing/pointf/op_inequality/
@@ -14,19 +14,19 @@ Menentukan apakah koordinat titik yang ditentukan tidak sama.
 public static bool operator !=(PointF left, PointF right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | PointF | PertamaPointF untuk membandingkan. |
-| right | PointF | KeduaPointF untuk membandingkan. |
+| kiri | PointF | PointF pertama untuk dibandingkan. |
+| kanan | PointF | PointF kedua untuk dibandingkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar untuk menunjukkanX DanY nilai dari*left* Dan*right* tidak sama; jika tidak, salah.
+true untuk menunjukkan nilai X dan Y dari *left* dan *right* tidak sama; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

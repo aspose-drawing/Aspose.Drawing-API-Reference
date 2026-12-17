@@ -1,116 +1,116 @@
 ---
-title: PathGradientBrush.PathGradientBrush
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathGradientBrush konstruktor. Menginisialisasi instance baru dariPathGradientBrush kelas dengan poin yang ditentukan.
+title: "PathGradientBrush.PathGradientBrush"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor PathGradientBrush. Menginisialisasi instance baru dari kelas PathGradientBrush dengan titik-titik yang ditentukan"
 type: docs
 weight: 10
 url: /id/net/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ---
 ## PathGradientBrush(PointF[]) {#constructor_1}
 
-Menginisialisasi instance baru dari[`PathGradientBrush`](../) kelas dengan poin yang ditentukan.
+Menginisialisasi instance baru dari kelas [`PathGradientBrush`](../) dengan titik-titik yang ditentukan.
 
 ```csharp
 public PathGradientBrush(PointF[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Sebuah array dariPointF struktur yang mewakili points yang membentuk simpul jalan. |
+| titik | PointF[] | Array struktur PointF yang mewakili titik-titik yang membentuk simpul-simpul jalur. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(PointF[], WrapMode) {#constructor_2}
 
-Menginisialisasi instance baru dari[`PathGradientBrush`](../) kelas dengan poin yang ditentukan dan mode bungkus.
+Menginisialisasi instance baru dari kelas [`PathGradientBrush`](../) dengan titik-titik dan mode pembungkus yang ditentukan.
 
 ```csharp
 public PathGradientBrush(PointF[] points, WrapMode wrapMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Sebuah array dariPointF struktur yang mewakili points yang membentuk simpul jalan. |
-| wrapMode | WrapMode | AWrapMode yang menentukan bagaimana isian digambar dengan iniPathGradientBrush adalah ubin. |
+| titik | PointF[] | Array struktur PointF yang mewakili titik-titik yang membentuk simpul-simpul jalur. |
+| wrapMode | WrapMode | WrapMode yang menentukan bagaimana isian yang digambar dengan PathGradientBrush ini ditata ubin. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * enum [WrapMode](../../wrapmode/)
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[]) {#constructor_3}
 
-Menginisialisasi instance baru dari[`PathGradientBrush`](../) kelas dengan poin yang ditentukan.
+Menginisialisasi instance baru dari kelas [`PathGradientBrush`](../) dengan titik-titik yang ditentukan.
 
 ```csharp
 public PathGradientBrush(Point[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | Point[] | Sebuah array dariPoint struktur yang mewakili points yang membentuk simpul jalan. |
+| titik | Point[] | Array struktur Point yang mewakili titik-titik yang membentuk simpul-simpul jalur. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../../system.drawing/point/)
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[], WrapMode) {#constructor_4}
 
-Menginisialisasi instance baru dari[`PathGradientBrush`](../) kelas dengan poin yang ditentukan dan mode bungkus.
+Menginisialisasi instance baru dari kelas [`PathGradientBrush`](../) dengan titik-titik dan mode pembungkus yang ditentukan.
 
 ```csharp
 public PathGradientBrush(Point[] points, WrapMode wrapMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | Point[] | Sebuah array dariPoint struktur yang mewakili titik-titik yang membentuk simpul dari jalan. |
-| wrapMode | WrapMode | AWrapMode yang menentukan bagaimana isian digambar dengan iniPathGradientBrush adalah ubin. |
+| titik | Point[] | Array struktur Point yang mewakili titik-titik yang membentuk simpul-simpul jalur. |
+| wrapMode | WrapMode | WrapMode yang menentukan bagaimana isian yang digambar dengan PathGradientBrush ini ditata ubin. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../../system.drawing/point/)
 * enum [WrapMode](../../wrapmode/)
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(GraphicsPath) {#constructor}
 
-Menginisialisasi instance baru dari[`PathGradientBrush`](../) kelas dengan jalur yang ditentukan.
+Menginisialisasi instance baru dari kelas [`PathGradientBrush`](../) dengan jalur yang ditentukan.
 
 ```csharp
 public PathGradientBrush(GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | ItuGraphicsPath yang mendefinisikan area yang diisi oleh iniPathGradientBrush. |
+| path | GraphicsPath | GraphicsPath yang mendefinisikan area yang diisi oleh PathGradientBrush ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../graphicspath/)
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

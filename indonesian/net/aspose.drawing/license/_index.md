@@ -1,9 +1,9 @@
 ---
-title: Class License
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Aspose.Drawing.License kelas. Menyediakan metode untuk melisensikan komponen.
+title: "Kelas License"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas Aspose.Drawing.License. Menyediakan metode untuk melisensikan komponen."
 type: docs
-weight: 10
+weight: 860
 url: /id/net/aspose.drawing/license/
 ---
 ## License class
@@ -16,20 +16,20 @@ public class License
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [License](license/)() | Menginisialisasi instance baru dari kelas ini. |
+| [License](license/)() | Menginisialisasi sebuah instance baru dari kelas ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense)(Stream) | Lisensi komponen. |
-| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense_1)(string) | Lisensi komponen. |
+| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense)(Stream) | Melisensikan komponen. |
+| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense_1)(string) | Melisensikan komponen. |
 
-### Contoh
+## Contoh
 
-Dalam contoh ini, upaya akan dilakukan untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi  komponen, di folder yang berisi rakitan pemanggil, di folder rakitan entri, lalu di sumber daya tertanam rakitan pemanggil.
+Dalam contoh ini, akan dicoba menemukan file lisensi bernama MyLicense.lic di folder yang berisi komponen, di folder yang berisi assembly pemanggil, di folder assembly entri, dan kemudian di sumber daya tersemat dari assembly pemanggil.
 
 ```csharp
 [C#]
@@ -39,9 +39,9 @@ license.SetLicense("MyLicense.lic");
 
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Drawing](../../aspose.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
 
 

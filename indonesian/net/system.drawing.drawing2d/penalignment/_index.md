@@ -1,14 +1,14 @@
 ---
-title: Enum PenAlignment
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.PenAlignment enum. Menentukan perataan aPen objek dalam kaitannya dengan garis teoretis dengan lebar nol.
+title: "Enum PenAlignment"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Enum System.Drawing.Drawing2D.PenAlignment. Menentukan perataan objek Pen relatif terhadap garis teoretis dengan lebar nol"
 type: docs
-weight: 420
+weight: 410
 url: /id/net/system.drawing.drawing2d/penalignment/
 ---
 ## PenAlignment enumeration
 
-Menentukan perataan aPen objek dalam kaitannya dengan garis teoretis dengan lebar nol.
+Menentukan perataan objek Pen relatif terhadap garis teoretis dengan lebar nol.
 
 ```csharp
 public enum PenAlignment
@@ -16,17 +16,17 @@ public enum PenAlignment
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| Center | `0` | Menentukan bahwaPen objek dipusatkan di garis teoretis. |
-| Inset | `1` | Menentukan bahwaPen diposisikan di bagian dalam garis teoretis. |
-| Outset | `2` | MenentukanPen diposisikan di luar garis teoretis. |
-| Left | `3` | MenentukanPen diposisikan di sebelah kiri garis teoretis. |
-| Right | `4` | MenentukanPendiposisikan di sebelah kanan garis teoretis. |
+| Center | `0` | Menentukan bahwa objek Pen berada di tengah garis teoretis. |
+| Inset | `1` | Menentukan bahwa Pen ditempatkan di dalam garis teoretis. |
+| Outset | `2` | Menentukan Pen ditempatkan di luar garis teoretis. |
+| Left | `3` | Menentukan Pen ditempatkan di sebelah kiri garis teoretis. |
+| Right | `4` | Menentukan Pen ditempatkan di sebelah kanan garis teoretis. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Pen.Width
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau mengatur lebar Pena ini dalam satuan objek Grafik yang digunakan untuk menggambar.
+title: "Pen.Width"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur lebar Pen ini dalam satuan objek Graphics yang digunakan untuk menggambar"
 type: docs
 weight: 180
 url: /id/net/system.drawing/pen/width/
 ---
 ## Pen.Width property
 
-Mendapat atau mengatur lebar Pena ini, dalam satuan objek Grafik yang digunakan untuk menggambar.
+Mendapatkan atau mengatur lebar Pen ini, dalam satuan objek Graphics yang digunakan untuk menggambar.
 
 ```csharp
 public float Width { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: FontFamily.GetCellDescent
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily metode. Mengembalikan turunan sel dalam unit desain dariFontFamily dari style. yang ditentukan
+title: "FontFamily.GetCellDescent"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode FontFamily. Mengembalikan cell descent dalam satuan desain dari FontFamily dengan gaya yang ditentukan"
 type: docs
 weight: 90
 url: /id/net/system.drawing/fontfamily/getcelldescent/
 ---
 ## FontFamily.GetCellDescent method
 
-Mengembalikan turunan sel, dalam unit desain, dariFontFamily dari style. yang ditentukan
+Mengembalikan penurunan sel, dalam satuan desain, dari FontFamily gaya yang ditentukan.
 
 ```csharp
 public int GetCellDescent(FontStyle style)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| style | FontStyle | AFontStyleyang berisi informasi gaya untuk font. |
+| gaya | FontStyle | Sebuah FontStyle yang berisi informasi gaya untuk font. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metrik keturunan sel untuk iniFontFamily yang menggunakan yang ditentukanFontStyle.
+Metrik cell descent untuk FontFamily ini yang menggunakan FontStyle yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Size.op_Inequality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. Menguji apakah duaSize strukturnya berbeda.
+title: "Size.op_Inequality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Menguji apakah dua struktur Size berbeda"
 type: docs
 weight: 190
 url: /id/net/system.drawing/size/op_inequality/
 ---
 ## Size Inequality operator
 
-Menguji apakah duaSize strukturnya berbeda.
+Menguji apakah dua struktur Size berbeda.
 
 ```csharp
 public static bool operator !=(Size sz1, Size sz2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sz1 | Size | ItuSize struktur di sebelah kiri operator pertidaksamaan. |
-| sz2 | Size | ItuSize struktur di sebelah kanan operator pertidaksamaan. |
+| sz1 | Ukuran | Struktur Size di sebelah kiri operator ketidaksamaan. |
+| sz2 | Ukuran | Struktur Size di sebelah kanan operator ketidaksamaan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar jika*sz1* Dan*sz2* berbeda dalam lebar atau tinggi; salah jika*sz1* Dan*sz2* adalah sama.
+true jika *sz1* dan *sz2* berbeda baik dalam lebar maupun tinggi; false jika *sz1* dan *sz2* sama.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Pen.DashOffset
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau mengatur jarak dari awal garis ke awal pola garis putusputus.
+title: "Pen.DashOffset"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur jarak dari awal sebuah garis ke permulaan pola dash"
 type: docs
 weight: 90
 url: /id/net/system.drawing/pen/dashoffset/
 ---
 ## Pen.DashOffset property
 
-Mendapat atau mengatur jarak dari awal garis ke awal pola garis putus-putus.
+Mendapatkan atau mengatur jarak dari awal sebuah garis ke permulaan pola dash.
 
 ```csharp
 public float DashOffset { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Jarak dari awal garis ke awal pola garis putus-putus.
+Jarak dari awal sebuah garis ke permulaan pola dash.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

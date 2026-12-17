@@ -1,28 +1,28 @@
 ---
-title: Pen.CustomEndCap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel batas khusus untuk digunakan di akhir garis yang digambar dengan iniPen .
+title: "Pen.CustomEndCap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur penutup khusus yang digunakan di akhir garis yang digambar dengan Pen ini"
 type: docs
 weight: 60
 url: /id/net/system.drawing/pen/customendcap/
 ---
 ## Pen.CustomEndCap property
 
-Mendapat atau menyetel batas khusus untuk digunakan di akhir garis yang digambar dengan iniPen .
+Mendapatkan atau mengatur cap khusus yang digunakan di akhir garis yang digambar dengan Pen ini.
 
 ```csharp
 public CustomLineCap CustomEndCap { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ACustomLineCap yang mewakili tutup yang digunakan di akhir lines digambar dengan iniPen.
+Sebuah CustomLineCap yang mewakili penutup yang digunakan di akhir garis yang digambar dengan Pen ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CustomLineCap](../../../system.drawing.drawing2d/customlinecap/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

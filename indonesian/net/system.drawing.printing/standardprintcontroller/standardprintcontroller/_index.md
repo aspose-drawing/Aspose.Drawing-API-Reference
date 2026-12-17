@@ -1,7 +1,7 @@
 ---
-title: StandardPrintController.StandardPrintController
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StandardPrintController konstruktor. Konstruktor default.
+title: "StandardPrintController.StandardPrintController"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor StandardPrintController. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing.printing/standardprintcontroller/standardprintcontroller/
@@ -14,10 +14,10 @@ Konstruktor default.
 public StandardPrintController()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [StandardPrintController](../)
-* ruang nama [System.Drawing.Printing](../../standardprintcontroller/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../standardprintcontroller/)
+* assembly [Aspose.Drawing](../../../)
 
 

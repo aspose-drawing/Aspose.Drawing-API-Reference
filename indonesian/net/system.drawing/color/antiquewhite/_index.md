@@ -1,27 +1,27 @@
 ---
-title: Color.AntiqueWhite
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFFAEBD7.
+title: "Color.AntiqueWhite"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB FFFAEBD7"
 type: docs
 weight: 20
 url: /id/net/system.drawing/color/antiquewhite/
 ---
 ## Color.AntiqueWhite property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFFAEBD7.
+Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB #FFFAEBD7.
 
 ```csharp
 public static Color AntiqueWhite { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

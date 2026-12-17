@@ -1,204 +1,204 @@
 ---
-title: Graphics.SetClip
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mengatur wilayah kliping iniGraphics ke properti Clip yang ditentukanGraphics
+title: "Graphics.SetClip"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menetapkan wilayah pemotongan dari Graphics ini ke properti Clip dari Graphics yang ditentukan"
 type: docs
 weight: 710
 url: /id/net/system.drawing/graphics/setclip/
 ---
 ## SetClip(Graphics) {#setclip_2}
 
-Mengatur wilayah kliping ini[`Graphics`](../) ke properti Clip yang ditentukan[`Graphics`](../)
+Menetapkan wilayah pemotongan dari [`Graphics`](../) ini ke properti Clip dari [`Graphics`](../) yang ditentukan
 
 ```csharp
 public void SetClip(Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| g | Graphics | Itu[`Graphics`](../) - untuk mengambil properti Clip . |
+| g | Graphics | [`Graphics`](../) - untuk sumber properti Clip. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Graphics, CombineMode) {#setclip_3}
 
-Mengatur wilayah kliping ini[`Graphics`](../) ke hasil operasi penggabungan yang ditentukan dari wilayah klip saat ini dan properti Klip dari yang ditentukan[`Graphics`](../) .
+Menetapkan wilayah pemotongan dari [`Graphics`](../) ini ke hasil operasi penggabungan yang ditentukan antara wilayah pemotongan saat ini dan properti Clip dari [`Graphics`](../) yang ditentukan.
 
 ```csharp
 public void SetClip(Graphics g, CombineMode combineMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| g | Graphics | Itu[`Graphics`](../) yang menentukan wilayah klip untuk digabungkan. |
-| combineMode | CombineMode | Anggota dari[`CombineMode`](../../../system.drawing.drawing2d/combinemode/) pencacahan yang menentukan operasi penggabungan yang akan digunakan. |
+| g | Graphics | [`Graphics`](../) yang menentukan wilayah pemotongan untuk digabungkan. |
+| combineMode | CombineMode | Anggota enumerasi [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) yang menentukan operasi penggabungan yang akan digunakan. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle) {#setclip_4}
 
-Mengatur wilayah kliping ini[`Graphics`](../) ke hasil operasi yang ditentukan menggabungkan wilayah klip saat ini dan persegi panjang yang ditentukan oleh a[`Rectangle`](../../rectangle/) struktur.
+Menetapkan wilayah pemotongan dari [`Graphics`](../) ini ke hasil operasi yang ditentukan yang menggabungkan wilayah pemotongan saat ini dan persegi panjang yang ditentukan oleh struktur [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | Itu[`Rectangle`](../../rectangle/) struktur untuk digabungkan. |
+| rect | Rectangle | Struktur [`Rectangle`](../../rectangle/) untuk digabungkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle, CombineMode) {#setclip_5}
 
-Mengatur wilayah kliping ini[`Graphics`](../) ke hasil operasi yang ditentukan menggabungkan wilayah klip saat ini dan persegi panjang yang ditentukan oleh a[`Rectangle`](../../rectangle/) struktur.
+Menetapkan wilayah pemotongan dari [`Graphics`](../) ini ke hasil operasi yang ditentukan yang menggabungkan wilayah pemotongan saat ini dan persegi panjang yang ditentukan oleh struktur [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect, CombineMode combineMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | Itu[`Rectangle`](../../rectangle/) struktur untuk digabungkan. |
-| combineMode | CombineMode | Anggota dari[`CombineMode`](../../../system.drawing.drawing2d/combinemode/) pencacahan yang menentukan operasi penggabungan yang akan digunakan. |
+| rect | Rectangle | Struktur [`Rectangle`](../../rectangle/) untuk digabungkan. |
+| combineMode | CombineMode | Anggota enumerasi [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) yang menentukan operasi penggabungan yang akan digunakan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF) {#setclip_6}
 
-Mengatur wilayah kliping ini[`Graphics`](../) ke hasil operasi yang ditentukan menggabungkan wilayah klip saat ini dan persegi panjang yang ditentukan oleh a[`RectangleF`](../../rectanglef/) struktur.
+Menetapkan wilayah pemotongan dari [`Graphics`](../) ini ke hasil operasi yang ditentukan yang menggabungkan wilayah pemotongan saat ini dan persegi panjang yang ditentukan oleh struktur [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | Itu[`RectangleF`](../../rectanglef/) struktur untuk digabungkan. |
+| rect | RectangleF | Struktur [`RectangleF`](../../rectanglef/) untuk digabungkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF, CombineMode) {#setclip_7}
 
-Mengatur wilayah kliping ini[`Graphics`](../) ke hasil operasi yang ditentukan menggabungkan wilayah klip saat ini dan persegi panjang yang ditentukan oleh a[`RectangleF`](../../rectanglef/) struktur.
+Menetapkan wilayah pemotongan dari [`Graphics`](../) ini ke hasil operasi yang ditentukan yang menggabungkan wilayah pemotongan saat ini dan persegi panjang yang ditentukan oleh struktur [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect, CombineMode combineMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | Itu[`Rectangle`](../../rectangle/) struktur untuk digabungkan. |
-| combineMode | CombineMode | Modus gabungan. |
+| rect | RectangleF | Struktur [`Rectangle`](../../rectangle/) untuk digabungkan. |
+| combineMode | CombineMode | Mode penggabungan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath) {#setclip}
 
-Mengatur wilayah kliping ini[`Graphics`](../) ke yang ditentukan[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) .
+Menetapkan wilayah pemotongan dari [`Graphics`](../) ini ke [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) yang ditentukan.
 
 ```csharp
 public void SetClip(GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | Itu[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) yang mewakili wilayah klip baru. |
+| path | GraphicsPath | [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) yang mewakili wilayah pemotongan baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath, CombineMode) {#setclip_1}
 
-Mengatur wilayah kliping ini[`Graphics`](../) ke hasil operasi yang ditentukan yang menggabungkan wilayah klip saat ini dan yang ditentukan[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) .
+Menetapkan wilayah pemotongan dari [`Graphics`](../) ini ke hasil operasi yang ditentukan yang menggabungkan wilayah pemotongan saat ini dan [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) yang ditentukan.
 
 ```csharp
 public void SetClip(GraphicsPath path, CombineMode combineMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | Itu[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) untuk menggabungkan.. |
-| combineMode | CombineMode | Anggota dari[`CombineMode`](../../../system.drawing.drawing2d/combinemode/) pencacahan yang menentukan operasi penggabungan yang akan digunakan.. |
+| path | GraphicsPath | [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) untuk digabungkan.. |
+| combineMode | CombineMode | Anggota enumerasi [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) yang menentukan operasi penggabungan yang akan digunakan.. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Region, CombineMode) {#setclip_8}
 
-Mengatur wilayah kliping iniGraphicske hasil operasi yang ditentukan menggabungkan wilayah klip saat ini dan yang ditentukanRegion .
+Mengatur wilayah pemotongan dari Graphics ini ke hasil operasi yang ditentukan yang menggabungkan wilayah klip saat ini dan Region yang ditentukan.
 
 ```csharp
 public void SetClip(Region region, CombineMode combineMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| region | Region | Region untuk menggabungkan. |
-| combineMode | CombineMode | Anggota dariCombineMode pencacahan yang menentukan operasi penggabungan yang akan digunakan. |
+| region | Region | Wilayah untuk digabungkan. |
+| combineMode | CombineMode | Anggota dari enumerasi CombineMode yang menentukan operasi penggabungan yang akan digunakan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../../region/)
 * enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

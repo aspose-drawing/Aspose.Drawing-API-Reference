@@ -1,75 +1,75 @@
 ---
-title: Rectangle.Inflate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Membuat aRectangle yang digelembungkan dengan jumlah yang ditentukan.
+title: "Rectangle.Inflate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Membuat Rectangle yang diperbesar dengan jumlah yang ditentukan"
 type: docs
 weight: 50
 url: /id/net/system.drawing/rectangle/inflate/
 ---
 ## Inflate(Rectangle, int, int)
 
-Membuat a[`Rectangle`](../) yang digelembungkan dengan jumlah yang ditentukan.
+Membuat [`Rectangle`](../) yang diperbesar dengan jumlah yang ditentukan.
 
 ```csharp
 public static Rectangle Inflate(Rectangle rect, int x, int y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | Sebuah persegi panjang untuk mengembang. |
-| x | Int32 | Jumlah untuk mengembang persegi panjang ditentukan oleh*rect* secara horizontal. |
-| y | Int32 | Jumlah untuk mengembang persegi panjang ditentukan oleh*rect* Tegak lurus. |
+| rect | Rectangle | Sebuah rectangle untuk diperbesar. |
+| x | Int32 | Jumlah untuk memperbesar rectangle yang ditentukan oleh *rect* secara horizontal. |
+| y | Int32 | Jumlah untuk memperbesar rectangle yang ditentukan oleh *rect* secara vertikal. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-pengembalian a[`Rectangle`](../) yang digelembungkan dengan jumlah yang ditentukan.
+Mengembalikan [`Rectangle`](../) yang diperbesar dengan jumlah yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(int, int) {#inflate}
 
-Memperbesar iniRectangle dengan jumlah yang ditentukan.
+Memperbesar Rectangle ini sebesar jumlah yang ditentukan.
 
 ```csharp
 public void Inflate(int width, int height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| width | Int32 | Jumlah untuk mengembang iniRectangle secara horizontal. |
-| height | Int32 | Jumlah untuk mengembang iniRectangle Tegak lurus. |
+| lebar | Int32 | Jumlah untuk memperbesar Rectangle ini secara horizontal. |
+| tinggi | Int32 | Jumlah untuk memperbesar Rectangle ini secara vertikal. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(Size) {#inflate_1}
 
-Memperbesar iniRectangle dengan jumlah yang ditentukan.
+Memperbesar Rectangle ini sebesar jumlah yang ditentukan.
 
 ```csharp
 public void Inflate(Size size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| size | Size | Ukuran untuk mengembang iniRectangle. |
+| ukuran | Ukuran | Ukuran untuk memperbesar Rectangle ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Matrix.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix metode. Merilis semua resource yang digunakan oleh Matrix ini.
+title: "Matrix.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Matrix. Melepaskan semua sumber daya yang digunakan oleh Matrix ini."
 type: docs
 weight: 80
 url: /id/net/system.drawing.drawing2d/matrix/dispose/
 ---
 ## Matrix.Dispose method
 
-Merilis semua resource yang digunakan oleh Matrix ini.
+Melepaskan semua sumber daya yang digunakan oleh Matrix ini.
 
 ```csharp
 public void Dispose()
 ```
 
-### Perkataan
+## Catatan
 
-Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan System.Drawing API.
+Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan API System.Drawing.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

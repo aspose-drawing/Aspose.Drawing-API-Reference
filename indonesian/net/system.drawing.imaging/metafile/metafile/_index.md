@@ -1,183 +1,183 @@
 ---
-title: Metafile.Metafile
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile konstruktor. Menginisialisasi instance baru dariMetafile kelas dari pegangan yang ditentukan.
+title: "Metafile.Metafile"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metafile konstruktor. Menginisialisasi instance baru dari kelas Metafile dari handle yang ditentukan."
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/metafile/metafile/
 ---
 ## Metafile(IntPtr, bool) {#constructor}
 
-Menginisialisasi instance baru dari[`Metafile`](../) kelas dari pegangan yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Metafile`](../) dari handle yang ditentukan.
 
 ```csharp
 public Metafile(IntPtr henhmetafile, bool deleteEmf)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| henhmetafile | IntPtr | Pegangan ke metafile yang disempurnakan. |
-| deleteEmf | Boolean | true untuk menghapus pegangan metafile yang disempurnakan when theMetafile dihapus; jika tidak, salah. |
+| henhmetafile | IntPtr | Sebuah handle ke metafile yang ditingkatkan. |
+| deleteEmf | Boolean | true untuk menghapus handle enhanced metafile ketika Metafile dihapus; jika tidak, false. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(IntPtr, EmfType) {#constructor_1}
 
-Menginisialisasi instance baru dari[`Metafile`](../) kelas dari pegangan yang ditentukan ke konteks perangkat danEmfTypepencacahan yang menentukan format dariMetafile .
+Menginisialisasi instance baru dari kelas [`Metafile`](../) dari handle yang ditentukan ke konteks perangkat dan enumerasi EmfType yang menentukan format Metafile.
 
 ```csharp
 public Metafile(IntPtr referenceHdc, EmfType emfType)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| referenceHdc | IntPtr | Pegangan ke konteks perangkat. |
-| emfType | EmfType | SebuahEmfType yang menentukan format dariMetafile. |
+| referenceHdc | IntPtr | Handle ke konteks perangkat. |
+| emfType | EmfType | EmfType yang menentukan format Metafile. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [EmfType](../../emftype/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string) {#constructor_6}
 
-Menginisialisasi instance baru dari[`Metafile`](../) kelas dari nama file yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Metafile`](../) dari nama file yang ditentukan.
 
 ```csharp
 public Metafile(string filename)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| filename | String | AString yang mewakili nama file untuk membuat yang baruMetafile. |
+| filename | String | Sebuah String yang mewakili nama file dari mana Metafile baru dibuat. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string, IntPtr) {#constructor_7}
 
-Menginisialisasi instance baru dari[`Metafile`](../) kelas dari nama file yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Metafile`](../) dari nama file yang ditentukan.
 
 ```csharp
 public Metafile(string filename, IntPtr referenceHdc)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| filename | String | AString yang mewakili nama file untuk membuat yang baruMetafile. |
-| referenceHdc | IntPtr | Pegangan Windows ke konteks perangkat. |
+| filename | String | Sebuah String yang mewakili nama file dari mana Metafile baru dibuat. |
+| referenceHdc | IntPtr | Sebuah handle Windows ke konteks perangkat. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream) {#constructor_2}
 
-Menginisialisasi instance baru dari[`Metafile`](../) kelas dari aliran data yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Metafile`](../) dari aliran data yang ditentukan.
 
 ```csharp
 public Metafile(Stream stream)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| stream | Stream | ItuStream dari mana membuat yang baruMetafile. |
+| aliran | Aliran | Stream yang digunakan untuk membuat Metafile baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr) {#constructor_3}
 
-Menginisialisasi instance baru dari[`Metafile`](../) kelas dari aliran data yang ditentukan dan pegangan Windows ke konteks perangkat. /&gt;.
+Menginisialisasi instance baru dari kelas [`Metafile`](../) menggunakan aliran data yang ditentukan dan handle Windows ke konteks perangkat. /&gt;.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| stream | Stream | AStream yang berisi data untuk iniMetafile. |
-| referenceHdc | IntPtr | Pegangan Windows ke konteks perangkat dariMetafile obyek. |
+| aliran | Aliran | Stream yang berisi data untuk Metafile ini. |
+| referenceHdc | IntPtr | Handle Windows ke konteks perangkat dari objek Metafile. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, EmfType) {#constructor_4}
 
-Menginisialisasi instance baru dari[`Metafile`](../) kelas dari aliran data yang ditentukan , pegangan Windows ke konteks perangkat, danEmfType enumeration yang menentukan format fileMetafile .
+Menginisialisasi instance baru dari kelas [`Metafile`](../) menggunakan aliran data yang ditentukan, handle Windows ke konteks perangkat, dan enumerasi EmfType yang menentukan format Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| stream | Stream | AStream yang berisi data untuk iniMetafile. |
-| referenceHdc | IntPtr | Pegangan Windows ke konteks perangkat. |
-| type | EmfType | SebuahEmfType yang menentukan format dariMetafile. |
+| aliran | Aliran | Stream yang berisi data untuk Metafile ini. |
+| referenceHdc | IntPtr | Sebuah handle Windows ke konteks perangkat. |
+| tipe | EmfType | EmfType yang menentukan format Metafile. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [EmfType](../../emftype/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) {#constructor_5}
 
-Menginisialisasi instance baru dari[`Metafile`](../) kelas dari aliran data yang ditentukan , pegangan Windows ke konteks perangkat, danEmfType enumeration yang menentukan format fileMetafile .
+Menginisialisasi instance baru dari kelas [`Metafile`](../) menggunakan aliran data yang ditentukan, handle Windows ke konteks perangkat, dan enumerasi EmfType yang menentukan format Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect, 
     MetafileFrameUnit frameUnit, EmfType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| stream | Stream | AStream yang berisi data untuk iniMetafile. |
-| referenceHdc | IntPtr | Pegangan Windows ke konteks perangkat. |
-| frameRect | RectangleF | ARectangle yang mewakili persegi panjang yang membatasi yang baruMetafile . |
-| frameUnit | MetafileFrameUnit | AMetafileFrameUnit yang menentukan satuan ukuran untuk frameRect. |
-| type | EmfType | SebuahEmfType yang menentukan format dariMetafile. |
+| aliran | Aliran | Stream yang berisi data untuk Metafile ini. |
+| referenceHdc | IntPtr | Sebuah handle Windows ke konteks perangkat. |
+| frameRect | RectangleF | Rectangle yang merepresentasikan persegi panjang yang membatasi Metafile baru. |
+| frameUnit | MetafileFrameUnit | MetafileFrameUnit yang menentukan satuan ukuran untuk frameRect. |
+| tipe | EmfType | EmfType yang menentukan format Metafile. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * enum [MetafileFrameUnit](../../metafileframeunit/)
 * enum [EmfType](../../emftype/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

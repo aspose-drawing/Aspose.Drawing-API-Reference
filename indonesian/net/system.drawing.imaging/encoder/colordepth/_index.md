@@ -1,23 +1,23 @@
 ---
-title: Encoder.ColorDepth
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Encoder bidang. AnEncoder objek yang diinisialisasi dengan pengenal unik global untuk kategori parameter color depth .
+title: "Encoder.ColorDepth"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Encoder bidang. Sebuah objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter kedalaman warna."
 type: docs
 weight: 30
 url: /id/net/system.drawing.imaging/encoder/colordepth/
 ---
 ## Encoder.ColorDepth field
 
-AnEncoder objek yang diinisialisasi dengan pengenal unik global untuk kategori parameter color depth .
+Objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter kedalaman warna.
 
 ```csharp
 public static readonly Encoder ColorDepth;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../)
-* ruang nama [System.Drawing.Imaging](../../encoder/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

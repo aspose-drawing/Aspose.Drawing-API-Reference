@@ -1,28 +1,28 @@
 ---
-title: Pens.DeepSkyBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat warna biru langit yang dalamPen .
+title: "Pens.DeepSkyBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen biru langit dalam."
 type: docs
 weight: 400
 url: /id/net/system.drawing/pens/deepskyblue/
 ---
 ## Pens.DeepSkyBlue property
 
-Mendapat warna biru langit yang dalamPen .
+Mendapatkan Pen biru langit dalam.
 
 ```csharp
 public static Pen DeepSkyBlue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Biru langit yang dalamPen .
+Pen biru langit dalam.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

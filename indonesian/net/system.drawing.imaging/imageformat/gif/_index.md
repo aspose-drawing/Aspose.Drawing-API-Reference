@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.Gif
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat Properti. Mendapatkan format gambar Graphics Interchange Format GIF.
+title: "ImageFormat.Gif"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ImageFormat. Mendapatkan format gambar GIF Graphics Interchange Format"
 type: docs
 weight: 50
 url: /id/net/system.drawing.imaging/imageformat/gif/
@@ -14,10 +14,10 @@ Mendapatkan format gambar Graphics Interchange Format (GIF).
 public static ImageFormat Gif { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

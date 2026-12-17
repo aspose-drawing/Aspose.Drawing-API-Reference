@@ -1,22 +1,22 @@
 ---
-title: PrivateFontCollection.AddFontFile
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrivateFontCollection metode. Menambahkan font dari file yang ditentukan ke iniPrivateFontCollection .
+title: "PrivateFontCollection.AddFontFile"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PrivateFontCollection. Menambahkan font dari file yang ditentukan ke PrivateFontCollection ini"
 type: docs
 weight: 20
 url: /id/net/system.drawing.text/privatefontcollection/addfontfile/
 ---
 ## PrivateFontCollection.AddFontFile method
 
-Menambahkan font dari file yang ditentukan ke iniPrivateFontCollection .
+Menambahkan font dari file yang ditentukan ke PrivateFontCollection ini.
 
 ```csharp
 public void AddFontFile(string filename)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| filename | String | AString yang berisi nama file font yang akan ditambahkan. |
+| filename | String | String yang berisi nama file font yang akan ditambahkan. |
 
 ### Pengecualian
 
@@ -25,10 +25,10 @@ public void AddFontFile(string filename)
 | ArgumentNullException | Nama file tidak boleh null atau kosong. |
 | FileNotFoundException | Font yang ditentukan tidak didukung atau file font tidak dapat ditemukan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrivateFontCollection](../)
-* ruang nama [System.Drawing.Text](../../privatefontcollection/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

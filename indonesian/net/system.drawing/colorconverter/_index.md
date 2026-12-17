@@ -1,14 +1,14 @@
 ---
-title: Class ColorConverter
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.ColorConverter kelas. Mengonversi warna dari satu tipe data ke tipe data lainnya.
+title: "Kelas ColorConverter"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.ColorConverter. Mengonversi warna dari satu tipe data ke tipe lain"
 type: docs
 weight: 90
 url: /id/net/system.drawing/colorconverter/
 ---
 ## ColorConverter class
 
-Mengonversi warna dari satu tipe data ke tipe data lainnya.
+Mengonversi warna dari satu tipe data ke tipe lainnya.
 
 ```csharp
 public class ColorConverter
@@ -16,23 +16,23 @@ public class ColorConverter
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
 | [ColorConverter](colorconverter/)() | Konstruktor default. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| static [ConvertFrom](../../system.drawing/colorconverter/convertfrom/)(CultureInfo, object) | Konversi dari. |
+| static [ConvertFrom](../../system.drawing/colorconverter/convertfrom/)(CultureInfo, object) | Mengonversi dari. |
 
-### Perkataan
+## Catatan
 
-Aspose.Drawing mengakses kelas ini secara langsung untuk penyederhanaan.
+Aspose.Drawing mengakses kelas ini secara langsung untuk mempermudah.
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

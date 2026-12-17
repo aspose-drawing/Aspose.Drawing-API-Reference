@@ -1,27 +1,27 @@
 ---
-title: Font.IsSystemFont
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font Properti. Mendapat nilai yang menunjukkan apakah font adalah anggotaSystemFonts .
+title: "Font.IsSystemFont"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Font. Mengembalikan nilai yang menunjukkan apakah font merupakan anggota SystemFonts"
 type: docs
 weight: 70
 url: /id/net/system.drawing/font/issystemfont/
 ---
 ## Font.IsSystemFont property
 
-Mendapat nilai yang menunjukkan apakah font adalah anggotaSystemFonts .
+Mendapatkan nilai yang menunjukkan apakah font ini merupakan anggota SystemFonts.
 
 ```csharp
 public bool IsSystemFont { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`BENAR` jika font adalah anggotaSystemFonts ; jika tidak,`PALSU` .
+`true` jika font merupakan anggota SystemFonts; sebaliknya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

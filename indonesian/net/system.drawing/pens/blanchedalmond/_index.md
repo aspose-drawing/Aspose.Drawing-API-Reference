@@ -1,28 +1,28 @@
 ---
-title: Pens.BlanchedAlmond
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan almond rebusPen .
+title: "Pens.BlanchedAlmond"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen blanched almond"
 type: docs
 weight: 90
 url: /id/net/system.drawing/pens/blanchedalmond/
 ---
 ## Pens.BlanchedAlmond property
 
-Mendapatkan almond rebusPen .
+Mendapatkan Pen blanched almond.
 
 ```csharp
 public static Pen BlanchedAlmond { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Almond yang direbusPen .
+Pen blanched almond.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

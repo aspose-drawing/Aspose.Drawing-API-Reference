@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Height
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: BitmapData Properti. Mendapat atau mengatur tinggi piksel dariBitmap object. Terkadang juga disebut sebagai jumlah garis pindaian.
+title: "BitmapData.Height"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "BitmapData properti. Mendapatkan atau mengatur tinggi piksel dari objek Bitmap. Juga kadang disebut sebagai jumlah baris pemindaian."
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/bitmapdata/height/
 ---
 ## BitmapData.Height property
 
-Mendapat atau mengatur tinggi piksel dariBitmap object. Terkadang juga disebut sebagai jumlah garis pindaian.
+Mendapatkan atau mengatur tinggi piksel dari objek Bitmap. Juga kadang disebut sebagai jumlah baris pemindaian.
 
 ```csharp
 public int Height { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Tinggi piksel dariBitmap obyek.
+Tinggi piksel dari objek Bitmap.
 
-### Lihat juga
+### Lihat Juga
 
 * class [BitmapData](../)
-* ruang nama [System.Drawing.Imaging](../../bitmapdata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

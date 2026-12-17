@@ -1,23 +1,23 @@
 ---
-title: Region.MakeEmpty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Menginisialisasi iniRegion ke interior kosong.
+title: "Region.MakeEmpty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Menginisialisasi Region ini menjadi interior kosong"
 type: docs
 weight: 140
 url: /id/net/system.drawing/region/makeempty/
 ---
 ## Region.MakeEmpty method
 
-Menginisialisasi iniRegion ke interior kosong.
+Menginisialisasi Region ini dengan interior kosong.
 
 ```csharp
 public void MakeEmpty()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

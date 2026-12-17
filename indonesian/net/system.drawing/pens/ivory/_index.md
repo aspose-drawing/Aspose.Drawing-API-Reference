@@ -1,28 +1,28 @@
 ---
-title: Pens.Ivory
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat gadingPen .
+title: "Pens.Ivory"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen gading"
 type: docs
 weight: 580
 url: /id/net/system.drawing/pens/ivory/
 ---
 ## Pens.Ivory property
 
-Mendapat gadingPen .
+Mendapatkan Pen gading.
 
 ```csharp
 public static Pen Ivory { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-GadingPen .
+Pen gading.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

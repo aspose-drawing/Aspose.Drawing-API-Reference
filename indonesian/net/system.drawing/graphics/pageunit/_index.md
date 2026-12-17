@@ -1,28 +1,28 @@
 ---
-title: Graphics.PageUnit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat atau menetapkan satuan ukuran yang digunakan untuk koordinat halaman dalam hal iniGraphics .
+title: "Graphics.PageUnit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan atau mengatur satuan ukuran yang digunakan untuk koordinat halaman dalam Graphics ini"
 type: docs
 weight: 130
 url: /id/net/system.drawing/graphics/pageunit/
 ---
 ## Graphics.PageUnit property
 
-Mendapat atau menetapkan satuan ukuran yang digunakan untuk koordinat halaman dalam hal iniGraphics .
+Mendapatkan atau mengatur satuan ukuran yang digunakan untuk koordinat halaman dalam Graphics ini.
 
 ```csharp
 public GraphicsUnit PageUnit { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Salah satu dariGraphicsUnit nilai-nilai selainWorld.
+Salah satu nilai GraphicsUnit selain World.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

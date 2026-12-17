@@ -1,24 +1,24 @@
 ---
-title: HatchBrush.HatchStyle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: HatchBrush Properti. Mendapat gaya penetasan iniHatchBrush objek.
+title: "HatchBrush.HatchStyle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti HatchBrush. Mendapatkan gaya hatch dari objek HatchBrush ini"
 type: docs
 weight: 40
 url: /id/net/system.drawing.drawing2d/hatchbrush/hatchstyle/
 ---
 ## HatchBrush.HatchStyle property
 
-Mendapat gaya penetasan iniHatchBrush objek.
+Mendapatkan gaya hatch dari objek HatchBrush ini.
 
 ```csharp
 public HatchStyle HatchStyle { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [HatchStyle](../../hatchstyle/)
 * class [HatchBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../hatchbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

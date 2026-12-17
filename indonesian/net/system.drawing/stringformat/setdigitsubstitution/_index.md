@@ -1,29 +1,29 @@
 ---
-title: StringFormat.SetDigitSubstitution
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat metode. Menentukan bahasa dan metode yang akan digunakan saat digit lokal diganti dengan digit barat.
+title: "StringFormat.SetDigitSubstitution"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode StringFormat. Menentukan bahasa dan metode yang akan digunakan ketika digit lokal digantikan dengan digit barat."
 type: docs
 weight: 140
 url: /id/net/system.drawing/stringformat/setdigitsubstitution/
 ---
 ## StringFormat.SetDigitSubstitution method
 
-Menentukan bahasa dan metode yang akan digunakan saat digit lokal diganti dengan digit barat.
+Menentukan bahasa dan metode yang akan digunakan ketika digit lokal digantikan dengan digit barat.
 
 ```csharp
 public void SetDigitSubstitution(int language, StringDigitSubstitute substitute)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| language | Int32 | Pengidentifikasi bahasa Dukungan Bahasa Nasional (NLS) yang mengidentifikasi bahasa yang akan digunakan saat digit lokal diganti dengan digit barat. Anda dapat melewatiLCID milik a CultureInfo objek sebagai pengidentifikasi bahasa NLS. Misalnya, misalkan Anda membuatCultureInfo objek by melewati string`"ar-EG"` ke aCultureInfo constructor. Jika Anda lulusLCID milik that CultureInfo objek bersama dengan Traditional ke Int32,StringDigitSubstitute) metode, maka digit Arab-Indikasi akan diganti dengan digit barat pada waktu tampilan. |
-| substitute | StringDigitSubstitute | Sebuah elemen dariStringDigitSubstitute pencacahan yang menentukan bagaimana digit ditampilkan. |
+| bahasa | Int32 | Pengidentifikasi bahasa National Language Support (NLS) yang mengidentifikasi bahasa yang akan digunakan ketika digit lokal digantikan dengan digit barat. Anda dapat memberikan properti LCID dari objek CultureInfo sebagai pengidentifikasi bahasa NLS. Misalnya, anggap Anda membuat objek CultureInfo dengan memberikan string `\"ar-EG\"` ke konstruktor CultureInfo. Jika Anda memberikan properti LCID dari objek CultureInfo tersebut bersama dengan Traditional ke metode Int32,StringDigitSubstitute) , maka digit Arab-Indic akan digantikan dengan digit barat pada saat tampilan. |
+| substitusi | StringDigitSubstitute | Elemen dari enumerasi StringDigitSubstitute yang menentukan bagaimana digit ditampilkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [StringDigitSubstitute](../../stringdigitsubstitute/)
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Encoder.Guid
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Encoder Properti. Mendapatkan pengidentifikasi unik global GUID yang mengidentifikasi kategori parameter encoder gambar.
+title: "Encoder.Guid"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Encoder. Mendapatkan pengidentifikasi unik global GUID yang mengidentifikasi kategori parameter encoder gambar"
 type: docs
 weight: 120
 url: /id/net/system.drawing.imaging/encoder/guid/
 ---
 ## Encoder.Guid property
 
-Mendapatkan pengidentifikasi unik global (GUID) yang mengidentifikasi kategori parameter encoder gambar.
+Mengambil pengidentifikasi unik global (GUID) yang mengidentifikasi kategori parameter pengkode gambar.
 
 ```csharp
 public Guid Guid { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../)
-* ruang nama [System.Drawing.Imaging](../../encoder/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

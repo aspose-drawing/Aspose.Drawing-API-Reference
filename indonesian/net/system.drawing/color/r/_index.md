@@ -1,27 +1,27 @@
 ---
-title: Color.R
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapat nilai komponen merah iniColor struktur.
+title: "Color.R"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mengambil nilai komponen merah dari struktur Color ini"
 type: docs
 weight: 1540
 url: /id/net/system.drawing/color/r/
 ---
 ## Color.R property
 
-Mendapat nilai komponen merah iniColor struktur.
+Mendapatkan nilai komponen merah dari struktur Color ini.
 
 ```csharp
 public byte R { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai komponen merah iniColor.
+Nilai komponen merah dari Color ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: ColorPalette.Flags
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorPalette Properti. Mendapat nilai yang menentukan cara menginterpretasikan informasi warna dalam larik warna.
+title: "ColorPalette.Flags"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorPalette. Mendapatkan nilai yang menentukan cara menafsirkan informasi warna dalam array warna"
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/colorpalette/flags/
 ---
 ## ColorPalette.Flags property
 
-Mendapat nilai yang menentukan cara menginterpretasikan informasi warna dalam larik warna.
+Mendapatkan nilai yang menentukan cara menafsirkan informasi warna dalam array warna.
 
 ```csharp
 public int Flags { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai bendera berikut valid: 0x00000001 Nilai warna dalam larik berisi informasi alfa. 0x00000002 Warna dalam larik adalah nilai skala abu-abu. 0x00000004 Warna dalam larik adalah nilai halftone.
+Nilai flag berikut valid: 0x00000001 Nilai warna dalam array mengandung informasi alfa. 0x00000002 Warna dalam array adalah nilai skala abu-abu. 0x00000004 Warna dalam array adalah nilai setengah nada.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorPalette](../)
-* ruang nama [System.Drawing.Imaging](../../colorpalette/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colorpalette/)
+* assembly [Aspose.Drawing](../../../)
 
 

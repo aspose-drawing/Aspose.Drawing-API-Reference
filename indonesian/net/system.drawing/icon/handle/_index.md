@@ -1,27 +1,27 @@
 ---
-title: Icon.Handle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Icon Properti. Dapatkan pegangan untuk iniIcon . Ini bukan salinan pegangannya jangan di lepas.
+title: "Icon.Handle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Icon. Mendapatkan handle untuk Ikon ini. Ini bukan salinan handle, jangan membebaskannya."
 type: docs
 weight: 40
 url: /id/net/system.drawing/icon/handle/
 ---
 ## Icon.Handle property
 
-Dapatkan pegangan untuk iniIcon . Ini bukan salinan pegangannya; jangan di lepas.
+Mendapatkan handle untuk Icon ini. Ini bukan salinan handle; jangan membebaskannya.
 
 ```csharp
 public IntPtr Handle { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Pegangan Windows untuk ikon.
+Handle Windows untuk ikon.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

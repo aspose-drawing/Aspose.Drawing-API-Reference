@@ -1,32 +1,32 @@
 ---
-title: RectangleF.op_Equality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Menguji apakah duaRectangleF struktur memiliki lokasi dan ukuran yang sama.
+title: "RectangleF.op_Equality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Menguji apakah dua struktur RectangleF memiliki lokasi dan ukuran yang sama."
 type: docs
 weight: 240
 url: /id/net/system.drawing/rectanglef/op_equality/
 ---
 ## RectangleF Equality operator
 
-Menguji apakah duaRectangleF struktur memiliki lokasi dan ukuran yang sama.
+Menguji apakah dua struktur RectangleF memiliki lokasi dan ukuran yang sama.
 
 ```csharp
 public static bool operator ==(RectangleF left, RectangleF right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | RectangleF | ItuRectangleF struktur yang ada di sebelah kiri operator kesetaraan. |
-| right | RectangleF | ItuRectangleF struktur yang berada di sebelah kanan operator kesetaraan. |
+| kiri | RectangleF | Struktur RectangleF yang berada di sebelah kiri operator kesetaraan. |
+| kanan | RectangleF | Struktur RectangleF yang berada di sebelah kanan operator kesetaraan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Operator ini mengembalikan true jika keduanya ditentukanRectangleF struktur memiliki equal X ,Y ,Width , danHeight properti.
+Operator ini mengembalikan true jika dua struktur RectangleF yang ditentukan memiliki properti X, Y, Width, dan Height yang sama.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Graphics.FromImage
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Membuat Grafik baru dari Gambar yang ditentukan.
+title: "Graphics.FromImage"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Membuat objek Graphics baru dari Image yang ditentukan."
 type: docs
 weight: 20
 url: /id/net/system.drawing/graphics/fromimage/
 ---
 ## Graphics.FromImage method
 
-Membuat Grafik baru dari Gambar yang ditentukan.
+Membuat Graphics baru dari Image yang ditentukan.
 
 ```csharp
 public static Graphics FromImage(Image image)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| image | Image | Gambar untuk membuat Grafik baru. |
+| gambar | Image | Image yang digunakan untuk membuat Graphics baru. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Grafik baru untuk Gambar yang ditentukan.
+Graphics baru untuk Image yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../../image/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

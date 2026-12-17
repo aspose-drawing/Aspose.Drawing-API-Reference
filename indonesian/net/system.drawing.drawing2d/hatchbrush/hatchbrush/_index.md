@@ -1,54 +1,54 @@
 ---
-title: HatchBrush.HatchBrush
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: HatchBrush konstruktor. Menginisialisasi instance baru dariHatchBrushkelas dengan yang ditentukan HatchStyle pencacahan dan warna latar depan.
+title: "HatchBrush.HatchBrush"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor HatchBrush. Menginisialisasi instance baru dari kelas HatchBrush dengan enumerasi HatchStyle yang ditentukan dan warna latar depan"
 type: docs
 weight: 10
 url: /id/net/system.drawing.drawing2d/hatchbrush/hatchbrush/
 ---
 ## HatchBrush(HatchStyle, Color) {#constructor}
 
-Menginisialisasi instance baru dari[`HatchBrush`](../)kelas dengan yang ditentukan HatchStyle pencacahan dan warna latar depan.
+Menginisialisasi instance baru dari kelas [`HatchBrush`](../) dengan enumerasi HatchStyle yang ditentukan dan warna latar depan.
 
 ```csharp
 public HatchBrush(HatchStyle hatchstyle, Color foreColor)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| hatchstyle | HatchStyle | Salah satu dariHatchStyle nilai yang mewakili pola yang ditarik oleh iniHatchBrush. |
-| foreColor | Color | ItuColorstruktur yang mewakili warna lines yang digambar oleh iniHatchBrush. |
+| hatchstyle | HatchStyle | Salah satu nilai HatchStyle yang mewakili pola yang digambar oleh HatchBrush ini. |
+| foreColor | Color | Struktur Color yang mewakili warna garis yang digambar oleh HatchBrush ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [HatchStyle](../../hatchstyle/)
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../hatchbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## HatchBrush(HatchStyle, Color, Color) {#constructor_1}
 
-Menginisialisasi instance baru dari[`HatchBrush`](../) kelas dengan the ditentukanHatchStyle pencacahan, warna latar depan, dan warna latar belakang.
+Menginisialisasi instance baru dari kelas [`HatchBrush`](../) dengan enumerasi HatchStyle yang ditentukan, warna latar depan, dan warna latar belakang.
 
 ```csharp
 public HatchBrush(HatchStyle hatchstyle, Color foreColor, Color backColor)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| hatchstyle | HatchStyle | Salah satu dariHatchStyle nilai yang mewakili pola yang ditarik oleh iniHatchBrush. |
-| foreColor | Color | ItuColor struktur yang mewakili warna garis yang digambar oleh iniHatchBrush. |
-| backColor | Color | ItuColor struktur yang mewakili warna spasi antara garis yang digambar oleh iniHatchBrush. |
+| hatchstyle | HatchStyle | Salah satu nilai HatchStyle yang mewakili pola yang digambar oleh HatchBrush ini. |
+| foreColor | Color | Struktur Color yang mewakili warna garis yang digambar oleh HatchBrush ini. |
+| backColor | Color | Struktur Color yang mewakili warna ruang di antara garis-garis yang digambar oleh HatchBrush ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [HatchStyle](../../hatchstyle/)
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../hatchbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

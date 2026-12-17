@@ -1,31 +1,31 @@
 ---
-title: Rectangle.IntersectsWith
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Menentukan apakah persegi panjang ini berpotongan denganrect .
+title: "Rectangle.IntersectsWith"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Menentukan apakah rectangle ini berpotongan dengan rect."
 type: docs
 weight: 240
 url: /id/net/system.drawing/rectangle/intersectswith/
 ---
 ## Rectangle.IntersectsWith method
 
-Menentukan apakah persegi panjang ini berpotongan dengan*rect* .
+Menentukan apakah persegi panjang ini berpotongan dengan *rect*.
 
 ```csharp
 public bool IntersectsWith(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | rect | Rectangle | Persegi panjang untuk diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan true jika ada persimpangan, jika tidak salah.
+Metode ini mengembalikan true jika ada interseksi apa pun, jika tidak false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

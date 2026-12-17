@@ -1,28 +1,28 @@
 ---
-title: Pens.Snow
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan saljuPen .
+title: "Pens.Snow"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen salju"
 type: docs
 weight: 1270
 url: /id/net/system.drawing/pens/snow/
 ---
 ## Pens.Snow property
 
-Mendapatkan saljuPen .
+Mendapatkan Pen berwarna salju.
 
 ```csharp
 public static Pen Snow { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-SaljuPen .
+Pen salju.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

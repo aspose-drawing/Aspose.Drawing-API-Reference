@@ -1,33 +1,33 @@
 ---
-title: GraphicsPath.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Buat salinan objek jalur saat ini.
+title: "GraphicsPath.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Membuat salinan objek path saat ini"
 type: docs
 weight: 210
 url: /id/net/system.drawing.drawing2d/graphicspath/clone/
 ---
 ## GraphicsPath.Clone method
 
-Buat salinan objek jalur saat ini.
+Membuat salinan objek jalur saat ini.
 
 ```csharp
 public object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Membuat salinan yang tepat dari ini[`GraphicsPath`](../).
+Membuat salinan tepat dari [`GraphicsPath`](../) ini.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| NotImplementedException | Tidak diterapkan. |
+| NotImplementedException | Tidak diimplementasikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

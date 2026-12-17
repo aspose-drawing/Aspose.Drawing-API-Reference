@@ -1,49 +1,49 @@
 ---
-title: GraphicsPath.AddBeziers
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan urutan kurva Bézier kubik yang terhubung ke angka saat ini.
+title: "GraphicsPath.AddBeziers"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan urutan kurva Bézier kubik yang terhubung ke gambar saat ini."
 type: docs
 weight: 90
 url: /id/net/system.drawing.drawing2d/graphicspath/addbeziers/
 ---
 ## AddBeziers(Point[]) {#addbeziers_1}
 
-Menambahkan urutan kurva Bézier kubik yang terhubung ke angka saat ini.
+Menambahkan urutan kurva Bézier kubik yang terhubung ke figure saat ini.
 
 ```csharp
 public void AddBeziers(Point[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | Point[] | Intinya. |
+| titik | Point[] | Titik-titik. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddBeziers(PointF[]) {#addbeziers}
 
-Menambahkan urutan kurva Bézier kubik yang terhubung ke angka saat ini.
+Menambahkan urutan kurva Bézier kubik yang terhubung ke figure saat ini.
 
 ```csharp
 public void AddBeziers(PointF[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Intinya. |
+| titik | PointF[] | Titik-titik. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

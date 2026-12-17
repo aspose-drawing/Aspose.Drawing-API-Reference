@@ -1,28 +1,28 @@
 ---
-title: SizeF.ToSize
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. Mengonversi aSizeF struktur ke aSize struktur.
+title: "SizeF.ToSize"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Mengonversi struktur SizeF menjadi struktur Size"
 type: docs
 weight: 110
 url: /id/net/system.drawing/sizef/tosize/
 ---
 ## SizeF.ToSize method
 
-Mengonversi aSizeF struktur ke aSize struktur.
+Mengonversi struktur SizeF menjadi struktur Size.
 
 ```csharp
 public Size ToSize()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Mengembalikan aSize struktur.
+Mengembalikan struktur Size.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: EncoderParameter.Encoder
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: EncoderParameter Properti. Mendapat atau menyetelEncoder objek yang terkait dengan iniEncoderParameter objek. ItuEncoder objek merangkum pengidentifikasi unik global GUID yang menentukan kategori misalnyaQuality ColorDepth  atauCompression  dari parameter yang disimpan di siniEncoderParameter objek.
+title: "EncoderParameter.Encoder"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti EncoderParameter. Mendapatkan atau mengatur objek Encoder yang terkait dengan objek EncoderParameter ini. Objek Encoder mengenkapsulasi pengidentifikasi unik global GUID yang menentukan kategori, misalnya Quality, ColorDepth, atau Compression, dari parameter yang disimpan dalam objek EncoderParameter ini"
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/encoderparameter/encoder/
 ---
 ## EncoderParameter.Encoder property
 
-Mendapat atau menyetelEncoder objek yang terkait dengan iniEncoderParameter objek. ItuEncoder objek merangkum pengidentifikasi unik global (GUID) yang menentukan kategori (misalnyaQuality ,ColorDepth , atauCompression ) dari parameter yang disimpan di siniEncoderParameter objek.
+Mendapatkan atau mengatur objek Encoder yang terkait dengan objek EncoderParameter ini. Objek Encoder mengenkapsulasi pengidentifikasi unik global (GUID) yang menentukan kategori (misalnya Quality, ColorDepth, atau Compression) dari parameter yang disimpan dalam objek EncoderParameter ini.
 
 ```csharp
 public Encoder Encoder { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 

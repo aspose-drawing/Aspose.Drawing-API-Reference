@@ -1,51 +1,51 @@
 ---
-title: Pen.ScaleTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen metode. Menskalakan transformasi geometris lokal dengan faktor yang ditentukan. Metode ini menambahkan matriks penskalaan ke transformasi.
+title: "Pen.ScaleTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Pen. Menskala transformasi geometris lokal dengan faktor yang ditentukan. Metode ini menambahkan matriks skala ke transformasi."
 type: docs
 weight: 240
 url: /id/net/system.drawing/pen/scaletransform/
 ---
 ## ScaleTransform(float, float) {#scaletransform}
 
-Menskalakan transformasi geometris lokal dengan faktor yang ditentukan. Metode ini menambahkan matriks penskalaan ke transformasi.
+Menskalakan transformasi geometrik lokal dengan faktor yang ditentukan. Metode ini menambahkan matriks skala ke depan pada transformasi.
 
 ```csharp
 public void ScaleTransform(float sx, float sy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sx | Single | Faktor yang digunakan untuk menskalakan transformasi dalam arah sumbu x. |
-| sy | Single | Faktor yang digunakan untuk menskalakan transformasi dalam arah sumbu y. |
+| sx | Single | Faktor yang digunakan untuk menskala transformasi pada arah sumbu x. |
+| sy | Single | Faktor yang digunakan untuk menskala transformasi pada arah sumbu y. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ScaleTransform(float, float, MatrixOrder) {#scaletransform_1}
 
-Menskalakan transformasi geometris lokal dengan faktor yang ditentukan dalam urutan yang ditentukan.
+Menskalakan transformasi geometrik lokal dengan faktor yang ditentukan dalam urutan yang ditentukan.
 
 ```csharp
 public void ScaleTransform(float sx, float sy, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sx | Single | Faktor yang digunakan untuk menskalakan transformasi dalam arah sumbu x. |
-| sy | Single | Faktor yang digunakan untuk menskalakan transformasi dalam arah sumbu y. |
-| order | MatrixOrder | AMatrixOrder yang menentukan apakah akan menambahkan atau menambahkan matriks penskalaan. |
+| sx | Single | Faktor yang digunakan untuk menskala transformasi pada arah sumbu x. |
+| sy | Single | Faktor yang digunakan untuk menskala transformasi pada arah sumbu y. |
+| urutan | MatrixOrder | Sebuah MatrixOrder yang menentukan apakah akan menambahkan (append) atau menempatkan di depan (prepend) matriks skala. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

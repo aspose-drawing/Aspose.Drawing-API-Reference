@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.Tiff
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat Properti. Mendapatkan format gambar Tagged Image File Format TIFF.
+title: "ImageFormat.Tiff"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ImageFormat. Mendapatkan format gambar TIFF Tagged Image File Format"
 type: docs
 weight: 100
 url: /id/net/system.drawing.imaging/imageformat/tiff/
@@ -14,10 +14,10 @@ Mendapatkan format gambar Tagged Image File Format (TIFF).
 public static ImageFormat Tiff { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

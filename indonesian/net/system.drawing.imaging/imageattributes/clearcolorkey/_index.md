@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.ClearColorKey
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menghapus kunci warna rentang transparansi untuk kategori default.
+title: "ImageAttributes.ClearColorKey"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode ImageAttributes. Menghapus rentang transparansi kunci warna untuk kategori default"
 type: docs
 weight: 30
 url: /id/net/system.drawing.imaging/imageattributes/clearcolorkey/
@@ -14,31 +14,31 @@ Menghapus kunci warna (rentang transparansi) untuk kategori default.
 public void ClearColorKey()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearColorKey(ColorAdjustType) {#clearcolorkey_1}
 
-Menghapus kunci warna (rentang transparansi) untuk kategori tertentu.
+Menghapus kunci warna (rentang transparansi) untuk kategori yang ditentukan.
 
 ```csharp
 public void ClearColorKey(ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang kunci warnanya dihapus. |
+| tipe | ColorAdjustType | Elemen dari ColorAdjustType yang menentukan kategori di mana kunci warna dihapus. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

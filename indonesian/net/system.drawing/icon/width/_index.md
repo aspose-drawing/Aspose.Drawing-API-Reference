@@ -1,27 +1,27 @@
 ---
-title: Icon.Width
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Icon Properti. Mendapat lebar iniIcon .
+title: "Icon.Width"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Icon. Mendapatkan lebar Icon ini"
 type: docs
 weight: 70
 url: /id/net/system.drawing/icon/width/
 ---
 ## Icon.Width property
 
-Mendapat lebar iniIcon .
+Mendapatkan lebar Icon ini.
 
 ```csharp
 public int Width { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Lebar iniIcon .
+Lebar Icon ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

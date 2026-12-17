@@ -1,43 +1,43 @@
 ---
-title: Graphics.ReleaseHdc
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Merilis pegangan konteks perangkat yang diperoleh dari panggilan sebelumnya keGetHdc method iniGraphics .
+title: "Graphics.ReleaseHdc"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Melepaskan handle konteks perangkat yang diperoleh dari pemanggilan sebelumnya ke metode GetHdc pada Graphics ini"
 type: docs
 weight: 640
 url: /id/net/system.drawing/graphics/releasehdc/
 ---
 ## ReleaseHdc(IntPtr) {#releasehdc_1}
 
-Merilis pegangan konteks perangkat yang diperoleh dari panggilan sebelumnya keGetHdc method iniGraphics .
+Mengeluarkan handle konteks perangkat yang diperoleh oleh pemanggilan sebelumnya ke metode GetHdc dari Graphics ini.
 
 ```csharp
 public void ReleaseHdc(IntPtr hdc)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| hdc | IntPtr | Tangani ke konteks perangkat yang diperoleh dengan panggilan sebelumnya ke GetHdc metode iniGraphics. |
+| hdc | IntPtr | Handle ke konteks perangkat yang diperoleh dari pemanggilan sebelumnya ke metode GetHdc pada Graphics ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ReleaseHdc() {#releasehdc}
 
-Merilis pegangan konteks perangkat yang diperoleh dari panggilan sebelumnya ke GetHdc metode iniGraphics .
+Mengeluarkan handle konteks perangkat yang diperoleh oleh pemanggilan sebelumnya ke metode GetHdc dari Graphics ini.
 
 ```csharp
 public void ReleaseHdc()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

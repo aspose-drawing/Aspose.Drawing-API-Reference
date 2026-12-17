@@ -1,36 +1,36 @@
 ---
-title: Image.GetThumbnailImage
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Mengembalikan thumbnail untuk iniImage .
+title: "Image.GetThumbnailImage"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Image. Mengembalikan thumbnail untuk Image ini."
 type: docs
 weight: 230
 url: /id/net/system.drawing/image/getthumbnailimage/
 ---
 ## Image.GetThumbnailImage method
 
-Mengembalikan thumbnail untuk iniImage .
+Mengembalikan thumbnail untuk Image ini.
 
 ```csharp
 public Image GetThumbnailImage(int thumbWidth, int thumbHeight, GetThumbnailImageAbort callback, 
     IntPtr callbackData)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| thumbWidth | Int32 | Lebar, dalam piksel, gambar thumbnail yang diminta. |
-| thumbHeight | Int32 | Tinggi, dalam piksel, gambar mini yang diminta. |
-| callback | GetThumbnailImageAbort | A[`GetThumbnailImageAbort`](../../image.getthumbnailimageabort/) melimpahkan. Catatan Anda harus membuat delegasi dan meneruskan referensi ke delegasi sebagai*callback* parameter, tetapi delegasi tidak digunakan. |
-| callbackData | IntPtr | HarusZero . |
+| thumbWidth | Int32 | Lebar, dalam piksel, dari gambar thumbnail yang diminta. |
+| thumbHeight | Int32 | Tinggi, dalam piksel, dari gambar thumbnail yang diminta. |
+| callback | GetThumbnailImageAbort | Sebuah delegasi [`GetThumbnailImageAbort`](../../image.getthumbnailimageabort/). Catatan Anda harus membuat delegasi dan memberikan referensi ke delegasi sebagai parameter *callback*, tetapi delegasi tidak digunakan. |
+| callbackData | IntPtr | Harus Zero. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AnImage yang mewakili thumbnail.
+Sebuah Image yang mewakili thumbnail.
 
-### Lihat juga
+### Lihat Juga
 
 * delegate [GetThumbnailImageAbort](../../image.getthumbnailimageabort/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

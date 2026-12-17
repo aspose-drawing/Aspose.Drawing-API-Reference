@@ -1,7 +1,7 @@
 ---
-title: Enum LinearGradientMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.LinearGradientMode enum. Menentukan arah gradien linier.
+title: "Enum LinearGradientMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Drawing2D.LinearGradientMode enum. Menentukan arah gradien linear"
 type: docs
 weight: 350
 url: /id/net/system.drawing.drawing2d/lineargradientmode/
@@ -16,16 +16,16 @@ public enum LinearGradientMode
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
 | Horizontal | `0` | Menentukan gradien dari kiri ke kanan. |
 | Vertical | `1` | Menentukan gradien dari atas ke bawah. |
 | ForwardDiagonal | `2` | Menentukan gradien dari kiri atas ke kanan bawah. |
 | BackwardDiagonal | `3` | Menentukan gradien dari kanan atas ke kiri bawah. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

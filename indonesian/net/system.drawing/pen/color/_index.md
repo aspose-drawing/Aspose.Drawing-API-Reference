@@ -1,28 +1,28 @@
 ---
-title: Pen.Color
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel warna iniPen .
+title: "Pen.Color"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur warna Pen ini"
 type: docs
 weight: 40
 url: /id/net/system.drawing/pen/color/
 ---
 ## Pen.Color property
 
-Mendapat atau menyetel warna iniPen .
+Mendapatkan atau mengatur warna Pen ini.
 
 ```csharp
 public Color Color { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-A`Color` struktur yang mewakili warna iniPen .
+Sebuah struktur `Color` yang mewakili warna Pen ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

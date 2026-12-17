@@ -1,22 +1,27 @@
 ---
-title: Aspose.Drawing untuk .NET
+title: "Aspose.Drawing untuk .NET"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
 type: docs
 weight: 10
 url: /id/net/
 keywords: "Aspose.Drawing for .NET, Aspose Drawing, Aspose API Reference."
-description: Aspose.Drawing adalah pustaka grafik 2D lengkap yang dikelola sepenuhnya, lintas platform, untuk menggambar teks, geometri, dan gambar.
+description: "Aspose.Drawing adalah perpustakaan grafis 2D lengkap, sepenuhnya dikelola, lintas platform, untuk menggambar teks, geometri, dan gambar."
 is_root: true
 ---
+## Namespace
 
-## Ruang nama
-
-| Ruang nama | Keterangan |
+| Namespace | Description |
 | --- | --- |
-| [Aspose.Drawing](./aspose.drawing/) | Aspose.Drawing adalah API grafis yang menyediakan kemampuan gambar 2D yang identik dengan GDI+ di aplikasi .NET Anda. |
-| [System.Drawing](./system.drawing/) | ItuDrawingnamespace menyediakan akses ke fungsi grafis dasar GDI+. Lebih banyak fungsi lanjutan disediakan diDrawing2D ,Imaging , DanText ruang nama. |
-| [System.Drawing.Drawing2D](./system.drawing.drawing2d/) | ItuDrawing2D namespace menyediakan fungsionalitas grafik dua dimensi dan vektor lanjutan. |
-| [System.Drawing.Imaging](./system.drawing.imaging/) | ItuImaging namespace menyediakan fungsionalitas pencitraan GDI+ tingkat lanjut. Fungsi grafis dasar disediakan olehDrawing namespace. |
-| [System.Drawing.Printing](./system.drawing.printing/) | ItuPrinting namespace menyediakan layanan terkait cetak untuk aplikasi Windows Forms. |
-| [System.Drawing.Text](./system.drawing.text/) | ItuText namespace menyediakan fungsionalitas tipografi GDI+ tingkat lanjut. |
+| [Aspose.Drawing](./aspose.drawing/) | Namespace Drawing menyediakan akses ke fungsionalitas grafis dasar GDI+. Fungsionalitas yang lebih maju disediakan dalam namespace Drawing2D, Imaging, dan Text. |
+| [Aspose.Drawing.Drawing2D](./aspose.drawing.drawing2d/) | Namespace Drawing2D menyediakan fungsionalitas grafis vektor dan dua dimensi lanjutan. |
+| [Aspose.Drawing.Imaging](./aspose.drawing.imaging/) | Namespace Imaging menyediakan fungsionalitas pencitraan GDI+ lanjutan. Fungsionalitas grafis dasar disediakan oleh namespace Drawing. |
+| [Aspose.Drawing.Printing](./aspose.drawing.printing/) | Namespace Printing menyediakan layanan terkait pencetakan untuk aplikasi Windows Forms. |
+| [Aspose.Drawing.Text](./aspose.drawing.text/) | Namespace Text menyediakan fungsionalitas tipografi GDI+ lanjutan. |
+| [System.Drawing](./system.drawing/) | Namespace Drawing menyediakan akses ke fungsionalitas grafis dasar GDI+. Fungsionalitas yang lebih maju disediakan dalam namespace Drawing2D, Imaging, dan Text. |
+| [System.Drawing.AsposeDrawing](./system.drawing.asposedrawing/) | Namespace AsposeDrawing menyediakan fungsionalitas lisensi dan tambahan. |
+| [System.Drawing.Drawing2D](./system.drawing.drawing2d/) | Namespace Drawing2D menyediakan fungsionalitas grafis vektor dan dua dimensi lanjutan. |
+| [System.Drawing.Imaging](./system.drawing.imaging/) | Namespace Imaging menyediakan fungsionalitas pencitraan GDI+ lanjutan. Fungsionalitas grafis dasar disediakan oleh namespace Drawing. |
+| [System.Drawing.Printing](./system.drawing.printing/) | Namespace Printing menyediakan layanan terkait pencetakan untuk aplikasi Windows Forms. |
+| [System.Drawing.Text](./system.drawing.text/) | Namespace Text menyediakan fungsionalitas tipografi GDI+ lanjutan. |
 
 

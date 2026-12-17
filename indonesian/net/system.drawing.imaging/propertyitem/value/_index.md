@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Value
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PropertyItem Properti. Mendapat atau menetapkan nilai item properti.
+title: "PropertyItem.Value"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PropertyItem. Mendapatkan atau mengatur nilai dari item properti"
 type: docs
 weight: 40
 url: /id/net/system.drawing.imaging/propertyitem/value/
 ---
 ## PropertyItem.Value property
 
-Mendapat atau menetapkan nilai item properti.
+Mendapatkan atau mengatur nilai dari item properti.
 
 ```csharp
 public byte[] Value { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Array byte yang merepresentasikan nilai properti itemю
+Sebuah array byte yang mewakili nilai dari item properti
 
-### Lihat juga
+### Lihat Juga
 
 * class [PropertyItem](../)
-* ruang nama [System.Drawing.Imaging](../../propertyitem/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.LightSkyBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat cahaya langit biruPen .
+title: "Pens.LightSkyBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen biru langit muda"
 type: docs
 weight: 730
 url: /id/net/system.drawing/pens/lightskyblue/
 ---
 ## Pens.LightSkyBlue property
 
-Mendapat cahaya langit biruPen .
+Mendapatkan Pen light sky blue.
 
 ```csharp
 public static Pen LightSkyBlue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Langit biru mudaPen .
+Pen biru langit muda.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

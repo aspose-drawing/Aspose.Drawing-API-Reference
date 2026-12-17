@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddRectangles
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan serangkaian persegi panjang ke jalur ini.
+title: "GraphicsPath.AddRectangles"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "GraphicsPath method. Menambahkan serangkaian persegi panjang ke jalur ini."
 type: docs
 weight: 190
 url: /id/net/system.drawing.drawing2d/graphicspath/addrectangles/
@@ -14,16 +14,16 @@ Menambahkan serangkaian persegi panjang ke jalur ini.
 public void AddRectangles(RectangleF[] rects)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rects | RectangleF[] | Sebuah array dariRectangleF struktur yang mewakili persegi panjang untuk ditambahkan. |
+| rects | RectangleF[] | Sebuah array dari struktur RectangleF yang mewakili persegi panjang yang akan ditambahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -35,15 +35,15 @@ Menambahkan serangkaian persegi panjang ke jalur ini.
 public void AddRectangles(Rectangle[] rects)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rects | Rectangle[] | Sebuah array dariRectangle struktur yang mewakili persegi panjang untuk ditambahkan. |
+| rects | Rectangle[] | Sebuah array dari struktur Rectangle yang mewakili persegi panjang yang akan ditambahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

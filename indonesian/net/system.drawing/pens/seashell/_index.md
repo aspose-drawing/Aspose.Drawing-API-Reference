@@ -1,28 +1,28 @@
 ---
-title: Pens.SeaShell
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat kerang lautPen .
+title: "Pens.SeaShell"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna cangkang laut"
 type: docs
 weight: 1210
 url: /id/net/system.drawing/pens/seashell/
 ---
 ## Pens.SeaShell property
 
-Mendapat kerang lautPen .
+Mendapatkan Pen berwarna cangkang laut.
 
 ```csharp
 public static Pen SeaShell { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Kerang lautPen .
+Pen berwarna cangkang laut.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

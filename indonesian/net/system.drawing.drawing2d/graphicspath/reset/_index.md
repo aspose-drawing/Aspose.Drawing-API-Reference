@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.Reset
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. MengosongkanPathPoints DanPathTypes arrays dan aturFillMode keAlternate .
+title: "GraphicsPath.Reset"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Mengosongkan array PathPoints dan PathTypes serta mengatur FillMode ke Alternate."
 type: docs
 weight: 300
 url: /id/net/system.drawing.drawing2d/graphicspath/reset/
 ---
 ## GraphicsPath.Reset method
 
-Mengosongkan[`PathPoints`](../pathpoints/) Dan[`PathTypes`](../pathtypes/) arrays dan atur[`FillMode`](../../fillmode/) keAlternate .
+Mengosongkan array [`PathPoints`](../pathpoints/) dan [`PathTypes`](../pathtypes/) serta mengatur [`FillMode`](../../fillmode/) ke Alternate.
 
 ```csharp
 public void Reset()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

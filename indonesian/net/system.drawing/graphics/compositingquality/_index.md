@@ -1,28 +1,28 @@
 ---
-title: Graphics.CompositingQuality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat atau menyetel kualitas rendering gambar komposit yang digambar ke siniGraphics .
+title: "Graphics.CompositingQuality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan atau mengatur kualitas rendering gambar yang digabungkan yang digambar pada Graphics ini."
 type: docs
 weight: 60
 url: /id/net/system.drawing/graphics/compositingquality/
 ---
 ## Graphics.CompositingQuality property
 
-Mendapat atau menyetel kualitas rendering gambar komposit yang digambar ke siniGraphics .
+Mendapatkan atau mengatur kualitas render gambar gabungan yang digambar ke Graphics ini.
 
 ```csharp
 public CompositingQuality CompositingQuality { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Properti ini menentukan anggota dariCompositingQuality pencacahan.
+Properti ini menentukan anggota dari enumerasi CompositingQuality.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [CompositingQuality](../../../system.drawing.drawing2d/compositingquality/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.Version
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader Properti. Mendapat nomor versi yang terkaitMetafile .
+title: "MetafileHeader.Version"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetafileHeader. Mendapatkan nomor versi dari Metafile terkait."
 type: docs
 weight: 90
 url: /id/net/system.drawing.imaging/metafileheader/version/
 ---
 ## MetafileHeader.Version property
 
-Mendapat nomor versi yang terkait[`Metafile`](../../metafile/) .
+Mendapatkan nomor versi dari [`Metafile`](../../metafile/) terkait.
 
 ```csharp
 public int Version { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

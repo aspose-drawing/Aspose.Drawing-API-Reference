@@ -1,30 +1,30 @@
 ---
-title: Graphics.DrawImageUnscaledAndClipped
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menggambar gambar yang ditentukan tanpa penskalaan dan memotongnya jika perlu agar sesuai dengan persegi panjang yang ditentukan.
+title: "Graphics.DrawImageUnscaledAndClipped"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menggambar gambar yang ditentukan tanpa skala dan memotongnya bila perlu agar sesuai dengan persegi panjang yang ditentukan."
 type: docs
 weight: 360
 url: /id/net/system.drawing/graphics/drawimageunscaledandclipped/
 ---
 ## Graphics.DrawImageUnscaledAndClipped method
 
-Menggambar gambar yang ditentukan tanpa penskalaan dan memotongnya, jika perlu, agar sesuai dengan persegi panjang yang ditentukan.
+Menggambar gambar yang ditentukan tanpa menskalakan dan memotongnya, jika diperlukan, agar sesuai dengan rectangle yang ditentukan.
 
 ```csharp
 public void DrawImageUnscaledAndClipped(Image image, Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| image | Image | ItuImage menggambar. |
-| rect | Rectangle | ItuRectangle di mana untuk menggambar gambar. |
+| gambar | Image | Gambar yang akan digambar. |
+| rect | Rectangle | Persegi panjang tempat menggambar gambar. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

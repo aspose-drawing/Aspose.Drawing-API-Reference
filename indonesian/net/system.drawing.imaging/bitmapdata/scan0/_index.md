@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Scan0
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: BitmapData Properti. Mendapat atau menetapkan alamat data piksel pertama dalam bitmap. Ini juga dapat dianggap sebagai baris pemindaian pertama dalam bitmap.
+title: "BitmapData.Scan0"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "BitmapData properti. Mendapatkan atau mengatur alamat data piksel pertama dalam bitmap. Ini juga dapat dianggap sebagai baris pemindaian pertama dalam bitmap."
 type: docs
 weight: 40
 url: /id/net/system.drawing.imaging/bitmapdata/scan0/
 ---
 ## BitmapData.Scan0 property
 
-Mendapat atau menetapkan alamat data piksel pertama dalam bitmap. Ini juga dapat dianggap sebagai baris pemindaian pertama dalam bitmap.
+Mendapatkan atau mengatur alamat data piksel pertama dalam bitmap. Ini juga dapat dianggap sebagai baris pemindaian pertama dalam bitmap.
 
 ```csharp
 public IntPtr Scan0 { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Alamat data piksel pertama dalam bitmap.
 
-### Lihat juga
+### Lihat Juga
 
 * class [BitmapData](../)
-* ruang nama [System.Drawing.Imaging](../../bitmapdata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,50 +1,50 @@
 ---
-title: AdjustableArrowCap.AdjustableArrowCap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: AdjustableArrowCap konstruktor. Menginisialisasi instance baru dariAdjustableArrowCap kelas.
+title: "AdjustableArrowCap.AdjustableArrowCap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor AdjustableArrowCap. Menginisialisasi instance baru dari kelas AdjustableArrowCap"
 type: docs
 weight: 10
 url: /id/net/system.drawing.drawing2d/adjustablearrowcap/adjustablearrowcap/
 ---
 ## AdjustableArrowCap(float, float) {#constructor}
 
-Menginisialisasi instance baru dari[`AdjustableArrowCap`](../) kelas.
+Menginisialisasi instance baru dari kelas [`AdjustableArrowCap`](../).
 
 ```csharp
 public AdjustableArrowCap(float width, float height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| width | Single | Lebar anak panah. |
-| height | Single | Ketinggian anak panah. |
+| lebar | Single | Lebar panah. |
+| tinggi | Single | Tinggi panah. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AdjustableArrowCap](../)
-* ruang nama [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AdjustableArrowCap(float, float, bool) {#constructor_1}
 
-Menginisialisasi instance baru dari[`AdjustableArrowCap`](../) kelas.
+Menginisialisasi instance baru dari kelas [`AdjustableArrowCap`](../).
 
 ```csharp
 public AdjustableArrowCap(float width, float height, bool isFilled)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| width | Single | Lebar anak panah. |
-| height | Single | Ketinggian anak panah. |
-| isFilled | Boolean | benar untuk mengisi tutup panah; jika tidak, salah. |
+| lebar | Single | Lebar panah. |
+| tinggi | Single | Tinggi panah. |
+| isFilled | Boolean | true untuk mengisi penutup panah; jika tidak, false. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AdjustableArrowCap](../)
-* ruang nama [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

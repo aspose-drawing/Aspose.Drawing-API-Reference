@@ -1,27 +1,27 @@
 ---
-title: PageSettings.HardMarginX
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PageSettings Properti. Mendapatkan koordinat x dalam seperseratus inci dari margin keras di sebelah kiri halaman.
+title: "PageSettings.HardMarginX"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PageSettings. Mendapatkan koordinat x dalam satu per seratus inci dari margin keras di sisi kiri halaman."
 type: docs
 weight: 30
 url: /id/net/system.drawing.printing/pagesettings/hardmarginx/
 ---
 ## PageSettings.HardMarginX property
 
-Mendapatkan koordinat x, dalam seperseratus inci, dari margin keras di sebelah kiri halaman.
+Mendapatkan koordinat x, dalam satuan per seratus inci, dari margin keras di sisi kiri halaman.
 
 ```csharp
 public float HardMarginX { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koordinat x, dalam seperseratus inci, dari hard margin kiri.
+Koordinat x, dalam satu per seratus inci, dari margin keras sebelah kiri.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PageSettings](../)
-* ruang nama [System.Drawing.Printing](../../pagesettings/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

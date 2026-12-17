@@ -1,23 +1,23 @@
 ---
-title: FrameDimension.Guid
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FrameDimension Properti. Mendapat pengidentifikasi unik global GUID yang mewakili iniFrameDimension objek.
+title: "FrameDimension.Guid"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti FrameDimension. Mendapatkan identifier unik global GUID yang mewakili objek FrameDimension ini"
 type: docs
 weight: 50
 url: /id/net/system.drawing.imaging/framedimension/guid/
 ---
 ## FrameDimension.Guid property
 
-Mendapat pengidentifikasi unik global (GUID) yang mewakili iniFrameDimension objek.
+Mendapatkan pengidentifikasi unik global (GUID) yang mewakili objek FrameDimension ini.
 
 ```csharp
 public Guid Guid { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [FrameDimension](../)
-* ruang nama [System.Drawing.Imaging](../../framedimension/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan string teks ke jalur ini.
+title: "GraphicsPath.AddString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan string teks ke jalur ini"
 type: docs
 weight: 200
 url: /id/net/system.drawing.drawing2d/graphicspath/addstring/
@@ -15,23 +15,23 @@ public void AddString(string s, FontFamily family, int style, float emSize, Poin
     StringFormat format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| s | String | ItuString menambahkan. |
-| family | FontFamily | AFontFamily yang mewakili nama font yang digunakan untuk tes. |
-| style | Int32 | AFontStyle pencacahan yang mewakili style information tentang teks (tebal, miring, dan sebagainya). Ini harus dilemparkan sebagai integer (lihat kode contoh nanti di bagian ini). |
-| emSize | Single | Ketinggian kotak persegi EM yang membatasi karakter. |
-| origin | Point | APoint yang mewakili titik di mana teks dimulai. |
-| format | StringFormat | AStringFormatyang menentukan informasi pemformatan teks, seperti penspasian dan perataan baris. |
+| s | String | String yang akan ditambahkan. |
+| family | FontFamily | Sebuah FontFamily yang mewakili nama font yang digunakan untuk menggambar teks. |
+| gaya | Int32 | Sebuah enumerasi FontStyle yang mewakili informasi gaya tentang teks (bold, italic, dan sebagainya). Ini harus di-cast menjadi integer (lihat contoh kode di bagian selanjutnya). |
+| emSize | Single | Tinggi kotak persegi EM yang membatasi karakter. |
+| origin | Point | Sebuah Point yang mewakili titik di mana teks dimulai. |
+| format | StringFormat | Sebuah StringFormat yang menentukan informasi pemformatan teks, seperti spasi baris dan perataan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * struct [Point](../../../system.drawing/point/)
 * class [StringFormat](../../../system.drawing/stringformat/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -44,23 +44,23 @@ public void AddString(string s, FontFamily family, int style, float emSize, Poin
     StringFormat format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| s | String | ItuString menambahkan. |
-| family | FontFamily | AFontFamily yang mewakili nama font yang digunakan untuk tes. |
-| style | Int32 | AFontStyle pencacahan yang mewakili style information tentang teks (tebal, miring, dan sebagainya). Ini harus dilemparkan sebagai integer (lihat kode contoh nanti di bagian ini). |
-| emSize | Single | Ketinggian kotak persegi EM yang membatasi karakter. |
-| origin | PointF | APointF yang mewakili titik di mana teks dimulai. |
-| format | StringFormat | AStringFormatyang menentukan informasi pemformatan teks, seperti penspasian dan perataan baris. |
+| s | String | String yang akan ditambahkan. |
+| family | FontFamily | Sebuah FontFamily yang mewakili nama font yang digunakan untuk menggambar teks. |
+| gaya | Int32 | Sebuah enumerasi FontStyle yang mewakili informasi gaya tentang teks (bold, italic, dan sebagainya). Ini harus di-cast menjadi integer (lihat contoh kode di bagian selanjutnya). |
+| emSize | Single | Tinggi kotak persegi EM yang membatasi karakter. |
+| origin | PointF | Sebuah PointF yang mewakili titik di mana teks dimulai. |
+| format | StringFormat | Sebuah StringFormat yang menentukan informasi pemformatan teks, seperti spasi baris dan perataan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * struct [PointF](../../../system.drawing/pointf/)
 * class [StringFormat](../../../system.drawing/stringformat/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -73,23 +73,23 @@ public void AddString(string s, FontFamily family, int style, float emSize, Rect
     StringFormat format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| s | String | ItuString menambahkan. |
-| family | FontFamily | AFontFamily yang mewakili nama font yang digunakan untuk tes. |
-| style | Int32 | AFontStyle pencacahan yang mewakili informasi gaya tentang text (tebal, miring, dan sebagainya). Ini harus dilemparkan sebagai bilangan bulat (lihat kode contoh nanti di bagian ini). |
-| emSize | Single | Ketinggian kotak persegi EM yang membatasi karakter. |
-| layoutRect | Rectangle | ARectangle yang mewakili persegi panjang yang membatasi teks. |
-| format | StringFormat | AStringFormatyang menentukan informasi pemformatan teks, seperti penspasian dan perataan baris. |
+| s | String | String yang akan ditambahkan. |
+| family | FontFamily | Sebuah FontFamily yang mewakili nama font yang digunakan untuk menggambar teks. |
+| gaya | Int32 | Sebuah enumerasi FontStyle yang mewakili informasi gaya tentang teks (bold, italic, dan sebagainya). Ini harus di-cast menjadi integer (lihat contoh kode di bagian selanjutnya). |
+| emSize | Single | Tinggi kotak persegi EM yang membatasi karakter. |
+| layoutRect | Rectangle | Sebuah Rectangle yang mewakili persegi panjang yang membatasi teks. |
+| format | StringFormat | Sebuah StringFormat yang menentukan informasi pemformatan teks, seperti spasi baris dan perataan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [StringFormat](../../../system.drawing/stringformat/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -102,22 +102,22 @@ public void AddString(string s, FontFamily family, int style, float emSize, Rect
     StringFormat format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| s | String | ItuString menambahkan. |
-| family | FontFamily | AFontFamily yang mewakili nama font yang digunakan untuk tes. |
-| style | Int32 | AFontStyle pencacahan yang mewakili informasi gaya tentang text (tebal, miring, dan sebagainya). Ini harus dilemparkan sebagai bilangan bulat (lihat kode contoh nanti di bagian ini). |
-| emSize | Single | Ketinggian kotak persegi EM yang membatasi karakter. |
-| layoutRect | RectangleF | ARectangleF yang mewakili persegi panjang yang membatasi teks. |
-| format | StringFormat | AStringFormatyang menentukan informasi pemformatan teks, seperti penspasian dan perataan baris. |
+| s | String | String yang akan ditambahkan. |
+| family | FontFamily | Sebuah FontFamily yang mewakili nama font yang digunakan untuk menggambar teks. |
+| gaya | Int32 | Sebuah enumerasi FontStyle yang mewakili informasi gaya tentang teks (bold, italic, dan sebagainya). Ini harus di-cast menjadi integer (lihat contoh kode di bagian selanjutnya). |
+| emSize | Single | Tinggi kotak persegi EM yang membatasi karakter. |
+| layoutRect | RectangleF | Sebuah RectangleF yang mewakili persegi panjang yang membatasi teks. |
+| format | StringFormat | Sebuah StringFormat yang menentukan informasi pemformatan teks, seperti spasi baris dan perataan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [StringFormat](../../../system.drawing/stringformat/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Graphics.PageScale
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat atau mengatur penskalaan antara unit dunia dan unit halaman untuk iniGraphics .
+title: "Graphics.PageScale"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan atau mengatur skala antara satuan dunia dan satuan halaman untuk Graphics ini"
 type: docs
 weight: 120
 url: /id/net/system.drawing/graphics/pagescale/
 ---
 ## Graphics.PageScale property
 
-Mendapat atau mengatur penskalaan antara unit dunia dan unit halaman untuk iniGraphics .
+Mendapatkan atau mengatur skala antara satuan dunia dan satuan halaman untuk Graphics ini.
 
 ```csharp
 public float PageScale { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Properti ini menentukan nilai untuk penskalaan antara unit dunia dan unit halaman untuk iniGraphics.
+Properti ini menentukan nilai skala antara satuan dunia dan satuan halaman untuk Graphics ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

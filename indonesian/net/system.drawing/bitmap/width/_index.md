@@ -1,7 +1,7 @@
 ---
-title: Bitmap.Width
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap Properti. Mendapatkan lebar dalam piksel dari Bitmap ini.
+title: "Bitmap.Width"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Bitmap. Mendapatkan lebar dalam piksel dari Bitmap ini"
 type: docs
 weight: 90
 url: /id/net/system.drawing/bitmap/width/
@@ -14,10 +14,10 @@ Mendapatkan lebar, dalam piksel, dari Bitmap ini.
 public override int Width { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

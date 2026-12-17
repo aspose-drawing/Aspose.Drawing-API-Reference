@@ -1,28 +1,28 @@
 ---
-title: Pens.Aqua
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat aquaPen .
+title: "Pens.Aqua"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen aqua"
 type: docs
 weight: 30
 url: /id/net/system.drawing/pens/aqua/
 ---
 ## Pens.Aqua property
 
-Mendapat aquaPen .
+Mendapatkan Pen aqua.
 
 ```csharp
 public static Pen Aqua { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-AquaPen .
+Pen aqua.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

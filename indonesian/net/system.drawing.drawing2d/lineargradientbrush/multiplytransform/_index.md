@@ -1,51 +1,51 @@
 ---
-title: LinearGradientBrush.MultiplyTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush metode. MengalikanMatrix yang mewakili transformasi geometrik lokal iniLinearGradientBrush oleh yang ditentukanMatrix dengan menambahkan yang ditentukanMatrix .
+title: "LinearGradientBrush.MultiplyTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode LinearGradientBrush. Mengalikan Matrix yang mewakili transformasi geometris lokal LinearGradientBrush ini dengan Matrix yang ditentukan dengan menambahkan Matrix yang ditentukan ke depan."
 type: docs
 weight: 100
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-MengalikanMatrix yang mewakili transformasi geometrik lokal iniLinearGradientBrush oleh yang ditentukanMatrix dengan menambahkan yang ditentukanMatrix .
+Mengalikan Matrix yang mewakili transformasi geometrik lokal dari LinearGradientBrush ini dengan Matrix yang ditentukan dengan menambahkan Matrix yang ditentukan di depan.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | ItuMatrix dengan mana untuk mengalikan transformasi geometris. |
+| matrix | Matrix | Matrix yang digunakan untuk mengalikan transformasi geometris. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../matrix/)
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-MengalikanMatrix yang mewakili transformasi geometrik lokal iniLinearGradientBrush oleh yang ditentukanMatrix dalam urutan yang ditentukan.
+Mengalikan Matrix yang mewakili transformasi geometrik lokal dari LinearGradientBrush ini dengan Matrix yang ditentukan dalam urutan yang ditentukan.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | ItuMatrix dengan mana untuk mengalikan transformasi geometris. |
-| order | MatrixOrder | AMatrixOrder yang menentukan di mana urutan untuk mengalikan dua matriks. |
+| matrix | Matrix | Matrix yang digunakan untuk mengalikan transformasi geometris. |
+| urutan | MatrixOrder | MatrixOrder yang menentukan urutan pengalian kedua matrix. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../matrix/)
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

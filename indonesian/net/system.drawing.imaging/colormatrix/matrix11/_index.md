@@ -1,23 +1,23 @@
 ---
-title: ColorMatrix.Matrix11
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorMatrix Properti. Mendapat atau mengatur elemen pada baris pertama dan kolom pertama iniColorMatrix .
+title: "ColorMatrix.Matrix11"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorMatrix. Mendapatkan atau mengatur elemen pada baris pertama dan kolom pertama dari ColorMatrix ini."
 type: docs
 weight: 90
 url: /id/net/system.drawing.imaging/colormatrix/matrix11/
 ---
 ## ColorMatrix.Matrix11 property
 
-Mendapat atau mengatur elemen pada baris pertama dan kolom pertama iniColorMatrix .
+Mendapatkan atau mengatur elemen pada baris pertama dan kolom pertama dari ColorMatrix ini.
 
 ```csharp
 public float Matrix11 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMatrix](../)
-* ruang nama [System.Drawing.Imaging](../../colormatrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

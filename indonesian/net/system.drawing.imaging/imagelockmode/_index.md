@@ -1,14 +1,14 @@
 ---
-title: Enum ImageLockMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Imaging.ImageLockMode enum. Menentukan flag yang diteruskan ke parameter flags dariLockBits metode. ItuLockBits metode mengunci sebagian image sehingga Anda dapat membaca atau menulis data piksel.
+title: "Enum ImageLockMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Imaging.ImageLockMode enum. Menentukan flag yang diteruskan ke parameter flags dari metode LockBits. Metode LockBits mengunci sebagian gambar sehingga Anda dapat membaca atau menulis data piksel."
 type: docs
-weight: 780
+weight: 770
 url: /id/net/system.drawing.imaging/imagelockmode/
 ---
 ## ImageLockMode enumeration
 
-Menentukan flag yang diteruskan ke parameter flags dari[`LockBits`](../../system.drawing/bitmap/lockbits/) metode. Itu[`LockBits`](../../system.drawing/bitmap/lockbits/) metode mengunci sebagian image sehingga Anda dapat membaca atau menulis data piksel.
+Menentukan flag yang diteruskan ke parameter flags dari metode [`LockBits`](../../system.drawing/bitmap/lockbits/). Metode [`LockBits`](../../system.drawing/bitmap/lockbits/) mengunci sebagian gambar sehingga Anda dapat membaca atau menulis data piksel.
 
 ```csharp
 public enum ImageLockMode
@@ -16,16 +16,16 @@ public enum ImageLockMode
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| ReadOnly | `1` | Menentukan bahwa sebagian gambar dikunci untuk dibaca. |
-| WriteOnly | `2` | Menentukan bahwa sebagian gambar dikunci untuk ditulis. |
-| ReadWrite | `3` | Menentukan bahwa sebagian gambar dikunci untuk dibaca atau ditulis. |
-| UserInputBuffer | `4` | Menentukan bahwa buffer yang digunakan untuk membaca atau menulis data piksel dialokasikan oleh pengguna. Jika flag ini disetel,*flags* parameter dari[`LockBits`](../../system.drawing/bitmap/lockbits/) Metode berfungsi sebagai parameter input (dan mungkin sebagai parameter output). Jika flag ini dihapus, maka*flags* parameter hanya berfungsi sebagai parameter output. |
+| ReadOnly | `1` | Menentukan bahwa sebagian gambar dikunci untuk pembacaan. |
+| WriteOnly | `2` | Menentukan bahwa sebagian gambar dikunci untuk penulisan. |
+| ReadWrite | `3` | Menentukan bahwa sebagian gambar dikunci untuk pembacaan atau penulisan. |
+| UserInputBuffer | `4` | Menentukan bahwa buffer yang digunakan untuk membaca atau menulis data piksel dialokasikan oleh pengguna. Jika flag ini diatur, parameter *flags* dari metode [`LockBits`](../../system.drawing/bitmap/lockbits/) berfungsi sebagai parameter input (dan mungkin juga sebagai parameter output). Jika flag ini dibersihkan, maka parameter *flags* hanya berfungsi sebagai parameter output. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

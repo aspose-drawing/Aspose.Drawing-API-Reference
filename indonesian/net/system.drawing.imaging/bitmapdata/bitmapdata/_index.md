@@ -1,7 +1,7 @@
 ---
-title: BitmapData.BitmapData
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: BitmapData konstruktor. Konstruktor default.
+title: "BitmapData.BitmapData"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor BitmapData. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/bitmapdata/bitmapdata/
@@ -14,10 +14,10 @@ Konstruktor default.
 public BitmapData()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [BitmapData](../)
-* ruang nama [System.Drawing.Imaging](../../bitmapdata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

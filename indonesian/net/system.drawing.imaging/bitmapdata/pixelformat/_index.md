@@ -1,28 +1,28 @@
 ---
-title: BitmapData.PixelFormat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: BitmapData Properti. Mendapat atau mengatur format informasi piksel diBitmap objek yang mengembalikan this BitmapData objek.
+title: "BitmapData.PixelFormat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "BitmapData properti. Mendapatkan atau mengatur format informasi piksel dalam objek Bitmap yang mengembalikan objek BitmapData ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing.imaging/bitmapdata/pixelformat/
 ---
 ## BitmapData.PixelFormat property
 
-Mendapat atau mengatur format informasi piksel diBitmap objek yang mengembalikan this BitmapData objek.
+Mendapatkan atau mengatur format informasi piksel dalam objek Bitmap yang mengembalikan objek BitmapData ini.
 
 ```csharp
 public PixelFormat PixelFormat { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-APixelFormat yang menentukan format informasi piksel di terkait Bitmap obyek.
+Sebuah PixelFormat yang menentukan format informasi piksel dalam objek Bitmap yang terkait.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [PixelFormat](../../pixelformat/)
 * class [BitmapData](../)
-* ruang nama [System.Drawing.Imaging](../../bitmapdata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

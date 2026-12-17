@@ -1,28 +1,28 @@
 ---
-title: Pens.Black
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan warna hitamPen .
+title: "Pens.Black"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna hitam."
 type: docs
 weight: 80
 url: /id/net/system.drawing/pens/black/
 ---
 ## Pens.Black property
 
-Mendapatkan warna hitamPen .
+Mendapatkan Pen black.
 
 ```csharp
 public static Pen Black { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-HitamPen .
+Pen hitam.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

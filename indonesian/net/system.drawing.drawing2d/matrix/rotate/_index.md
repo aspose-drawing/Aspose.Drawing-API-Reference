@@ -1,49 +1,49 @@
 ---
-title: Matrix.Rotate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix metode. Tambahkan ke iniMatrix rotasi searah jarum jam di sekitar titik asal dan dengan sudut yang ditentukan.
+title: "Matrix.Rotate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Matrix. Tambahkan di depan Matrix ini rotasi searah jarum jam di sekitar asal dan dengan sudut yang ditentukan."
 type: docs
 weight: 120
 url: /id/net/system.drawing.drawing2d/matrix/rotate/
 ---
 ## Rotate(float) {#rotate}
 
-Tambahkan ke iniMatrix rotasi searah jarum jam, di sekitar titik asal dan dengan sudut yang ditentukan.
+Menambahkan rotasi searah jarum jam ke Matrix ini, berpusat pada asal dan dengan sudut yang ditentukan.
 
 ```csharp
 public void Rotate(float angle)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut rotasi, dalam derajat. |
+| sudut | Single | Sudut rotasi, dalam derajat. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Rotate(float, MatrixOrder) {#rotate_1}
 
-Menerapkan rotasi searah jarum jam dari jumlah yang ditentukan dalam parameter sudut, di sekitar titik asal (koordinat nol x dan y) untuk iniMatrix .
+Menerapkan rotasi searah jarum jam dengan jumlah yang ditentukan dalam parameter sudut, berpusat pada asal (koordinat x dan y nol) untuk Matrix ini.
 
 ```csharp
 public void Rotate(float angle, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut rotasi, dalam derajat. |
-| order | MatrixOrder | AMatrixOrder yang menentukan urutan (menambahkan atau menambahkan) di mana rotasi diterapkan untuk iniMatrix. |
+| sudut | Single | Sudut rotasi, dalam derajat. |
+| urutan | MatrixOrder | Sebuah MatrixOrder yang menentukan urutan (menambahkan atau menyisipkan) di mana rotasi diterapkan pada Matrix ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

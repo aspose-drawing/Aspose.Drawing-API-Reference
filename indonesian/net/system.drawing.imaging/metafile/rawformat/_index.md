@@ -1,28 +1,28 @@
 ---
-title: Metafile.RawFormat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile Properti. Mendapat format file iniImage .
+title: "Metafile.RawFormat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Metafile. Mendapatkan format file dari Image ini."
 type: docs
 weight: 80
 url: /id/net/system.drawing.imaging/metafile/rawformat/
 ---
 ## Metafile.RawFormat property
 
-Mendapat format file iniImage .
+Mendapatkan format file dari Image ini.
 
 ```csharp
 public override ImageFormat RawFormat { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuImageFormat yang mewakili format file iniImage.
+ImageFormat yang mewakili format file dari Image ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../../imageformat/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

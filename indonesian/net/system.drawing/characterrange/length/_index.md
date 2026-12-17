@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.Length
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: CharacterRange Properti. Mendapat atau menetapkan jumlah posisi dalam hal iniCharacterRange .
+title: "CharacterRange.Length"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti CharacterRange. Mendapatkan atau mengatur jumlah posisi dalam CharacterRange ini."
 type: docs
 weight: 30
 url: /id/net/system.drawing/characterrange/length/
 ---
 ## CharacterRange.Length property
 
-Mendapat atau menetapkan jumlah posisi dalam hal iniCharacterRange .
+Mendapatkan atau mengatur jumlah posisi dalam CharacterRange ini.
 
 ```csharp
 public int Length { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jumlah posisi dalam hal iniCharacterRange .
+Jumlah posisi dalam CharacterRange ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [CharacterRange](../)
-* ruang nama [System.Drawing](../../characterrange/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

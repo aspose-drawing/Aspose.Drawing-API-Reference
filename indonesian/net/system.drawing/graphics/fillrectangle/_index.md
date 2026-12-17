@@ -1,7 +1,7 @@
 ---
-title: Graphics.FillRectangle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mengisi bagian dalam persegi panjang yang ditentukan oleh sepasang koordinat lebar dan tinggi.
+title: "Graphics.FillRectangle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mengisi interior persegi panjang yang ditentukan oleh sepasang koordinat, lebar, dan tinggi."
 type: docs
 weight: 530
 url: /id/net/system.drawing/graphics/fillrectangle/
@@ -14,42 +14,42 @@ Mengisi bagian dalam persegi panjang yang ditentukan oleh sepasang koordinat, le
 public void FillRectangle(Brush brush, float x, float y, float width, float height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | Brush yang menentukan karakteristik isian. |
-| x | Single | Koordinat x sudut kiri atas persegi panjang yang akan diisi. |
-| y | Single | Koordinat y sudut kiri atas persegi panjang yang akan diisi. |
-| width | Single | Lebar persegi panjang untuk diisi. |
-| height | Single | Tinggi persegi panjang untuk diisi. |
+| brush | Brush | Brush yang menentukan karakteristik pengisian. |
+| x | Single | Koordinat x dari sudut kiri atas persegi panjang yang akan diisi. |
+| y | Single | Koordinat y dari sudut kiri atas persegi panjang yang akan diisi. |
+| lebar | Single | Lebar persegi panjang yang akan diisi. |
+| tinggi | Single | Tinggi persegi panjang yang akan diisi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillRectangle(Brush, RectangleF) {#fillrectangle_1}
 
-Mengisi interior persegi panjang yang ditentukan oleh struktur RectangleF.
+Mengisi bagian dalam persegi panjang yang ditentukan oleh struktur RectangleF.
 
 ```csharp
 public void FillRectangle(Brush brush, RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | Kuas yang menentukan karakteristik isian. |
-| rect | RectangleF | Struktur RectangleF yang merepresentasikan persegi panjang untuk diisi. |
+| brush | Brush | Brush yang menentukan karakteristik pengisian. |
+| rect | RectangleF | Struktur RectangleF yang mewakili persegi panjang yang akan diisi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

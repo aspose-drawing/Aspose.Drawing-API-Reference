@@ -1,55 +1,55 @@
 ---
-title: PointF.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF metode. Menentukan apakah iniPointF berisi koordinat yang sama seperti yang ditentukanObject .
+title: "PointF.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PointF. Menentukan apakah PointF ini berisi koordinat yang sama dengan Object yang ditentukan"
 type: docs
 weight: 80
 url: /id/net/system.drawing/pointf/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Menentukan apakah iniPointF berisi koordinat yang sama seperti yang ditentukanObject .
+Menentukan apakah PointF ini berisi koordinat yang sama dengan Object yang ditentukan.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| obj | Object | ItuObject untuk mengetes. |
+| obj | Object | Objek yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan true if*obj* adalahPointF dan memiliki koordinat yang sama seperti iniPoint .
+Metode ini mengembalikan true jika *obj* adalah PointF dan memiliki koordinat yang sama dengan Point ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(PointF) {#equals}
 
-Tes apakah lainnya[`PointF`](../) struktur memiliki lokasi yang sama ini[`PointF`](../) struktur.
+Menguji apakah struktur [`PointF`](../) lain memiliki lokasi yang sama dengan struktur [`PointF`](../) ini.
 
 ```csharp
 public bool Equals(PointF other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| other | PointF | Poin lain untuk diuji |
+| other | PointF | Titik lain untuk diuji |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika lainnya[`PointF`](../) struktur dan properti X dan Y-nya sama dengan properti yang sesuai dari ini[`PointF`](../) struktur; jika tidak,`PALSU` .
+Metode ini mengembalikan `true` jika struktur [`PointF`](../) lain dan properti X serta Y‑nya sama dengan properti yang bersesuaian pada struktur [`PointF`](../) ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Size.op_Addition
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. Menambahkan lebar dan tinggi dari satuSize struktur dengan lebar dan tinggi lainnyaSize struktur.
+title: "Size.op_Addition"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Menambahkan lebar dan tinggi dari satu struktur Size ke lebar dan tinggi struktur Size lainnya"
 type: docs
 weight: 140
 url: /id/net/system.drawing/size/op_addition/
 ---
 ## Size Addition operator
 
-Menambahkan lebar dan tinggi dari satuSize struktur dengan lebar dan tinggi lainnyaSize struktur.
+Menambahkan lebar dan tinggi dari satu struktur Size ke lebar dan tinggi struktur Size lainnya.
 
 ```csharp
 public static Size operator +(Size sz1, Size sz2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sz1 | Size | PertamaSize menambahkan. |
-| sz2 | Size | KeduaSize menambahkan. |
+| sz1 | Ukuran | Size pertama yang akan ditambahkan. |
+| sz2 | Ukuran | Size kedua yang akan ditambahkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ASize struktur yang merupakan hasil operasi penjumlahan.
+Sebuah struktur Size yang merupakan hasil dari operasi penjumlahan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

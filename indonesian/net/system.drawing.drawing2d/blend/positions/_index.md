@@ -1,23 +1,23 @@
 ---
-title: Blend.Positions
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Blend Properti. Mendapat atau menetapkan array posisi campuran untuk gradien.
+title: "Blend.Positions"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Blend. Mendapatkan atau mengatur array posisi blend untuk gradien"
 type: docs
 weight: 30
 url: /id/net/system.drawing.drawing2d/blend/positions/
 ---
 ## Blend.Positions property
 
-Mendapat atau menetapkan array posisi campuran untuk gradien.
+Mendapatkan atau mengatur array posisi pencampuran untuk gradien.
 
 ```csharp
 public float[] Positions { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Blend](../)
-* ruang nama [System.Drawing.Drawing2D](../../blend/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 

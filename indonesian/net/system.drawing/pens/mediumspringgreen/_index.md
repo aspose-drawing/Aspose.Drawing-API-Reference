@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumSpringGreen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat semi hijau sedangPen .
+title: "Pens.MediumSpringGreen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen medium spring green"
 type: docs
 weight: 880
 url: /id/net/system.drawing/pens/mediumspringgreen/
 ---
 ## Pens.MediumSpringGreen property
 
-Mendapat semi hijau sedangPen .
+Mendapatkan Pen medium spring green.
 
 ```csharp
 public static Pen MediumSpringGreen { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Hijau pegas sedangPen .
+Pen medium spring green.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

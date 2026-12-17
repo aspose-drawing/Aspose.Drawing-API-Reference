@@ -1,31 +1,31 @@
 ---
-title: Icon.FromHandle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Icon metode. Membuat GDIIcon dari pegangan Windows yang ditentukan ke ikon HICON.
+title: "Icon.FromHandle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Icon. Membuat GDI Icon dari handle Windows yang ditentukan menjadi sebuah ikon HICON"
 type: docs
 weight: 30
 url: /id/net/system.drawing/icon/fromhandle/
 ---
 ## Icon.FromHandle method
 
-Membuat GDI+Icon dari pegangan Windows yang ditentukan ke ikon (HICON).
+Membuat Icon GDI+ dari handle Windows ke ikon yang ditentukan (HICON).
 
 ```csharp
 public static Icon FromHandle(IntPtr handle)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| handle | IntPtr | Pegangan Windows ke ikon. |
+| handle | IntPtr | Sebuah handle Windows ke sebuah ikon. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuIcon metode ini menciptakan.
+Ikon yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

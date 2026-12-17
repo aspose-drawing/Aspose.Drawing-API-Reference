@@ -1,109 +1,109 @@
 ---
-title: Size.op_Multiply
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. Perkalian aSize oleh sebuahInt32 memproduksiSize .
+title: "Size.op_Multiply"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Mengalikan sebuah Size dengan Int32 menghasilkan Size"
 type: docs
 weight: 200
 url: /id/net/system.drawing/size/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-Perkalian a[`Size`](../) oleh sebuahInt32 memproduksi[`Size`](../) .
+Mengalikan sebuah [`Size`](../) dengan Int32 menghasilkan [`Size`](../).
 
 ```csharp
 public static Size operator *(int left, Size right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Int32 | Pengganda jenisInt32. |
-| right | Size | Kelipatan jenis[`Size`](../). |
+| kiri | Int32 | Pengali dengan tipe Int32. |
+| right | Size | Dikalikan dengan tipe [`Size`](../). |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Produk jenis[`Size`](../).
+Hasil dengan tipe [`Size`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-Kelipatan[`Size`](../) oleh sebuahInt32 memproduksi[`Size`](../) .
+Mengalikan [`Size`](../) dengan Int32 menghasilkan [`Size`](../).
 
 ```csharp
 public static Size operator *(Size left, int right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Size | Kelipatan jenis[`Size`](../). |
-| right | Int32 | Pengganda jenisInt32. |
+| left | Size | Dikalikan dengan tipe [`Size`](../). |
+| kanan | Int32 | Pengali dengan tipe Int32. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Produk jenis[`Size`](../).
+Hasil dengan tipe [`Size`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_2}
 
-Kelipatan[`Size`](../) oleh aSingle memproduksi[`SizeF`](../../sizef/) .
+Mengalikan [`Size`](../) dengan Single menghasilkan [`SizeF`](../../sizef/).
 
 ```csharp
 public static SizeF operator *(float left, Size right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Single | Pengganda jenisSingle. |
-| right | Size | Kelipatan jenis[`Size`](../). |
+| kiri | Single | Pengali dengan tipe Single. |
+| right | Size | Dikalikan dengan tipe [`Size`](../). |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Produk jenis[`SizeF`](../../sizef/).
+Hasil dengan tipe [`SizeF`](../../sizef/).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_3}
 
-Kelipatan[`Size`](../) oleh aSingle memproduksi[`SizeF`](../../sizef/) .
+Mengalikan [`Size`](../) dengan Single menghasilkan [`SizeF`](../../sizef/).
 
 ```csharp
 public static SizeF operator *(Size left, float right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Size | Kelipatan jenis[`Size`](../). |
-| right | Single | Pengganda jenisSingle. |
+| left | Size | Dikalikan dengan tipe [`Size`](../). |
+| kanan | Single | Pengali dengan tipe Single. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Produk jenis[`SizeF`](../../sizef/).
+Hasil dengan tipe [`SizeF`](../../sizef/).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

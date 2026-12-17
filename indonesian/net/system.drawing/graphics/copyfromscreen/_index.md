@@ -1,86 +1,86 @@
 ---
-title: Graphics.CopyFromScreen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Melakukan transfer bitblok data warna sesuai dengan persegi panjang piksel dari layar ke permukaan gambarGraphics .
+title: "Graphics.CopyFromScreen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Melakukan transfer blok bit data warna yang sesuai dengan sebuah persegi panjang piksel dari layar ke permukaan gambar Graphics"
 type: docs
 weight: 240
 url: /id/net/system.drawing/graphics/copyfromscreen/
 ---
 ## CopyFromScreen(Point, Point, Size) {#copyfromscreen_1}
 
-Melakukan transfer bit-blok data warna, sesuai dengan persegi panjang piksel, dari layar ke permukaan gambarGraphics .
+Melakukan transfer bit-blok data warna, yang sesuai dengan persegi panjang piksel, dari layar ke permukaan gambar Graphics.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| upperLeftSource | Point | Titik di pojok kiri atas persegi panjang sumber. |
-| upperLeftDestination | Point | Titik di pojok kiri atas persegi panjang tujuan. |
-| blockRegionSize | Size | Ukuran area yang akan ditransfer. |
+| upperLeftSource | Point | Titik pada sudut kiri atas persegi panjang sumber. |
+| upperLeftDestination | Point | Titik pada sudut kiri atas dari persegi panjang tujuan. |
+| blockRegionSize | Ukuran | Ukuran area yang akan dipindahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * struct [Size](../../size/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(int, int, int, int, Size, CopyPixelOperation) {#copyfromscreen}
 
-Melakukan transfer bit-blok data warna, sesuai dengan persegi panjang piksel, dari layar ke permukaan gambarGraphics .
+Melakukan transfer bit-blok data warna, yang sesuai dengan persegi panjang piksel, dari layar ke permukaan gambar Graphics.
 
 ```csharp
 public void CopyFromScreen(int sourceX, int sourceY, int destinationX, int destinationY, 
     Size blockRegionSize, CopyPixelOperation copyPixelOperation)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sourceX | Int32 | Koordinat x titik di pojok kiri atas persegi panjang sumber. |
-| sourceY | Int32 | Koordinat y titik di pojok kiri atas persegi panjang sumber. |
-| destinationX | Int32 | Koordinat x titik di pojok kiri atas persegi panjang tujuan. |
-| destinationY | Int32 | Koordinat y titik di pojok kiri atas persegi panjang tujuan. |
-| blockRegionSize | Size | Ukuran area yang akan ditransfer. |
-| copyPixelOperation | CopyPixelOperation | Salah satu dari[`CopyPixelOperation`](../../copypixeloperation/) nilai-nilai. |
+| sourceX | Int32 | Koordinat x dari titik pada sudut kiri atas persegi panjang sumber. |
+| sourceY | Int32 | Koordinat y dari titik pada sudut kiri atas persegi panjang sumber. |
+| destinationX | Int32 | Koordinat x dari titik pada sudut kiri atas persegi panjang tujuan. |
+| destinationY | Int32 | Koordinat y dari titik pada sudut kiri atas persegi panjang tujuan. |
+| blockRegionSize | Ukuran | Ukuran area yang akan dipindahkan. |
+| copyPixelOperation | CopyPixelOperation | Salah satu nilai [`CopyPixelOperation`](../../copypixeloperation/). |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * enum [CopyPixelOperation](../../copypixeloperation/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(Point, Point, Size, CopyPixelOperation) {#copyfromscreen_2}
 
-Melakukan transfer bit-blok data warna, sesuai dengan persegi panjang piksel, dari layar ke permukaan gambarGraphics .
+Melakukan transfer bit-blok data warna, yang sesuai dengan persegi panjang piksel, dari layar ke permukaan gambar Graphics.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize, 
     CopyPixelOperation copyPixelOperation)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| upperLeftSource | Point | Titik di pojok kiri atas persegi panjang sumber. |
-| upperLeftDestination | Point | Titik di pojok kiri atas persegi panjang tujuan. |
-| blockRegionSize | Size | Luas area yang akan dipindahkan.. |
-| copyPixelOperation | CopyPixelOperation | salah satu dari[`CopyPixelOperation`](../../copypixeloperation/) nilai-nilai. |
+| upperLeftSource | Point | Titik pada sudut kiri atas persegi panjang sumber. |
+| upperLeftDestination | Point | Titik pada sudut kiri atas dari persegi panjang tujuan. |
+| blockRegionSize | Ukuran | Ukuran area yang akan dipindahkan.. |
+| copyPixelOperation | CopyPixelOperation | ne dari nilai [`CopyPixelOperation`](../../copypixeloperation/). |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * struct [Size](../../size/)
 * enum [CopyPixelOperation](../../copypixeloperation/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

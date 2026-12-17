@@ -1,14 +1,14 @@
 ---
-title: Class StringFormat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.StringFormat kelas. Merangkum informasi tata letak teks seperti perataan orientasi dan perhentian tab manipulasi tampilan seperti penyisipan elipsis dan substitusi digit nasional dan fitur OpenType. Kelas ini tidak dapat diwariskan.
+title: "Kelas StringFormat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.StringFormat. Mengenkapsulasi informasi tata letak teks seperti orientasi perataan dan tab stop, manipulasi tampilan seperti penyisipan elipsis dan substitusi digit nasional serta fitur OpenType. Kelas ini tidak dapat diwariskan."
 type: docs
-weight: 1130
+weight: 1090
 url: /id/net/system.drawing/stringformat/
 ---
 ## StringFormat class
 
-Merangkum informasi tata letak teks (seperti perataan, orientasi, dan perhentian tab) manipulasi tampilan (seperti penyisipan elipsis dan substitusi digit nasional) dan fitur OpenType. Kelas ini tidak dapat diwariskan.
+Mengkapsulkan informasi tata letak teks (seperti perataan, orientasi, dan tab stop) manipulasi tampilan (seperti penyisipan elipsis dan substitusi digit nasional) serta fitur OpenType. Kelas ini tidak dapat diwariskan.
 
 ```csharp
 public sealed class StringFormat : IDisposable
@@ -16,41 +16,41 @@ public sealed class StringFormat : IDisposable
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [StringFormat](stringformat/#constructor)() | Menginisialisasi instance baru dari`StringFormat` kelas. |
-| [StringFormat](stringformat/#constructor_1)(StringFormat) | Menginisialisasi instance baru dari`StringFormat` class dari yang ditentukan yang adaStringFormat objek. |
-| [StringFormat](stringformat/#constructor_2)(StringFormatFlags) | Menginisialisasi instance baru dari`StringFormat`kelas dengan yang ditentukan StringFormatFlags pencacahan. |
-| [StringFormat](stringformat/#constructor_3)(StringFormatFlags, int) | Menginisialisasi instance baru dari`StringFormat` kelas dengan yang ditentukan[`StringFormatFlags`](../stringformatflags/) pencacahan dan bahasa. |
+| [StringFormat](stringformat/#constructor)() | Menginisialisasi sebuah instance baru dari kelas `StringFormat`. |
+| [StringFormat](stringformat/#constructor_1)(StringFormat) | Menginisialisasi sebuah instance baru dari kelas `StringFormat` dari objek StringFormat yang sudah ada yang ditentukan. |
+| [StringFormat](stringformat/#constructor_2)(StringFormatFlags) | Menginisialisasi sebuah instance baru dari kelas `StringFormat` dengan enumerasi StringFormatFlags yang ditentukan. |
+| [StringFormat](stringformat/#constructor_3)(StringFormatFlags, int) | Menginisialisasi sebuah instance baru dari kelas `StringFormat` dengan enumerasi [`StringFormatFlags`](../stringformatflags/) yang ditentukan dan bahasa. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| static [GenericDefault](../../system.drawing/stringformat/genericdefault/) { get; } | Mendapat default umumStringFormat objek. |
-| static [GenericTypographic](../../system.drawing/stringformat/generictypographic/) { get; } | Mendapat tipografi umumStringFormat objek. |
-| [Alignment](../../system.drawing/stringformat/alignment/) { get; set; } | Mendapat atau menyetel informasi perataan teks pada bidang vertikal. |
-| [DigitSubstitutionLanguage](../../system.drawing/stringformat/digitsubstitutionlanguage/) { get; } | Mendapatkan bahasa yang digunakan saat digit lokal diganti dengan digit barat. |
-| [DigitSubstitutionMethod](../../system.drawing/stringformat/digitsubstitutionmethod/) { get; } | Mendapat metode yang akan digunakan untuk penggantian digit. |
-| [FormatFlags](../../system.drawing/stringformat/formatflags/) { get; set; } | Mendapat atau menyetel aStringFormatFlags pencacahan yang berisi informasi pemformatan. |
-| [HotkeyPrefix](../../system.drawing/stringformat/hotkeyprefix/) { get; set; } | Mendapat atau menyetelHotkeyPrefixkeberatan untuk iniStringFormat objek. |
-| [LineAlignment](../../system.drawing/stringformat/linealignment/) { get; set; } | Mendapat atau mengatur perataan garis pada bidang horizontal. |
-| [Trimming](../../system.drawing/stringformat/trimming/) { get; set; } | Mendapat atau menyetelStringTrimming pencacahan untuk iniStringFormat objek. |
+| static [GenericDefault](../../system.drawing/stringformat/genericdefault/) { get; } | Mendapatkan objek StringFormat default generik. |
+| static [GenericTypographic](../../system.drawing/stringformat/generictypographic/) { get; } | Mendapatkan objek StringFormat tipografi generik. |
+| [Alignment](../../system.drawing/stringformat/alignment/) { get; set; } | Mendapatkan atau mengatur informasi perataan teks pada bidang vertikal. |
+| [DigitSubstitutionLanguage](../../system.drawing/stringformat/digitsubstitutionlanguage/) { get; } | Mendapatkan bahasa yang digunakan ketika digit lokal digantikan dengan digit barat. |
+| [DigitSubstitutionMethod](../../system.drawing/stringformat/digitsubstitutionmethod/) { get; } | Mendapatkan metode yang akan digunakan untuk substitusi digit. |
+| [FormatFlags](../../system.drawing/stringformat/formatflags/) { get; set; } | Mendapatkan atau mengatur enumerasi StringFormatFlags yang berisi informasi pemformatan. |
+| [HotkeyPrefix](../../system.drawing/stringformat/hotkeyprefix/) { get; set; } | Mendapatkan atau mengatur objek HotkeyPrefix untuk objek StringFormat ini. |
+| [LineAlignment](../../system.drawing/stringformat/linealignment/) { get; set; } | Mendapatkan atau mengatur perataan baris pada bidang horizontal. |
+| [Trimming](../../system.drawing/stringformat/trimming/) { get; set; } | Mendapatkan atau mengatur enumerasi StringTrimming untuk objek StringFormat ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Clone](../../system.drawing/stringformat/clone/)() | Membuat salinan yang tepat dari ini`StringFormat` obyek. |
-| [Dispose](../../system.drawing/stringformat/dispose/)() | Merilis semua sumber daya yang digunakan oleh iniStringFormat objek. |
-| [GetTabStops](../../system.drawing/stringformat/gettabstops/)(out float) | Menghentikan tab untuk iniStringFormat objek. |
-| [SetDigitSubstitution](../../system.drawing/stringformat/setdigitsubstitution/)(int, StringDigitSubstitute) | Menentukan bahasa dan metode yang akan digunakan saat digit lokal diganti dengan digit barat. |
-| [SetMeasurableCharacterRanges](../../system.drawing/stringformat/setmeasurablecharacterranges/)(CharacterRange[]) | Menentukan array dariCharacterRange struktur yang mewakili rentang karakter diukur dengan panggilan keMeasureCharacterRanges metode. |
-| [SetTabStops](../../system.drawing/stringformat/settabstops/)(float, float[]) | Menyetel perhentian tab untuk iniStringFormat objek. |
+| [Clone](../../system.drawing/stringformat/clone/)() | Membuat salinan tepat dari objek `StringFormat` ini. |
+| [Dispose](../../system.drawing/stringformat/dispose/)() | Melepaskan semua sumber daya yang digunakan oleh objek StringFormat ini. |
+| [GetTabStops](../../system.drawing/stringformat/gettabstops/)(out float) | Mendapatkan jeda tab untuk objek StringFormat ini. |
+| [SetDigitSubstitution](../../system.drawing/stringformat/setdigitsubstitution/)(int, StringDigitSubstitute) | Menentukan bahasa dan metode yang akan digunakan ketika digit lokal digantikan dengan digit barat. |
+| [SetMeasurableCharacterRanges](../../system.drawing/stringformat/setmeasurablecharacterranges/)(CharacterRange[]) | Menentukan array struktur CharacterRange yang mewakili rentang karakter yang diukur oleh pemanggilan metode MeasureCharacterRanges. |
+| [SetTabStops](../../system.drawing/stringformat/settabstops/)(float, float[]) | Mengatur jeda tab untuk objek StringFormat ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

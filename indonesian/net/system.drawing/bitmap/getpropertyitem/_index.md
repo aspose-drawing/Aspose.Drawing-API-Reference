@@ -1,32 +1,32 @@
 ---
-title: Bitmap.GetPropertyItem
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap metode. Mendapat item properti yang ditentukan dari siniImage .
+title: "Bitmap.GetPropertyItem"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Bitmap. Mendapatkan item properti yang ditentukan dari Image ini"
 type: docs
 weight: 120
 url: /id/net/system.drawing/bitmap/getpropertyitem/
 ---
 ## Bitmap.GetPropertyItem method
 
-Mendapat item properti yang ditentukan dari siniImage .
+Mendapatkan item properti yang ditentukan dari Image ini.
 
 ```csharp
 public override PropertyItem GetPropertyItem(int propid)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| propid | Int32 | ID item properti yang akan didapatkan. |
+| propid | Int32 | ID item properti yang akan diambil. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) metode ini didapat.
+[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) yang diambil metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

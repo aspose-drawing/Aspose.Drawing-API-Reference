@@ -1,27 +1,27 @@
 ---
-title: Color.Turquoise
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF40E0D0.
+title: "Color.Turquoise"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mengambil warna yang ditentukan sistem dengan nilai ARGB FF40E0D0"
 type: docs
 weight: 1350
 url: /id/net/system.drawing/color/turquoise/
 ---
 ## Color.Turquoise property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FF40E0D0.
+Mendapatkan warna yang didefinisikan sistem yang memiliki nilai ARGB #FF40E0D0.
 
 ```csharp
 public static Color Turquoise { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

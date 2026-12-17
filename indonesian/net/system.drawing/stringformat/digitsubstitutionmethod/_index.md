@@ -1,28 +1,28 @@
 ---
-title: StringFormat.DigitSubstitutionMethod
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat Properti. Mendapat metode yang akan digunakan untuk penggantian digit.
+title: "StringFormat.DigitSubstitutionMethod"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "properti StringFormat. Mendapatkan metode yang akan digunakan untuk substitusi digit"
 type: docs
 weight: 60
 url: /id/net/system.drawing/stringformat/digitsubstitutionmethod/
 ---
 ## StringFormat.DigitSubstitutionMethod property
 
-Mendapat metode yang akan digunakan untuk penggantian digit.
+Mendapatkan metode yang akan digunakan untuk substitusi digit.
 
 ```csharp
 public StringDigitSubstitute DigitSubstitutionMethod { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-A[`StringDigitSubstitute`](../../stringdigitsubstitute/)nilai pencacahan yang menentukan cara mengganti karakter dalam string yang tidak dapat ditampilkan karena tidak didukung oleh font saat ini.
+Sebuah nilai enumerasi [`StringDigitSubstitute`](../../stringdigitsubstitute/) yang menentukan cara mengganti karakter dalam string yang tidak dapat ditampilkan karena tidak didukung oleh font saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [StringDigitSubstitute](../../stringdigitsubstitute/)
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

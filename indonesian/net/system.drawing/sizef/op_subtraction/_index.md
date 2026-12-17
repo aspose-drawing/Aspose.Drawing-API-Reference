@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Subtraction
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. Mengurangi lebar dan tinggi satuSizeF struktur dari lebar dan tinggi yang lainSizeF struktur.
+title: "SizeF.op_Subtraction"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Mengurangi lebar dan tinggi satu struktur SizeF dari lebar dan tinggi struktur SizeF lainnya"
 type: docs
 weight: 190
 url: /id/net/system.drawing/sizef/op_subtraction/
 ---
 ## SizeF Subtraction operator
 
-Mengurangi lebar dan tinggi satuSizeF struktur dari lebar dan tinggi yang lainSizeF struktur.
+Mengurangi lebar dan tinggi dari satu struktur SizeF dari lebar dan tinggi struktur SizeF lainnya.
 
 ```csharp
 public static SizeF operator -(SizeF sz1, SizeF sz2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sz1 | SizeF | ItuSizeF struktur di sisi kiri operator pengurangan. |
-| sz2 | SizeF | ItuSizeF struktur di sisi kanan operator pengurangan. |
+| sz1 | SizeF | Struktur SizeF di sisi kiri operator pengurangan. |
+| sz2 | SizeF | Struktur SizeF di sisi kanan operator pengurangan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ASizeF itu hasil operasi pengurangan.
+Sebuah SizeF yang merupakan hasil operasi pengurangan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

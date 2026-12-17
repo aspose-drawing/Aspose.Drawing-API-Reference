@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.LogicalDpiY
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader Properti. Mendapatkan resolusi vertikal logis dalam titik per inci terkaitMetafile .
+title: "MetafileHeader.LogicalDpiY"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetafileHeader. Mendapatkan resolusi vertikal logis dalam dot per inci dari Metafile terkait."
 type: docs
 weight: 60
 url: /id/net/system.drawing.imaging/metafileheader/logicaldpiy/
 ---
 ## MetafileHeader.LogicalDpiY property
 
-Mendapatkan resolusi vertikal logis, dalam titik per inci, terkait[`Metafile`](../../metafile/) .
+Mendapatkan resolusi vertikal logis, dalam dot per inci, dari [`Metafile`](../../metafile/) terkait.
 
 ```csharp
 public int LogicalDpiY { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

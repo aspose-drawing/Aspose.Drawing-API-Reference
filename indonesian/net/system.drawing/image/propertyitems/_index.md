@@ -1,28 +1,28 @@
 ---
-title: Image.PropertyItems
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapat semua item properti bagian dari metadata yang disimpan di siniImage .
+title: "Image.PropertyItems"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mendapatkan semua potongan metadata item properti yang disimpan dalam Image ini."
 type: docs
 weight: 120
 url: /id/net/system.drawing/image/propertyitems/
 ---
 ## Image.PropertyItems property
 
-Mendapat semua item properti (bagian dari metadata) yang disimpan di siniImage .
+Mendapatkan semua item properti (potongan metadata) yang disimpan dalam Image ini.
 
 ```csharp
 public abstract PropertyItem[] PropertyItems { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Array dari[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) objek, satu untuk setiap item properti yang disimpan dalam gambar.
+Sebuah array dari objek [`PropertyItem`](../../../system.drawing.imaging/propertyitem/), satu untuk setiap item properti yang disimpan dalam gambar.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

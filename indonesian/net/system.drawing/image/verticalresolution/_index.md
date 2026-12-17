@@ -1,23 +1,23 @@
 ---
-title: Image.VerticalResolution
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapatkan resolusi vertikal dalam piksel per inci dari iniImage .
+title: "Image.VerticalResolution"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mendapatkan resolusi vertikal dalam piksel per inci dari Image ini."
 type: docs
 weight: 160
 url: /id/net/system.drawing/image/verticalresolution/
 ---
 ## Image.VerticalResolution property
 
-Mendapatkan resolusi vertikal, dalam piksel per inci, dari iniImage .
+Mendapatkan resolusi vertikal, dalam piksel per inci, dari Image ini.
 
 ```csharp
 public float VerticalResolution { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

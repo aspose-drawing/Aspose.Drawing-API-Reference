@@ -1,23 +1,23 @@
 ---
-title: ColorMatrix.Matrix04
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorMatrix Properti. Mendapat atau menyetel elemen pada baris 0 nol dan kolom keempat iniColorMatrix .
+title: "ColorMatrix.Matrix04"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorMatrix. Mendapatkan atau mengatur elemen pada baris ke-0 dan kolom keempat dari ColorMatrix ini"
 type: docs
 weight: 70
 url: /id/net/system.drawing.imaging/colormatrix/matrix04/
 ---
 ## ColorMatrix.Matrix04 property
 
-Mendapat atau menyetel elemen pada baris 0 (nol) dan kolom keempat iniColorMatrix .
+Mendapatkan atau mengatur elemen pada baris 0 (nol) dan kolom keempat dari ColorMatrix ini.
 
 ```csharp
 public float Matrix04 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMatrix](../)
-* ruang nama [System.Drawing.Imaging](../../colormatrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

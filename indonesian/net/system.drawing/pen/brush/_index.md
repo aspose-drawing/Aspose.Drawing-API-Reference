@@ -1,24 +1,24 @@
 ---
-title: Pen.Brush
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel Kuas yang menentukan atribut iniPen .
+title: "Pen.Brush"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur Brush yang menentukan atribut Pen ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing/pen/brush/
 ---
 ## Pen.Brush property
 
-Mendapat atau menyetel Kuas yang menentukan atribut iniPen .
+Mendapatkan atau mengatur Brush yang menentukan atribut Pen ini.
 
 ```csharp
 public Brush Brush { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

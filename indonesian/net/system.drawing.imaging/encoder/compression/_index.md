@@ -1,23 +1,23 @@
 ---
-title: Encoder.Compression
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Encoder bidang. AnEncoder objek yang diinisialisasi dengan pengenal unik global untuk kategori parameter compression .
+title: "Encoder.Compression"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Encoder bidang. Sebuah objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter kompresi."
 type: docs
 weight: 40
 url: /id/net/system.drawing.imaging/encoder/compression/
 ---
 ## Encoder.Compression field
 
-AnEncoder objek yang diinisialisasi dengan pengenal unik global untuk kategori parameter compression .
+Objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter kompresi.
 
 ```csharp
 public static readonly Encoder Compression;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../)
-* ruang nama [System.Drawing.Imaging](../../encoder/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Metafile.FrameDimensionsList
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile Properti. Mendapat larik GUID yang mewakili dimensi bingkai di dalamnyaImage .
+title: "Metafile.FrameDimensionsList"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Metafile. Mendapatkan array GUID yang merepresentasikan dimensi frame dalam Image ini"
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/metafile/framedimensionslist/
 ---
 ## Metafile.FrameDimensionsList property
 
-Mendapat larik GUID yang mewakili dimensi bingkai di dalamnyaImage .
+Mendapatkan array GUID yang mewakili dimensi frame dalam Image ini.
 
 ```csharp
 public override Guid[] FrameDimensionsList { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Larik GUID yang menentukan dimensi bingkai di dalamnyaImage dari yang paling signifikan hingga yang paling tidak signifikan.
+Array GUID yang menentukan dimensi frame dalam Image ini dari yang paling signifikan hingga yang paling tidak signifikan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

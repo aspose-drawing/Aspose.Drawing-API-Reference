@@ -1,27 +1,27 @@
 ---
-title: Color.DeepSkyBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF00BFFF.
+title: "Color.DeepSkyBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF00BFFF"
 type: docs
 weight: 400
 url: /id/net/system.drawing/color/deepskyblue/
 ---
 ## Color.DeepSkyBlue property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FF00BFFF.
+Mendapatkan warna yang didefinisikan oleh sistem dengan nilai ARGB #FF00BFFF.
 
 ```csharp
 public static Color DeepSkyBlue { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

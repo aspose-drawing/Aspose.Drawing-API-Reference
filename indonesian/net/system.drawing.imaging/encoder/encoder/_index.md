@@ -1,27 +1,27 @@
 ---
-title: Encoder.Encoder
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Encoder konstruktor. Menginisialisasi instance baru dariEncoder kelas dari pengidentifikasi unik global GUID yang ditentukan. GUID menentukan kategori parameter encoder gambar.
+title: "Encoder.Encoder"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Encoder konstruktor. Menginisialisasi sebuah instance baru dari kelas Encoder dari GUID (pengidentifikasi unik global) yang ditentukan. GUID menentukan kategori parameter encoder gambar."
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/encoder/encoder/
 ---
 ## Encoder constructor
 
-Menginisialisasi instance baru dari[`Encoder`](../) kelas dari pengidentifikasi unik global (GUID) yang ditentukan. GUID menentukan kategori parameter encoder gambar.
+Menginisialisasi sebuah instance baru dari kelas [`Encoder`](../) dari pengidentifikasi unik global (GUID) yang ditentukan. GUID menentukan kategori parameter encoder gambar.
 
 ```csharp
 public Encoder(Guid guid)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| guid | Guid | Pengidentifikasi unik global yang mengidentifikasi kategori parameter encoder gambar. |
+| guid | Guid | Pengidentifikasi unik global yang mengidentifikasi kategori parameter pengkode gambar. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../)
-* ruang nama [System.Drawing.Imaging](../../encoder/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

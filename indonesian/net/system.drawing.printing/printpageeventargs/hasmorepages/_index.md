@@ -1,27 +1,27 @@
 ---
-title: PrintPageEventArgs.HasMorePages
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrintPageEventArgs Properti. Mendapat atau menetapkan nilai yang menunjukkan apakah halaman tambahan harus dicetak.
+title: "PrintPageEventArgs.HasMorePages"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PrintPageEventArgs. Mendapatkan atau mengatur nilai yang menunjukkan apakah halaman tambahan harus dicetak"
 type: docs
 weight: 30
 url: /id/net/system.drawing.printing/printpageeventargs/hasmorepages/
 ---
 ## PrintPageEventArgs.HasMorePages property
 
-Mendapat atau menetapkan nilai yang menunjukkan apakah halaman tambahan harus dicetak.
+Mendapatkan atau mengatur nilai yang menunjukkan apakah halaman tambahan harus dicetak.
 
 ```csharp
 public bool HasMorePages { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR`jika halaman tambahan harus dicetak; jika tidak, salah. Standarnya adalah`PALSU` .
+`true` jika halaman tambahan harus dicetak; jika tidak, `false`. Nilai default adalah `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrintPageEventArgs](../)
-* ruang nama [System.Drawing.Printing](../../printpageeventargs/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

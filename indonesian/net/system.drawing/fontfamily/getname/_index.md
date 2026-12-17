@@ -1,31 +1,31 @@
 ---
-title: FontFamily.GetName
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily metode. Mengembalikan nama dalam bahasa yang ditentukan iniFontFamily .
+title: "FontFamily.GetName"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode FontFamily. Mengembalikan nama dalam bahasa yang ditentukan dari FontFamily ini"
 type: docs
 weight: 130
 url: /id/net/system.drawing/fontfamily/getname/
 ---
 ## FontFamily.GetName method
 
-Mengembalikan nama, dalam bahasa yang ditentukan, iniFontFamily .
+Mengembalikan nama, dalam bahasa yang ditentukan, dari FontFamily ini.
 
 ```csharp
 public string GetName(int language)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| language | Int32 | Bahasa yang digunakan untuk mengembalikan nama. |
+| bahasa | Int32 | Bahasa di mana nama dikembalikan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AString yang mewakili nama, dalam bahasa yang ditentukan, dari iniFontFamily.
+String yang mewakili nama, dalam bahasa yang ditentukan, dari FontFamily ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

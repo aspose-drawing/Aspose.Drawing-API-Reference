@@ -1,27 +1,27 @@
 ---
-title: PrinterResolution.X
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrinterResolution Properti. Mendapat atau menyetel resolusi printer horizontal dalam titik per inci.
+title: "PrinterResolution.X"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PrinterResolution. Mendapatkan atau mengatur resolusi printer horizontal dalam dot per inci"
 type: docs
 weight: 20
 url: /id/net/system.drawing.printing/printerresolution/x/
 ---
 ## PrinterResolution.X property
 
-Mendapat atau menyetel resolusi printer horizontal, dalam titik per inci.
+Mendapatkan atau mengatur resolusi printer horizontal, dalam dot per inci.
 
 ```csharp
 public int X { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Resolusi printer horizontal, dalam titik per inci, jika!:Kind diatur ke!:PrinterResolutionKind.Custom ; jika tidak, nilai dmPrintQuality.
+Resolusi printer horizontal, dalam dot per inci, jika !:Kind diatur ke !:PrinterResolutionKind.Custom; jika tidak, nilai dmPrintQuality.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrinterResolution](../)
-* ruang nama [System.Drawing.Printing](../../printerresolution/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printerresolution/)
+* assembly [Aspose.Drawing](../../../)
 
 

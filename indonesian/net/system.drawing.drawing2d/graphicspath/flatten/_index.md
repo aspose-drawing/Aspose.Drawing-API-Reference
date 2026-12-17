@@ -1,66 +1,66 @@
 ---
-title: GraphicsPath.Flatten
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Mengubah setiap kurva di jalur ini menjadi urutan segmen garis yang terhubung.
+title: "GraphicsPath.Flatten"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Mengonversi setiap kurva dalam jalur ini menjadi urutan segmen garis yang terhubung"
 type: docs
 weight: 250
 url: /id/net/system.drawing.drawing2d/graphicspath/flatten/
 ---
 ## Flatten() {#flatten}
 
-Mengubah setiap kurva di jalur ini menjadi urutan segmen garis yang terhubung.
+Mengonversi setiap kurva dalam jalur ini menjadi urutan segmen garis yang terhubung.
 
 ```csharp
 public void Flatten()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Flatten(Matrix) {#flatten_1}
 
-Menerapkan transformasi yang ditentukan dan kemudian mengonversi setiap kurva dalam hal iniGraphicsPath .
+Menerapkan transformasi yang ditentukan lalu mengonversi setiap kurva dalam GraphicsPath ini.
 
 ```csharp
 public void Flatten(Matrix matrix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | AMatrix yang digunakan untuk mengubah iniGraphicsPath sebelum merata. |
+| matrix | Matrix | Matriks yang digunakan untuk mentransformasi GraphicsPath ini sebelum diratakan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Flatten(Matrix, float) {#flatten_2}
 
-Mengonversi setiap kurva dalam hal iniGraphicsPath menjadi urutan segmen garis yang terhubung.
+Mengonversi setiap kurva dalam GraphicsPath ini menjadi urutan segmen garis yang terhubung.
 
 ```csharp
 public void Flatten(Matrix matrix, float flatness)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | AMatrix yang digunakan untuk mengubah iniGraphicsPath sebelum merata. |
-| flatness | Single | Menentukan kesalahan maksimum yang diizinkan antara kurva dan perkiraannya yang diratakan. Nilai 0,25 adalah default. Mengurangi nilai kerataan akan menambah jumlah ruas garis dalam aproksimasi. |
+| matrix | Matrix | Matriks yang digunakan untuk mentransformasi GraphicsPath ini sebelum diratakan. |
+| flatness | Single | Menentukan kesalahan maksimum yang diizinkan antara kurva dan pendekatan yang diratakan. Nilai default adalah 0.25. Mengurangi nilai kelandutan akan meningkatkan jumlah segmen garis dalam pendekatan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

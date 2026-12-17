@@ -1,154 +1,154 @@
 ---
-title: TextureBrush.TextureBrush
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: TextureBrush konstruktor. Menginisialisasi instance baru dariTextureBrush kelas yang menggunakan image. yang ditentukan
+title: "TextureBrush.TextureBrush"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor TextureBrush. Menginisialisasi instance baru dari kelas TextureBrush yang menggunakan gambar yang ditentukan."
 type: docs
 weight: 10
 url: /id/net/system.drawing/texturebrush/texturebrush/
 ---
 ## TextureBrush(Image) {#constructor}
 
-Menginisialisasi instance baru dari[`TextureBrush`](../) kelas yang menggunakan image. yang ditentukan
+Menginisialisasi instance baru dari kelas [`TextureBrush`](../) yang menggunakan gambar yang ditentukan.
 
 ```csharp
 public TextureBrush(Image bitmap)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| bitmap | Image | ItuImage objek dengan yang iniTextureBrush objek mengisi interior. |
+| bitmap | Image | Objek Image yang digunakan oleh objek TextureBrush ini untuk mengisi interior. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Itu*bitmap* adalah nol. |
+| ArgumentNullException | *bitmap* adalah null. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../../image/)
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode) {#constructor_1}
 
-Menginisialisasi instance baru dari[`TextureBrush`](../) kelas yang menggunakan gambar yang ditentukan dan mode bungkus.
+Menginisialisasi instance baru dari kelas [`TextureBrush`](../) yang menggunakan gambar dan mode pembungkus yang ditentukan.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| image | Image | Foto. |
-| wrapMode | WrapMode | AWrapMode pencacahan yang menentukan bagaimana iniTextureBrush objek dilapisi. |
+| gambar | Image | Gambar. |
+| wrapMode | WrapMode | Sebuah enumerasi WrapMode yang menentukan bagaimana objek TextureBrush ini ditata ubin. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Itu*image* adalah nol. |
+| ArgumentNullException | Gambar *image* bernilai null. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../../image/)
 * enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode, RectangleF) {#constructor_2}
 
-Menginisialisasi instance baru dari[`TextureBrush`](../) kelas yang menggunakan gambar yang ditentukan, mode bungkus, dan persegi panjang pembatas.
+Menginisialisasi sebuah instance baru dari kelas [`TextureBrush`](../) yang menggunakan gambar yang ditentukan, mode pembungkus, dan persegi panjang pembatas.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| image | Image | Foto. |
-| wrapMode | WrapMode | AWrapMode pencacahan yang menentukan bagaimana iniTextureBrush objek dilapisi. |
-| dstRect | RectangleF | ARectangleF struktur yang mewakili persegi panjang pembatas untuk iniTextureBrush obyek. |
+| gambar | Image | Gambar. |
+| wrapMode | WrapMode | Sebuah enumerasi WrapMode yang menentukan bagaimana objek TextureBrush ini ditata ubin. |
+| dstRect | RectangleF | Sebuah struktur RectangleF yang mewakili persegi pembatas untuk objek TextureBrush ini. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Itu*image* adalah nol. |
+| ArgumentNullException | Gambar *image* bernilai null. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../../image/)
 * enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
 * struct [RectangleF](../../rectanglef/)
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF) {#constructor_3}
 
-Menginisialisasi instance baru dari[`TextureBrush`](../) kelas yang menggunakan gambar yang ditentukan, dan persegi panjang pembatas.
+Menginisialisasi sebuah instance baru dari kelas [`TextureBrush`](../) yang menggunakan gambar yang ditentukan, dan persegi panjang pembatas.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| image | Image | ItuImage objek dengan yang iniTextureBrush objek mengisi interior. |
-| dstRect | RectangleF | ARectangleF struktur yang mewakili persegi panjang pembatas untuk iniTextureBrush obyek. |
+| gambar | Image | Objek Image yang digunakan oleh objek TextureBrush ini untuk mengisi interior. |
+| dstRect | RectangleF | Sebuah struktur RectangleF yang mewakili persegi pembatas untuk objek TextureBrush ini. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Itu*image* adalah nol. |
+| ArgumentNullException | Gambar *image* bernilai null. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../../image/)
 * struct [RectangleF](../../rectanglef/)
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF, ImageAttributes) {#constructor_4}
 
-Menginisialisasi instance baru dari[`TextureBrush`](../) kelas yang menggunakan gambar tertentu, persegi panjang pembatas, dan atribut gambar.
+Menginisialisasi sebuah instance baru dari kelas [`TextureBrush`](../) yang menggunakan gambar yang ditentukan, persegi panjang pembatas, dan atribut gambar.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| image | Image | Objek Image dimana objek TextureBrush ini mengisi interior. |
-| dstRect | RectangleF | Struktur RectangleF yang merepresentasikan persegi panjang pembatas untuk objek TextureBrush ini. |
-| imageAttr | ImageAttributes | Objek ImageAttributes yang berisi informasi tambahan tentang image yang digunakan oleh objek TextureBrush ini. |
+| gambar | Image | Objek Image yang digunakan oleh objek TextureBrush ini untuk mengisi interior. |
+| dstRect | RectangleF | Sebuah struktur RectangleF yang mewakili persegi pembatas untuk objek TextureBrush ini. |
+| imageAttr | ImageAttributes | Objek ImageAttributes yang berisi informasi tambahan tentang gambar yang digunakan oleh objek TextureBrush ini. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Itu*image* adalah nol. |
+| ArgumentNullException | Gambar *image* bernilai null. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../../image/)
 * struct [RectangleF](../../rectanglef/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

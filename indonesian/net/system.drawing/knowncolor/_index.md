@@ -1,14 +1,14 @@
 ---
-title: Enum KnownColor
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.KnownColor enum. Menentukan warna sistem yang diketahui.
+title: "Enum KnownColor"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Enum System.Drawing.KnownColor. Menentukan warna sistem yang dikenal"
 type: docs
-weight: 890
+weight: 870
 url: /id/net/system.drawing/knowncolor/
 ---
 ## KnownColor enumeration
 
-Menentukan warna sistem yang diketahui.
+Menentukan warna sistem yang dikenal.
 
 ```csharp
 public enum KnownColor
@@ -16,34 +16,34 @@ public enum KnownColor
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| ActiveBorder | `1` | Warna batas jendela aktif yang ditentukan sistem. |
-| ActiveCaption | `2` | Warna latar belakang yang ditentukan sistem dari bilah judul jendela aktif. |
-| ActiveCaptionText | `3` | Warna teks yang ditentukan sistem di bilah judul jendela aktif. |
-| AppWorkspace | `4` | Warna ruang kerja aplikasi yang ditentukan sistem. Ruang kerja aplikasi adalah area dalam tampilan multi-dokumen yang tidak ditempati oleh dokumen. |
-| Control | `5` | Warna wajah yang ditentukan sistem dari elemen 3-D. |
-| ControlDark | `6` | Warna bayangan yang ditentukan sistem dari elemen 3-D. Warna bayangan diterapkan ke bagian elemen 3-D yang membelakangi sumber cahaya. |
-| ControlDarkDark | `7` | Warna yang ditentukan sistem yang merupakan warna bayangan gelap dari elemen 3-D. Warna bayangan gelap diterapkan ke bagian elemen 3-D yang memiliki warna paling gelap. |
-| ControlLight | `8` | Warna yang ditentukan sistem yang merupakan warna terang elemen 3-D. Warna cahaya diterapkan ke bagian elemen 3-D yang menghadap ke sumber cahaya. |
-| ControlLightLight | `9` | Warna sorotan yang ditentukan sistem dari elemen 3-D. Warna sorotan diterapkan ke bagian elemen 3-D yang memiliki warna paling terang. |
-| ControlText | `10` | Warna teks yang ditentukan sistem dalam elemen 3-D. |
-| Desktop | `11` | Warna desktop yang ditentukan sistem. |
-| GrayText | `12` | Warna teks redup yang ditentukan sistem. Item dalam daftar yang dinonaktifkan ditampilkan dalam teks redup. |
-| Highlight | `13` | Warna latar belakang yang ditentukan sistem dari item yang dipilih. Ini termasuk item menu yang dipilih serta teks yang dipilih. |
-| HighlightText | `14` | Warna teks yang ditentukan sistem dari item yang dipilih. |
-| HotTrack | `15` | Warna yang ditentukan sistem yang digunakan untuk menunjukkan item yang dilacak dengan cepat. Mengklik sekali item yang dilacak panas akan mengeksekusi item tersebut. |
-| InactiveBorder | `16` | Warna batas jendela yang tidak aktif yang ditentukan sistem. |
-| InactiveCaption | `17` | Warna latar belakang yang ditentukan sistem dari bilah judul jendela yang tidak aktif. |
-| InactiveCaptionText | `18` | Warna teks yang ditentukan sistem di bilah judul jendela yang tidak aktif. |
-| Info | `19` | Warna latar belakang ToolTip yang ditentukan sistem. |
-| InfoText | `20` | Warna teks ToolTip yang ditentukan sistem. |
-| Menu | `21` | Warna latar belakang menu yang ditentukan sistem. |
-| MenuText | `22` | Warna teks menu yang ditentukan sistem. |
-| ScrollBar | `23` | Warna latar belakang bilah gulir yang ditentukan sistem. |
-| Window | `24` | Warna latar belakang yang ditentukan sistem di area klien jendela. |
-| WindowFrame | `25` | Warna bingkai jendela yang ditentukan sistem. |
-| WindowText | `26` | Warna teks yang ditentukan sistem di area klien jendela. |
+| ActiveBorder | `1` | Warna yang ditentukan sistem untuk batas jendela yang aktif. |
+| ActiveCaption | `2` | Warna yang ditentukan sistem untuk latar belakang bilah judul jendela yang aktif. |
+| ActiveCaptionText | `3` | Warna yang ditentukan sistem untuk teks pada bilah judul jendela yang aktif. |
+| AppWorkspace | `4` | Warna yang ditentukan sistem untuk ruang kerja aplikasi. Ruang kerja aplikasi adalah area dalam tampilan multi-dokumen yang tidak ditempati oleh dokumen. |
+| Control | `5` | Warna muka yang ditentukan sistem untuk elemen 3-D. |
+| ControlDark | `6` | Warna bayangan yang ditentukan sistem untuk elemen 3-D. Warna bayangan diterapkan pada bagian elemen 3-D yang menghadap menjauh dari sumber cahaya. |
+| ControlDarkDark | `7` | Warna yang ditentukan sistem yang merupakan warna bayangan gelap untuk elemen 3-D. Warna bayangan gelap diterapkan pada bagian elemen 3-D yang paling gelap. |
+| ControlLight | `8` | Warna yang ditentukan sistem yang merupakan warna terang untuk elemen 3-D. Warna terang diterapkan pada bagian elemen 3-D yang menghadap sumber cahaya. |
+| ControlLightLight | `9` | Warna sorotan yang ditentukan sistem untuk elemen 3-D. Warna sorotan diterapkan pada bagian elemen 3-D yang paling terang. |
+| ControlText | `10` | Warna yang ditentukan sistem untuk teks dalam elemen 3-D. |
+| Desktop | `11` | Warna yang ditentukan sistem untuk desktop. |
+| GrayText | `12` | Warna yang ditentukan sistem untuk teks yang redup. Item dalam daftar yang dinonaktifkan ditampilkan dalam teks yang redup. |
+| Highlight | `13` | Warna yang ditentukan sistem untuk latar belakang item yang dipilih. Ini termasuk item menu yang dipilih serta teks yang dipilih. |
+| HighlightText | `14` | Warna yang ditentukan sistem untuk teks item yang dipilih. |
+| HotTrack | `15` | Warna yang ditentukan sistem yang digunakan untuk menandai item yang dilacak panas. Mengklik sekali pada item yang dilacak panas mengeksekusi item tersebut. |
+| InactiveBorder | `16` | Warna yang ditentukan sistem untuk batas jendela yang tidak aktif. |
+| InactiveCaption | `17` | Warna yang ditentukan sistem untuk latar belakang bilah judul jendela yang tidak aktif. |
+| InactiveCaptionText | `18` | Warna yang ditentukan sistem untuk teks pada bilah judul jendela yang tidak aktif. |
+| Info | `19` | Warna yang ditentukan sistem untuk latar belakang ToolTip. |
+| InfoText | `20` | Warna yang ditentukan sistem untuk teks ToolTip. |
+| Menu | `21` | Warna yang ditentukan sistem untuk latar belakang menu. |
+| MenuText | `22` | Warna yang ditentukan sistem untuk teks menu. |
+| ScrollBar | `23` | Warna yang ditentukan sistem untuk latar belakang bilah gulir. |
+| Window | `24` | Warna yang ditentukan sistem untuk latar belakang di area klien jendela. |
+| WindowFrame | `25` | Warna yang ditentukan sistem untuk bingkai jendela. |
+| WindowText | `26` | Warna yang ditentukan sistem untuk teks di area klien jendela. |
 | Transparent | `27` | Warna yang ditentukan sistem. |
 | AliceBlue | `28` | Warna yang ditentukan sistem. |
 | AntiqueWhite | `29` | Warna yang ditentukan sistem. |
@@ -185,17 +185,17 @@ public enum KnownColor
 | WhiteSmoke | `165` | Warna yang ditentukan sistem. |
 | Yellow | `166` | Warna yang ditentukan sistem. |
 | YellowGreen | `167` | Warna yang ditentukan sistem. |
-| ButtonFace | `168` | Warna wajah yang ditentukan sistem dari elemen 3-D. |
-| ButtonHighlight | `169` | Warna yang ditentukan sistem yang merupakan warna sorotan elemen 3-D. Warna ini diterapkan pada bagian elemen 3-D yang menghadap ke sumber cahaya. |
-| ButtonShadow | `170` | Warna yang ditentukan sistem yang merupakan warna bayangan elemen 3-D. Warna ini diterapkan pada bagian elemen 3-D yang membelakangi sumber cahaya. |
-| GradientActiveCaption | `171` | Warna yang ditentukan sistem dari warna paling terang dalam gradien warna bilah judul jendela aktif. |
-| GradientInactiveCaption | `172` | Warna yang ditentukan sistem dari warna paling terang dalam gradien warna bilah judul jendela yang tidak aktif. |
-| MenuBar | `173` | Warna latar belakang bilah menu yang ditentukan sistem. |
-| MenuHighlight | `174` | Warna yang ditentukan sistem digunakan untuk menyorot item menu saat menu muncul sebagai menu datar. |
+| ButtonFace | `168` | Warna muka yang ditentukan sistem untuk elemen 3-D. |
+| ButtonHighlight | `169` | Warna yang ditentukan sistem yang merupakan warna sorotan elemen 3-D. Warna ini diterapkan pada bagian elemen 3-D yang menghadap sumber cahaya. |
+| ButtonShadow | `170` | Warna yang ditentukan sistem yang merupakan warna bayangan elemen 3-D. Warna ini diterapkan pada bagian elemen 3-D yang menghadap menjauh dari sumber cahaya. |
+| GradientActiveCaption | `171` | Warna yang ditentukan sistem untuk warna paling terang dalam gradien warna bilah judul jendela yang aktif. |
+| GradientInactiveCaption | `172` | Warna yang ditentukan sistem untuk warna paling terang dalam gradien warna bilah judul jendela yang tidak aktif. |
+| MenuBar | `173` | Warna yang ditentukan sistem untuk latar belakang bilah menu. |
+| MenuHighlight | `174` | Warna yang ditentukan sistem yang digunakan untuk menyorot item menu ketika menu muncul sebagai menu datar. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

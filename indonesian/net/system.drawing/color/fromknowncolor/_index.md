@@ -1,32 +1,32 @@
 ---
-title: Color.FromKnownColor
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Membuat aColor struktur dari warna standar yang ditentukan.
+title: "Color.FromKnownColor"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Membuat struktur Color dari warna yang telah ditentukan secara spesifik"
 type: docs
 weight: 1440
 url: /id/net/system.drawing/color/fromknowncolor/
 ---
 ## Color.FromKnownColor method
 
-Membuat aColor struktur dari warna standar yang ditentukan.
+Membuat struktur Color dari warna yang telah ditentukan.
 
 ```csharp
 public static Color FromKnownColor(KnownColor color)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| color | KnownColor | Sebuah elemen dariKnownColor pencacahan. |
+| warna | KnownColor | Elemen dari enumerasi KnownColor. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuColor yang dibuat oleh metode ini.
+Color yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

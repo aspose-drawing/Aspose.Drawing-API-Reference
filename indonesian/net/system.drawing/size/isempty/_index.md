@@ -1,23 +1,23 @@
 ---
-title: Size.IsEmpty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size Properti. Mendapat nilai yang menunjukkan apakah iniSize memiliki lebar dan tinggi 0.
+title: "Size.IsEmpty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Size. Mendapatkan nilai yang menunjukkan apakah Size ini memiliki lebar dan tinggi 0"
 type: docs
 weight: 90
 url: /id/net/system.drawing/size/isempty/
 ---
 ## Size.IsEmpty property
 
-Mendapat nilai yang menunjukkan apakah iniSize memiliki lebar dan tinggi 0.
+Mengambil nilai yang menunjukkan apakah Size ini memiliki lebar dan tinggi 0.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

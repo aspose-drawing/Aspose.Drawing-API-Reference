@@ -1,51 +1,51 @@
 ---
-title: Matrix.Shear
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix metode. Menerapkan vektor geser yang ditentukan ke Matriks ini dengan menambahkan transformasi geser.
+title: "Matrix.Shear"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Matrix. Menerapkan vektor shear yang ditentukan ke Matrix ini dengan menambahkan transformasi shear di depan."
 type: docs
 weight: 150
 url: /id/net/system.drawing.drawing2d/matrix/shear/
 ---
 ## Shear(float, float) {#shear}
 
-Menerapkan vektor geser yang ditentukan ke Matriks ini dengan menambahkan transformasi geser.
+Menerapkan vektor shear yang ditentukan ke Matrix ini dengan menambahkan transformasi shear di depan.
 
 ```csharp
 public void Shear(float shearX, float shearY)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | shearX | Single | Faktor geser horizontal. |
 | shearY | Single | Faktor geser vertikal. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Shear(float, float, MatrixOrder) {#shear_1}
 
-Menerapkan vektor geser yang ditentukan ke Matriks ini dalam urutan yang ditentukan.
+Menerapkan vektor shear yang ditentukan ke Matrix ini dalam urutan yang ditentukan.
 
 ```csharp
 public void Shear(float shearX, float shearY, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | shearX | Single | Faktor geser horizontal. |
 | shearY | Single | Faktor geser vertikal. |
-| order | MatrixOrder | MatrixOrder yang menentukan urutan (menambahkan atau menambahkan) di mana geser diterapkan. |
+| urutan | MatrixOrder | Sebuah MatrixOrder yang menentukan urutan (menambahkan atau mendahului) di mana geser diterapkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

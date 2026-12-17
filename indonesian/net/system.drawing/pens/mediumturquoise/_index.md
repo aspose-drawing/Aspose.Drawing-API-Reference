@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumTurquoise
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat pirus mediumPen .
+title: "Pens.MediumTurquoise"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen turquoise sedang"
 type: docs
 weight: 890
 url: /id/net/system.drawing/pens/mediumturquoise/
 ---
 ## Pens.MediumTurquoise property
 
-Mendapat pirus mediumPen .
+Mendapatkan Pen medium turquoise.
 
 ```csharp
 public static Pen MediumTurquoise { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Pirus sedangPen .
+Pen turquoise sedang.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

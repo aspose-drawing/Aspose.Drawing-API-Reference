@@ -1,49 +1,49 @@
 ---
-title: Graphics.TranslateClip
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menerjemahkan wilayah kliping iniGraphics dengan jumlah yang ditentukan dalam arah horizontal dan vertikal.
+title: "Graphics.TranslateClip"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mentranslasi wilayah pemotongan Graphics ini dengan jumlah yang ditentukan dalam arah horizontal dan vertikal."
 type: docs
 weight: 730
 url: /id/net/system.drawing/graphics/translateclip/
 ---
 ## TranslateClip(int, int) {#translateclip}
 
-Menerjemahkan wilayah kliping iniGraphics dengan jumlah yang ditentukan dalam arah horizontal dan vertikal.
+Mentranslasi wilayah pemotongan dari Graphics ini dengan nilai yang ditentukan pada arah horizontal dan vertikal.
 
 ```csharp
 public void TranslateClip(int dx, int dy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Int32 | Koordinat x terjemahan. |
-| dy | Int32 | Koordinat y terjemahan. |
+| dx | Int32 | Koordinat x dari translasi. |
+| dy | Int32 | Koordinat y dari translasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateClip(float, float) {#translateclip_1}
 
-Menerjemahkan wilayah kliping iniGraphics dengan jumlah yang ditentukan dalam arah horizontal dan vertikal.
+Mentranslasi wilayah pemotongan dari Graphics ini dengan nilai yang ditentukan pada arah horizontal dan vertikal.
 
 ```csharp
 public void TranslateClip(float dx, float dy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Single | Koordinat x terjemahan. |
-| dy | Single | Koordinat y terjemahan. |
+| dx | Single | Koordinat x dari translasi. |
+| dy | Single | Koordinat y dari translasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

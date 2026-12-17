@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.Reverse
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Membalik urutan poin diPathPointssusunan iniGraphicsPath .
+title: "GraphicsPath.Reverse"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Membalik urutan titik dalam array PathPoints dari GraphicsPath ini"
 type: docs
 weight: 310
 url: /id/net/system.drawing.drawing2d/graphicspath/reverse/
 ---
 ## GraphicsPath.Reverse method
 
-Membalik urutan poin di[`PathPoints`](../pathpoints/)susunan ini[`GraphicsPath`](../) .
+Membalik urutan titik dalam array [`PathPoints`](../pathpoints/) dari [`GraphicsPath`](../).
 
 ```csharp
 public void Reverse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

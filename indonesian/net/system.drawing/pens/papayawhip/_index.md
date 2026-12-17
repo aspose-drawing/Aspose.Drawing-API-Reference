@@ -1,28 +1,28 @@
 ---
-title: Pens.PapayaWhip
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat cambuk pepayaPen .
+title: "Pens.PapayaWhip"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen papaya whip"
 type: docs
 weight: 1070
 url: /id/net/system.drawing/pens/papayawhip/
 ---
 ## Pens.PapayaWhip property
 
-Mendapat cambuk pepayaPen .
+Mendapatkan Pen pepaya whip.
 
 ```csharp
 public static Pen PapayaWhip { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Cambuk pepayaPen .
+Pen papaya whip.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

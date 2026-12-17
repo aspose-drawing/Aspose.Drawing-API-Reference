@@ -1,28 +1,28 @@
 ---
-title: Pens.LemonChiffon
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan sifon lemonPen .
+title: "Pens.LemonChiffon"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen kuning chiffon lemon"
 type: docs
 weight: 630
 url: /id/net/system.drawing/pens/lemonchiffon/
 ---
 ## Pens.LemonChiffon property
 
-Mendapatkan sifon lemonPen .
+Mendapatkan Pen kuning chiffon lemon.
 
 ```csharp
 public static Pen LemonChiffon { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Sifon lemonPen .
+Pen kuning chiffon lemon.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

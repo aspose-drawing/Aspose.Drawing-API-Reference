@@ -1,7 +1,7 @@
 ---
-title: Color.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Menguji apakah warna yang ditentukan setara dengan warna ini.
+title: "Color.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Menguji apakah warna yang ditentukan setara dengan warna ini"
 type: docs
 weight: 1550
 url: /id/net/system.drawing/color/equals/
@@ -14,19 +14,19 @@ Menguji apakah warna yang ditentukan setara dengan warna ini.
 public bool Equals(Color other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | other | Color | Warna yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`true` jika warna yang ditentukan setara dengan warna ini; jika tidak,`false`.
+`true` jika warna yang ditentukan setara dengan warna ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Menguji apakah objek yang ditentukan setara dengan warna ini.
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | obj | Object | Objek yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`true` jika objek yang ditentukan setara dengan warna ini; jika tidak,`false`.
+`true` jika objek yang ditentukan setara dengan warna ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

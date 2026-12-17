@@ -1,28 +1,28 @@
 ---
-title: Pens.Olive
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat zaitunPen .
+title: "Pens.Olive"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen olive"
 type: docs
 weight: 980
 url: /id/net/system.drawing/pens/olive/
 ---
 ## Pens.Olive property
 
-Mendapat zaitunPen .
+Mendapatkan Pen zaitun.
 
 ```csharp
 public static Pen Olive { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-ZaitunPen .
+Pen olive.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: Region.GetBounds
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Mendapat aRectangleF struktur yang mewakili persegi panjang yang membatasi iniRegion pada permukaan gambar aGraphics objek.
+title: "Region.GetBounds"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Mendapatkan struktur RectangleF yang mewakili persegi panjang yang membatasi Region ini pada permukaan gambar objek Graphics"
 type: docs
 weight: 70
 url: /id/net/system.drawing/region/getbounds/
 ---
 ## Region.GetBounds method
 
-Mendapat aRectangleF struktur yang mewakili persegi panjang yang membatasi iniRegion pada permukaan gambar aGraphics objek.
+Mendapatkan struktur RectangleF yang mewakili persegi panjang yang membatasi Region ini pada permukaan gambar objek Graphics.
 
 ```csharp
 public RectangleF GetBounds(Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| g | Graphics | ItuGraphics di mana iniRegion ditarik. |
+| g | Graphics | Graphics tempat Region ini digambar. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ARectangleF struktur yang mewakili persegi panjang pembatas untuk this Region pada permukaan gambar yang ditentukan.
+Sebuah struktur RectangleF yang mewakili persegi pembatas untuk Region ini pada permukaan gambar yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Fuchsia
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat fuchsiaPen .
+title: "Pens.Fuchsia"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen fuchsia"
 type: docs
 weight: 460
 url: /id/net/system.drawing/pens/fuchsia/
 ---
 ## Pens.Fuchsia property
 
-Mendapat fuchsiaPen .
+Mendapatkan Pen fuchsia.
 
 ```csharp
 public static Pen Fuchsia { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-FuchsiaPen .
+Pen fuchsia.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

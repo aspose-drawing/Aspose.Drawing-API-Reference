@@ -1,24 +1,24 @@
 ---
-title: MetafileHeader.WmfHeader
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader Properti. Mendapat file header metafile Windows WMF untuk yang terkaitMetafile .
+title: "MetafileHeader.WmfHeader"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetafileHeader. Mendapatkan file header WMF metafile Windows untuk Metafile yang terkait"
 type: docs
 weight: 100
 url: /id/net/system.drawing.imaging/metafileheader/wmfheader/
 ---
 ## MetafileHeader.WmfHeader property
 
-Mendapat file header metafile Windows (WMF) untuk yang terkait[`Metafile`](../../metafile/) .
+Mendapatkan file header metafile Windows (WMF) untuk [`Metafile`](../../metafile/) yang terkait.
 
 ```csharp
 public MetaHeader WmfHeader { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetaHeader](../../metaheader/)
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

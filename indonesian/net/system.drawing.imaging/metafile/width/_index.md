@@ -1,23 +1,23 @@
 ---
-title: Metafile.Width
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile Properti. Mendapat lebar dalam piksel dari iniMetafile .
+title: "Metafile.Width"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Metafile. Mendapatkan lebar dalam piksel dari Metafile ini"
 type: docs
 weight: 90
 url: /id/net/system.drawing.imaging/metafile/width/
 ---
 ## Metafile.Width property
 
-Mendapat lebar, dalam piksel, dari iniMetafile .
+Mendapatkan lebar, dalam piksel, dari Metafile ini.
 
 ```csharp
 public override int Width { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

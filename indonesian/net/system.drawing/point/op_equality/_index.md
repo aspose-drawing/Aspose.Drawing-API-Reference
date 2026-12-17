@@ -1,32 +1,32 @@
 ---
-title: Point.op_Equality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Membandingkan duaPoint objek. Hasil menentukan apakah nilainilai dariX DanY properties dari keduanyaPoint objek sama.
+title: "Point.op_Equality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Membandingkan dua objek Point. Hasilnya menentukan apakah nilai properti X dan Y dari kedua objek Point tersebut sama."
 type: docs
 weight: 160
 url: /id/net/system.drawing/point/op_equality/
 ---
 ## Point Equality operator
 
-Membandingkan duaPoint objek. Hasil menentukan apakah nilai-nilai dariX DanY properties dari keduanyaPoint objek sama.
+Membandingkan dua objek Point. Hasilnya menentukan apakah nilai properti X dan Y dari kedua objek Point tersebut sama.
 
 ```csharp
 public static bool operator ==(Point left, Point right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Point | PertamaPoint untuk membandingkan. |
-| right | Point | KeduaPoint untuk membandingkan. |
+| kiri | Point | Point pertama untuk dibandingkan. |
+| kanan | Point | Point kedua untuk dibandingkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar jikaX DanY nilai dari*left* Dan*right* adalah sama; jika tidak, salah.
+true jika nilai X dan Y dari *left* dan *right* sama; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

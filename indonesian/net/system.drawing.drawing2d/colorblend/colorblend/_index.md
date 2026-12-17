@@ -1,43 +1,43 @@
 ---
-title: ColorBlend.ColorBlend
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorBlend konstruktor. Menginisialisasi instance baru dariColorBlend kelas.
+title: "ColorBlend.ColorBlend"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor ColorBlend. Menginisialisasi instance baru dari kelas ColorBlend"
 type: docs
 weight: 10
 url: /id/net/system.drawing.drawing2d/colorblend/colorblend/
 ---
 ## ColorBlend() {#constructor}
 
-Menginisialisasi instance baru dari[`ColorBlend`](../) kelas.
+Menginisialisasi instance baru dari kelas [`ColorBlend`](../).
 
 ```csharp
 public ColorBlend()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorBlend](../)
-* ruang nama [System.Drawing.Drawing2D](../../colorblend/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorBlend(int) {#constructor_1}
 
-Menginisialisasi instance baru dari[`ColorBlend`](../)kelas dengan jumlah warna dan posisi yang ditentukan.
+Menginisialisasi instance baru dari kelas [`ColorBlend`](../) dengan jumlah warna dan posisi yang ditentukan.
 
 ```csharp
 public ColorBlend(int count)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| count | Int32 | Jumlah warna dan posisi dalam hal iniColorBlend. |
+| count | Int32 | Jumlah warna dan posisi dalam ColorBlend ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorBlend](../)
-* ruang nama [System.Drawing.Drawing2D](../../colorblend/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

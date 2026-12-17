@@ -1,14 +1,14 @@
 ---
-title: Class MetafileHeader
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Imaging.MetafileHeader kelas. Berisi atribut yang terkaitMetafile . Tidak dapat diwariskan.
+title: "Kelas MetafileHeader"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Imaging.MetafileHeader. Berisi atribut dari Metafile yang terkait. Tidak dapat diwariskan"
 type: docs
-weight: 820
+weight: 810
 url: /id/net/system.drawing.imaging/metafileheader/
 ---
 ## MetafileHeader class
 
-Berisi atribut yang terkaitMetafile . Tidak dapat diwariskan.
+Berisi atribut dari Metafile yang terkait. Tidak dapat diwarisi.
 
 ```csharp
 public sealed class MetafileHeader
@@ -16,35 +16,35 @@ public sealed class MetafileHeader
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Bounds](../../system.drawing.imaging/metafileheader/bounds/) { get; } | Mendapat a[`Rectangle`](../../system.drawing/rectangle/) yang membatasi yang terkait[`Metafile`](../metafile/) . |
-| [DpiX](../../system.drawing.imaging/metafileheader/dpix/) { get; } | Mendapat resolusi horizontal, dalam titik per inci, terkait[`Metafile`](../metafile/) . |
-| [DpiY](../../system.drawing.imaging/metafileheader/dpiy/) { get; } | Mendapat resolusi vertikal, dalam titik per inci, terkait[`Metafile`](../metafile/) . |
-| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize/) { get; } | Mendapat ukuran, dalam byte, dari metafile yang ditingkatkan plus file header. |
-| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix/) { get; } | Mendapatkan resolusi horizontal logis, dalam titik per inci, terkait[`Metafile`](../metafile/) . |
-| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy/) { get; } | Mendapatkan resolusi vertikal logis, dalam titik per inci, terkait[`Metafile`](../metafile/) . |
-| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize/) { get; } | Mendapat ukuran, dalam byte, dari yang terkait[`Metafile`](../metafile/) . |
-| [Type](../../system.drawing.imaging/metafileheader/type/) { get; } | Mendapat jenis yang terkait[`Metafile`](../metafile/) |
-| [Version](../../system.drawing.imaging/metafileheader/version/) { get; } | Mendapat nomor versi yang terkait[`Metafile`](../metafile/) . |
-| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader/) { get; } | Mendapat file header metafile Windows (WMF) untuk yang terkait[`Metafile`](../metafile/) . |
+| [Bounds](../../system.drawing.imaging/metafileheader/bounds/) { get; } | Mendapatkan sebuah [`Rectangle`](../../system.drawing/rectangle/) yang membatasi [`Metafile`](../metafile/) yang terkait. |
+| [DpiX](../../system.drawing.imaging/metafileheader/dpix/) { get; } | Mendapatkan resolusi horizontal, dalam dot per inci, dari [`Metafile`](../metafile/) yang terkait. |
+| [DpiY](../../system.drawing.imaging/metafileheader/dpiy/) { get; } | Mendapatkan resolusi vertikal, dalam dot per inci, dari [`Metafile`](../metafile/) yang terkait. |
+| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize/) { get; } | Mendapatkan ukuran, dalam byte, dari metafile yang ditingkatkan beserta file header. |
+| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix/) { get; } | Mendapatkan resolusi horizontal logis, dalam dot per inci, dari [`Metafile`](../metafile/) yang terkait. |
+| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy/) { get; } | Mendapatkan resolusi vertikal logis, dalam dot per inci, dari [`Metafile`](../metafile/) yang terkait. |
+| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize/) { get; } | Mendapatkan ukuran, dalam byte, dari [`Metafile`](../metafile/) yang terkait. |
+| [Type](../../system.drawing.imaging/metafileheader/type/) { get; } | Mendapatkan tipe dari [`Metafile`](../metafile/) yang terkait |
+| [Version](../../system.drawing.imaging/metafileheader/version/) { get; } | Mendapatkan nomor versi dari [`Metafile`](../metafile/) yang terkait. |
+| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader/) { get; } | Mendapatkan berkas header Windows metafile (WMF) untuk [`Metafile`](../metafile/) yang terkait. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay/)() | Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../metafile/) tergantung perangkat. |
-| [IsEmf](../../system.drawing.imaging/metafileheader/isemf/)() | Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../metafile/) ada dalam format metafile yang disempurnakan Windows. |
-| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus/)() | Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../metafile/) dalam format metafile Windows yang disempurnakan atau format metafile plus Windows yang disempurnakan. |
-| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus/)() | Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../metafile/) dalam format metafile plus yang disempurnakan Windows. |
-| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual/)() | Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../metafile/) dalam format metafile Dual yang disempurnakan. Format ini mendukung format plus dan disempurnakan. |
-| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly/)() | Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../metafile/) mendukung hanya format metafile plus Windows yang disempurnakan. |
-| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf/)() | Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../metafile/) dalam format metafile Windows. |
-| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable/)() | Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../metafile/)ada dalam format metafile yang dapat ditempatkan Windows. |
+| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay/)() | Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../metafile/) yang terkait bersifat tergantung perangkat. |
+| [IsEmf](../../system.drawing.imaging/metafileheader/isemf/)() | Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../metafile/) yang terkait berada dalam format Windows enhanced metafile. |
+| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus/)() | Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../metafile/) yang terkait berada dalam format Windows enhanced metafile atau format Windows enhanced metafile plus. |
+| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus/)() | Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../metafile/) yang terkait berada dalam format Windows enhanced metafile plus. |
+| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual/)() | Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../metafile/) yang terkait berada dalam format Dual enhanced metafile. Format ini mendukung baik format enhanced maupun enhanced plus. |
+| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly/)() | Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../metafile/) yang terkait hanya mendukung format Windows enhanced metafile plus. |
+| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf/)() | Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../metafile/) yang terkait berada dalam format Windows metafile. |
+| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable/)() | Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../metafile/) yang terkait berada dalam format Windows placeable metafile. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

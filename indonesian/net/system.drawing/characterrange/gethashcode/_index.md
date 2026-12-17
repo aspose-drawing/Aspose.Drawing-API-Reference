@@ -1,7 +1,7 @@
 ---
-title: CharacterRange.GetHashCode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: CharacterRange metode. Mengembalikan kode hash untuk instance ini.
+title: "CharacterRange.GetHashCode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode CharacterRange. Mengembalikan kode hash untuk instance ini"
 type: docs
 weight: 50
 url: /id/net/system.drawing/characterrange/gethashcode/
@@ -14,14 +14,14 @@ Mengembalikan kode hash untuk instance ini.
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Integer bertanda 32-bit yang merupakan kode hash untuk instance ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [CharacterRange](../)
-* ruang nama [System.Drawing](../../characterrange/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

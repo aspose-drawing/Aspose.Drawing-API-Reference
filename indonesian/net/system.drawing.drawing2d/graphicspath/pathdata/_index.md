@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.PathData
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath Properti. Mendapat aPathData yang merangkum array poin dan tipe untuk iniGraphicsPath
+title: "GraphicsPath.PathData"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti GraphicsPath. Mendapatkan PathData yang mengenkapsulasi array titik dan tipe untuk GraphicsPath ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing.drawing2d/graphicspath/pathdata/
 ---
 ## GraphicsPath.PathData property
 
-Mendapat aPathData yang merangkum array poin dan tipe untuk iniGraphicsPath
+Mendapatkan PathData yang mengenkapsulasi array titik dan tipe untuk GraphicsPath ini
 
 ```csharp
 public PathData PathData { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-APathDatayang merangkum array untuk titik dan tipe untuk iniGraphicsPath .
+Sebuah PathData yang mengenkapsulasi array untuk titik dan tipe pada GraphicsPath ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathData](../../pathdata/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

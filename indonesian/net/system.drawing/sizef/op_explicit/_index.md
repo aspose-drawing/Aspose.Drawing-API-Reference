@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Explicit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. Mengonversi yang ditentukanSizeF ke aPointF .
+title: "SizeF.op_Explicit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Mengonversi SizeF yang ditentukan menjadi PointF"
 type: docs
 weight: 160
 url: /id/net/system.drawing/sizef/op_explicit/
 ---
 ## SizeF Explicit operator
 
-Mengonversi yang ditentukan[`SizeF`](../) ke a[`PointF`](../../pointf/) .
+Mengonversi [`SizeF`](../) yang ditentukan menjadi [`PointF`](../../pointf/).
 
 ```csharp
 public static explicit operator PointF(SizeF size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| size | SizeF | Nilai jenis[`SizeF`](../). |
+| size | SizeF | Nilai berjenis [`SizeF`](../). |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Hasil tipe[`PointF`](../../pointf/).
+Hasil berjenis [`PointF`](../../pointf/).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

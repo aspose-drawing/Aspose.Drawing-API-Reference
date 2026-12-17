@@ -1,28 +1,28 @@
 ---
-title: Pens.Chocolate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat cokelatPen .
+title: "Pens.Chocolate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen coklat"
 type: docs
 weight: 160
 url: /id/net/system.drawing/pens/chocolate/
 ---
 ## Pens.Chocolate property
 
-Mendapat cokelatPen .
+Mendapatkan pena cokelat.
 
 ```csharp
 public static Pen Chocolate { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-CoklatnyaPen .
+Pen coklat.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,106 +1,106 @@
 ---
-title: Region.Union
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Memperbarui iniRegion untuk serikat itu sendiri dan ditentukanRectangleF struktur.
+title: "Region.Union"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Memperbarui Region ini menjadi gabungan dirinya dengan struktur RectangleF yang ditentukan"
 type: docs
 weight: 180
 url: /id/net/system.drawing/region/union/
 ---
 ## Union(RectangleF) {#union_2}
 
-Memperbarui iniRegion untuk serikat itu sendiri dan ditentukanRectangleF struktur.
+Memperbarui Region ini menjadi gabungan dirinya dengan struktur RectangleF yang ditentukan.
 
 ```csharp
 public void Union(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ItuRectangleF struktur untuk bersatu dengan iniRegion. |
+| rect | RectangleF | Struktur RectangleF untuk digabungkan dengan Region ini. |
 
-### Perkataan
+## Catatan
 
-Union meninggalkan wilayah tak terbatas sebagai tak terbatas.
+Union meninggalkan region tak terbatas sebagai tak terbatas.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Rectangle) {#union_1}
 
-Memperbarui iniRegion untuk serikat itu sendiri dan ditentukanRectangle struktur.
+Memperbarui Region ini menjadi gabungan dirinya dengan struktur Rectangle yang ditentukan.
 
 ```csharp
 public void Union(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ItuRectangle struktur untuk bersatu dengan iniRegion. |
+| rect | Rectangle | Struktur Rectangle untuk digabungkan dengan Region ini. |
 
-### Perkataan
+## Catatan
 
-Union meninggalkan wilayah tak terbatas sebagai tak terbatas.
+Union meninggalkan region tak terbatas sebagai tak terbatas.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(GraphicsPath) {#union}
 
-Memperbarui iniRegion untuk serikat itu sendiri dan ditentukanGraphicsPath .
+Memperbarui Region ini menjadi gabungan dirinya dengan GraphicsPath yang ditentukan.
 
 ```csharp
 public void Union(GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | ItuGraphicsPath untuk bersatu dengan iniRegion. |
+| path | GraphicsPath | GraphicsPath untuk digabungkan dengan Region ini. |
 
-### Perkataan
+## Catatan
 
-Union meninggalkan wilayah tak terbatas sebagai tak terbatas.
+Union meninggalkan region tak terbatas sebagai tak terbatas.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Region) {#union_3}
 
-Memperbarui iniRegion untuk serikat itu sendiri dan ditentukanRegion .
+Memperbarui Region ini menjadi gabungan dirinya dengan Region yang ditentukan.
 
 ```csharp
 public void Union(Region region)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| region | Region | ItuRegion untuk bersatu dengan iniRegion. |
+| region | Region | Region untuk digabungkan dengan Region ini. |
 
-### Perkataan
+## Catatan
 
-Union meninggalkan wilayah tak terbatas sebagai tak terbatas.
+Union meninggalkan region tak terbatas sebagai tak terbatas.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

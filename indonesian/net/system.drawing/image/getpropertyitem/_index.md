@@ -1,32 +1,32 @@
 ---
-title: Image.GetPropertyItem
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Mendapat item properti yang ditentukan dari siniImage .
+title: "Image.GetPropertyItem"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Image. Mendapatkan item properti yang ditentukan dari Image ini."
 type: docs
 weight: 220
 url: /id/net/system.drawing/image/getpropertyitem/
 ---
 ## Image.GetPropertyItem method
 
-Mendapat item properti yang ditentukan dari siniImage .
+Mendapatkan item properti yang ditentukan dari Image ini.
 
 ```csharp
 public abstract PropertyItem GetPropertyItem(int propid)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| propid | Int32 | ID item properti yang akan didapatkan. |
+| propid | Int32 | ID item properti yang akan diambil. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) metode ini didapat.
+[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) yang diambil metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

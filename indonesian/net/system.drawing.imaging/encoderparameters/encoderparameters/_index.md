@@ -1,43 +1,43 @@
 ---
-title: EncoderParameters.EncoderParameters
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: EncoderParameters konstruktor. Menginisialisasi instance baru dariEncoderParameters kelas yang dapat berisi number tertentu dariEncoderParameter objek.
+title: "EncoderParameters.EncoderParameters"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor EncoderParameters. Menginisialisasi sebuah instance baru dari kelas EncoderParameters yang dapat menampung jumlah objek EncoderParameter yang ditentukan."
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/encoderparameters/encoderparameters/
 ---
 ## EncoderParameters(int) {#constructor_1}
 
-Menginisialisasi instance baru dari[`EncoderParameters`](../) kelas yang dapat berisi number tertentu dariEncoderParameter objek.
+Menginisialisasi sebuah instance baru dari kelas [`EncoderParameters`](../) yang dapat menampung jumlah objek EncoderParameter yang ditentukan.
 
 ```csharp
 public EncoderParameters(int count)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| count | Int32 | Bilangan bulat yang menentukan jumlahEncoderParameterobjek yang ituEncoderParameters objek dapat berisi. |
+| count | Int32 | Sebuah integer yang menentukan jumlah objek EncoderParameter yang dapat ditampung oleh objek EncoderParameters. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [EncoderParameters](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameters/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameters() {#constructor}
 
-Menginisialisasi instance baru dari[`EncoderParameters`](../) kelas yang dapat berisi satuEncoderParameter objek.
+Menginisialisasi sebuah instance baru dari kelas [`EncoderParameters`](../) yang dapat menampung satu objek EncoderParameter.
 
 ```csharp
 public EncoderParameters()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [EncoderParameters](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameters/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 

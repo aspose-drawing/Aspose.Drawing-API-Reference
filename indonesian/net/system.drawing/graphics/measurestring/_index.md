@@ -1,214 +1,214 @@
 ---
-title: Graphics.MeasureString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mengukur string yang ditentukan saat digambar dengan yang ditentukanFont .
+title: "Graphics.MeasureString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mengukur string yang ditentukan saat digambar dengan Font yang ditentukan."
 type: docs
 weight: 620
 url: /id/net/system.drawing/graphics/measurestring/
 ---
 ## MeasureString(string, Font) {#measurestring}
 
-Mengukur string yang ditentukan saat digambar dengan yang ditentukanFont .
+Mengukur string yang ditentukan ketika digambar dengan Font yang ditentukan.
 
 ```csharp
 public SizeF MeasureString(string text, Font font)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| text | String | Tali untuk mengukur. |
-| font | Font | Font yang mendefinisikan format teks dari string. |
+| text | String | String yang akan diukur. |
+| font | Font | Font yang menentukan format teks dari string. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan aSizeF struktur yang mewakili ukuran, dalam satuan yang ditentukan olehPageUnit properti, dari string yang ditentukan oleh*text* parameter seperti digambar dengan*font* parameter.
+Metode ini mengembalikan struktur SizeF yang mewakili ukuran, dalam satuan yang ditentukan oleh properti PageUnit, dari string yang ditentukan oleh parameter *text* saat digambar dengan parameter *font*.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF) {#measurestring_4}
 
-Mengukur string yang ditentukan saat digambar dengan yang ditentukanFont .
+Mengukur string yang ditentukan ketika digambar dengan Font yang ditentukan.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| text | String | Tali untuk mengukur. |
-| font | Font | Font yang mendefinisikan format teks dari string. |
-| layoutArea | SizeF | SizeF struktur yang menentukan area tata letak maksimum untuk teks. |
+| text | String | String yang akan diukur. |
+| font | Font | Font yang menentukan format teks dari string. |
+| layoutArea | SizeF | Struktur SizeF yang menentukan area tata letak maksimum untuk teks. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan aSizeF struktur yang mewakili ukuran, dalam satuan yang ditentukan olehPageUnit properti, dari string yang ditentukan oleh*text* parameter seperti digambar dengan*font* parameter.
+Metode ini mengembalikan struktur SizeF yang mewakili ukuran, dalam satuan yang ditentukan oleh properti PageUnit, dari string yang ditentukan oleh parameter *text* saat digambar dengan parameter *font*.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int) {#measurestring_1}
 
-Mengukur string yang ditentukan saat digambar dengan yang ditentukanFont .
+Mengukur string yang ditentukan ketika digambar dengan Font yang ditentukan.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| text | String | Tali untuk mengukur. |
-| font | Font | Font yang mendefinisikan format teks dari string. |
-| width | Int32 | Lebar maksimum string dalam piksel. |
+| text | String | String yang akan diukur. |
+| font | Font | Font yang menentukan format teks dari string. |
+| lebar | Int32 | Lebar maksimum string dalam piksel. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan aSizeF struktur yang mewakili ukuran, dalam satuan yang ditentukan olehPageUnit properti, dari string yang ditentukan oleh*text* parameter seperti digambar dengan*font* parameter.
+Metode ini mengembalikan struktur SizeF yang mewakili ukuran, dalam satuan yang ditentukan oleh properti PageUnit, dari string yang ditentukan oleh parameter *text* saat digambar dengan parameter *font*.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, PointF, StringFormat) {#measurestring_3}
 
-Mengukur string yang ditentukan saat digambar dengan yang ditentukanFont dan diformat dengan yang ditentukanStringFormat .
+Mengukur string yang ditentukan ketika digambar dengan Font yang ditentukan dan diformat dengan StringFormat yang ditentukan.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, PointF origin, StringFormat stringFormat)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| text | String | Tali untuk mengukur. |
-| font | Font | Fontmendefinisikan format teks dari string. |
-| origin | PointF | PointF struktur yang mewakili sudut kiri atas string. |
-| stringFormat | StringFormat | StringFormat yang mewakili informasi pemformatan, seperti penspasian baris, untuk string. |
+| text | String | String yang akan diukur. |
+| font | Font | Font menentukan format teks dari string. |
+| origin | PointF | Struktur PointF yang mewakili sudut kiri atas dari string. |
+| stringFormat | StringFormat | StringFormat yang mewakili informasi pemformatan, seperti spasi baris, untuk string. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan aSizeF struktur yang mewakili ukuran, dalam satuan yang ditentukan olehPageUnit properti, dari string yang ditentukan oleh*text* parameter seperti digambar dengan*font* parameter dan*stringFormat* parameter.
+Metode ini mengembalikan struktur SizeF yang mewakili ukuran, dalam satuan yang ditentukan oleh properti PageUnit, dari string yang ditentukan oleh parameter *text* sebagaimana digambar dengan parameter *font* dan parameter *stringFormat*.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * struct [PointF](../../pointf/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int, StringFormat) {#measurestring_2}
 
-Mengukur string yang ditentukan saat digambar dengan yang ditentukanFont dan diformat dengan yang ditentukanStringFormat .
+Mengukur string yang ditentukan ketika digambar dengan Font yang ditentukan dan diformat dengan StringFormat yang ditentukan.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width, StringFormat format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| text | String | Tali untuk mengukur. |
-| font | Font | Font yang mendefinisikan format teks dari string. |
-| width | Int32 | Lebar maksimum string. |
+| text | String | String yang akan diukur. |
+| font | Font | Font yang menentukan format teks dari string. |
+| lebar | Int32 | Lebar maksimum string. |
 | format | StringFormat | StringFormat yang mewakili informasi pemformatan, seperti spasi baris, untuk string. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan aSizeF struktur yang mewakili ukuran, dalam satuan yang ditentukan olehPageUnit properti, dari string yang ditentukan dalam*text* parameter seperti digambar dengan*font* parameter dan*format* parameter.
+Metode ini mengembalikan struktur SizeF yang mewakili ukuran, dalam satuan yang ditentukan oleh properti PageUnit, dari string yang ditentukan dalam parameter *text* sebagaimana digambar dengan parameter *font* dan parameter *format*.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat) {#measurestring_5}
 
-Mengukur string yang ditentukan saat digambar dengan yang ditentukanFont dan diformat dengan yang ditentukanStringFormat .
+Mengukur string yang ditentukan ketika digambar dengan Font yang ditentukan dan diformat dengan StringFormat yang ditentukan.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| text | String | Tali untuk mengukur. |
-| font | Font | Fontmendefinisikan format teks dari string. |
-| layoutArea | SizeF | SizeF struktur yang menentukan area tata letak maksimum untuk teks. |
+| text | String | String yang akan diukur. |
+| font | Font | Font menentukan format teks dari string. |
+| layoutArea | SizeF | Struktur SizeF yang menentukan area tata letak maksimum untuk teks. |
 | stringFormat | StringFormat | StringFormat yang mewakili informasi pemformatan, seperti spasi baris, untuk string. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan aSizeF struktur yang mewakili ukuran, dalam satuan yang ditentukan olehPageUnit properti, dari string yang ditentukan dalam*text* parameter seperti digambar dengan*font* parameter dan*stringFormat* parameter.
+Metode ini mengembalikan struktur SizeF yang mewakili ukuran, dalam satuan yang ditentukan oleh properti PageUnit, dari string yang ditentukan dalam parameter *text* sebagaimana digambar dengan parameter *font* dan parameter *stringFormat*.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat, out int, out int) {#measurestring_6}
 
-Mengukur string yang ditentukan saat digambar dengan yang ditentukanFont dan diformat dengan yang ditentukanStringFormat .
+Mengukur string yang ditentukan ketika digambar dengan Font yang ditentukan dan diformat dengan StringFormat yang ditentukan.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat, 
     out int charactersFitted, out int linesFilled)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| text | String | Tali untuk mengukur. |
-| font | Font | Fontmendefinisikan format teks dari string. |
-| layoutArea | SizeF | SizeF struktur yang menentukan area tata letak maksimum untuk teks. |
+| text | String | String yang akan diukur. |
+| font | Font | Font menentukan format teks dari string. |
+| layoutArea | SizeF | Struktur SizeF yang menentukan area tata letak maksimum untuk teks. |
 | stringFormat | StringFormat | StringFormat yang mewakili informasi pemformatan, seperti spasi baris, untuk string. |
 | charactersFitted | Int32& | Jumlah karakter dalam string. |
 | linesFilled | Int32& | Jumlah baris teks dalam string. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan aSizeF struktur yang mewakili ukuran, dalam satuan yang ditentukan olehPageUnit properti, dari string yang ditentukan dalam*text* parameter seperti digambar dengan*font* parameter dan*stringFormat* parameter.
+Metode ini mengembalikan struktur SizeF yang mewakili ukuran, dalam satuan yang ditentukan oleh properti PageUnit, dari string yang ditentukan dalam parameter *text* sebagaimana digambar dengan parameter *font* dan parameter *stringFormat*.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

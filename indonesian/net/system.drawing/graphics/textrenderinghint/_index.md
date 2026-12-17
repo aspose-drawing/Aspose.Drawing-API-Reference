@@ -1,24 +1,24 @@
 ---
-title: Graphics.TextRenderingHint
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapatkan atau menyetel mode rendering untuk teks yang terkait dengan iniGraphics .
+title: "Graphics.TextRenderingHint"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan atau mengatur mode rendering untuk teks yang terkait dengan Graphics ini."
 type: docs
 weight: 180
 url: /id/net/system.drawing/graphics/textrenderinghint/
 ---
 ## Graphics.TextRenderingHint property
 
-Mendapatkan atau menyetel mode rendering untuk teks yang terkait dengan iniGraphics .
+Mendapatkan atau mengatur mode render untuk teks yang terkait dengan Graphics ini.
 
 ```csharp
 public TextRenderingHint TextRenderingHint { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [TextRenderingHint](../../../system.drawing.text/textrenderinghint/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

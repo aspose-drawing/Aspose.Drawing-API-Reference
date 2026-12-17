@@ -1,27 +1,27 @@
 ---
-title: Color.Chocolate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFD2691E.
+title: "Color.Chocolate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB FFD2691E"
 type: docs
 weight: 160
 url: /id/net/system.drawing/color/chocolate/
 ---
 ## Color.Chocolate property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFD2691E.
+Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB #FFD2691E.
 
 ```csharp
 public static Color Chocolate { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

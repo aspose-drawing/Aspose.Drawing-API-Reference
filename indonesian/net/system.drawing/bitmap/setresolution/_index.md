@@ -1,28 +1,28 @@
 ---
-title: Bitmap.SetResolution
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap metode. Menetapkan resolusi untuk iniBitmap .
+title: "Bitmap.SetResolution"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Bitmap. Menetapkan resolusi untuk Bitmap ini"
 type: docs
 weight: 200
 url: /id/net/system.drawing/bitmap/setresolution/
 ---
 ## Bitmap.SetResolution method
 
-Menetapkan resolusi untuk iniBitmap .
+Mengatur resolusi untuk Bitmap ini.
 
 ```csharp
 public void SetResolution(float xDpi, float yDpi)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| xDpi | Single | Resolusi horizontal, dalam titik per inci, dariBitmap. |
-| yDpi | Single | Resolusi vertikal, dalam titik per inci, dariBitmap. |
+| xDpi | Single | Resolusi horizontal, dalam dot per inci, dari Bitmap. |
+| yDpi | Single | Resolusi vertikal, dalam dot per inci, dari Bitmap. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

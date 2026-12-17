@@ -1,93 +1,93 @@
 ---
-title: Pen.Pen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen konstruktor. Menginisialisasi instance baru dariPen kelas dengan yang ditentukanColor .
+title: "Pen.Pen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor Pen. Menginisialisasi sebuah instance baru dari kelas Pen dengan Color yang ditentukan."
 type: docs
 weight: 10
 url: /id/net/system.drawing/pen/pen/
 ---
 ## Pen(Color) {#constructor_2}
 
-Menginisialisasi instance baru dari[`Pen`](../) kelas dengan yang ditentukanColor .
+Menginisialisasi sebuah instance baru dari kelas [`Pen`](../) dengan Color yang ditentukan.
 
 ```csharp
 public Pen(Color color)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| color | Color | AColor yang menentukan properti isian iniPen. |
+| warna | Color | Sebuah Color yang menentukan properti isi dari Pen ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Brush, float) {#constructor_1}
 
-Menginisialisasi instance baru dari kelas Pen dengan Kuas dan Lebar yang ditentukan.
+Menginisialisasi instance baru dari kelas Pen dengan Brush dan Width yang ditentukan.
 
 ```csharp
 public Pen(Brush brush, float width)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | Kuas yang menentukan karakteristik Pena ini. |
-| width | Single | Lebar Pena baru. |
+| brush | Brush | Sebuah Brush yang menentukan karakteristik dari Pen ini. |
+| lebar | Single | Lebar dari Pen baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Brush) {#constructor}
 
-Menginisialisasi instance baru dari[`Pen`](../) kelas dengan yang ditentukanBrush .
+Menginisialisasi sebuah instance baru dari kelas [`Pen`](../) dengan Brush yang ditentukan.
 
 ```csharp
 public Pen(Brush brush)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | ABrush yang menentukan properti isian iniPen. |
+| brush | Brush | Sebuah Brush yang menentukan properti isi dari Pen ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Color, float) {#constructor_3}
 
-Menginisialisasi instance baru dari kelas Pen dengan properti Warna dan Lebar yang ditentukan.
+Menginisialisasi instance baru dari kelas Pen dengan properti Color dan Width yang ditentukan.
 
 ```csharp
 public Pen(Color color, float width)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| color | Color | Struktur Warna yang menunjukkan warna Pena ini. |
-| width | Single | Nilai yang menunjukkan lebar Pena ini. |
+| warna | Color | Sebuah struktur Color yang menunjukkan warna dari Pen ini. |
+| lebar | Single | Sebuah nilai yang menunjukkan lebar dari Pen ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

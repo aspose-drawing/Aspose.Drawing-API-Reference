@@ -1,33 +1,33 @@
 ---
-title: Pen.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen metode. Membuat salinan persis dari iniPen .
+title: "Pen.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Pen. Membuat salinan persis dari Pen ini."
 type: docs
 weight: 190
 url: /id/net/system.drawing/pen/clone/
 ---
 ## Pen.Clone method
 
-Membuat salinan persis dari iniPen .
+Membuat salinan persis dari Pen ini.
 
 ```csharp
 public object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-SebuahObject yang dapat dilemparkan ke aPen.
+Objek yang dapat di-cast ke Pen.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| NotImplementedException | Metode tidak diterapkan. |
+| NotImplementedException | Metode tidak diimplementasikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

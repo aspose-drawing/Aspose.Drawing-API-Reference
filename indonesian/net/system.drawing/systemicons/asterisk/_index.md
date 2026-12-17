@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Asterisk
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemIcons Properti. MendapatIcon objek yang berisi ikon asterisk sistem WIN32 IDI_ASTERISK.
+title: "SystemIcons.Asterisk"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemIcons. Mendapatkan objek Icon yang berisi ikon asterisk sistem WIN32 IDI_ASTERISK"
 type: docs
 weight: 30
 url: /id/net/system.drawing/systemicons/asterisk/
 ---
 ## SystemIcons.Asterisk property
 
-MendapatIcon objek yang berisi ikon asterisk sistem (WIN32: IDI_ASTERISK).
+Mendapatkan objek Icon yang berisi ikon asterisk sistem (WIN32: IDI_ASTERISK).
 
 ```csharp
 public static Icon Asterisk { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-AnIcon objek yang berisi ikon asterisk sistem.
+Objek Icon yang berisi ikon asterisk sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* ruang nama [System.Drawing](../../systemicons/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

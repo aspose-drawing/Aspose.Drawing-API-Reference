@@ -1,7 +1,7 @@
 ---
-title: Matrix.Matrix
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix konstruktor. Menginisialisasi instance baru dari kelas Matrix sebagai matriks identitas.
+title: "Matrix.Matrix"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor Matrix. Menginisialisasi sebuah instance baru dari kelas Matrix sebagai matrix identitas."
 type: docs
 weight: 10
 url: /id/net/system.drawing.drawing2d/matrix/matrix/
@@ -14,11 +14,11 @@ Menginisialisasi instance baru dari kelas Matrix sebagai matriks identitas.
 public Matrix()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -30,65 +30,65 @@ Menginisialisasi instance baru dari kelas Matrix dengan elemen yang ditentukan.
 public Matrix(float m11, float m12, float m21, float m22, float dx, float dy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| m11 | Single | Nilai di baris pertama dan kolom pertama Matriks baru. |
-| m12 | Single | Nilai di baris pertama dan kolom kedua Matriks baru. |
-| m21 | Single | Nilai di baris kedua dan kolom pertama Matriks baru. |
-| m22 | Single | Nilai di baris kedua dan kolom kedua Matriks baru. |
-| dx | Single | Nilai di baris ketiga dan kolom pertama Matriks baru. |
-| dy | Single | Nilai di baris ketiga dan kolom kedua Matriks baru. |
+| m11 | Single | Nilai pada baris pertama dan kolom pertama dari Matrix baru. |
+| m12 | Single | Nilai pada baris pertama dan kolom kedua dari Matrix baru. |
+| m21 | Single | Nilai pada baris kedua dan kolom pertama dari Matriks baru. |
+| m22 | Single | Nilai pada baris kedua dan kolom kedua dari Matriks baru. |
+| dx | Single | Nilai pada baris ketiga dan kolom pertama dari Matriks baru. |
+| dy | Single | Nilai pada baris ketiga dan kolom kedua dari Matriks baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(Rectangle, Point[]) {#constructor_2}
 
-Menginisialisasi instance baru dari[`Matrix`](../) kelas ke transformasi geometris yang ditentukan oleh persegi panjang dan susunan titik yang ditentukan.
+Menginisialisasi sebuah instance baru dari kelas [`Matrix`](../) ke transformasi geometrik yang didefinisikan oleh persegi panjang yang ditentukan dan array titik.
 
 ```csharp
 public Matrix(Rectangle rect, Point[] plgpts)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle struktur yang mewakili persegi panjang yang akan diubah. |
-| plgpts | Point[] | Array tigaPoint struktur yang mewakili titik-titik jajaran genjang yang akan diubah sudut kiri atas, kanan atas, dan kiri bawah persegi panjang. Sudut kanan bawah jajaran genjang tersirat oleh tiga sudut pertama. |
+| rect | Rectangle | Sebuah struktur Rectangle yang mewakili persegi panjang yang akan diubah. |
+| plgpts | Point[] | Sebuah array tiga struktur Point yang mewakili titik‑titik paralelogram yang akan menjadi tujuan transformasi sudut kiri‑atas, kanan‑atas, dan kiri‑bawah persegi panjang. Sudut kanan‑bawah paralelogram diimplikasikan oleh tiga sudut pertama. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * struct [Point](../../../system.drawing/point/)
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(RectangleF, PointF[]) {#constructor_3}
 
-Menginisialisasi instance baru dari[`Matrix`](../) kelas ke transformasi geometris yang ditentukan oleh persegi panjang dan susunan titik yang ditentukan.
+Menginisialisasi sebuah instance baru dari kelas [`Matrix`](../) ke transformasi geometrik yang didefinisikan oleh persegi panjang yang ditentukan dan array titik.
 
 ```csharp
 public Matrix(RectangleF rect, PointF[] plgpts)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF struktur yang mewakili persegi panjang yang akan diubah. |
-| plgpts | PointF[] | Array tigaPointF struktur yang mewakili titik-titik jajaran genjang yang akan diubah sudut kiri atas, kanan atas, dan kiri bawah persegi panjang. Sudut kanan bawah jajaran genjang tersirat oleh tiga sudut pertama. |
+| rect | RectangleF | Sebuah struktur RectangleF yang mewakili persegi panjang yang akan diubah. |
+| plgpts | PointF[] | Array yang berisi tiga struktur PointF yang mewakili titik-titik sebuah paralelogram ke mana sudut kiri-atas, kanan-atas, dan kiri-bawah dari persegi panjang akan diubah. Sudut kanan-bawah dari paralelogram diimplikasikan oleh tiga sudut pertama. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

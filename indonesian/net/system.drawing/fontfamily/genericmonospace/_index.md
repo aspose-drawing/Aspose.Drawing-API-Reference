@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GenericMonospace
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily Properti. Mendapat monospace generikFontFamily .
+title: "FontFamily.GenericMonospace"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti FontFamily. Mendapatkan FontFamily monospace generik"
 type: docs
 weight: 20
 url: /id/net/system.drawing/fontfamily/genericmonospace/
 ---
 ## FontFamily.GenericMonospace property
 
-Mendapat monospace generikFontFamily .
+Mendapatkan FontFamily monospasi generik.
 
 ```csharp
 public static FontFamily GenericMonospace { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AFontFamily yang mewakili font monospace generik.
+Sebuah FontFamily yang mewakili font monospace generik.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

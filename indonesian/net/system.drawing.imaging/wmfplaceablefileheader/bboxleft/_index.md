@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.BboxLeft
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: WmfPlaceableFileHeader Properti. Mendapat atau menyetel koordinat x sudut kiri atas persegi panjang pembatas gambar metafile pada perangkat keluaran.
+title: "WmfPlaceableFileHeader.BboxLeft"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "WmfPlaceableFileHeader properti. Mendapatkan atau mengatur koordinat x dari sudut kiri atas persegi panjang pembatas gambar metafile pada perangkat keluaran"
 type: docs
 weight: 30
 url: /id/net/system.drawing.imaging/wmfplaceablefileheader/bboxleft/
 ---
 ## WmfPlaceableFileHeader.BboxLeft property
 
-Mendapat atau menyetel koordinat x sudut kiri atas persegi panjang pembatas gambar metafile pada perangkat keluaran.
+Mendapatkan atau mengatur koordinat x dari sudut kiri-atas dari persegi panjang pembatas gambar metafile pada perangkat keluaran.
 
 ```csharp
 public short BboxLeft { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koordinat x sudut kiri atas persegi panjang pembatas gambar metafile pada perangkat keluaran.
+Koordinat x dari sudut kiri atas persegi panjang pembatas gambar metafile pada perangkat keluaran.
 
-### Lihat juga
+### Lihat Juga
 
 * class [WmfPlaceableFileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

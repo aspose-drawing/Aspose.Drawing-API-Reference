@@ -1,27 +1,27 @@
 ---
-title: FontFamily.Families
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily Properti. Mendapat array yang berisi semuaFontFamily objek yang terkait dengan konteks grafik saat ini.
+title: "FontFamily.Families"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti FontFamily. Mendapatkan array yang berisi semua objek FontFamily yang terkait dengan konteks grafis saat ini"
 type: docs
 weight: 150
 url: /id/net/system.drawing/fontfamily/families/
 ---
 ## FontFamily.Families property
 
-Mendapat array yang berisi semuaFontFamily objek yang terkait dengan konteks grafik saat ini.
+Mendapatkan array yang berisi semua objek FontFamily yang terkait dengan konteks grafis saat ini.
 
 ```csharp
 public static FontFamily[] Families { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Sebuah array dariFontFamily objek yang terkait dengan konteks grafik saat ini.
+Array objek FontFamily yang terkait dengan konteks grafis saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

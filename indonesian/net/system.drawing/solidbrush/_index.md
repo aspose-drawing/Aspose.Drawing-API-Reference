@@ -1,14 +1,14 @@
 ---
-title: Class SolidBrush
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.SolidBrush kelas. Menentukan kuas dengan satu warna. Kuas digunakan untuk mengisi bentuk grafik seperti persegi panjang elips pai poligon dan jalur.
+title: "Kelas SolidBrush"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.SolidBrush. Mendefinisikan kuas dengan satu warna. Kuas digunakan untuk mengisi bentuk grafik seperti persegi panjang, elips, pai, poligon, dan jalur"
 type: docs
-weight: 1100
+weight: 1060
 url: /id/net/system.drawing/solidbrush/
 ---
 ## SolidBrush class
 
-Menentukan kuas dengan satu warna. Kuas digunakan untuk mengisi bentuk grafik, seperti persegi panjang, elips, pai, poligon, dan jalur.
+Mendefinisikan kuas dengan satu warna. Kuas digunakan untuk mengisi bentuk grafis, seperti persegi panjang, elips, irisan, poligon, dan jalur.
 
 ```csharp
 public class SolidBrush : Brush
@@ -16,27 +16,27 @@ public class SolidBrush : Brush
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [SolidBrush](solidbrush/)(Color) | Menginisialisasi instance baru dari`SolidBrush` kelas. |
+| [SolidBrush](solidbrush/)(Color) | Menginisialisasi sebuah instance baru dari kelas `SolidBrush`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Color](../../system.drawing/solidbrush/color/) { get; set; } | Mendapat atau mengatur warna objek SolidBrush ini. |
+| [Color](../../system.drawing/solidbrush/color/) { get; set; } | Mendapatkan atau mengatur warna dari objek SolidBrush ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| override [Clone](../../system.drawing/solidbrush/clone/)() | Membuat salinan persis dari iniSolidBrush objek. |
-| [Dispose](../../system.drawing/brush/dispose/)() | Merilis semua resource yang digunakan oleh objek Brush ini. |
+| override [Clone](../../system.drawing/solidbrush/clone/)() | Membuat salinan persis dari objek SolidBrush ini. |
+| [Dispose](../../system.drawing/brush/dispose/)() | Melepaskan semua sumber daya yang digunakan oleh objek Brush ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../brush/)
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

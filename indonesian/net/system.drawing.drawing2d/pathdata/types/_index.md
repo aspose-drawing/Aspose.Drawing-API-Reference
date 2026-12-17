@@ -1,27 +1,27 @@
 ---
-title: PathData.Types
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathData Properti. Mendapat atau menetapkan jenis titik yang sesuai di jalur.
+title: "PathData.Types"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PathData. Mendapatkan atau mengatur tipe-tipe titik yang bersesuaian dalam jalur."
 type: docs
 weight: 30
 url: /id/net/system.drawing.drawing2d/pathdata/types/
 ---
 ## PathData.Types property
 
-Mendapat atau menetapkan jenis titik yang sesuai di jalur.
+Mendapatkan atau mengatur tipe-tipe titik yang bersesuaian dalam jalur.
 
 ```csharp
 public byte[] Types { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Array byte yang menentukan jenis titik yang sesuai di jalur.
+Array byte yang menentukan tipe-tipe titik yang bersesuaian dalam jalur.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathData](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathdata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

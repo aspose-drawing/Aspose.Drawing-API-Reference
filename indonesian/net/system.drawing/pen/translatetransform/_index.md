@@ -1,51 +1,51 @@
 ---
-title: Pen.TranslateTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen metode. Menerjemahkan transformasi geometris lokal dengan dimensi yang ditentukan. Metode ini menambahkan terjemahan ke transformasi.
+title: "Pen.TranslateTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Pen. Mentranslasi transformasi geometris lokal sebesar dimensi yang ditentukan. Metode ini menambahkan translasi ke awal transformasi."
 type: docs
 weight: 260
 url: /id/net/system.drawing/pen/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-Menerjemahkan transformasi geometris lokal dengan dimensi yang ditentukan. Metode ini menambahkan terjemahan ke transformasi.
+Menerjemahkan transformasi geometrik lokal dengan dimensi yang ditentukan. Metode ini menambahkan translasi ke depan pada transformasi.
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Single | Nilai terjemahan dalam x. |
-| dy | Single | Nilai terjemahan dalam y. |
+| dx | Single | Nilai translasi pada sumbu x. |
+| dy | Single | Nilai translasi pada sumbu y. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-Menerjemahkan transformasi geometris lokal dengan dimensi yang ditentukan dalam urutan yang ditentukan.
+Menerjemahkan transformasi geometrik lokal dengan dimensi yang ditentukan dalam urutan yang ditentukan.
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Single | Nilai terjemahan dalam x. |
-| dy | Single | Nilai terjemahan dalam y. |
-| order | MatrixOrder | Urutan (tambahkan atau tambahkan) untuk menerapkan terjemahan. |
+| dx | Single | Nilai translasi pada sumbu x. |
+| dy | Single | Nilai translasi pada sumbu y. |
+| urutan | MatrixOrder | Urutan (prepend atau append) dalam menerapkan translasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

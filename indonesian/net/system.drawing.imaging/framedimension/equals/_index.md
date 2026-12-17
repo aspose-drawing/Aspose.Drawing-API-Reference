@@ -1,31 +1,31 @@
 ---
-title: FrameDimension.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FrameDimension metode. Mengembalikan nilai yang menunjukkan apakah objek yang ditentukan adalah aFrameDimension setara dengan iniFrameDimension objek.
+title: "FrameDimension.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode FrameDimension. Mengembalikan nilai yang menunjukkan apakah objek yang ditentukan merupakan FrameDimension yang setara dengan objek FrameDimension ini"
 type: docs
 weight: 60
 url: /id/net/system.drawing.imaging/framedimension/equals/
 ---
 ## FrameDimension.Equals method
 
-Mengembalikan nilai yang menunjukkan apakah objek yang ditentukan adalah aFrameDimension setara dengan iniFrameDimension objek.
+Mengembalikan nilai yang menunjukkan apakah objek yang ditentukan merupakan FrameDimension yang setara dengan objek FrameDimension ini.
 
 ```csharp
 public override bool Equals(object o)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | o | Object | Objek yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Mengembalikan true jika*o* adalahFrameDimension setara dengan iniFrameDimension obyek; jika tidak, salah.
+Mengembalikan true jika *o* merupakan FrameDimension yang setara dengan objek FrameDimension ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FrameDimension](../)
-* ruang nama [System.Drawing.Imaging](../../framedimension/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.LightSteelBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFB0C4DE.
+title: "Color.LightSteelBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Color properti. Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB FFB0C4DE"
 type: docs
 weight: 750
 url: /id/net/system.drawing/color/lightsteelblue/
 ---
 ## Color.LightSteelBlue property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFB0C4DE.
+Mendapatkan warna yang didefinisikan oleh sistem yang memiliki nilai ARGB #FFB0C4DE.
 
 ```csharp
 public static Color LightSteelBlue { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

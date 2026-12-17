@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.ClearThreshold
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menghapus nilai ambang untuk kategori default.
+title: "ImageAttributes.ClearThreshold"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Menghapus nilai ambang untuk kategori default."
 type: docs
 weight: 100
 url: /id/net/system.drawing.imaging/imageattributes/clearthreshold/
@@ -14,31 +14,31 @@ Menghapus nilai ambang untuk kategori default.
 public void ClearThreshold()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearThreshold(ColorAdjustType) {#clearthreshold_1}
 
-Menghapus nilai ambang untuk kategori tertentu.
+Menghapus nilai ambang untuk kategori yang ditentukan.
 
 ```csharp
 public void ClearThreshold(ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang ambang batasnya dihapus. |
+| tipe | ColorAdjustType | Elemen dari ColorAdjustType yang menentukan kategori di mana ambang dihapus. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

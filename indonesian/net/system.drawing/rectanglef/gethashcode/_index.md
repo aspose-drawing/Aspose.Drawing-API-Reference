@@ -1,7 +1,7 @@
 ---
-title: RectangleF.GetHashCode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Mengembalikan kode hash untuk instance ini.
+title: "RectangleF.GetHashCode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Mengembalikan kode hash untuk instance ini"
 type: docs
 weight: 200
 url: /id/net/system.drawing/rectanglef/gethashcode/
@@ -14,14 +14,14 @@ Mengembalikan kode hash untuk instance ini.
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Kode hash untuk instance ini, cocok untuk digunakan dalam algoritme hashing dan struktur data seperti tabel hash.
+Kode hash untuk instance ini, cocok untuk digunakan dalam algoritma hashing dan struktur data seperti tabel hash.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

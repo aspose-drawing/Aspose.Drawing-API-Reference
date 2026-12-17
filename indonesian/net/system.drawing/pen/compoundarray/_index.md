@@ -1,27 +1,27 @@
 ---
-title: Pen.CompoundArray
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menetapkan array nilai yang menentukan pena majemuk. Pena majemuk menggambar garis majemuk yang terdiri dari garis dan spasi paralel.
+title: "Pen.CompoundArray"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur array nilai yang menentukan pena gabungan. Sebuah pena gabungan menggambar garis gabungan yang terdiri dari garis paralel dan ruang"
 type: docs
 weight: 50
 url: /id/net/system.drawing/pen/compoundarray/
 ---
 ## Pen.CompoundArray property
 
-Mendapat atau menetapkan array nilai yang menentukan pena majemuk. Pena majemuk menggambar garis majemuk yang terdiri dari garis dan spasi paralel.
+Mendapatkan atau mengatur array nilai yang menentukan pen komposit. Pen komposit menggambar garis komposit yang terdiri dari garis paralel dan ruang.
 
 ```csharp
 public float[] CompoundArray { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Larik bilangan real yang menentukan larik majemuk. Elemen-elemen dalam larik harus dalam urutan menaik, tidak kurang dari 0, dan tidak lebih besar dari 1.
+Sebuah array bilangan real yang menentukan array gabungan. Elemen dalam array harus dalam urutan meningkat, tidak kurang dari 0, dan tidak lebih dari 1.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

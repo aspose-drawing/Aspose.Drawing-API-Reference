@@ -1,7 +1,7 @@
 ---
-title: PointF.PointF
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF konstruktor. Menginisialisasi instance baru dari struktur PointF dengan koordinat yang ditentukan.
+title: "PointF.PointF"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "konstruktor PointF. Menginisialisasi instance baru dari struktur PointF dengan koordinat yang ditentukan"
 type: docs
 weight: 10
 url: /id/net/system.drawing/pointf/pointf/
@@ -14,15 +14,15 @@ Menginisialisasi instance baru dari struktur PointF dengan koordinat yang ditent
 public PointF(float x, float y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | Posisi titik horizontal. |
-| y | Single | Posisi titik vertikal. |
+| x | Single | Posisi horizontal titik. |
+| y | Single | Posisi vertikal titik. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

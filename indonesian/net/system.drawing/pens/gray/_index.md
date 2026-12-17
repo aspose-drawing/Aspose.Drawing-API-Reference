@@ -1,28 +1,28 @@
 ---
-title: Pens.Gray
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat abuabuPen .
+title: "Pens.Gray"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen abu-abu."
 type: docs
 weight: 510
 url: /id/net/system.drawing/pens/gray/
 ---
 ## Pens.Gray property
 
-Mendapat abu-abuPen .
+Mendapatkan Pen abu-abu.
 
 ```csharp
 public static Pen Gray { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Abu-abuPen .
+Pen abu-abu.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

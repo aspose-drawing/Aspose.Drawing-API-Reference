@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.ClearOutputChannelColorProfile
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menghapus pengaturan profil warna saluran keluaran untuk kategori default.
+title: "ImageAttributes.ClearOutputChannelColorProfile"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Menghapus pengaturan profil warna saluran keluaran untuk kategori default."
 type: docs
 weight: 80
 url: /id/net/system.drawing.imaging/imageattributes/clearoutputchannelcolorprofile/
 ---
 ## ClearOutputChannelColorProfile() {#clearoutputchannelcolorprofile}
 
-Menghapus pengaturan profil warna saluran keluaran untuk kategori default.
+Menghapus pengaturan profil warna saluran output untuk kategori default.
 
 ```csharp
 public void ClearOutputChannelColorProfile()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearOutputChannelColorProfile(ColorAdjustType) {#clearoutputchannelcolorprofile_1}
 
-Menghapus pengaturan profil warna saluran keluaran untuk kategori tertentu.
+Menghapus pengaturan profil warna saluran output untuk kategori tertentu.
 
 ```csharp
 public void ClearOutputChannelColorProfile(ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang pengaturan profil saluran output dihapus. |
+| tipe | ColorAdjustType | Elemen ColorAdjustType yang menentukan kategori untuk mana pengaturan profil saluran keluaran dihapus. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

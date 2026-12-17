@@ -1,34 +1,34 @@
 ---
-title: GraphicsPath.IsOutlineVisible
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menunjukkan apakah titik yang ditentukan terkandung di dalam di bawah garis besar iniGraphicsPath saat digambar dengan yang ditentukanPen .
+title: "GraphicsPath.IsOutlineVisible"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menunjukkan apakah titik yang ditentukan berada di dalam outline GraphicsPath ini ketika digambar dengan Pen yang ditentukan"
 type: docs
 weight: 280
 url: /id/net/system.drawing.drawing2d/graphicspath/isoutlinevisible/
 ---
 ## GraphicsPath.IsOutlineVisible method
 
-Menunjukkan apakah titik yang ditentukan terkandung di dalam (di bawah) garis besar iniGraphicsPath saat digambar dengan yang ditentukanPen .
+Menunjukkan apakah titik yang ditentukan berada di dalam (di bawah) kontur GraphicsPath ini ketika digambar dengan Pen yang ditentukan.
 
 ```csharp
 public bool IsOutlineVisible(PointF point, Pen pen)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| point | PointF | APointF yang menentukan lokasi untuk menguji. |
-| pen | Pen | ItuPen untuk mengetes. |
+| titik | PointF | Sebuah PointF yang menentukan lokasi untuk diuji. |
+| pen | Pen | Pen untuk diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika titik yang ditentukan terkandung dalam garis besar iniGraphicsPath saat digambar dengan yang ditentukanPen ; jika tidak,`PALSU` .
+Metode ini mengembalikan `true` jika titik yang ditentukan berada di dalam outline GraphicsPath ini ketika digambar dengan Pen yang ditentukan; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

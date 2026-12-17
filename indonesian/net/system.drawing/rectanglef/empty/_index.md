@@ -1,23 +1,23 @@
 ---
-title: RectangleF.Empty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF bidang. Merupakan turunan dariRectangleFkelas dengan anggotanya tidak diinisialisasi.
+title: "RectangleF.Empty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Field RectangleF. Mewakili sebuah instance dari kelas RectangleF dengan anggotanya belum diinisialisasi."
 type: docs
 weight: 20
 url: /id/net/system.drawing/rectanglef/empty/
 ---
 ## RectangleF.Empty field
 
-Merupakan turunan dariRectangleFkelas dengan anggotanya tidak diinisialisasi.
+Mewakili sebuah instance dari kelas RectangleF dengan anggotanya belum diinisialisasi.
 
 ```csharp
 public static readonly RectangleF Empty;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

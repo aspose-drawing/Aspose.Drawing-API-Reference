@@ -1,27 +1,27 @@
 ---
-title: Color.DarkSeaGreen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF8FBC8F.
+title: "Color.DarkSeaGreen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem dengan nilai ARGB FF8FBC8F"
 type: docs
 weight: 340
 url: /id/net/system.drawing/color/darkseagreen/
 ---
 ## Color.DarkSeaGreen property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FF8FBC8F.
+Mendapatkan warna yang didefinisikan oleh sistem dengan nilai ARGB #FF8FBC8F.
 
 ```csharp
 public static Color DarkSeaGreen { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

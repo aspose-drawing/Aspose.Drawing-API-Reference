@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetColorMatrices
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menetapkan matriks penyesuaian warna dan matriks penyesuaian skala abuabu untuk kategori default.
+title: "ImageAttributes.SetColorMatrices"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Menetapkan matriks penyesuaian warna dan matriks penyesuaian skala abu-abu untuk kategori default."
 type: docs
 weight: 160
 url: /id/net/system.drawing.imaging/imageattributes/setcolormatrices/
@@ -14,17 +14,17 @@ Menetapkan matriks penyesuaian warna dan matriks penyesuaian skala abu-abu untuk
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | newColorMatrix | ColorMatrix | Matriks penyesuaian warna. |
 | grayMatrix | ColorMatrix | Matriks penyesuaian skala abu-abu. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMatrix](../../colormatrix/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,45 +37,45 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
     ColorMatrixFlag flags)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | newColorMatrix | ColorMatrix | Matriks penyesuaian warna. |
 | grayMatrix | ColorMatrix | Matriks penyesuaian skala abu-abu. |
-| flags | ColorMatrixFlag | Elemen dariColorMatrixFlag yang menentukan jenis image dan warna yang akan dipengaruhi oleh matriks penyesuaian warna dan skala abu-abu. |
+| flags | ColorMatrixFlag | Elemen dari ColorMatrixFlag yang menentukan jenis gambar dan warna yang akan dipengaruhi oleh matriks penyesuaian warna dan matriks penyesuaian skala abu-abu. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMatrix](../../colormatrix/)
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetColorMatrices(ColorMatrix, ColorMatrix, ColorMatrixFlag, ColorAdjustType) {#setcolormatrices_2}
 
-Menetapkan matriks penyesuaian warna dan matriks penyesuaian skala abu-abu untuk kategori tertentu.
+Menetapkan matriks penyesuaian warna dan matriks penyesuaian skala abu-abu untuk kategori yang ditentukan.
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix, 
     ColorMatrixFlag mode, ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | newColorMatrix | ColorMatrix | Matriks penyesuaian warna. |
 | grayMatrix | ColorMatrix | Matriks penyesuaian skala abu-abu. |
-| mode | ColorMatrixFlag | Elemen dariColorMatrixFlag yang menentukan jenis gambar dan color yang akan dipengaruhi oleh matriks penyesuaian warna dan skala abu-abu. |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang menetapkan matriks penyesuaian warna dan penyesuaian skala abu-abu. |
+| mode | ColorMatrixFlag | Elemen dari ColorMatrixFlag yang menentukan jenis gambar dan warna yang akan dipengaruhi oleh matriks penyesuaian warna dan matriks penyesuaian skala abu-abu. |
+| tipe | ColorAdjustType | Elemen dari ColorAdjustType yang menentukan kategori di mana matriks penyesuaian warna dan matriks penyesuaian skala abu-abu diatur. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMatrix](../../colormatrix/)
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

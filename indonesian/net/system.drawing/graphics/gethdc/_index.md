@@ -1,27 +1,27 @@
 ---
-title: Graphics.GetHdc
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mendapat pegangan ke konteks perangkat yang terkait dengan iniGraphics .
+title: "Graphics.GetHdc"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mendapatkan handle ke konteks perangkat yang terkait dengan Graphics ini."
 type: docs
 weight: 570
 url: /id/net/system.drawing/graphics/gethdc/
 ---
 ## Graphics.GetHdc method
 
-Mendapat pegangan ke konteks perangkat yang terkait dengan iniGraphics .
+Mendapatkan handle ke konteks perangkat yang terkait dengan Graphics ini.
 
 ```csharp
 public IntPtr GetHdc()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Menangani konteks perangkat yang terkait dengan iniGraphics.
+Handle ke konteks perangkat yang terkait dengan Graphics ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

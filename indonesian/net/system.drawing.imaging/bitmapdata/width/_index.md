@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Width
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: BitmapData Properti. Mendapat atau mengatur lebar piksel dariBitmap object. Ini juga dapat dianggap sebagai jumlah piksel dalam satu baris pemindaian.
+title: "BitmapData.Width"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti BitmapData. Mendapatkan atau mengatur lebar piksel dari objek Bitmap. Ini juga dapat dianggap sebagai jumlah piksel dalam satu baris pemindaian"
 type: docs
 weight: 60
 url: /id/net/system.drawing.imaging/bitmapdata/width/
 ---
 ## BitmapData.Width property
 
-Mendapat atau mengatur lebar piksel dariBitmap object. Ini juga dapat dianggap sebagai jumlah piksel dalam satu baris pemindaian.
+Mendapatkan atau mengatur lebar piksel dari objek Bitmap. Ini juga dapat dianggap sebagai jumlah piksel dalam satu baris pemindaian.
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Lebar piksel dariBitmap obyek.
+Lebar piksel dari objek Bitmap.
 
-### Lihat juga
+### Lihat Juga
 
 * class [BitmapData](../)
-* ruang nama [System.Drawing.Imaging](../../bitmapdata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

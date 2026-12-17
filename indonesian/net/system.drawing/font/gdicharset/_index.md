@@ -1,27 +1,27 @@
 ---
-title: Font.GdiCharSet
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font Properti. Mendapat nilai byte yang menentukan set karakter GDI untuk iniFont kegunaan.
+title: "Font.GdiCharSet"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Font. Mendapatkan nilai byte yang menentukan set karakter GDI yang digunakan oleh Font ini"
 type: docs
 weight: 40
 url: /id/net/system.drawing/font/gdicharset/
 ---
 ## Font.GdiCharSet property
 
-Mendapat nilai byte yang menentukan set karakter GDI untuk iniFont kegunaan.
+Mendapatkan nilai byte yang menentukan set karakter GDI yang digunakan Font ini.
 
 ```csharp
 public byte GdiCharSet { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai byte yang menentukan set karakter GDI thisFont menggunakan.
+Nilai byte yang menentukan set karakter GDI yang digunakan oleh Font ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

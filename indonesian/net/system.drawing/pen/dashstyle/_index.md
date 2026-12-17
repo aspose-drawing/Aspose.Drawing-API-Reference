@@ -1,28 +1,28 @@
 ---
-title: Pen.DashStyle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel gaya yang digunakan untuk garis putusputus yang digambar dengan iniPen .
+title: "Pen.DashStyle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur gaya yang digunakan untuk garis putus-putus yang digambar dengan Pen ini"
 type: docs
 weight: 110
 url: /id/net/system.drawing/pen/dashstyle/
 ---
 ## Pen.DashStyle property
 
-Mendapat atau menyetel gaya yang digunakan untuk garis putus-putus yang digambar dengan iniPen .
+Mendapatkan atau mengatur gaya yang digunakan untuk garis putus-putus yang digambar dengan Pen ini.
 
 ```csharp
 public DashStyle DashStyle { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ADashStyleyang mewakili gaya yang digunakan untuk garis putus-putus yang ditarik dengan iniPen.
+Sebuah DashStyle yang mewakili gaya yang digunakan untuk garis putus-putus yang digambar dengan Pen ini.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [DashStyle](../../../system.drawing.drawing2d/dashstyle/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

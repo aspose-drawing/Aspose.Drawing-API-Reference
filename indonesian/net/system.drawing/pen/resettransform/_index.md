@@ -1,23 +1,23 @@
 ---
-title: Pen.ResetTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen metode. Mereset matriks transformasi geometrik untuk iniPen ke identitas.
+title: "Pen.ResetTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Pen. Mengatur ulang matriks transformasi geometris untuk Pen ini menjadi identitas"
 type: docs
 weight: 220
 url: /id/net/system.drawing/pen/resettransform/
 ---
 ## Pen.ResetTransform method
 
-Mereset matriks transformasi geometrik untuk iniPen ke identitas.
+Mengatur ulang matriks transformasi geometrik untuk Pen ini menjadi identitas.
 
 ```csharp
 public void ResetTransform()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Font.ToString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font metode. Mengembalikan representasi string yang dapat dibaca manusia dari iniFont .
+title: "Font.ToString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Font. Mengembalikan representasi string yang dapat dibaca manusia dari Font ini"
 type: docs
 weight: 230
 url: /id/net/system.drawing/font/tostring/
 ---
 ## Font.ToString method
 
-Mengembalikan representasi string yang dapat dibaca manusia dari iniFont .
+Mengembalikan representasi string yang dapat dibaca manusia dari Font ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Sebuah string yang mewakili iniFont .
+Sebuah string yang mewakili Font ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

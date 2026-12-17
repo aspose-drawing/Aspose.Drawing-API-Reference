@@ -1,7 +1,7 @@
 ---
-title: LinearGradientBrush.SetSigmaBellShape
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush metode. Membuat penurunan gradien berdasarkan kurva berbentuk lonceng.
+title: "LinearGradientBrush.SetSigmaBellShape"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode LinearGradientBrush. Membuat penurunan gradien berdasarkan kurva berbentuk lonceng."
 type: docs
 weight: 150
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/
@@ -14,15 +14,15 @@ Membuat penurunan gradien berdasarkan kurva berbentuk lonceng.
 public void SetSigmaBellShape(float focus)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| focus | Single | Nilai dari 0 hingga 1 yang menentukan pusat gradient (titik di mana warna awal dan warna akhir tercampur rata). |
+| fokus | Single | Nilai antara 0 hingga 1 yang menentukan pusat gradien (titik di mana warna awal dan warna akhir tercampur secara merata). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -34,15 +34,15 @@ Membuat penurunan gradien berdasarkan kurva berbentuk lonceng.
 public void SetSigmaBellShape(float focus, float scale)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| focus | Single | Nilai dari 0 hingga 1 yang menentukan pusat gradient (titik di mana gradien hanya terdiri dari warna akhir). |
-| scale | Single | Nilai dari 0 sampai 1 yang menentukan seberapa cepat warna falloff dari*focus*. |
+| fokus | Single | Nilai antara 0 hingga 1 yang menentukan pusat gradien (titik di mana gradien terdiri hanya dari warna akhir). |
+| skala | Single | Nilai dari 0 hingga 1 yang menentukan seberapa cepat warna menurun dari *focus*. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

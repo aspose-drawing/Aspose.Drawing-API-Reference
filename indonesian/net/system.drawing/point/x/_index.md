@@ -1,23 +1,23 @@
 ---
-title: Point.X
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point Properti. Mendapat atau menetapkan koordinat x dari Titik ini.
+title: "Point.X"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Point. Mendapatkan atau mengatur koordinat x dari Point ini."
 type: docs
 weight: 90
 url: /id/net/system.drawing/point/x/
 ---
 ## Point.X property
 
-Mendapat atau menetapkan koordinat x dari Titik ini.
+Mendapatkan atau mengatur koordinat x dari Point ini.
 
 ```csharp
 public int X { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

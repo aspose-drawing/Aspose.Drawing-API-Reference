@@ -1,14 +1,14 @@
 ---
-title: Class PrinterSettings
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Printing.PrinterSettings kelas. Menentukan informasi tentang cara mencetak dokumen termasuk printer yang mencetaknya saat mencetak dari aplikasi Windows Forms .
+title: "Kelas PrinterSettings"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Printing.PrinterSettings. Menentukan informasi tentang cara dokumen dicetak termasuk printer yang mencetaknya saat mencetak dari aplikasi Windows Forms."
 type: docs
-weight: 1020
+weight: 980
 url: /id/net/system.drawing.printing/printersettings/
 ---
 ## PrinterSettings class
 
-Menentukan informasi tentang cara mencetak dokumen, termasuk printer yang mencetaknya, saat mencetak dari aplikasi Windows Forms .
+Specifies information about how a document is printed, including the printer that prints it, when printing from a Windows Forms application .
 
 ```csharp
 public class PrinterSettings
@@ -16,22 +16,22 @@ public class PrinterSettings
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
 | [PrinterSettings](printersettings/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [PrinterName](../../system.drawing.printing/printersettings/printername/) { get; set; } | Mendapatkan atau menyetel nama printer yang akan digunakan. |
+| [PrinterName](../../system.drawing.printing/printersettings/printername/) { get; set; } | Mendapatkan atau mengatur nama printer yang akan digunakan. |
 | static [FromPage](../../system.drawing.printing/printersettings/frompage/) { get; } | Mendapatkan nomor halaman dari halaman pertama yang akan dicetak. |
-| static [PrintRange](../../system.drawing.printing/printersettings/printrange/) { get; } | Mendapat nomor halaman yang ditentukan pengguna untuk dicetak. |
-| static [ToPage](../../system.drawing.printing/printersettings/topage/) { get; } | Mendapat nomor halaman terakhir yang akan dicetak. |
+| static [PrintRange](../../system.drawing.printing/printersettings/printrange/) { get; } | Mendapatkan nomor halaman yang telah ditentukan pengguna untuk dicetak. |
+| static [ToPage](../../system.drawing.printing/printersettings/topage/) { get; } | Mendapatkan nomor halaman terakhir yang akan dicetak. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Printing](../../system.drawing.printing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

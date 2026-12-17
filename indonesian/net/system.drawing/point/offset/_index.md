@@ -1,48 +1,48 @@
 ---
-title: Point.Offset
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Menerjemahkan iniPoint dengan jumlah yang ditentukan.
+title: "Point.Offset"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Mentranslasi Point ini dengan jumlah yang ditentukan."
 type: docs
 weight: 130
 url: /id/net/system.drawing/point/offset/
 ---
 ## Offset(int, int) {#offset}
 
-Menerjemahkan iniPoint dengan jumlah yang ditentukan.
+Mentranslasi Point ini dengan jumlah yang ditentukan.
 
 ```csharp
 public void Offset(int dx, int dy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Int32 | Jumlah untuk mengimbangi koordinat x. |
-| dy | Int32 | Jumlah untuk mengimbangi koordinat y. |
+| dx | Int32 | Jumlah untuk menggeser koordinat x. |
+| dy | Int32 | Jumlah untuk menggeser koordinat y. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Offset(Point) {#offset_1}
 
-Menerjemahkan iniPoint oleh yang ditentukanPoint .
+Mentranslasi Point ini dengan Point yang ditentukan.
 
 ```csharp
 public void Offset(Point p)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| p | Point | ItuPoint digunakan mengimbangi iniPoint. |
+| p | Point | Point yang digunakan untuk menggeser Point ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

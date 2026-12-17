@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.Transform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menerapkan matriks transformasi ke GraphicsPath ini.
+title: "GraphicsPath.Transform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menerapkan matriks transformasi ke GraphicsPath ini"
 type: docs
 weight: 340
 url: /id/net/system.drawing.drawing2d/graphicspath/transform/
@@ -14,15 +14,15 @@ Menerapkan matriks transformasi ke GraphicsPath ini.
 public void Transform(Matrix matrix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | Matriks yang mewakili transformasi untuk diterapkan. |
+| matrix | Matrix | Sebuah Matrix yang mewakili transformasi yang akan diterapkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

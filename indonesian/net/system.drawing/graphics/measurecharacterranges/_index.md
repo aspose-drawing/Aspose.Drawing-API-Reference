@@ -1,39 +1,39 @@
 ---
-title: Graphics.MeasureCharacterRanges
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mendapat arrayRegion objek yang masingmasing membatasi rentang posisi karakter dalam string yang ditentukan.
+title: "Graphics.MeasureCharacterRanges"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mendapatkan array objek Region yang masing-masing membatasi rentang posisi karakter dalam string yang ditentukan."
 type: docs
 weight: 610
 url: /id/net/system.drawing/graphics/measurecharacterranges/
 ---
 ## Graphics.MeasureCharacterRanges method
 
-Mendapat arrayRegion objek, yang masing-masing membatasi rentang posisi karakter dalam string yang ditentukan.
+Menampilkan array objek Region, masing‑masing membatasi rentang posisi karakter dalam string yang ditentukan.
 
 ```csharp
 public Region[] MeasureCharacterRanges(string text, Font font, RectangleF layoutRect, 
     StringFormat stringFormat)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| text | String | Tali untuk mengukur. |
-| font | Font | Font yang mendefinisikan format teks dari string. |
-| layoutRect | RectangleF | RectangleF struktur yang menentukan tata letak persegi panjang untuk string. |
-| stringFormat | StringFormat | StringFormat yang mewakili informasi pemformatan, seperti penspasian baris, untuk string. |
+| text | String | String yang akan diukur. |
+| font | Font | Font yang menentukan format teks dari string. |
+| layoutRect | RectangleF | Struktur RectangleF yang menentukan persegi panjang tata letak untuk string. |
+| stringFormat | StringFormat | StringFormat yang mewakili informasi pemformatan, seperti spasi baris, untuk string. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan arrayRegion objek, yang masing-masing membatasi rentang posisi karakter dalam string yang ditentukan.
+Metode ini mengembalikan array objek Region, masing-masing membatasi rentang posisi karakter dalam string yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../../region/)
 * class [Font](../../font/)
 * struct [RectangleF](../../rectanglef/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

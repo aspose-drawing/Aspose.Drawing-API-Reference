@@ -1,23 +1,23 @@
 ---
-title: EncoderParameter.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: EncoderParameter metode. Merilis semua sumber daya yang digunakan oleh iniEncoderParameter objek.
+title: "EncoderParameter.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode EncoderParameter. Membebaskan semua sumber daya yang digunakan oleh objek EncoderParameter ini"
 type: docs
 weight: 40
 url: /id/net/system.drawing.imaging/encoderparameter/dispose/
 ---
 ## EncoderParameter.Dispose method
 
-Merilis semua sumber daya yang digunakan oleh iniEncoderParameter objek.
+Melepaskan semua sumber daya yang digunakan oleh objek EncoderParameter ini.
 
 ```csharp
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 

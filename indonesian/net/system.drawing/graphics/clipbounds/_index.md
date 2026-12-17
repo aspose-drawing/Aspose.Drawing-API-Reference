@@ -1,28 +1,28 @@
 ---
-title: Graphics.ClipBounds
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat aRectangleF struktur yang membatasi wilayah kliping iniGraphics .
+title: "Graphics.ClipBounds"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan struktur RectangleF yang membatasi wilayah kliping dari Graphics ini."
 type: docs
 weight: 40
 url: /id/net/system.drawing/graphics/clipbounds/
 ---
 ## Graphics.ClipBounds property
 
-Mendapat a[`RectangleF`](../../rectanglef/) struktur yang membatasi wilayah kliping ini[`Graphics`](../) .
+Mendapatkan struktur [`RectangleF`](../../rectanglef/) yang membatasi wilayah kliping dari [`Graphics`](../) ini.
 
 ```csharp
 public RectangleF ClipBounds { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Itu[`RectangleF`](../../rectanglef/) struktur yang membatasi wilayah kliping ini[`Graphics`](../) .
+Struktur [`RectangleF`](../../rectanglef/) yang membatasi wilayah kliping dari [`Graphics`](../) ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

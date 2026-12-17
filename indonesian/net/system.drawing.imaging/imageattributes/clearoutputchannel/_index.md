@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.ClearOutputChannel
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menghapus pengaturan saluran output CMYK cyanmagentakuninghitam untuk kategori default.
+title: "ImageAttributes.ClearOutputChannel"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Menghapus pengaturan saluran output CMYK cyanmagenta yellow black untuk kategori default"
 type: docs
 weight: 70
 url: /id/net/system.drawing.imaging/imageattributes/clearoutputchannel/
 ---
 ## ClearOutputChannel() {#clearoutputchannel}
 
-Menghapus pengaturan saluran output CMYK (cyan-magenta-kuning-hitam) untuk kategori default.
+Menghapus pengaturan saluran output CMYK (cyan-magenta-yellow-black) untuk kategori default.
 
 ```csharp
 public void ClearOutputChannel()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearOutputChannel(ColorAdjustType) {#clearoutputchannel_1}
 
-Menghapus pengaturan saluran keluaran (cyan-magenta-kuning-hitam) untuk kategori tertentu.
+Menghapus pengaturan saluran output (cyan-magenta-yellow-black) untuk kategori yang ditentukan.
 
 ```csharp
 public void ClearOutputChannel(ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang pengaturan saluran keluaran dihapus. |
+| tipe | ColorAdjustType | Elemen ColorAdjustType yang menentukan kategori di mana pengaturan saluran output dihapus. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

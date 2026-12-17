@@ -1,28 +1,28 @@
 ---
-title: ColorPalette.Entries
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorPalette Properti. Mendapat arrayColor struktur.
+title: "ColorPalette.Entries"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorPalette. Mendapatkan array struktur Color"
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/colorpalette/entries/
 ---
 ## ColorPalette.Entries property
 
-Mendapat arrayColor struktur.
+Mendapatkan array struktur Color.
 
 ```csharp
 public Color[] Entries { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Array dariColor struktur yang membentuk iniColorPalette.
+Array struktur Color yang membentuk ColorPalette ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorPalette](../)
-* ruang nama [System.Drawing.Imaging](../../colorpalette/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colorpalette/)
+* assembly [Aspose.Drawing](../../../)
 
 

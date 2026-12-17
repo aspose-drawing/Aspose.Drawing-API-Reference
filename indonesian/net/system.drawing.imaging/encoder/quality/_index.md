@@ -1,23 +1,23 @@
 ---
-title: Encoder.Quality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Encoder bidang. MerupakanEncoder objek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter kualitas.
+title: "Encoder.Quality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Encoder bidang. Mewakili objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter kualitas."
 type: docs
 weight: 60
 url: /id/net/system.drawing.imaging/encoder/quality/
 ---
 ## Encoder.Quality field
 
-MerupakanEncoder objek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter kualitas.
+Mewakili objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter kualitas.
 
 ```csharp
 public static readonly Encoder Quality;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../)
-* ruang nama [System.Drawing.Imaging](../../encoder/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

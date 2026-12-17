@@ -1,23 +1,23 @@
 ---
-title: ColorMatrix.Matrix34
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorMatrix Properti. Mendapat atau mengatur elemen pada baris ketiga dan kolom keempat iniColorMatrix .
+title: "ColorMatrix.Matrix34"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorMatrix. Mendapatkan atau mengatur elemen pada baris ketiga dan kolom keempat dari ColorMatrix ini."
 type: docs
 weight: 220
 url: /id/net/system.drawing.imaging/colormatrix/matrix34/
 ---
 ## ColorMatrix.Matrix34 property
 
-Mendapat atau mengatur elemen pada baris ketiga dan kolom keempat iniColorMatrix .
+Mendapatkan atau mengatur elemen pada baris ketiga dan kolom keempat dari ColorMatrix ini.
 
 ```csharp
 public float Matrix34 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMatrix](../)
-* ruang nama [System.Drawing.Imaging](../../colormatrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

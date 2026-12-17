@@ -1,14 +1,14 @@
 ---
-title: Enum StringDigitSubstitute
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.StringDigitSubstitute enum. ItuStringDigitSubstitute enumerasi menentukan cara mengganti digits dalam sebuah string sesuai dengan lokal atau bahasa pengguna.
+title: "Enum StringDigitSubstitute"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Enum System.Drawing.StringDigitSubstitute. Enumerasi StringDigitSubstitute menentukan cara mengganti digit dalam string sesuai dengan locale atau bahasa pengguna."
 type: docs
-weight: 1120
+weight: 1080
 url: /id/net/system.drawing/stringdigitsubstitute/
 ---
 ## StringDigitSubstitute enumeration
 
-ItuStringDigitSubstitute enumerasi menentukan cara mengganti digits dalam sebuah string sesuai dengan lokal atau bahasa pengguna.
+Enumerasi StringDigitSubstitute menentukan cara mengganti digit dalam string sesuai dengan locale atau bahasa pengguna.
 
 ```csharp
 public enum StringDigitSubstitute
@@ -16,16 +16,16 @@ public enum StringDigitSubstitute
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| User | `0` | Menentukan skema penggantian yang ditentukan pengguna. |
-| None | `1` | Menentukan untuk menonaktifkan penggantian. |
-| National | `2` | Menentukan digit pengganti yang sesuai dengan bahasa nasional resmi dari lokasi pengguna. |
-| Traditional | `3` | Menentukan digit pengganti yang sesuai dengan skrip atau bahasa asli pengguna, yang mungkin berbeda dari bahasa nasional resmi dari lokasi pengguna. |
+| User | `0` | Menentukan skema substitusi yang didefinisikan pengguna. |
+| None | `1` | Menentukan untuk menonaktifkan substitusi. |
+| National | `2` | Menentukan digit substitusi yang sesuai dengan bahasa nasional resmi dari locale pengguna. |
+| Traditional | `3` | Menentukan digit substitusi yang sesuai dengan skrip atau bahasa asli pengguna, yang mungkin berbeda dari bahasa nasional resmi locale pengguna. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

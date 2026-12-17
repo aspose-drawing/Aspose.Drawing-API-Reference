@@ -1,23 +1,23 @@
 ---
-title: Point.Empty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point bidang. Mewakili aPoint yang mempunyaiX DanY nilai disetel ke nol.
+title: "Point.Empty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Field Point. Mewakili sebuah Point yang memiliki nilai X dan Y diatur ke nol."
 type: docs
 weight: 20
 url: /id/net/system.drawing/point/empty/
 ---
 ## Point.Empty field
 
-Mewakili aPoint yang mempunyaiX DanY nilai disetel ke nol.
+Mewakili sebuah Point yang memiliki nilai X dan Y diatur ke nol.
 
 ```csharp
 public static readonly Point Empty;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

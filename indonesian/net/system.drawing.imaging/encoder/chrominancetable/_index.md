@@ -1,23 +1,23 @@
 ---
-title: Encoder.ChrominanceTable
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Encoder bidang. AnEncoder objek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter tabel chrominance.
+title: "Encoder.ChrominanceTable"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Encoder bidang. Sebuah objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter tabel krominansi."
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/encoder/chrominancetable/
 ---
 ## Encoder.ChrominanceTable field
 
-AnEncoder objek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter tabel chrominance.
+Objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter tabel krominansi.
 
 ```csharp
 public static readonly Encoder ChrominanceTable;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../)
-* ruang nama [System.Drawing.Imaging](../../encoder/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

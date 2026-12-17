@@ -1,28 +1,28 @@
 ---
-title: Pens.ForestGreen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Menghijaukan hutanPen .
+title: "Pens.ForestGreen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna hijau hutan."
 type: docs
 weight: 450
 url: /id/net/system.drawing/pens/forestgreen/
 ---
 ## Pens.ForestGreen property
 
-Menghijaukan hutanPen .
+Mendapatkan Pen hijau hutan.
 
 ```csharp
 public static Pen ForestGreen { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Hutan hijauPen .
+Pen hijau hutan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

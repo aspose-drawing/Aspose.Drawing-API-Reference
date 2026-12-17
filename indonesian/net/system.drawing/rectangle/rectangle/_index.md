@@ -1,7 +1,7 @@
 ---
-title: Rectangle.Rectangle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle konstruktor. Menginisialisasi instance baru dari struktur Rectangle dengan lokasi dan ukuran yang ditentukan.
+title: "Rectangle.Rectangle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor Rectangle. Menginisialisasi instance baru dari struktur Rectangle dengan lokasi dan ukuran yang ditentukan"
 type: docs
 weight: 10
 url: /id/net/system.drawing/rectangle/rectangle/
@@ -14,40 +14,40 @@ Menginisialisasi instance baru dari struktur Rectangle dengan lokasi dan ukuran 
 public Rectangle(int x, int y, int width, int height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Int32 | Koordinat x sudut kiri atas persegi panjang. |
-| y | Int32 | Koordinat y sudut kiri atas persegi panjang. |
-| width | Int32 | Lebar persegi panjang. |
-| height | Int32 | Tinggi persegi panjang. |
+| x | Int32 | Koordinat x dari sudut kiri-atas persegi panjang. |
+| y | Int32 | Koordinat y dari sudut kiri-atas persegi panjang. |
+| lebar | Int32 | Lebar persegi panjang. |
+| tinggi | Int32 | Tinggi persegi panjang. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Rectangle(Point, Size) {#constructor_1}
 
-Menginisialisasi instance baru dari[`Rectangle`](../) struct dengan lokasi dan ukuran yang ditentukan.
+Menginisialisasi instance baru dari struct [`Rectangle`](../) dengan lokasi dan ukuran yang ditentukan.
 
 ```csharp
 public Rectangle(Point location, Size size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| location | Point | APoint yang mewakili sudut kiri atas wilayah persegi panjang. |
-| size | Size | ASize yang mewakili lebar dan tinggi daerah persegi panjang. |
+| lokasi | Point | Sebuah Point yang mewakili sudut kiri atas dari wilayah persegi panjang. |
+| ukuran | Ukuran | Sebuah Size yang mewakili lebar dan tinggi dari wilayah persegi panjang. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

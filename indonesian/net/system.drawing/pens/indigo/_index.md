@@ -1,28 +1,28 @@
 ---
-title: Pens.Indigo
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat indigoPen .
+title: "Pens.Indigo"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna nila"
 type: docs
 weight: 570
 url: /id/net/system.drawing/pens/indigo/
 ---
 ## Pens.Indigo property
 
-Mendapat indigoPen .
+Mendapatkan Pen nila.
 
 ```csharp
 public static Pen Indigo { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Si nilaPen .
+Pen berwarna nila.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

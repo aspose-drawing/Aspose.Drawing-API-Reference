@@ -1,28 +1,28 @@
 ---
-title: Pens.DimGray
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat abuabu redupPen .
+title: "Pens.DimGray"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen abu-abu redup"
 type: docs
 weight: 410
 url: /id/net/system.drawing/pens/dimgray/
 ---
 ## Pens.DimGray property
 
-Mendapat abu-abu redupPen .
+Mendapatkan Pen abu-abu redup.
 
 ```csharp
 public static Pen DimGray { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Abu-abu redupPen .
+Pen abu-abu redup.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

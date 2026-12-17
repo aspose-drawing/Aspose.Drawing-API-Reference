@@ -1,27 +1,27 @@
 ---
-title: StringFormat.GenericTypographic
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat Properti. Mendapat tipografi umumStringFormat objek.
+title: "StringFormat.GenericTypographic"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "properti StringFormat. Mendapatkan sebuah objek StringFormat tipografi generik"
 type: docs
 weight: 30
 url: /id/net/system.drawing/stringformat/generictypographic/
 ---
 ## StringFormat.GenericTypographic property
 
-Mendapat tipografi umumStringFormat objek.
+Mendapatkan objek StringFormat tipografi generik.
 
 ```csharp
 public static StringFormat GenericTypographic { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Sebuah tipografi umumStringFormat obyek.
+Sebuah objek StringFormat tipografi generik.
 
-### Lihat juga
+### Lihat Juga
 
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

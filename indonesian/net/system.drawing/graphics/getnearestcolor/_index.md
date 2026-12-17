@@ -1,32 +1,32 @@
 ---
-title: Graphics.GetNearestColor
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mendapat warna terdekat dengan yang ditentukanColor struktur.
+title: "Graphics.GetNearestColor"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mendapatkan warna terdekat dengan struktur Color yang ditentukan."
 type: docs
 weight: 580
 url: /id/net/system.drawing/graphics/getnearestcolor/
 ---
 ## Graphics.GetNearestColor method
 
-Mendapat warna terdekat dengan yang ditentukanColor struktur.
+Mendapatkan warna terdekat ke struktur Color yang ditentukan.
 
 ```csharp
 public Color GetNearestColor(Color color)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| color | Color | Color struktur untuk menemukan kecocokan. |
+| warna | Color | Struktur Color untuk mencari kecocokan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor struktur yang mewakili warna terdekat dengan yang ditentukan dengan*color* parameter.
+Struktur Color yang mewakili warna terdekat dengan warna yang ditentukan dengan parameter *color*.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

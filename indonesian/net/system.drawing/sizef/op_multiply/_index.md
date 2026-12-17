@@ -1,57 +1,57 @@
 ---
-title: SizeF.op_Multiply
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. KelipatanSizeF oleh aSingle memproduksiSizeF .
+title: "SizeF.op_Multiply"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Mengalikan SizeF dengan Single menghasilkan SizeF"
 type: docs
 weight: 180
 url: /id/net/system.drawing/sizef/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-Kelipatan[`SizeF`](../) oleh aSingle memproduksi[`SizeF`](../) .
+Mengalikan [`SizeF`](../) dengan Single menghasilkan [`SizeF`](../).
 
 ```csharp
 public static SizeF operator *(float left, SizeF right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Single | Pengganda jenisSingle. |
-| right | SizeF | Kelipatan jenis[`SizeF`](../). |
+| kiri | Single | Pengali dengan tipe Single. |
+| right | SizeF | Pengali dengan tipe [`SizeF`](../). |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Produk jenis[`SizeF`](../).
+Hasil perkalian dengan tipe [`SizeF`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-Kelipatan[`SizeF`](../) oleh aSingle memproduksi[`SizeF`](../) .
+Mengalikan [`SizeF`](../) dengan Single menghasilkan [`SizeF`](../).
 
 ```csharp
 public static SizeF operator *(SizeF left, float right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | SizeF | Kelipatan jenis[`SizeF`](../). |
-| right | Single | Pengganda jenisSingle. |
+| left | SizeF | Pengali dengan tipe [`SizeF`](../). |
+| kanan | Single | Pengali dengan tipe Single. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Produk jenis[`SizeF`](../).
+Hasil perkalian dengan tipe [`SizeF`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

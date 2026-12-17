@@ -1,59 +1,59 @@
 ---
-title: PointF.op_Subtraction
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF metode. Menerjemahkan aPointF oleh negatif dari yang diberikanSize .
+title: "PointF.op_Subtraction"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode PointF. Mentranslasi PointF dengan nilai negatif dari Size yang diberikan"
 type: docs
 weight: 140
 url: /id/net/system.drawing/pointf/op_subtraction/
 ---
 ## operator - {#op_subtraction}
 
-Menerjemahkan a[`PointF`](../) oleh negatif dari yang diberikan[`Size`](../../size/) .
+Mentranslasi [`PointF`](../) dengan nilai negatif dari [`Size`](../../size/) yang diberikan.
 
 ```csharp
 public static PointF operator -(PointF pt, Size sz)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | PointF | Itu[`PointF`](../) menambahkan. |
-| sz | Size | Itu[`Size`](../../size/) menambahkan |
+| pt | PointF | [`PointF`](../) yang akan ditambahkan. |
+| sz | Size | [`Size`](../../size/) yang akan ditambahkan |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`PointF`](../) itu adalah hasil dari operasi terjemahan.
+[`PointF`](../) yang merupakan hasil dari operasi translasi.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator - {#op_subtraction_1}
 
-Menerjemahkan a[`PointF`](../) oleh negatif dari yang diberikan[`SizeF`](../../sizef/) .
+Mentranslasi [`PointF`](../) dengan nilai negatif dari [`SizeF`](../../sizef/) yang diberikan.
 
 ```csharp
 public static PointF operator -(PointF pt, SizeF sz)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | PointF | Itu[`PointF`](../) menambahkan. |
-| sz | SizeF | Itu[`SizeF`](../../sizef/) menambahkan |
+| pt | PointF | [`PointF`](../) yang akan ditambahkan. |
+| sz | SizeF | [`SizeF`](../../sizef/) yang akan ditambahkan |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`PointF`](../) itu adalah hasil dari operasi terjemahan.
+[`PointF`](../) yang merupakan hasil dari operasi translasi.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

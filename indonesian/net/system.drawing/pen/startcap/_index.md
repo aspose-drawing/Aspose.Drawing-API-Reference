@@ -1,24 +1,24 @@
 ---
-title: Pen.StartCap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel gaya topi yang digunakan pada awal garis yang digambar dengan Pena ini.
+title: "Pen.StartCap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur gaya cap yang digunakan di awal garis yang digambar dengan Pen ini."
 type: docs
 weight: 160
 url: /id/net/system.drawing/pen/startcap/
 ---
 ## Pen.StartCap property
 
-Mendapat atau menyetel gaya topi yang digunakan pada awal garis yang digambar dengan Pena ini.
+Mendapatkan atau mengatur gaya cap yang digunakan di awal garis yang digambar dengan Pen ini.
 
 ```csharp
 public LineCap StartCap { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [LineCap](../../../system.drawing.drawing2d/linecap/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

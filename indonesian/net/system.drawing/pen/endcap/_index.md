@@ -1,24 +1,24 @@
 ---
-title: Pen.EndCap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel gaya tutup yang digunakan pada akhir garis yang digambar dengan Pena ini.
+title: "Pen.EndCap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur gaya cap yang digunakan di akhir garis yang digambar dengan Pen ini."
 type: docs
 weight: 120
 url: /id/net/system.drawing/pen/endcap/
 ---
 ## Pen.EndCap property
 
-Mendapat atau menyetel gaya tutup yang digunakan pada akhir garis yang digambar dengan Pena ini.
+Mendapatkan atau mengatur gaya cap yang digunakan di akhir garis yang digambar dengan Pen ini.
 
 ```csharp
 public LineCap EndCap { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [LineCap](../../../system.drawing.drawing2d/linecap/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

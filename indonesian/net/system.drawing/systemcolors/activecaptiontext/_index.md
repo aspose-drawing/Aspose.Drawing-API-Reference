@@ -1,24 +1,24 @@
 ---
-title: SystemColors.ActiveCaptionText
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemColors Properti. Mendapat aColor struktur yang merupakan warna teks di bilah judul jendela aktif.
+title: "SystemColors.ActiveCaptionText"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemColors. Mengembalikan struktur Color yang merupakan warna teks pada bilah judul jendela yang aktif"
 type: docs
 weight: 30
 url: /id/net/system.drawing/systemcolors/activecaptiontext/
 ---
 ## SystemColors.ActiveCaptionText property
 
-Mendapat aColor struktur yang merupakan warna teks di bilah judul jendela aktif.
+Mendapatkan struktur Color yang merupakan warna teks pada bilah judul jendela aktif.
 
 ```csharp
 public static Color ActiveCaptionText { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* ruang nama [System.Drawing](../../systemcolors/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

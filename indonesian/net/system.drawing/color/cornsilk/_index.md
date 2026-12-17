@@ -1,27 +1,27 @@
 ---
-title: Color.Cornsilk
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFFFFF8DC.
+title: "Color.Cornsilk"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB FFFFF8DC"
 type: docs
 weight: 190
 url: /id/net/system.drawing/color/cornsilk/
 ---
 ## Color.Cornsilk property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFFFFF8DC.
+Mendapatkan warna yang didefinisikan oleh sistem dengan nilai ARGB #FFFFF8DC.
 
 ```csharp
 public static Color Cornsilk { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

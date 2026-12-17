@@ -1,7 +1,7 @@
 ---
-title: WmfPlaceableFileHeader.WmfPlaceableFileHeader
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: WmfPlaceableFileHeader konstruktor. Konstruktor default.
+title: "WmfPlaceableFileHeader.WmfPlaceableFileHeader"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "WmfPlaceableFileHeader konstruktor. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/wmfplaceablefileheader/wmfplaceablefileheader/
@@ -14,10 +14,10 @@ Konstruktor default.
 public WmfPlaceableFileHeader()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [WmfPlaceableFileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

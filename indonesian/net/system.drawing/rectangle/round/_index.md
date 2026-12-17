@@ -1,32 +1,32 @@
 ---
-title: Rectangle.Round
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Mengonversi yang ditentukanRectangleF ke aRectangle dengan pembulatan ituRectangleF nilai ke nilai bilangan bulat terdekat.
+title: "Rectangle.Round"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Mengonversi RectangleF yang ditentukan menjadi Rectangle dengan membulatkan nilai RectangleF ke nilai integer terdekat"
 type: docs
 weight: 70
 url: /id/net/system.drawing/rectangle/round/
 ---
 ## Rectangle.Round method
 
-Mengonversi yang ditentukanRectangleF ke aRectangle dengan pembulatan ituRectangleF nilai ke nilai bilangan bulat terdekat.
+Mengonversi RectangleF yang ditentukan menjadi Rectangle dengan membulatkan nilai RectangleF ke nilai integer terdekat.
 
 ```csharp
 public static Rectangle Round(RectangleF value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| value | RectangleF | ItuRectangleF untuk dikonversi. |
+| value | RectangleF | RectangleF yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ARectangle.
+Sebuah Rectangle.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

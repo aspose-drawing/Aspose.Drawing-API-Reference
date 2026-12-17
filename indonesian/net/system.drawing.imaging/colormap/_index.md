@@ -1,14 +1,14 @@
 ---
-title: Class ColorMap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Imaging.ColorMap kelas. Menentukan peta untuk mengonversi warna. Beberapa metode dariImageAttributes kelas menyesuaikan warna gambar dengan menggunakan tabel colorremap yang merupakan array dariColorMap struktur. Tidak dapat diwariskan.
+title: "Kelas ColorMap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Imaging.ColorMap. Mendefinisikan peta untuk mengonversi warna. Beberapa metode kelas ImageAttributes menyesuaikan warna gambar dengan menggunakan tabel colorremap yang merupakan array struktur ColorMap. Tidak dapat diwariskan."
 type: docs
-weight: 630
+weight: 620
 url: /id/net/system.drawing.imaging/colormap/
 ---
 ## ColorMap class
 
-Menentukan peta untuk mengonversi warna. Beberapa metode dariImageAttributes kelas menyesuaikan warna gambar dengan menggunakan tabel color-remap, yang merupakan array dariColorMap struktur. Tidak dapat diwariskan.
+Mendefinisikan peta untuk mengonversi warna. Beberapa metode kelas ImageAttributes menyesuaikan warna gambar dengan menggunakan tabel pemetaan warna ulang, yang merupakan array struktur ColorMap. Tidak dapat diwarisi.
 
 ```csharp
 public sealed class ColorMap
@@ -16,20 +16,20 @@ public sealed class ColorMap
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [ColorMap](colormap/)() | Menginisialisasi instance baru dari`ColorMap` kelas. |
+| [ColorMap](colormap/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [NewColor](../../system.drawing.imaging/colormap/newcolor/) { get; set; } | Mendapat atau menyetel yang baruColor struktur yang akan dikonversi. |
-| [OldColor](../../system.drawing.imaging/colormap/oldcolor/) { get; set; } | Mendapat atau mengatur yang sudah adaColor struktur yang akan dikonversi. |
+| [NewColor](../../system.drawing.imaging/colormap/newcolor/) { get; set; } | Mendapatkan atau mengatur struktur Color baru yang akan dikonversi. |
+| [OldColor](../../system.drawing.imaging/colormap/oldcolor/) { get; set; } | Mendapatkan atau mengatur struktur Color yang ada untuk dikonversi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Bitmap.PixelFormat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap Properti. Mendapatkan format piksel untuk iniImage .
+title: "Bitmap.PixelFormat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Bitmap. Mendapatkan format piksel untuk Image ini"
 type: docs
 weight: 50
 url: /id/net/system.drawing/bitmap/pixelformat/
 ---
 ## Bitmap.PixelFormat property
 
-Mendapatkan format piksel untuk iniImage .
+Mendapatkan format piksel untuk Image ini.
 
 ```csharp
 public override PixelFormat PixelFormat { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-APixelFormat yang mewakili format piksel untuk iniImage.
+Sebuah PixelFormat yang mewakili format piksel untuk Image ini.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

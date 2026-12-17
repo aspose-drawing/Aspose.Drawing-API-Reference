@@ -1,75 +1,75 @@
 ---
-title: RectangleF.Inflate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Membuat dan mengembalikan salinan yang digelembungkan dari yang ditentukanRectangleF structure. Salinan digelembungkan dengan jumlah yang ditentukan. Persegi panjang asli tetap tidak diubah.
+title: "RectangleF.Inflate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Membuat dan mengembalikan salinan yang diperbesar dari struktur RectangleF yang ditentukan. Salinan tersebut diperbesar sebesar jumlah yang ditentukan. Persegi panjang asli tetap tidak berubah."
 type: docs
 weight: 40
 url: /id/net/system.drawing/rectanglef/inflate/
 ---
 ## Inflate(RectangleF, float, float)
 
-Membuat dan mengembalikan salinan yang digelembungkan dari yang ditentukanRectangleF structure. Salinan digelembungkan dengan jumlah yang ditentukan. Persegi panjang asli tetap tidak diubah.
+Membuat dan mengembalikan salinan yang diperbesar dari struktur RectangleF yang ditentukan. Salinan tersebut diperbesar sebesar jumlah yang ditentukan. Persegi panjang asli tetap tidak berubah.
 
 ```csharp
 public static RectangleF Inflate(RectangleF rect, float x, float y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ItuRectangleF untuk disalin. Persegi panjang ini tidak dimodifikasi. |
-| x | Single | Jumlah untuk mengembangkan salinan persegi panjang secara horizontal. |
-| y | Single | Jumlah untuk mengembang salinan persegi panjang secara vertikal. |
+| rect | RectangleF | RectangleF yang akan disalin. Persegi panjang ini tidak dimodifikasi. |
+| x | Single | Jumlah yang digunakan untuk memperbesar salinan persegi panjang secara horizontal. |
+| y | Single | Jumlah yang digunakan untuk memperbesar salinan persegi panjang secara vertikal. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Yang menggelembungRectangleF.
+RectangleF yang diperbesar.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(float, float) {#inflate}
 
-Mengembang iniRectangleF struktur dengan jumlah yang ditentukan.
+Melebarkan struktur RectangleF ini dengan jumlah yang ditentukan.
 
 ```csharp
 public void Inflate(float x, float y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | Jumlah untuk mengembang iniRectangleF struktur secara horizontal. |
-| y | Single | Jumlah untuk mengembang iniRectangleF struktur secara vertikal. |
+| x | Single | Jumlah untuk memperbesar struktur RectangleF ini secara horizontal. |
+| y | Single | Jumlah untuk memperbesar struktur RectangleF ini secara vertikal. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(SizeF) {#inflate_1}
 
-Mengembang iniRectangleF dengan jumlah yang ditentukan.
+Melebarkan RectangleF ini dengan jumlah yang ditentukan.
 
 ```csharp
 public void Inflate(SizeF size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| size | SizeF | Jumlah untuk mengembang persegi panjang ini. |
+| ukuran | SizeF | Jumlah untuk memperbesar persegi panjang ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

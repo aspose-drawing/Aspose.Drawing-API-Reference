@@ -1,27 +1,27 @@
 ---
-title: ImageFormat.ToString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat metode. Mengubah iniImageFormat menolak string yang dapat dibaca manusia.
+title: "ImageFormat.ToString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageFormat. Mengonversi objek ImageFormat ini menjadi string yang dapat dibaca manusia"
 type: docs
 weight: 150
 url: /id/net/system.drawing.imaging/imageformat/tostring/
 ---
 ## ImageFormat.ToString method
 
-Mengubah iniImageFormat menolak string yang dapat dibaca manusia.
+Mengonversi objek ImageFormat ini menjadi string yang dapat dibaca manusia.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Sebuah string yang mewakili iniImageFormat obyek.
+String yang merepresentasikan objek ImageFormat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

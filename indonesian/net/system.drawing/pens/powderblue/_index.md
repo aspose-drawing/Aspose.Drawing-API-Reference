@@ -1,28 +1,28 @@
 ---
-title: Pens.PowderBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat bubuk biruPen .
+title: "Pens.PowderBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna biru bubuk."
 type: docs
 weight: 1120
 url: /id/net/system.drawing/pens/powderblue/
 ---
 ## Pens.PowderBlue property
 
-Mendapat bubuk biruPen .
+Mendapatkan Pen biru bubuk.
 
 ```csharp
 public static Pen PowderBlue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Biru bubukPen .
+Pen biru bubuk.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

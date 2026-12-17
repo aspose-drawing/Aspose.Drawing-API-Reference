@@ -1,49 +1,49 @@
 ---
-title: RectangleF.Offset
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Menyesuaikan lokasi persegi panjang ini dengan jumlah yang ditentukan.
+title: "RectangleF.Offset"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Menyesuaikan lokasi persegi panjang ini dengan jumlah yang ditentukan"
 type: docs
 weight: 220
 url: /id/net/system.drawing/rectanglef/offset/
 ---
 ## Offset(PointF) {#offset_1}
 
-Menyesuaikan lokasi persegi panjang ini dengan jumlah yang ditentukan.
+Menyesuaikan lokasi persegi panjang ini sebesar jumlah yang ditentukan.
 
 ```csharp
 public void Offset(PointF pos)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pos | PointF | Jumlah untuk mengimbangi lokasi. |
+| pos | PointF | Jumlah untuk menggeser lokasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Offset(float, float) {#offset}
 
-Menyesuaikan lokasi persegi panjang ini dengan jumlah yang ditentukan.
+Menyesuaikan lokasi persegi panjang ini sebesar jumlah yang ditentukan.
 
 ```csharp
 public void Offset(float x, float y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | Jumlah untuk mengimbangi lokasi secara horizontal. |
-| y | Single | Jumlah untuk mengimbangi lokasi secara vertikal. |
+| x | Single | Jumlah untuk menggeser lokasi secara horizontal. |
+| y | Single | Jumlah untuk menggeser lokasi secara vertikal. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

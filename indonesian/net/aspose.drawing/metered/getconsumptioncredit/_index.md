@@ -1,27 +1,27 @@
 ---
-title: Metered.GetConsumptionCredit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metered metode. Mendapat kredit konsumsi.
+title: "Metered.GetConsumptionCredit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metered method. Mendapatkan kredit konsumsi"
 type: docs
 weight: 40
 url: /id/net/aspose.drawing/metered/getconsumptioncredit/
 ---
 ## Metered.GetConsumptionCredit method
 
-Mendapat kredit konsumsi.
+Mendapatkan kredit konsumsi.
 
 ```csharp
 public static decimal GetConsumptionCredit()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Mengembalikan kuantitas konsumsi
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metered](../)
-* ruang nama [Aspose.Drawing](../../metered/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

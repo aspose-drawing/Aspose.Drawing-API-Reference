@@ -1,14 +1,14 @@
 ---
-title: Enum SmoothingMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.SmoothingMode enum. Menentukan apakah penghalusan antialiasing diterapkan pada garis dan kurva serta tepi area yang terisi.
+title: "Enum SmoothingMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Enum System.Drawing.Drawing2D.SmoothingMode. Menentukan apakah antialiasing smoothing diterapkan pada garis dan kurva serta tepi area yang diisi."
 type: docs
-weight: 460
+weight: 450
 url: /id/net/system.drawing.drawing2d/smoothingmode/
 ---
 ## SmoothingMode enumeration
 
-Menentukan apakah penghalusan (antialiasing) diterapkan pada garis dan kurva serta tepi area yang terisi.
+Menentukan apakah smoothing (antialiasing) diterapkan pada garis, kurva, dan tepi area yang diisi.
 
 ```csharp
 public enum SmoothingMode
@@ -16,18 +16,18 @@ public enum SmoothingMode
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
 | Invalid | `-1` | Menentukan mode yang tidak valid. |
-| Default | `0` | Tidak menentukan antialiasing. |
-| HighSpeed | `1` | Tidak menentukan antialiasing. |
-| HighQuality | `2` | Menentukan rendering antialias. |
-| None | `3` | Tidak menentukan antialiasing. |
-| AntiAlias | `4` | Menentukan rendering antialias. |
+| Default | `0` | Menentukan tidak ada antialiasing. |
+| HighSpeed | `1` | Menentukan tidak ada antialiasing. |
+| HighQuality | `2` | Menentukan rendering dengan antialiasing. |
+| None | `3` | Menentukan tidak ada antialiasing. |
+| AntiAlias | `4` | Menentukan rendering dengan antialiasing. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

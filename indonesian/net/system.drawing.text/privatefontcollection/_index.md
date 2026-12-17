@@ -1,14 +1,14 @@
 ---
-title: Class PrivateFontCollection
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Text.PrivateFontCollection kelas. Menyediakan kumpulan jenis font yang dibuat dari file font yang disediakan oleh aplikasi klien.
+title: "Kelas PrivateFontCollection"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Text.PrivateFontCollection. Menyediakan koleksi keluarga font yang dibangun dari file font yang disediakan oleh aplikasi klien."
 type: docs
-weight: 1240
+weight: 1190
 url: /id/net/system.drawing.text/privatefontcollection/
 ---
 ## PrivateFontCollection class
 
-Menyediakan kumpulan jenis font yang dibuat dari file font yang disediakan oleh aplikasi klien.
+Menyediakan koleksi keluarga font yang dibangun dari file font yang disediakan oleh aplikasi klien.
 
 ```csharp
 public sealed class PrivateFontCollection : FontCollection
@@ -16,28 +16,28 @@ public sealed class PrivateFontCollection : FontCollection
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [PrivateFontCollection](privatefontcollection/)() | Menginisialisasi instance baru dari`PrivateFontCollection` kelas. |
+| [PrivateFontCollection](privatefontcollection/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Mendapat array dariFontFamily objek yang terkait dengan iniFontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Mendapatkan array objek FontFamily yang terkait dengan FontCollection ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | Menambahkan font dari file yang ditentukan ke iniPrivateFontCollection . |
-| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | Menambahkan font yang terdapat dalam memori sistem untuk iniPrivateFontCollection . |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Merilis semua sumber daya yang digunakan oleh iniFontCollection . |
+| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | Menambahkan font dari file yang ditentukan ke PrivateFontCollection ini. |
+| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | Menambahkan font yang terdapat dalam memori sistem ke PrivateFontCollection ini. |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Menghapus semua sumber daya yang digunakan oleh FontCollection ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontCollection](../fontcollection/)
-* ruang nama [System.Drawing.Text](../../system.drawing.text/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

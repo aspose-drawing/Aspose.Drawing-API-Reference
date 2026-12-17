@@ -1,28 +1,28 @@
 ---
-title: Pens.LightCoral
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat karang cahayaPen .
+title: "Pens.LightCoral"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen light coral"
 type: docs
 weight: 650
 url: /id/net/system.drawing/pens/lightcoral/
 ---
 ## Pens.LightCoral property
 
-Mendapat karang cahayaPen .
+Mendapatkan Pen light coral.
 
 ```csharp
 public static Pen LightCoral { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Karang ringanPen .
+Pen light coral.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

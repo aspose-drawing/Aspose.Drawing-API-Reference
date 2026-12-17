@@ -1,24 +1,24 @@
 ---
-title: ColorBlend.Colors
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorBlend Properti. Mendapat atau mengatur larik warna yang mewakili warna untuk digunakan pada posisi yang sesuai di sepanjang gradien.
+title: "ColorBlend.Colors"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorBlend. Mendapatkan atau mengatur array warna yang mewakili warna yang digunakan pada posisi yang sesuai sepanjang gradien"
 type: docs
 weight: 20
 url: /id/net/system.drawing.drawing2d/colorblend/colors/
 ---
 ## ColorBlend.Colors property
 
-Mendapat atau mengatur larik warna yang mewakili warna untuk digunakan pada posisi yang sesuai di sepanjang gradien.
+Mendapatkan atau mengatur array warna yang mewakili warna yang akan digunakan pada posisi yang sesuai sepanjang gradien.
 
 ```csharp
 public Color[] Colors { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorBlend](../)
-* ruang nama [System.Drawing.Drawing2D](../../colorblend/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

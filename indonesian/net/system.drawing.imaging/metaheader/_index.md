@@ -1,14 +1,14 @@
 ---
-title: Class MetaHeader
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Imaging.MetaHeader kelas. Berisi informasi tentang metafile format windows WMF.
+title: "Class MetaHeader"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Imaging.MetaHeader class. Berisi informasi tentang metafile WMF format Windows."
 type: docs
-weight: 790
+weight: 780
 url: /id/net/system.drawing.imaging/metaheader/
 ---
 ## MetaHeader class
 
-Berisi informasi tentang metafile format windows (WMF).
+Berisi informasi tentang metafile berformat windows (WMF).
 
 ```csharp
 public sealed class MetaHeader
@@ -16,25 +16,25 @@ public sealed class MetaHeader
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [MetaHeader](metaheader/)() | Menginisialisasi instance baru dari`MetaHeader` kelas |
+| [MetaHeader](metaheader/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [HeaderSize](../../system.drawing.imaging/metaheader/headersize/) { get; set; } | Mendapat atau mengatur ukuran, dalam byte, dari file header. |
-| [MaxRecord](../../system.drawing.imaging/metaheader/maxrecord/) { get; set; } | Mendapat atau menetapkan ukuran, dalam byte, dari record terbesar dalam asosiasi[`Metafile`](../metafile/) objek. |
-| [NoObjects](../../system.drawing.imaging/metaheader/noobjects/) { get; set; } | Mendapat atau menetapkan jumlah maksimum objek yang ada di[`Metafile`](../metafile/) objek secara bersamaan. |
-| [NoParameters](../../system.drawing.imaging/metaheader/noparameters/) { get; set; } | Mendapat atau menetapkan jumlah maksimum parameter dalam[`Metafile`](../metafile/) obyek. Tidak digunakan. Selalu mengembalikan 0. |
-| [Size](../../system.drawing.imaging/metaheader/size/) { get; set; } | Mendapat atau menetapkan ukuran, dalam byte, dari yang terkait[`Metafile`](../metafile/) objek. |
-| [Type](../../system.drawing.imaging/metaheader/type/) { get; set; } | Mendapat atau menetapkan jenis yang terkait[`Metafile`](../metafile/) objek. |
-| [Version](../../system.drawing.imaging/metaheader/version/) { get; set; } | Mendapat atau menyetel nomor versi dari format header. |
+| [HeaderSize](../../system.drawing.imaging/metaheader/headersize/) { get; set; } | Mendapatkan atau mengatur ukuran, dalam byte, dari file header. |
+| [MaxRecord](../../system.drawing.imaging/metaheader/maxrecord/) { get; set; } | Mendapatkan atau mengatur ukuran, dalam byte, dari rekaman terbesar dalam objek [`Metafile`](../metafile/) yang terkait. |
+| [NoObjects](../../system.drawing.imaging/metaheader/noobjects/) { get; set; } | Mendapatkan atau mengatur jumlah maksimum objek yang ada dalam objek [`Metafile`](../metafile/) pada waktu yang sama. |
+| [NoParameters](../../system.drawing.imaging/metaheader/noparameters/) { get; set; } | Mendapatkan atau mengatur jumlah maksimum parameter dalam objek [`Metafile`](../metafile/). Tidak digunakan. Selalu mengembalikan 0. |
+| [Size](../../system.drawing.imaging/metaheader/size/) { get; set; } | Mendapatkan atau mengatur ukuran, dalam byte, dari objek [`Metafile`](../metafile/) yang terkait. |
+| [Type](../../system.drawing.imaging/metaheader/type/) { get; set; } | Mendapatkan atau mengatur tipe dari objek [`Metafile`](../metafile/) yang terkait. |
+| [Version](../../system.drawing.imaging/metaheader/version/) { get; set; } | Mendapatkan atau mengatur nomor versi format header. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

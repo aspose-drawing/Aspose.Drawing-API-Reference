@@ -1,23 +1,23 @@
 ---
-title: Blend.Factors
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Blend Properti. Mendapat atau menetapkan array faktor campuran untuk gradien.
+title: "Blend.Factors"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Blend. Mendapatkan atau mengatur array faktor blend untuk gradien"
 type: docs
 weight: 20
 url: /id/net/system.drawing.drawing2d/blend/factors/
 ---
 ## Blend.Factors property
 
-Mendapat atau menetapkan array faktor campuran untuk gradien.
+Mendapatkan atau mengatur array faktor pencampuran untuk gradien.
 
 ```csharp
 public float[] Factors { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Blend](../)
-* ruang nama [System.Drawing.Drawing2D](../../blend/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 

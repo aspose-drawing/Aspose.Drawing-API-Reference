@@ -1,28 +1,28 @@
 ---
-title: Pens.OldLace
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan renda lamaPen .
+title: "Pens.OldLace"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen old lace"
 type: docs
 weight: 970
 url: /id/net/system.drawing/pens/oldlace/
 ---
 ## Pens.OldLace property
 
-Mendapatkan renda lamaPen .
+Mendapatkan Pen renda tua.
 
 ```csharp
 public static Pen OldLace { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Renda lamaPen .
+Pen old lace.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

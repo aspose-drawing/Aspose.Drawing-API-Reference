@@ -1,28 +1,28 @@
 ---
-title: Image.PixelFormat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapatkan format piksel untuk iniImage .
+title: "Image.PixelFormat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mendapatkan format piksel untuk Image ini."
 type: docs
 weight: 100
 url: /id/net/system.drawing/image/pixelformat/
 ---
 ## Image.PixelFormat property
 
-Mendapatkan format piksel untuk iniImage .
+Mendapatkan format piksel untuk Image ini.
 
 ```csharp
 public abstract PixelFormat PixelFormat { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-APixelFormat yang mewakili format piksel untuk iniImage.
+Sebuah PixelFormat yang mewakili format piksel untuk Image ini.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Icon.ToString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Icon metode. Mendapat string yang dapat dibaca manusia yang menjelaskanIcon .
+title: "Icon.ToString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Icon. Mendapatkan string yang dapat dibaca manusia yang menggambarkan Ikon"
 type: docs
 weight: 120
 url: /id/net/system.drawing/icon/tostring/
 ---
 ## Icon.ToString method
 
-Mendapat string yang dapat dibaca manusia yang menjelaskanIcon .
+Mendapatkan string yang dapat dibaca manusia yang menggambarkan Icon.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Sebuah string yang menjelaskanIcon .
+String yang menggambarkan Ikon.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class EncoderParameters
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Imaging.EncoderParameters kelas. Merangkum arrayEncoderParameter objek.
+title: "Class EncoderParameters"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Imaging.EncoderParameters class. Mengenkapsulasi sebuah array objek EncoderParameter."
 type: docs
-weight: 710
+weight: 700
 url: /id/net/system.drawing.imaging/encoderparameters/
 ---
 ## EncoderParameters class
 
-Merangkum arrayEncoderParameter objek.
+Membungkus array objek EncoderParameter.
 
 ```csharp
 public sealed class EncoderParameters : IDisposable
@@ -16,26 +16,26 @@ public sealed class EncoderParameters : IDisposable
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [EncoderParameters](encoderparameters/#constructor)() | Menginisialisasi instance baru dari`EncoderParameters` kelas yang dapat berisi satuEncoderParameter objek. |
-| [EncoderParameters](encoderparameters/#constructor_1)(int) | Menginisialisasi instance baru dari`EncoderParameters` kelas yang dapat berisi number tertentu dariEncoderParameter objek. |
+| [EncoderParameters](encoderparameters/#constructor)() | Menginisialisasi sebuah instance baru dari kelas `EncoderParameters` yang dapat berisi satu objek EncoderParameter. |
+| [EncoderParameters](encoderparameters/#constructor_1)(int) | Menginisialisasi sebuah instance baru dari kelas `EncoderParameters` yang dapat berisi jumlah EncoderParameter yang ditentukan. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | Mendapat atau menetapkan arrayEncoderParameter objek. |
+| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | Mendapatkan atau mengatur sebuah array objek EncoderParameter. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | Merilis semua sumber daya yang digunakan oleh iniEncoderParameters objek. |
+| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | Melepaskan semua sumber daya yang digunakan oleh objek EncoderParameters ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

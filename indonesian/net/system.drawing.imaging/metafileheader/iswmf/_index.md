@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsWmf
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader metode. Mengembalikan nilai yang menunjukkan apakah terkaitMetafile dalam format metafile Windows.
+title: "MetafileHeader.IsWmf"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode MetafileHeader. Mengembalikan nilai yang menunjukkan apakah Metafile terkait berada dalam format Windows metafile."
 type: docs
 weight: 170
 url: /id/net/system.drawing.imaging/metafileheader/iswmf/
 ---
 ## MetafileHeader.IsWmf method
 
-Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../../metafile/) dalam format metafile Windows.
+Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../../metafile/) terkait berada dalam format Windows metafile.
 
 ```csharp
 public bool IsWmf()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika dikaitkan[`Metafile`](../../metafile/) dalam format metafile Windows; jika tidak, salah.
+True jika [`Metafile`](../../metafile/) terkait berada dalam format Windows metafile; selainnya, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

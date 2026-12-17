@@ -1,28 +1,28 @@
 ---
-title: Pens.PaleTurquoise
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat pirus pucatPen .
+title: "Pens.PaleTurquoise"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen pirus pucat."
 type: docs
 weight: 1050
 url: /id/net/system.drawing/pens/paleturquoise/
 ---
 ## Pens.PaleTurquoise property
 
-Mendapat pirus pucatPen .
+Mendapatkan Pen turkuois pucat.
 
 ```csharp
 public static Pen PaleTurquoise { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Pirus pucatPen .
+Pen pirus pucat.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

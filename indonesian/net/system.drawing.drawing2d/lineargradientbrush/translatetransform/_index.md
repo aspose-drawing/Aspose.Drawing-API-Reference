@@ -1,29 +1,29 @@
 ---
-title: LinearGradientBrush.TranslateTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush metode. Menerjemahkan transformasi geometris lokal dengan dimensi yang ditentukan. Metode ini menambahkan terjemahan ke transformasi.
+title: "LinearGradientBrush.TranslateTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode LinearGradientBrush. Mentranslasi transformasi geometris lokal sebesar dimensi yang ditentukan. Metode ini menambahkan translasi ke depan transformasi."
 type: docs
 weight: 160
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-Menerjemahkan transformasi geometris lokal dengan dimensi yang ditentukan. Metode ini menambahkan terjemahan ke transformasi.
+Menerjemahkan transformasi geometrik lokal dengan dimensi yang ditentukan. Metode ini menambahkan translasi ke depan transformasi.
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Single | Nilai terjemahan dalam x. |
-| dy | Single | Nilai terjemahan dalam y. |
+| dx | Single | Nilai translasi pada sumbu x. |
+| dy | Single | Nilai translasi pada sumbu y. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -35,17 +35,17 @@ Menerjemahkan transformasi geometrik lokal dengan dimensi yang ditentukan dalam 
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Single | Nilai terjemahan dalam x. |
-| dy | Single | Nilai terjemahan dalam y. |
-| order | MatrixOrder | Urutan (tambahkan atau tambahkan) untuk menerapkan terjemahan. |
+| dx | Single | Nilai translasi pada sumbu x. |
+| dy | Single | Nilai translasi pada sumbu y. |
+| urutan | MatrixOrder | Urutan (prepend atau append) dalam menerapkan translasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

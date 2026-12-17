@@ -1,27 +1,27 @@
 ---
-title: Image.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Membuat salinan persis dari iniImage .
+title: "Image.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Image. Membuat salinan persis dari Image ini"
 type: docs
 weight: 180
 url: /id/net/system.drawing/image/clone/
 ---
 ## Image.Clone method
 
-Membuat salinan persis dari iniImage .
+Membuat salinan tepat dari Image ini.
 
 ```csharp
 public object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuImage metode ini membuat, dilemparkan sebagai objek.
+Image yang dibuat oleh metode ini, diubah menjadi objek.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsDisplay
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader metode. Mengembalikan nilai yang menunjukkan apakah terkaitMetafile tergantung perangkat.
+title: "MetafileHeader.IsDisplay"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode MetafileHeader. Mengembalikan nilai yang menunjukkan apakah Metafile yang terkait bergantung pada perangkat"
 type: docs
 weight: 110
 url: /id/net/system.drawing.imaging/metafileheader/isdisplay/
 ---
 ## MetafileHeader.IsDisplay method
 
-Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../../metafile/) tergantung perangkat.
+Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../../metafile/) yang terkait bergantung pada perangkat.
 
 ```csharp
 public bool IsDisplay()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika dikaitkan[`Metafile`](../../metafile/) tergantung perangkat; jika tidak, salah.
+True jika [`Metafile`](../../metafile/) yang terkait bergantung pada perangkat; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

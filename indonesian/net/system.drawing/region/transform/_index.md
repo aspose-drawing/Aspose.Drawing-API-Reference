@@ -1,28 +1,28 @@
 ---
-title: Region.Transform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Mengubah iniRegion oleh yang ditentukanMatrix .
+title: "Region.Transform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Mengubah Region ini dengan Matrix yang ditentukan"
 type: docs
 weight: 160
 url: /id/net/system.drawing/region/transform/
 ---
 ## Region.Transform method
 
-Mengubah iniRegion oleh yang ditentukanMatrix .
+Mentransformasikan Region ini dengan Matrix yang ditentukan.
 
 ```csharp
 public void Transform(Matrix matrix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | ItuMatrix yang digunakan untuk mengubah iniRegion. |
+| matrix | Matrix | Matrix yang digunakan untuk mengubah Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

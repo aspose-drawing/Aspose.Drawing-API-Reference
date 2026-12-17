@@ -1,27 +1,27 @@
 ---
-title: Color.ToString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Mengembalikan aStringyang mewakili instance ini.
+title: "Color.ToString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Color metode. Mengembalikan sebuah String yang mewakili instance ini"
 type: docs
 weight: 1620
 url: /id/net/system.drawing/color/tostring/
 ---
 ## Color.ToString method
 
-Mengembalikan aStringyang mewakili instance ini.
+Mengembalikan sebuah String yang merepresentasikan instance ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AStringyang mewakili instance ini.
+Sebuah String yang mewakili instance ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

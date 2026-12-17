@@ -1,27 +1,27 @@
 ---
-title: TextureBrush.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: TextureBrush metode. Membuat salinan persis dari iniTextureBrush objek.
+title: "TextureBrush.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode TextureBrush. Membuat salinan persis dari objek TextureBrush ini."
 type: docs
 weight: 50
 url: /id/net/system.drawing/texturebrush/clone/
 ---
 ## TextureBrush.Clone method
 
-Membuat salinan persis dari iniTextureBrush objek.
+Membuat salinan persis dari objek TextureBrush ini.
 
 ```csharp
 public override object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuTextureBrush objek yang dibuat metode ini, dilemparkan sebagaiObject obyek.
+Objek TextureBrush yang dibuat oleh metode ini, di-cast sebagai objek Object.
 
-### Lihat juga
+### Lihat Juga
 
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

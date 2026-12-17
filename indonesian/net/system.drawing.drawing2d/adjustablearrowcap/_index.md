@@ -1,14 +1,14 @@
 ---
-title: Class AdjustableArrowCap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.AdjustableArrowCap kelas. Mewakili tutup garis berbentuk panah yang dapat disesuaikan. Kelas ini tidak dapat diwariskan.
+title: "Kelas AdjustableArrowCap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Drawing2D.AdjustableArrowCap. Mewakili penutup garis berbentuk panah yang dapat disesuaikan. Kelas ini tidak dapat diwariskan."
 type: docs
 weight: 130
 url: /id/net/system.drawing.drawing2d/adjustablearrowcap/
 ---
 ## AdjustableArrowCap class
 
-Mewakili tutup garis berbentuk panah yang dapat disesuaikan. Kelas ini tidak dapat diwariskan.
+Mewakili penutup garis berbentuk panah yang dapat disesuaikan. Kelas ini tidak dapat diwarisi.
 
 ```csharp
 public sealed class AdjustableArrowCap : CustomLineCap
@@ -16,37 +16,37 @@ public sealed class AdjustableArrowCap : CustomLineCap
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [AdjustableArrowCap](adjustablearrowcap/#constructor)(float, float) | Menginisialisasi instance baru dari`AdjustableArrowCap` kelas. |
-| [AdjustableArrowCap](adjustablearrowcap/#constructor_1)(float, float, bool) | Menginisialisasi instance baru dari`AdjustableArrowCap` kelas. |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor)(float, float) | Menginisialisasi instance baru dari kelas `AdjustableArrowCap`. |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor_1)(float, float, bool) | Menginisialisasi instance baru dari kelas `AdjustableArrowCap`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Mendapat atau menyetelLineCap pencacahan yang iniCustomLineCap berbasis. |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Mendapat atau mengatur jarak antara tutup dan garis. |
-| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled/) { get; set; } | Mendapat atau menetapkan nilai yang menunjukkan apakah batas panah terisi. |
-| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height/) { get; set; } | Mendapat atau menyetel ketinggian tutup panah. |
-| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset/) { get; set; } | Mendapat atau menyetel jumlah unit antara garis tepi tutup panah dan isian. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Mendapat atau menyetelLineJoin pencacahan yang menentukan bagaimana baris yang compose iniCustomLineCap objek digabungkan. |
-| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width/) { get; set; } | Mendapat atau mengatur lebar tutup panah. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Mendapat atau menetapkan jumlah yang digunakan untuk menskalakan iniCustomLineCap Class objek sehubungan dengan lebarPen objek. |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Mendapatkan atau mengatur enumerasi LineCap yang menjadi dasar CustomLineCap ini. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Mendapatkan atau mengatur jarak antara tutup dan garis. |
+| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled/) { get; set; } | Mendapatkan atau mengatur nilai yang menunjukkan apakah penutup panah terisi. |
+| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height/) { get; set; } | Mendapatkan atau mengatur tinggi penutup panah. |
+| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset/) { get; set; } | Mendapatkan atau mengatur jumlah unit antara garis luar penutup panah dan isinya. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Mendapatkan atau mengatur enumerasi LineJoin yang menentukan bagaimana garis-garis yang menyusun objek CustomLineCap ini digabungkan. |
+| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width/) { get; set; } | Mendapatkan atau mengatur lebar penutup panah. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Mendapatkan atau mengatur jumlah skala objek CustomLineCap Class ini relatif terhadap lebar objek Pen. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Membuat salinan persis dari iniCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Merilis semua sumber daya yang digunakan oleh iniCustomLineCap objek. |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Mendapatkan batas yang digunakan untuk memulai dan mengakhiri baris yang membentuk batas khusus ini. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Menetapkan batas yang digunakan untuk memulai dan mengakhiri baris yang membentuk batas khusus ini. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Membuat salinan persis dari CustomLineCap ini. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Melepaskan semua sumber daya yang digunakan oleh objek CustomLineCap ini. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Mendapatkan caps yang digunakan untuk memulai dan mengakhiri garis yang membentuk custom cap ini. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Mengatur caps yang digunakan untuk memulai dan mengakhiri garis yang membentuk custom cap ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [CustomLineCap](../customlinecap/)
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Font.SystemFontName
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font Properti. Mendapatkan nama font sistem jika properti IsSystemFont mengembalikan true.
+title: "Font.SystemFontName"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Font. Mendapatkan nama font sistem jika properti IsSystemFont mengembalikan true"
 type: docs
 weight: 150
 url: /id/net/system.drawing/font/systemfontname/
@@ -14,14 +14,14 @@ Mendapatkan nama font sistem jika properti IsSystemFont mengembalikan true.
 public string SystemFontName { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Nama font sistem, jika IsSystemFont mengembalikan true; jika tidak, string kosong ("").
+Nama font sistem, jika IsSystemFont mengembalikan true; jika tidak, string kosong (\"\").
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

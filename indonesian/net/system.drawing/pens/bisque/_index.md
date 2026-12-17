@@ -1,28 +1,28 @@
 ---
-title: Pens.Bisque
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat bisquePen .
+title: "Pens.Bisque"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen bisque"
 type: docs
 weight: 70
 url: /id/net/system.drawing/pens/bisque/
 ---
 ## Pens.Bisque property
 
-Mendapat bisquePen .
+Mendapatkan Pen bisque.
 
 ```csharp
 public static Pen Bisque { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-BisquePen .
+Pen bisque.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

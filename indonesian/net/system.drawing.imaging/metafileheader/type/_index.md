@@ -1,24 +1,24 @@
 ---
-title: MetafileHeader.Type
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader Properti. Mendapat jenis yang terkaitMetafile
+title: "MetafileHeader.Type"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetafileHeader. Mendapatkan tipe dari Metafile yang terkait."
 type: docs
 weight: 80
 url: /id/net/system.drawing.imaging/metafileheader/type/
 ---
 ## MetafileHeader.Type property
 
-Mendapat jenis yang terkait[`Metafile`](../../metafile/)
+Mendapatkan tipe dari [`Metafile`](../../metafile/) yang terkait
 
 ```csharp
 public MetafileType Type { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MetafileType](../../metafiletype/)
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

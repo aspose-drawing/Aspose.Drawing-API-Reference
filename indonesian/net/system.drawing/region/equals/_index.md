@@ -1,33 +1,33 @@
 ---
-title: Region.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Menguji apakah yang ditentukanRegion identik dengan iniRegion pada permukaan gambar yang ditentukan.
+title: "Region.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Menguji apakah Region yang ditentukan identik dengan Region ini pada permukaan gambar yang ditentukan"
 type: docs
 weight: 50
 url: /id/net/system.drawing/region/equals/
 ---
 ## Region.Equals method
 
-Menguji apakah yang ditentukanRegion identik dengan iniRegion pada permukaan gambar yang ditentukan.
+Menguji apakah Region yang ditentukan identik dengan Region ini pada permukaan gambar yang ditentukan.
 
 ```csharp
 public bool Equals(Region region, Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| region | Region | ItuRegion untuk mengetes. |
-| g | Graphics | AGraphics yang mewakili permukaan gambar. |
+| region | Region | Region yang akan diuji. |
+| g | Graphics | Sebuah Graphics yang mewakili permukaan gambar. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-true jika interior region identik dengan interior region ini ketika transformasi terkait dengan*g* parameter diterapkan; jika tidak, salah.
+true jika interior region identik dengan interior region ini ketika transformasi yang terkait dengan parameter *g* diterapkan; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

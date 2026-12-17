@@ -1,32 +1,32 @@
 ---
-title: RectangleF.Union
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Membuat persegi panjang ketiga sekecil mungkin yang dapat memuat kedua persegi panjang yang membentuk gabungan.
+title: "RectangleF.Union"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Membuat persegi panjang ketiga terkecil yang dapat memuat kedua persegi panjang yang membentuk gabungan."
 type: docs
 weight: 60
 url: /id/net/system.drawing/rectanglef/union/
 ---
 ## RectangleF.Union method
 
-Membuat persegi panjang ketiga sekecil mungkin yang dapat memuat kedua persegi panjang yang membentuk gabungan.
+Membuat persegi panjang ketiga terkecil yang dapat menampung kedua persegi panjang yang membentuk sebuah union.
 
 ```csharp
 public static RectangleF Union(RectangleF a, RectangleF b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| a | RectangleF | Persegi panjang pertama ke penyatuan. |
-| b | RectangleF | Persegi panjang kedua untuk penyatuan. |
+| a | RectangleF | Persegi panjang pertama untuk digabungkan. |
+| b | RectangleF | Persegi panjang kedua untuk digabungkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-KetigaRectangleF struktur yang berisi kedua persegi panjang yang membentuk gabungan.
+Struktur RectangleF ketiga yang memuat kedua persegi panjang yang membentuk gabungan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

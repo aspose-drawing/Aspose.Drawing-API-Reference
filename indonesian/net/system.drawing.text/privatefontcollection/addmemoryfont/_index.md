@@ -1,28 +1,28 @@
 ---
-title: PrivateFontCollection.AddMemoryFont
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrivateFontCollection metode. Menambahkan font yang terdapat dalam memori sistem untuk iniPrivateFontCollection .
+title: "PrivateFontCollection.AddMemoryFont"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PrivateFontCollection. Menambahkan font yang berada di memori sistem ke PrivateFontCollection ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing.text/privatefontcollection/addmemoryfont/
 ---
 ## PrivateFontCollection.AddMemoryFont method
 
-Menambahkan font yang terdapat dalam memori sistem untuk iniPrivateFontCollection .
+Menambahkan font yang terdapat dalam memori sistem ke PrivateFontCollection ini.
 
 ```csharp
 public void AddMemoryFont(IntPtr memory, int length)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| memory | IntPtr | Alamat memori font yang akan ditambahkan. |
-| length | Int32 | Panjang memori font yang akan ditambahkan. |
+| memori | IntPtr | Alamat memori dari font yang akan ditambahkan. |
+| panjang | Int32 | Panjang memori dari font yang akan ditambahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrivateFontCollection](../)
-* ruang nama [System.Drawing.Text](../../privatefontcollection/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

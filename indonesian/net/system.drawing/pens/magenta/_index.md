@@ -1,28 +1,28 @@
 ---
-title: Pens.Magenta
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan magentaPen .
+title: "Pens.Magenta"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen magenta"
 type: docs
 weight: 800
 url: /id/net/system.drawing/pens/magenta/
 ---
 ## Pens.Magenta property
 
-Mendapatkan magentaPen .
+Mendapatkan Pen magenta.
 
 ```csharp
 public static Pen Magenta { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-MagentaPen .
+Pen magenta.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

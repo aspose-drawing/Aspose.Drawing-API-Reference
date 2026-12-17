@@ -1,7 +1,7 @@
 ---
-title: Graphics.FillPath
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mengisi bagian dalam GraphicsPath.
+title: "Graphics.FillPath"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mengisi bagian dalam sebuah GraphicsPath"
 type: docs
 weight: 500
 url: /id/net/system.drawing/graphics/fillpath/
@@ -14,17 +14,17 @@ Mengisi bagian dalam GraphicsPath.
 public void FillPath(Brush brush, GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | Kuas yang menentukan karakteristik isian. |
+| brush | Brush | Brush yang menentukan karakteristik pengisian. |
 | path | GraphicsPath | GraphicsPath yang mewakili jalur untuk diisi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

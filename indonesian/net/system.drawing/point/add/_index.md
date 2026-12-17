@@ -1,33 +1,33 @@
 ---
-title: Point.Add
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Menambahkan yang ditentukanSize ke yang ditentukanPoint .
+title: "Point.Add"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Menambahkan Size yang ditentukan ke Point yang ditentukan"
 type: docs
 weight: 30
 url: /id/net/system.drawing/point/add/
 ---
 ## Point.Add method
 
-Menambahkan yang ditentukanSize ke yang ditentukanPoint .
+Menambahkan Size yang ditentukan ke Point yang ditentukan.
 
 ```csharp
 public static Point Add(Point pt, Size sz)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | Point | ItuPoint menambahkan. |
-| sz | Size | ItuSize menambahkan |
+| pt | Point | Point yang akan ditambahkan. |
+| sz | Ukuran | Size yang akan ditambahkan |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuPoint itu adalah hasil dari operasi penjumlahan.
+Point yang merupakan hasil dari operasi penjumlahan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

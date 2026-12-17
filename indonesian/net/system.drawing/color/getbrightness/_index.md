@@ -1,27 +1,27 @@
 ---
-title: Color.GetBrightness
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Mendapatkan nilai kecerahan huesaturationbrightness HSB untuk iniColor struktur.
+title: "Color.GetBrightness"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Mengambil nilai kecerahan hue-saturation-brightness (HSB) untuk struktur Color ini"
 type: docs
 weight: 1560
 url: /id/net/system.drawing/color/getbrightness/
 ---
 ## Color.GetBrightness method
 
-Mendapatkan nilai kecerahan hue-saturation-brightness (HSB) untuk iniColor struktur.
+Mendapatkan nilai kecerahan hue-saturation-brightness (HSB) untuk struktur Color ini.
 
 ```csharp
 public float GetBrightness()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Kecerahan iniColor . Kecerahan berkisar dari 0,0 hingga 1,0, di mana 0,0 mewakili hitam dan 1,0 mewakili putih.
+Kecerahan Color ini. Kecerahan berkisar antara 0,0 hingga 1,0, di mana 0,0 mewakili hitam dan 1,0 mewakili putih.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

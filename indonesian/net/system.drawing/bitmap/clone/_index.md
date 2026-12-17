@@ -1,68 +1,68 @@
 ---
-title: Bitmap.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap metode. Membuat salinan dari bagian iniBitmap didefinisikan olehRectangle structure dan dengan yang ditentukanPixelFormat pencacahan.
+title: "Bitmap.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Bitmap. Membuat salinan bagian Bitmap ini yang didefinisikan oleh struktur Rectangle dan dengan enumerasi PixelFormat yang ditentukan"
 type: docs
 weight: 100
 url: /id/net/system.drawing/bitmap/clone/
 ---
 ## Clone(Rectangle, PixelFormat) {#clone}
 
-Membuat salinan dari bagian iniBitmap didefinisikan olehRectangle structure dan dengan yang ditentukanPixelFormat pencacahan.
+Membuat salinan bagian dari Bitmap ini yang didefinisikan oleh struktur Rectangle dan dengan enumerasi PixelFormat yang ditentukan.
 
 ```csharp
 public Bitmap Clone(Rectangle rect, PixelFormat format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | Menentukan porsi iniBitmap untuk menyalin. Koordinat relatif terhadap iniBitmap. |
-| format | PixelFormat | MenentukanPixelFormat enumerasi untuk tujuan Bitmap. |
+| rect | Rectangle | Mendefinisikan bagian Bitmap ini yang akan disalin. Koordinat relatif terhadap Bitmap ini. |
+| format | PixelFormat | Menentukan enumerasi PixelFormat untuk Bitmap tujuan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Yang baruBitmap yang dibuat oleh metode ini.
+Bitmap baru yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Clone(RectangleF, PixelFormat) {#clone_1}
 
-Membuat salinan dari bagian iniBitmap ditentukan dengan ditentukanPixelFormat pencacahan.
+Membuat salinan bagian dari Bitmap ini yang didefinisikan dengan enumerasi PixelFormat yang ditentukan.
 
 ```csharp
 public Bitmap Clone(RectangleF rect, PixelFormat format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | Menentukan porsi iniBitmap untuk menyalin. |
-| format | PixelFormat | MenentukanPixelFormat enumerasi untuk tujuanBitmap. |
+| rect | RectangleF | Mendefinisikan bagian Bitmap ini yang akan disalin. |
+| format | PixelFormat | Menentukan enumerasi PixelFormat untuk Bitmap tujuan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuBitmap yang dibuat oleh metode ini.
+Bitmap yang dibuat oleh metode ini.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
 | OutOfMemoryException | *rect* berada di luar batas bitmap sumber. |
-| ArgumentException | Tinggi atau lebar dari*rect* adalah 0. |
+| ArgumentException | Tinggi atau lebar *rect* adalah 0. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

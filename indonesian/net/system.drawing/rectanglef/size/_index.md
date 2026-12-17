@@ -1,28 +1,28 @@
 ---
-title: RectangleF.Size
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF Properti. Mendapat atau menyetel ukuran iniRectangleF .
+title: "RectangleF.Size"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti RectangleF. Mendapatkan atau mengatur ukuran RectangleF ini"
 type: docs
 weight: 130
 url: /id/net/system.drawing/rectanglef/size/
 ---
 ## RectangleF.Size property
 
-Mendapat atau menyetel ukuran iniRectangleF .
+Mendapatkan atau mengatur ukuran RectangleF ini.
 
 ```csharp
 public SizeF Size { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ASizeFyang mewakili lebar dan tinggi iniRectangleF struktur.
+SizeF yang mewakili lebar dan tinggi struktur RectangleF ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

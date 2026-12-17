@@ -1,7 +1,7 @@
 ---
-title: Bitmap.WriteArgb32Pixels
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap metode. Menulis piksel ke bitmap.
+title: "Bitmap.WriteArgb32Pixels"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Bitmap. Menulis piksel ke bitmap"
 type: docs
 weight: 220
 url: /id/net/system.drawing/bitmap/writeargb32pixels/
@@ -14,14 +14,14 @@ Menulis piksel ke bitmap.
 public void WriteArgb32Pixels(int[] pixels)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pixels | Int32[] | Larik dengan piksel sumber dalam format ARGB32. Harus memiliki panjang yang cukup. |
+| piksel | Int32[] | Array dengan piksel sumber dalam format ARGB32. Harus memiliki panjang yang cukup. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetRemapTable
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Mengatur tabel remap warna untuk kategori default.
+title: "ImageAttributes.SetRemapTable"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode ImageAttributes. Menetapkan tabel colorremap untuk kategori default."
 type: docs
 weight: 220
 url: /id/net/system.drawing.imaging/imageattributes/setremaptable/
@@ -14,16 +14,16 @@ Mengatur tabel remap warna untuk kategori default.
 public void SetRemapTable(ColorMap[] map)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| map | ColorMap[] | Array pasangan warna tipeColorMap. Setiap pasangan warna berisi warna yang sudah ada (nilai pertama) dan warna yang akan dipetakan ke (nilai kedua). |
+| peta | ColorMap[] | Array dari pasangan warna tipe ColorMap. Setiap pasangan warna berisi warna yang ada (nilai pertama) dan warna yang akan dipetakan kepadanya (nilai kedua). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMap](../../colormap/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -35,17 +35,17 @@ Mengatur tabel remap warna untuk kategori tertentu.
 public void SetRemapTable(ColorMap[] map, ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| map | ColorMap[] | Array pasangan warna tipeColorMap. Setiap pasangan warna berisi warna yang sudah ada (nilai pertama) dan warna yang akan dipetakan ke (nilai kedua). |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori untuk mana tabel remap warna diatur. |
+| peta | ColorMap[] | Array dari pasangan warna tipe ColorMap. Setiap pasangan warna berisi warna yang ada (nilai pertama) dan warna yang akan dipetakan kepadanya (nilai kedua). |
+| tipe | ColorAdjustType | Elemen dari ColorAdjustType yang menentukan kategori di mana tabel color-remap ditetapkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMap](../../colormap/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

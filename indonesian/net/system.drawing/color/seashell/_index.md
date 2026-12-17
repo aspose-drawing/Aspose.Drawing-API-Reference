@@ -1,27 +1,27 @@
 ---
-title: Color.SeaShell
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFFFF5EE.
+title: "Color.SeaShell"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB FFFFF5EE"
 type: docs
 weight: 1210
 url: /id/net/system.drawing/color/seashell/
 ---
 ## Color.SeaShell property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFFFF5EE.
+Mendapatkan warna yang didefinisikan sistem yang memiliki nilai ARGB #FFFFF5EE.
 
 ```csharp
 public static Color SeaShell { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

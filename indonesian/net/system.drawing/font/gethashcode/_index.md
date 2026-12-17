@@ -1,27 +1,27 @@
 ---
-title: Font.GetHashCode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font metode. Mendapat kode hash untuk iniFont .
+title: "Font.GetHashCode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Font. Mendapatkan kode hash untuk Font ini"
 type: docs
 weight: 210
 url: /id/net/system.drawing/font/gethashcode/
 ---
 ## Font.GetHashCode method
 
-Mendapat kode hash untuk iniFont .
+Mendapatkan kode hash untuk Font ini.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Kode hash untuk iniFont .
+Kode hash untuk Font ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

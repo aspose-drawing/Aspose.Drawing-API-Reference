@@ -1,59 +1,59 @@
 ---
-title: PointF.Add
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF metode. Menerjemahkan yang diberikanPointF oleh ditentukanSizeF .
+title: "PointF.Add"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PointF. Mentranslasi PointF yang diberikan dengan SizeF yang ditentukan"
 type: docs
 weight: 30
 url: /id/net/system.drawing/pointf/add/
 ---
 ## Add(PointF, Size) {#add}
 
-Menerjemahkan yang diberikanPointF oleh ditentukanSizeF .
+Mentranslasi PointF yang diberikan dengan SizeF yang ditentukan.
 
 ```csharp
 public static PointF Add(PointF orig, Size size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| orig | PointF | ItuPointF untuk menerjemahkan. |
-| size | Size | ItuSize yang menentukan angka untuk ditambahkan ke koordinat*orig*. |
+| orig | PointF | PointF yang akan ditranslasi. |
+| ukuran | Ukuran | Size yang menentukan angka-angka yang akan ditambahkan ke koordinat *orig*. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-TerjemahannyaPointF .
+PointF yang telah ditranslasi.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Add(PointF, SizeF) {#add_1}
 
-Menerjemahkan yang diberikanPointF oleh ditentukanSizeF .
+Mentranslasi PointF yang diberikan dengan SizeF yang ditentukan.
 
 ```csharp
 public static PointF Add(PointF orig, SizeF sizeF)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| orig | PointF | ItuPointF untuk menerjemahkan. |
-| sizeF | SizeF | ItuSizeF yang menentukan angka untuk ditambahkan ke koordinat*orig*. |
+| orig | PointF | PointF yang akan ditranslasi. |
+| sizeF | SizeF | SizeF yang menentukan angka-angka yang akan ditambahkan ke koordinat *orig*. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-TerjemahannyaPointF .
+PointF yang telah ditranslasi.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

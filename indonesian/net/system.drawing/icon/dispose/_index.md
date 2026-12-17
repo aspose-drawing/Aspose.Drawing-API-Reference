@@ -1,23 +1,23 @@
 ---
-title: Icon.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Icon metode. Melakukan tugas yang ditentukan aplikasi terkait dengan membebaskan melepaskan atau menyetel ulang sumber daya yang tidak dikelola.
+title: "Icon.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Icon. Melakukan tugas yang ditentukan aplikasi terkait dengan membebaskan, melepaskan, atau mereset sumber daya yang tidak dikelola"
 type: docs
 weight: 90
 url: /id/net/system.drawing/icon/dispose/
 ---
 ## Icon.Dispose method
 
-Melakukan tugas yang ditentukan aplikasi terkait dengan membebaskan, melepaskan, atau menyetel ulang sumber daya yang tidak dikelola.
+Melakukan tugas yang ditentukan aplikasi terkait dengan membebaskan, melepaskan, atau mereset sumber daya yang tidak dikelola.
 
 ```csharp
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

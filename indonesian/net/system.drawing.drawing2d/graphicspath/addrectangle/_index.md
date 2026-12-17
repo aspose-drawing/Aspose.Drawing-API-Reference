@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddRectangle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan persegi panjang ke jalur ini.
+title: "GraphicsPath.AddRectangle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan persegi panjang ke jalur ini"
 type: docs
 weight: 180
 url: /id/net/system.drawing.drawing2d/graphicspath/addrectangle/
@@ -14,16 +14,16 @@ Menambahkan persegi panjang ke jalur ini.
 public void AddRectangle(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle yang mewakili persegi panjang untuk ditambahkan. |
+| rect | Rectangle | Sebuah Rectangle yang mewakili persegi panjang yang akan ditambahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -35,15 +35,15 @@ Menambahkan persegi panjang ke jalur ini.
 public void AddRectangle(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF yang mewakili persegi panjang untuk ditambahkan. |
+| rect | RectangleF | Sebuah RectangleF yang mewakili persegi panjang yang akan ditambahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

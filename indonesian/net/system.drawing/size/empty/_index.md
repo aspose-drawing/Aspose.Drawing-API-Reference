@@ -1,23 +1,23 @@
 ---
-title: Size.Empty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size bidang. Mendapat aSize struktur yang memiliki aHeight DanWidth nilai 0.
+title: "Size.Empty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Field Size. Mendapatkan struktur Size yang memiliki nilai Tinggi dan Lebar sebesar 0."
 type: docs
 weight: 20
 url: /id/net/system.drawing/size/empty/
 ---
 ## Size.Empty field
 
-Mendapat aSize struktur yang memiliki aHeight DanWidth nilai 0.
+Mendapatkan struktur Size yang memiliki nilai Height dan Width sebesar 0.
 
 ```csharp
 public static readonly Size Empty;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

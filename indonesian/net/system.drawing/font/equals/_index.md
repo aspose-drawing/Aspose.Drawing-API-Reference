@@ -1,31 +1,31 @@
 ---
-title: Font.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font metode. Menunjukkan apakah objek yang ditentukan adalah aFont dan memiliki hal yang samaFontFamily  GdiVerticalFont GdiCharSet Style Size  danUnit nilai properti seperti iniFont .
+title: "Font.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Font. Menunjukkan apakah objek yang ditentukan adalah Font dan memiliki nilai properti FontFamily, GdiVerticalFont, GdiCharSet, Style, Size, dan Unit yang sama dengan Font ini"
 type: docs
 weight: 200
 url: /id/net/system.drawing/font/equals/
 ---
 ## Font.Equals method
 
-Menunjukkan apakah objek yang ditentukan adalah aFont dan memiliki hal yang samaFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , danUnit nilai properti seperti iniFont .
+Menunjukkan apakah objek yang ditentukan adalah Font dan memiliki nilai properti FontFamily, GdiVerticalFont, GdiCharSet, Style, Size, dan Unit yang sama dengan Font ini.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | obj | Object | Objek yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika parameter obj adalah aFont dan memiliki hal yang samaFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , danUnit nilai properti seperti iniFont ; jika tidak,`PALSU` .
+`true` jika parameter obj adalah Font dan memiliki nilai properti FontFamily, GdiVerticalFont, GdiCharSet, Style, Size, dan Unit yang sama dengan Font ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

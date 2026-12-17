@@ -1,28 +1,28 @@
 ---
-title: Region.GetRegionData
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Mengembalikan aRegionData yang mewakili informasi yang menjelaskan iniRegion .
+title: "Region.GetRegionData"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Mengembalikan RegionData yang mewakili informasi yang menggambarkan Region ini"
 type: docs
 weight: 80
 url: /id/net/system.drawing/region/getregiondata/
 ---
 ## Region.GetRegionData method
 
-Mengembalikan aRegionData yang mewakili informasi yang menjelaskan iniRegion .
+Mengembalikan RegionData yang mewakili informasi yang menggambarkan Region ini.
 
 ```csharp
 public RegionData GetRegionData()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ARegionData yang mewakili informasi yang menjelaskan iniRegion .
+Sebuah RegionData yang mewakili informasi yang menggambarkan Region ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [RegionData](../../../system.drawing.drawing2d/regiondata/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

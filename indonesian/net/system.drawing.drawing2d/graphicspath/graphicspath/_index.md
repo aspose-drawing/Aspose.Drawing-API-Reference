@@ -1,144 +1,144 @@
 ---
-title: GraphicsPath.GraphicsPath
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath konstruktor. Menginisialisasi instance baru dari kelas GraphicsPath dengan nilai FillMode dari Alternate.
+title: "GraphicsPath.GraphicsPath"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "GraphicsPath constructor. Menginisialisasi sebuah instance baru dari kelas GraphicsPath dengan nilai FillMode Alternate."
 type: docs
 weight: 10
 url: /id/net/system.drawing.drawing2d/graphicspath/graphicspath/
 ---
 ## GraphicsPath() {#constructor}
 
-Menginisialisasi instance baru dari kelas GraphicsPath dengan nilai FillMode dari Alternate.
+Menginisialisasi instance baru dari kelas GraphicsPath dengan nilai FillMode Alternate.
 
 ```csharp
 public GraphicsPath()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(FillMode) {#constructor_1}
 
-Menginisialisasi instance baru dari[`GraphicsPath`](../)kelas dengan yang ditentukan FillMode pencacahan.
+Menginisialisasi sebuah instance baru dari kelas [`GraphicsPath`](../) dengan enumerasi FillMode yang ditentukan.
 
 ```csharp
 public GraphicsPath(FillMode fillMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| fillMode | FillMode | ItuFillMode pencacahan yang menentukan bagaimana interior iniGraphicsPath diisi. |
+| fillMode | FillMode | Enumerasi FillMode yang menentukan bagaimana interior GraphicsPath ini diisi. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[]) {#constructor_2}
 
-Menginisialisasi instance baru dari[`GraphicsPath`](../) kelas dengan yang ditentukan[`PathPointType`](../../pathpointtype/) DanPointF array.
+Menginisialisasi sebuah instance baru dari kelas [`GraphicsPath`](../) dengan [`PathPointType`](../../pathpointtype/) dan array PointF yang ditentukan.
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pts | PointF[] | Sebuah array dariPointF struktur yang mendefinisikan koordinat titik-titik yang membentuk ini[`GraphicsPath`](../). |
-| types | Byte[] | Sebuah array dari[`PathPointType`](../../pathpointtype/) elemen pencacahan yang menentukan jenis setiap titik yang sesuai di*pts* Himpunan. |
+| pts | PointF[] | Sebuah array struktur PointF yang mendefinisikan koordinat titik-titik yang membentuk [`GraphicsPath`](../) ini. |
+| types | Byte[] | Sebuah array elemen enumerasi [`PathPointType`](../../pathpointtype/) yang menentukan tipe setiap titik yang bersesuaian dalam array *pts*. |
 
-### Perkataan
+## Catatan
 
-Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan System.Drawing API.
+Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan API System.Drawing.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[]) {#constructor_4}
 
-Menginisialisasi instance baru dari[`GraphicsPath`](../) kelas dengan yang ditentukan[`PathPointType`](../../pathpointtype/) DanPoint array.
+Menginisialisasi sebuah instance baru dari kelas [`GraphicsPath`](../) dengan [`PathPointType`](../../pathpointtype/) dan array Point yang ditentukan.
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pts | Point[] | Sebuah array dariPoint struktur yang mendefinisikan koordinat titik-titik yang membentuk ini[`GraphicsPath`](../). |
-| types | Byte[] | Sebuah array dari[`PathPointType`](../../pathpointtype/) elemen pencacahan yang menentukan jenis setiap titik yang sesuai di*pts* Himpunan. |
+| pts | Point[] | Sebuah array struktur Point yang mendefinisikan koordinat titik-titik yang membentuk [`GraphicsPath`](../) ini. |
+| types | Byte[] | Sebuah array elemen enumerasi [`PathPointType`](../../pathpointtype/) yang menentukan tipe setiap titik yang bersesuaian dalam array *pts*. |
 
-### Perkataan
+## Catatan
 
-Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan System.Drawing API.
+Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan API System.Drawing.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[], FillMode) {#constructor_3}
 
-Menginisialisasi instance baru dari[`GraphicsPath`](../) kelas dengan yang ditentukanPathPointType DanPointF array dan dengan yang ditentukanFillMode elemen pencacahan..
+Menginisialisasi sebuah instance baru dari kelas [`GraphicsPath`](../) dengan PathPointType dan array PointF yang ditentukan serta dengan elemen enumerasi FillMode yang ditentukan.
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pts | PointF[] | Sebuah array dariPointF struktur yang mendefinisikan koordinat titik-titik yang membentuk iniGraphicsPath. |
-| types | Byte[] | Sebuah array dariPathPointType elemen pencacahan yang menentukan jenis setiap titik yang sesuai dalam larik pts. |
-| fillMode | FillMode | AFillMode pencacahan yang menentukan bagaimana interior bentuk dalam hal iniGraphicsPath diisi. |
+| pts | PointF[] | Sebuah array struktur PointF yang mendefinisikan koordinat titik-titik yang membentuk GraphicsPath ini. |
+| tipe | Byte[] | Sebuah array elemen enumerasi PathPointType yang menentukan tipe setiap titik yang bersesuaian dalam array pts. |
+| fillMode | FillMode | Sebuah enumerasi FillMode yang menentukan bagaimana interior bentuk dalam GraphicsPath ini diisi. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[], FillMode) {#constructor_5}
 
-Menginisialisasi instance baru dari[`GraphicsPath`](../) kelas dengan yang ditentukanPathPointType DanPoint array dan dengan yang ditentukanFillMode elemen pencacahan..
+Menginisialisasi sebuah instance baru dari kelas [`GraphicsPath`](../) dengan PathPointType dan array Point yang ditentukan serta dengan elemen enumerasi FillMode yang ditentukan.
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pts | Point[] | Sebuah array dariPoint struktur yang mendefinisikan koordinat titik-titik yang membentuk iniGraphicsPath. |
-| types | Byte[] | Sebuah array dariPathPointType elemen pencacahan yang menentukan jenis setiap titik yang sesuai dalam larik pts. |
-| fillMode | FillMode | AFillMode pencacahan yang menentukan bagaimana interior bentuk dalam hal iniGraphicsPath diisi. |
+| pts | Point[] | Sebuah array struktur Point yang mendefinisikan koordinat titik-titik yang membentuk GraphicsPath ini. |
+| tipe | Byte[] | Sebuah array elemen enumerasi PathPointType yang menentukan tipe setiap titik yang bersesuaian dalam array pts. |
+| fillMode | FillMode | Sebuah enumerasi FillMode yang menentukan bagaimana interior bentuk dalam GraphicsPath ini diisi. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../../system.drawing/point/)
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

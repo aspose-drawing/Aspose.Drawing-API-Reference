@@ -1,27 +1,27 @@
 ---
-title: HatchBrush.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: HatchBrush metode. Membuat salinan persis dari iniHatchBrush objek.
+title: "HatchBrush.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode HatchBrush. Membuat salinan persis dari objek HatchBrush ini."
 type: docs
 weight: 50
 url: /id/net/system.drawing.drawing2d/hatchbrush/clone/
 ---
 ## HatchBrush.Clone method
 
-Membuat salinan persis dari iniHatchBrush objek.
+Membuat salinan persis dari objek HatchBrush ini.
 
 ```csharp
 public override object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuHatchBrush metode ini membuat, dilemparkan sebagai objek.
+HatchBrush yang dibuat oleh metode ini, dikast sebagai objek.
 
-### Lihat juga
+### Lihat Juga
 
 * class [HatchBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../hatchbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

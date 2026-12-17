@@ -1,27 +1,27 @@
 ---
-title: Color.DarkSlateGray
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF2F4F4F.
+title: "Color.DarkSlateGray"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF2F4F4F"
 type: docs
 weight: 360
 url: /id/net/system.drawing/color/darkslategray/
 ---
 ## Color.DarkSlateGray property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FF2F4F4F.
+Mendapatkan warna yang didefinisikan oleh sistem dengan nilai ARGB #FF2F4F4F.
 
 ```csharp
 public static Color DarkSlateGray { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

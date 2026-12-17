@@ -1,23 +1,23 @@
 ---
-title: EncoderParameter.NumberOfValues
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: EncoderParameter Properti. Mendapat jumlah elemen dalam larik nilai yang disimpan di dalamnyaEncoderParameter objek.
+title: "EncoderParameter.NumberOfValues"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti EncoderParameter. Mendapatkan jumlah elemen dalam array nilai yang disimpan dalam objek EncoderParameter ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing.imaging/encoderparameter/numberofvalues/
 ---
 ## EncoderParameter.NumberOfValues property
 
-Mendapat jumlah elemen dalam larik nilai yang disimpan di dalamnyaEncoderParameter objek.
+Mendapatkan jumlah elemen dalam array nilai yang disimpan dalam objek EncoderParameter ini.
 
 ```csharp
 public int NumberOfValues { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 

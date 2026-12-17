@@ -1,28 +1,28 @@
 ---
-title: Pens.NavajoWhite
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat navajo putihPen .
+title: "Pens.NavajoWhite"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen navajo white"
 type: docs
 weight: 950
 url: /id/net/system.drawing/pens/navajowhite/
 ---
 ## Pens.NavajoWhite property
 
-Mendapat navajo putihPen .
+Mendapatkan Pen putih navajo.
 
 ```csharp
 public static Pen NavajoWhite { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Warna putih navajoPen .
+Pen navajo white.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

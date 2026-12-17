@@ -1,28 +1,28 @@
 ---
-title: Pens.DeepPink
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan warna merah muda yang dalamPen .
+title: "Pens.DeepPink"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen merah jambu pekat"
 type: docs
 weight: 390
 url: /id/net/system.drawing/pens/deeppink/
 ---
 ## Pens.DeepPink property
 
-Mendapatkan warna merah muda yang dalamPen .
+Mendapatkan pena merah muda dalam.
 
 ```csharp
 public static Pen DeepPink { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Merah muda yang dalamPen .
+Pen merah jambu pekat.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

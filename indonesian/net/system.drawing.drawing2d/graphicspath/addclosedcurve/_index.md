@@ -1,50 +1,50 @@
 ---
-title: GraphicsPath.AddClosedCurve
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan kurva tertutup ke jalur ini. Kurva kardinal spline digunakan karena kurva melewati setiap titik dalam larik.
+title: "GraphicsPath.AddClosedCurve"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan kurva tertutup ke jalur ini. Kurva spline kardinal digunakan karena kurva melewati setiap titik dalam array."
 type: docs
 weight: 100
 url: /id/net/system.drawing.drawing2d/graphicspath/addclosedcurve/
 ---
 ## AddClosedCurve(PointF[]) {#addclosedcurve}
 
-Menambahkan kurva tertutup ke jalur ini. Kurva kardinal spline digunakan karena kurva melewati setiap titik dalam larik.
+Menambahkan kurva tertutup ke jalur ini. Kurva spline kardinal digunakan karena kurva melewati setiap titik dalam array.
 
 ```csharp
 public void AddClosedCurve(PointF[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Sebuah array dariPointF struktur yang mewakili titik-titik yang menentukan kurva. |
+| titik | PointF[] | Array dari struktur PointF yang mewakili titik-titik yang mendefinisikan kurva. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddClosedCurve(PointF[], float) {#addclosedcurve_1}
 
-Menambahkan kurva tertutup ke jalur ini. Kurva kardinal spline digunakan karena kurva melewati setiap titik dalam larik.
+Menambahkan kurva tertutup ke jalur ini. Kurva spline kardinal digunakan karena kurva melewati setiap titik dalam array.
 
 ```csharp
 public void AddClosedCurve(PointF[] points, float tension)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Array struktur PointF yang mewakili titik-titik yang menentukan kurva. |
-| tension | Single | Nilai antara dari 0 hingga 1 yang menentukan jumlah lengkungan kurva di antara titik, dengan 0 sebagai kurva terkecil (sudut tertajam) dan 1 sebagai kurva terhalus. |
+| titik | PointF[] | Array dari struktur PointF yang mewakili titik-titik yang mendefinisikan kurva. |
+| tension | Single | Nilai antara 0 hingga 1 yang menentukan seberapa banyak kurva melengkung di antara titik, dengan 0 menjadi kurva terkecil (sudut paling tajam) dan 1 menjadi kurva paling halus. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

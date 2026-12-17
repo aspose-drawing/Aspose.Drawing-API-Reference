@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.First
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: CharacterRange Properti. Mendapat atau mengatur posisi string dari karakter pertama iniCharacterRange .
+title: "CharacterRange.First"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti CharacterRange. Mendapatkan atau mengatur posisi dalam string dari karakter pertama pada CharacterRange ini."
 type: docs
 weight: 20
 url: /id/net/system.drawing/characterrange/first/
 ---
 ## CharacterRange.First property
 
-Mendapat atau mengatur posisi string dari karakter pertama iniCharacterRange .
+Mendapatkan atau mengatur posisi dalam string dari karakter pertama pada CharacterRange ini.
 
 ```csharp
 public int First { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Posisi pertama iniCharacterRange .
+Posisi pertama dari CharacterRange ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [CharacterRange](../)
-* ruang nama [System.Drawing](../../characterrange/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

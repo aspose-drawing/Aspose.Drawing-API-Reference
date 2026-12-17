@@ -1,23 +1,23 @@
 ---
-title: Rectangle.Y
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle Properti. Mendapat atau menyetel koordinat y sudut kiri atas struktur Persegi Panjang ini.
+title: "Rectangle.Y"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Rectangle. Mendapatkan atau mengatur koordinat‑y dari sudut kiri atas struktur Rectangle ini."
 type: docs
 weight: 200
 url: /id/net/system.drawing/rectangle/y/
 ---
 ## Rectangle.Y property
 
-Mendapat atau menyetel koordinat y sudut kiri atas struktur Persegi Panjang ini.
+Menampilkan atau mengatur koordinat y dari sudut kiri atas struktur Rectangle ini.
 
 ```csharp
 public int Y { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

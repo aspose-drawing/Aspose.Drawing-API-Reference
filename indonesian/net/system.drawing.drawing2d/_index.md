@@ -1,56 +1,55 @@
 ---
-title: System.Drawing.Drawing2D
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ItuDrawing2D namespace menyediakan fungsionalitas grafik dua dimensi dan vektor lanjutan.
+title: "System.Drawing.Drawing2D"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Namespace Drawing2D menyediakan fungsionalitas grafis dua dimensi lanjutan dan vektor."
 type: docs
 weight: 30
 url: /id/net/system.drawing.drawing2d/
 ---
-ItuDrawing2D namespace menyediakan fungsionalitas grafik dua dimensi dan vektor lanjutan.
+Namespace Drawing2D menyediakan fungsionalitas grafis vektor dan dua dimensi lanjutan.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Description |
 | --- | --- |
-| [AdjustableArrowCap](./adjustablearrowcap/) | Mewakili tutup garis berbentuk panah yang dapat disesuaikan. Kelas ini tidak dapat diwariskan. |
-| [Blend](./blend/) | Menentukan pola campuran untuk aLinearGradientBrush object. Kelas ini tidak dapat diwariskan. |
-| [ColorBlend](./colorblend/) | Mendefinisikan susunan warna dan posisi yang digunakan untuk menginterpolasi pencampuran warna dalam gradien multiwarna. Kelas ini tidak dapat diwariskan. |
-| [CustomLineCap](./customlinecap/) | Merangkum batas garis yang ditentukan pengguna khusus. |
-| [GraphicsContainer](./graphicscontainer/) | Mewakili data internal wadah grafik. Kelas ini digunakan saat menyimpan statusGraphics objek menggunakanBeginContainer DanEndContainer metode. Kelas ini tidak dapat diwariskan. |
-| [GraphicsPath](./graphicspath/) | Merupakan rangkaian garis dan kurva yang terhubung. |
-| [GraphicsPathIterator](./graphicspathiterator/) | Memberikan kemampuan untuk melakukan iterasi melalui subpath di aGraphicsPath dan uji jenis bentuk yang terdapat di setiap subpath. Kelas ini tidak dapat diwariskan. |
-| [GraphicsState](./graphicsstate/) | Mewakili status a[`Graphics`](../system.drawing/graphics/) obyek. Objek ini dikembalikan oleh panggilan ke metode Simpan. Kelas ini tidak dapat diwariskan. |
-| [HatchBrush](./hatchbrush/) | Menentukan sikat persegi panjang dengan gaya penetasan, warna latar depan, dan warna latar belakang. Kelas ini tidak dapat diwariskan. |
-| [LinearGradientBrush](./lineargradientbrush/) | Merangkum aBrush dengan gradien linier. Kelas ini tidak dapat diwariskan. |
-| [Matrix](./matrix/) | Merangkum matriks affine 3-kali-3 yang mewakili transformasi geometris. Kelas ini tidak dapat diwariskan. |
-| [NamespaceDoc](./namespacedoc/) | ItuDrawing2D namespace menyediakan fungsionalitas grafik dua dimensi dan vektor lanjutan. |
-| [PathData](./pathdata/) | Berisi data grafis yang menyusun aGraphicsPath obyek. Kelas ini tidak dapat diwariskan. |
-| [PathGradientBrush](./pathgradientbrush/) | Merangkum aBrush benda yang mengisi interior aGraphicsPath objek dengan gradien. Kelas ini tidak dapat diwariskan. |
-| [RegionData](./regiondata/) | Merangkum data yang membentuk aRegion obyek. Kelas ini tidak dapat diwariskan. |
-## Pencacahan
+| [AdjustableArrowCap](./adjustablearrowcap/) | Mewakili penutup garis berbentuk panah yang dapat disesuaikan. Kelas ini tidak dapat diwarisi. |
+| [Blend](./blend/) | Mendefinisikan pola pencampuran untuk objek LinearGradientBrush. Kelas ini tidak dapat diwariskan. |
+| [ColorBlend](./colorblend/) | Mendefinisikan array warna dan posisi yang digunakan untuk menginterpolasi pencampuran warna dalam gradien multiwarna. Kelas ini tidak dapat diwariskan. |
+| [CustomLineCap](./customlinecap/) | Mengkapsulkan penutup garis khusus yang didefinisikan pengguna. |
+| [GraphicsContainer](./graphicscontainer/) | Mewakili data internal dari sebuah kontainer grafis. Kelas ini digunakan saat menyimpan keadaan objek Graphics menggunakan metode BeginContainer dan EndContainer. Kelas ini tidak dapat diwariskan. |
+| [GraphicsPath](./graphicspath/) | Mewakili serangkaian garis dan kurva yang terhubung. |
+| [GraphicsPathIterator](./graphicspathiterator/) | Memberikan kemampuan untuk mengiterasi subpath dalam GraphicsPath dan menguji jenis bentuk yang terdapat di setiap subpath. Kelas ini tidak dapat diwariskan. |
+| [GraphicsState](./graphicsstate/) | Mewakili keadaan sebuah objek [`Graphics`](../system.drawing/graphics/). Objek ini dikembalikan oleh pemanggilan metode Save. Kelas ini tidak dapat diwariskan. |
+| [HatchBrush](./hatchbrush/) | Mendefinisikan kuas persegi panjang dengan gaya hatch, warna latar depan, dan warna latar belakang. Kelas ini tidak dapat diwarisi. |
+| [LinearGradientBrush](./lineargradientbrush/) | Mengkapsulkan Brush dengan gradien linier. Kelas ini tidak dapat diwariskan. |
+| [Matrix](./matrix/) | Mengkapsulkan matriks afine 3x3 yang mewakili transformasi geometris. Kelas ini tidak dapat diwariskan. |
+| [PathData](./pathdata/) | Berisi data grafis yang membentuk objek GraphicsPath. Kelas ini tidak dapat diwariskan. |
+| [PathGradientBrush](./pathgradientbrush/) | Mengkapsulkan objek Brush yang mengisi interior objek GraphicsPath dengan gradien. Kelas ini tidak dapat diwariskan. |
+| [RegionData](./regiondata/) | Mengkapsulkan data yang membentuk objek Region. Kelas ini tidak dapat diwariskan. |
+## Enumerasi
 
-| Pencacahan | Keterangan |
+| Enumerasi | Description |
 | --- | --- |
-| [CombineMode](./combinemode/) | Menentukan bagaimana daerah kliping yang berbeda dapat digabungkan. |
+| [CombineMode](./combinemode/) | Menentukan bagaimana wilayah pemotongan yang berbeda dapat digabungkan. |
 | [CompositingMode](./compositingmode/) | Menentukan bagaimana warna sumber digabungkan dengan warna latar belakang. |
-| [CompositingQuality](./compositingquality/) | Menentukan tingkat kualitas untuk digunakan selama pengomposisian. |
-| [CoordinateSpace](./coordinatespace/) | Menentukan sistem yang akan digunakan saat mengevaluasi koordinat. |
-| [DashCap](./dashcap/) | Menentukan jenis bentuk grafik untuk digunakan pada kedua ujung setiap tanda hubung dalam garis putus-putus. |
-| [DashStyle](./dashstyle/) | Menentukan gaya garis putus-putus yang digambar dengan aPen objek. |
+| [CompositingQuality](./compositingquality/) | Menentukan tingkat kualitas yang digunakan selama komposit. |
+| [CoordinateSpace](./coordinatespace/) | Menentukan sistem yang digunakan saat mengevaluasi koordinat. |
+| [DashCap](./dashcap/) | Menentukan jenis bentuk grafis yang digunakan pada kedua ujung setiap segmen pada garis putus-putus. |
+| [DashStyle](./dashstyle/) | Menentukan gaya garis putus-putus yang digambar dengan objek Pen. |
 | [FillMode](./fillmode/) | Menentukan bagaimana interior jalur tertutup diisi. |
-| [FlushIntention](./flushintention/) | Menentukan apakah perintah dalam tumpukan grafik segera dihentikan (dibilas) atau dijalankan sesegera mungkin. |
-| [HatchStyle](./hatchstyle/) | Menentukan pola berbeda yang tersedia untukHatchBrush objek. |
-| [InterpolationMode](./interpolationmode/) | Pencacahan InterpolationMode menentukan algoritme yang digunakan saat gambar diskalakan atau diputar. |
+| [FlushIntention](./flushintention/) | Menentukan apakah perintah dalam tumpukan grafis dihentikan (dibersihkan) segera atau dijalankan sesegera mungkin. |
+| [HatchStyle](./hatchstyle/) | Menentukan pola berbeda yang tersedia untuk objek HatchBrush. |
+| [InterpolationMode](./interpolationmode/) | The InterpolationMode enumeration specifies the algorithm that is used when images are scaled or rotated. |
 | [LinearGradientMode](./lineargradientmode/) | Menentukan arah gradien linier. |
-| [LineCap](./linecap/) | Menentukan gaya tutup yang tersedia yang dapat digunakan objek Pena untuk mengakhiri garis. |
-| [LineJoin](./linejoin/) | Menentukan cara menggabungkan segmen garis atau kurva berurutan dalam gambar (subjalur) yang terdapat dalam objek GraphicsPath. |
-| [MatrixOrder](./matrixorder/) | Menentukan urutan operasi transformasi matriks. |
-| [PathPointType](./pathpointtype/) | Menentukan jenis titik di aGraphicsPath objek. |
-| [PenAlignment](./penalignment/) | Menentukan perataan aPen objek dalam kaitannya dengan garis teoretis dengan lebar nol. |
-| [PenType](./pentype/) | Menentukan jenis isian yang digunakan objek Pena untuk mengisi garis. |
-| [PixelOffsetMode](./pixeloffsetmode/) | Menentukan bagaimana piksel diimbangi selama rendering. |
-| [SmoothingMode](./smoothingmode/) | Menentukan apakah penghalusan (antialiasing) diterapkan pada garis dan kurva serta tepi area yang terisi. |
-| [WarpMode](./warpmode/) | Menentukan jenis transformasi warp yang diterapkan di aWarp metode. |
-| [WrapMode](./wrapmode/) | Menentukan bagaimana tekstur atau gradien disusun saat lebih kecil dari area yang diisi. |
+| [LineCap](./linecap/) | Specifies the available cap styles with which a Pen object can end a line. |
+| [LineJoin](./linejoin/) | Specifies how to join consecutive line or curve segments in a figure (subpath) contained in a GraphicsPath object. |
+| [MatrixOrder](./matrixorder/) | Menentukan urutan untuk operasi transformasi matriks. |
+| [PathPointType](./pathpointtype/) | Menentukan jenis titik dalam objek GraphicsPath. |
+| [PenAlignment](./penalignment/) | Menentukan perataan objek Pen relatif terhadap garis teoretis dengan lebar nol. |
+| [PenType](./pentype/) | Menentukan jenis isian yang digunakan objek Pen untuk mengisi garis. |
+| [PixelOffsetMode](./pixeloffsetmode/) | Menentukan bagaimana piksel di-offset selama proses rendering. |
+| [SmoothingMode](./smoothingmode/) | Menentukan apakah smoothing (antialiasing) diterapkan pada garis, kurva, dan tepi area yang diisi. |
+| [WarpMode](./warpmode/) | Menyatakan jenis transformasi warp yang diterapkan dalam metode Warp. |
+| [WrapMode](./wrapmode/) | Menentukan bagaimana tekstur atau gradien ditata ubin ketika lebih kecil dari area yang diisi. |
 
 

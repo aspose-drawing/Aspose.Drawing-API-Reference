@@ -1,78 +1,78 @@
 ---
-title: Metafile.GetMetafileHeader
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile metode. MengembalikanMetafileHeader terkait dengan yang ditentukanMetafile .
+title: "Metafile.GetMetafileHeader"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metafile metode. Mengembalikan MetafileHeader yang terkait dengan Metafile yang ditentukan."
 type: docs
 weight: 160
 url: /id/net/system.drawing.imaging/metafile/getmetafileheader/
 ---
 ## GetMetafileHeader(Stream) {#getmetafileheader}
 
-MengembalikanMetafileHeader terkait dengan yang ditentukanMetafile .
+Mengembalikan MetafileHeader yang terkait dengan Metafile yang ditentukan.
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(Stream stream)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| stream | Stream | AStream berisiMetafile untuk mana header diambil. |
+| aliran | Aliran | Sebuah Stream yang berisi Metafile untuk mana header diambil. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuMetafileHeader terkait dengan yang ditentukanMetafile .
+MetafileHeader yang terkait dengan Metafile yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader(string) {#getmetafileheader_1}
 
-MengembalikanMetafileHeader terkait dengan yang ditentukanMetafile .
+Mengembalikan MetafileHeader yang terkait dengan Metafile yang ditentukan.
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(string fileName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| fileName | String | AString yang berisi nama dariMetafile untuk mana header diambil. |
+| fileName | String | Sebuah String yang berisi nama Metafile untuk mana header diambil. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuMetafileHeader terkait dengan yang ditentukanMetafile .
+MetafileHeader yang terkait dengan Metafile yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader()
 
-MengembalikanMetafileHeader terkait dengan iniMetafile .
+Mengembalikan MetafileHeader yang terkait dengan Metafile ini.
 
 ```csharp
 public MetafileHeader GetMetafileHeader()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuMetafileHeader terkait dengan iniMetafile.
+MetafileHeader yang terkait dengan Metafile ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

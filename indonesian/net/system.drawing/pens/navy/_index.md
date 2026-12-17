@@ -1,28 +1,28 @@
 ---
-title: Pens.Navy
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat angkatan lautPen .
+title: "Pens.Navy"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen navy"
 type: docs
 weight: 960
 url: /id/net/system.drawing/pens/navy/
 ---
 ## Pens.Navy property
 
-Mendapat angkatan lautPen .
+Mendapatkan Pen biru tua.
 
 ```csharp
 public static Pen Navy { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Angkatan LautPen .
+Pen navy.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

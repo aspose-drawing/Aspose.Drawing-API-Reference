@@ -1,27 +1,27 @@
 ---
-title: Color.Tan
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFD2B48C.
+title: "Color.Tan"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem dengan nilai ARGB FFD2B48C"
 type: docs
 weight: 1300
 url: /id/net/system.drawing/color/tan/
 ---
 ## Color.Tan property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFD2B48C.
+Mendapatkan warna yang didefinisikan sistem yang memiliki nilai ARGB #FFD2B48C.
 
 ```csharp
 public static Color Tan { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

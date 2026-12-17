@@ -1,32 +1,32 @@
 ---
-title: Size.op_Explicit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. Mengonversi yang ditentukanSize ke aPoint .
+title: "Size.op_Explicit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Mengonversi Size yang ditentukan menjadi Point."
 type: docs
 weight: 170
 url: /id/net/system.drawing/size/op_explicit/
 ---
 ## Size Explicit operator
 
-Mengonversi yang ditentukanSize ke aPoint .
+Mengonversi Size yang ditentukan menjadi Point.
 
 ```csharp
 public static explicit operator Point(Size size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| size | Size | ItuSize untuk mengubah. |
+| ukuran | Ukuran | Size yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuPoint struktur yang dikonversi oleh operator ini.
+Struktur Point yang menjadi hasil konversi operator ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

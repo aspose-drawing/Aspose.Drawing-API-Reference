@@ -1,23 +1,23 @@
 ---
-title: Matrix.IsInvertible
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix Properti. Mendapat nilai yang menunjukkan apakah Matriks ini dapat dibalik.
+title: "Matrix.IsInvertible"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Matrix. Mendapatkan nilai yang menunjukkan apakah Matrix ini dapat diinvers."
 type: docs
 weight: 40
 url: /id/net/system.drawing.drawing2d/matrix/isinvertible/
 ---
 ## Matrix.IsInvertible property
 
-Mendapat nilai yang menunjukkan apakah Matriks ini dapat dibalik.
+Mendapatkan nilai yang menunjukkan apakah Matrix ini dapat dibalik.
 
 ```csharp
 public bool IsInvertible { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

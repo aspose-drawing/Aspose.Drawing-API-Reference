@@ -1,200 +1,200 @@
 ---
-title: Icon.Icon
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Icon konstruktor. Menginisialisasi instance baru dariIcon kelas dari nama file yang ditentukan.
+title: "Icon.Icon"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor Icon. Menginisialisasi instance baru dari kelas Icon dari nama file yang ditentukan"
 type: docs
 weight: 10
 url: /id/net/system.drawing/icon/icon/
 ---
 ## Icon(string) {#constructor_5}
 
-Menginisialisasi instance baru dari[`Icon`](../) kelas dari nama file yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Icon`](../) dari nama file yang ditentukan.
 
 ```csharp
 public Icon(string fileName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| fileName | String | File untuk memuatIcon dari. |
+| fileName | String | File untuk memuat Icon. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream) {#constructor_2}
 
-Menginisialisasi instance baru dari[`Icon`](../) kelas dari aliran data yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Icon`](../) dari aliran data yang ditentukan.
 
 ```csharp
 public Icon(Stream stream)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| stream | Stream | Aliran data untuk memuatIcon. |
+| aliran | Aliran | Aliran data dari mana Icon dimuat. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, Size) {#constructor_7}
 
-Menginisialisasi instance baru dari[`Icon`](../) kelas ukuran yang ditentukan dari file yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Icon`](../) dengan ukuran yang ditentukan dari file yang ditentukan.
 
 ```csharp
 public Icon(string fileName, Size size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | fileName | String | Nama dan jalur ke file yang berisi data ikon. |
-| size | Size | Ukuran ikon yang diinginkan. |
+| ukuran | Ukuran | Ukuran yang diinginkan dari ikon. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, Size) {#constructor_1}
 
-Menginisialisasi instance baru dari[`Icon`](../) kelas dan berupaya menemukan versi ikon yang cocok dengan ukuran yang diminta.
+Menginisialisasi instance baru dari kelas [`Icon`](../) dan mencoba menemukan versi ikon yang cocok dengan ukuran yang diminta.
 
 ```csharp
 public Icon(Icon original, Size size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| original | Icon | ItuIcon dari mana memuat ikon berukuran baru. |
-| size | Size | ASizestruktur yang menentukan tinggi dan lebar yang baruIcon. |
+| original | Icon | Icon yang digunakan untuk memuat ikon berukuran baru. |
+| ukuran | Ukuran | Struktur Size yang menentukan tinggi dan lebar Icon baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Type, string) {#constructor_8}
 
-Menginisialisasi instance baru dari[`Icon`](../) kelas dari sumber daya di rakitan yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Icon`](../) dari sumber daya dalam assembly yang ditentukan.
 
 ```csharp
 public Icon(Type type, string resource)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| type | Type | AType yang menentukan rakitan tempat mencari sumber daya. |
-| resource | String | Nama resource yang akan dimuat. |
+| tipe | Tipe | Tipe yang menentukan assembly tempat mencari sumber daya. |
+| sumber daya | String | Nama sumber daya yang akan dimuat. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, Size) {#constructor_4}
 
-Menginisialisasi instance baru dari[`Icon`](../) kelas ukuran yang ditentukan dari aliran yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Icon`](../) dengan ukuran yang ditentukan dari aliran yang ditentukan.
 
 ```csharp
 public Icon(Stream stream, Size size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| stream | Stream | Aliran yang berisi data ikon. |
-| size | Size | Ukuran ikon yang diinginkan. |
+| aliran | Aliran | Aliran yang berisi data ikon. |
+| ukuran | Ukuran | Ukuran yang diinginkan dari ikon. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, int, int) {#constructor_6}
 
-Menginisialisasi instance baru dari[`Icon`](../) kelas dengan lebar dan tinggi yang ditentukan dari file yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Icon`](../) dengan lebar dan tinggi yang ditentukan dari file yang ditentukan.
 
 ```csharp
 public Icon(string fileName, int width, int height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| fileName | String | Nama dan path ke file yang berisiIcon data. |
-| width | Int32 | Lebar yang diinginkan dariIcon. |
-| height | Int32 | Ketinggian yang diinginkan dariIcon. |
+| fileName | String | Nama dan jalur ke file yang berisi data Icon. |
+| lebar | Int32 | Lebar yang diinginkan untuk Icon. |
+| tinggi | Int32 | Tinggi yang diinginkan untuk Icon. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, int, int) {#constructor}
 
-Menginisialisasi instance baru dari[`Icon`](../) kelas dan berupaya menemukan versi ikon yang cocok dengan ukuran yang diminta..
+Menginisialisasi instance baru dari kelas [`Icon`](../) dan berusaha menemukan versi ikon yang cocok dengan ukuran yang diminta.
 
 ```csharp
 public Icon(Icon original, int width, int height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| original | Icon | Ikon untuk memuat ukuran yang berbeda. |
-| width | Int32 | Lebar ikon baru. |
-| height | Int32 | Ketinggian ikon baru. |
+| original | Icon | Ikon yang akan dimuat dengan ukuran yang berbeda. |
+| lebar | Int32 | Lebar ikon baru. |
+| tinggi | Int32 | Tinggi ikon baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, int, int) {#constructor_3}
 
-Menginisialisasi instance baru dari[`Icon`](../) kelas dari aliran data yang ditentukan dan dengan lebar dan tinggi yang ditentukan.
+Menginisialisasi instance baru dari kelas [`Icon`](../) dari aliran data yang ditentukan dengan lebar dan tinggi yang ditentukan.
 
 ```csharp
 public Icon(Stream stream, int width, int height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| stream | Stream | Aliran data untuk memuat ikon. |
-| width | Int32 | Lebar, dalam piksel, ikon. |
-| height | Int32 | Ketinggian, dalam piksel, ikon. |
+| aliran | Aliran | Aliran data yang akan dimuat ikonnya. |
+| lebar | Int32 | Lebar ikon, dalam piksel. |
+| tinggi | Int32 | Tinggi ikon, dalam piksel. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

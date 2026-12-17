@@ -1,32 +1,32 @@
 ---
-title: Size.op_Equality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. Menguji apakah duaSize strukturnya sama.
+title: "Size.op_Equality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Menguji apakah dua struktur Size sama."
 type: docs
 weight: 160
 url: /id/net/system.drawing/size/op_equality/
 ---
 ## Size Equality operator
 
-Menguji apakah duaSize strukturnya sama.
+Menguji apakah dua struktur Size sama.
 
 ```csharp
 public static bool operator ==(Size sz1, Size sz2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sz1 | Size | ItuSize struktur di sisi kiri operator kesetaraan. |
-| sz2 | Size | ItuSize struktur di sebelah kanan operator kesetaraan. |
+| sz1 | Ukuran | Struktur Size di sisi kiri operator kesamaan. |
+| sz2 | Ukuran | Struktur Size di sebelah kanan operator kesetaraan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar jika*sz1* Dan*sz2* memiliki lebar dan tinggi yang sama; jika tidak, salah.
+true jika *sz1* dan *sz2* memiliki lebar dan tinggi yang sama; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

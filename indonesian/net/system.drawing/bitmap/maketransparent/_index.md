@@ -1,51 +1,51 @@
 ---
-title: Bitmap.MakeTransparent
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap metode. Membuat warna yang ditentukan transparan untuk iniBitmap .
+title: "Bitmap.MakeTransparent"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Bitmap. Membuat warna yang ditentukan menjadi transparan untuk Bitmap ini"
 type: docs
 weight: 140
 url: /id/net/system.drawing/bitmap/maketransparent/
 ---
 ## MakeTransparent() {#maketransparent}
 
-Membuat warna yang ditentukan transparan untuk iniBitmap .
+Membuat warna yang ditentukan menjadi transparan untuk Bitmap ini.
 
 ```csharp
 public void MakeTransparent()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MakeTransparent(Color) {#maketransparent_1}
 
-Membuat warna yang ditentukan transparan untuk iniBitmap .
+Membuat warna yang ditentukan menjadi transparan untuk Bitmap ini.
 
 ```csharp
 public void MakeTransparent(Color transparentColor)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| transparentColor | Color | ItuColor struktur yang mewakili warna untuk membuat transparan. |
+| transparentColor | Color | Struktur Color yang mewakili warna yang akan dibuat transparan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | Format gambar dariBitmap adalah format ikon. |
+| InvalidOperationException | Format gambar Bitmap adalah format ikon. |
 | Exception | Operasi gagal. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

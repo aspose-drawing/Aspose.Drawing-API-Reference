@@ -1,14 +1,14 @@
 ---
-title: Class Metafile
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Imaging.Metafile kelas. Mendefinisikan grafik metafile. Sebuah metafile berisi catatan yang menggambarkan urutan operasi grafik yang dapat direkam dibangun dan diputar ulang ditampilkan. Kelas ini tidak dapat diwariskan.
+title: "Kelas Metafile"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Imaging.Metafile. Mendefinisikan metafile grafis. Sebuah metafile berisi record yang menggambarkan urutan operasi grafis yang dapat direkam, dibangun, dan diputar kembali ditampilkan. Kelas ini tidak dapat diwariskan"
 type: docs
-weight: 800
+weight: 790
 url: /id/net/system.drawing.imaging/metafile/
 ---
 ## Metafile class
 
-Mendefinisikan grafik metafile. Sebuah metafile berisi catatan yang menggambarkan urutan operasi grafik yang dapat direkam (dibangun) dan diputar ulang (ditampilkan). Kelas ini tidak dapat diwariskan.
+Mendefinisikan sebuah metafile grafis. Sebuah metafile berisi record yang menggambarkan urutan operasi grafis yang dapat direkam (dibuat) dan diputar kembali (ditampilkan). Kelas ini tidak dapat diwariskan.
 
 ```csharp
 public sealed class Metafile : Image
@@ -16,67 +16,67 @@ public sealed class Metafile : Image
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Metafile](metafile/#constructor_2)(Stream) | Menginisialisasi instance baru dari`Metafile` kelas dari aliran data yang ditentukan. |
-| [Metafile](metafile/#constructor_6)(string) | Menginisialisasi instance baru dari`Metafile` kelas dari nama file yang ditentukan. |
-| [Metafile](metafile/#constructor)(IntPtr, bool) | Menginisialisasi instance baru dari`Metafile` kelas dari pegangan yang ditentukan. |
-| [Metafile](metafile/#constructor_1)(IntPtr, EmfType) | Menginisialisasi instance baru dari`Metafile` kelas dari pegangan yang ditentukan ke konteks perangkat danEmfTypepencacahan yang menentukan format dariMetafile . |
-| [Metafile](metafile/#constructor_3)(Stream, IntPtr) | Menginisialisasi instance baru dari`Metafile` kelas dari aliran data yang ditentukan dan pegangan Windows ke konteks perangkat. /&gt;. |
-| [Metafile](metafile/#constructor_7)(string, IntPtr) | Menginisialisasi instance baru dari`Metafile` kelas dari nama file yang ditentukan. |
-| [Metafile](metafile/#constructor_4)(Stream, IntPtr, EmfType) | Menginisialisasi instance baru dari`Metafile` kelas dari aliran data yang ditentukan , pegangan Windows ke konteks perangkat, danEmfType enumeration yang menentukan format fileMetafile . |
-| [Metafile](metafile/#constructor_5)(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) | Menginisialisasi instance baru dari`Metafile` kelas dari aliran data yang ditentukan , pegangan Windows ke konteks perangkat, danEmfType enumeration yang menentukan format fileMetafile . |
+| [Metafile](metafile/#constructor_2)(Stream) | Menginisialisasi instance baru dari kelas `Metafile` dari aliran data yang ditentukan. |
+| [Metafile](metafile/#constructor_6)(string) | Menginisialisasi instance baru dari kelas `Metafile` dari nama file yang ditentukan. |
+| [Metafile](metafile/#constructor)(IntPtr, bool) | Menginisialisasi instance baru dari kelas `Metafile` dari handle yang ditentukan. |
+| [Metafile](metafile/#constructor_1)(IntPtr, EmfType) | Menginisialisasi instance baru dari kelas `Metafile` dari handle yang ditentukan ke konteks perangkat dan enumerasi EmfType yang menentukan format Metafile. |
+| [Metafile](metafile/#constructor_3)(Stream, IntPtr) | Menginisialisasi instance baru dari kelas `Metafile` dari aliran data yang ditentukan dan Windows handle ke konteks perangkat. /&gt;. |
+| [Metafile](metafile/#constructor_7)(string, IntPtr) | Menginisialisasi instance baru dari kelas `Metafile` dari nama file yang ditentukan. |
+| [Metafile](metafile/#constructor_4)(Stream, IntPtr, EmfType) | Menginisialisasi instance baru dari kelas `Metafile` dari aliran data yang ditentukan, Windows handle ke konteks perangkat, dan enumerasi EmfType yang menentukan format Metafile. |
+| [Metafile](metafile/#constructor_5)(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) | Menginisialisasi instance baru dari kelas `Metafile` dari aliran data yang ditentukan, Windows handle ke konteks perangkat, dan enumerasi EmfType yang menentukan format Metafile. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Flags](../../system.drawing/image/flags/) { get; } | Mendapat bilangan bulat yang mewakili kombinasi bitwise dari[`ImageFlags`](../imageflags/) untuk Gambar ini. |
-| override [FrameDimensionsList](../../system.drawing.imaging/metafile/framedimensionslist/) { get; } | Mendapat larik GUID yang mewakili dimensi bingkai di dalamnyaImage . |
-| override [Height](../../system.drawing.imaging/metafile/height/) { get; } | Mendapat tinggi, dalam piksel, dari iniMetafile . |
-| [HorizontalResolution](../../system.drawing/image/horizontalresolution/) { get; } | Mendapat resolusi horizontal, dalam piksel per inci, dari iniImage . |
-| override [Palette](../../system.drawing.imaging/metafile/palette/) { get; set; } | Mendapatkan atau menyetel palet warna yang digunakan untuk iniImage . |
+| [Flags](../../system.drawing/image/flags/) { get; } | Mendapatkan integer yang mewakili kombinasi bitwise dari [`ImageFlags`](../imageflags/) untuk gambar ini. |
+| override [FrameDimensionsList](../../system.drawing.imaging/metafile/framedimensionslist/) { get; } | Mendapatkan array GUID yang mewakili dimensi frame dalam Image ini. |
+| override [Height](../../system.drawing.imaging/metafile/height/) { get; } | Mendapatkan tinggi, dalam piksel, dari Metafile ini. |
+| [HorizontalResolution](../../system.drawing/image/horizontalresolution/) { get; } | Mendapatkan resolusi horizontal, dalam piksel per inci, dari Image ini. |
+| override [Palette](../../system.drawing.imaging/metafile/palette/) { get; set; } | Mendapatkan atau mengatur palet warna yang digunakan untuk Image ini. |
 | [PhysicalDimension](../../system.drawing/image/physicaldimension/) { get; } | Mendapatkan lebar dan tinggi gambar ini. |
-| override [PixelFormat](../../system.drawing.imaging/metafile/pixelformat/) { get; } | Mendapatkan format piksel untuk iniImage . |
-| override [PropertyIdList](../../system.drawing.imaging/metafile/propertyidlist/) { get; } | Mendapat ID dari item properti yang disimpan di siniImage . |
-| override [PropertyItems](../../system.drawing.imaging/metafile/propertyitems/) { get; } | Mendapat semua item properti (bagian dari metadata) yang disimpan di siniImage . |
-| override [RawFormat](../../system.drawing.imaging/metafile/rawformat/) { get; } | Mendapat format file iniImage . |
-| [Size](../../system.drawing/image/size/) { get; } | Mendapatkan lebar dan tinggi, dalam piksel, dari gambar ini. |
-| [Tag](../../system.drawing/image/tag/) { get; set; } | Mendapat atau menyetel objek yang menyediakan data tambahan tentang gambar. |
-| [VerticalResolution](../../system.drawing/image/verticalresolution/) { get; } | Mendapatkan resolusi vertikal, dalam piksel per inci, dari iniImage . |
-| override [Width](../../system.drawing.imaging/metafile/width/) { get; } | Mendapat lebar, dalam piksel, dari iniMetafile . |
+| override [PixelFormat](../../system.drawing.imaging/metafile/pixelformat/) { get; } | Mendapatkan format piksel untuk Image ini. |
+| override [PropertyIdList](../../system.drawing.imaging/metafile/propertyidlist/) { get; } | Mendapatkan ID dari item properti yang disimpan dalam Image ini. |
+| override [PropertyItems](../../system.drawing.imaging/metafile/propertyitems/) { get; } | Mendapatkan semua item properti (potongan metadata) yang disimpan dalam Image ini. |
+| override [RawFormat](../../system.drawing.imaging/metafile/rawformat/) { get; } | Mendapatkan format file dari Image ini. |
+| [Size](../../system.drawing/image/size/) { get; } | Mendapatkan lebar dan tinggi, dalam piksel, gambar ini. |
+| [Tag](../../system.drawing/image/tag/) { get; set; } | Mendapatkan atau mengatur objek yang menyediakan data tambahan tentang gambar. |
+| [VerticalResolution](../../system.drawing/image/verticalresolution/) { get; } | Mendapatkan resolusi vertikal, dalam piksel per inci, dari Image ini. |
+| override [Width](../../system.drawing.imaging/metafile/width/) { get; } | Mendapatkan lebar, dalam piksel, dari Metafile ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Clone](../../system.drawing/image/clone/)() | Membuat salinan persis dari iniImage . |
-| virtual [Dispose](../../system.drawing/image/dispose/)() | Merilis semua sumber daya yang digunakan oleh Gambar ini. |
-| [GetBounds](../../system.drawing/image/getbounds/)(ref GraphicsUnit) | Mendapatkan batas gambar dalam unit yang ditentukan. |
-| [GetFrameCount](../../system.drawing/image/getframecount/)(FrameDimension) | Mengembalikan jumlah bingkai dari dimensi yang ditentukan. |
-| [GetHenhmetafile](../../system.drawing.imaging/metafile/gethenhmetafile/)() | Mengembalikan pegangan Windows ke yang disempurnakanMetafile . |
-| [GetMetafileHeader](../../system.drawing.imaging/metafile/getmetafileheader/)() | MengembalikanMetafileHeader terkait dengan iniMetafile . |
-| override [GetPropertyItem](../../system.drawing.imaging/metafile/getpropertyitem/)(int) | Mendapat item properti yang ditentukan dari siniImage . |
-| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage/)(int, int, GetThumbnailImageAbort, IntPtr) | Mengembalikan thumbnail untuk iniImage . |
-| [PlayRecord](../../system.drawing.imaging/metafile/playrecord/)(EmfPlusRecordType, int, int, byte[]) | Memutar rekaman metafile individual. |
-| override [RemovePropertyItem](../../system.drawing.imaging/metafile/removepropertyitem/)(int) | Menghapus item properti yang ditentukan dari iniImage . |
-| override [RotateFlip](../../system.drawing.imaging/metafile/rotateflip/)(RotateFlipType) | Metode ini memutar, membalik, atau memutar dan membalikImage . |
-| [Save](../../system.drawing/image/save/)(string) | Simpan iniImageke file atau streaming yang ditentukan. |
-| [Save](../../system.drawing/image/save/)(Stream, ImageFormat) | Menyimpan gambar ini ke aliran yang ditentukan dalam format yang ditentukan. |
-| [Save](../../system.drawing/image/save/)(string, ImageFormat) | Simpan iniImage ke file yang ditentukan dalam format yang ditentukan. |
-| [Save](../../system.drawing/image/save/)(Stream, ImageCodecInfo, EncoderParameters) | Menyimpan gambar ini ke aliran yang ditentukan, dengan parameter encoder dan encoder gambar yang ditentukan. |
-| [Save](../../system.drawing/image/save/)(string, ImageCodecInfo, EncoderParameters) | Simpan iniImage ke file yang ditentukan, dengan parameter encoder dan image-encoder yang ditentukan. |
-| [SaveAdd](../../system.drawing/image/saveadd/)(EncoderParameters) | Menambahkan bingkai ke file atau aliran yang ditentukan dalam panggilan sebelumnya ke salah satu metode Image.Save(...) . Gunakan metode ini untuk menyimpan bingkai yang dipilih dari gambar multi-bingkai ke gambar multi-bingkai lainnya. |
-| [SaveAdd](../../system.drawing/image/saveadd/)(Image, EncoderParameters) | Menambahkan bingkai ke file atau aliran yang ditentukan dalam panggilan sebelumnya ke salah satu metode Image.Save(...) . |
-| [SelectActiveFrame](../../system.drawing/image/selectactiveframe/)(FrameDimension, int) | Memilih bingkai yang ditentukan oleh dimensi dan indeks. |
-| override [SetPropertyItem](../../system.drawing.imaging/metafile/setpropertyitem/)(PropertyItem) | Menyimpan item properti (bagian dari metadata) di siniImage . |
-| static [GetMetafileHeader](../../system.drawing.imaging/metafile/getmetafileheader/#getmetafileheader)(Stream) | MengembalikanMetafileHeader terkait dengan yang ditentukanMetafile . |
-| static [GetMetafileHeader](../../system.drawing.imaging/metafile/getmetafileheader/#getmetafileheader_1)(string) | MengembalikanMetafileHeader terkait dengan yang ditentukanMetafile . |
+| [Clone](../../system.drawing/image/clone/)() | Membuat salinan tepat dari Image ini. |
+| virtual [Dispose](../../system.drawing/image/dispose/)() | Melepaskan semua sumber daya yang digunakan oleh Image ini. |
+| [GetBounds](../../system.drawing/image/getbounds/)(ref GraphicsUnit) | Mendapatkan batas gambar dalam satuan yang ditentukan. |
+| [GetFrameCount](../../system.drawing/image/getframecount/)(FrameDimension) | Mengembalikan jumlah frame dari dimensi yang ditentukan. |
+| [GetHenhmetafile](../../system.drawing.imaging/metafile/gethenhmetafile/)() | Mengembalikan Windows handle ke Metafile yang ditingkatkan. |
+| [GetMetafileHeader](../../system.drawing.imaging/metafile/getmetafileheader/)() | Mengembalikan MetafileHeader yang terkait dengan Metafile ini. |
+| override [GetPropertyItem](../../system.drawing.imaging/metafile/getpropertyitem/)(int) | Mendapatkan item properti yang ditentukan dari Image ini. |
+| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage/)(int, int, GetThumbnailImageAbort, IntPtr) | Mengembalikan thumbnail untuk Image ini. |
+| [PlayRecord](../../system.drawing.imaging/metafile/playrecord/)(EmfPlusRecordType, int, int, byte[]) | Memutar sebuah rekaman metafile individu. |
+| override [RemovePropertyItem](../../system.drawing.imaging/metafile/removepropertyitem/)(int) | Menghapus item properti yang ditentukan dari Image ini. |
+| override [RotateFlip](../../system.drawing.imaging/metafile/rotateflip/)(RotateFlipType) | Metode ini memutar, membalik, atau memutar dan membalik Image. |
+| [Save](../../system.drawing/image/save/)(string) | Menyimpan Image ini ke file atau stream yang ditentukan. |
+| [Save](../../system.drawing/image/save/)(Stream, ImageFormat) | Menyimpan gambar ini ke stream yang ditentukan dalam format yang ditentukan. |
+| [Save](../../system.drawing/image/save/)(string, ImageFormat) | Menyimpan Image ini ke file yang ditentukan dalam format yang ditentukan. |
+| [Save](../../system.drawing/image/save/)(Stream, ImageCodecInfo, EncoderParameters) | Menyimpan gambar ini ke stream yang ditentukan, dengan encoder dan parameter encoder gambar yang ditentukan. |
+| [Save](../../system.drawing/image/save/)(string, ImageCodecInfo, EncoderParameters) | Menyimpan Image ini ke file yang ditentukan, dengan encoder dan parameter image-encoder yang ditentukan. |
+| [SaveAdd](../../system.drawing/image/saveadd/)(EncoderParameters) | Menambahkan sebuah frame ke file atau stream yang ditentukan dalam pemanggilan sebelumnya ke salah satu metode Image.Save(...). Gunakan metode ini untuk menyimpan frame terpilih dari gambar multi-frame ke gambar multi-frame lainnya. |
+| [SaveAdd](../../system.drawing/image/saveadd/)(Image, EncoderParameters) | Menambahkan sebuah frame ke file atau stream yang ditentukan dalam pemanggilan sebelumnya ke salah satu metode Image.Save(...). |
+| [SelectActiveFrame](../../system.drawing/image/selectactiveframe/)(FrameDimension, int) | Memilih frame yang ditentukan oleh dimensi dan indeks. |
+| override [SetPropertyItem](../../system.drawing.imaging/metafile/setpropertyitem/)(PropertyItem) | Menyimpan item properti (potongan metadata) dalam Image ini. |
+| static [GetMetafileHeader](../../system.drawing.imaging/metafile/getmetafileheader/#getmetafileheader)(Stream) | Mengembalikan MetafileHeader yang terkait dengan Metafile yang ditentukan. |
+| static [GetMetafileHeader](../../system.drawing.imaging/metafile/getmetafileheader/#getmetafileheader_1)(string) | Mengembalikan MetafileHeader yang terkait dengan Metafile yang ditentukan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../../system.drawing/image/)
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

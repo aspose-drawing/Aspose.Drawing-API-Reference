@@ -1,28 +1,28 @@
 ---
-title: Pens.WhiteSmoke
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat asap putihPen .
+title: "Pens.WhiteSmoke"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen asap putih"
 type: docs
 weight: 1390
 url: /id/net/system.drawing/pens/whitesmoke/
 ---
 ## Pens.WhiteSmoke property
 
-Mendapat asap putihPen .
+Mendapatkan Pen berwarna asap putih.
 
 ```csharp
 public static Pen WhiteSmoke { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Asap putihPen .
+Pen asap putih.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

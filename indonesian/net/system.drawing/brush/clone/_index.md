@@ -1,27 +1,27 @@
 ---
-title: Brush.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Brush metode. Saat diganti di kelas turunan buat salinan persisnyaBrush .
+title: "Brush.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Brush. Ketika dioverride dalam kelas turunan, membuat salinan persis dari Brush ini."
 type: docs
 weight: 10
 url: /id/net/system.drawing/brush/clone/
 ---
 ## Brush.Clone method
 
-Saat diganti di kelas turunan, buat salinan persisnyaBrush .
+Saat dioverride dalam kelas turunan, membuat salinan tepat dari Brush ini.
 
 ```csharp
 public abstract object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Yang baruBrush yang dibuat oleh metode ini.
+Brush baru yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../)
-* ruang nama [System.Drawing](../../brush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brush/)
+* assembly [Aspose.Drawing](../../../)
 
 

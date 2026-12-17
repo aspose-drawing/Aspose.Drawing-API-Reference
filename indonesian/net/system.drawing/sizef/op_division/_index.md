@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Division
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. MembagiSizeF oleh aSingle memproduksiSizeF .
+title: "SizeF.op_Division"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Membagi SizeF dengan Single menghasilkan SizeF"
 type: docs
 weight: 140
 url: /id/net/system.drawing/sizef/op_division/
 ---
 ## SizeF Division operator
 
-Membagi[`SizeF`](../) oleh aSingle memproduksi[`SizeF`](../) .
+Membagi [`SizeF`](../) dengan Single menghasilkan [`SizeF`](../).
 
 ```csharp
 public static SizeF operator /(SizeF left, float right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | SizeF | Jenis dividen[`SizeF`](../). |
-| right | Single | Pembagi jenisInt32. |
+| left | SizeF | Dividen berjenis [`SizeF`](../). |
+| kanan | Single | Divisor bertipe Int32. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Hasil tipe[`SizeF`](../).
+Hasil berjenis [`SizeF`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

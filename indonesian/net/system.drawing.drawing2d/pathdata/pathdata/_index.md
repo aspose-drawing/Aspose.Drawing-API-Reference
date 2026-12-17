@@ -1,7 +1,7 @@
 ---
-title: PathData.PathData
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathData konstruktor. Konstruktor default.
+title: "PathData.PathData"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor PathData. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing.drawing2d/pathdata/pathdata/
@@ -14,10 +14,10 @@ Konstruktor default.
 public PathData()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathData](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathdata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

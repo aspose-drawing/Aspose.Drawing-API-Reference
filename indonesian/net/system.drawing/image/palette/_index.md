@@ -1,28 +1,28 @@
 ---
-title: Image.Palette
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapatkan atau menyetel palet warna yang digunakan untuk iniImage .
+title: "Image.Palette"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Image properti. Mendapatkan atau mengatur palet warna yang digunakan untuk Image ini"
 type: docs
 weight: 80
 url: /id/net/system.drawing/image/palette/
 ---
 ## Image.Palette property
 
-Mendapatkan atau menyetel palet warna yang digunakan untuk iniImage .
+Mendapatkan atau mengatur palet warna yang digunakan untuk Image ini.
 
 ```csharp
 public abstract ColorPalette Palette { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColorPalette yang mewakili palet warna yang digunakan untuk iniImage.
+Sebuah ColorPalette yang mewakili palet warna yang digunakan untuk Image ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorPalette](../../../system.drawing.imaging/colorpalette/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

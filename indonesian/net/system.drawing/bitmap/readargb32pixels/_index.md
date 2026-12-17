@@ -1,27 +1,27 @@
 ---
-title: Bitmap.ReadArgb32Pixels
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap metode. Membaca piksel bitmap dalam format ARGB32 ke dalam larik yang diberikan.
+title: "Bitmap.ReadArgb32Pixels"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Bitmap. Membaca piksel bitmap dalam format ARGB32 ke dalam array yang diberikan"
 type: docs
 weight: 150
 url: /id/net/system.drawing/bitmap/readargb32pixels/
 ---
 ## Bitmap.ReadArgb32Pixels method
 
-Membaca piksel bitmap dalam format ARGB32 ke dalam larik yang diberikan.
+Membaca piksel bitmap dalam format ARGB32 ke dalam array yang diberikan.
 
 ```csharp
 public void ReadArgb32Pixels(int[] pixels)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pixels | Int32[] | Array untuk menempatkan piksel bitmap. Harus memiliki kapasitas yang cukup. |
+| piksel | Int32[] | Array untuk menampung piksel bitmap. Harus memiliki kapasitas yang cukup. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

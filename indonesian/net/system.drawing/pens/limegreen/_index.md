@@ -1,28 +1,28 @@
 ---
-title: Pens.LimeGreen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat warna hijau limauPen .
+title: "Pens.LimeGreen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen hijau limau"
 type: docs
 weight: 780
 url: /id/net/system.drawing/pens/limegreen/
 ---
 ## Pens.LimeGreen property
 
-Mendapat warna hijau limauPen .
+Mendapatkan Pen lime green.
 
 ```csharp
 public static Pen LimeGreen { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Hijau limauPen .
+Pen hijau limau.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

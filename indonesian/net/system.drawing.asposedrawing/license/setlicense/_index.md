@@ -1,0 +1,101 @@
+---
+title: "License.SetLicense"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode License. Memberi lisensi pada komponen."
+type: docs
+weight: 20
+url: /id/net/system.drawing.asposedrawing/license/setlicense/
+---
+## SetLicense(string) {#setlicense_1}
+
+Melisensikan komponen.
+
+```csharp
+public void SetLicense(string licenseName)
+```
+
+## Catatan
+
+Mencoba menemukan lisensi di lokasi berikut:
+
+1. Jalur eksplisit.
+
+2. Folder yang berisi assembly komponen Aspose.
+
+3. Folder yang berisi assembly pemanggil klien.
+
+4. Folder yang berisi assembly entri (startup).
+
+5. Sumber daya tertanam dalam assembly pemanggil klien.
+
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
+
+1. Jalur eksplisit.
+
+2. Sumber daya tertanam dalam assembly pemanggil klien.
+
+## Contoh
+
+Dalam contoh ini, akan dicoba untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi komponen, di folder yang berisi assembly pemanggil, di folder assembly entri, dan kemudian di sumber daya tersemat dari assembly pemanggil.
+
+```csharp
+[C#]
+
+License license = new License();
+license.SetLicense("MyLicense.lic");
+
+
+[Visual Basic]
+
+Dim license As License = New License
+license.SetLicense("MyLicense.lic")
+```
+
+Dapat berupa nama file lengkap atau singkat atau nama sumber daya tertanam. Gunakan string kosong untuk beralih ke mode evaluasi.
+
+### Lihat Juga
+
+* class [License](../)
+* namespace [System.Drawing.AsposeDrawing](../../license/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## SetLicense(Stream) {#setlicense}
+
+Melisensikan komponen.
+
+```csharp
+public void SetLicense(Stream stream)
+```
+
+| Parameter | Tipe | Description |
+| --- | --- | --- |
+| aliran | Aliran | Aliran yang berisi lisensi. |
+
+## Catatan
+
+Gunakan metode ini untuk memuat lisensi dari aliran.
+
+## Contoh
+
+```csharp
+[C#]
+
+License license = new License();
+license.SetLicense(myStream);
+
+
+[Visual Basic]
+
+Dim license as License = new License
+license.SetLicense(myStream)
+```
+
+### Lihat Juga
+
+* class [License](../)
+* namespace [System.Drawing.AsposeDrawing](../../license/)
+* assembly [Aspose.Drawing](../../../)
+
+

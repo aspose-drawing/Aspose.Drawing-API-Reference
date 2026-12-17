@@ -1,24 +1,24 @@
 ---
-title: SystemColors.GradientActiveCaption
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemColors Properti. Mendapat aColor struktur yang merupakan warna paling terang dalam gradien warna bilah judul jendela aktif.
+title: "SystemColors.GradientActiveCaption"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemColors. Mengembalikan struktur Color yang merupakan warna paling terang dalam gradien warna bilah judul jendela Windows yang aktif"
 type: docs
 weight: 150
 url: /id/net/system.drawing/systemcolors/gradientactivecaption/
 ---
 ## SystemColors.GradientActiveCaption property
 
-Mendapat aColor struktur yang merupakan warna paling terang dalam gradien warna bilah judul jendela aktif.
+Mendapatkan struktur Color yang merupakan warna paling terang dalam gradien warna bilah judul jendela aktif.
 
 ```csharp
 public static Color GradientActiveCaption { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* ruang nama [System.Drawing](../../systemcolors/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

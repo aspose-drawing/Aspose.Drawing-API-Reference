@@ -1,23 +1,23 @@
 ---
-title: Pen.MiterLimit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menetapkan batas ketebalan gabungan pada sudut yang disematkan.
+title: "Pen.MiterLimit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur batas ketebalan sambungan pada sudut miter"
 type: docs
 weight: 140
 url: /id/net/system.drawing/pen/miterlimit/
 ---
 ## Pen.MiterLimit property
 
-Mendapat atau menetapkan batas ketebalan gabungan pada sudut yang disematkan.
+Mendapatkan atau mengatur batas ketebalan sambungan pada sudut miter.
 
 ```csharp
 public float MiterLimit { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

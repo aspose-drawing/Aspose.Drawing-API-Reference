@@ -1,28 +1,28 @@
 ---
-title: Image.Size
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapatkan lebar dan tinggi dalam piksel dari gambar ini.
+title: "Image.Size"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mendapatkan lebar dan tinggi dalam piksel dari gambar ini."
 type: docs
 weight: 140
 url: /id/net/system.drawing/image/size/
 ---
 ## Image.Size property
 
-Mendapatkan lebar dan tinggi, dalam piksel, dari gambar ini.
+Mendapatkan lebar dan tinggi, dalam piksel, gambar ini.
 
 ```csharp
 public Size Size { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ASizestruktur yang mewakili lebar dan tinggi, dalam piksel, dari gambar ini.
+Struktur Size yang mewakili lebar dan tinggi, dalam piksel, dari gambar ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

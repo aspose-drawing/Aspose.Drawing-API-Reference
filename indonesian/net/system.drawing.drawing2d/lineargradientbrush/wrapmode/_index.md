@@ -1,24 +1,24 @@
 ---
-title: LinearGradientBrush.WrapMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush Properti. Mendapat atau menyetel aWrapMode pencacahan yang menunjukkan bungkus mode untuk iniLinearGradientBrush .
+title: "LinearGradientBrush.WrapMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti LinearGradientBrush. Mendapatkan atau mengatur enumerasi WrapMode yang menunjukkan mode pembungkus untuk LinearGradientBrush ini."
 type: docs
 weight: 80
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/wrapmode/
 ---
 ## LinearGradientBrush.WrapMode property
 
-Mendapat atau menyetel aWrapMode pencacahan yang menunjukkan bungkus mode untuk iniLinearGradientBrush .
+Mendapatkan atau mengatur enumerasi WrapMode yang menunjukkan mode pembungkus untuk LinearGradientBrush ini.
 
 ```csharp
 public WrapMode WrapMode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [WrapMode](../../wrapmode/)
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

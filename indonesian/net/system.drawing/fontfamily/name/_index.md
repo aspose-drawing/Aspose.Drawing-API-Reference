@@ -1,27 +1,27 @@
 ---
-title: FontFamily.Name
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily Properti. Mendapat nama iniFontFamily .
+title: "FontFamily.Name"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti FontFamily. Mendapatkan nama dari FontFamily ini"
 type: docs
 weight: 50
 url: /id/net/system.drawing/fontfamily/name/
 ---
 ## FontFamily.Name property
 
-Mendapat nama iniFontFamily .
+Mendapatkan nama FontFamily ini.
 
 ```csharp
 public string Name { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AString yang mewakili nama iniFontFamily.
+String yang mewakili nama dari FontFamily ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

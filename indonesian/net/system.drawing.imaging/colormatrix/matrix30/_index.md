@@ -1,23 +1,23 @@
 ---
-title: ColorMatrix.Matrix30
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorMatrix Properti. Mendapat atau mengatur elemen pada baris ketiga dan 0 nol kolom iniColorMatrix .
+title: "ColorMatrix.Matrix30"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorMatrix. Mendapatkan atau mengatur elemen pada baris ketiga dan kolom ke-0 dari ColorMatrix ini"
 type: docs
 weight: 180
 url: /id/net/system.drawing.imaging/colormatrix/matrix30/
 ---
 ## ColorMatrix.Matrix30 property
 
-Mendapat atau mengatur elemen pada baris ketiga dan 0 (nol) kolom iniColorMatrix .
+Mendapatkan atau mengatur elemen pada baris ketiga dan kolom 0 (nol) dari ColorMatrix ini.
 
 ```csharp
 public float Matrix30 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMatrix](../)
-* ruang nama [System.Drawing.Imaging](../../colormatrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

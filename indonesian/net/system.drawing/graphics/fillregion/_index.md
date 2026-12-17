@@ -1,30 +1,30 @@
 ---
-title: Graphics.FillRegion
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mengisi interior suatu Wilayah.
+title: "Graphics.FillRegion"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mengisi bagian dalam sebuah Region."
 type: docs
 weight: 550
 url: /id/net/system.drawing/graphics/fillregion/
 ---
 ## Graphics.FillRegion method
 
-Mengisi interior suatu Wilayah.
+Mengisi bagian dalam Region.
 
 ```csharp
 public void FillRegion(Brush brush, Region region)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | Kuas yang menentukan karakteristik isian. |
-| region | Region | Region yang mewakili area yang akan diisi. |
+| brush | Brush | Brush yang menentukan karakteristik pengisian. |
+| region | Region | Region yang merepresentasikan area yang akan diisi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * class [Region](../../region/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

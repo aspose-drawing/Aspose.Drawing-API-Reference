@@ -1,51 +1,51 @@
 ---
-title: PathGradientBrush.TranslateTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathGradientBrush metode. Menerapkan terjemahan yang ditentukan ke transformasi geometrik lokal. Metode ini menambahkan terjemahan ke transformasi.
+title: "PathGradientBrush.TranslateTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PathGradientBrush. Menerapkan translasi yang ditentukan ke transformasi geometrik lokal. Metode ini menambahkan translasi ke depan transformasi"
 type: docs
 weight: 180
 url: /id/net/system.drawing.drawing2d/pathgradientbrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-Menerapkan terjemahan yang ditentukan ke transformasi geometrik lokal. Metode ini menambahkan terjemahan ke transformasi.
+Menerapkan translasi yang ditentukan ke transformasi geometrik lokal. Metode ini menambahkan translasi di depan transformasi.
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Single | Nilai terjemahan dalam x. |
-| dy | Single | Nilai terjemahan dalam y. |
+| dx | Single | Nilai translasi pada sumbu x. |
+| dy | Single | Nilai translasi pada sumbu y. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-Menerapkan terjemahan yang ditentukan ke transformasi geometris lokal dalam urutan yang ditentukan.
+Menerapkan translasi yang ditentukan ke transformasi geometrik lokal dalam urutan yang ditentukan.
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Single | Nilai terjemahan dalam x. |
-| dy | Single | Nilai terjemahan dalam y. |
-| order | MatrixOrder | Urutan (tambahkan atau tambahkan) untuk menerapkan terjemahan. |
+| dx | Single | Nilai translasi pada sumbu x. |
+| dy | Single | Nilai translasi pada sumbu y. |
+| urutan | MatrixOrder | Urutan (prepend atau append) dalam menerapkan translasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

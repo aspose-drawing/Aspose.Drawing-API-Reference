@@ -1,32 +1,32 @@
 ---
-title: Region.IsInfinite
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Menguji apakah iniRegion memiliki interior tak terbatas pada permukaan gambar yang ditentukan.
+title: "Region.IsInfinite"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Menguji apakah Region ini memiliki interior tak terbatas pada permukaan gambar yang ditentukan"
 type: docs
 weight: 120
 url: /id/net/system.drawing/region/isinfinite/
 ---
 ## Region.IsInfinite method
 
-Menguji apakah iniRegion memiliki interior tak terbatas pada permukaan gambar yang ditentukan.
+Menguji apakah Region ini memiliki interior tak terbatas pada permukaan gambar yang ditentukan.
 
 ```csharp
 public bool IsInfinite(Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| g | Graphics | AGraphics yang mewakili permukaan gambar. |
+| g | Graphics | Sebuah Graphics yang mewakili permukaan gambar. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar jika interior iniRegion tidak terbatas ketika transformasi terkait dengan*g* diterapkan; jika tidak, salah.
+true jika interior Region ini tak terbatas ketika transformasi yang terkait dengan *g* diterapkan; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

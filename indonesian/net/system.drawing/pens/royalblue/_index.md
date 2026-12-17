@@ -1,28 +1,28 @@
 ---
-title: Pens.RoyalBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat warna biru royalPen .
+title: "Pens.RoyalBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen biru kerajaan."
 type: docs
 weight: 1160
 url: /id/net/system.drawing/pens/royalblue/
 ---
 ## Pens.RoyalBlue property
 
-Mendapat warna biru royalPen .
+Mendapatkan Pen berwarna biru kerajaan.
 
 ```csharp
 public static Pen RoyalBlue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Warna biru tuaPen .
+Pen biru kerajaan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

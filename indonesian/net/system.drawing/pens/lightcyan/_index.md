@@ -1,28 +1,28 @@
 ---
-title: Pens.LightCyan
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat cahaya cyanPen .
+title: "Pens.LightCyan"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen cyan terang."
 type: docs
 weight: 660
 url: /id/net/system.drawing/pens/lightcyan/
 ---
 ## Pens.LightCyan property
 
-Mendapat cahaya cyanPen .
+Mendapatkan Pen light cyan.
 
 ```csharp
 public static Pen LightCyan { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Warna cyan mudaPen .
+Pen cyan terang.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: RectangleF.Location
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF Properti. Mendapat atau menetapkan koordinat sudut kiri atas iniRectangleF struktur.
+title: "RectangleF.Location"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti RectangleF. Mendapatkan atau mengatur koordinat sudut kiri atas dari struktur RectangleF ini."
 type: docs
 weight: 110
 url: /id/net/system.drawing/rectanglef/location/
 ---
 ## RectangleF.Location property
 
-Mendapat atau menetapkan koordinat sudut kiri atas iniRectangleF struktur.
+Mendapatkan atau mengatur koordinat sudut kiri atas dari struktur RectangleF ini.
 
 ```csharp
 public PointF Location { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-APointF yang mewakili sudut kiri atas iniRectangleF struktur.
+Sebuah PointF yang mewakili sudut kiri atas dari struktur RectangleF ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

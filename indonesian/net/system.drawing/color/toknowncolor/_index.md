@@ -1,28 +1,28 @@
 ---
-title: Color.ToKnownColor
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. MendapatkanKnownColor nilai iniColor struktur.
+title: "Color.ToKnownColor"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Mendapatkan nilai KnownColor dari struktur Color ini"
 type: docs
 weight: 1610
 url: /id/net/system.drawing/color/toknowncolor/
 ---
 ## Color.ToKnownColor method
 
-Mendapatkan[`KnownColor`](../../knowncolor/) nilai iniColor struktur.
+Mendapatkan nilai [`KnownColor`](../../knowncolor/) dari struktur Color ini.
 
 ```csharp
 public KnownColor ToKnownColor()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Elemen dari[`KnownColor`](../../knowncolor/) pencacahan, jikaColor dibuat dari warna yang telah ditentukan dengan menggunakan baik ituString) metode atauFromKnownColor metode; jika tidak, 0.
+Elemen dari enumerasi [`KnownColor`](../../knowncolor/), jika Color dibuat dari warna yang telah ditentukan dengan menggunakan metode String) atau metode FromKnownColor; jika tidak, 0.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Color.GetHashCode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Mengembalikan kode hash untuk instance ini.
+title: "Color.GetHashCode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Mengembalikan kode hash untuk instance ini"
 type: docs
 weight: 1570
 url: /id/net/system.drawing/color/gethashcode/
@@ -14,14 +14,14 @@ Mengembalikan kode hash untuk instance ini.
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Kode hash untuk instance ini, cocok untuk digunakan dalam algoritme hashing dan struktur data seperti tabel hash.
+Kode hash untuk instance ini, cocok untuk digunakan dalam algoritma hashing dan struktur data seperti tabel hash.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

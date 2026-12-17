@@ -1,28 +1,28 @@
 ---
-title: StringFormat.SetMeasurableCharacterRanges
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat metode. Menentukan array dariCharacterRange struktur yang mewakili rentang karakter diukur dengan panggilan keMeasureCharacterRanges metode.
+title: "StringFormat.SetMeasurableCharacterRanges"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode StringFormat. Menentukan sebuah array struktur CharacterRange yang mewakili rentang karakter yang diukur oleh pemanggilan metode MeasureCharacterRanges."
 type: docs
 weight: 150
 url: /id/net/system.drawing/stringformat/setmeasurablecharacterranges/
 ---
 ## StringFormat.SetMeasurableCharacterRanges method
 
-Menentukan array dariCharacterRange struktur yang mewakili rentang karakter diukur dengan panggilan keMeasureCharacterRanges metode.
+Menentukan array struktur CharacterRange yang mewakili rentang karakter yang diukur oleh pemanggilan metode MeasureCharacterRanges.
 
 ```csharp
 public void SetMeasurableCharacterRanges(CharacterRange[] ranges)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| ranges | CharacterRange[] | Sebuah array dariCharacterRangestruktur yang menentukan rentang karakter diukur dengan panggilan keMeasureCharacterRanges metode. |
+| rentang | CharacterRange[] | Sebuah array struktur CharacterRange yang menentukan rentang karakter yang diukur oleh pemanggilan metode MeasureCharacterRanges. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [CharacterRange](../../characterrange/)
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

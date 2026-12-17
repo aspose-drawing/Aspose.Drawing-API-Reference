@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddPolygon
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan poligon ke jalur ini.
+title: "GraphicsPath.AddPolygon"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan poligon ke jalur ini."
 type: docs
 weight: 170
 url: /id/net/system.drawing.drawing2d/graphicspath/addpolygon/
@@ -14,16 +14,16 @@ Menambahkan poligon ke jalur ini.
 public void AddPolygon(PointF[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Array struktur PointF yang mendefinisikan poligon untuk ditambahkan. |
+| titik | PointF[] | Array struktur PointF yang mendefinisikan poligon yang akan ditambahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -35,15 +35,15 @@ Menambahkan poligon ke jalur ini.
 public void AddPolygon(Point[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | Point[] | Sebuah array dariPoint struktur yang mendefinisikan poligon untuk ditambahkan. |
+| titik | Point[] | Array struktur Point yang mendefinisikan poligon yang akan ditambahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumAquamarine
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat aquamarine sedangPen .
+title: "Pens.MediumAquamarine"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen akuamarin sedang"
 type: docs
 weight: 820
 url: /id/net/system.drawing/pens/mediumaquamarine/
 ---
 ## Pens.MediumAquamarine property
 
-Mendapat aquamarine sedangPen .
+Mendapatkan Pen medium aquamarine.
 
 ```csharp
 public static Pen MediumAquamarine { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Aquamarine sedangPen .
+Pen akuamarin sedang.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

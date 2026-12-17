@@ -1,24 +1,24 @@
 ---
-title: Font.Unit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font Properti. Mendapat satuan ukuran untuk iniFont .
+title: "Font.Unit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Font. Mendapatkan satuan ukuran untuk Font ini"
 type: docs
 weight: 170
 url: /id/net/system.drawing/font/unit/
 ---
 ## Font.Unit property
 
-Mendapat satuan ukuran untuk iniFont .
+Mendapatkan satuan ukuran untuk Font ini.
 
 ```csharp
 public GraphicsUnit Unit { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

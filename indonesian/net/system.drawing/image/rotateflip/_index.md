@@ -1,28 +1,28 @@
 ---
-title: Image.RotateFlip
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Metode ini memutar membalik atau memutar dan membalikImage .
+title: "Image.RotateFlip"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Image. Metode ini memutar, membalik, atau memutar dan membalik Image."
 type: docs
 weight: 250
 url: /id/net/system.drawing/image/rotateflip/
 ---
 ## Image.RotateFlip method
 
-Metode ini memutar, membalik, atau memutar dan membalikImage .
+Metode ini memutar, membalik, atau memutar dan membalik Image.
 
 ```csharp
 public abstract void RotateFlip(RotateFlipType rotateFlipType)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rotateFlipType | RotateFlipType | ARotateFlipType anggota yang menentukan jenis rotation dan flip untuk diterapkan pada gambar. |
+| rotateFlipType | RotateFlipType | Anggota RotateFlipType yang menentukan jenis rotasi dan pembalikan yang akan diterapkan pada gambar. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [RotateFlipType](../../rotatefliptype/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

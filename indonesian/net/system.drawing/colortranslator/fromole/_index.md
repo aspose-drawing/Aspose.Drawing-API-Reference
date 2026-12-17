@@ -1,32 +1,32 @@
 ---
-title: ColorTranslator.FromOle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorTranslator metode. Menerjemahkan nilai warna OLE ke GDIColor struktur.
+title: "ColorTranslator.FromOle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ColorTranslator. Menerjemahkan nilai warna OLE ke struktur GDI Color"
 type: docs
 weight: 30
 url: /id/net/system.drawing/colortranslator/fromole/
 ---
 ## ColorTranslator.FromOle method
 
-Menerjemahkan nilai warna OLE ke GDI+Color struktur.
+Menerjemahkan nilai warna OLE ke struktur Warna GDI+.
 
 ```csharp
 public static Color FromOle(int oleColor)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| oleColor | Int32 | Warna OLE untuk diterjemahkan. |
+| oleColor | Int32 | Warna OLE yang akan diterjemahkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuColor struktur yang mewakili warna OLE yang diterjemahkan.
+Struktur Color yang merepresentasikan warna OLE yang diterjemahkan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* ruang nama [System.Drawing](../../colortranslator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

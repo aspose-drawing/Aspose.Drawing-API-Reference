@@ -1,28 +1,28 @@
 ---
-title: Graphics.Clip
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat atau menyetel aRegion yang membatasi wilayah gambar iniGraphics .
+title: "Graphics.Clip"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan atau mengatur Region yang membatasi wilayah gambar dari Graphics ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing/graphics/clip/
 ---
 ## Graphics.Clip property
 
-Mendapat atau menyetel aRegion yang membatasi wilayah gambar iniGraphics .
+Mendapatkan atau mengatur Region yang membatasi wilayah gambar dari Graphics ini.
 
 ```csharp
 public Region Clip { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ARegion yang membatasi porsi iniGraphics yang saat ini tersedia untuk menggambar.
+Region yang membatasi bagian dari Graphics ini yang saat ini tersedia untuk menggambar.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,70 +1,70 @@
 ---
-title: Graphics.IntersectClip
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Memperbarui wilayah klip iniGraphics ke persimpangan wilayah klip saat ini dan yang ditentukanRegion .
+title: "Graphics.IntersectClip"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Memperbarui wilayah klip dari Graphics ini menjadi irisan antara wilayah klip saat ini dan Region yang ditentukan"
 type: docs
 weight: 590
 url: /id/net/system.drawing/graphics/intersectclip/
 ---
 ## IntersectClip(Region) {#intersectclip_2}
 
-Memperbarui wilayah klip iniGraphics ke persimpangan wilayah klip saat ini dan yang ditentukanRegion .
+Memperbarui wilayah klip dari Graphics ini menjadi irisan dari wilayah klip saat ini dan Region yang ditentukan.
 
 ```csharp
 public void IntersectClip(Region region)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| region | Region | Region untuk bersinggungan dengan wilayah saat ini. |
+| region | Region | Region untuk diiris dengan wilayah saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IntersectClip(Rectangle) {#intersectclip}
 
-Memperbarui wilayah klip iniGraphics ke persimpangan wilayah klip saat ini dan yang ditentukanRectangle struktur.
+Memperbarui wilayah klip Graphics ini menjadi irisan antara wilayah klip saat ini dan struktur Rectangle yang ditentukan.
 
 ```csharp
 public void IntersectClip(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle struktur untuk berpotongan dengan wilayah klip saat ini. |
+| rect | Rectangle | Struktur Rectangle untuk diiris dengan wilayah klip saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IntersectClip(RectangleF) {#intersectclip_1}
 
-Memperbarui wilayah klip iniGraphics ke persimpangan wilayah klip saat ini dan yang ditentukanRectangleF struktur.
+Memperbarui wilayah klip Graphics ini menjadi irisan antara wilayah klip saat ini dan struktur RectangleF yang ditentukan.
 
 ```csharp
 public void IntersectClip(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF struktur untuk berpotongan dengan wilayah klip saat ini. |
+| rect | RectangleF | Struktur RectangleF untuk diiris dengan wilayah klip saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

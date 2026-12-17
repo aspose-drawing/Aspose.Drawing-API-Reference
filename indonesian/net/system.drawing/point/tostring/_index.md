@@ -1,27 +1,27 @@
 ---
-title: Point.ToString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Mengubah atribut iniPoint ke string yang dapat dibaca manusia.
+title: "Point.ToString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Mengonversi atribut Point ini menjadi string yang dapat dibaca manusia."
 type: docs
 weight: 140
 url: /id/net/system.drawing/point/tostring/
 ---
 ## Point.ToString method
 
-Mengubah atribut ini[`Point`](../) ke string yang dapat dibaca manusia.
+Mengonversi atribut dari [`Point`](../) ini menjadi string yang dapat dibaca manusia.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Metode ini mengembalikan presentasi yang dapat dibaca manusia dari objek ini..
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

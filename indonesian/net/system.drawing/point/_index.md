@@ -1,14 +1,14 @@
 ---
-title: Struct Point
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Point struct. Mewakili pasangan terurut bilangan bulat koordinat x dan y yang mendefinisikan sebuah titik dalam bidang dua dimensi.
+title: "Struktur Point"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Struktur System.Drawing.Point. Mewakili pasangan terurut dari x dan y integer yang mendefinisikan sebuah titik dalam bidang dua dimensi."
 type: docs
-weight: 930
+weight: 900
 url: /id/net/system.drawing/point/
 ---
 ## Point structure
 
-Mewakili pasangan terurut bilangan bulat koordinat x dan y yang mendefinisikan sebuah titik dalam bidang dua dimensi.
+Mewakili pasangan terurut koordinat x dan y integer yang mendefinisikan sebuah titik dalam bidang dua dimensi.
 
 ```csharp
 public struct Point : IEquatable<Point>
@@ -16,51 +16,51 @@ public struct Point : IEquatable<Point>
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Point](point/#constructor)(int) | Menginisialisasi instance baru dari`Point` struct menggunakan koordinat yang ditentukan oleh nilai integer. |
-| [Point](point/#constructor_2)(Size) | Menginisialisasi instance baru dari`Point` struktur dari a[`Size`](../size/) . |
-| [Point](point/#constructor_1)(int, int) | Menginisialisasi instance baru dari`Point` struct dengan koordinat yang ditentukan. |
+| [Point](point/#constructor)(int) | Menginisialisasi instance baru dari struktur `Point` menggunakan koordinat yang ditentukan oleh nilai integer. |
+| [Point](point/#constructor_2)(Size) | Menginisialisasi instance baru dari struktur `Point` dari sebuah [`Size`](../size/). |
+| [Point](point/#constructor_1)(int, int) | Menginisialisasi instance baru dari struktur `Point` dengan koordinat yang ditentukan. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [IsEmpty](../../system.drawing/point/isempty/) { get; } | Mendapat nilai yang menunjukkan apakah iniPoint kosong. |
-| [X](../../system.drawing/point/x/) { get; set; } | Mendapat atau menetapkan koordinat x dari Titik ini. |
-| [Y](../../system.drawing/point/y/) { get; set; } | Mendapat atau menetapkan koordinat y dari Titik ini. |
+| [IsEmpty](../../system.drawing/point/isempty/) { get; } | Mendapatkan nilai yang menunjukkan apakah Point ini kosong. |
+| [X](../../system.drawing/point/x/) { get; set; } | Mendapatkan atau mengatur koordinat x dari Point ini. |
+| [Y](../../system.drawing/point/y/) { get; set; } | Mendapatkan atau mengatur koordinat y dari Point ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| static [Add](../../system.drawing/point/add/)(Point, Size) | Menambahkan yang ditentukanSize ke yang ditentukanPoint . |
-| static [Ceiling](../../system.drawing/point/ceiling/)(PointF) | Mengonversi a[`PointF`](../pointf/) ke a`Point` dengan melakukan operasi plafon pada semua koordinat. |
-| static [Round](../../system.drawing/point/round/)(PointF) | Mengonversi yang ditentukanPointF ke objek Point dengan membulatkanPoint nilai ke bilangan bulat terdekat. |
-| static [Subtract](../../system.drawing/point/subtract/)(Point, Size) | Menerjemahkan a`Point` oleh negatif dari yang diberikan[`Size`](../size/) . |
-| static [Truncate](../../system.drawing/point/truncate/)(PointF) | Mengubah PointF menjadi Titik dengan melakukan operasi pemotongan pada semua koordinat. |
-| override [Equals](../../system.drawing/point/equals/#equals_1)(object) | Menentukan apakah iniPoint berisi koordinat yang sama seperti yang ditentukanObject . |
-| [Equals](../../system.drawing/point/equals/#equals)(Point) | Tes apakah lainnya`Point` struktur memiliki lokasi yang sama ini`Point` struktur. |
-| override [GetHashCode](../../system.drawing/point/gethashcode/)() | Mengembalikan kode hash untuk iniPoint . |
-| [Offset](../../system.drawing/point/offset/#offset_1)(Point) | Menerjemahkan iniPoint oleh yang ditentukanPoint . |
-| [Offset](../../system.drawing/point/offset/#offset)(int, int) | Menerjemahkan iniPoint dengan jumlah yang ditentukan. |
-| override [ToString](../../system.drawing/point/tostring/)() | Mengubah atribut ini`Point` ke string yang dapat dibaca manusia. |
-| [operator +](../../system.drawing/point/op_addition/) | Menerjemahkan a`Point` oleh yang diberikan[`Size`](../size/) . |
-| [operator ==](../../system.drawing/point/op_equality/) | Membandingkan duaPoint objek. Hasil menentukan apakah nilai-nilai dariX DanY properties dari keduanyaPoint objek sama. |
-| [explicit operator](../../system.drawing/point/op_explicit/) | Membuat a[`Size`](../size/)dengan koordinat yang ditentukan`Point` . |
-| [implicit operator](../../system.drawing/point/op_implicit/) | Mengonversi yang ditentukanPoint struktur ke aPointF struktur. |
-| [operator !=](../../system.drawing/point/op_inequality/) | Membandingkan duaPoint objek. Hasil menentukan apakah nilai-nilai dariX atauY properties dari keduanyaPoint objek tidak sama. |
-| [operator -](../../system.drawing/point/op_subtraction/) | Menerjemahkan a`Point` oleh negatif dari yang diberikan[`Size`](../size/) . |
+| static [Add](../../system.drawing/point/add/)(Point, Size) | Menambahkan Size yang ditentukan ke Point yang ditentukan. |
+| static [Ceiling](../../system.drawing/point/ceiling/)(PointF) | Mengonversi sebuah [`PointF`](../pointf/) menjadi `Point` dengan melakukan operasi pembulatan ke atas pada semua koordinat. |
+| static [Round](../../system.drawing/point/round/)(PointF) | Mengonversi PointF yang ditentukan menjadi objek Point dengan membulatkan nilai Point ke bilangan bulat terdekat. |
+| static [Subtract](../../system.drawing/point/subtract/)(Point, Size) | Mentranslasi sebuah `Point` dengan nilai negatif dari [`Size`](../size/) yang diberikan. |
+| static [Truncate](../../system.drawing/point/truncate/)(PointF) | Mengonversi sebuah PointF menjadi Point dengan melakukan operasi pemotongan pada semua koordinat. |
+| override [Equals](../../system.drawing/point/equals/#equals_1)(object) | Menentukan apakah Point ini berisi koordinat yang sama dengan Object yang ditentukan. |
+| [Equals](../../system.drawing/point/equals/#equals)(Point) | Menguji apakah struktur `Point` lain memiliki lokasi yang sama dengan struktur `Point` ini. |
+| override [GetHashCode](../../system.drawing/point/gethashcode/)() | Mengembalikan kode hash untuk Point ini. |
+| [Offset](../../system.drawing/point/offset/#offset_1)(Point) | Mentranslasi Point ini dengan Point yang ditentukan. |
+| [Offset](../../system.drawing/point/offset/#offset)(int, int) | Mentranslasi Point ini dengan jumlah yang ditentukan. |
+| override [ToString](../../system.drawing/point/tostring/)() | Mengonversi atribut `Point` ini menjadi string yang dapat dibaca manusia. |
+| [operator +](../../system.drawing/point/op_addition/) | Mentranslasi sebuah `Point` dengan [`Size`](../size/) yang diberikan. |
+| [operator ==](../../system.drawing/point/op_equality/) | Membandingkan dua objek Point. Hasilnya menentukan apakah nilai properti X dan Y dari kedua objek Point tersebut sama. |
+| [explicit operator](../../system.drawing/point/op_explicit/) | Membuat sebuah [`Size`](../size/) dengan koordinat `Point` yang ditentukan. |
+| [implicit operator](../../system.drawing/point/op_implicit/) | Mengonversi struktur Point yang ditentukan menjadi struktur PointF. |
+| [operator !=](../../system.drawing/point/op_inequality/) | Membandingkan dua objek Point. Hasilnya menentukan apakah nilai properti X atau Y dari kedua objek Point tersebut tidak sama. |
+| [operator -](../../system.drawing/point/op_subtraction/) | Mentranslasi sebuah `Point` dengan nilai negatif dari [`Size`](../size/) yang diberikan. |
 
 ## Bidang
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/point/empty/) | Mewakili aPoint yang mempunyaiX DanY nilai disetel ke nol. |
+| static readonly [Empty](../../system.drawing/point/empty/) | Mewakili sebuah Point yang memiliki nilai X dan Y diatur ke nol. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

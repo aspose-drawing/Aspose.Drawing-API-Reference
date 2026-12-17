@@ -1,27 +1,27 @@
 ---
-title: Color.IsNamedColor
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapat nilai yang menunjukkan apakah iniColor struktur adalah warna bernama atau anggotaKnownColor pencacahan.
+title: "Color.IsNamedColor"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan nilai yang menunjukkan apakah struktur Color ini adalah warna bernama atau anggota enumerasi KnownColor"
 type: docs
 weight: 1510
 url: /id/net/system.drawing/color/isnamedcolor/
 ---
 ## Color.IsNamedColor property
 
-Mendapat nilai yang menunjukkan apakah iniColor struktur adalah warna bernama atau anggota[`KnownColor`](../../knowncolor/) pencacahan.
+Mendapatkan nilai yang menunjukkan apakah struktur Color ini adalah warna bernama atau anggota enumerasi [`KnownColor`](../../knowncolor/).
 
 ```csharp
 public bool IsNamedColor { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`BENAR` jika iniColor dibuat dengan menggunakan salah satu dariString) Metode atauKnownColor) metode; jika tidak,`PALSU` .
+`true` jika Color ini dibuat dengan menggunakan metode String) atau metode KnownColor); jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

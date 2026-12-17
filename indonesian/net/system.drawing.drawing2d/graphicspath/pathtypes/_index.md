@@ -1,33 +1,33 @@
 ---
-title: GraphicsPath.PathTypes
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath Properti. Mendapat jenis poin yang sesuai diPathPoints larik.
+title: "GraphicsPath.PathTypes"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti GraphicsPath. Mendapatkan tipe-tipe titik yang bersesuaian dalam array PathPoints."
 type: docs
 weight: 50
 url: /id/net/system.drawing.drawing2d/graphicspath/pathtypes/
 ---
 ## GraphicsPath.PathTypes property
 
-Mendapat jenis poin yang sesuai diPathPoints larik.
+Mendapatkan tipe-tipe titik yang bersesuaian dalam array PathPoints.
 
 ```csharp
 public byte[] PathTypes { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Array byte yang menentukan jenis titik yang sesuai di jalur.
+Array byte yang menentukan tipe-tipe titik yang bersesuaian dalam jalur.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Tidak ada titik di jalan. |
+| ArgumentException | Tidak ada titik dalam jalur. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

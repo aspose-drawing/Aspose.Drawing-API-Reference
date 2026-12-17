@@ -1,23 +1,23 @@
 ---
-title: Matrix.Reset
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix metode. Mereset iniMatrix untuk memiliki elemen matriks identitas.
+title: "Matrix.Reset"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Matrix. Mengatur ulang Matrix ini sehingga memiliki elemen-elemen dari matrix identitas."
 type: docs
 weight: 110
 url: /id/net/system.drawing.drawing2d/matrix/reset/
 ---
 ## Matrix.Reset method
 
-Mereset iniMatrix untuk memiliki elemen matriks identitas.
+Mengatur ulang Matrix ini sehingga memiliki elemen-elemen matriks identitas.
 
 ```csharp
 public void Reset()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

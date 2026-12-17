@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsWmfPlaceable
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader metode. Mengembalikan nilai yang menunjukkan apakah terkaitMetafileada dalam format metafile yang dapat ditempatkan Windows.
+title: "MetafileHeader.IsWmfPlaceable"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode MetafileHeader. Mengembalikan nilai yang menunjukkan apakah Metafile yang terkait berada dalam format metafile Windows yang dapat dipindahkan"
 type: docs
 weight: 180
 url: /id/net/system.drawing.imaging/metafileheader/iswmfplaceable/
 ---
 ## MetafileHeader.IsWmfPlaceable method
 
-Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../../metafile/)ada dalam format metafile yang dapat ditempatkan Windows.
+Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../../metafile/) yang terkait berada dalam format metafile Windows yang dapat dipindahkan.
 
 ```csharp
 public bool IsWmfPlaceable()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika dikaitkan[`Metafile`](../../metafile/) ada dalam format metafile yang dapat ditempatkan Windows; jika tidak, salah.
+True jika [`Metafile`](../../metafile/) yang terkait berada dalam format metafile Windows yang dapat dipindahkan; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

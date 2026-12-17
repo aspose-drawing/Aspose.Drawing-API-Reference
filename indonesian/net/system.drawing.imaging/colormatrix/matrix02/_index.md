@@ -1,23 +1,23 @@
 ---
-title: ColorMatrix.Matrix02
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorMatrix Properti. Mendapat atau menyetel elemen pada baris 0 nol dan kolom kedua iniColorMatrix .
+title: "ColorMatrix.Matrix02"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorMatrix. Mendapatkan atau mengatur elemen pada baris ke-0 dan kolom kedua dari ColorMatrix ini"
 type: docs
 weight: 50
 url: /id/net/system.drawing.imaging/colormatrix/matrix02/
 ---
 ## ColorMatrix.Matrix02 property
 
-Mendapat atau menyetel elemen pada baris 0 (nol) dan kolom kedua iniColorMatrix .
+Mendapatkan atau mengatur elemen pada baris 0 (nol) dan kolom kedua dari ColorMatrix ini.
 
 ```csharp
 public float Matrix02 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMatrix](../)
-* ruang nama [System.Drawing.Imaging](../../colormatrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

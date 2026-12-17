@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.Icon
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat Properti. Mendapatkan format gambar ikon Windows.
+title: "ImageFormat.Icon"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ImageFormat. Mendapatkan format gambar ikon Windows"
 type: docs
 weight: 60
 url: /id/net/system.drawing.imaging/imageformat/icon/
@@ -14,10 +14,10 @@ Mendapatkan format gambar ikon Windows.
 public static ImageFormat Icon { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 
