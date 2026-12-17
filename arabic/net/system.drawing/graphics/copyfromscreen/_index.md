@@ -1,86 +1,86 @@
 ---
-title: CopyFromScreen
-second_title: Aspose.Drawing لمرجع NET API
-description: يقوم بنقل كتلة بت لبيانات اللون  المقابلة لمستطيل من وحدات البكسل  من الشاشة إلى سطح رسمGraphics .
+title: "Graphics.CopyFromScreen"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Graphics. تقوم بنقل كتلة بتية من بيانات اللون المقابلة لمستطيل من البكسلات من الشاشة إلى سطح الرسم الخاص بـ Graphics"
 type: docs
 weight: 240
 url: /ar/net/system.drawing/graphics/copyfromscreen/
 ---
 ## CopyFromScreen(Point, Point, Size) {#copyfromscreen_1}
 
-يقوم بنقل كتلة بت لبيانات اللون ، المقابلة لمستطيل من وحدات البكسل ، من الشاشة إلى سطح رسمGraphics .
+يؤدي نقل كتلة بت من بيانات اللون، المقابلة لمستطيل من البكسلات، من الشاشة إلى سطح رسم الـGraphics.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| upperLeftSource | Point | النقطة الموجودة في الزاوية العلوية اليسرى من مستطيل المصدر. |
-| upperLeftDestination | Point | النقطة الموجودة في الزاوية العلوية اليسرى من مستطيل الوجهة. |
-| blockRegionSize | Size | حجم المنطقة المراد نقلها. |
+| upperLeftSource | Point | النقطة في الزاوية العلوية اليسرى للمستطيل المصدر. |
+| upperLeftDestination | Point | النقطة في الزاوية العلوية اليسرى للمستطيل الوجهة. |
+| blockRegionSize | Size | حجم المنطقة التي سيتم نقلها. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Point](../../point)
-* struct [Size](../../size)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* struct [Size](../../size/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(int, int, int, int, Size, CopyPixelOperation) {#copyfromscreen}
 
-يقوم بنقل كتلة بت لبيانات اللون ، المقابلة لمستطيل من وحدات البكسل ، من الشاشة إلى سطح رسمGraphics .
+يؤدي نقل كتلة بت لبيانات اللون، المقابلة لمستطيل من البكسلات، من الشاشة إلى سطح رسم الـGraphics.
 
 ```csharp
 public void CopyFromScreen(int sourceX, int sourceY, int destinationX, int destinationY, 
     Size blockRegionSize, CopyPixelOperation copyPixelOperation)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| sourceX | Int32 | الإحداثي x للنقطة الموجودة في الزاوية العلوية اليسرى من مستطيل المصدر. |
-| sourceY | Int32 | إحداثي ص للنقطة في الزاوية العلوية اليسرى من مستطيل المصدر. |
-| destinationX | Int32 | إحداثي x للنقطة في الزاوية اليسرى العليا من المستطيل الوجهة. |
-| destinationY | Int32 | إحداثي ص للنقطة في الزاوية العلوية اليسرى من مستطيل الوجهة. |
-| blockRegionSize | Size | حجم المنطقة المراد نقلها. |
-| copyPixelOperation | CopyPixelOperation | واحدة من[`CopyPixelOperation`](../../copypixeloperation) القيم. |
+| sourceX | Int32 | الإحداثي X للنقطة في الزاوية العلوية اليسرى للمستطيل المصدر. |
+| sourceY | Int32 | الإحداثي Y للنقطة في الزاوية العلوية اليسرى للمستطيل المصدر. |
+| destinationX | Int32 | الإحداثي X للنقطة في الزاوية العلوية اليسرى للمستطيل الوجهة. |
+| destinationY | Int32 | الإحداثي Y للنقطة في الزاوية العلوية اليسرى للمستطيل الوجهة. |
+| blockRegionSize | Size | حجم المنطقة التي سيتم نقلها. |
+| copyPixelOperation | CopyPixelOperation | واحد من القيم في [`CopyPixelOperation`](../../copypixeloperation/). |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Size](../../size)
-* enum [CopyPixelOperation](../../copypixeloperation)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* enum [CopyPixelOperation](../../copypixeloperation/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(Point, Point, Size, CopyPixelOperation) {#copyfromscreen_2}
 
-يقوم بنقل كتلة بت لبيانات اللون ، المقابلة لمستطيل من وحدات البكسل ، من الشاشة إلى سطح رسمGraphics .
+يؤدي نقل كتلة بت من بيانات اللون، المقابلة لمستطيل من البكسلات، من الشاشة إلى سطح رسم الـGraphics.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize, 
     CopyPixelOperation copyPixelOperation)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| upperLeftSource | Point | النقطة الموجودة في الزاوية العلوية اليسرى من مستطيل المصدر. |
-| upperLeftDestination | Point | النقطة الموجودة في الزاوية العلوية اليسرى من مستطيل الوجهة. |
-| blockRegionSize | Size | حجم المنطقة المراد نقلها .. |
-| copyPixelOperation | CopyPixelOperation | شمال شرق[`CopyPixelOperation`](../../copypixeloperation) القيم. |
+| upperLeftSource | Point | النقطة في الزاوية العلوية اليسرى للمستطيل المصدر. |
+| upperLeftDestination | Point | النقطة في الزاوية العلوية اليسرى للمستطيل الوجهة. |
+| blockRegionSize | Size | حجم المنطقة التي سيتم نقلها.. |
+| copyPixelOperation | CopyPixelOperation | واحد من القيم في [`CopyPixelOperation`](../../copypixeloperation/). |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Point](../../point)
-* struct [Size](../../size)
-* enum [CopyPixelOperation](../../copypixeloperation)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* struct [Size](../../size/)
+* enum [CopyPixelOperation](../../copypixeloperation/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

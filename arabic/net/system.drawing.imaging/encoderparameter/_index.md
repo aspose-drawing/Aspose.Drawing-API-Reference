@@ -1,56 +1,56 @@
 ---
-title: EncoderParameter
-second_title: Aspose.Drawing لمرجع NET API
-description: يُستخدم لتمرير قيمة  أو مجموعة من القيم  إلى برنامج تشفير الصور.
+title: "الفئة EncoderParameter"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "الفئة System.Drawing.Imaging.EncoderParameter. تُستخدم لتمرير قيمة أو مصفوفة قيم إلى مشفر الصورة"
 type: docs
-weight: 700
+weight: 690
 url: /ar/net/system.drawing.imaging/encoderparameter/
 ---
 ## EncoderParameter class
 
-يُستخدم لتمرير قيمة ، أو مجموعة من القيم ، إلى برنامج تشفير الصور.
+يُستخدم لتمرير قيمة أو مصفوفة من القيم إلى مشفر الصورة.
 
 ```csharp
 public sealed class EncoderParameter : IDisposable
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [EncoderParameter](encoderparameter#constructor)(Encoder, byte) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter) فئة مع المحددEncoder object وعدد صحيح 8 بت واحد بدون إشارة. يضبط الValueType property إلىValueTypeByte ، وتعيينNumberOfValues الخاصية حتى 1. |
-| [EncoderParameter](encoderparameter#constructor_2)(Encoder, byte[]) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن ومجموعة من الأعداد الصحيحة 8 بت بدون إشارةValueType الملكية لValueTypeByte ، ويعين ملفNumberOfValues إلى عدد العناصر في المصفوفة. |
-| [EncoderParameter](encoderparameter#constructor_11)(Encoder, long) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن وعدد صحيح 64 بت. يضبط الValueType property إلىValueTypeLong (32 بت) ، وتعيين the NumberOfValues الخاصية حتى 1. |
-| [EncoderParameter](encoderparameter#constructor_13)(Encoder, long[]) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن ومجموعة من الأعداد الصحيحة 64 بت. يضبط الValueType خاصيةValueTypeLong (32 بت) ، و set theNumberOfValues إلى عدد العناصر في المصفوفة. |
-| [EncoderParameter](encoderparameter#constructor_4)(Encoder, short) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن واحد ، عدد صحيح 16 بت. يضبط الValueType property إلىValueTypeShort ، وتعيينNumberOfValues الخاصية حتى 1. |
-| [EncoderParameter](encoderparameter#constructor_5)(Encoder, short[]) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن ومجموعة من الأعداد الصحيحة 16 بت. يضبط الValueType خاصيةValueTypeShort ، وتعيين the NumberOfValues إلى عدد العناصر في المصفوفة. |
-| [EncoderParameter](encoderparameter#constructor_15)(Encoder, string) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder الكائن وسلسلة الأحرف. يتم تحويل السلسلة إلى سلسلة ASCII منتهية بقيمة خالية قبل يتم تخزينها في ملفEncoderParameter هدف. يضبط الValueType خاصيةValueTypeAscii ، و set theNumberOfValues خاصية طول سلسلة ASCII بما في ذلك فاصل NULL. |
-| [EncoderParameter](encoderparameter#constructor_1)(Encoder, byte, bool) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن وقيمة 8 بت واحد. يضبط الValueType property إلىValueTypeUndefined أوValueTypeByte ، ويعين ملفNumberOfValues الخاصية حتى 1. |
-| [EncoderParameter](encoderparameter#constructor_3)(Encoder, byte[], bool) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن ومجموعة من البايت. يضبط الValueType خاصيةValueTypeUndefined أو ValueTypeByte ، وتعيينNumberOfValues إلى عدد العناصر في المصفوفة. |
-| [EncoderParameter](encoderparameter#constructor_6)(Encoder, int, int) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoderكائن وزوج من الأعداد الصحيحة 32 بت. زوج الأعداد الصحيحة يمثل كسر ، أول عدد صحيح هو البسط ، والثاني هو المقام.ValueType الملكية لValueTypeRational ، ويعين ملفNumberOfValues الخاصية حتى 1. |
-| [EncoderParameter](encoderparameter#constructor_9)(Encoder, int[], int[]) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن ومصفوفتين من الأعداد الصحيحة 32 بت. المصفوفتان تمثلان مصفوفة من الكسورValueType الملكية لValueTypeRational ، ويعين ملفNumberOfValuesإلى عدد العناصر في ملف*numerator* المصفوفة ، والتي يجب أن تكون هي نفس عدد العناصر في ملف*denominator* مجموعة مصفوفة. |
-| [EncoderParameter](encoderparameter#constructor_12)(Encoder, long, long) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن وزوج من الأعداد الصحيحة 64 بت. يمثل زوج الأعداد الصحيحة نطاقًا من الأعداد الصحيحة ، حيث يمثل العدد الصحيح الأول أصغر رقم في النطاق ، ويمثل العدد الثاني أكبر عدد في النطاق . يضبطValueType الملكية لValueTypeLongRange ، ويعين ملفNumberOfValues الخاصية حتى 1. |
-| [EncoderParameter](encoderparameter#constructor_14)(Encoder, long[], long[]) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن ومصفوفتين من الأعداد الصحيحة 64 بت. المصفوفتان تمثلان نطاقات عدد صحيح للصفيفValueType الملكية لValueTypeLongRange ، ويعين ملفNumberOfValuesإلى عدد العناصر في ملف*rangebegin* المصفوفة ، والتي يجب أن تكون هي نفس عدد العناصر في ملف*rangeend* مجموعة . |
-| [EncoderParameter](encoderparameter#constructor_7)(Encoder, int, int, int) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن وثلاثة أعداد صحيحة تحدد عدد القيم ونوع بيانات القيم ومؤشر للقيم المخزنة فيEncoderParameter الكائن . |
-| [EncoderParameter](encoderparameter#constructor_8)(Encoder, int, int, int, int) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن وأربعة ، 32 بت الأعداد الصحيحة. تمثل الأعداد الصحيحة الأربعة نطاقًا من الكسور. يمثل أول عددين صحيحين أصغر كسر في النطاق ، ويمثل العددان الصحيحان المتبقيان أكبر جزء في النطاق. يضبط الValueType الخاصية to ValueTypeRationalRange ، و set theNumberOfValues الخاصية حتى 1. |
-| [EncoderParameter](encoderparameter#constructor_10)(Encoder, int[], int[], int[], int[]) | يقوم بتهيئة مثيل جديد لملف[`EncoderParameter`](../encoderparameter)فئة مع المحدد Encoder كائن وأربع مصفوفات من 32 بت الأعداد الصحيحة. المصفوفات الأربعة تمثل نطاقات عقلانية للصفيف . النطاق المنطقي هو مجموعة كل الكسور من أدنى قيمة كسرية إلى أقصى قيمة كسرية.ValueType الملكية لValueTypeRationalRange ، ويعين ملفNumberOfValues إلى عدد العناصر in the*numerator1* المصفوفة ، والتي يجب أن تكون مماثلة لعدد العناصر في المصفوفات الثلاثة الأخرى. |
+| [EncoderParameter](encoderparameter/#constructor)(Encoder, byte) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد وقيمة صحيحة غير موقعة 8‑بت واحدة. يضبط خاصية ValueType إلى ValueTypeByte، ويضبط خاصية NumberOfValues إلى 1. |
+| [EncoderParameter](encoderparameter/#constructor_2)(Encoder, byte[]) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد ومصفوفة من القيم الصحيحة غير الموقعة 8‑بت. يضبط خاصية ValueType إلى ValueTypeByte، ويضبط خاصية NumberOfValues إلى عدد العناصر في المصفوفة. |
+| [EncoderParameter](encoderparameter/#constructor_11)(Encoder, long) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد وقيمة صحيحة 64‑بت واحدة. يضبط خاصية ValueType إلى ValueTypeLong (32 بت)، ويضبط خاصية NumberOfValues إلى 1. |
+| [EncoderParameter](encoderparameter/#constructor_13)(Encoder, long[]) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد ومصفوفة من القيم الصحيحة 64‑بت. يضبط خاصية ValueType إلى ValueTypeLong (32‑بت)، ويضبط خاصية NumberOfValues إلى عدد العناصر في المصفوفة. |
+| [EncoderParameter](encoderparameter/#constructor_4)(Encoder, short) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد وقيمة صحيحة 16‑بت واحدة. يضبط خاصية ValueType إلى ValueTypeShort، ويضبط خاصية NumberOfValues إلى 1. |
+| [EncoderParameter](encoderparameter/#constructor_5)(Encoder, short[]) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد ومصفوفة من القيم الصحيحة 16‑بت. يضبط خاصية ValueType إلى ValueTypeShort، ويضبط خاصية NumberOfValues إلى عدد العناصر في المصفوفة. |
+| [EncoderParameter](encoderparameter/#constructor_15)(Encoder, string) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد وسلسلة أحرف. يتم تحويل السلسلة إلى سلسلة ASCII منتهية بـ NULL قبل تخزينها في كائن EncoderParameter. يضبط خاصية ValueType إلى ValueTypeAscii، ويضبط خاصية NumberOfValues إلى طول سلسلة ASCII بما في ذلك الفاصل NULL. |
+| [EncoderParameter](encoderparameter/#constructor_1)(Encoder, byte, bool) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد وقيمة 8‑بت واحدة. يضبط خاصية ValueType إلى ValueTypeUndefined أو ValueTypeByte، ويضبط خاصية NumberOfValues إلى 1. |
+| [EncoderParameter](encoderparameter/#constructor_3)(Encoder, byte[], bool) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد ومصفوفة من البايتات. يضبط خاصية ValueType إلى ValueTypeUndefined أو ValueTypeByte، ويضبط خاصية NumberOfValues إلى عدد العناصر في المصفوفة. |
+| [EncoderParameter](encoderparameter/#constructor_6)(Encoder, int, int) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد وزوج من الأعداد الصحيحة 32‑بت. يمثل الزوج كسرًا، حيث العدد الأول هو البسط والعدد الثاني هو المقام. يضبط خاصية ValueType إلى ValueTypeRational، ويضبط خاصية NumberOfValues إلى 1. |
+| [EncoderParameter](encoderparameter/#constructor_9)(Encoder, int[], int[]) | ينشئ مثيلاً جديدًا للفئة `EncoderParameter` باستخدام كائن Encoder المحدد ومصفوفتين من الأعداد الصحيحة 32‑بت. تمثل المصفوفتان مجموعة من الكسور. يضبط خاصية ValueType إلى ValueTypeRational، ويضبط خاصية NumberOfValues إلى عدد العناصر في مصفوفة *البسط*، والتي يجب أن تكون مساوية لعدد العناصر في مصفوفة *المقام*. |
+| [EncoderParameter](encoderparameter/#constructor_12)(Encoder, long, long) | يقوم بتهيئة نسخة جديدة من الفئة `EncoderParameter` مع كائن Encoder المحدد وزوج من الأعداد الصحيحة 64‑بت. يمثل زوج الأعداد نطاقًا من الأعداد الصحيحة، حيث يكون العدد الأول هو أصغر رقم في النطاق، والعدد الثاني هو أكبر رقم في النطاق. يضبط خاصية ValueType إلى ValueTypeLongRange، ويضبط خاصية NumberOfValues إلى 1. |
+| [EncoderParameter](encoderparameter/#constructor_14)(Encoder, long[], long[]) | يقوم بتهيئة نسخة جديدة من الفئة `EncoderParameter` مع كائن Encoder المحدد ومصفوفتين من الأعداد الصحيحة 64‑بت. تمثل المصفوفتان نطاقات أعداد صحيحة. يضبط خاصية ValueType إلى ValueTypeLongRange، ويضبط خاصية NumberOfValues إلى عدد العناصر في مصفوفة *rangebegin*، ويجب أن يكون عدد العناصر في مصفوفة *rangeend* هو نفسه. |
+| [EncoderParameter](encoderparameter/#constructor_7)(Encoder, int, int, int) | يقوم بتهيئة نسخة جديدة من الفئة `EncoderParameter` مع كائن Encoder المحدد وثلاثة أعداد صحيحة تحدد عدد القيم، ونوع البيانات للقيم، ومؤشر إلى القيم المخزنة في كائن EncoderParameter. |
+| [EncoderParameter](encoderparameter/#constructor_8)(Encoder, int, int, int, int) | يقوم بتهيئة نسخة جديدة من الفئة `EncoderParameter` مع كائن Encoder المحدد وأربعة أعداد صحيحة 32‑بت. تمثل الأعداد الأربعة نطاقًا من الكسور. تمثل أول عددين أصغر كسر في النطاق، والعددين المتبقيين أكبر كسر في النطاق. يضبط خاصية ValueType إلى ValueTypeRationalRange، ويضبط خاصية NumberOfValues إلى 1. |
+| [EncoderParameter](encoderparameter/#constructor_10)(Encoder, int[], int[], int[], int[]) | يقوم بتهيئة نسخة جديدة من الفئة `EncoderParameter` مع كائن Encoder المحدد وأربع مصفوفات من الأعداد الصحيحة 32‑بت. تمثل المصفوفات الأربعة نطاقات كسرية. النطاق الكسرى هو مجموعة جميع الكسور من القيمة الكسرية الدنيا إلى القيمة الكسرية العليا. يضبط خاصية ValueType إلى ValueTypeRationalRange، ويضبط خاصية NumberOfValues إلى عدد العناصر في مصفوفة *numerator1*، ويجب أن يكون عدد العناصر في المصفوفات الثلاث الأخرى هو نفسه. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Encoder](../../system.drawing.imaging/encoderparameter/encoder) { get; set; } | يحصل أو يحدد ملفEncoder كائن مرتبط بهذاEncoderParameter الكائن . ملفEncoder يقوم الكائن بتغليف المعرف الفريد العمومي (GUID) الذي يحدد الفئة (على سبيل المثالQuality وColorDepth أو أوCompression ) من المعلمة المخزنة في هذاEncoderParameter الكائن . |
-| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues) { get; } | الحصول على عدد العناصر في مصفوفة القيم المخزنة في هذاEncoderParameter الكائن . |
+| [Encoder](../../system.drawing.imaging/encoderparameter/encoder/) { get; set; } | يحصل أو يعيّن كائن Encoder المرتبط بهذا الكائن EncoderParameter. يضمّن كائن Encoder المعرف الفريد عالميًا (GUID) الذي يحدد الفئة (مثل الجودة، عمق اللون، أو الضغط) للمعامل المخزن في هذا الكائن EncoderParameter. |
+| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues/) { get; } | يحصل على عدد العناصر في مصفوفة القيم المخزنة في هذا الكائن EncoderParameter. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameter/dispose)() | يقوم بإصدار كافة الموارد التي يستخدمها هذاEncoderParameter الكائن . |
+| [Dispose](../../system.drawing.imaging/encoderparameter/dispose/)() | يطلق جميع الموارد المستخدمة بواسطة هذا الكائن EncoderParameter. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing.Imaging](../../system.drawing.imaging)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

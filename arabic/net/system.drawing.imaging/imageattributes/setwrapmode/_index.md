@@ -1,75 +1,75 @@
 ---
-title: SetWrapMode
-second_title: Aspose.Drawing لمرجع NET API
-description: يضبط وضع الالتفاف المستخدم لتحديد كيفية تجانب نسيج عبر شكل ما  أو عند حدود الشكل . يتم تجانب النسيج عبر شكل لتعبئته عندما يكون النسيج أصغر من الشكل الذي يملأه .
+title: "ImageAttributes.SetWrapMode"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة ImageAttributes. تحدد وضع الالتفاف المستخدم لتحديد كيفية تجانب نسيج عبر شكل أو على حدود الشكل. يتم تجانب النسيج عبر الشكل لملئه عندما يكون النسيج أصغر من الشكل الذي يملأه"
 type: docs
 weight: 240
 url: /ar/net/system.drawing.imaging/imageattributes/setwrapmode/
 ---
 ## SetWrapMode(WrapMode) {#setwrapmode}
 
-يضبط وضع الالتفاف المستخدم لتحديد كيفية تجانب نسيج عبر شكل ما ، أو عند حدود الشكل . يتم تجانب النسيج عبر شكل لتعبئته عندما يكون النسيج أصغر من الشكل الذي يملأه .
+يضبط وضع الالتفاف المستخدم لتحديد كيفية تكرار النسيج عبر شكل، أو عند حدود الشكل. يتم تكرار النسيج عبر الشكل لملئه عندما يكون النسيج أصغر من الشكل الذي يتم ملئه.
 
 ```csharp
 public void SetWrapMode(WrapMode mode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| mode | WrapMode | عنصرWrapMode يحدد كيفية استخدام النسخ المتكررة من image لتجانب منطقة ما. |
+| وضع | WrapMode | عنصر من WrapMode يحدد كيفية استخدام النسخ المتكررة من الصورة لتجميع منطقة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* class [ImageAttributes](../../imageattributes)
-* مساحة الاسم [System.Drawing.Imaging](../../imageattributes)
-* المجسم [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color) {#setwrapmode_1}
 
-يضبط وضع الالتفاف واللون المستخدم لتحديد كيفية تجانب نسيج عبر شكل ما ، أو عند حدود الشكل . يتم تجانب النسيج عبر شكل لملئه عندما يكون النسيج أصغر من الشكل الذي يملأه.
+يضبط وضع الالتفاف واللون المستخدم لتحديد كيفية تغطية القوام على شكل، أو عند حدود الشكل. يتم تغطية القوام على الشكل لملئه عندما يكون القوام أصغر من الشكل الذي يتم تعبئته.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| mode | WrapMode | عنصرWrapMode يحدد كيفية استخدام النسخ المتكررة من image لتجانب منطقة ما. |
-| color | Color | انColorكائن يحدد لون البكسل خارج الصورة المعروضة . هذا اللون يكون مرئيًا إذا تم تعيين معلمة الوضع علىClamp وتم تمرير مستطيل المصدر إلى[`DrawImage`](../../../system.drawing/graphics/drawimage) أكبر من الصورة نفسها. |
+| وضع | WrapMode | عنصر من WrapMode يحدد كيفية استخدام النسخ المتكررة من الصورة لتجميع منطقة. |
+| color | Color | كائن Color يحدد لون البكسلات خارج الصورة المرسومة. يكون هذا اللون مرئياً إذا تم تعيين معامل الوضع إلى Clamp وكان المستطيل المصدر الممرّر إلى [`DrawImage`](../../../system.drawing/graphics/drawimage/) أكبر من الصورة نفسها. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* مساحة الاسم [System.Drawing.Imaging](../../imageattributes)
-* المجسم [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color, bool) {#setwrapmode_2}
 
-يضبط وضع الالتفاف واللون المستخدم لتحديد كيفية تجانب نسيج عبر شكل ما ، أو عند حدود الشكل . يتم تجانب النسيج عبر شكل لملئه عندما يكون النسيج أصغر من الشكل الذي يملأه.
+يضبط وضع الالتفاف واللون المستخدم لتحديد كيفية تغطية القوام على شكل، أو عند حدود الشكل. يتم تغطية القوام على الشكل لملئه عندما يكون القوام أصغر من الشكل الذي يتم تعبئته.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color, bool clamp)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| mode | WrapMode | عنصرWrapMode يحدد كيفية استخدام النسخ المتكررة من image لتجانب منطقة ما. |
-| color | Color | كائن لون يحدد لون وحدات البكسل خارج الصورة المعروضة . هذا اللون يكون مرئيًا إذا تم تعيين معلمة الوضع علىClamp والمصدر Rectangle تم تمريره إلى[`DrawImage`](../../../system.drawing/graphics/drawimage) أكبر من الصورة نفسها. |
-| clamp | Boolean | هذه المعلمة ليس لها تأثير. اضبطه على خطأ. |
+| وضع | WrapMode | عنصر من WrapMode يحدد كيفية استخدام النسخ المتكررة من الصورة لتجميع منطقة. |
+| color | Color | كائن لون يحدد لون البكسلات خارج الصورة المرسومة. يكون هذا اللون مرئياً إذا تم تعيين معامل الوضع إلى Clamp وكان المستطيل المصدر الممرّر إلى [`DrawImage`](../../../system.drawing/graphics/drawimage/) أكبر من الصورة نفسها. |
+| قابض | Boolean | هذا المعامل لا يؤثر. اضبطه على false. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* مساحة الاسم [System.Drawing.Imaging](../../imageattributes)
-* المجسم [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

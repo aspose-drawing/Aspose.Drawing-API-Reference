@@ -1,59 +1,59 @@
 ---
-title: PointF
-second_title: Aspose.Drawing لمرجع NET API
-description: يمثل زوجًا مرتبًا من إحداثيات x و y للفاصلة العائمة التي تحدد نقطة في مستوى ثنائي الأبعاد.
+title: "هيكل PointF"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "System.Drawing.PointF struct. يمثل زوجًا مرتبًا من إحداثيات x و y عائمة يحدد نقطة في مستوى ثنائي الأبعاد"
 type: docs
-weight: 940
+weight: 910
 url: /ar/net/system.drawing/pointf/
 ---
 ## PointF structure
 
-يمثل زوجًا مرتبًا من إحداثيات x و y للفاصلة العائمة التي تحدد نقطة في مستوى ثنائي الأبعاد.
+يمثل زوجًا مرتبًا من إحداثيات x و y ذات الفاصلة العائمة التي تحدد نقطة في مستوى ثنائي الأبعاد.
 
 ```csharp
 public struct PointF : IEquatable<PointF>
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [PointF](pointf)(float, float) | تهيئة مثيل جديد لهيكل PointF بالإحداثيات المحددة. |
+| [PointF](pointf/)(float, float) | يُنشئ مثيلاً جديداً من هيكل PointF بالإحداثيات المحددة. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [IsEmpty](../../system.drawing/pointf/isempty) { get; } | يحصل على قيمة تشير إلى ما إذا كان هذاPointF فارغ . |
-| [X](../../system.drawing/pointf/x) { get; set; } | الحصول على أو تحديد إحداثيات x لهذه النقطة F. |
-| [Y](../../system.drawing/pointf/y) { get; set; } | الحصول على أو تحديد إحداثيات y لهذه النقطة F. |
+| [IsEmpty](../../system.drawing/pointf/isempty/) { get; } | يحصل على قيمة تشير إلى ما إذا كان هذا PointF فارغًا. |
+| [X](../../system.drawing/pointf/x/) { get; set; } | يحصل على أو يعيّن إحداثي x لهذا PointF. |
+| [Y](../../system.drawing/pointf/y/) { get; set; } | يحصل على أو يعيّن إحداثي y لهذا PointF. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| static [Add](../../system.drawing/pointf/add#add)(PointF, Size) | يترجم ملفًا معينًاPointF بواسطة محددSizeF . |
-| static [Add](../../system.drawing/pointf/add#add_1)(PointF, SizeF) | يترجم ملفًا معينًاPointF بواسطة محددSizeF . |
-| static [Subtract](../../system.drawing/pointf/subtract#subtract)(PointF, Size) | يترجم أ[`PointF`](../pointf) من سالب معين[`Size`](../size) . |
-| static [Subtract](../../system.drawing/pointf/subtract#subtract_1)(PointF, SizeF) | يترجم أ[`PointF`](../pointf) من سالب معين[`Size`](../size) . |
-| override [Equals](../../system.drawing/pointf/equals#equals_1)(object) | يحدد ما إذا كان هذاPointF يحتوي على نفس الإحداثيات المحددةObject . |
-| [Equals](../../system.drawing/pointf/equals#equals)(PointF) | اختبارات أخرى[`PointF`](../pointf) هيكل له نفس الموقع من هذا[`PointF`](../pointf) هيكل . |
-| override [GetHashCode](../../system.drawing/pointf/gethashcode)() | إرجاع رمز تجزئة لهذا المثال. |
-| override [ToString](../../system.drawing/pointf/tostring)() | تحويل سمات هذا[`PointF`](../pointf) لسلسلة يمكن للبشر قراءتها. |
-| [operator +](../../system.drawing/pointf/op_addition#op_addition) | يترجم أ[`PointF`](../pointf) من خلال معين[`Size`](../size) . (2 operators) |
-| [operator ==](../../system.drawing/pointf/op_equality) | يقارن اثنينPointF الهياكل . النتيجة تحدد ما إذا كانت قيمX وY Properties من الاثنينPointF الهياكل متساوية. |
-| [operator !=](../../system.drawing/pointf/op_inequality) | لتحديد ما إذا كانت إحداثيات النقاط المحددة غير متساوية. |
-| [operator -](../../system.drawing/pointf/op_subtraction#op_subtraction) | يترجم أ[`PointF`](../pointf) من سالب معين[`Size`](../size) . (2 operators) |
+| static [Add](../../system.drawing/pointf/add/#add)(PointF, Size) | يحوّل PointF معين بمقدار SizeF محدد. |
+| static [Add](../../system.drawing/pointf/add/#add_1)(PointF, SizeF) | يحوّل PointF معين بمقدار SizeF محدد. |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract)(PointF, Size) | يترجم `PointF` بالسالب للـ [`Size`](../size/) المعطى . |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract_1)(PointF, SizeF) | يترجم `PointF` بالسالب للـ [`Size`](../size/) المعطى . |
+| override [Equals](../../system.drawing/pointf/equals/#equals_1)(object) | يحدد ما إذا كان هذا `PointF` يحتوي على نفس الإحداثيات كما في الكائن المحدد. |
+| [Equals](../../system.drawing/pointf/equals/#equals)(PointF) | يفحص ما إذا كان هيكل `PointF` الآخر يمتلك نفس موقع هيكل `PointF` هذا. |
+| override [GetHashCode](../../system.drawing/pointf/gethashcode/)() | يعيد رمز تجزئة لهذه المثيلة. |
+| override [ToString](../../system.drawing/pointf/tostring/)() | يحوّل خصائص هذا `PointF` إلى سلسلة قابلة للقراءة البشرية. |
+| [operator +](../../system.drawing/pointf/op_addition/#op_addition) | يترجم `PointF` للـ [`Size`](../size/) المعطى . (عاملان) |
+| [operator ==](../../system.drawing/pointf/op_equality/) | يقارن بين هيكلي `PointF`. النتيجة تحدد ما إذا كانت قيم خصائص X و Y للهيكلين `PointF` متساوية. |
+| [operator !=](../../system.drawing/pointf/op_inequality/) | يحدد ما إذا كانت إحداثيات النقاط المحددة غير متساوية. |
+| [operator -](../../system.drawing/pointf/op_subtraction/#op_subtraction) | يترجم `PointF` بالسالب للـ [`Size`](../size/) المعطى . (عاملان) |
 
-## مجالات
+## الحقول
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/pointf/empty) | يمثل مثيلًا جديدًا لملفPointF فئة مع بيانات العضو تركت غير مهيأة. |
+| static readonly [Empty](../../system.drawing/pointf/empty/) | يمثل نسخة جديدة من فئة PointF مع ترك بيانات الأعضاء غير مهيأة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing](../../system.drawing)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

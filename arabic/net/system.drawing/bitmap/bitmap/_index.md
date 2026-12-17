@@ -1,229 +1,229 @@
 ---
-title: Bitmap
-second_title: Aspose.Drawing لمرجع NET API
-description: يقوم بتهيئة مثيل جديد لملفBitmapsystem.drawing/bitmap فئة بالحجم المحدد.
+title: "Bitmap.Bitmap"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "منشئ Bitmap. يهيئ نسخة جديدة من فئة Bitmap بالحجم المحدد"
 type: docs
 weight: 10
 url: /ar/net/system.drawing/bitmap/bitmap/
 ---
 ## Bitmap(int, int) {#constructor}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap) فئة بالحجم المحدد.
+يهيئ نسخة جديدة من فئة [`Bitmap`](../) بالحجم المحدد.
 
 ```csharp
 public Bitmap(int width, int height)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| width | Int32 | عرض الصورة النقطية الجديدة بالبكسل. |
-| height | Int32 | ارتفاع الصورة النقطية الجديدة بالبكسل. |
+| العرض | Int32 | العرض، بوحدات البكسل، للـ Bitmap الجديد. |
+| الارتفاع | Int32 | ارتفاع الصورة الجديدة، بوحدات البكسل، للـ Bitmap. |
 
-### ملاحظات
+## ملاحظات
 
-تنسيق الصورة النقطية الداخلي الوحيد المدعوم حاليًا يعادل`تنسيق PixelFormat32bppPArgb` .
+الصيغة الداخلية الوحيدة المدعومة للـ bitmap في الوقت الحالي تعادل `PixelFormat.Format32bppPArgb`.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string) {#constructor_8}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap) فئة من الملف المحدد.
+ينشئ مثيلاً جديداً من الفئة [`Bitmap`](../) من الملف المحدد.
 
 ```csharp
 public Bitmap(string filename)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| filename | String | اسم ملف الصورة النقطية. |
+| اسم الملف | String | اسم ملف الـ bitmap. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string, bool) {#constructor_9}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap) فئة من الملف المحدد.
+ينشئ مثيلاً جديداً من الفئة [`Bitmap`](../) من الملف المحدد.
 
 ```csharp
 public Bitmap(string filename, bool useIcm)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| filename | String | اسم ملف الصورة النقطية. |
-| useIcm | Boolean | صحيح أن استخدام تصحيح الألوان لهذا الغرضBitmap؛ خلاف ذلك ، خطأ. |
+| اسم الملف | String | اسم ملف الـ bitmap. |
+| useIcm | Boolean | `true` لاستخدام تصحيح اللون لهذا الـ Bitmap؛ وإلا `false`. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream) {#constructor_6}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap) فئة من دفق البيانات المحدد.
+ينشئ مثيلاً جديداً من الفئة [`Bitmap`](../) من تدفق البيانات المحدد.
 
 ```csharp
 public Bitmap(Stream stream)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | دفق البيانات المستخدم لتحميل الصورة. |
+| stream | Stream | تدفق البيانات المستخدم لتحميل الصورة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream, bool) {#constructor_7}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap) فئة من دفق البيانات المحدد.
+ينشئ مثيلاً جديداً من الفئة [`Bitmap`](../) من تدفق البيانات المحدد.
 
 ```csharp
 public Bitmap(Stream stream, bool useIcm)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | دفق البيانات المستخدم لتحميل الصورة. |
-| useIcm | Boolean | `حقيقي` لاستخدام تصحيح الألوان لهذا الغرضBitmap ؛ خلاف ذلك،`خاطئة`. |
+| stream | Stream | تدفق البيانات المستخدم لتحميل الصورة. |
+| useIcm | Boolean | `true` لاستخدام تصحيح اللون لهذا الـ Bitmap؛ وإلا `false`. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, PixelFormat) {#constructor_2}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap) فئة بالحجم والتنسيق المحددين.
+ينشئ مثيلاً جديداً من الفئة [`Bitmap`](../) بالحجم والصيغة المحددين.
 
 ```csharp
 public Bitmap(int width, int height, PixelFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| width | Int32 | العرض بالبكسل الجديدBitmap. |
-| height | Int32 | الارتفاع بالبكسل الجديدBitmap. |
-| format | PixelFormat | الPixelFormat تعداد جديدBitmap. |
+| العرض | Int32 | العرض، بوحدات البكسل، للـ Bitmap الجديد. |
+| الارتفاع | Int32 | ارتفاع الصورة الجديدة، بوحدات البكسل، للـ Bitmap. |
+| تنسيق | PixelFormat | تعداد PixelFormat للـ Bitmap الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [PixelFormat](../../../system.drawing.imaging/pixelformat)
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, int, PixelFormat, int[]) {#constructor_1}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap) فئة بالحجم المحدد وبيانات البكسل.
+ينشئ مثيلاً جديداً من الفئة [`Bitmap`](../) بالحجم وبيانات البكسل المحددة.
 
 ```csharp
 public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| width | Int32 | العرض بالبكسل الجديدBitmap. |
-| height | Int32 | الارتفاع بالبكسل الجديدBitmap. |
-| stride | Int32 | يجب أن تكون إزاحة البايت بين بداية سطر مسح وما يليه من مضاعفات أربعة. |
-| format | PixelFormat | الPixelFormat تعداد جديدBitmap. |
-| data | Int32[] | بيانات البكسل. |
+| العرض | Int32 | العرض، بوحدات البكسل، للـ Bitmap الجديد. |
+| الارتفاع | Int32 | ارتفاع الصورة الجديدة، بوحدات البكسل، للـ Bitmap. |
+| stride | Int32 | الإزاحة بالبايت بين بداية سطر مسح وآخر، يجب أن تكون من مضاعفات الأربعة. |
+| تنسيق | PixelFormat | تعداد PixelFormat للـ Bitmap الجديد. |
+| البيانات | Int32[] | بيانات البكسل. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [PixelFormat](../../../system.drawing.imaging/pixelformat)
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image) {#constructor_3}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap) فئة من الصورة الحالية المحددة.
+ينشئ مثيلاً جديداً من الفئة [`Bitmap`](../) من الصورة الموجودة المحددة.
 
 ```csharp
 public Bitmap(Image original)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| original | Image | الImage التي يتم إنشاء الجديد منهاBitmap. |
+| original | Image | الصورة التي سيتم إنشاء الـ Bitmap الجديد منها. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Image](../../image)
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, Size) {#constructor_5}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap)فئة من الصورة الحالية المحددة ، مع تغيير حجمها إلى الحجم المحدد.
+ينشئ مثيلاً جديداً من الفئة [`Bitmap`](../) من الصورة الموجودة المحددة، مع تعديل الحجم إلى الحجم المحدد.
 
 ```csharp
 public Bitmap(Image original, Size newSize)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| original | Image | الImage التي يتم إنشاء الجديد منهاBitmap |
-| newSize | Size | الSize الهيكل الذي يمثل حجم الجديدBitmap. |
+| original | Image | الصورة التي سيتم إنشاء الـ Bitmap الجديد منها |
+| newSize | Size | هيكل Size الذي يمثل حجم الـ Bitmap الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Image](../../image)
-* struct [Size](../../size)
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [Size](../../size/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, int, int) {#constructor_4}
 
-يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../../bitmap) فئة من الصورة الحالية المحددة ، تحجيمها إلى الحجم المحدد.
+ينشئ مثيلاً جديداً من الفئة [`Bitmap`](../) من الصورة الموجودة المحددة، مع تعديل الحجم إلى الحجم المحدد.
 
 ```csharp
 public Bitmap(Image original, int width, int height)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| original | Image | الImage التي يتم إنشاء الجديد منهاBitmap. |
-| width | Int32 | العرض بالبكسل الجديدBitmap. |
-| height | Int32 | الارتفاع بالبكسل الجديدBitmap. |
+| original | Image | الصورة التي سيتم إنشاء الـ Bitmap الجديد منها. |
+| العرض | Int32 | العرض، بوحدات البكسل، للـ Bitmap الجديد. |
+| الارتفاع | Int32 | ارتفاع الصورة الجديدة، بوحدات البكسل، للـ Bitmap. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Image](../../image)
-* class [Bitmap](../../bitmap)
-* مساحة الاسم [System.Drawing](../../bitmap)
-* المجسم [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

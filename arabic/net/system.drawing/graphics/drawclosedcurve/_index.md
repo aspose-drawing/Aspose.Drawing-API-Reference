@@ -1,105 +1,105 @@
 ---
-title: DrawClosedCurve
-second_title: Aspose.Drawing لمرجع NET API
-description: يرسم خطًا رئيسيًا مغلقًا محددًا بمجموعة من هياكل PointF باستخدام شد محدد.
+title: "Graphics.DrawClosedCurve"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Graphics. ترسم منحنى كاردينال مغلق يُعرّف بواسطة مصفوفة من هياكل PointF باستخدام توتر محدد."
 type: docs
 weight: 290
 url: /ar/net/system.drawing/graphics/drawclosedcurve/
 ---
 ## DrawClosedCurve(Pen, PointF[], float, FillMode) {#drawclosedcurve_1}
 
-يرسم خطًا رئيسيًا مغلقًا محددًا بمجموعة من هياكل PointF باستخدام شد محدد.
+يرسم منحنى كاردينال مغلق معرف بمصفوفة من هياكل PointF باستخدام توتر محدد.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fillmode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | Pen التي تحدد لون وعرض وارتفاع المنحنى. |
-| points | PointF[] | مصفوفة منPointF الهياكل التي تحدد الشريحة. |
-| tension | Single | القيمة أكبر من أو تساوي 0.0F التي تحدد شد المنحنى. |
-| fillmode | FillMode | عضو في تعداد FillMode الذي يحدد كيفية ملء المنحنى . هذه المعلمة مطلوبة ولكن يتم تجاهلها. |
+| قلم | Pen | قلم يحدد اللون والعرض والارتفاع للمنحنى. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF التي تحدد المنحنى. |
+| tension | Single | قيمة أكبر من أو تساوي 0.0F تحدد توتر المنحنى. |
+| fillmode | FillMode | عضو في تعداد FillMode الذي يحدد كيفية تعبئة المنحنى. هذا المعامل مطلوب لكنه يُتجاهل. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, PointF[]) {#drawclosedcurve}
 
-يرسم شريحة أساسية مغلقة محددة بمجموعة منPointF الهياكل .
+يرسم منحنى كاردينال مغلق معرف بمصفوفة من هياكل PointF.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen) التي تحدد لون وعرض وارتفاع المنحنى. |
-| points | PointF[] | مصفوفة منPointF الهياكل التي تحدد الشريحة. |
+| pen | Pen | [`Pen`](../../pen/) التي تحدد اللون والعرض والارتفاع للمنحنى. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF التي تحدد المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[], float, FillMode) {#drawclosedcurve_3}
 
-يرسم شريحة أساسية مغلقة محددة بمجموعة منPoint الهياكل باستخدام التوتر المحدد.
+يرسم منحنى كاردينال مغلق معرف بمصفوفة من هياكل Point باستخدام توتر محدد.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fillmode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | Pen التي تحدد لون وعرض وارتفاع المنحنى. |
-| points | Point[] | مصفوفة منPoint الهياكل التي تحدد الشريحة. |
-| tension | Single | القيمة أكبر من أو تساوي 0.0F التي تحدد شد المنحنى. |
-| fillmode | FillMode | عضو في تعداد FillMode الذي يحدد كيفية ملء المنحنى . هذه المعلمة مطلوبة ولكن يتم تجاهلها. |
+| قلم | Pen | قلم يحدد اللون والعرض والارتفاع للمنحنى. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تحدد المنحنى. |
+| tension | Single | قيمة أكبر من أو تساوي 0.0F تحدد توتر المنحنى. |
+| fillmode | FillMode | عضو في تعداد FillMode الذي يحدد كيفية تعبئة المنحنى. هذا المعامل مطلوب لكنه يُتجاهل. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[]) {#drawclosedcurve_2}
 
-يرسم شريحة أساسية مغلقة محددة بمجموعة منPoint الهياكل .
+يرسم منحنى كاردينال مغلق معرف بمصفوفة من هياكل Point.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen) التي تحدد لون وعرض وارتفاع المنحنى. |
-| points | Point[] | مصفوفة منPoint الهياكل التي تحدد الشريحة. |
+| pen | Pen | [`Pen`](../../pen/) التي تحدد اللون والعرض والارتفاع للمنحنى. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تحدد المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

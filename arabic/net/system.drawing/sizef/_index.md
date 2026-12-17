@@ -1,64 +1,64 @@
 ---
-title: SizeF
-second_title: Aspose.Drawing لمرجع NET API
-description: يخزن زوجًا مرتبًا من أرقام الفاصلة العائمة  وعادة ما يكون عرض المستطيل وارتفاعه.
+title: "هيكل SizeF"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "System.Drawing.SizeF struct. يخزن زوجًا مرتبًا من الأعداد العائمة عادةً العرض والارتفاع لمستطيل"
 type: docs
-weight: 1090
+weight: 1050
 url: /ar/net/system.drawing/sizef/
 ---
 ## SizeF structure
 
-يخزن زوجًا مرتبًا من أرقام الفاصلة العائمة ، وعادة ما يكون عرض المستطيل وارتفاعه.
+يخزن زوجًا مرتبًا من الأعداد العشرية، عادةً العرض والارتفاع لمستطيل.
 
 ```csharp
 public struct SizeF : IEquatable<SizeF>
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [SizeF](sizef#constructor_1)(PointF) | يقوم بتهيئة مثيل جديد لملف[`SizeF`](../sizef) هيكل . |
-| [SizeF](sizef#constructor_2)(SizeF) | يقوم بتهيئة مثيل جديد لملف[`SizeF`](../sizef) هيكل . |
-| [SizeF](sizef#constructor)(float, float) | تهيئة مثيل جديد لبنية SizeF من الأبعاد المحددة. |
+| [SizeF](sizef/#constructor_1)(PointF) | ينشئ نسخة جديدة من هيكل `SizeF`. |
+| [SizeF](sizef/#constructor_2)(SizeF) | ينشئ نسخة جديدة من هيكل `SizeF`. |
+| [SizeF](sizef/#constructor)(float, float) | ينشئ نسخة جديدة من بنية SizeF من الأبعاد المحددة. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Height](../../system.drawing/sizef/height) { get; set; } | الحصول على أو تعيين المكون الرأسي لهيكل SizeF. |
-| [IsEmpty](../../system.drawing/sizef/isempty) { get; } | يحصل على قيمة تشير إلى ما إذا كان هذاSizeF هيكل لديه عرض وارتفاع صفر. |
-| [Width](../../system.drawing/sizef/width) { get; set; } | الحصول على أو تعيين المكون الأفقي لهيكل SizeF. |
+| [Height](../../system.drawing/sizef/height/) { get; set; } | يحصل أو يضبط المكوّن العمودي لهذه البنية SizeF. |
+| [IsEmpty](../../system.drawing/sizef/isempty/) { get; } | يحصل على قيمة تشير إلى ما إذا كانت بنية SizeF هذه ذات عرض وارتفاع صفر. |
+| [Width](../../system.drawing/sizef/width/) { get; set; } | يحصل أو يعيّن المكوّن الأفقي لهذا الهيكل SizeF. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| static [Add](../../system.drawing/sizef/add)(SizeF, SizeF) | إضافة عرض وارتفاع واحدSizeF هيكل لعرض وارتفاع آخرSizeF هيكل . |
-| static [Subtract](../../system.drawing/sizef/subtract)(SizeF, SizeF) | طرح عرض وارتفاع واحدSizeF هيكل من عرض وارتفاع آخرSizeF هيكل . |
-| override [Equals](../../system.drawing/sizef/equals#equals_1)(object) | اختبارات لمعرفة ما إذا كان الكائن المحدد بتنسيقSizeF هيكل بنفس أبعاد هذاSizeF هيكل . |
-| [Equals](../../system.drawing/sizef/equals#equals)(SizeF) | اختبارات أخرى[`SizeF`](../sizef) هيكل له نفس الحجم من هذا[`SizeF`](../sizef) هيكل . |
-| override [GetHashCode](../../system.drawing/sizef/gethashcode)() | إرجاع رمز تجزئة لهذا الغرضSizeF هيكل . |
-| [ToPointF](../../system.drawing/sizef/topointf)() | تحويل أSizeF هيكل لPointF هيكل . |
-| [ToSize](../../system.drawing/sizef/tosize)() | تحويل أSizeF هيكل لSize هيكل . |
-| override [ToString](../../system.drawing/sizef/tostring)() | تحويل سمات هذا[`SizeF`](../sizef) لسلسلة يمكن للبشر قراءتها. |
-| [operator +](../../system.drawing/sizef/op_addition) | إضافة عرض وارتفاع واحدSizeF هيكل لعرض وارتفاع آخرSizeF هيكل . |
-| [operator /](../../system.drawing/sizef/op_division) | تقسيمات[`SizeF`](../sizef) بواسطة أSingle المنتجة[`SizeF`](../sizef) . |
-| [operator ==](../../system.drawing/sizef/op_equality) | اختبار ما إذا كان اثنانSizeF الهياكل متساوية. |
-| [explicit operator](../../system.drawing/sizef/op_explicit) | تحويل المحدد[`SizeF`](../sizef) إلى أ[`PointF`](../pointf) . |
-| [operator !=](../../system.drawing/sizef/op_inequality) | اختبار ما إذا كان اثنانSizeF الهياكل مختلفة. |
-| [operator *](../../system.drawing/sizef/op_multiply#op_multiply) | المضاعفات[`SizeF`](../sizef) بواسطة أSingle المنتجة[`SizeF`](../sizef) . (2 operators) |
-| [operator -](../../system.drawing/sizef/op_subtraction) | طرح عرض وارتفاع واحدSizeF هيكل من عرض وارتفاع آخرSizeF هيكل . |
+| static [Add](../../system.drawing/sizef/add/)(SizeF, SizeF) | يضيف العرض والارتفاع لهيكل SizeF واحد إلى العرض والارتفاع لهيكل SizeF آخر. |
+| static [Subtract](../../system.drawing/sizef/subtract/)(SizeF, SizeF) | يطرح العرض والارتفاع لهيكل SizeF واحد من العرض والارتفاع لهيكل SizeF آخر. |
+| override [Equals](../../system.drawing/sizef/equals/#equals_1)(object) | يفحص ما إذا كان الكائن المحدد هو هيكل SizeF بأبعاد مماثلة لهذا الهيكل SizeF. |
+| [Equals](../../system.drawing/sizef/equals/#equals)(SizeF) | يفحص ما إذا كان هيكل `SizeF` الآخر له نفس حجم هذا الهيكل `SizeF`. |
+| override [GetHashCode](../../system.drawing/sizef/gethashcode/)() | يعيد رمز تجزئة لهذا الهيكل SizeF. |
+| [ToPointF](../../system.drawing/sizef/topointf/)() | يحوّل هيكل SizeF إلى هيكل PointF. |
+| [ToSize](../../system.drawing/sizef/tosize/)() | يحوّل هيكل SizeF إلى هيكل Size. |
+| override [ToString](../../system.drawing/sizef/tostring/)() | يحوّل خصائص هذا `SizeF` إلى سلسلة قابلة للقراءة البشرية. |
+| [operator +](../../system.drawing/sizef/op_addition/) | يضيف العرض والارتفاع لهيكل SizeF واحد إلى العرض والارتفاع لهيكل SizeF آخر. |
+| [operator /](../../system.drawing/sizef/op_division/) | يقسم `SizeF` على قيمة من نوع Single منتجًا `SizeF`. |
+| [operator ==](../../system.drawing/sizef/op_equality/) | يفحص ما إذا كان هيكلا SizeF متساويين. |
+| [explicit operator](../../system.drawing/sizef/op_explicit/) | يحوّل الـ `SizeF` المحدد إلى [`PointF`](../pointf/). |
+| [operator !=](../../system.drawing/sizef/op_inequality/) | يفحص ما إذا كان هيكلا SizeF مختلفين. |
+| [operator *](../../system.drawing/sizef/op_multiply/#op_multiply) | يضرب `SizeF` في قيمة من نوع Single منتجًا `SizeF`. (2 عمليات) |
+| [operator -](../../system.drawing/sizef/op_subtraction/) | يطرح العرض والارتفاع لهيكل SizeF واحد من العرض والارتفاع لهيكل SizeF آخر. |
 
-## مجالات
+## الحقول
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/sizef/empty) | يحصل على أSizeF هيكل يحتوي علىHeight وWidth قيمة 0. |
+| static readonly [Empty](../../system.drawing/sizef/empty/) | يحصل على هيكل SizeF له قيم ارتفاع وعرض تساوي 0. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing](../../system.drawing)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

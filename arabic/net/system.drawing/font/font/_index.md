@@ -1,327 +1,327 @@
 ---
-title: Font
-second_title: Aspose.Drawing لمرجع NET API
-description: يقوم بتهيئة مثيل جديد لملفFontsystem.drawing/font فئة تستخدم المحدد الموجودFont وFontStyle التعداد ..
+title: "Font.Font"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "منشئ Font. يُنشئ نسخة جديدة من الفئة Font باستخدام Font الموجود المحدد وتعداد FontStyle"
 type: docs
 weight: 10
 url: /ar/net/system.drawing/font/font/
 ---
 ## Font(Font, FontStyle) {#constructor}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة تستخدم المحدد الموجودFont وFontStyle التعداد ..
+يُنشئ نسخة جديدة من الفئة [`Font`](../) باستخدام Font الموجود المحدد وتعداد FontStyle..
 
 ```csharp
 public Font(Font prototype, FontStyle newStyle)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| prototype | Font | الموجودFont التي يتم إنشاء الجديد منهاFont. |
-| newStyle | FontStyle | الFontStyleللتقديم على الجديدFont . قيم متعددة لـFontStyle يمكن دمج التعداد مع عامل التشغيل OR. |
+| prototype | Font | الـ Font الموجود الذي سيتم إنشاء الـ Font الجديد منه. |
+| newStyle | FontStyle | الـ FontStyle لتطبيقه على الـ Font الجديد. يمكن دمج قيم متعددة من تعداد FontStyle باستخدام عامل OR. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [FontStyle](../../fontstyle)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float) {#constructor_1}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة .
+يُنشئ نسخة جديدة من الفئة [`Font`](../).
 
 ```csharp
 public Font(FontFamily family, float emSize)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| family | FontFamily | الFontFamily من الجديدFont. |
-| emSize | Single | حجم em ، بالنقاط ، للخط الجديد. |
+| family | FontFamily | الـ FontFamily للـ Font الجديد. |
+| emSize | Single | حجم em، بالنقاط، للخط الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../fontfamily)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle) {#constructor_2}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام حجم ونمط محددين ..
+يُنشئ نسخة جديدة من الفئة [`Font`](../) باستخدام حجم ونمط محددين..
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| family | FontFamily | الFontFamily من الجديدFont. |
-| emSize | Single | حجم em ، بالنقاط ، للخط الجديد. |
-| style | FontStyle | الFontStyle من الخط الجديد. |
+| family | FontFamily | الـ FontFamily للـ Font الجديد. |
+| emSize | Single | حجم em، بالنقاط، للخط الجديد. |
+| نمط | FontStyle | الـ FontStyle للخط الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../fontfamily)
-* enum [FontStyle](../../fontstyle)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [FontStyle](../../fontstyle/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit) {#constructor_3}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام حجم ونمط ووحدة محددة.
+يُنشئ نسخة جديدة من الفئة [`Font`](../) باستخدام حجم ونمط ووحدة محددين.
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| family | FontFamily | الFontFamily من الجديدFont. |
-| emSize | Single | حجم em للخط الجديد في الوحدات المحددة بواسطة*unit* معامل. |
-| style | FontStyle | الFontStyle من الخط الجديد. |
-| unit | GraphicsUnit | الGraphicsUnit من الخط الجديد. |
+| family | FontFamily | الـ FontFamily للـ Font الجديد. |
+| emSize | Single | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة معامل *unit*. |
+| نمط | FontStyle | الـ FontStyle للخط الجديد. |
+| unit | GraphicsUnit | وحدة GraphicsUnit للخط الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../fontfamily)
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte) {#constructor_4}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام حجم ونمط ووحدة ومجموعة أحرف محددة ..
+ينشئ مثيلاً جديداً من الفئة [`Font`](../) باستخدام حجم، نمط، وحدة، ومجموعة أحرف محددة..
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| family | FontFamily | الFontFamily من الجديدFont. |
-| emSize | Single | حجم em للخط الجديد في الوحدات المحددة بواسطة*unit* معامل. |
-| style | FontStyle | الFontStyle من الخط الجديد. |
-| unit | GraphicsUnit | الGraphicsUnit من الخط الجديد. |
-| gdiCharSet | Byte | تم تعيين أحرف GDI لاستخدامها للخط الجديد. |
+| family | FontFamily | الـ FontFamily للـ Font الجديد. |
+| emSize | Single | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة معامل *unit*. |
+| نمط | FontStyle | الـ FontStyle للخط الجديد. |
+| unit | GraphicsUnit | وحدة GraphicsUnit للخط الجديد. |
+| gdiCharSet | Byte | مجموعة أحرف GDI لاستخدامها مع الخط الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../fontfamily)
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_5}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام حجم ونمط ووحدة ومجموعة أحرف محددة ..
+ينشئ مثيلاً جديداً من الفئة [`Font`](../) باستخدام حجم، نمط، وحدة، ومجموعة أحرف محددة..
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
     bool gdiVerticalFont)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| family | FontFamily | الFontFamily من الجديدFont. |
-| emSize | Single | حجم em للخط الجديد في الوحدات المحددة بواسطة*unit* معامل. |
-| style | FontStyle | الFontStyle من الخط الجديد. |
-| unit | GraphicsUnit | الGraphicsUnit من الخط الجديد. |
-| gdiCharSet | Byte | تم تعيين أحرف GDI لاستخدامها للخط الجديد. |
-| gdiVerticalFont | Boolean | قيمة منطقية تشير إلى ما إذا كان الخط الجديد مشتقًا من خط عمودي GDI. |
+| family | FontFamily | الـ FontFamily للـ Font الجديد. |
+| emSize | Single | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة معامل *unit*. |
+| نمط | FontStyle | الـ FontStyle للخط الجديد. |
+| unit | GraphicsUnit | وحدة GraphicsUnit للخط الجديد. |
+| gdiCharSet | Byte | مجموعة أحرف GDI لاستخدامها مع الخط الجديد. |
+| gdiVerticalFont | Boolean | قيمة منطقية تشير إلى ما إذا كان الخط الجديد مشتقاً من خط عمودي GDI. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../fontfamily)
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, GraphicsUnit) {#constructor_6}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام حجم ووحدة محددة. يضبط النمط علىRegular .
+ينشئ مثيلاً جديداً من الفئة [`Font`](../) باستخدام حجم ووحدة محددين. يضبط النمط إلى Regular.
 
 ```csharp
 public Font(FontFamily family, float emSize, GraphicsUnit unit)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| family | FontFamily | الFontFamily من الجديدFont. |
-| emSize | Single | حجم em للخط الجديد في الوحدات المحددة بواسطة*unit* معامل. |
-| unit | GraphicsUnit | الGraphicsUnit من الخط الجديد. |
+| family | FontFamily | الـ FontFamily للـ Font الجديد. |
+| emSize | Single | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة معامل *unit*. |
+| unit | GraphicsUnit | وحدة GraphicsUnit للخط الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [FontFamily](../../fontfamily)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float) {#constructor_7}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام حجم محدد.
+ينشئ مثيلاً جديداً من الفئة [`Font`](../) باستخدام حجم محدد.
 
 ```csharp
 public Font(string familyName, float emSize)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| familyName | String | تمثيل سلسلة FontFamily للجديدFont. |
-| emSize | Single | حجم em ، بالنقاط ، للخط الجديد. |
+| familyName | String | تمثيل نصي لـ FontFamily للخط الجديد. |
+| emSize | Single | حجم em، بالنقاط، للخط الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle) {#constructor_8}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام حجم ونمط محددين.
+ينشئ مثيلاً جديداً من الفئة [`Font`](../) باستخدام حجم ونمط محددين.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| familyName | String | تمثيل سلسلة FontFamily للجديدFont. |
-| emSize | Single | حجم em ، بالنقاط ، للخط الجديد. |
-| style | FontStyle | الFontStyle من الخط الجديد. |
+| familyName | String | تمثيل نصي لـ FontFamily للخط الجديد. |
+| emSize | Single | حجم em، بالنقاط، للخط الجديد. |
+| نمط | FontStyle | الـ FontStyle للخط الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [FontStyle](../../fontstyle)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit) {#constructor_9}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام حجم ونمط ووحدة محددة.
+يُنشئ نسخة جديدة من الفئة [`Font`](../) باستخدام حجم ونمط ووحدة محددين.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| familyName | String | تمثيل سلسلة منFontFamily للجديدFont. |
-| emSize | Single | حجم em للخط الجديد في الوحدات المحددة بواسطة*unit* معامل. |
-| style | FontStyle | الFontStyle من الخط الجديد. |
-| unit | GraphicsUnit | الGraphicsUnit من الخط الجديد. |
+| familyName | String | تمثيل نصي لـ FontFamily للخط الجديد. |
+| emSize | Single | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة معامل *unit*. |
+| نمط | FontStyle | الـ FontStyle للخط الجديد. |
+| unit | GraphicsUnit | وحدة GraphicsUnit للخط الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte) {#constructor_10}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font)فئة باستخدام حجم ونمط ووحدة ومجموعة أحرف محددة.
+ينشئ مثيلاً جديداً من الفئة [`Font`](../) باستخدام حجم، نمط، وحدة، ومجموعة أحرف محددة.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| familyName | String | تمثيل سلسلة FontFamily للجديدFont. |
-| emSize | Single | حجم em للخط الجديد في الوحدات المحددة بواسطة*unit* معامل. |
-| style | FontStyle | الFontStyle من الخط الجديد. |
-| unit | GraphicsUnit | الGraphicsUnit من الخط الجديد. |
-| gdiCharSet | Byte | أByte التي تحدد مجموعة أحرف GDI لاستخدامها لهذا الخط. |
+| familyName | String | تمثيل نصي لـ FontFamily للخط الجديد. |
+| emSize | Single | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة معامل *unit*. |
+| نمط | FontStyle | الـ FontStyle للخط الجديد. |
+| unit | GraphicsUnit | وحدة GraphicsUnit للخط الجديد. |
+| gdiCharSet | Byte | بايت يحدد مجموعة أحرف GDI لاستخدامها مع هذا الخط. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_11}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام الحجم المحدد والنمط والوحدة ومجموعة الأحرف.
+ينشئ مثيلاً جديداً من الفئة [`Font`](../) باستخدام الحجم، النمط، الوحدة، ومجموعة الأحرف المحددة.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
     bool gdiVerticalFont)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| familyName | String | تمثيل سلسلة FontFamily للجديدFont. |
-| emSize | Single | حجم em للخط الجديد في الوحدات المحددة بواسطة*unit* معامل. |
-| style | FontStyle | الFontStyle من الخط الجديد. |
-| unit | GraphicsUnit | الGraphicsUnit من الخط الجديد. |
-| gdiCharSet | Byte | أByte التي تحدد مجموعة أحرف GDI لاستخدامها لهذا الخط. |
-| gdiVerticalFont | Boolean | قيمة منطقية تشير إلى ما إذا كان الملف الجديدFont مشتق من خط عمودي GDI. |
+| familyName | String | تمثيل نصي لـ FontFamily للخط الجديد. |
+| emSize | Single | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة معامل *unit*. |
+| نمط | FontStyle | الـ FontStyle للخط الجديد. |
+| unit | GraphicsUnit | وحدة GraphicsUnit للخط الجديد. |
+| gdiCharSet | Byte | بايت يحدد مجموعة أحرف GDI لاستخدامها مع هذا الخط. |
+| gdiVerticalFont | Boolean | قيمة منطقية تشير إلى ما إذا كان الخط الجديد مشتقاً من خط عمودي GDI. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, GraphicsUnit) {#constructor_12}
 
-يقوم بتهيئة مثيل جديد لملف[`Font`](../../font) فئة باستخدام حجم ووحدة محددة. تم تعيين النمط علىRegular .
+ينشئ مثيلاً جديداً من الفئة [`Font`](../) باستخدام حجم ووحدة محددين. النمط مضبوط إلى Regular.
 
 ```csharp
 public Font(string familyName, float emSize, GraphicsUnit unit)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| familyName | String | تمثيل سلسلة FontFamily للجديدFont. |
-| emSize | Single | حجم em للخط الجديد في الوحدات المحددة بواسطة*unit* معامل. |
-| unit | GraphicsUnit | الGraphicsUnit من الخط الجديد. |
+| familyName | String | تمثيل نصي لـ FontFamily للخط الجديد. |
+| emSize | Single | حجم الـ em للخط الجديد بالوحدات المحددة بواسطة معامل *unit*. |
+| unit | GraphicsUnit | وحدة GraphicsUnit للخط الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* مساحة الاسم [System.Drawing](../../font)
-* المجسم [Aspose.Drawing](../../../)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

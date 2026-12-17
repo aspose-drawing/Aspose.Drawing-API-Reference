@@ -1,14 +1,14 @@
 ---
-title: ImageCodecInfo
-second_title: Aspose.Drawing لمرجع NET API
-description: ملفImageCodecInfo توفر class أعضاء وطرق التخزين الضرورية لاسترداد جميع المعلومات ذات الصلة حول برامج ترميز وفك تشفير الصور المثبتة تسمى برامج الترميز. غير قابل للوراثة.
+title: "الفئة ImageCodecInfo"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "الفئة System.Drawing.Imaging.ImageCodecInfo. توفر فئة ImageCodecInfo الأعضاء التخزينية الضرورية والطرق لاسترجاع جميع المعلومات ذات الصلة حول المشفرات والمفككات الصورة المثبتة المسماة codecs. لا يمكن وراثتها"
 type: docs
-weight: 750
+weight: 740
 url: /ar/net/system.drawing.imaging/imagecodecinfo/
 ---
 ## ImageCodecInfo class
 
-ملفImageCodecInfo توفر class أعضاء وطرق التخزين الضرورية لاسترداد جميع المعلومات ذات الصلة حول برامج ترميز وفك تشفير الصور المثبتة (تسمى برامج الترميز). غير قابل للوراثة.
+توفر فئة ImageCodecInfo الأعضاء التخزينية الضرورية والطرق لاسترجاع جميع المعلومات ذات الصلة حول مشفّرات ومفكّكات الصور المثبتة (المعروفة باسم codecs). غير قابل للوراثة.
 
 ```csharp
 public sealed class ImageCodecInfo
@@ -16,28 +16,28 @@ public sealed class ImageCodecInfo
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Clsid](../../system.drawing.imaging/imagecodecinfo/clsid) { get; set; } | يحصل أو يحدد أGuid البنية التي تحتوي على GUID الذي يعرّف برنامج ترميز معين. |
-| [CodecName](../../system.drawing.imaging/imagecodecinfo/codecname) { get; set; } | الحصول على أو تعيين سلسلة تحتوي على اسم برنامج الترميز. |
-| [FilenameExtension](../../system.drawing.imaging/imagecodecinfo/filenameextension) { get; set; } | الحصول على أو تعيين السلسلة التي تحتوي على ملحق (ملحقات) اسم الملف المستخدم في برنامج الترميز. يتم فصل الامتدادات بفواصل منقوطة. |
-| [FormatDescription](../../system.drawing.imaging/imagecodecinfo/formatdescription) { get; set; } | الحصول على أو تعيين سلسلة تصف تنسيق ملف برنامج الترميز. |
-| [FormatID](../../system.drawing.imaging/imagecodecinfo/formatid) { get; set; } | يحصل أو يحدد أGuid البنية التي تحتوي على GUID الذي يعرّف تنسيق برنامج الترميز. |
-| [MimeType](../../system.drawing.imaging/imagecodecinfo/mimetype) { get; set; } | الحصول على أو تعيين سلسلة تحتوي على نوع ملحقات بريد الإنترنت متعدد الأغراض (MIME) لبرنامج الترميز. |
-| [SignatureMasks](../../system.drawing.imaging/imagecodecinfo/signaturemasks) { get; set; } | الحصول على أو تعيين مصفوفة ثنائية الأبعاد من البايت التي يمكن استخدامها كعامل تصفية . |
-| [SignaturePatterns](../../system.drawing.imaging/imagecodecinfo/signaturepatterns) { get; set; } | الحصول على أو تعيين صفيف ثنائي الأبعاد من البايت الذي يمثل توقيع برنامج الترميز. |
-| [Version](../../system.drawing.imaging/imagecodecinfo/version) { get; set; } | الحصول على رقم إصدار برنامج الترميز أو تعيينه. |
+| [Clsid](../../system.drawing.imaging/imagecodecinfo/clsid/) { get; set; } | يحصل أو يعيّن بنية Guid التي تحتوي على GUID يحدد codec معين. |
+| [CodecName](../../system.drawing.imaging/imagecodecinfo/codecname/) { get; set; } | يحصل أو يعيّن سلسلة تحتوي على اسم الـ codec. |
+| [FilenameExtension](../../system.drawing.imaging/imagecodecinfo/filenameextension/) { get; set; } | يحصل أو يعيّن سلسلة تحتوي على امتداد(ات) اسم الملف المستخدمة في الـ codec. يتم فصل الامتدادات بفواصل منقوطة. |
+| [FormatDescription](../../system.drawing.imaging/imagecodecinfo/formatdescription/) { get; set; } | يحصل أو يعيّن سلسلة تصف تنسيق ملف الـ codec. |
+| [FormatID](../../system.drawing.imaging/imagecodecinfo/formatid/) { get; set; } | يحصل أو يعيّن بنية Guid التي تحتوي على GUID يحدد تنسيق الـ codec. |
+| [MimeType](../../system.drawing.imaging/imagecodecinfo/mimetype/) { get; set; } | يحصل أو يعيّن سلسلة تحتوي على نوع Multipurpose Internet Mail Extensions (MIME) للـ codec. |
+| [SignatureMasks](../../system.drawing.imaging/imagecodecinfo/signaturemasks/) { get; set; } | يحصل أو يعيّن مصفوفة ثنائية الأبعاد من البايتات يمكن استخدامها كمرشح. |
+| [SignaturePatterns](../../system.drawing.imaging/imagecodecinfo/signaturepatterns/) { get; set; } | يحصل أو يعيّن مصفوفة ثنائية الأبعاد من البايتات تمثل توقيع الـ codec. |
+| [Version](../../system.drawing.imaging/imagecodecinfo/version/) { get; set; } | يحصل أو يعيّن رقم إصدار الـ codec. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| static [GetImageDecoders](../../system.drawing.imaging/imagecodecinfo/getimagedecoders)() | تُرجع مصفوفة منImageCodecInfo الكائنات التي تحتوي على معلومات حول وحدات فك ترميز الصور المضمنة في GDI + . |
-| static [GetImageEncoders](../../system.drawing.imaging/imagecodecinfo/getimageencoders)() | تُرجع مصفوفة منImageCodecInfoالكائنات التي تحتوي على معلومات حول برامج ترميز الصور المضمنة في GDI + . |
+| static [GetImageDecoders](../../system.drawing.imaging/imagecodecinfo/getimagedecoders/)() | يرجع مصفوفة من كائنات ImageCodecInfo التي تحتوي على معلومات حول مفككات الصور المدمجة في GDI+. |
+| static [GetImageEncoders](../../system.drawing.imaging/imagecodecinfo/getimageencoders/)() | يرجع مصفوفة من كائنات ImageCodecInfo التي تحتوي على معلومات حول مشفرات الصور المدمجة في GDI+. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing.Imaging](../../system.drawing.imaging)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

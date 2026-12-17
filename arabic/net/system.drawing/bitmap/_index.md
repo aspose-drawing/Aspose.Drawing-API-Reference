@@ -1,90 +1,90 @@
 ---
-title: Bitmap
-second_title: Aspose.Drawing لمرجع NET API
-description: يغلف صورة نقطية تتكون من بيانات البكسل لصورة رسومية وسماتها.Bitmap./bitmap هو كائن يستخدم للعمل مع الصور المحددة ببيانات البكسل.
+title: "الفئة Bitmap"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "فئة System.Drawing.Bitmap. تُغلف صورة نقطية تتكوّن من بيانات البكسل لصورة رسومية وخصائصها. الـ Bitmap هو كائن يُستخدم للعمل مع الصور المعرفة ببيانات البكسل"
 type: docs
 weight: 40
 url: /ar/net/system.drawing/bitmap/
 ---
 ## Bitmap class
 
-يغلف صورة نقطية تتكون من بيانات البكسل لصورة رسومية وسماتها.[`Bitmap`](../bitmap) هو كائن يستخدم للعمل مع الصور المحددة ببيانات البكسل.
+تغلف صورة نقطية، تتكون من بيانات البكسل لصورة رسومية وخصائصها. الـ `Bitmap` هو كائن يُستخدم للعمل مع الصور المعرفة ببيانات البكسل.
 
 ```csharp
 public class Bitmap : Image
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Bitmap](bitmap#constructor_3)(Image) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap) فئة من الصورة الحالية المحددة. |
-| [Bitmap](bitmap#constructor_6)(Stream) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap) فئة من دفق البيانات المحدد. |
-| [Bitmap](bitmap#constructor_8)(string) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap) فئة من الملف المحدد. |
-| [Bitmap](bitmap#constructor_5)(Image, Size) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap)فئة من الصورة الحالية المحددة ، مع تغيير حجمها إلى الحجم المحدد. |
-| [Bitmap](bitmap#constructor)(int, int) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap) فئة بالحجم المحدد. |
-| [Bitmap](bitmap#constructor_7)(Stream, bool) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap) فئة من دفق البيانات المحدد. |
-| [Bitmap](bitmap#constructor_9)(string, bool) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap) فئة من الملف المحدد. |
-| [Bitmap](bitmap#constructor_4)(Image, int, int) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap) فئة من الصورة الحالية المحددة ، تحجيمها إلى الحجم المحدد. |
-| [Bitmap](bitmap#constructor_2)(int, int, PixelFormat) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap) فئة بالحجم والتنسيق المحددين. |
-| [Bitmap](bitmap#constructor_1)(int, int, int, PixelFormat, int[]) | يقوم بتهيئة مثيل جديد لملف[`Bitmap`](../bitmap) فئة بالحجم المحدد وبيانات البكسل. |
+| [Bitmap](bitmap/#constructor_3)(Image) | ينشئ نسخة جديدة من الفئة `Bitmap` من الصورة الموجودة المحددة. |
+| [Bitmap](bitmap/#constructor_6)(Stream) | ينشئ نسخة جديدة من الفئة `Bitmap` من تدفق البيانات المحدد. |
+| [Bitmap](bitmap/#constructor_8)(string) | ينشئ نسخة جديدة من الفئة `Bitmap` من الملف المحدد. |
+| [Bitmap](bitmap/#constructor_5)(Image, Size) | ينشئ نسخة جديدة من الفئة `Bitmap` من الصورة الموجودة المحددة، مع تعديل الحجم إلى الحجم المحدد. |
+| [Bitmap](bitmap/#constructor)(int, int) | ينشئ نسخة جديدة من الفئة `Bitmap` بالحجم المحدد. |
+| [Bitmap](bitmap/#constructor_7)(Stream, bool) | ينشئ نسخة جديدة من الفئة `Bitmap` من تدفق البيانات المحدد. |
+| [Bitmap](bitmap/#constructor_9)(string, bool) | ينشئ نسخة جديدة من الفئة `Bitmap` من الملف المحدد. |
+| [Bitmap](bitmap/#constructor_4)(Image, int, int) | ينشئ نسخة جديدة من الفئة `Bitmap` من الصورة الموجودة المحددة، مع تعديل الحجم إلى الحجم المحدد. |
+| [Bitmap](bitmap/#constructor_2)(int, int, PixelFormat) | ينشئ نسخة جديدة من الفئة `Bitmap` بالحجم المحدد والتنسيق المحدد. |
+| [Bitmap](bitmap/#constructor_1)(int, int, int, PixelFormat, int[]) | ينشئ نسخة جديدة من الفئة `Bitmap` بالحجم المحدد وبيانات البكسل. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Flags](../../system.drawing/image/flags) { get; } | يحصل على العدد الصحيح الذي يمثل مجموعة بت من[`ImageFlags`](../../system.drawing.imaging/imageflags) لهذه الصورة. |
-| override [FrameDimensionsList](../../system.drawing/bitmap/framedimensionslist) { get; } | يحصل على مصفوفة من GUIDs التي تمثل أبعاد الإطارات ضمن هذاImage . |
-| override [Height](../../system.drawing/bitmap/height) { get; } | الحصول على الارتفاع بالبكسل لهذه الصورة النقطية. |
-| [HorizontalResolution](../../system.drawing/image/horizontalresolution) { get; } | الحصول على الدقة الأفقية ، بالبكسل في البوصة ، لهذاImage . |
-| override [Palette](../../system.drawing/bitmap/palette) { get; set; } | الحصول على أو تعيين لوحة الألوان المستخدمة لهذا الغرضImage . |
-| [PhysicalDimension](../../system.drawing/image/physicaldimension) { get; } | الحصول على عرض وارتفاع هذه الصورة . |
-| override [PixelFormat](../../system.drawing/bitmap/pixelformat) { get; } | يحصل على تنسيق البكسل لهذاImage . |
-| override [PropertyIdList](../../system.drawing/bitmap/propertyidlist) { get; } | يحصل على معرفات عناصر الخاصية المخزنة في هذاImage . |
-| override [PropertyItems](../../system.drawing/bitmap/propertyitems) { get; } | يحصل على كل عناصر الخاصية (أجزاء من البيانات الوصفية) المخزنة في هذاImage . |
-| override [RawFormat](../../system.drawing/bitmap/rawformat) { get; } | يحصل على تنسيق الملف الخاص بهذاImage . |
-| [Size](../../system.drawing/image/size) { get; } | الحصول على عرض هذه الصورة وارتفاعها بالبكسل. |
-| [Tag](../../system.drawing/image/tag) { get; set; } | الحصول على أو تعيين كائن يوفر بيانات إضافية حول الصورة. |
-| [VerticalResolution](../../system.drawing/image/verticalresolution) { get; } | الحصول على الدقة الرأسية ، بالبكسل في البوصة ، لهذاImage . |
-| override [Width](../../system.drawing/bitmap/width) { get; } | الحصول على عرض هذه الصورة النقطية بالبكسل. |
+| [Flags](../../system.drawing/image/flags/) { get; } | يحصل على العدد الصحيح الذي يمثل تركيبة بتية من [`ImageFlags`](../../system.drawing.imaging/imageflags/) لهذا Image. |
+| override [FrameDimensionsList](../../system.drawing/bitmap/framedimensionslist/) { get; } | يحصل على مصفوفة من GUIDs التي تمثل أبعاد الإطارات داخل هذه الصورة. |
+| override [Height](../../system.drawing/bitmap/height/) { get; } | يحصل على ارتفاع هذا الـ Bitmap بالبكسل. |
+| [HorizontalResolution](../../system.drawing/image/horizontalresolution/) { get; } | يحصل على الدقة الأفقية، بوحدات البكسل لكل بوصة، لهذه Image. |
+| override [Palette](../../system.drawing/bitmap/palette/) { get; set; } | يحصل أو يضبط لوحة الألوان المستخدمة لهذه Image. |
+| [PhysicalDimension](../../system.drawing/image/physicaldimension/) { get; } | يحصل على العرض والارتفاع لهذه الصورة. |
+| override [PixelFormat](../../system.drawing/bitmap/pixelformat/) { get; } | يحصل على تنسيق البكسل لهذه Image. |
+| override [PropertyIdList](../../system.drawing/bitmap/propertyidlist/) { get; } | يحصل على معرفات عناصر الخصائص المخزنة في هذه Image. |
+| override [PropertyItems](../../system.drawing/bitmap/propertyitems/) { get; } | يحصل على جميع عناصر الخصائص (قطع من البيانات الوصفية) المخزنة في هذه Image. |
+| override [RawFormat](../../system.drawing/bitmap/rawformat/) { get; } | يحصل على تنسيق الملف لهذه Image. |
+| [Size](../../system.drawing/image/size/) { get; } | يحصل على العرض والارتفاع، بوحدات البكسل، لهذه الصورة. |
+| [Tag](../../system.drawing/image/tag/) { get; set; } | يحصل أو يضبط كائنًا يوفر بيانات إضافية حول الصورة. |
+| [VerticalResolution](../../system.drawing/image/verticalresolution/) { get; } | يحصل على الدقة العمودية، بوحدات البكسل لكل بوصة، لهذه Image. |
+| override [Width](../../system.drawing/bitmap/width/) { get; } | يحصل على عرض هذا الـ Bitmap بالبكسل. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Clone](../../system.drawing/image/clone)() | لإنشاء نسخة طبق الأصل من هذاImage . |
-| [Clone](../../system.drawing/bitmap/clone#clone)(Rectangle, PixelFormat) | لإنشاء نسخة من هذا القسمBitmap المعرفة من قبلRectangle هيكل ومع المحددPixelFormat التعداد . |
-| [Clone](../../system.drawing/bitmap/clone#clone_1)(RectangleF, PixelFormat) | لإنشاء نسخة من هذا القسمBitmap المعرفة مع المحددPixelFormat التعداد . |
-| virtual [Dispose](../../system.drawing/image/dispose)() | يصدر جميع الموارد المستخدمة في هذه الصورة . |
-| [GetBounds](../../system.drawing/image/getbounds)(ref GraphicsUnit) | يحصل على حدود الصورة بالوحدة المحددة. |
-| [GetFrameCount](../../system.drawing/image/getframecount)(FrameDimension) | إرجاع عدد الإطارات ذات البعد المحدد. |
-| [GetPixel](../../system.drawing/bitmap/getpixel)(int, int) | يحصل على لون البكسل المحدد في هذاBitmap . |
-| override [GetPropertyItem](../../system.drawing/bitmap/getpropertyitem)(int) | يحصل على عنصر الخاصية المحدد من هذاImage . |
-| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage)(int, int, GetThumbnailImageAbort, IntPtr) | إرجاع صورة مصغرة لهذاImage . |
-| [LockBits](../../system.drawing/bitmap/lockbits)(Rectangle, ImageLockMode, PixelFormat) | أقفال أBitmap في ذاكرة النظام. |
-| [MakeTransparent](../../system.drawing/bitmap/maketransparent#maketransparent)() | يجعل اللون المحدد شفافًا لهذا الغرضBitmap . |
-| [MakeTransparent](../../system.drawing/bitmap/maketransparent#maketransparent_1)(Color) | يجعل اللون المحدد شفافًا لهذا الغرضBitmap . |
-| [ReadArgb32Pixels](../../system.drawing/bitmap/readargb32pixels)(int[]) | لقراءة وحدات البكسل النقطية بتنسيق ARGB32 في مصفوفة معينة. |
-| override [RemovePropertyItem](../../system.drawing/bitmap/removepropertyitem)(int) | يزيل عنصر الخاصية المحدد من هذاImage . |
-| override [RotateFlip](../../system.drawing/bitmap/rotateflip)(RotateFlipType) | تقوم هذه الطريقة بتدوير ملفImage . |
-| [Save](../../system.drawing/image/save)(string) | يحفظ هذاImageإلى الملف أو الدفق المحدد. |
-| [Save](../../system.drawing/image/save)(Stream, ImageFormat) | يحفظ هذه الصورة في التدفق المحدد بالتنسيق المحدد. |
-| [Save](../../system.drawing/image/save)(string, ImageFormat) | يحفظ هذاImage إلى الملف المحدد بالتنسيق المحدد. |
-| [Save](../../system.drawing/image/save)(Stream, ImageCodecInfo, EncoderParameters) | يحفظ هذه الصورة في التدفق المحدد ، باستخدام معلمات التشفير ومشفّر الصور المحدد. |
-| [Save](../../system.drawing/image/save)(string, ImageCodecInfo, EncoderParameters) | يحفظ هذاImage إلى الملف المحدد ، مع المحددات المحددة للتشفير وتشفير الصور. |
-| [SaveAdd](../../system.drawing/image/saveadd)(EncoderParameters) | يضيف إطارًا إلى الملف أو التدفق المحدد في استدعاء سابق إلى إحدى طرق Image.Save (...) . استخدم هذه الطريقة لحفظ الإطارات المحددة من صورة متعددة الإطارات إلى صورة أخرى متعددة الإطارات. |
-| [SaveAdd](../../system.drawing/image/saveadd)(Image, EncoderParameters) | يضيف إطارًا إلى الملف أو التدفق المحدد في استدعاء سابق إلى إحدى طرق Image.Save (...) . |
-| [SelectActiveFrame](../../system.drawing/image/selectactiveframe)(FrameDimension, int) | تحديد الإطار المحدد بواسطة البعد والفهرس . |
-| [SetPixel](../../system.drawing/bitmap/setpixel)(int, int, Color) | يضبط لون البكسل المحدد في هذاBitmap . |
-| override [SetPropertyItem](../../system.drawing/bitmap/setpropertyitem)(PropertyItem) | يخزن عنصر خاصية (جزء من البيانات الوصفية) في هذاImage . |
-| [SetResolution](../../system.drawing/bitmap/setresolution)(float, float) | يضبط الدقة لهذا الغرضBitmap . |
-| [UnlockBits](../../system.drawing/bitmap/unlockbits)(BitmapData) | يفتح هذاBitmap من ذاكرة النظام. |
-| [WriteArgb32Pixels](../../system.drawing/bitmap/writeargb32pixels)(int[]) | يكتب وحدات البكسل على الصورة النقطية . |
+| [Clone](../../system.drawing/image/clone/)() | ينشئ نسخة مطابقة تمامًا من هذه Image. |
+| [Clone](../../system.drawing/bitmap/clone/#clone)(Rectangle, PixelFormat) | ينشئ نسخة من الجزء من هذا الـ Bitmap المحدد بواسطة هيكل Rectangle ومع تعداد PixelFormat المحدد. |
+| [Clone](../../system.drawing/bitmap/clone/#clone_1)(RectangleF, PixelFormat) | ينشئ نسخة من الجزء من هذا الـ Bitmap المحدد بتعداد PixelFormat المحدد. |
+| virtual [Dispose](../../system.drawing/image/dispose/)() | يطلق جميع الموارد المستخدمة بواسطة هذه Image. |
+| [GetBounds](../../system.drawing/image/getbounds/)(ref GraphicsUnit) | يحصل على حدود الصورة بالوحدة المحددة. |
+| [GetFrameCount](../../system.drawing/image/getframecount/)(FrameDimension) | يعيد عدد الإطارات للبعد المحدد. |
+| [GetPixel](../../system.drawing/bitmap/getpixel/)(int, int) | يحصل على لون البكسل المحدد في هذا الـ Bitmap. |
+| override [GetPropertyItem](../../system.drawing/bitmap/getpropertyitem/)(int) | يحصل على عنصر الخاصية المحدد من هذه Image. |
+| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage/)(int, int, GetThumbnailImageAbort, IntPtr) | يعيد صورة مصغرة لهذه Image. |
+| [LockBits](../../system.drawing/bitmap/lockbits/)(Rectangle, ImageLockMode, PixelFormat) | يقفل الـ Bitmap في ذاكرة النظام. |
+| [MakeTransparent](../../system.drawing/bitmap/maketransparent/#maketransparent)() | يجعل اللون المحدد شفافًا لهذا الـ Bitmap. |
+| [MakeTransparent](../../system.drawing/bitmap/maketransparent/#maketransparent_1)(Color) | يجعل اللون المحدد شفافًا لهذا الـ Bitmap. |
+| [ReadArgb32Pixels](../../system.drawing/bitmap/readargb32pixels/)(int[]) | يقرأ بكسلات الـ bitmap بتنسيق ARGB32 إلى المصفوفة المعطاة. |
+| override [RemovePropertyItem](../../system.drawing/bitmap/removepropertyitem/)(int) | يزيل عنصر الخاصية المحدد من هذه Image. |
+| override [RotateFlip](../../system.drawing/bitmap/rotateflip/)(RotateFlipType) | هذه الطريقة تدور، تقلب، أو تدور وتقلب الصورة. |
+| [Save](../../system.drawing/image/save/)(string) | يحفظ هذه Image إلى الملف أو الدفق المحدد. |
+| [Save](../../system.drawing/image/save/)(Stream, ImageFormat) | يحفظ هذه الصورة إلى الدفق المحدد بالتنسيق المحدد. |
+| [Save](../../system.drawing/image/save/)(string, ImageFormat) | يحفظ هذه الصورة إلى الملف المحدد بالتنسيق المحدد. |
+| [Save](../../system.drawing/image/save/)(Stream, ImageCodecInfo, EncoderParameters) | يحفظ هذه الصورة إلى الدفق المحدد، باستخدام المشفر المحدد ومعلمات مشفر الصورة. |
+| [Save](../../system.drawing/image/save/)(string, ImageCodecInfo, EncoderParameters) | يحفظ هذه الصورة إلى الملف المحدد، باستخدام المشفر المحدد ومعلمات مشفر الصورة. |
+| [SaveAdd](../../system.drawing/image/saveadd/)(EncoderParameters) | يضيف إطارًا إلى الملف أو الدفق المحدد في استدعاء سابق لأحد أساليب Image.Save(...). استخدم هذه الطريقة لحفظ الإطارات المحددة من صورة متعددة الإطارات إلى صورة متعددة الإطارات أخرى. |
+| [SaveAdd](../../system.drawing/image/saveadd/)(Image, EncoderParameters) | يضيف إطارًا إلى الملف أو الدفق المحدد في استدعاء سابق لأحد أساليب Image.Save(...). |
+| [SelectActiveFrame](../../system.drawing/image/selectactiveframe/)(FrameDimension, int) | يختار الإطار المحدد حسب البُعد والفهرس. |
+| [SetPixel](../../system.drawing/bitmap/setpixel/)(int, int, Color) | يضبط لون البكسل المحدد في هذا الـ Bitmap. |
+| override [SetPropertyItem](../../system.drawing/bitmap/setpropertyitem/)(PropertyItem) | يخزن عنصر خاصية (قطعة من البيانات الوصفية) في هذه الصورة. |
+| [SetResolution](../../system.drawing/bitmap/setresolution/)(float, float) | يضبط الدقة لهذه Bitmap. |
+| [UnlockBits](../../system.drawing/bitmap/unlockbits/)(BitmapData) | يفك قفل هذه Bitmap من ذاكرة النظام. |
+| [WriteArgb32Pixels](../../system.drawing/bitmap/writeargb32pixels/)(int[]) | يكتب البكسلات إلى الـ bitmap. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Image](../image)
-* مساحة الاسم [System.Drawing](../../system.drawing)
-* المجسم [Aspose.Drawing](../../)
+* class [Image](../image/)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

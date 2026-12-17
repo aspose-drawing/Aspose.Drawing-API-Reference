@@ -1,215 +1,215 @@
 ---
-title: LinearGradientBrush
-second_title: Aspose.Drawing لمرجع NET API
-description: يقوم بتهيئة مثيل جديد لملفLinearGradientBrushsystem.drawing.drawing2d/lineargradientbrush فئة بالنقاط والألوان المحددة.
+title: "LinearGradientBrush.LinearGradientBrush"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "منشئ LinearGradientBrush. يهيئ نسخة جديدة من فئة LinearGradientBrush بالنقاط والألوان المحددة."
 type: docs
 weight: 10
 url: /ar/net/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ---
 ## LinearGradientBrush(PointF, PointF, Color, Color) {#constructor_1}
 
-يقوم بتهيئة مثيل جديد لملف[`LinearGradientBrush`](../../lineargradientbrush) فئة بالنقاط والألوان المحددة.
+يهيئ نسخة جديدة من فئة [`LinearGradientBrush`](../) بالنقاط والألوان المحددة.
 
 ```csharp
 public LinearGradientBrush(PointF point1, PointF point2, Color color1, Color color2)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| point1 | PointF | أPointF الهيكل الذي يمثل نقطة البداية للتدرج الخطي. |
-| point2 | PointF | أPointF الهيكل الذي يمثل نقطة نهاية التدرج الخطي. |
-| color1 | Color | أColor الهيكل الذي يمثل لون البداية للتدرج الخطي. |
-| color2 | Color | أColor الهيكل الذي يمثل لون النهاية للتدرج الخطي. |
+| point1 | PointF | بنية PointF تمثل نقطة البداية للتدرج الخطي. |
+| point2 | PointF | بنية PointF تمثل نقطة النهاية للتدرج الخطي. |
+| color1 | Color | بنية Color تمثل اللون الابتدائي للتدرج الخطي. |
+| color2 | Color | بنية Color تمثل اللون النهائي للتدرج الخطي. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* مساحة الاسم [System.Drawing.Drawing2D](../../lineargradientbrush)
-* المجسم [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Point, Point, Color, Color) {#constructor}
 
-يقوم بتهيئة مثيل جديد لملف[`LinearGradientBrush`](../../lineargradientbrush) فئة بالنقاط والألوان المحددة.
+يهيئ نسخة جديدة من فئة [`LinearGradientBrush`](../) بالنقاط والألوان المحددة.
 
 ```csharp
 public LinearGradientBrush(Point point1, Point point2, Color color1, Color color2)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| point1 | Point | أPoint الهيكل الذي يمثل نقطة البداية للتدرج الخطي. |
-| point2 | Point | أPoint الهيكل الذي يمثل نقطة نهاية التدرج الخطي. |
-| color1 | Color | أColor الهيكل الذي يمثل لون البداية للتدرج الخطي. |
-| color2 | Color | أColor الهيكل الذي يمثل لون النهاية للتدرج الخطي. |
+| point1 | Point | بنية Point تمثل نقطة البداية للتدرج الخطي. |
+| point2 | Point | بنية Point تمثل نقطة النهاية للتدرج الخطي. |
+| color1 | Color | بنية Color تمثل اللون الابتدائي للتدرج الخطي. |
+| color2 | Color | بنية Color تمثل اللون النهائي للتدرج الخطي. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Point](../../../system.drawing/point)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* مساحة الاسم [System.Drawing.Drawing2D](../../lineargradientbrush)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, LinearGradientMode) {#constructor_7}
 
-يقوم بتهيئة مثيل جديد لملف[`LinearGradientBrush`](../../lineargradientbrush) فئة تستند إلى مستطيل ، ألوان البداية والنهاية ، ووضع الاتجاه.
+ينشئ مثيلاً جديداً من الفئة [`LinearGradientBrush`](../) بناءً على مستطيل، ألوان البداية والنهاية، ووضعية الاتجاه.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, 
     LinearGradientMode linearGradientMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | RectangleF | أRectangleF الهيكل الذي يحدد حدود التدرج الخطي. |
-| color1 | Color | أColor الهيكل الذي يمثل لون البداية للتدرج. |
-| color2 | Color | أColorالهيكل الذي يمثل لون النهاية للتدرج. |
-| linearGradientMode | LinearGradientMode | أLinearGradientMode عنصر التعداد الذي يحدد اتجاه التدرج. يحدد الاتجاه نقطتي البداية والنهاية للتدرج. |
+| rect | RectangleF | بنية RectangleF تحدد حدود التدرج الخطي. |
+| color1 | Color | بنية Color تمثل اللون الابتدائي للتدرج. |
+| color2 | Color | بنية Color تمثل اللون النهائي للتدرج. |
+| linearGradientMode | LinearGradientMode | عنصر تعداد LinearGradientMode يحدد اتجاه التدرج. يحدد الاتجاه نقاط البداية والنهاية للتدرج. على سبيل المثال، LinearGradientMode.ForwardDiagonal يحدد أن نقطة البداية هي الزاوية العلوية اليسرى للمستطيل ونقطة النهاية هي الزاوية السفلية اليمنى للمستطيل. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [Color](../../../system.drawing/color)
-* enum [LinearGradientMode](../../lineargradientmode)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* مساحة الاسم [System.Drawing.Drawing2D](../../lineargradientbrush)
-* المجسم [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [Color](../../../system.drawing/color/)
+* enum [LinearGradientMode](../../lineargradientmode/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, LinearGradientMode) {#constructor_4}
 
-يقوم بتهيئة مثيل جديد لملف[`LinearGradientBrush`](../../lineargradientbrush) فئة تستند إلى مستطيل ، ألوان البداية والنهاية والاتجاه.
+ينشئ مثيلاً جديداً من الفئة [`LinearGradientBrush`](../) بناءً على مستطيل، ألوان البداية والنهاية، والاتجاه.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, 
     LinearGradientMode linearGradientMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | Rectangle | أRectangle الهيكل الذي يحدد حدود التدرج الخطي. |
-| color1 | Color | أColor الهيكل الذي يمثل لون البداية للتدرج. |
-| color2 | Color | أColorالهيكل الذي يمثل لون النهاية للتدرج. |
-| linearGradientMode | LinearGradientMode | أLinearGradientMode عنصر التعداد الذي يحدد اتجاه التدرج. يحدد الاتجاه نقطتي البداية والنهاية للتدرج. |
+| rect | Rectangle | بنية Rectangle تحدد حدود التدرج الخطي. |
+| color1 | Color | بنية Color تمثل اللون الابتدائي للتدرج. |
+| color2 | Color | بنية Color تمثل اللون النهائي للتدرج. |
+| linearGradientMode | LinearGradientMode | عنصر تعداد LinearGradientMode يحدد اتجاه التدرج. يحدد الاتجاه نقاط البداية والنهاية للتدرج. على سبيل المثال، LinearGradientMode.ForwardDiagonal يحدد أن نقطة البداية هي الزاوية العلوية اليسرى للمستطيل ونقطة النهاية هي الزاوية السفلية اليمنى للمستطيل. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Color](../../../system.drawing/color)
-* enum [LinearGradientMode](../../lineargradientmode)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* مساحة الاسم [System.Drawing.Drawing2D](../../lineargradientbrush)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Color](../../../system.drawing/color/)
+* enum [LinearGradientMode](../../lineargradientmode/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float) {#constructor_5}
 
-يقوم بتهيئة مثيل جديد لملف[`LinearGradientBrush`](../../lineargradientbrush)فئة تستند إلى مستطيل ، ألوان البداية والنهاية ، وزاوية الاتجاه.
+ينشئ مثيلاً جديداً من الفئة [`LinearGradientBrush`](../) بناءً على مستطيل، ألوان البداية والنهاية، وزاوية الاتجاه.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | RectangleF | أRectangleF الهيكل الذي يحدد حدود التدرج الخطي. |
-| color1 | Color | أColor الهيكل الذي يمثل لون البداية للتدرج. |
-| color2 | Color | أColorالهيكل الذي يمثل لون النهاية للتدرج. |
-| angle | Single | الزاوية المقاسة بالدرجات في اتجاه عقارب الساعة من المحور السيني لخط اتجاه التدرج. |
+| rect | RectangleF | بنية RectangleF تحدد حدود التدرج الخطي. |
+| color1 | Color | بنية Color تمثل اللون الابتدائي للتدرج. |
+| color2 | Color | بنية Color تمثل اللون النهائي للتدرج. |
+| angle | Single | الزاوية، مقاسة بالدرجات في اتجاه عقارب الساعة من محور x، لخط اتجاه التدرج. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* مساحة الاسم [System.Drawing.Drawing2D](../../lineargradientbrush)
-* المجسم [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float, bool) {#constructor_6}
 
-يقوم بتهيئة مثيل جديد لملف[`LinearGradientBrush`](../../lineargradientbrush)فئة تستند إلى مستطيل ، ألوان البداية والنهاية ، وزاوية الاتجاه.
+ينشئ مثيلاً جديداً من الفئة [`LinearGradientBrush`](../) بناءً على مستطيل، ألوان البداية والنهاية، وزاوية الاتجاه.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle, 
     bool isAngleScaleable)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | RectangleF | أRectangleF الهيكل الذي يحدد حدود التدرج الخطي. |
-| color1 | Color | أColor الهيكل الذي يمثل لون البداية للتدرج. |
-| color2 | Color | أColorالهيكل الذي يمثل لون النهاية للتدرج. |
-| angle | Single | الزاوية المقاسة بالدرجات في اتجاه عقارب الساعة من المحور السيني لخط اتجاه التدرج. |
-| isAngleScaleable | Boolean | اضبط على صواب لتحديد أن الزاوية تتأثر بـ transform المرتبطة بهذاLinearGradientBrush؛ خلاف ذلك ، خطأ. |
+| rect | RectangleF | بنية RectangleF تحدد حدود التدرج الخطي. |
+| color1 | Color | بنية Color تمثل اللون الابتدائي للتدرج. |
+| color2 | Color | بنية Color تمثل اللون النهائي للتدرج. |
+| angle | Single | الزاوية، مقاسة بالدرجات في اتجاه عقارب الساعة من محور x، لخط اتجاه التدرج. |
+| isAngleScaleable | Boolean | اضبطه إلى true لتحديد أن الزاوية تتأثر بالتحويل المرتبط بهذا LinearGradientBrush؛ وإلا فاجعلها false. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* مساحة الاسم [System.Drawing.Drawing2D](../../lineargradientbrush)
-* المجسم [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float) {#constructor_2}
 
-يقوم بتهيئة مثيل جديد لملف[`LinearGradientBrush`](../../lineargradientbrush)فئة تستند إلى مستطيل ، ألوان البداية والنهاية ، وزاوية الاتجاه.
+ينشئ مثيلاً جديداً من الفئة [`LinearGradientBrush`](../) بناءً على مستطيل، ألوان البداية والنهاية، وزاوية الاتجاه.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | Rectangle | أRectangle الهيكل الذي يحدد حدود التدرج الخطي. |
-| color1 | Color | أColor الهيكل الذي يمثل لون البداية للتدرج. |
-| color2 | Color | أColorالهيكل الذي يمثل لون النهاية للتدرج. |
-| angle | Single | الزاوية المقاسة بالدرجات في اتجاه عقارب الساعة من المحور السيني لخط اتجاه التدرج. |
+| rect | Rectangle | بنية Rectangle تحدد حدود التدرج الخطي. |
+| color1 | Color | بنية Color تمثل اللون الابتدائي للتدرج. |
+| color2 | Color | بنية Color تمثل اللون النهائي للتدرج. |
+| angle | Single | الزاوية، مقاسة بالدرجات في اتجاه عقارب الساعة من محور x، لخط اتجاه التدرج. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* مساحة الاسم [System.Drawing.Drawing2D](../../lineargradientbrush)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float, bool) {#constructor_3}
 
-يقوم بتهيئة مثيل جديد لملف[`LinearGradientBrush`](../../lineargradientbrush)فئة تستند إلى مستطيل ، ألوان البداية والنهاية ، وزاوية الاتجاه.
+ينشئ مثيلاً جديداً من الفئة [`LinearGradientBrush`](../) بناءً على مستطيل، ألوان البداية والنهاية، وزاوية الاتجاه.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle, 
     bool isAngleScaleable)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | Rectangle | أRectangle الهيكل الذي يحدد حدود التدرج الخطي. |
-| color1 | Color | أColor الهيكل الذي يمثل لون البداية للتدرج. |
-| color2 | Color | أColorالهيكل الذي يمثل لون النهاية للتدرج. |
-| angle | Single | الزاوية المقاسة بالدرجات في اتجاه عقارب الساعة من المحور السيني لخط اتجاه التدرج. |
-| isAngleScaleable | Boolean | اضبط على صواب لتحديد أن الزاوية تتأثر بالتحويل المرتبط بهذاLinearGradientBrush؛ خلاف ذلك ، خطأ. |
+| rect | Rectangle | بنية Rectangle تحدد حدود التدرج الخطي. |
+| color1 | Color | بنية Color تمثل اللون الابتدائي للتدرج. |
+| color2 | Color | بنية Color تمثل اللون النهائي للتدرج. |
+| angle | Single | الزاوية، مقاسة بالدرجات في اتجاه عقارب الساعة من محور x، لخط اتجاه التدرج. |
+| isAngleScaleable | Boolean | اضبطه إلى true لتحديد أن الزاوية تتأثر بالتحويل المرتبط بهذا LinearGradientBrush؛ وإلا فاجعلها false. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* مساحة الاسم [System.Drawing.Drawing2D](../../lineargradientbrush)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

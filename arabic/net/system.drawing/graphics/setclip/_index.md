@@ -1,204 +1,204 @@
 ---
-title: SetClip
-second_title: Aspose.Drawing لمرجع NET API
-description: يحدد منطقة القطع لهذاGraphicssystem.drawing/graphics إلى خاصية Clip للملف المحددGraphicssystem.drawing/graphics
+title: "Graphics.SetClip"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Graphics. تعيين منطقة القص لهذا Graphics إلى خاصية Clip للـ Graphics المحدد."
 type: docs
 weight: 710
 url: /ar/net/system.drawing/graphics/setclip/
 ---
 ## SetClip(Graphics) {#setclip_2}
 
-يحدد منطقة القطع لهذا[`Graphics`](../../graphics) إلى خاصية Clip للملف المحدد[`Graphics`](../../graphics)
+تعيين منطقة القص لهذا [`Graphics`](../) إلى خاصية Clip للـ [`Graphics`](../) المحدد.
 
 ```csharp
 public void SetClip(Graphics g)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| g | Graphics | ال[`Graphics`](../../graphics) - لمصدر خاصية Clip. |
+| g | Graphics | الـ [`Graphics`](../) - للحصول على خاصية Clip. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Graphics, CombineMode) {#setclip_3}
 
-يحدد منطقة القطع لهذا[`Graphics`](../../graphics) إلى نتيجة عملية الجمع المحددة لمنطقة القصاصة الحالية وخاصية المقطع المحدد[`Graphics`](../../graphics) .
+تعيين منطقة القص لهذا [`Graphics`](../) إلى نتيجة عملية الجمع المحددة بين منطقة القص الحالية وخاصية Clip للـ [`Graphics`](../) المحدد.
 
 ```csharp
 public void SetClip(Graphics g, CombineMode combineMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| g | Graphics | ال[`Graphics`](../../graphics) التي تحدد منطقة المقطع المراد دمجها. |
-| combineMode | CombineMode | عضو[`CombineMode`](../../../system.drawing.drawing2d/combinemode) التعداد الذي يحدد عملية الدمج المطلوب استخدامها. |
+| g | Graphics | الـ [`Graphics`](../) الذي يحدد منطقة القص للجمع. |
+| combineMode | CombineMode | العضو في تعداد [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) الذي يحدد عملية الجمع المستخدمة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle) {#setclip_4}
 
-يحدد منطقة القطع لهذا[`Graphics`](../../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمستطيل المحدد بواسطة أ[`Rectangle`](../../rectangle) هيكل .
+تعيين منطقة القص لهذا [`Graphics`](../) إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمستطيل المحدد بواسطة هيكل [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | Rectangle | ال[`Rectangle`](../../rectangle) هيكل للجمع. |
+| rect | Rectangle | هيكل [`Rectangle`](../../rectangle/) للجمع. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle, CombineMode) {#setclip_5}
 
-يحدد منطقة القطع لهذا[`Graphics`](../../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمستطيل المحدد بواسطة أ[`Rectangle`](../../rectangle) هيكل .
+تعيين منطقة القص لهذا [`Graphics`](../) إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمستطيل المحدد بواسطة هيكل [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect, CombineMode combineMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | Rectangle | ال[`Rectangle`](../../rectangle) هيكل للجمع. |
-| combineMode | CombineMode | عضو[`CombineMode`](../../../system.drawing.drawing2d/combinemode) التعداد الذي يحدد عملية الدمج المطلوب استخدامها. |
+| rect | Rectangle | هيكل [`Rectangle`](../../rectangle/) للجمع. |
+| combineMode | CombineMode | العضو في تعداد [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) الذي يحدد عملية الجمع المستخدمة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Rectangle](../../rectangle)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF) {#setclip_6}
 
-يحدد منطقة القطع لهذا[`Graphics`](../../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمستطيل المحدد بواسطة أ[`RectangleF`](../../rectanglef) هيكل .
+تعيين منطقة القص لهذا [`Graphics`](../) إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمستطيل المحدد بواسطة هيكل [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | RectangleF | ال[`RectangleF`](../../rectanglef) هيكل للجمع. |
+| rect | RectangleF | هيكل [`RectangleF`](../../rectanglef/) للجمع. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF, CombineMode) {#setclip_7}
 
-يحدد منطقة القطع لهذا[`Graphics`](../../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمستطيل المحدد بواسطة أ[`RectangleF`](../../rectanglef) هيكل .
+تعيين منطقة القص لهذا [`Graphics`](../) إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمستطيل المحدد بواسطة هيكل [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect, CombineMode combineMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | RectangleF | ال[`Rectangle`](../../rectangle) هيكل للجمع. |
+| rect | RectangleF | هيكل [`Rectangle`](../../rectangle/) للجمع. |
 | combineMode | CombineMode | وضع الجمع. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [RectangleF](../../rectanglef)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath) {#setclip}
 
-يحدد منطقة القطع لهذا[`Graphics`](../../graphics) إلى المحدد[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) .
+تعيين منطقة القص لهذا [`Graphics`](../) إلى الـ [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) المحدد .
 
 ```csharp
 public void SetClip(GraphicsPath path)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | GraphicsPath | ال[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) التي تمثل منطقة المقطع الجديد. |
+| path | GraphicsPath | الـ [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) الذي يمثل منطقة القص الجديدة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath, CombineMode) {#setclip_1}
 
-يحدد منطقة القطع لهذا[`Graphics`](../../graphics) إلى نتيجة العملية المحددة التي تجمع بين منطقة المقطع الحالية والمحددة[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) .
+يضبط منطقة القص لهذا [`Graphics`](../) إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية و[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) المحددة.
 
 ```csharp
 public void SetClip(GraphicsPath path, CombineMode combineMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | GraphicsPath | ال[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) لتجمع.. |
-| combineMode | CombineMode | عضو[`CombineMode`](../../../system.drawing.drawing2d/combinemode) التعداد الذي يحدد عملية الدمج المطلوب استخدامها .. |
+| path | GraphicsPath | الـ [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) للجمع.. |
+| combineMode | CombineMode | العضو في تعداد [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) الذي يحدد عملية الجمع التي سيتم استخدامها.. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Region, CombineMode) {#setclip_8}
 
-يحدد منطقة القطع لهذاGraphicsإلى نتيجة العملية المحددة التي تجمع منطقة المقطع الحالية والمحددةRegion .
+يضبط منطقة القص لهذا Graphics إلى نتيجة العملية المحددة التي تجمع بين منطقة القص الحالية والمنطقة المحددة.
 
 ```csharp
 public void SetClip(Region region, CombineMode combineMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| region | Region | Region لتجمع. |
-| combineMode | CombineMode | عضو منCombineMode التعداد الذي يحدد عملية الدمج المراد استخدامها. |
+| region | Region | المنطقة للجمع. |
+| combineMode | CombineMode | عضو من تعداد CombineMode الذي يحدد عملية الجمع التي سيتم استخدامها. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Region](../../region)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Region](../../region/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

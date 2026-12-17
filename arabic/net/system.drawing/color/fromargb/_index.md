@@ -1,109 +1,109 @@
 ---
-title: FromArgb
-second_title: Aspose.Drawing لمرجع NET API
-description: ينشئ ملفColor بنية من قيمة ARGB 32 بت.
+title: "Color.FromArgb"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Color. ينشئ هيكل Color من قيمة ARGB 32 بت"
 type: docs
 weight: 1430
 url: /ar/net/system.drawing/color/fromargb/
 ---
 ## FromArgb(int) {#fromargb}
 
-ينشئ ملفColor بنية من قيمة ARGB 32 بت.
+ينشئ هيكل Color من قيمة ARGB 32-بت.
 
 ```csharp
 public static Color FromArgb(int argb)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| argb | Int32 | قيمة تحدد قيمة ARGB 32 بت. |
+| argb | Int32 | قيمة تحدد قيمة ARGB ذات 32 بت. |
 
 ### قيمة الإرجاع
 
-الColor الهيكل الذي تخلقه هذه الطريقة.
+بنية Color التي ينشئها هذه الطريقة.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Color](../../color)
-* مساحة الاسم [System.Drawing](../../color)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, Color) {#fromargb_3}
 
-ينشئ ملفColor هيكل من المحددColorبنية ، ولكن بقيمة ألفا الجديدة المحددة. على الرغم من أن هذه الطريقة تسمح بتمرير قيمة 32 بت لقيمة ألفا ، تقتصر القيمة على 8 بت.
+ينشئ هيكل Color من هيكل Color المحدد، ولكن مع قيمة ألفا الجديدة المحددة. على الرغم من أن هذه الطريقة تسمح بتمرير قيمة 32-بت لقيمة ألفا، فإن القيمة محدودة بـ 8 بت.
 
 ```csharp
 public static Color FromArgb(int alpha, Color baseColor)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| alpha | Int32 | قيمة ألفا الجديدةColor. القيم الصالحة من 0 إلى 255. |
-| baseColor | Color | الColor التي يتم إنشاء الجديد منهاColor. |
+| alpha | Int32 | قيمة alpha للون الجديد. القيم الصالحة هي من 0 إلى 255. |
+| baseColor | Color | الـ Color الذي يُنشأ منه اللون الجديد. |
 
 ### قيمة الإرجاع
 
-الColor التي تخلقها هذه الطريقة.
+الـ Color الذي تنشئه هذه الطريقة.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Color](../../color)
-* مساحة الاسم [System.Drawing](../../color)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int) {#fromargb_1}
 
-ينشئ ملفColor بنية من قيم الألوان المحددة 8 بت (الأحمر والأخضر والأزرق). قيمة ألفا ضمنيًا 255 (معتم بالكامل) . على الرغم من أن هذه الطريقة تسمح بتمرير قيمة 32 بت لكل مكون لون ، تقتصر قيمة كل مكون على 8 بت.
+ينشئ هيكل Color من قيم الألوان 8-بت المحددة (الأحمر، الأخضر، والأزرق). قيمة ألفا هي ضمنيًا 255 (معتمة تمامًا). على الرغم من أن هذه الطريقة تسمح بتمرير قيمة 32-بت لكل مكوّن لون، فإن قيمة كل مكوّن محدودة بـ 8 بت.
 
 ```csharp
 public static Color FromArgb(int red, int green, int blue)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| red | Int32 | قيمة المكون الأحمر للجديدColor. القيم الصالحة من 0 إلى 255. |
-| green | Int32 | قيمة المكون الأخضر للجديدColor. القيم الصالحة من 0 إلى 255. |
-| blue | Int32 | قيمة المكون الأزرق للجديدColor. القيم الصالحة من 0 إلى 255. |
+| red | Int32 | قيمة المكوّن الأحمر للون الجديد. القيم الصالحة هي من 0 إلى 255. |
+| green | Int32 | قيمة المكوّن الأخضر للون الجديد. القيم الصالحة هي من 0 إلى 255. |
+| blue | Int32 | قيمة المكوّن الأزرق للون الجديد. القيم الصالحة هي من 0 إلى 255. |
 
 ### قيمة الإرجاع
 
-الColor التي تخلقها هذه الطريقة.
+الـ Color الذي تنشئه هذه الطريقة.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Color](../../color)
-* مساحة الاسم [System.Drawing](../../color)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int, int) {#fromargb_2}
 
-ينشئ بنية اللون من قيم مكون ARGB الأربعة (alpha ، الأحمر ، الأخضر ، والأزرق) . على الرغم من أن هذه الطريقة تسمح بتمرير قيمة 32 بت لكل مكون ، قيمة كل مكون تقتصر على 8 بت .
+ينشئ هيكل Color من القيم الأربعة لمكوّنات ARGB (ألفا، أحمر، أخضر، وأزرق). على الرغم من أن هذه الطريقة تسمح بتمرير قيمة 32-بت لكل مكوّن، فإن قيمة كل مكوّن محدودة بـ 8 بت.
 
 ```csharp
 public static Color FromArgb(int alpha, int red, int green, int blue)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| alpha | Int32 | مكون ألفا. القيم الصالحة من 0 إلى 255. |
-| red | Int32 | المكون الأحمر. القيم الصالحة من 0 إلى 255. |
-| green | Int32 | المكون الأخضر. القيم الصالحة من 0 إلى 255. |
-| blue | Int32 | المكون الأزرق. القيم الصالحة من 0 إلى 255. |
+| alpha | Int32 | المكوّن alpha. القيم الصالحة هي من 0 إلى 255. |
+| red | Int32 | المكوّن الأحمر. القيم الصالحة هي من 0 إلى 255. |
+| green | Int32 | المكوّن الأخضر. القيم الصالحة هي من 0 إلى 255. |
+| blue | Int32 | المكوّن الأزرق. القيم الصالحة هي من 0 إلى 255. |
 
 ### قيمة الإرجاع
 
-اللون الذي تخلقه هذه الطريقة.
+الـ Color الذي تنشئه هذه الطريقة.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Color](../../color)
-* مساحة الاسم [System.Drawing](../../color)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

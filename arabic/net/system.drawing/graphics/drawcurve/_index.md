@@ -1,178 +1,178 @@
 ---
-title: DrawCurve
-second_title: Aspose.Drawing لمرجع NET API
-description: يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPointF الهياكل .
+title: "Graphics.DrawCurve"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "طريقة Graphics. ترسم منحنى كاردينال عبر مصفوفة محددة من هياكل PointF."
 type: docs
 weight: 300
 url: /ar/net/system.drawing/graphics/drawcurve/
 ---
 ## DrawCurve(Pen, PointF[]) {#drawcurve}
 
-يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPointF الهياكل .
+يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل PointF.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | Pen التي تحدد لون وعرض وأسلوب المنحنى. |
-| points | PointF[] | مصفوفة منPointF الهياكل التي تحدد الشريحة. |
+| قلم | Pen | Pen الذي يحدد اللون والعرض والنمط للمنحنى. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF التي تحدد المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[]) {#drawcurve_4}
 
-يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPoint الهياكل .
+يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل Point.
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | Pen التي تحدد لون وعرض وأسلوب المنحنى. |
-| points | Point[] | مصفوفة منPoint الهياكل التي تحدد الشريحة. |
+| قلم | Pen | Pen الذي يحدد اللون والعرض والنمط للمنحنى. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تحدد المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], float) {#drawcurve_6}
 
-يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPoint الهياكل باستخدام التوتر المحدد.
+يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل Point باستخدام توتر محدد.
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, float tension)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | Pen التي تحدد لون وعرض وأسلوب المنحنى. |
-| points | Point[] | مصفوفة منPoint الهياكل التي تحدد الشريحة. |
-| tension | Single | القيمة أكبر من أو تساوي 0.0F التي تحدد شد المنحنى. |
+| قلم | Pen | Pen الذي يحدد اللون والعرض والنمط للمنحنى. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تحدد المنحنى. |
+| tension | Single | قيمة أكبر من أو تساوي 0.0F تحدد توتر المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int) {#drawcurve_1}
 
-يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPointF الهياكل التي تستخدم توترًا محددًا. يبدأ الرسم في الإزاحة من بداية المصفوفة.
+يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل PointF باستخدام توتر محدد. يبدأ الرسم مع إزاحة عن بداية المصفوفة.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | Pen التي تحدد لون وعرض وأسلوب المنحنى. |
-| points | PointF[] | مصفوفة منPointF الهياكل التي تحدد الشريحة. |
-| offset | Int32 | الإزاحة من العنصر الأول في مصفوفة معلمة النقاط إلى نقطة البداية في المنحنى. |
-| numberOfSegments | Int32 | عدد المقاطع بعد نقطة البداية لتضمينها في المنحنى. |
+| قلم | Pen | Pen الذي يحدد اللون والعرض والنمط للمنحنى. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF التي تحدد المنحنى. |
+| offset | Int32 | الإزاحة من العنصر الأول في مصفوفة المعامل points إلى نقطة البدء في المنحنى. |
+| numberOfSegments | Int32 | عدد القطاعات بعد نقطة البدء لتضمينها في المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int, float) {#drawcurve_2}
 
-يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPointF الهياكل التي تستخدم توترًا محددًا. يبدأ الرسم في الإزاحة من بداية المصفوفة.
+يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل PointF باستخدام توتر محدد. يبدأ الرسم مع إزاحة عن بداية المصفوفة.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments, float tension)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | Pen التي تحدد لون وعرض وأسلوب المنحنى. |
-| points | PointF[] | مصفوفة منPointF الهياكل التي تحدد الشريحة. |
-| offset | Int32 | الإزاحة من العنصر الأول في مصفوفة معلمة النقاط إلى نقطة البداية في المنحنى. |
-| numberOfSegments | Int32 | عدد المقاطع بعد نقطة البداية لتضمينها في المنحنى. |
-| tension | Single | القيمة أكبر من أو تساوي 0.0F التي تحدد شد المنحنى. |
+| قلم | Pen | Pen الذي يحدد اللون والعرض والنمط للمنحنى. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF التي تحدد المنحنى. |
+| offset | Int32 | الإزاحة من العنصر الأول في مصفوفة المعامل points إلى نقطة البدء في المنحنى. |
+| numberOfSegments | Int32 | عدد القطاعات بعد نقطة البدء لتضمينها في المنحنى. |
+| tension | Single | قيمة أكبر من أو تساوي 0.0F تحدد توتر المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], int, int, float) {#drawcurve_5}
 
-يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPoint الهياكل التي تستخدم توترًا محددًا. يبدأ الرسم في الإزاحة من بداية المصفوفة.
+يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل Point باستخدام توتر محدد. يبدأ الرسم مع إزاحة عن بداية المصفوفة.
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, int offset, int numberOfSegments, float tension)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | Pen التي تحدد لون وعرض وأسلوب المنحنى. |
-| points | Point[] | مصفوفة منPoint الهياكل التي تحدد الشريحة. |
-| offset | Int32 | الإزاحة من العنصر الأول في مصفوفة معلمة النقاط إلى نقطة البداية في المنحنى. |
-| numberOfSegments | Int32 | عدد المقاطع بعد نقطة البداية لتضمينها في المنحنى. |
-| tension | Single | القيمة أكبر من أو تساوي 0.0F التي تحدد شد المنحنى. |
+| قلم | Pen | Pen الذي يحدد اللون والعرض والنمط للمنحنى. |
+| نقاط | Point[] | مصفوفة من هياكل Point التي تحدد المنحنى. |
+| offset | Int32 | الإزاحة من العنصر الأول في مصفوفة المعامل points إلى نقطة البدء في المنحنى. |
+| numberOfSegments | Int32 | عدد القطاعات بعد نقطة البدء لتضمينها في المنحنى. |
+| tension | Single | قيمة أكبر من أو تساوي 0.0F تحدد توتر المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], float) {#drawcurve_3}
 
-يرسم العمود الفقري الأساسي من خلال مصفوفة محددة منPointF الهياكل باستخدام التوتر المحدد.
+يرسم منحنى كاردينال عبر مصفوفة محددة من هياكل PointF باستخدام توتر محدد.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, float tension)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pen | Pen | Pen التي تحدد لون وعرض وأسلوب المنحنى. |
-| points | PointF[] | مصفوفة منPointF الهياكل التي تحدد الشريحة. |
-| tension | Single | القيمة أكبر من أو تساوي 0.0F التي تحدد شد المنحنى. |
+| قلم | Pen | Pen الذي يحدد اللون والعرض والنمط للمنحنى. |
+| نقاط | PointF[] | مصفوفة من هياكل PointF التي تحدد المنحنى. |
+| tension | Single | قيمة أكبر من أو تساوي 0.0F تحدد توتر المنحنى. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* مساحة الاسم [System.Drawing](../../graphics)
-* المجسم [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

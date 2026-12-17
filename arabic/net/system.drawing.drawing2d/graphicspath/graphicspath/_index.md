@@ -1,144 +1,144 @@
 ---
-title: GraphicsPath
-second_title: Aspose.Drawing لمرجع NET API
-description: تهيئة مثيل جديد لفئة GraphicsPath بقيمة FillMode من Alternate.
+title: "GraphicsPath.GraphicsPath"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "منشئ GraphicsPath. يهيئ نسخة جديدة من فئة GraphicsPath بقيمة FillMode مساوية لـ Alternate"
 type: docs
 weight: 10
 url: /ar/net/system.drawing.drawing2d/graphicspath/graphicspath/
 ---
 ## GraphicsPath() {#constructor}
 
-تهيئة مثيل جديد لفئة GraphicsPath بقيمة FillMode من Alternate.
+يُنشئ مثيلاً جديدًا للفئة GraphicsPath مع قيمة FillMode من Alternate.
 
 ```csharp
 public GraphicsPath()
 ```
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(FillMode) {#constructor_1}
 
-يقوم بتهيئة مثيل جديد لملف[`GraphicsPath`](../../graphicspath)فئة مع المحدد FillMode التعداد .
+يُنشئ مثيلًا جديدًا من الفئة [`GraphicsPath`](../) مع تعداد FillMode المحدد.
 
 ```csharp
 public GraphicsPath(FillMode fillMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| fillMode | FillMode | الFillMode التعداد الذي يحدد كيف interior من هذاGraphicsPath ممتلئ. |
+| fillMode | FillMode | تعداد FillMode الذي يحدد كيفية تعبئة داخل هذا GraphicsPath. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[]) {#constructor_2}
 
-يقوم بتهيئة مثيل جديد لملف[`GraphicsPath`](../../graphicspath) فئة مع المحدد[`PathPointType`](../../pathpointtype) وPointF المصفوفات .
+يُنشئ مثيلًا جديدًا من الفئة [`GraphicsPath`](../) مع [`PathPointType`](../../pathpointtype/) المحدد ومصفوفات PointF.
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | PointF[] | مجموعة منPointF الهياكل التي تحدد إحداثيات النقاط التي تشكل هذا[`GraphicsPath`](../../graphicspath). |
-| types | Byte[] | مجموعة من[`PathPointType`](../../pathpointtype) عناصر التعداد التي تحدد نوع كل نقطة مقابلة في*pts* مجموعة مصفوفة. |
+| pts | PointF[] | مصفوفة من هياكل PointF التي تحدد إحداثيات النقاط التي تُكوّن هذا [`GraphicsPath`](../). |
+| types | Byte[] | مصفوفة من عناصر تعداد [`PathPointType`](../../pathpointtype/) التي تحدد نوع كل نقطة مقابلة في مصفوفة *pts*. |
 
-### ملاحظات
+## ملاحظات
 
-هذه الطريقة لا تفعل شيئًا في الواقع. إنه فقط للتوافق مع System.Drawing API.
+هذه الطريقة لا تقوم بأي شيء فعليًا. إنها فقط للتوافق مع واجهة برمجة تطبيقات System.Drawing.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[]) {#constructor_4}
 
-يقوم بتهيئة مثيل جديد لملف[`GraphicsPath`](../../graphicspath) فئة مع المحدد[`PathPointType`](../../pathpointtype) وPoint المصفوفات .
+يُنشئ مثيلًا جديدًا من الفئة [`GraphicsPath`](../) مع [`PathPointType`](../../pathpointtype/) المحدد ومصفوفات Point.
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | Point[] | مجموعة منPoint الهياكل التي تحدد إحداثيات النقاط التي تشكل هذا[`GraphicsPath`](../../graphicspath). |
-| types | Byte[] | مجموعة من[`PathPointType`](../../pathpointtype) عناصر التعداد التي تحدد نوع كل نقطة مقابلة في*pts* مجموعة مصفوفة. |
+| pts | Point[] | مصفوفة من هياكل Point التي تحدد إحداثيات النقاط التي تُكوّن هذا [`GraphicsPath`](../). |
+| types | Byte[] | مصفوفة من عناصر تعداد [`PathPointType`](../../pathpointtype/) التي تحدد نوع كل نقطة مقابلة في مصفوفة *pts*. |
 
-### ملاحظات
+## ملاحظات
 
-هذه الطريقة لا تفعل شيئًا في الواقع. إنه فقط للتوافق مع System.Drawing API.
+هذه الطريقة لا تقوم بأي شيء فعليًا. إنها فقط للتوافق مع واجهة برمجة تطبيقات System.Drawing.
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Point](../../../system.drawing/point)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[], FillMode) {#constructor_3}
 
-يقوم بتهيئة مثيل جديد لملف[`GraphicsPath`](../../graphicspath) فئة مع المحددPathPointType وPointF المصفوفات ومع المحددFillMode عنصر التعداد ..
+يُنشئ مثيلًا جديدًا من الفئة [`GraphicsPath`](../) مع PathPointType المحدد ومصفوفات PointF ومع عنصر تعداد FillMode المحدد..
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | PointF[] | مجموعة منPointF الهياكل التي تحدد إحداثيات النقاط التي تشكل هذاGraphicsPath. |
-| types | Byte[] | مجموعة منPathPointType عناصر التعداد التي تحدد نوع كل نقطة مقابلة في مصفوفة النقاط. |
-| fillMode | FillMode | أFillMode التعداد الذي يحدد كيفية الأشكال الداخلية للأشكال في هذاGraphicsPath ممتلئة ب. |
+| pts | PointF[] | مصفوفة من هياكل PointF التي تحدد إحداثيات النقاط التي تُكوّن هذا GraphicsPath. |
+| أنواع | Byte[] | مصفوفة من عناصر تعداد PathPointType التي تحدد نوع كل نقطة مقابلة في مصفوفة pts. |
+| fillMode | FillMode | تعداد FillMode الذي يحدد كيفية تعبئة داخل الأشكال في هذا GraphicsPath. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [PointF](../../../system.drawing/pointf)
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[], FillMode) {#constructor_5}
 
-يقوم بتهيئة مثيل جديد لملف[`GraphicsPath`](../../graphicspath) فئة مع المحددPathPointType وPoint المصفوفات ومع المحددFillMode عنصر التعداد ..
+يُنشئ مثيلًا جديدًا من الفئة [`GraphicsPath`](../) مع PathPointType المحدد ومصفوفات Point ومع عنصر تعداد FillMode المحدد..
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | Point[] | مجموعة منPoint الهياكل التي تحدد إحداثيات النقاط التي تشكل هذاGraphicsPath. |
-| types | Byte[] | مجموعة منPathPointType عناصر التعداد التي تحدد نوع كل نقطة مقابلة في مصفوفة النقاط. |
-| fillMode | FillMode | أFillMode التعداد الذي يحدد كيفية الأشكال الداخلية للأشكال في هذاGraphicsPath ممتلئة ب. |
+| pts | Point[] | مصفوفة من هياكل Point التي تحدد إحداثيات النقاط التي تُكوّن هذا GraphicsPath. |
+| أنواع | Byte[] | مصفوفة من عناصر تعداد PathPointType التي تحدد نوع كل نقطة مقابلة في مصفوفة pts. |
+| fillMode | FillMode | تعداد FillMode الذي يحدد كيفية تعبئة داخل الأشكال في هذا GraphicsPath. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [Point](../../../system.drawing/point)
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* مساحة الاسم [System.Drawing.Drawing2D](../../graphicspath)
-* المجسم [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

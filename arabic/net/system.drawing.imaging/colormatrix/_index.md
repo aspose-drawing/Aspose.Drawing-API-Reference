@@ -1,60 +1,60 @@
 ---
-title: ColorMatrix
-second_title: Aspose.Drawing لمرجع NET API
-description: يحدد مصفوفة 5  5 تحتوي على إحداثيات مساحة RGBA. عدة طرق لـImageAttributes فئة ضبط ألوان الصورة باستخدام مصفوفة الألوان . لا يمكن توريث هذه الفئة .
+title: "الفئة ColorMatrix"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "فئة System.Drawing.Imaging.ColorMatrix. تُعرّف مصفوفة 5 × 5 تحتوي على إحداثيات مساحة RGBA. عدة طرق في فئة ImageAttributes تُعدل ألوان الصورة باستخدام مصفوفة ألوان. لا يمكن وراثة هذه الفئة."
 type: docs
-weight: 640
+weight: 630
 url: /ar/net/system.drawing.imaging/colormatrix/
 ---
 ## ColorMatrix class
 
-يحدد مصفوفة 5 × 5 تحتوي على إحداثيات مساحة RGBA. عدة طرق لـImageAttributes فئة ضبط ألوان الصورة باستخدام مصفوفة الألوان . لا يمكن توريث هذه الفئة .
+يعرّف مصفوفة 5 × 5 تحتوي على إحداثيات مساحة RGBA. تعدّل عدة طرق في فئة ImageAttributes ألوان الصورة باستخدام مصفوفة ألوان. لا يمكن وراثة هذه الفئة.
 
 ```csharp
 public sealed class ColorMatrix
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [ColorMatrix](colormatrix#constructor)() | يقوم بتهيئة مثيل جديد لملف[`ColorMatrix`](../colormatrix) فئة . |
-| [ColorMatrix](colormatrix#constructor_1)(float[][]) | يقوم بتهيئة مثيل جديد لملف[`ColorMatrix`](../colormatrix) فئة باستخدام العناصر في المصفوفة المحددة*newColorMatrix* . |
+| [ColorMatrix](colormatrix/#constructor)() | ينشئ مثيلاً جديداً للفئة `ColorMatrix`. |
+| [ColorMatrix](colormatrix/#constructor_1)(float[][]) | ينشئ مثيلاً جديداً للفئة `ColorMatrix` باستخدام العناصر في المصفوفة المحددة *newColorMatrix*. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Item](../../system.drawing.imaging/colormatrix/item) { get; set; } | الحصول على أو تعيين العنصر في الصف والعمود المحددين في ملفColorMatrix . |
-| [Matrix00](../../system.drawing.imaging/colormatrix/matrix00) { get; set; } | الحصول على العنصر أو تحديده عند الصف 0 (صفر) والعمود 0 من هذاColorMatrix . |
-| [Matrix01](../../system.drawing.imaging/colormatrix/matrix01) { get; set; } | الحصول على العنصر أو تحديده عند الصف 0 (صفر) والعمود الأول من هذاColorMatrix . |
-| [Matrix02](../../system.drawing.imaging/colormatrix/matrix02) { get; set; } | الحصول على العنصر أو تحديده عند الصف 0 (صفر) والعمود الثاني من هذاColorMatrix . |
-| [Matrix03](../../system.drawing.imaging/colormatrix/matrix03) { get; set; } | الحصول على العنصر أو تحديده عند الصف 0 (صفر) والعمود الثالث من هذاColorMatrix . |
-| [Matrix04](../../system.drawing.imaging/colormatrix/matrix04) { get; set; } | الحصول على العنصر أو تحديده عند الصف 0 (صفر) والعمود الرابع من هذاColorMatrix . |
-| [Matrix10](../../system.drawing.imaging/colormatrix/matrix10) { get; set; } | الحصول على أو تعيين العنصر في الصف الأول والعمود 0 (صفر) من هذاColorMatrix . |
-| [Matrix11](../../system.drawing.imaging/colormatrix/matrix11) { get; set; } | الحصول على العنصر أو تحديده في الصف الأول والعمود الأول من هذاColorMatrix . |
-| [Matrix12](../../system.drawing.imaging/colormatrix/matrix12) { get; set; } | الحصول على أو تحديد العنصر في الصف الأول والعمود الثاني من هذاColorMatrix . |
-| [Matrix13](../../system.drawing.imaging/colormatrix/matrix13) { get; set; } | الحصول على أو تحديد العنصر في الصف الأول والعمود الثالث من هذاColorMatrix . |
-| [Matrix14](../../system.drawing.imaging/colormatrix/matrix14) { get; set; } | الحصول على أو تحديد العنصر في الصف الأول والعمود الرابع من هذاColorMatrix . |
-| [Matrix20](../../system.drawing.imaging/colormatrix/matrix20) { get; set; } | الحصول على أو تعيين العنصر في الصف الثاني والعمود 0 (صفر) من هذاColorMatrix . |
-| [Matrix21](../../system.drawing.imaging/colormatrix/matrix21) { get; set; } | الحصول على أو تحديد العنصر في الصف الثاني والعمود الأول من هذاColorMatrix . |
-| [Matrix22](../../system.drawing.imaging/colormatrix/matrix22) { get; set; } | الحصول على أو تحديد العنصر في الصف الثاني والعمود الثاني من هذاColorMatrix . |
-| [Matrix23](../../system.drawing.imaging/colormatrix/matrix23) { get; set; } | الحصول على أو تحديد العنصر في الصف الثاني والعمود الثالث من هذاColorMatrix . |
-| [Matrix24](../../system.drawing.imaging/colormatrix/matrix24) { get; set; } | الحصول على أو تحديد العنصر في الصف الثاني والعمود الرابع من هذاColorMatrix . |
-| [Matrix30](../../system.drawing.imaging/colormatrix/matrix30) { get; set; } | الحصول على أو تعيين العنصر في الصف الثالث والعمود 0 (صفر) من هذاColorMatrix . |
-| [Matrix31](../../system.drawing.imaging/colormatrix/matrix31) { get; set; } | الحصول على أو تحديد العنصر في الصف الثالث والعمود الأول من هذاColorMatrix . |
-| [Matrix32](../../system.drawing.imaging/colormatrix/matrix32) { get; set; } | الحصول على أو تحديد العنصر في الصف الثالث والعمود الثاني من هذاColorMatrix . |
-| [Matrix33](../../system.drawing.imaging/colormatrix/matrix33) { get; set; } | الحصول على أو تحديد العنصر في الصف الثالث والعمود الثالث من هذاColorMatrix . |
-| [Matrix34](../../system.drawing.imaging/colormatrix/matrix34) { get; set; } | الحصول على أو تحديد العنصر في الصف الثالث والعمود الرابع من هذاColorMatrix . |
-| [Matrix40](../../system.drawing.imaging/colormatrix/matrix40) { get; set; } | الحصول على أو تعيين العنصر في الصف الرابع والعمود 0 (صفر) من هذاColorMatrix . |
-| [Matrix41](../../system.drawing.imaging/colormatrix/matrix41) { get; set; } | الحصول على العنصر أو تعيينه في الصف الرابع والعمود الأول من هذاT:.ColorMatrix . |
-| [Matrix42](../../system.drawing.imaging/colormatrix/matrix42) { get; set; } | الحصول على أو تحديد العنصر في الصف الرابع والعمود الثاني من هذاColorMatrix . |
-| [Matrix43](../../system.drawing.imaging/colormatrix/matrix43) { get; set; } | الحصول على أو تعيين العنصر في الصف الرابع والعمود الثالث من هذاColorMatrix . |
-| [Matrix44](../../system.drawing.imaging/colormatrix/matrix44) { get; set; } | الحصول على أو تعيين العنصر في الصف الرابع والعمود الرابع من هذاColorMatrix . |
+| [Item](../../system.drawing.imaging/colormatrix/item/) { get; set; } | يحصل أو يعيّن العنصر في الصف والعمود المحددين في ColorMatrix. |
+| [Matrix00](../../system.drawing.imaging/colormatrix/matrix00/) { get; set; } | يحصل أو يعيّن العنصر في الصف 0 (صفر) والعمود 0 في هذه ColorMatrix. |
+| [Matrix01](../../system.drawing.imaging/colormatrix/matrix01/) { get; set; } | يحصل أو يعيّن العنصر في الصف 0 (صفر) والعمود الأول في هذه ColorMatrix. |
+| [Matrix02](../../system.drawing.imaging/colormatrix/matrix02/) { get; set; } | يحصل أو يعيّن العنصر في الصف 0 (صفر) والعمود الثاني في هذه ColorMatrix. |
+| [Matrix03](../../system.drawing.imaging/colormatrix/matrix03/) { get; set; } | يحصل أو يعيّن العنصر في الصف 0 (صفر) والعمود الثالث في هذه ColorMatrix. |
+| [Matrix04](../../system.drawing.imaging/colormatrix/matrix04/) { get; set; } | يحصل أو يعيّن العنصر في الصف 0 (صفر) والعمود الرابع في هذه ColorMatrix. |
+| [Matrix10](../../system.drawing.imaging/colormatrix/matrix10/) { get; set; } | يحصل أو يعيّن العنصر في الصف الأول والعمود 0 (صفر) في هذه ColorMatrix. |
+| [Matrix11](../../system.drawing.imaging/colormatrix/matrix11/) { get; set; } | يحصل أو يعيّن العنصر في الصف الأول والعمود الأول في هذه ColorMatrix. |
+| [Matrix12](../../system.drawing.imaging/colormatrix/matrix12/) { get; set; } | يحصل أو يعيّن العنصر في الصف الأول والعمود الثاني في هذه ColorMatrix. |
+| [Matrix13](../../system.drawing.imaging/colormatrix/matrix13/) { get; set; } | يحصل أو يعيّن العنصر في الصف الأول والعمود الثالث في هذه ColorMatrix. |
+| [Matrix14](../../system.drawing.imaging/colormatrix/matrix14/) { get; set; } | يحصل أو يعيّن العنصر في الصف الأول والعمود الرابع في هذه ColorMatrix. |
+| [Matrix20](../../system.drawing.imaging/colormatrix/matrix20/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثاني والعمود 0 (صفر) في هذه ColorMatrix. |
+| [Matrix21](../../system.drawing.imaging/colormatrix/matrix21/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثاني والعمود الأول في هذه ColorMatrix. |
+| [Matrix22](../../system.drawing.imaging/colormatrix/matrix22/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثاني والعمود الثاني في هذه ColorMatrix. |
+| [Matrix23](../../system.drawing.imaging/colormatrix/matrix23/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثاني والعمود الثالث في هذه ColorMatrix. |
+| [Matrix24](../../system.drawing.imaging/colormatrix/matrix24/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثاني والعمود الرابع في هذه ColorMatrix. |
+| [Matrix30](../../system.drawing.imaging/colormatrix/matrix30/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثالث والعمود 0 (صفر) في هذه ColorMatrix. |
+| [Matrix31](../../system.drawing.imaging/colormatrix/matrix31/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثالث والعمود الأول في هذه ColorMatrix. |
+| [Matrix32](../../system.drawing.imaging/colormatrix/matrix32/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثالث والعمود الثاني في هذه ColorMatrix. |
+| [Matrix33](../../system.drawing.imaging/colormatrix/matrix33/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثالث والعمود الثالث في هذه ColorMatrix. |
+| [Matrix34](../../system.drawing.imaging/colormatrix/matrix34/) { get; set; } | يحصل أو يعيّن العنصر في الصف الثالث والعمود الرابع من هذه ColorMatrix. |
+| [Matrix40](../../system.drawing.imaging/colormatrix/matrix40/) { get; set; } | يحصل أو يعيّن العنصر في الصف الرابع والعمود 0 (صفر) من هذه ColorMatrix. |
+| [Matrix41](../../system.drawing.imaging/colormatrix/matrix41/) { get; set; } | يحصل أو يعيّن العنصر في الصف الرابع والعمود الأول من هذه T:.ColorMatrix. |
+| [Matrix42](../../system.drawing.imaging/colormatrix/matrix42/) { get; set; } | يحصل أو يعيّن العنصر في الصف الرابع والعمود الثاني من هذه ColorMatrix. |
+| [Matrix43](../../system.drawing.imaging/colormatrix/matrix43/) { get; set; } | يحصل أو يعيّن العنصر في الصف الرابع والعمود الثالث من هذه ColorMatrix. |
+| [Matrix44](../../system.drawing.imaging/colormatrix/matrix44/) { get; set; } | يحصل أو يعيّن العنصر في الصف الرابع والعمود الرابع من هذه ColorMatrix. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [System.Drawing.Imaging](../../system.drawing.imaging)
-* المجسم [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

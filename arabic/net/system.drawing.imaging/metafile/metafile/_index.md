@@ -1,183 +1,183 @@
 ---
-title: Metafile
-second_title: Aspose.Drawing لمرجع NET API
-description: يقوم بتهيئة مثيل جديد لملفMetafilesystem.drawing.imaging/metafile فئة من المقبض المحدد.
+title: "Metafile.Metafile"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "منشئ Metafile. يهيئ مثيلاً جديداً لفئة Metafile من المقبض المحدد"
 type: docs
 weight: 10
 url: /ar/net/system.drawing.imaging/metafile/metafile/
 ---
 ## Metafile(IntPtr, bool) {#constructor}
 
-يقوم بتهيئة مثيل جديد لملف[`Metafile`](../../metafile) فئة من المقبض المحدد.
+يهيئ مثيلاً جديداً لفئة [`Metafile`](../) من المقبض المحدد.
 
 ```csharp
 public Metafile(IntPtr henhmetafile, bool deleteEmf)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| henhmetafile | IntPtr | مقبض إلى ملف تعريف محسّن. |
-| deleteEmf | Boolean | صحيح لحذف مؤشر ملف التعريف المحسن when theMetafile يتم حذف؛ خلاف ذلك ، خطأ. |
+| henhmetafile | IntPtr | مقبض إلى ملف ميتا محسّن. |
+| deleteEmf | Boolean | true لحذف مقبض ملف الميتا المحسن عند حذف Metafile؛ وإلا false. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Metafile](../../metafile)
-* مساحة الاسم [System.Drawing.Imaging](../../metafile)
-* المجسم [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(IntPtr, EmfType) {#constructor_1}
 
-يقوم بتهيئة مثيل جديد لملف[`Metafile`](../../metafile) فئة من المقبض المحدد إلى سياق الجهاز وEmfTypeالتعداد الذي يحدد تنسيقMetafile .
+يهيئ مثيلاً جديداً لفئة [`Metafile`](../) من المقبض المحدد لسياق الجهاز وتعداد EmfType الذي يحدد تنسيق Metafile.
 
 ```csharp
 public Metafile(IntPtr referenceHdc, EmfType emfType)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| referenceHdc | IntPtr | المؤشر إلى سياق الجهاز. |
-| emfType | EmfType | انEmfType التي تحدد تنسيقMetafile. |
+| referenceHdc | IntPtr | المقبض إلى سياق جهاز. |
+| emfType | EmfType | تعداد EmfType الذي يحدد تنسيق Metafile. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* مساحة الاسم [System.Drawing.Imaging](../../metafile)
-* المجسم [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string) {#constructor_6}
 
-يقوم بتهيئة مثيل جديد لملف[`Metafile`](../../metafile) فئة من اسم الملف المحدد.
+يهيئ مثيلاً جديداً لفئة [`Metafile`](../) من اسم الملف المحدد.
 
 ```csharp
 public Metafile(string filename)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| filename | String | أString الذي يمثل اسم الملف الذي يتم إنشاء ملفMetafile. |
+| اسم الملف | String | سلسلة تمثل اسم الملف الذي يُنشأ منه Metafile الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Metafile](../../metafile)
-* مساحة الاسم [System.Drawing.Imaging](../../metafile)
-* المجسم [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string, IntPtr) {#constructor_7}
 
-يقوم بتهيئة مثيل جديد لملف[`Metafile`](../../metafile) فئة من اسم الملف المحدد.
+يهيئ مثيلاً جديداً لفئة [`Metafile`](../) من اسم الملف المحدد.
 
 ```csharp
 public Metafile(string filename, IntPtr referenceHdc)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| filename | String | أString الذي يمثل اسم الملف الذي يتم إنشاء ملفMetafile. |
-| referenceHdc | IntPtr | تعامل Windows مع سياق الجهاز. |
+| اسم الملف | String | سلسلة تمثل اسم الملف الذي يُنشأ منه Metafile الجديد. |
+| referenceHdc | IntPtr | مقبض Windows إلى سياق جهاز. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Metafile](../../metafile)
-* مساحة الاسم [System.Drawing.Imaging](../../metafile)
-* المجسم [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream) {#constructor_2}
 
-يقوم بتهيئة مثيل جديد لملف[`Metafile`](../../metafile) فئة من دفق البيانات المحدد.
+يهيئ مثيلاً جديداً لفئة [`Metafile`](../) من تدفق البيانات المحدد.
 
 ```csharp
 public Metafile(Stream stream)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | الStream التي يتم من خلالها create الجديدMetafile. |
+| stream | Stream | التدفق الذي يُنشأ منه Metafile الجديد. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Metafile](../../metafile)
-* مساحة الاسم [System.Drawing.Imaging](../../metafile)
-* المجسم [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr) {#constructor_3}
 
-يقوم بتهيئة مثيل جديد لملف[`Metafile`](../../metafile) فئة من دفق البيانات المحدد ومقبض Windows إلى سياق الجهاز. /&gt;.
+يهيئ مثيلاً جديداً لفئة [`Metafile`](../) من تدفق البيانات المحدد ومقبض Windows إلى سياق جهاز. /&gt;.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | أStream الذي يحتوي على البيانات لـ thisMetafile. |
-| referenceHdc | IntPtr | يتعامل Windows مع سياق جهاز لـMetafile هدف. |
+| stream | Stream | تدفق يحتوي على البيانات لهذا Metafile. |
+| referenceHdc | IntPtr | مقبض Windows إلى سياق جهاز لكائن Metafile. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [Metafile](../../metafile)
-* مساحة الاسم [System.Drawing.Imaging](../../metafile)
-* المجسم [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, EmfType) {#constructor_4}
 
-يقوم بتهيئة مثيل جديد لملف[`Metafile`](../../metafile) فئة من دفق البيانات المحدد ، مقبض Windows لسياق الجهاز ، وEmfType enumeration الذي يحدد تنسيق ملفMetafile .
+يهيئ مثيلاً جديداً لفئة [`Metafile`](../) من تدفق البيانات المحدد، ومقبض Windows إلى سياق جهاز، وتعداد EmfType الذي يحدد تنسيق Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | أStream الذي يحتوي على البيانات لـ thisMetafile. |
-| referenceHdc | IntPtr | تعامل Windows مع سياق الجهاز. |
-| type | EmfType | انEmfType الذي يحدد format الخاص بـMetafile. |
+| stream | Stream | تدفق يحتوي على البيانات لهذا Metafile. |
+| referenceHdc | IntPtr | مقبض Windows إلى سياق جهاز. |
+| نوع | EmfType | تعداد EmfType الذي يحدد تنسيق Metafile. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* مساحة الاسم [System.Drawing.Imaging](../../metafile)
-* المجسم [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) {#constructor_5}
 
-يقوم بتهيئة مثيل جديد لملف[`Metafile`](../../metafile) فئة من دفق البيانات المحدد ، مقبض Windows لسياق الجهاز ، وEmfType enumeration الذي يحدد تنسيق ملفMetafile .
+يهيئ مثيلاً جديداً لفئة [`Metafile`](../) من تدفق البيانات المحدد، ومقبض Windows إلى سياق جهاز، وتعداد EmfType الذي يحدد تنسيق Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect, 
     MetafileFrameUnit frameUnit, EmfType type)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | أStream الذي يحتوي على البيانات لـ thisMetafile. |
-| referenceHdc | IntPtr | تعامل Windows مع سياق الجهاز. |
-| frameRect | RectangleF | أRectangle الذي يمثل المستطيل الذي يحد الجديدMetafile . |
-| frameUnit | MetafileFrameUnit | أMetafileFrameUnit التي تحدد وحدة قياس frameRect. |
-| type | EmfType | انEmfType الذي يحدد format الخاص بـMetafile. |
+| stream | Stream | تدفق يحتوي على البيانات لهذا Metafile. |
+| referenceHdc | IntPtr | مقبض Windows إلى سياق جهاز. |
+| frameRect | RectangleF | مستطيل يمثل المستطيل الذي يحد الـ Metafile الجديد. |
+| frameUnit | MetafileFrameUnit | MetafileFrameUnit يحدد وحدة القياس لـ frameRect. |
+| نوع | EmfType | تعداد EmfType الذي يحدد تنسيق Metafile. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* enum [MetafileFrameUnit](../../metafileframeunit)
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* مساحة الاسم [System.Drawing.Imaging](../../metafile)
-* المجسم [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* enum [MetafileFrameUnit](../../metafileframeunit/)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

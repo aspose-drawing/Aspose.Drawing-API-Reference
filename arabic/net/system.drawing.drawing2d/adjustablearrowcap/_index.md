@@ -1,52 +1,52 @@
 ---
-title: AdjustableArrowCap
-second_title: Aspose.Drawing لمرجع NET API
-description: يمثل غطاء خط قابل للتعديل على شكل سهم. لا يمكن توريث هذه الفئة.
+title: "فئة AdjustableArrowCap"
+second_title: "مرجع API لـ Aspose.Drawing لـ .NET"
+description: "System.Drawing.Drawing2D.AdjustableArrowCap class. يمثل غطاء خط على شكل سهم قابل للتعديل. لا يمكن وراثة هذه الفئة"
 type: docs
 weight: 130
 url: /ar/net/system.drawing.drawing2d/adjustablearrowcap/
 ---
 ## AdjustableArrowCap class
 
-يمثل غطاء خط قابل للتعديل على شكل سهم. لا يمكن توريث هذه الفئة.
+يمثل غطاء خط على شكل سهم قابل للتعديل. لا يمكن وراثة هذه الفئة.
 
 ```csharp
 public sealed class AdjustableArrowCap : CustomLineCap
 ```
 
-## المنشئون
+## المنشئات
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [AdjustableArrowCap](adjustablearrowcap#constructor)(float, float) | يقوم بتهيئة مثيل جديد لملف[`AdjustableArrowCap`](../adjustablearrowcap) فئة . |
-| [AdjustableArrowCap](adjustablearrowcap#constructor_1)(float, float, bool) | يقوم بتهيئة مثيل جديد لملف[`AdjustableArrowCap`](../adjustablearrowcap) فئة . |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor)(float, float) | ينشئ مثيلًا جديدًا من الفئة `AdjustableArrowCap`. |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor_1)(float, float, bool) | ينشئ مثيلًا جديدًا من الفئة `AdjustableArrowCap`. |
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap) { get; set; } | يحصل أو يحدد ملفLineCap التعداد الذي على هذاCustomLineCap يستند . |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset) { get; set; } | الحصول على أو تحديد المسافة بين الغطاء والخط . |
-| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled) { get; set; } | الحصول على أو تعيين قيمة تشير إلى ما إذا كان غطاء السهم ممتلئًا . |
-| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height) { get; set; } | الحصول على أو تحديد ارتفاع غطاء السهم . |
-| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset) { get; set; } | الحصول على أو تحديد عدد الوحدات بين مخطط غطاء السهم والتعبئة. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin) { get; set; } | يحصل أو يحدد ملفLineJoin التعداد الذي يحدد كيفية إنشاء السطور التي تؤلف هذاCustomLineCap تم ضم الكائن. |
-| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width) { get; set; } | الحصول على عرض غطاء السهم أو تحديده. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale) { get; set; } | الحصول على أو تحديد المقدار الذي يتم من خلاله قياس هذاCustomLineCap Class كائن فيما يتعلق بعرضPen الكائن . |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | يحصل أو يضبط تعداد LineCap الذي تستند إليه هذه CustomLineCap. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | يحصل أو يضبط المسافة بين الغطاء والخط. |
+| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled/) { get; set; } | يحصل أو يضبط قيمة تشير إلى ما إذا كان قبعة السهم مملوءة. |
+| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height/) { get; set; } | يحصل أو يضبط ارتفاع قبعة السهم. |
+| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset/) { get; set; } | يحصل أو يضبط عدد الوحدات بين حدود قبعة السهم والملء. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | يحصل أو يضبط تعداد LineJoin الذي يحدد كيفية ربط الخطوط التي تُكوّن كائن CustomLineCap هذا. |
+| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width/) { get; set; } | يحصل أو يضبط عرض قبعة السهم. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | يحصل أو يضبط مقدار التحجيم لكائن CustomLineCap Class بالنسبة إلى عرض كائن Pen. |
 
-## طُرق
+## الطرق
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone)() | لإنشاء نسخة طبق الأصل من هذاCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose)() | يقوم بإصدار كافة الموارد التي يستخدمها هذاCustomLineCap الكائن . |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps)(out LineCap, out LineCap) | يتم استخدام الأحرف الاستهلالية لبداية ونهاية سطور هذا الغطاء المخصص. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps)(LineCap, LineCap) | تعيين الأحرف الاستهلالية المستخدمة في سطور البداية والنهاية التي تشكل هذا الحد الأقصى المخصص. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | ينشئ نسخة مطابقة تماماً من هذه CustomLineCap. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | يطلق جميع الموارد المستخدمة من قبل كائن CustomLineCap هذا. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | يحصل على الأغطية المستخدمة لبدء وإنهاء الخطوط التي تشكّل هذا الغطاء المخصص. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | يضبط الأغطية المستخدمة لبدء وإنهاء الخطوط التي تشكّل هذا الغطاء المخصص. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* class [CustomLineCap](../customlinecap)
-* مساحة الاسم [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* المجسم [Aspose.Drawing](../../)
+* class [CustomLineCap](../customlinecap/)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
