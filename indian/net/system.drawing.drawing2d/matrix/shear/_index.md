@@ -1,14 +1,14 @@
 ---
-title: Matrix.Shear
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix तरक. इस मैट्रक्स में नर्दष्ट कतरन वेक्टर क कतरन परवर्तन के आगे लगू करत है
+title: "Matrix.Shear"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix मेथड। निर्दिष्ट शियर वेक्टर को इस Matrix पर शियर ट्रांसफ़ॉर्मेशन को पहले जोड़कर (prepend) लागू करता है।"
 type: docs
 weight: 150
 url: /hi/net/system.drawing.drawing2d/matrix/shear/
 ---
 ## Shear(float, float) {#shear}
 
-इस मैट्रिक्स में निर्दिष्ट कतरनी वेक्टर को कतरनी परिवर्तन के आगे लागू करता है।
+निर्दिष्ट shear वेक्टर को इस Matrix पर shear रूपांतरण को पहले जोड़कर लागू करता है।
 
 ```csharp
 public void Shear(float shearX, float shearY)
@@ -16,20 +16,20 @@ public void Shear(float shearX, float shearY)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| shearX | Single | क्षैतिज कतरनी कारक। |
-| shearY | Single | ऊर्ध्वाधर कतरनी कारक। |
+| shearX | Single | क्षैतिज शियर कारक। |
+| shearY | Single | ऊर्ध्वाधर शियर कारक। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Shear(float, float, MatrixOrder) {#shear_1}
 
-इस मैट्रिक्स पर निर्दिष्ट क्रम में निर्दिष्ट कतरनी वेक्टर लागू करता है।
+निर्दिष्ट shear वेक्टर को इस Matrix पर निर्दिष्ट क्रम में लागू करता है।
 
 ```csharp
 public void Shear(float shearX, float shearY, MatrixOrder order)
@@ -37,15 +37,15 @@ public void Shear(float shearX, float shearY, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| shearX | Single | क्षैतिज कतरनी कारक। |
-| shearY | Single | ऊर्ध्वाधर कतरनी कारक। |
-| order | MatrixOrder | एक मैट्रिक्स ऑर्डर जो उस ऑर्डर को निर्दिष्ट करता है (जोड़ें या प्रीपेन्ड करें) जिसमें कतरनी लागू होती है। |
+| shearX | Single | क्षैतिज शियर कारक। |
+| shearY | Single | ऊर्ध्वाधर शियर कारक। |
+| order | MatrixOrder | एक MatrixOrder जो क्रम (append या prepend) निर्दिष्ट करता है जिसमें शियर लागू होता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

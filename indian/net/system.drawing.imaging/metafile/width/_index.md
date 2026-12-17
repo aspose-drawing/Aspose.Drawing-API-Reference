@@ -1,23 +1,23 @@
 ---
-title: Metafile.Width
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metafile संपत्त. पक्सल में इसक चड़ई प्रप्त करत हैMetafile .
+title: "Metafile.Width"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metafile प्रॉपर्टी। इस Metafile की पिक्सेल में चौड़ाई प्राप्त करता है"
 type: docs
 weight: 90
 url: /hi/net/system.drawing.imaging/metafile/width/
 ---
 ## Metafile.Width property
 
-पिक्सल में इसकी चौड़ाई प्राप्त करता हैMetafile .
+इस Metafile की चौड़ाई (पिक्सेल में) प्राप्त करता है।
 
 ```csharp
 public override int Width { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum LinearGradientMode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.LinearGradientMode एनुम. एक रैखक ढल क दश नर्दष्ट करत है
+title: "Enum LinearGradientMode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.LinearGradientMode enum. एक रैखिक ग्रेडिएंट की दिशा निर्दिष्ट करता है।"
 type: docs
 weight: 350
 url: /hi/net/system.drawing.drawing2d/lineargradientmode/
 ---
 ## LinearGradientMode enumeration
 
-एक रैखिक ढाल की दिशा निर्दिष्ट करता है।
+रैखिक ग्रेडिएंट की दिशा को निर्दिष्ट करता है।
 
 ```csharp
 public enum LinearGradientMode
@@ -16,16 +16,16 @@ public enum LinearGradientMode
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Horizontal | `0` | एक ग्रेडिएंट को बाएं से दाएं की ओर निर्दिष्ट करता है. |
+| Horizontal | `0` | बाएँ से दाएँ तक ग्रेडिएंट निर्दिष्ट करता है। |
 | Vertical | `1` | ऊपर से नीचे तक ग्रेडिएंट निर्दिष्ट करता है। |
-| ForwardDiagonal | `2` | ऊपरी बाएँ से नीचे दाईं ओर एक ढाल निर्दिष्ट करता है। |
-| BackwardDiagonal | `3` | ऊपरी दाएँ से नीचे बाईं ओर एक ढाल निर्दिष्ट करता है। |
+| ForwardDiagonal | `2` | ऊपरी बाएँ से निचले दाएँ तक ग्रेडिएंट निर्दिष्ट करता है। |
+| BackwardDiagonal | `3` | ऊपरी दाएँ से निचले बाएँ तक ग्रेडिएंट निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

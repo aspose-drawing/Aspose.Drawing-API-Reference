@@ -1,23 +1,23 @@
 ---
-title: ImageCodecInfo.MimeType
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageCodecInfo संपत्त. एक स्ट्रंग प्रप्त य सेट करत है जसमें कडेक क बहुउद्देशय इंटरनेट मेल एक्सटेंशन MIME प्रकर हत है
+title: "ImageCodecInfo.MimeType"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageCodecInfo प्रॉपर्टी। कोडेक्स के मल्टीपर्पस इंटरनेट मेल एक्सटेंशन (MIME) टाइप को शामिल करने वाली स्ट्रिंग को प्राप्त या सेट करती है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.imaging/imagecodecinfo/mimetype/
 ---
 ## ImageCodecInfo.MimeType property
 
-एक स्ट्रिंग प्राप्त या सेट करता है जिसमें कोडेक का बहुउद्देशीय इंटरनेट मेल एक्सटेंशन (MIME) प्रकार होता है।
+कोडेक के मल्टीपर्पज़ इंटरनेट मेल एक्सटेंशन (MIME) प्रकार को शामिल करने वाली स्ट्रिंग प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string MimeType { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageCodecInfo](../)
-* नाम स्थान [System.Drawing.Imaging](../../imagecodecinfo/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

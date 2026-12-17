@@ -1,23 +1,23 @@
 ---
-title: TextureBrush.ResetTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: TextureBrush तरक. इसके ट्रंसफर्म गुण क रसेट करत हैTextureBrush पहचन पर आपत्त.
+title: "TextureBrush.ResetTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "TextureBrush मेथड। इस TextureBrush ऑब्जेक्ट की Transform प्रॉपर्टी को पहचान (identity) पर रीसेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/texturebrush/resettransform/
 ---
 ## TextureBrush.ResetTransform method
 
-इसके ट्रांसफॉर्म गुण को रीसेट करता हैTextureBrush पहचान पर आपत्ति.
+इस TextureBrush ऑब्जेक्ट की Transform प्रॉपर्टी को पहचान पर रीसेट करता है।
 
 ```csharp
 public void ResetTransform()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [TextureBrush](../)
-* नाम स्थान [System.Drawing](../../texturebrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Color.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color तरक. परक्षण करत है क क्य द नर्दष्ट हैंColor संरचनएं भन्न हैं.
+title: "Color.op_Inequality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color मेथड। परीक्षण करता है कि दो निर्दिष्ट Color संरचनाएँ अलग हैं या नहीं।"
 type: docs
 weight: 1640
 url: /hi/net/system.drawing/color/op_inequality/
 ---
 ## Color Inequality operator
 
-परीक्षण करता है कि क्या दो निर्दिष्ट हैंColor संरचनाएं भिन्न हैं.
+जाँचता है कि दो निर्दिष्ट Color संरचनाएँ अलग हैं या नहीं।
 
 ```csharp
 public static bool operator !=(Color left, Color right)
@@ -16,17 +16,17 @@ public static bool operator !=(Color left, Color right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Color | Color वह असमानता ऑपरेटर के बाईं ओर है। |
-| right | Color | Color वह असमानता ऑपरेटर के दाईं ओर है। |
+| बाएँ | Color | असमता ऑपरेटर के बाएँ पक्ष में स्थित Color। |
+| दाएँ | Color | असमता ऑपरेटर के दाएँ पक्ष में स्थित Color। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`सत्य` अगर दोColor संरचनाएं अलग हैं; अन्यथा,`असत्य` .
+`true` यदि दो Color संरचनाएँ अलग हैं; अन्यथा, `false`.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

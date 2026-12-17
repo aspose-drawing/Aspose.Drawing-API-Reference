@@ -1,14 +1,14 @@
 ---
-title: Enum ColorChannelFlag
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.ColorChannelFlag एनुम. CMYK सयन मैजेंट पल कल कलर स्पेस में अलगअलग चैनलं क नर्दष्ट करत है यह गणन इसके द्वर उपयग क जत हैSetOutputChannel तरके.
+title: "Enum ColorChannelFlag"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.ColorChannelFlag enum. CMYK सियान मैजेंटा येलो ब्लैक रंग स्थान में व्यक्तिगत चैनलों को निर्दिष्ट करता है। यह enumeration SetOutputChannel मेथड्स द्वारा उपयोग किया जाता है।"
 type: docs
-weight: 620
+weight: 610
 url: /hi/net/system.drawing.imaging/colorchannelflag/
 ---
 ## ColorChannelFlag enumeration
 
-CMYK (सियान, मैजेंटा, पीला, काला) कलर स्पेस में अलग-अलग चैनलों को निर्दिष्ट करता है। यह गणना इसके द्वारा उपयोग की जाती है[`SetOutputChannel`](../imageattributes/setoutputchannel/) तरीके.
+CMYK (सियान, मैजेंटा, येलो, ब्लैक) रंग स्थान में व्यक्तिगत चैनलों को निर्दिष्ट करता है। यह enumeration [`SetOutputChannel`](../imageattributes/setoutputchannel/) मेथड्स द्वारा उपयोग किया जाता है।
 
 ```csharp
 public enum ColorChannelFlag
@@ -16,17 +16,17 @@ public enum ColorChannelFlag
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| ColorChannelC | `0` | सियान कलर चैनल। |
-| ColorChannelM | `1` | मैजेंटा कलर चैनल. |
-| ColorChannelY | `2` | पीले रंग का चैनल। |
-| ColorChannelK | `3` | काला रंग चैनल। |
+| ColorChannelC | `0` | सियान रंग चैनल। |
+| ColorChannelM | `1` | मैजेंटा रंग चैनल। |
+| ColorChannelY | `2` | येलो रंग चैनल। |
+| ColorChannelK | `3` | ब्लैक रंग चैनल। |
 | ColorChannelLast | `4` | अंतिम चयनित चैनल का उपयोग किया जाना चाहिए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

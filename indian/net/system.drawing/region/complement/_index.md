@@ -1,14 +1,14 @@
 ---
-title: Region.Complement
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. इसे अपडेट करत हैRegion नर्दष्ट के हस्से क शमल करने के लएRectangleF structure ज इसके सथ प्रतच्छेद नहं करत हैRegion .
+title: "Region.Complement"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। इस Region को अपडेट करता है ताकि यह निर्दिष्ट RectangleF संरचना के उस भाग को शामिल करे जो इस Region के साथ नहीं छेदता है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/region/complement/
 ---
 ## Complement(RectangleF) {#complement_2}
 
-इसे अपडेट करता हैRegion निर्दिष्ट के हिस्से को शामिल करने के लिएRectangleF structure जो इसके साथ प्रतिच्छेद नहीं करता हैRegion .
+इस Region को अपडेट करता है ताकि इसमें निर्दिष्ट RectangleF संरचना का वह भाग शामिल हो जो इस Region के साथ प्रतिच्छेद नहीं करता।
 
 ```csharp
 public void Complement(RectangleF rect)
@@ -16,20 +16,20 @@ public void Complement(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF इसके पूरक के लिए संरचनाRegion. |
+| rect | RectangleF | RectangleF संरचना को इस Region को पूरक करने के लिए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Rectangle) {#complement_1}
 
-इसे अपडेट करता हैRegion निर्दिष्ट के हिस्से को शामिल करने के लिएRectangle structure जो इसके साथ प्रतिच्छेद नहीं करता हैRegion .
+इस Region को अपडेट करता है ताकि इसमें निर्दिष्ट Rectangle संरचना का वह भाग शामिल हो जो इस Region के साथ प्रतिच्छेद नहीं करता।
 
 ```csharp
 public void Complement(Rectangle rect)
@@ -37,20 +37,20 @@ public void Complement(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle इसके पूरक के लिए संरचनाRegion. |
+| rect | Rectangle | Rectangle संरचना को इस Region को पूरक करने के लिए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(GraphicsPath) {#complement}
 
-इसे अपडेट करता हैRegion निर्दिष्ट के हिस्से को शामिल करने के लिएGraphicsPath जो इसके साथ प्रतिच्छेद नहीं करता हैRegion .
+इस Region को अपडेट करता है ताकि इसमें निर्दिष्ट GraphicsPath का वह भाग शामिल हो जो इस Region के साथ प्रतिच्छेद नहीं करता।
 
 ```csharp
 public void Complement(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Complement(GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | GraphicsPath इसे पूरा करने के लिएRegion. |
+| path | GraphicsPath | GraphicsPath को इस Region को पूरक करने के लिए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Region) {#complement_3}
 
-इसे अपडेट करता हैRegion निर्दिष्ट के हिस्से को शामिल करने के लिएRegionजो इससे नहीं प्रतिच्छेद नहीं करता हैRegion .
+इस Region को अपडेट करता है ताकि इसमें निर्दिष्ट Region का वह भाग शामिल हो जो इस Region के साथ प्रतिच्छेद नहीं करता।
 
 ```csharp
 public void Complement(Region region)
@@ -79,12 +79,12 @@ public void Complement(Region region)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| region | Region | Region इसके पूरक के लिए आपत्तिRegion वस्तु। |
+| region | Region | Region ऑब्जेक्ट को इस Region ऑब्जेक्ट को पूरक करने के लिए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

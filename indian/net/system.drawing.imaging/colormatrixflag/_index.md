@@ -1,14 +1,14 @@
 ---
-title: Enum ColorMatrixFlag
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.ColorMatrixFlag एनुम. उन छवयं और रंगं के प्रकरं क नर्दष्ट करत है ज कस के रंग और ग्रेस्केल समयजन सेटंग्स से प्रभवत हंगेImageAttributes .
+title: "Enum ColorMatrixFlag"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.ColorMatrixFlag enum. यह निर्दिष्ट करता है कि कौन से प्रकार की छवियों और रंगों पर ImageAttributes की रंग और ग्रेस्केल समायोजन सेटिंग्स का प्रभाव पड़ेगा।"
 type: docs
-weight: 650
+weight: 640
 url: /hi/net/system.drawing.imaging/colormatrixflag/
 ---
 ## ColorMatrixFlag enumeration
 
-उन छवियों और रंगों के प्रकारों को निर्दिष्ट करता है जो किसी के रंग और ग्रेस्केल समायोजन सेटिंग्स से प्रभावित होंगेImageAttributes .
+ImageAttributes की रंग और ग्रेस्केल समायोजन सेटिंग्स द्वारा प्रभावित होने वाले इमेज और रंगों के प्रकार को निर्दिष्ट करता है।
 
 ```csharp
 public enum ColorMatrixFlag
@@ -16,15 +16,15 @@ public enum ColorMatrixFlag
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Default | `0` | ग्रे रंगों सहित सभी रंग मान समान रंग-समायोजन मैट्रिक्स द्वारा समायोजित किए जाते हैं। |
-| SkipGrays | `1` | सभी रंगों को एडजस्ट किया जाता है, लेकिन ग्रे शेड्स को एडजस्ट नहीं किया जाता है। ग्रे शेड ऐसा कोई भी रंग होता है, जिसके लाल, हरे और नीले घटकों के लिए समान मान होता है। |
-| AltGrays | `2` | केवल धूसर रंगों को समायोजित किया जाता है। |
+| Default | `0` | सभी रंग मान, ग्रे शेड्स सहित, एक ही रंग-समायोजन मैट्रिक्स द्वारा समायोजित किए जाते हैं। |
+| SkipGrays | `1` | सभी रंगों को समायोजित किया जाता है, लेकिन ग्रे शेड्स को नहीं समायोजित किया जाता। एक ग्रे शेड वह कोई भी रंग है जिसका लाल, हरा और नीला घटक समान मान रखता है। |
+| AltGrays | `2` | केवल ग्रे शेड्स को समायोजित किया जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

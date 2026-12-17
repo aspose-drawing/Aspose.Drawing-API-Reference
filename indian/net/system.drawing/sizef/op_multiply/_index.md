@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Multiply
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. गुण करत हैSizeF ए द्वरSingle  उत्पदनSizeF .
+title: "SizeF.op_Multiply"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF मेथड। SizeF को एक Single से गुणा करके SizeF उत्पन्न करता है।"
 type: docs
 weight: 180
 url: /hi/net/system.drawing/sizef/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-गुणा करता है[`SizeF`](../) ए द्वाराSingle , उत्पादन[`SizeF`](../) .
+[`SizeF`](../) को एक Single से गुणा करके [`SizeF`](../) उत्पन्न करता है।
 
 ```csharp
 public static SizeF operator *(float left, SizeF right)
@@ -16,24 +16,24 @@ public static SizeF operator *(float left, SizeF right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Single | प्रकार का गुणकSingle. |
-| right | SizeF | प्रकार का गुणक[`SizeF`](../). |
+| बाएँ | Single | Single प्रकार का Multiplier। |
+| right | SizeF | [`SizeF`](../) प्रकार का गुणक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रकार का उत्पाद[`SizeF`](../).
+[`SizeF`](../) प्रकार का परिणाम।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-गुणा करता है[`SizeF`](../) ए द्वाराSingle , उत्पादन[`SizeF`](../) .
+[`SizeF`](../) को एक Single से गुणा करके [`SizeF`](../) उत्पन्न करता है।
 
 ```csharp
 public static SizeF operator *(SizeF left, float right)
@@ -41,17 +41,17 @@ public static SizeF operator *(SizeF left, float right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | SizeF | प्रकार का गुणक[`SizeF`](../). |
-| right | Single | प्रकार का गुणकSingle. |
+| left | SizeF | [`SizeF`](../) प्रकार का गुणक। |
+| दाएँ | Single | Single प्रकार का Multiplier। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रकार का उत्पाद[`SizeF`](../).
+[`SizeF`](../) प्रकार का परिणाम।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

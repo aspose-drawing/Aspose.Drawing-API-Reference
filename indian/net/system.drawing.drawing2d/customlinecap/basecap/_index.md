@@ -1,24 +1,24 @@
 ---
-title: CustomLineCap.BaseCap
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CustomLineCap संपत्त. ह जत है य सेट करत हैLineCap गणन जस पर यहCustomLineCap आधरत है.
+title: "CustomLineCap.BaseCap"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CustomLineCap property. इस CustomLineCap के आधार पर रहने वाले LineCap एनीमरेशन को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.drawing2d/customlinecap/basecap/
 ---
 ## CustomLineCap.BaseCap property
 
-हो जाता है या सेट करता हैLineCap गणना जिस पर यहCustomLineCap आधारित है.
+इस CustomLineCap के आधार पर LineCap एन्यूमरेशन को प्राप्त या सेट करता है।
 
 ```csharp
 public LineCap BaseCap { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [LineCap](../../linecap/)
 * class [CustomLineCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../customlinecap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

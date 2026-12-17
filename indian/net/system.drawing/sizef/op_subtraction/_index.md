@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Subtraction
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. एक क चड़ई और ऊंचई घटत हैSizeF दूसरे क चड़ई और ऊंचई से संरचनSizeF संरचन.
+title: "SizeF.op_Subtraction"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF method. एक SizeF संरचना की चौड़ाई और ऊँचाई को दूसरी SizeF संरचना की चौड़ाई और ऊँचाई से घटाता है।"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/sizef/op_subtraction/
 ---
 ## SizeF Subtraction operator
 
-एक की चौड़ाई और ऊंचाई घटाता हैSizeF दूसरे की चौड़ाई और ऊंचाई से संरचनाSizeF संरचना.
+एक SizeF संरचना की चौड़ाई और ऊँचाई को दूसरी SizeF संरचना की चौड़ाई और ऊँचाई से घटाता है।
 
 ```csharp
 public static SizeF operator -(SizeF sz1, SizeF sz2)
@@ -16,17 +16,17 @@ public static SizeF operator -(SizeF sz1, SizeF sz2)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| sz1 | SizeF | SizeF घटाव ऑपरेटर के बाईं ओर संरचना। |
-| sz2 | SizeF | SizeF घटाव ऑपरेटर के दाईं ओर संरचना। |
+| sz1 | SizeF | सब्ट्रैक्शन ऑपरेटर के बाएँ पक्ष पर स्थित SizeF संरचना। |
+| sz2 | SizeF | सब्ट्रैक्शन ऑपरेटर के दाएँ पक्ष पर स्थित SizeF संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एSizeF यह घटाव ऑपरेशन का परिणाम है।
+सब्ट्रैक्शन ऑपरेशन का परिणाम स्वरूप एक SizeF।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

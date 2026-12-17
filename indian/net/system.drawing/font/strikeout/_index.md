@@ -1,23 +1,23 @@
 ---
-title: Font.Strikeout
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यहFont फ़न्ट के मध्यम से एक क्षैतज रेख नर्दष्ट करत है
+title: "Font.Strikeout"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font property. यह बताने वाला मान प्राप्त करता है कि यह Font फ़ॉन्ट के ऊपर एक क्षैतिज रेखा निर्दिष्ट करता है या नहीं"
 type: docs
 weight: 130
 url: /hi/net/system.drawing/font/strikeout/
 ---
 ## Font.Strikeout property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यहFont फ़ॉन्ट के माध्यम से एक क्षैतिज रेखा निर्दिष्ट करता है।
+यह बताने के लिए एक मान प्राप्त करता है कि यह Font फ़ॉन्ट के माध्यम से एक क्षैतिज रेखा निर्दिष्ट करता है या नहीं।
 
 ```csharp
 public bool Strikeout { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

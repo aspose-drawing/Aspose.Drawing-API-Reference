@@ -1,23 +1,23 @@
 ---
-title: Font.Size
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font संपत्त. इसक एमसइज़ प्रप्त करत हैFont the द्वर नर्दष्ट इकइयं में मप गयUnit संपत्त.
+title: "Font.Size"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font प्रॉपर्टी। इस Font का emsize प्राप्त करता है, जिसे Unit प्रॉपर्टी द्वारा निर्दिष्ट इकाइयों में मापा जाता है"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/font/size/
 ---
 ## Font.Size property
 
-इसका एम-साइज़ प्राप्त करता हैFont the द्वारा निर्दिष्ट इकाइयों में मापा गयाUnit संपत्ति.
+Unit प्रॉपर्टी द्वारा निर्दिष्ट इकाइयों में मापे गए इस Font के em-size को प्राप्त करता है।
 
 ```csharp
 public float Size { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

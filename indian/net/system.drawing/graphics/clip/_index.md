@@ -1,28 +1,28 @@
 ---
-title: Graphics.Clip
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. ह जत है य सेट करत हैRegion ज इसके आरेखण क्षेत्र क समत करत हैGraphics .
+title: "Graphics.Clip"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics के ड्रॉइंग क्षेत्र को सीमित करने वाले Region को प्राप्त या सेट करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/graphics/clip/
 ---
 ## Graphics.Clip property
 
-हो जाता है या सेट करता हैRegion जो इसके आरेखण क्षेत्र को सीमित करता हैGraphics .
+एक Region प्राप्त करता है या सेट करता है जो इस Graphics के ड्राइंग क्षेत्र को सीमित करता है।
 
 ```csharp
 public Region Clip { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एRegion जो इसके हिस्से को सीमित करता हैGraphics जो वर्तमान में आरेखण के लिए उपलब्ध है।
+एक Region जो इस Graphics के वर्तमान में ड्रॉइंग के लिए उपलब्ध भाग को सीमित करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

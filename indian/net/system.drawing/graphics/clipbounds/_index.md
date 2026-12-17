@@ -1,28 +1,28 @@
 ---
-title: Graphics.ClipBounds
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. ह जत हैRectangleF संरचन ज इस के कतरन क्षेत्र क बध्य करत हैGraphics .
+title: "Graphics.ClipBounds"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics के क्लिपिंग क्षेत्र को सीमित करने वाली एक RectangleF संरचना प्राप्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/graphics/clipbounds/
 ---
 ## Graphics.ClipBounds property
 
-हो जाता है[`RectangleF`](../../rectanglef/) संरचना जो इस के कतरन क्षेत्र को बाध्य करती है[`Graphics`](../) .
+प्राप्त करता है एक [`RectangleF`](../../rectanglef/) संरचना जो इस [`Graphics`](../) के क्लिपिंग क्षेत्र को सीमित करती है।
 
 ```csharp
 public RectangleF ClipBounds { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-द[`RectangleF`](../../rectanglef/) संरचना जो इस के कतरन क्षेत्र को बाध्य करती है[`Graphics`](../) .
+यह [`RectangleF`](../../rectanglef/) संरचना इस [`Graphics`](../) के क्लिपिंग क्षेत्र को सीमित करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

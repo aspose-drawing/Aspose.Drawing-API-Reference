@@ -1,30 +1,30 @@
 ---
-title: ImageAttributes.ClearGamma
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageAttributes तरक. डफ़ल्ट श्रेण के लए गम सुधर अक्षम करत है
+title: "ImageAttributes.ClearGamma"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageAttributes मेथड। डिफ़ॉल्ट श्रेणी के लिए गामा सुधार को निष्क्रिय करता है"
 type: docs
 weight: 50
 url: /hi/net/system.drawing.imaging/imageattributes/cleargamma/
 ---
 ## ClearGamma() {#cleargamma}
 
-डिफ़ॉल्ट श्रेणी के लिए गामा सुधार अक्षम करता है।
+डिफ़ॉल्ट श्रेणी के लिए गामा सुधार को अक्षम करता है।
 
 ```csharp
 public void ClearGamma()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageAttributes](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageattributes/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearGamma(ColorAdjustType) {#cleargamma_1}
 
-निर्दिष्ट श्रेणी के लिए गामा सुधार अक्षम करता है।
+निर्दिष्ट श्रेणी के लिए गामा सुधार को अक्षम करता है।
 
 ```csharp
 public void ClearGamma(ColorAdjustType type)
@@ -32,13 +32,13 @@ public void ClearGamma(ColorAdjustType type)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| type | ColorAdjustType | का एक तत्वColorAdjustType जो उस श्रेणी को निर्दिष्ट करता है जिसके लिए गामा सुधार अक्षम है। |
+| प्रकार | ColorAdjustType | ColorAdjustType का एक तत्व जो उस श्रेणी को निर्दिष्ट करता है जिसके लिए गामा सुधार निष्क्रिय किया गया है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageattributes/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

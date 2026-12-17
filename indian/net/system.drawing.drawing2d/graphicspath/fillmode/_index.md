@@ -1,24 +1,24 @@
 ---
-title: GraphicsPath.FillMode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath संपत्त. एक फलमड गणन प्रप्त य सेट करत है ज यह नर्धरत करत है क इस ग्रफ़क्सपथ में आकृतयं के अंदरून भग कैसे भरे जते हैं
+title: "GraphicsPath.FillMode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath प्रॉपर्टी। FillMode एनेमरेशन को प्राप्त या सेट करता है जो निर्धारित करता है कि इस GraphicsPath में आकारों के अंदरूनी हिस्से कैसे भरे जाते हैं।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.drawing2d/graphicspath/fillmode/
 ---
 ## GraphicsPath.FillMode property
 
-एक फिलमोड गणना प्राप्त या सेट करता है जो यह निर्धारित करता है कि इस ग्राफ़िक्सपाथ में आकृतियों के अंदरूनी भाग कैसे भरे जाते हैं।
+इस GraphicsPath में आकृतियों के अंतरों को कैसे भरा जाता है, यह निर्धारित करने वाले FillMode एनीमरेशन को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public FillMode FillMode { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

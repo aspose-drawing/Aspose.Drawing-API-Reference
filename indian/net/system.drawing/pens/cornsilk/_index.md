@@ -1,28 +1,28 @@
 ---
-title: Pens.Cornsilk
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. कर्नसल्क मलत हैPen .
+title: "Pens.Cornsilk"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है कॉर्नसिल्क पेन"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/pens/cornsilk/
 ---
 ## Pens.Cornsilk property
 
-कोर्नसिल्क मिलता हैPen .
+कॉर्नसिल्क पेन प्राप्त करता है।
 
 ```csharp
 public static Pen Cornsilk { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-कॉर्नसिल्कPen .
+कॉर्नसिल्क पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

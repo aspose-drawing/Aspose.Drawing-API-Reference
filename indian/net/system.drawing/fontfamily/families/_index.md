@@ -1,27 +1,27 @@
 ---
-title: FontFamily.Families
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily संपत्त. एक सरण प्रप्त करत है जसमें सभ शमल हैंFontFamily वर्तमन ग्रफक्स संदर्भ से जुड़ वस्तुएं
+title: "FontFamily.Families"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily प्रॉपर्टी। एक एरे प्राप्त करता है जिसमें वर्तमान ग्राफ़िक्स कॉन्टेक्स्ट से जुड़े सभी FontFamily ऑब्जेक्ट्स होते हैं।"
 type: docs
 weight: 150
 url: /hi/net/system.drawing/fontfamily/families/
 ---
 ## FontFamily.Families property
 
-एक सरणी प्राप्त करता है जिसमें सभी शामिल हैंFontFamily वर्तमान ग्राफिक्स संदर्भ से जुड़ी वस्तुएं।
+एक एरे प्राप्त करता है जिसमें वर्तमान ग्राफ़िक्स कॉन्टेक्स्ट से जुड़े सभी FontFamily ऑब्जेक्ट्स होते हैं।
 
 ```csharp
 public static FontFamily[] Families { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-की सरणीFontFamily वर्तमान ग्राफिक्स संदर्भ से जुड़ी वस्तुएं।
+वर्तमान ग्राफ़िक्स कॉन्टेक्स्ट से जुड़े FontFamily ऑब्जेक्ट्स का एक एरे।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

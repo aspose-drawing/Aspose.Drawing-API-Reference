@@ -1,14 +1,14 @@
 ---
-title: Color.FromKnownColor
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color तरक. एक बनत हैColor नर्दष्ट पूर्वनर्धरत रंग से संरचन.
+title: "Color.FromKnownColor"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color मेथड। निर्दिष्ट पूर्वनिर्धारित रंग से एक Color स्ट्रक्चर बनाता है।"
 type: docs
 weight: 1440
 url: /hi/net/system.drawing/color/fromknowncolor/
 ---
 ## Color.FromKnownColor method
 
-एक बनाता हैColor निर्दिष्ट पूर्वनिर्धारित रंग से संरचना.
+निर्दिष्ट प्री-डिफाइंड रंग से एक Color संरचना बनाता है।
 
 ```csharp
 public static Color FromKnownColor(KnownColor color)
@@ -16,17 +16,17 @@ public static Color FromKnownColor(KnownColor color)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| color | KnownColor | का एक तत्वKnownColor गणना। |
+| रंग | KnownColor | KnownColor एनेमरेशन का एक तत्व। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Color कि यह विधि बनाती है।
+इस विधि द्वारा निर्मित Color।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

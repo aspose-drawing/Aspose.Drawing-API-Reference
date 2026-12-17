@@ -1,23 +1,23 @@
 ---
-title: ColorMap.ColorMap
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorMap नर्मत. क एक नय उदहरण प्ररंभ करत हैColorMap कक्ष
+title: "ColorMap.ColorMap"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorMap कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.imaging/colormap/colormap/
 ---
 ## ColorMap constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`ColorMap`](../) कक्षा।
+डिफ़ॉल्ट कंस्ट्रक्टर।
 
 ```csharp
 public ColorMap()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorMap](../)
-* नाम स्थान [System.Drawing.Imaging](../../colormap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormap/)
+* assembly [Aspose.Drawing](../../../)
 
 

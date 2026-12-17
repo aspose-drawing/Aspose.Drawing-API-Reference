@@ -1,14 +1,14 @@
 ---
-title: Graphics.GetNearestColor
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. नर्दष्ट के नकटतम रंग प्रप्त करत हैColor संरचन.
+title: "Graphics.GetNearestColor"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। निर्दिष्ट Color संरचना के सबसे निकट रंग को प्राप्त करता है।"
 type: docs
 weight: 580
 url: /hi/net/system.drawing/graphics/getnearestcolor/
 ---
 ## Graphics.GetNearestColor method
 
-निर्दिष्ट के निकटतम रंग प्राप्त करता हैColor संरचना.
+निर्दिष्ट Color संरचना के सबसे निकट रंग को प्राप्त करता है।
 
 ```csharp
 public Color GetNearestColor(Color color)
@@ -16,17 +16,17 @@ public Color GetNearestColor(Color color)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| color | Color | Color संरचना जिसके लिए एक मैच खोजना है। |
+| रंग | Color | मैच खोजने के लिए Color संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एColor संरचना जो निर्दिष्ट के साथ निकटतम रंग का प्रतिनिधित्व करती है*color* पैरामीटर।
+एक Color संरचना जो *color* पैरामीटर द्वारा निर्दिष्ट रंग के सबसे निकट रंग का प्रतिनिधित्व करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

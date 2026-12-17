@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Division
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. वभजत करत हैSizeF ए द्वरSingle  उत्पदनSizeF .
+title: "SizeF.op_Division"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF method. SizeF को Single द्वारा विभाजित करके SizeF उत्पन्न करता है."
 type: docs
 weight: 140
 url: /hi/net/system.drawing/sizef/op_division/
 ---
 ## SizeF Division operator
 
-विभाजित करता है[`SizeF`](../) ए द्वाराSingle , उत्पादन[`SizeF`](../) .
+[`SizeF`](../) को Single द्वारा विभाजित करके [`SizeF`](../) उत्पन्न करता है.
 
 ```csharp
 public static SizeF operator /(SizeF left, float right)
@@ -16,17 +16,17 @@ public static SizeF operator /(SizeF left, float right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | SizeF | प्रकार का लाभांश[`SizeF`](../). |
-| right | Single | प्रकार का भाजकInt32. |
+| left | SizeF | [`SizeF`](../) प्रकार का Dividend. |
+| दाएँ | Single | Int32 प्रकार का भाजक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रकार का परिणाम[`SizeF`](../).
+[`SizeF`](../) प्रकार का Result.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

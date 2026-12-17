@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawBeziers
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. क एक सरण से बेज़यर स्प्लइन क एक श्रृंखल बनत हैPoint संरचनएं.
+title: "Graphics.DrawBeziers"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। Point संरचनाओं की एरे से Bézier स्प्लाइन की श्रृंखला ड्रॉ करता है।"
 type: docs
 weight: 280
 url: /hi/net/system.drawing/graphics/drawbeziers/
 ---
 ## DrawBeziers(Pen, PointF[]) {#drawbeziers}
 
-की एक सरणी से बेज़ियर स्प्लाइन की एक श्रृंखला बनाता हैPoint संरचनाएं.
+Point संरचनाओं की एक एरे से बेज़ियर स्प्लाइनों की श्रृंखला बनाता है।
 
 ```csharp
 public void DrawBeziers(Pen pen, PointF[] points)
@@ -16,22 +16,22 @@ public void DrawBeziers(Pen pen, PointF[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| points | PointF[] | की श्रंखलाPoint संरचनाएं जो वक्र को निर्धारित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। सरणी में अंकों की संख्या 3 प्लस 1, जैसे कि 4, 7, या 10 का गुणक होना चाहिए। |
+| पेन | पेन | पेन जो कर्व का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| बिंदु | PointF[] | वक्र को निर्धारित करने वाले बिंदुओं को दर्शाने वाली Point संरचनाओं की एरे। एरे में बिंदुओं की संख्या 3 का गुणज प्लस 1 होनी चाहिए, जैसे 4, 7, या 10। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawBeziers(Pen, Point[]) {#drawbeziers_1}
 
-की एक सरणी से बेज़ियर स्प्लाइन की एक श्रृंखला बनाता हैPointF संरचनाएं.
+PointF संरचनाओं की एक एरे से बेज़ियर स्प्लाइनों की श्रृंखला बनाता है।
 
 ```csharp
 public void DrawBeziers(Pen pen, Point[] points)
@@ -39,15 +39,15 @@ public void DrawBeziers(Pen pen, Point[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो वक्र के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| points | Point[] | की श्रंखलाPointFसंरचनाएं जो बिंदुओं का प्रतिनिधित्व करती हैं जो वक्र का निर्धारण करती हैं। |
+| पेन | पेन | पेन जो कर्व का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| बिंदु | Point[] | वक्र को निर्धारित करने वाले बिंदुओं को दर्शाने वाली PointF संरचनाओं की एरे। एरे में बिंदुओं की संख्या 3 का गुणज प्लस 1 होनी चाहिए, जैसे 4, 7, या 10। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

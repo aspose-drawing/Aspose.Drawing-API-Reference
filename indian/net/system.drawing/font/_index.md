@@ -1,74 +1,74 @@
 ---
-title: Class Font
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Font कक्ष. फन्ट फेस आकर और शैल वशेषतओं सहत पठ के लए एक वशेष प्ररूप क परभषत करत है यह वर्ग वरसत में नहं मल सकत है
+title: "क्लास Font"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Font क्लास। टेक्स्ट के लिए एक विशिष्ट फ़ॉर्मेट परिभाषित करती है जिसमें फ़ॉन्ट फ़ेस आकार और शैली गुण शामिल हैं। इस क्लास को विरासत में नहीं लिया जा सकता।"
 type: docs
-weight: 500
+weight: 490
 url: /hi/net/system.drawing/font/
 ---
 ## Font class
 
-फॉन्ट फेस, आकार और शैली विशेषताओं सहित पाठ के लिए एक विशेष प्रारूप को परिभाषित करता है। यह वर्ग विरासत में नहीं मिल सकता है।
+पाठ के लिए एक विशिष्ट प्रारूप परिभाषित करता है, जिसमें फ़ॉन्ट फ़ेस, आकार और शैली विशेषताएँ शामिल हैं। यह क्लास विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class Font : IDisposable
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [Font](font/#constructor)(Font, FontStyle) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग निर्दिष्ट मौजूदा का उपयोग करता हैFont औरFontStyle गणना .. |
-| [Font](font/#constructor_1)(FontFamily, float) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग. |
-| [Font](font/#constructor_7)(string, float) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग एक निर्दिष्ट आकार का उपयोग कर। |
-| [Font](font/#constructor_2)(FontFamily, float, FontStyle) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग एक निर्दिष्ट आकार और शैली का उपयोग कर रहा है.. |
-| [Font](font/#constructor_6)(FontFamily, float, GraphicsUnit) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग एक निर्दिष्ट आकार और इकाई का उपयोग कर। शैली को सेट करता हैRegular . |
-| [Font](font/#constructor_8)(string, float, FontStyle) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग एक निर्दिष्ट आकार और शैली का उपयोग कर . |
-| [Font](font/#constructor_12)(string, float, GraphicsUnit) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग एक निर्दिष्ट आकार और इकाई का उपयोग कर। शैली पर सेट हैRegular . |
-| [Font](font/#constructor_3)(FontFamily, float, FontStyle, GraphicsUnit) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग एक निर्दिष्ट आकार, शैली, और इकाई का उपयोग कर। |
-| [Font](font/#constructor_9)(string, float, FontStyle, GraphicsUnit) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग एक निर्दिष्ट आकार, शैली, और इकाई का उपयोग कर। |
-| [Font](font/#constructor_4)(FontFamily, float, FontStyle, GraphicsUnit, byte) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग एक निर्दिष्ट आकार, शैली, इकाई और वर्ण सेट का उपयोग कर रहा है.. |
-| [Font](font/#constructor_10)(string, float, FontStyle, GraphicsUnit, byte) | का एक नया उदाहरण प्रारंभ करता है`Font`एक निर्दिष्ट आकार, शैली, इकाई और वर्ण सेट का उपयोग करते हुए वर्ग। |
-| [Font](font/#constructor_5)(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग एक निर्दिष्ट आकार, शैली, इकाई और वर्ण सेट का उपयोग कर रहा है.. |
-| [Font](font/#constructor_11)(string, float, FontStyle, GraphicsUnit, byte, bool) | का एक नया उदाहरण प्रारंभ करता है`Font` वर्ग निर्दिष्ट आकार, शैली, इकाई, और वर्ण सेट का उपयोग कर। |
+| [Font](font/#constructor)(Font, FontStyle) | `Font` क्लास का एक नया इंस्टेंस प्रारंभ करता है जो निर्दिष्ट मौजूदा Font और FontStyle एन्यूमरेशन का उपयोग करता है.. |
+| [Font](font/#constructor_1)(FontFamily, float) | `Font` क्लास का एक नया इंस्टेंस प्रारंभ करता है। |
+| [Font](font/#constructor_7)(string, float) | निर्दिष्ट आकार का उपयोग करके `Font` क्लास का एक नया इंस्टेंस प्रारंभ करता है। |
+| [Font](font/#constructor_2)(FontFamily, float, FontStyle) | निर्दिष्ट आकार और शैली का उपयोग करके `Font` क्लास का एक नया इंस्टेंस प्रारंभ करता है.. |
+| [Font](font/#constructor_6)(FontFamily, float, GraphicsUnit) | निर्दिष्ट आकार और इकाई का उपयोग करके `Font` क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। शैली को Regular पर सेट करता है। |
+| [Font](font/#constructor_8)(string, float, FontStyle) | निर्दिष्ट आकार और शैली का उपयोग करके `Font` क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। |
+| [Font](font/#constructor_12)(string, float, GraphicsUnit) | निर्दिष्ट आकार और इकाई का उपयोग करके `Font` क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। शैली को Regular पर सेट किया गया है। |
+| [Font](font/#constructor_3)(FontFamily, float, FontStyle, GraphicsUnit) | निर्दिष्ट आकार, शैली और इकाई का उपयोग करके `Font` क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। |
+| [Font](font/#constructor_9)(string, float, FontStyle, GraphicsUnit) | निर्दिष्ट आकार, शैली और इकाई का उपयोग करके `Font` क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। |
+| [Font](font/#constructor_4)(FontFamily, float, FontStyle, GraphicsUnit, byte) | निर्दिष्ट आकार, शैली, इकाई और कैरेक्टर सेट का उपयोग करके `Font` क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है.. |
+| [Font](font/#constructor_10)(string, float, FontStyle, GraphicsUnit, byte) | निर्दिष्ट आकार, शैली, इकाई और कैरेक्टर सेट का उपयोग करके `Font` क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। |
+| [Font](font/#constructor_5)(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) | निर्दिष्ट आकार, शैली, इकाई और कैरेक्टर सेट का उपयोग करके `Font` क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है.. |
+| [Font](font/#constructor_11)(string, float, FontStyle, GraphicsUnit, byte, bool) | निर्दिष्ट आकार, शैली, इकाई और कैरेक्टर सेट का उपयोग करके `Font` क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Bold](../../system.drawing/font/bold/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि क्या यहFont बोल्ड है. |
-| [FontFamily](../../system.drawing/font/fontfamily/) { get; } | हो जाता हैFontFamily इससे जुड़ा हुआ हैFont . |
-| [GdiCharSet](../../system.drawing/font/gdicharset/) { get; } | एक बाइट मान प्राप्त करता है जो GDI वर्ण सेट को निर्दिष्ट करता है जो कि thisFont उपयोग करता है. |
-| [GdiVerticalFont](../../system.drawing/font/gdiverticalfont/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि क्या यहFont GDI वर्टिकल फ़ॉन्ट से लिया गया है.. |
-| [Height](../../system.drawing/font/height/) { get; } | इस फॉन्ट की लाइन स्पेसिंग प्राप्त करता है। |
-| [IsSystemFont](../../system.drawing/font/issystemfont/) { get; } | एक मान प्राप्त करता है जो इंगित करता है कि फ़ॉन्ट सदस्य है या नहींSystemFonts . |
-| [Italic](../../system.drawing/font/italic/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि क्या यहFont इटैलिक है. |
-| [Name](../../system.drawing/font/name/) { get; } | इसके चेहरे का नाम प्राप्त करता हैFont . |
+| [Bold](../../system.drawing/font/bold/) { get; } | यह बताने के लिए एक मान प्राप्त करता है कि यह Font बोल्ड है या नहीं। |
+| [FontFamily](../../system.drawing/font/fontfamily/) { get; } | इस Font से संबंधित FontFamily को प्राप्त करता है। |
+| [GdiCharSet](../../system.drawing/font/gdicharset/) { get; } | इस Font द्वारा उपयोग किए जाने वाले GDI कैरेक्टर सेट को निर्दिष्ट करने वाला बाइट मान प्राप्त करता है। |
+| [GdiVerticalFont](../../system.drawing/font/gdiverticalfont/) { get; } | यह बताने के लिए एक मान प्राप्त करता है कि यह Font GDI वर्टिकल फ़ॉन्ट से व्युत्पन्न है या नहीं.. |
+| [Height](../../system.drawing/font/height/) { get; } | इस फ़ॉन्ट की लाइन स्पेसिंग को प्राप्त करता है। |
+| [IsSystemFont](../../system.drawing/font/issystemfont/) { get; } | यह बताने के लिए एक मान प्राप्त करता है कि फ़ॉन्ट SystemFonts का सदस्य है या नहीं। |
+| [Italic](../../system.drawing/font/italic/) { get; } | यह बताने के लिए एक मान प्राप्त करता है कि यह Font इटैलिक है या नहीं। |
+| [Name](../../system.drawing/font/name/) { get; } | इस Font का फेस नेम प्राप्त करता है। |
 | [OriginalFontName](../../system.drawing/font/originalfontname/) { get; } | मूल रूप से निर्दिष्ट फ़ॉन्ट का नाम प्राप्त करता है। |
-| [Size](../../system.drawing/font/size/) { get; } | इसका एम-साइज़ प्राप्त करता हैFont the द्वारा निर्दिष्ट इकाइयों में मापा गयाUnit संपत्ति. |
-| [SizeInPoints](../../system.drawing/font/sizeinpoints/) { get; } | इसका एम-साइज़ पॉइंट्स में प्राप्त करता हैFont . |
-| [Strikeout](../../system.drawing/font/strikeout/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि क्या यहFont फ़ॉन्ट के माध्यम से एक क्षैतिज रेखा निर्दिष्ट करता है। |
-| [Style](../../system.drawing/font/style/) { get; } | इसके लिए स्टाइल की जानकारी प्राप्त करता हैFont . |
-| [SystemFontName](../../system.drawing/font/systemfontname/) { get; } | सिस्टम फ़ॉन्ट का नाम प्राप्त करता है यदि IsSystemFont गुण सही होता है। |
-| [Underline](../../system.drawing/font/underline/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि क्या यहFont रेखांकित किया गया है। |
-| [Unit](../../system.drawing/font/unit/) { get; } | इसके लिए माप की इकाई प्राप्त करता हैFont . |
+| [Size](../../system.drawing/font/size/) { get; } | Unit प्रॉपर्टी द्वारा निर्दिष्ट इकाइयों में मापे गए इस Font के em-size को प्राप्त करता है। |
+| [SizeInPoints](../../system.drawing/font/sizeinpoints/) { get; } | इस Font का em-size, पॉइंट्स में, प्राप्त करता है। |
+| [Strikeout](../../system.drawing/font/strikeout/) { get; } | यह बताने के लिए एक मान प्राप्त करता है कि यह Font फ़ॉन्ट के माध्यम से एक क्षैतिज रेखा निर्दिष्ट करता है या नहीं। |
+| [Style](../../system.drawing/font/style/) { get; } | इस Font के लिए शैली जानकारी प्राप्त करता है। |
+| [SystemFontName](../../system.drawing/font/systemfontname/) { get; } | यदि IsSystemFont प्रॉपर्टी true लौटाती है तो सिस्टम फ़ॉन्ट का नाम प्राप्त करता है। |
+| [Underline](../../system.drawing/font/underline/) { get; } | यह बताने के लिए एक मान प्राप्त करता है कि यह Font अंडरलाइन है या नहीं। |
+| [Unit](../../system.drawing/font/unit/) { get; } | इस Font के लिए माप इकाई प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Clone](../../system.drawing/font/clone/)() | इसकी सटीक प्रति बनाता हैFont . |
-| [Dispose](../../system.drawing/font/dispose/)() | इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैFont . |
-| override [Equals](../../system.drawing/font/equals/)(object) | इंगित करता है कि निर्दिष्ट वस्तु एक है या नहींFont और समान हैFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , औरUnit संपत्ति मूल्य इस प्रकार हैFont . |
-| override [GetHashCode](../../system.drawing/font/gethashcode/)() | इसके लिए हैश कोड प्राप्त करता हैFont . |
-| [GetHeight](../../system.drawing/font/getheight/#getheight)() | इस फॉन्ट की पिक्सल में लाइन स्पेसिंग लौटाता है। |
-| [GetHeight](../../system.drawing/font/getheight/#getheight_1)(float) | पिक्सेल में, इसकी ऊँचाई लौटाता हैFontनिर्दिष्ट लंबवत रिज़ॉल्यूशन वाले डिवाइस पर खींचा जाने पर। |
-| [GetHeight](../../system.drawing/font/getheight/#getheight_2)(Graphics) | किसी निर्दिष्ट की वर्तमान इकाई में, पंक्ति रिक्ति लौटाता हैGraphics , इस फ़ॉन्ट का। |
-| override [ToString](../../system.drawing/font/tostring/)() | इसका एक मानव-पठनीय स्ट्रिंग प्रतिनिधित्व देता हैFont . |
+| [Clone](../../system.drawing/font/clone/)() | इस Font की एक सटीक कॉपी बनाता है। |
+| [Dispose](../../system.drawing/font/dispose/)() | इस Font द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है। |
+| override [Equals](../../system.drawing/font/equals/)(object) | यह दर्शाता है कि निर्दिष्ट ऑब्जेक्ट एक Font है और इस Font के समान FontFamily, GdiVerticalFont, GdiCharSet, Style, Size, और Unit प्रॉपर्टी मान रखता है। |
+| override [GetHashCode](../../system.drawing/font/gethashcode/)() | इस Font के लिए हैश कोड प्राप्त करता है। |
+| [GetHeight](../../system.drawing/font/getheight/#getheight)() | इस फ़ॉन्ट की पंक्ति अंतराल को पिक्सेल में लौटाता है। |
+| [GetHeight](../../system.drawing/font/getheight/#getheight_1)(float) | निर्दिष्ट लंबवत रिज़ॉल्यूशन वाले डिवाइस पर खींचे जाने पर इस Font की ऊँचाई को पिक्सेल में लौटाता है। |
+| [GetHeight](../../system.drawing/font/getheight/#getheight_2)(Graphics) | निर्दिष्ट Graphics की वर्तमान इकाई में इस फ़ॉन्ट की पंक्ति अंतराल को लौटाता है। |
+| override [ToString](../../system.drawing/font/tostring/)() | इस Font का मानव-पठनीय स्ट्रिंग प्रतिनिधित्व लौटाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

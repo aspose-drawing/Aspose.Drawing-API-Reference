@@ -1,0 +1,28 @@
+---
+title: "Pens.Blue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. blue Pen प्राप्त करता है"
+type: docs
+weight: 100
+url: /hi/net/aspose.drawing/pens/blue/
+---
+## Pens.Blue property
+
+blue पेन प्राप्त करता है।
+
+```csharp
+public static Pen Blue { get; }
+```
+
+### Property Value
+
+यह blue Pen.
+
+### संबंधित देखें
+
+* class [Pen](../../pen/)
+* class [Pens](../)
+* namespace [Aspose.Drawing](../../pens/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

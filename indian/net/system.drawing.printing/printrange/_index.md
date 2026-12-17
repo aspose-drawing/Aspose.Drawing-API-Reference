@@ -1,14 +1,14 @@
 ---
-title: Enum PrintRange
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Printing.PrintRange एनुम. प्रंट करने के लए दस्तवेज़ क हस्स नर्दष्ट करत है
+title: "एनम PrintRange"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Printing.PrintRange एन्‍युम। प्रिंट करने के लिए दस्तावेज़ के भाग को निर्दिष्ट करता है।"
 type: docs
-weight: 1000
+weight: 960
 url: /hi/net/system.drawing.printing/printrange/
 ---
 ## PrintRange enumeration
 
-प्रिंट करने के लिए दस्तावेज़ का हिस्सा निर्दिष्ट करता है।
+प्रिंट करने के लिए दस्तावेज़ के भाग को निर्दिष्ट करता है।
 
 ```csharp
 public enum PrintRange
@@ -16,16 +16,16 @@ public enum PrintRange
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| AllPages | `0` | सभी पृष्ठ मुद्रित हैं। |
-| Selection | `1` | चयनित पृष्ठ मुद्रित हैं। |
-| SomePages | `2` | Drawing.Printing.PrinterSettings.FromPage और Drawing.Printing.PrinterSettings.ToPage के बीच के पृष्ठ मुद्रित हैं। |
-| CurrentPage | `4194304` | वर्तमान में प्रदर्शित पृष्ठ मुद्रित है |
+| AllPages | `0` | सभी पृष्ठ प्रिंट किए जाते हैं। |
+| Selection | `1` | चयनित पृष्ठ प्रिंट किए जाते हैं। |
+| SomePages | `2` | Drawing.Printing.PrinterSettings.FromPage और Drawing.Printing.PrinterSettings.ToPage के बीच के पृष्ठ प्रिंट किए जाते हैं। |
+| CurrentPage | `4194304` | वर्तमान में प्रदर्शित पृष्ठ प्रिंट किया गया है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Printing](../../system.drawing.printing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

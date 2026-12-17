@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.Reverse
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. में बंदुओं के क्रम क उलट देत हैPathPointsइस क सरणGraphicsPath .
+title: "GraphicsPath.Reverse"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। इस GraphicsPath के PathPoints एरे में बिंदुओं का क्रम उलट देता है।"
 type: docs
 weight: 310
 url: /hi/net/system.drawing.drawing2d/graphicspath/reverse/
 ---
 ## GraphicsPath.Reverse method
 
-में बिंदुओं के क्रम को उलट देता है[`PathPoints`](../pathpoints/)इस की सरणी[`GraphicsPath`](../) .
+इस [`GraphicsPath`](../) के [`PathPoints`](../pathpoints/) एरे में बिंदुओं का क्रम उलटता है।
 
 ```csharp
 public void Reverse()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Point.IsEmpty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point संपत्त. यह इंगत करने वल मन प्रप्त करत है क यह यह है य नहंPoint खल है.
+title: "Point.IsEmpty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point प्रॉपर्टी। एक मान प्राप्त करता है जो दर्शाता है कि यह Point खाली है या नहीं"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/point/isempty/
 ---
 ## Point.IsEmpty property
 
-यह इंगित करने वाला मान प्राप्त करता है कि यह यह है या नहींPoint खाली है.
+यह मान प्राप्त करता है जो दर्शाता है कि यह this Point खाली है या नहीं।
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`सत्य` यदि X और Y दोनों 0 हैं; अन्यथा,`असत्य` .
+`true` यदि दोनों X और Y 0 हैं; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

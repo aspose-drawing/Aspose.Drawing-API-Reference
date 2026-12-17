@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawPie
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. आयतएफ संरचन और द रेडयल रेखओं द्वर नर्दष्ट दर्घवृत्त द्वर परभषत पई आकर बनत है
+title: "Graphics.DrawPie"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। एक एलीप्स द्वारा परिभाषित पाई आकार को ड्रॉ करता है, जिसे RectangleF संरचना और दो रेडियल लाइनों द्वारा निर्दिष्ट किया गया है।"
 type: docs
 weight: 400
 url: /hi/net/system.drawing/graphics/drawpie/
 ---
 ## DrawPie(Pen, RectangleF, float, float) {#drawpie_1}
 
-आयतएफ संरचना और दो रेडियल रेखाओं द्वारा निर्दिष्ट दीर्घवृत्त द्वारा परिभाषित पाई आकार बनाता है।
+RectangleF संरचना और दो रेडियल रेखाओं द्वारा निर्दिष्ट दीर्घवृत्त से परिभाषित पाई आकार बनाता है।
 
 ```csharp
 public void DrawPie(Pen pen, RectangleF rect, float startAngle, float sweepAngle)
@@ -16,24 +16,24 @@ public void DrawPie(Pen pen, RectangleF rect, float startAngle, float sweepAngle
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | पेन जो पाई के आकार का रंग, चौड़ाई और शैली निर्धारित करता है। |
-| rect | RectangleF | RectangleF संरचना जो बाउंडिंग आयत का प्रतिनिधित्व करती है जो उस दीर्घवृत्त को परिभाषित करती है जिससे पाई आकार आता है। |
-| startAngle | Single | कोण को x-अक्ष से पाई आकार के पहले भाग तक दक्षिणावर्त डिग्री में मापा जाता है। |
-| sweepAngle | Single | startAngle Parameter से पाई आकार के दूसरी ओर डिग्री में मापा गया कोण। |
+| पेन | पेन | Pen जो पाई आकार के रंग, चौड़ाई और शैली को निर्धारित करता है। |
+| rect | RectangleF | RectangleF संरचना जो बाउंडिंग आयत को दर्शाती है, जो उस एलीप्स को परिभाषित करती है जिससे पाई आकार प्राप्त होता है। |
+| startAngle | Single | कोण, डिग्री में मापा गया, x-अक्ष से पाई आकार की पहली किनारे तक घड़ी की दिशा में। |
+| sweepAngle | Single | कोण, डिग्री में मापा गया, startAngle पैरामीटर से पाई आकार की दूसरी किनारे तक घड़ी की दिशा में। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawPie(Pen, float, float, float, float, float, float) {#drawpie}
 
-एक समन्वय जोड़ी, चौड़ाई, ऊंचाई और दो रेडियल रेखाओं द्वारा निर्दिष्ट दीर्घवृत्त द्वारा परिभाषित एक पाई आकार बनाता है।
+निर्देशांक जोड़े, चौड़ाई, ऊँचाई और दो रेडियल रेखाओं द्वारा निर्दिष्ट दीर्घवृत्त से परिभाषित पाई आकार बनाता है।
 
 ```csharp
 public void DrawPie(Pen pen, float x, float y, float width, float height, float startAngle, 
@@ -42,19 +42,19 @@ public void DrawPie(Pen pen, float x, float y, float width, float height, float 
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | Pen जो पाई आकार के रंग, चौड़ाई और शैली को निर्धारित करता है। |
-| x | Single | बाउंडिंग आयत के ऊपरी-बाएँ कोने का x-निर्देशांक जो उस दीर्घवृत्त को परिभाषित करता है जिससे पाई आकार आता है। |
-| y | Single | बाउंडिंग आयत के ऊपरी-बाएँ कोने का y-निर्देशांक जो उस दीर्घवृत्त को परिभाषित करता है जिससे पाई आकार आता है। |
-| width | Single | बाउंडिंग आयत की चौड़ाई जो उस दीर्घवृत्त को परिभाषित करती है जिससे पाई आकार आता है। |
-| height | Single | बाउंडिंग आयत की ऊँचाई जो उस दीर्घवृत्त को परिभाषित करती है जिससे पाई का आकार आता है। |
-| startAngle | Single | कोण को x-अक्ष से पाई आकार के पहले भाग तक दक्षिणावर्त डिग्री में मापा जाता है। |
-| sweepAngle | Single | startAngle पैरामीटर से पाई आकार के दूसरे भाग तक दक्षिणावर्त डिग्री में मापा गया कोण। |
+| पेन | पेन | Pen जो पाई आकार के रंग, चौड़ाई और शैली को निर्धारित करता है। |
+| x | Single | बाउंडिंग आयत के ऊपरी-बाएँ कोने का x-निर्देशांक, जो उस एलीप्स को परिभाषित करता है जिससे पाई आकार प्राप्त होता है। |
+| y | Single | बाउंडिंग आयत के ऊपरी-बाएँ कोने का y-निर्देशांक, जो उस एलीप्स को परिभाषित करता है जिससे पाई आकार प्राप्त होता है। |
+| चौड़ाई | Single | बाउंडिंग आयत की चौड़ाई, जो उस एलीप्स को परिभाषित करती है जिससे पाई आकार प्राप्त होता है। |
+| ऊँचाई | Single | बाउंडिंग आयत की ऊँचाई, जो उस एलीप्स को परिभाषित करती है जिससे पाई आकार प्राप्त होता है। |
+| startAngle | Single | कोण, डिग्री में मापा गया, x-अक्ष से पाई आकार की पहली किनारे तक घड़ी की दिशा में। |
+| sweepAngle | Single | कोण, डिग्री में मापा गया, startAngle पैरामीटर से पाई आकार की दूसरी किनारे तक घड़ी की दिशा में। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

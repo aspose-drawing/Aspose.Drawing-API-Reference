@@ -1,14 +1,14 @@
 ---
-title: PointF.Subtract
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PointF तरक. अनुवद करत हैPointF कस दए गए के नकरत्मक द्वरSize .
+title: "PointF.Subtract"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PointF method. दिए गए Size के नकारात्मक द्वारा एक PointF को स्थानांतरित करता है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/pointf/subtract/
 ---
 ## Subtract(PointF, Size) {#subtract}
 
-अनुवाद करता है[`PointF`](../) किसी दिए गए के नकारात्मक द्वारा[`Size`](../../size/) .
+एक [`PointF`](../) को दिए गए [`Size`](../../size/) के नकारात्मक द्वारा स्थानांतरित करता है।
 
 ```csharp
 public static PointF Subtract(PointF pt, Size sz)
@@ -16,25 +16,25 @@ public static PointF Subtract(PointF pt, Size sz)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pt | PointF | [`PointF`](../) अनुवाद करने के लिए। |
-| sz | Size | [`Size`](../../size/) के निर्देशांक से अनुवाद करने के लिए संख्याओं को निर्दिष्ट करता है*pt*. |
+| pt | PointF | स्थानांतरित करने के लिए [`PointF`](../)। |
+| sz | Size | वह [`Size`](../../size/) जो *pt* के निर्देशांकों से स्थानांतरण के लिए संख्याएँ निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-अनुवादित[`PointF`](../) .
+स्थानांतरित किया गया [`PointF`](../)।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Subtract(PointF, SizeF) {#subtract_1}
 
-अनुवाद करता है[`PointF`](../) किसी दिए गए के नकारात्मक द्वारा[`Size`](../../size/) .
+एक [`PointF`](../) को दिए गए [`Size`](../../size/) के नकारात्मक द्वारा स्थानांतरित करता है।
 
 ```csharp
 public static PointF Subtract(PointF pt, SizeF sz)
@@ -42,18 +42,18 @@ public static PointF Subtract(PointF pt, SizeF sz)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pt | PointF | [`PointF`](../) अनुवाद करने के लिए। |
-| sz | SizeF | [`SizeF`](../../sizef/) के निर्देशांक से अनुवाद करने के लिए संख्याओं को निर्दिष्ट करता है*pt*. |
+| pt | PointF | स्थानांतरित करने के लिए [`PointF`](../)। |
+| sz | SizeF | वह [`SizeF`](../../sizef/) जो *pt* के निर्देशांकों से स्थानांतरण के लिए संख्याएँ निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-अनुवादित[`PointF`](../) .
+स्थानांतरित किया गया [`PointF`](../)।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

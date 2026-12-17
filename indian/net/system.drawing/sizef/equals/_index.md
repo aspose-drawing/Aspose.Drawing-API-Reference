@@ -1,14 +1,14 @@
 ---
-title: SizeF.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. यह देखने के लए परक्षण करत है क नर्दष्ट वस्तु a है य नहंSizeF इसके समन आयमं वल संरचनSizeF संरचन.
+title: "SizeF.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF method. यह परीक्षण करता है कि निर्दिष्ट ऑब्जेक्ट एक SizeF संरचना है या नहीं, जिसकी आयाम इस SizeF संरचना के समान हैं।"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/sizef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-यह देखने के लिए परीक्षण करता है कि निर्दिष्ट वस्तु a है या नहींSizeF इसके समान आयामों वाली संरचनाSizeF संरचना.
+जाँचता है कि निर्दिष्ट वस्तु इस SizeF संरचना के समान आयामों वाली SizeF संरचना है या नहीं।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | Object परीक्षा करना। |
+| ऑब्जेक्ट | Object | परीक्षण के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` अगर ओबीजे ए हैSizeF और इसकी चौड़ाई और ऊंचाई इस SizeF के समान है; अन्यथा,`असत्य` .
+यदि obj एक SizeF है और इस SizeF के समान चौड़ाई और ऊँचाई रखता है तो यह मेथड `true` लौटाता है; अन्यथा `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(SizeF) {#equals}
 
-परीक्षण करता है कि क्या अन्य[`SizeF`](../) संरचना का इसका आकार समान है[`SizeF`](../) संरचना.
+परीक्षण करता है कि अन्य [`SizeF`](../) संरचना का आकार इस [`SizeF`](../) संरचना के समान है या नहीं।
 
 ```csharp
 public bool Equals(SizeF other)
@@ -40,16 +40,16 @@ public bool Equals(SizeF other)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| other | SizeF | परीक्षण करने के लिए अन्य आकार |
+| other | SizeF | परीक्षण के लिए अन्य आकार |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` अगर कोई और[`SizeF`](../) संरचना और इसकी चौड़ाई और ऊँचाई के गुण इसके संगत गुणों के बराबर हैं[`SizeF`](../) संरचना; अन्यथा,`असत्य` .
+यदि अन्य [`SizeF`](../) संरचना और उसकी Width तथा Height प्रॉपर्टी इस [`SizeF`](../) संरचना की संबंधित प्रॉपर्टी के बराबर हैं तो यह मेथड `true` लौटाता है; अन्यथा `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

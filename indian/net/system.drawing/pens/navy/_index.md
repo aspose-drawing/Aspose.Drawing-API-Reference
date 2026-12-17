@@ -1,28 +1,28 @@
 ---
-title: Pens.Navy
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. नसेन प्रप्त करत हैPen .
+title: "Pens.Navy"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। नेवी पेन प्राप्त करता है"
 type: docs
 weight: 960
 url: /hi/net/system.drawing/pens/navy/
 ---
 ## Pens.Navy property
 
-नौसेना प्राप्त करता हैPen .
+Navy Pen प्राप्त करता है।
 
 ```csharp
 public static Pen Navy { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-नौसेनाPen .
+यह नेवी पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

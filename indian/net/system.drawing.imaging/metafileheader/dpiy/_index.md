@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.DpiY
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: MetafileHeader संपत्त. संबंधत क लंबवत रज़ल्यूशन डट्स प्रत इंच में प्रप्त करत हैMetafile .
+title: "MetafileHeader.DpiY"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "MetafileHeader प्रॉपर्टी। संबंधित Metafile की वर्टिकल रिज़ॉल्यूशन डॉट्स प्रति इंच में प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/system.drawing.imaging/metafileheader/dpiy/
 ---
 ## MetafileHeader.DpiY property
 
-संबंधित का लंबवत रिज़ॉल्यूशन, डॉट्स प्रति इंच में प्राप्त करता है[`Metafile`](../../metafile/) .
+संबंधित [`Metafile`](../../metafile/) की वर्टिकल रिज़ॉल्यूशन, डॉट्स प्रति इंच में, प्राप्त करता है।
 
 ```csharp
 public float DpiY { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetafileHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafileheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

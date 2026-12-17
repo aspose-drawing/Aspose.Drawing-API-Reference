@@ -1,27 +1,27 @@
 ---
-title: FontFamily.Name
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily संपत्त. इसक नम मलत हैFontFamily .
+title: "FontFamily.Name"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily प्रॉपर्टी. इस FontFamily का नाम प्राप्त करता है"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/fontfamily/name/
 ---
 ## FontFamily.Name property
 
-इसका नाम मिलता हैFontFamily .
+इस FontFamily का नाम प्राप्त करता है।
 
 ```csharp
 public string Name { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एString जो इस के नाम का प्रतिनिधित्व करता हैFontFamily.
+इस FontFamily का नाम दर्शाने वाली एक स्ट्रिंग।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

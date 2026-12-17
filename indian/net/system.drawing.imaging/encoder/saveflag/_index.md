@@ -1,23 +1,23 @@
 ---
-title: Encoder.SaveFlag
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Encoder मैदन. एक क प्रतनधत्व करत हैEncoderऑब्जेक्ट ज वश्व स्तर पर अद्वतय पहचनकर्त के सथ फ़्लैग पैरमटर श्रेण क बचने के लए प्ररंभ कय गय है
+title: "Encoder.SaveFlag"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Encoder फ़ील्ड। एक Encoder ऑब्जेक्ट का प्रतिनिधित्व करता है जिसे सहेजें फ़्लैग पैरामीटर श्रेणी के लिए वैश्विक रूप से अद्वितीय पहचानकर्ता के साथ प्रारंभ किया गया है।"
 type: docs
 weight: 80
 url: /hi/net/system.drawing.imaging/encoder/saveflag/
 ---
 ## Encoder.SaveFlag field
 
-एक का प्रतिनिधित्व करता हैEncoderऑब्जेक्ट जो विश्व स्तर पर अद्वितीय पहचानकर्ता के साथ फ़्लैग पैरामीटर श्रेणी को बचाने के लिए प्रारंभ किया गया है।
+एक Encoder ऑब्जेक्ट को दर्शाता है जो सेव फ़्लैग पैरामीटर श्रेणी के लिए ग्लोबली यूनिक आइडेंटिफ़ायर से प्रारंभ किया गया है।
 
 ```csharp
 public static readonly Encoder SaveFlag;
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Encoder](../)
-* नाम स्थान [System.Drawing.Imaging](../../encoder/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

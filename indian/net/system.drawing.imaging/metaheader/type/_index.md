@@ -1,23 +1,23 @@
 ---
-title: MetaHeader.Type
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: MetaHeader संपत्त. संबंधत के प्रकर क प्रप्त य सेट करत हैMetafile वस्तु.
+title: "MetaHeader.Type"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "MetaHeader प्रॉपर्टी। संबंधित Metafile ऑब्जेक्ट का प्रकार प्राप्त करता है या सेट करता है"
 type: docs
 weight: 70
 url: /hi/net/system.drawing.imaging/metaheader/type/
 ---
 ## MetaHeader.Type property
 
-संबंधित के प्रकार को प्राप्त या सेट करता है[`Metafile`](../../metafile/) वस्तु.
+संबंधित [`Metafile`](../../metafile/) ऑब्जेक्ट का प्रकार प्राप्त करता है या सेट करता है।
 
 ```csharp
 public short Type { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetaHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../metaheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

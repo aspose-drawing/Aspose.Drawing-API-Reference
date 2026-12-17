@@ -1,0 +1,28 @@
+---
+title: "Pens.SlateBlue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। स्लेट ब्लू पेन प्राप्त करता है"
+type: docs
+weight: 1250
+url: /hi/net/aspose.drawing/pens/slateblue/
+---
+## Pens.SlateBlue property
+
+स्लेट ब्लू Pen प्राप्त करता है।
+
+```csharp
+public static Pen SlateBlue { get; }
+```
+
+### Property Value
+
+यह स्लेट नीला Pen।
+
+### संबंधित देखें
+
+* class [Pen](../../pen/)
+* class [Pens](../)
+* namespace [Aspose.Drawing](../../pens/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

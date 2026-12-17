@@ -1,28 +1,28 @@
 ---
-title: Graphics.Save
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. इसक वर्तमन स्थत क सहेजत हैGraphics और सहेजे गए रज्य क ए के सथ पहचनत हैGraphicsState .
+title: "Graphics.Save"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics विधि। इस Graphics की वर्तमान स्थिति को सहेजती है और सहेजी गई स्थिति को एक GraphicsState के साथ पहचानती है"
 type: docs
 weight: 690
 url: /hi/net/system.drawing/graphics/save/
 ---
 ## Graphics.Save method
 
-इसकी वर्तमान स्थिति को सहेजता है[`Graphics`](../) और सहेजे गए राज्य को ए के साथ पहचानता है[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+इस [`Graphics`](../) की वर्तमान स्थिति को सहेजता है और सहेजी गई स्थिति को एक [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) के साथ पहचानता है।
 
 ```csharp
 public GraphicsState Save()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-रिटर्न ए[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) जो इस की सहेजी गई स्थिति का प्रतिनिधित्व करता है[`Graphics`](../).
+एक [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) लौटाता है जो इस [`Graphics`](../) की सहेजी गई स्थिति को दर्शाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

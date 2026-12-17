@@ -1,33 +1,33 @@
 ---
-title: Pen.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen तरक. इसक सटक प्रत बनत हैPen .
+title: "Pen.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen method. इस Pen की एक सटीक प्रतिलिपि बनाता है"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/pen/clone/
 ---
 ## Pen.Clone method
 
-इसकी सटीक प्रति बनाता हैPen .
+इस Pen की एक सटीक प्रति बनाता है।
 
 ```csharp
 public object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एकObject जिसे a में डाला जा सकता हैPen.
+एक ऑब्जेक्ट जिसे Pen में कास्ट किया जा सकता है।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| NotImplementedException | तरीका लागू नहीं किया। |
+| NotImplementedException | विधि लागू नहीं की गई है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

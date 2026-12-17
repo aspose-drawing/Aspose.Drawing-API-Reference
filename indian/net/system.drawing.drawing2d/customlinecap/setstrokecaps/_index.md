@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap.SetStrokeCaps
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CustomLineCap तरक. इस कस्टम कैप क बनने वल पंक्तयं क शुरू और समप्त करने के लए उपयग क जने वल कैप सेट करत है
+title: "CustomLineCap.SetStrokeCaps"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CustomLineCap method. इस कस्टम कैप को बनाने वाली लाइनों की शुरुआत और अंत में उपयोग किए जाने वाले कैप्स को सेट करता है।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing.drawing2d/customlinecap/setstrokecaps/
 ---
 ## CustomLineCap.SetStrokeCaps method
 
-इस कस्टम कैप को बनाने वाली पंक्तियों को शुरू और समाप्त करने के लिए उपयोग की जाने वाली कैप सेट करता है।
+इस कस्टम कैप को बनाने वाली लाइनों को शुरू और समाप्त करने के लिए उपयोग किए जाने वाले कैप सेट करता है।
 
 ```csharp
 public void SetStrokeCaps(LineCap startCap, LineCap endCap)
@@ -16,14 +16,14 @@ public void SetStrokeCaps(LineCap startCap, LineCap endCap)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| startCap | LineCap | LineCap इस कैप के भीतर एक पंक्ति की शुरुआत में प्रयुक्त गणना। |
-| endCap | LineCap | LineCapइस कैप के भीतर एक पंक्ति के अंत में उपयोग की जाने वाली गणना। |
+| startCap | LineCap | इस कैप के भीतर लाइन की शुरुआत में उपयोग किया जाने वाला LineCap एनीमरेशन। |
+| endCap | LineCap | इस कैप के भीतर लाइन के अंत में उपयोग किया जाने वाला LineCap एनीमरेशन। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [LineCap](../../linecap/)
 * class [CustomLineCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../customlinecap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

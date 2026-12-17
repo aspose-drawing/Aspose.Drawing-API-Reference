@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkOrange
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. गहरे नरंग रंग क ह जत हैPen .
+title: "Pens.DarkOrange"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है डार्क ऑरेंज पेन"
 type: docs
 weight: 300
 url: /hi/net/system.drawing/pens/darkorange/
 ---
 ## Pens.DarkOrange property
 
-गहरे नारंगी रंग का हो जाता हैPen .
+गहरा नारंगी पेन प्राप्त करता है।
 
 ```csharp
 public static Pen DarkOrange { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-गहरा नारंगीPen .
+डार्क ऑरेंज पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

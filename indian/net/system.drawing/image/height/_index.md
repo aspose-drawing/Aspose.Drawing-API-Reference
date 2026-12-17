@@ -1,23 +1,23 @@
 ---
-title: Image.Height
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image संपत्त. इसक ऊंचई पक्सेल में प्रप्त करत हैImage .
+title: "Image.Height"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image प्रॉपर्टी। इस Image की पिक्सेल में ऊँचाई प्राप्त करता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/image/height/
 ---
 ## Image.Height property
 
-इसकी ऊंचाई पिक्सेल में प्राप्त करता हैImage .
+इस Image की ऊँचाई, पिक्सेल में, प्राप्त करता है।
 
 ```csharp
 public abstract int Height { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: LinearGradientBrush.InterpolationColors
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: LinearGradientBrush संपत्त. ह जत है य सेट करत हैColorBlendज एक बहुरंग रैखक ढल क परभषत करत है
+title: "LinearGradientBrush.InterpolationColors"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "LinearGradientBrush प्रॉपर्टी। एक ColorBlend प्राप्त करता है या सेट करता है जो बहु‑रंग रैखिक ग्रेडिएंट को परिभाषित करता है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing.drawing2d/lineargradientbrush/interpolationcolors/
 ---
 ## LinearGradientBrush.InterpolationColors property
 
-हो जाता है या सेट करता हैColorBlendजो एक बहुरंगा रैखिक ढाल को परिभाषित करता है।
+एक बहु‑रंगी रैखिक ग्रेडिएंट को परिभाषित करने वाले ColorBlend को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ColorBlend InterpolationColors { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorBlend](../../colorblend/)
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

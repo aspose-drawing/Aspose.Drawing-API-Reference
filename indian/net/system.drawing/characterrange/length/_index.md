@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.Length
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CharacterRange संपत्त. इसमें पदं क संख्य प्रप्त य सेट करत हैCharacterRange .
+title: "CharacterRange.Length"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CharacterRange प्रॉपर्टी। इस CharacterRange में स्थितियों की संख्या को प्राप्त या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/characterrange/length/
 ---
 ## CharacterRange.Length property
 
-इसमें पदों की संख्या प्राप्त या सेट करता हैCharacterRange .
+इस CharacterRange में स्थितियों की संख्या को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int Length { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-इसमें पदों की संख्याCharacterRange .
+इस CharacterRange में स्थितियों की संख्या।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [CharacterRange](../)
-* नाम स्थान [System.Drawing](../../characterrange/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

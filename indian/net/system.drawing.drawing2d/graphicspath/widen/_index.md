@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.Widen
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. पथ में एक अतरक्त रूपरेख जड़त है
+title: "GraphicsPath.Widen"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। पथ में एक अतिरिक्त रूपरेखा जोड़ता है।"
 type: docs
 weight: 360
 url: /hi/net/system.drawing.drawing2d/graphicspath/widen/
@@ -16,26 +16,26 @@ public void Widen(Pen pen)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | एPen यह पथ की मूल रूपरेखा और इस पद्धति द्वारा बनाई गई नई रूपरेखा के बीच की चौड़ाई को निर्दिष्ट करता है। |
+| पेन | पेन | एक Pen जो पथ की मूल रूपरेखा और इस मेथड द्वारा बनाई गई नई रूपरेखा के बीच की चौड़ाई निर्दिष्ट करता है। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| NotImplementedException | तरीका लागू नहीं किया। |
+| NotImplementedException | विधि लागू नहीं की गई है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix) {#widen_1}
 
-में एक अतिरिक्त रूपरेखा जोड़ता हैGraphicsPath .
+GraphicsPath में एक अतिरिक्त रूपरेखा जोड़ता है।
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix)
@@ -43,22 +43,22 @@ public void Widen(Pen pen, Matrix matrix)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | एPen यह पथ की मूल रूपरेखा और इस पद्धति द्वारा बनाई गई नई रूपरेखा के बीच की चौड़ाई को निर्दिष्ट करता है। |
-| matrix | Matrix | एMatrix जो विस्तार करने से पहले पथ पर लागू करने के लिए परिवर्तन निर्दिष्ट करता है। |
+| पेन | पेन | एक Pen जो पथ की मूल रूपरेखा और इस मेथड द्वारा बनाई गई नई रूपरेखा के बीच की चौड़ाई निर्दिष्ट करता है। |
+| matrix | Matrix | एक Matrix जो विस्तारित करने से पहले पथ पर लागू करने के लिए परिवर्तन निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix, float) {#widen_2}
 
-इसे बदलता हैGraphicsPath वक्र के साथ जो उस क्षेत्र को घेरता है जो निर्दिष्ट पेन द्वारा इस पथ को खींचे जाने पर भर जाता है।
+इस GraphicsPath को उन वक्रों से बदलता है जो उस क्षेत्र को घेरते हैं जो निर्दिष्ट पेन द्वारा इस पथ को चित्रित करने पर भरा जाता है।
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix, float flatness)
@@ -66,20 +66,20 @@ public void Widen(Pen pen, Matrix matrix, float flatness)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | एPen यह पथ की मूल रूपरेखा और इस पद्धति द्वारा बनाई गई नई रूपरेखा के बीच की चौड़ाई को निर्दिष्ट करता है। |
-| matrix | Matrix | एMatrix जो विस्तार करने से पहले पथ पर लागू करने के लिए परिवर्तन निर्दिष्ट करता है। |
-| flatness | Single | एक मान जो वक्रों के लिए समतलता निर्दिष्ट करता है। |
+| पेन | पेन | एक Pen जो पथ की मूल रूपरेखा और इस मेथड द्वारा बनाई गई नई रूपरेखा के बीच की चौड़ाई निर्दिष्ट करता है। |
+| matrix | Matrix | एक Matrix जो विस्तारित करने से पहले पथ पर लागू करने के लिए परिवर्तन निर्दिष्ट करता है। |
+| flatness | Single | एक मान जो वक्रों के लिए flatness निर्दिष्ट करता है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-एमएस सिस्टम। ड्राइंग कार्यान्वयन कॉल फ्लैटन () को वाइडन () के अंदर कॉल करता है या समान एल्गोरिथ्म का उपयोग करता है। यह उपेक्षा करता है`समतलता` पैरामीटर.
+MS System.Drawing कार्यान्वयन Widen() के भीतर Flatten() को कॉल करता है या वही एल्गोरिदम उपयोग करता है। Aspose.Drawing कार्यान्वयन Skia एल्गोरिदम का उपयोग करता है बिना वक्रों को रेखा खंडों में बदलें। यह `flatness` पैरामीटर को अनदेखा करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Graphics.TranslateClip
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. इसके क्लपंग क्षेत्र क अनुवद करत हैGraphics क्षैतज और लंबवत दशओं में नर्दष्ट मत्र द्वर
+title: "Graphics.TranslateClip"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। इस Graphics के क्लिपिंग क्षेत्र को क्षैतिज और लंबवत दिशाओं में निर्दिष्ट मात्रा द्वारा ट्रांसलेट करता है।"
 type: docs
 weight: 730
 url: /hi/net/system.drawing/graphics/translateclip/
 ---
 ## TranslateClip(int, int) {#translateclip}
 
-इसके क्लिपिंग क्षेत्र का अनुवाद करता हैGraphics क्षैतिज और लंबवत दिशाओं में निर्दिष्ट मात्रा द्वारा।
+इस Graphics की क्लिपिंग रीजन को क्षैतिज और लंबवत दिशाओं में निर्दिष्ट मात्रा से स्थानांतरित करता है।
 
 ```csharp
 public void TranslateClip(int dx, int dy)
@@ -16,20 +16,20 @@ public void TranslateClip(int dx, int dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Int32 | अनुवाद का x-निर्देशांक। |
-| dy | Int32 | अनुवाद का y-निर्देशांक। |
+| dx | Int32 | ट्रांसलेशन का x-निर्देशांक। |
+| dy | Int32 | ट्रांसलेशन का y-निर्देशांक। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateClip(float, float) {#translateclip_1}
 
-इसके क्लिपिंग क्षेत्र का अनुवाद करता हैGraphics क्षैतिज और लंबवत दिशाओं में निर्दिष्ट मात्रा द्वारा।
+इस Graphics की क्लिपिंग रीजन को क्षैतिज और लंबवत दिशाओं में निर्दिष्ट मात्रा से स्थानांतरित करता है।
 
 ```csharp
 public void TranslateClip(float dx, float dy)
@@ -37,13 +37,13 @@ public void TranslateClip(float dx, float dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Single | अनुवाद का x-निर्देशांक। |
-| dy | Single | अनुवाद का y-निर्देशांक। |
+| dx | Single | ट्रांसलेशन का x-निर्देशांक। |
+| dy | Single | ट्रांसलेशन का y-निर्देशांक। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

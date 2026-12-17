@@ -1,27 +1,27 @@
 ---
-title: Graphics.GetHdc
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. इससे जुड़े डवइस कन्टेक्स्ट क हैंडल प्रप्त करत हैGraphics .
+title: "Graphics.GetHdc"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। इस Graphics से जुड़े डिवाइस कॉन्टेक्स्ट का हैंडल प्राप्त करता है"
 type: docs
 weight: 570
 url: /hi/net/system.drawing/graphics/gethdc/
 ---
 ## Graphics.GetHdc method
 
-इससे जुड़े डिवाइस कॉन्टेक्स्ट का हैंडल प्राप्त करता हैGraphics .
+इस Graphics से जुड़े डिवाइस कॉन्टेक्स्ट का हैंडल प्राप्त करता है।
 
 ```csharp
 public IntPtr GetHdc()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इससे जुड़े डिवाइस कॉन्टेक्स्ट को हैंडल करेंGraphics.
+इस Graphics से जुड़े डिवाइस कॉन्टेक्स्ट का हैंडल।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Point.GetHashCode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point तरक. इसके लए हैश कड लटत हैPoint .
+title: "Point.GetHashCode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point विधि। इस Point के लिए एक हैश कोड लौटाती है।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing/point/gethashcode/
 ---
 ## Point.GetHashCode method
 
-इसके लिए हैश कोड लौटाता हैPoint .
+इस Point के लिए एक हैश कोड लौटाता है।
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक पूर्णांक मान जो इसके लिए हैश मान निर्दिष्ट करता हैPoint .
+एक पूर्णांक मान जो इस Point के लिए हैश मान निर्दिष्ट करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

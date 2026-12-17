@@ -1,7 +1,7 @@
 ---
-title: GraphicsPathIterator.Count
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPathIterator संपत्त. पथ में बंदुओं क संख्य प्रप्त करत है
+title: "GraphicsPathIterator.Count"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPathIterator प्रॉपर्टी। पाथ में पॉइंट्स की संख्या प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.drawing2d/graphicspathiterator/count/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing.drawing2d/graphicspathiterator/count/
 public int Count { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

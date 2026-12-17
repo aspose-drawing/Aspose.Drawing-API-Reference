@@ -1,7 +1,7 @@
 ---
-title: Color.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color तरक. परक्षण करत है क नर्दष्ट रंग इस रंग के बरबर है य नहं
+title: "Color.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color मेथड। जाँचता है कि निर्दिष्ट रंग इस रंग के बराबर है या नहीं।"
 type: docs
 weight: 1550
 url: /hi/net/system.drawing/color/equals/
@@ -18,15 +18,15 @@ public bool Equals(Color other)
 | --- | --- | --- |
 | other | Color | परीक्षण करने के लिए रंग। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`true` यदि निर्दिष्ट रंग इस रंग के समतुल्य है; अन्यथा,`false`.
+`true` यदि निर्दिष्ट रंग इस रंग के बराबर है; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -40,16 +40,16 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | परीक्षण की जाने वाली वस्तु। |
+| ऑब्जेक्ट | Object | परीक्षण करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`true` यदि निर्दिष्ट वस्तु इस रंग के समतुल्य है; अन्यथा,`false`.
+`true` यदि निर्दिष्ट ऑब्जेक्ट इस रंग के बराबर है; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

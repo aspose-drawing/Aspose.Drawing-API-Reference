@@ -1,23 +1,23 @@
 ---
-title: Region.MakeEmpty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. इसे आरंभ करत हैRegion एक खल इंटरयर के लए.
+title: "Region.MakeEmpty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। इस Region को खाली आंतरिक भाग में प्रारंभ करता है"
 type: docs
 weight: 140
 url: /hi/net/system.drawing/region/makeempty/
 ---
 ## Region.MakeEmpty method
 
-इसे आरंभ करता हैRegion एक खाली इंटीरियर के लिए.
+इस Region को एक खाली आंतरिक भाग में प्रारंभ करता है।
 
 ```csharp
 public void MakeEmpty()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

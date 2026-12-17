@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Intersect
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. एक तहई लटत हैRectangle संरचन ज द अन्य के प्रतच्छेदन क प्रतनधत्व करत हैRectangle संरचनएं यद कई चरह नहं है त एक खलRectangle वपस आ गय है
+title: "Rectangle.Intersect"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle method. दो अन्य Rectangle संरचनाओं के प्रतिच्छेदन को दर्शाने वाली तीसरी Rectangle संरचना लौटाता है। यदि कोई प्रतिच्छेदन नहीं है तो एक खाली Rectangle लौटाया जाता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/rectangle/intersect/
 ---
 ## Intersect(Rectangle, Rectangle)
 
-एक तिहाई लौटाता हैRectangle संरचना जो दो अन्य के प्रतिच्छेदन का प्रतिनिधित्व करती हैRectangle संरचनाएं। यदि कोई चौराहा नहीं है, तो एक खालीRectangle वापस आ गया है।
+दो अन्य Rectangle संरचनाओं के प्रतिच्छेदन को दर्शाने वाली तीसरी Rectangle संरचना लौटाता है। यदि कोई प्रतिच्छेदन नहीं है, तो एक खाली Rectangle लौटाया जाता है।
 
 ```csharp
 public static Rectangle Intersect(Rectangle a, Rectangle b)
@@ -16,24 +16,24 @@ public static Rectangle Intersect(Rectangle a, Rectangle b)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| a | Rectangle | प्रतिच्छेद करने वाला पहला आयत। |
-| b | Rectangle | प्रतिच्छेद करने के लिए दूसरा आयत। |
+| a | Rectangle | पहली आयत जिसका प्रतिच्छेदन होना है। |
+| b | Rectangle | दूसरी आयत जिसका प्रतिच्छेदन होना है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एRectangle जो प्रतिच्छेदन का प्रतिनिधित्व करता है*a* और*b*.
+*a* और *b* के प्रतिच्छेदन को दर्शाने वाला एक Rectangle।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Rectangle)
 
-इसे बदलता हैRectangle स्वयं और निर्दिष्ट के प्रतिच्छेदन के साथRectangle .
+इस Rectangle को स्वयं और निर्दिष्ट Rectangle के प्रतिच्छेदन से बदलता है।
 
 ```csharp
 public void Intersect(Rectangle rect)
@@ -41,12 +41,12 @@ public void Intersect(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle जिससे काटना है। |
+| rect | Rectangle | जिस Rectangle के साथ प्रतिच्छेदन करना है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

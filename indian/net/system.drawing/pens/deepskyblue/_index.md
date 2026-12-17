@@ -1,28 +1,28 @@
 ---
-title: Pens.DeepSkyBlue
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. गहर आसमन नल ह जत हैPen .
+title: "Pens.DeepSkyBlue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. प्राप्त करता है गहरा आकाशी नीला Pen"
 type: docs
 weight: 400
 url: /hi/net/system.drawing/pens/deepskyblue/
 ---
 ## Pens.DeepSkyBlue property
 
-गहरा आसमान नीला हो जाता हैPen .
+गहरा आकाश नीला पेन प्राप्त करता है।
 
 ```csharp
 public static Pen DeepSkyBlue { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-गहरा आसमान नीलाPen .
+गहरा आकाशी नीला Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

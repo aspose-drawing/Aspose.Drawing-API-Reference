@@ -1,23 +1,23 @@
 ---
-title: MetaHeader.Size
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: MetaHeader संपत्त. संबंधत के बइट्स में आकर प्रप्त य सेट करत हैMetafile वस्तु.
+title: "MetaHeader.Size"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "MetaHeader प्रॉपर्टी। संबंधित Metafile ऑब्जेक्ट का आकार बाइट्स में प्राप्त करता है या सेट करता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.imaging/metaheader/size/
 ---
 ## MetaHeader.Size property
 
-संबंधित के बाइट्स में आकार प्राप्त या सेट करता है[`Metafile`](../../metafile/) वस्तु.
+संबंधित [`Metafile`](../../metafile/) ऑब्जेक्ट का आकार बाइट्स में प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int Size { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetaHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../metaheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

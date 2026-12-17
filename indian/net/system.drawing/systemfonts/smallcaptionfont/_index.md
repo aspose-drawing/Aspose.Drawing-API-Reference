@@ -1,24 +1,24 @@
 ---
-title: SystemFonts.SmallCaptionFont
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemFonts संपत्त. ह जत हैFont जसक उपयग टूल वंड जैस छट वंड के टइटल बर में टेक्स्ट प्रदर्शत करने के लए कय जत है
+title: "SystemFonts.SmallCaptionFont"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemFonts प्रॉपर्टी। एक फ़ॉन्ट प्राप्त करता है जो छोटे विंडो जैसे टूल विंडो के शीर्षक बार में टेक्स्ट दिखाने के लिए उपयोग किया जाता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/systemfonts/smallcaptionfont/
 ---
 ## SystemFonts.SmallCaptionFont property
 
-हो जाता हैFont जिसका उपयोग टूल विंडो जैसी छोटी विंडो के टाइटल बार में टेक्स्ट प्रदर्शित करने के लिए किया जाता है।
+छोटी विंडो के शीर्षक पट्टी में, जैसे टूल विंडो, पाठ प्रदर्शित करने के लिए उपयोग किया जाने वाला फ़ॉन्ट प्राप्त करता है।
 
 ```csharp
 public static Font SmallCaptionFont { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* नाम स्थान [System.Drawing](../../systemfonts/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

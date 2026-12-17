@@ -1,14 +1,14 @@
 ---
-title: Image.GetPixelFormatSize
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. रंग क गहरई लटत है नर्दष्ट पक्सेल प्ररूप में बट प्रत पक्सेल क संख्य में.
+title: "Image.GetPixelFormatSize"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image मेथड। निर्दिष्ट पिक्सेल फ़ॉर्मेट के प्रति पिक्सेल बिट्स में रंग गहराई लौटाता है।"
 type: docs
 weight: 310
 url: /hi/net/system.drawing/image/getpixelformatsize/
 ---
 ## Image.GetPixelFormatSize method
 
-रंग की गहराई लौटाता है, निर्दिष्ट पिक्सेल प्रारूप में बिट प्रति पिक्सेल की संख्या में.
+निर्दिष्ट पिक्सेल फ़ॉर्मेट की रंग गहराई, बिट्स प्रति पिक्सेल में, लौटाता है।
 
 ```csharp
 public static int GetPixelFormatSize(PixelFormat pixfmt)
@@ -16,17 +16,17 @@ public static int GetPixelFormatSize(PixelFormat pixfmt)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pixfmt | PixelFormat | PixelFormat सदस्य जो प्रारूप निर्दिष्ट करता है जिसके लिए आकार खोजना है। |
+| pixfmt | PixelFormat | PixelFormat सदस्य जो उस फ़ॉर्मेट को निर्दिष्ट करता है जिसके आकार को खोजा जाना है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-निर्दिष्ट पिक्सेल प्रारूप की रंग गहराई।
+निर्दिष्ट पिक्सेल फ़ॉर्मेट की रंग गहराई।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

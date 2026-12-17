@@ -1,27 +1,27 @@
 ---
-title: Rectangle.GetHashCode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. इसके लए हैश कड लटत हैRectangle संरचन हैश कड के उपयग के बरे में जनकर के लए GetHashCode . देखें
+title: "Rectangle.GetHashCode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle मेथड। इस Rectangle संरचना के लिए हैश कोड लौटाता है। हैश कोड के उपयोग के बारे में जानकारी के लिए GetHashCode देखें।"
 type: docs
 weight: 230
 url: /hi/net/system.drawing/rectangle/gethashcode/
 ---
 ## Rectangle.GetHashCode method
 
-इसके लिए हैश कोड लौटाता हैRectangle संरचना। हैश कोड के उपयोग के बारे में जानकारी के लिए GetHashCode . देखें
+इस Rectangle संरचना के लिए हैश कोड लौटाता है। हैश कोड के उपयोग के बारे में जानकारी के लिए, GetHashCode देखें।
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक पूर्णांक जो इस आयत के लिए हैश कोड का प्रतिनिधित्व करता है।
+एक पूर्णांक जो इस rectangle का हैश कोड दर्शाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

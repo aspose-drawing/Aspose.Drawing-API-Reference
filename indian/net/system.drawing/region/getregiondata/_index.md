@@ -1,28 +1,28 @@
 ---
-title: Region.GetRegionData
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. रटर्न एRegionData ज इसक वर्णन करने वल जनकर क प्रतनधत्व करत हैRegion .
+title: "Region.GetRegionData"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। एक RegionData लौटाता है जो इस Region का वर्णन करने वाली जानकारी को दर्शाता है।"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/region/getregiondata/
 ---
 ## Region.GetRegionData method
 
-रिटर्न एRegionData जो इसका वर्णन करने वाली जानकारी का प्रतिनिधित्व करता हैRegion .
+एक RegionData लौटाता है जो इस Region का वर्णन करने वाली जानकारी को दर्शाता है।
 
 ```csharp
 public RegionData GetRegionData()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एRegionData जो इसका वर्णन करने वाली जानकारी का प्रतिनिधित्व करता हैRegion .
+एक RegionData जो इस Region का वर्णन करने वाली जानकारी को दर्शाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [RegionData](../../../system.drawing.drawing2d/regiondata/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

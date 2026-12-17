@@ -1,27 +1,27 @@
 ---
-title: Font.IsSystemFont
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font संपत्त. एक मन प्रप्त करत है ज इंगत करत है क फ़न्ट सदस्य है य नहंSystemFonts .
+title: "Font.IsSystemFont"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font प्रॉपर्टी। यह मान प्राप्त करता है जो दर्शाता है कि फ़ॉन्ट SystemFonts का सदस्य है या नहीं।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/font/issystemfont/
 ---
 ## Font.IsSystemFont property
 
-एक मान प्राप्त करता है जो इंगित करता है कि फ़ॉन्ट सदस्य है या नहींSystemFonts .
+यह बताने के लिए एक मान प्राप्त करता है कि फ़ॉन्ट SystemFonts का सदस्य है या नहीं।
 
 ```csharp
 public bool IsSystemFont { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`सत्य` अगर फ़ॉन्ट का सदस्य हैSystemFonts ; अन्यथा,`असत्य` .
+`true` यदि फ़ॉन्ट SystemFonts का सदस्य है; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

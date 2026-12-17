@@ -1,14 +1,14 @@
 ---
-title: Icon.Icon
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Icon नर्मत. क एक नय उदहरण प्ररंभ करत हैIcon वर्ग नर्दष्ट फ़इल नम से.
+title: "Icon.Icon"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Icon कन्स्ट्रक्टर। निर्दिष्ट फ़ाइल नाम से Icon क्लास का नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/icon/icon/
 ---
 ## Icon(string) {#constructor_5}
 
-का एक नया उदाहरण प्रारंभ करता है[`Icon`](../) वर्ग निर्दिष्ट फ़ाइल नाम से.
+निर्दिष्ट फ़ाइल नाम से [`Icon`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Icon(string fileName)
@@ -16,19 +16,19 @@ public Icon(string fileName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fileName | String | फ़ाइल लोड करने के लिएIcon से। |
+| fileName | String | फ़ाइल जिससे Icon लोड किया जाएगा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`Icon`](../) निर्दिष्ट डेटा स्ट्रीम से वर्ग।
+निर्दिष्ट डेटा स्ट्रीम से [`Icon`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Icon(Stream stream)
@@ -36,19 +36,19 @@ public Icon(Stream stream)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | वह डेटा स्ट्रीम जिससे लोड करना हैIcon. |
+| stream | Stream | डेटा स्ट्रीम जिससे Icon लोड किया जाएगा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, Size) {#constructor_7}
 
-का एक नया उदाहरण प्रारंभ करता है[`Icon`](../) निर्दिष्ट फ़ाइल से निर्दिष्ट आकार का वर्ग।
+निर्दिष्ट फ़ाइल से निर्दिष्ट आकार का [`Icon`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Icon(string fileName, Size size)
@@ -56,21 +56,21 @@ public Icon(string fileName, Size size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fileName | String | उस फ़ाइल का नाम और पथ जिसमें आइकन डेटा है। |
-| size | Size | आइकन का वांछित आकार। |
+| fileName | String | फ़ाइल का नाम और पाथ जिसमें आइकन डेटा है। |
+| आकार | आकार | आइकन का इच्छित आकार। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, Size) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`Icon`](../) वर्ग और आइकन का एक संस्करण खोजने का प्रयास करता है जो अनुरोधित आकार से मेल खाता है।
+[`Icon`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है और अनुरोधित आकार से मेल खाने वाला आइकन संस्करण खोजने का प्रयास करता है।
 
 ```csharp
 public Icon(Icon original, Size size)
@@ -78,21 +78,21 @@ public Icon(Icon original, Size size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| original | Icon | Icon जिससे नए आकार के आइकन को लोड करना है। |
-| size | Size | एSizeसंरचना जो नए की ऊंचाई और चौड़ाई निर्दिष्ट करती हैIcon. |
+| original | आइकन | आइकन जिससे नया आकार वाला आइकन लोड किया जाएगा। |
+| आकार | आकार | एक Size स्ट्रक्चर जो नए Icon की ऊँचाई और चौड़ाई निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Type, string) {#constructor_8}
 
-का एक नया उदाहरण प्रारंभ करता है[`Icon`](../) निर्दिष्ट असेंबली में संसाधन से वर्ग।
+निर्दिष्ट असेंबली में रिसोर्स से [`Icon`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Icon(Type type, string resource)
@@ -100,20 +100,20 @@ public Icon(Type type, string resource)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| type | Type | एType जो उस असेंबली को निर्दिष्ट करता है जिसमें संसाधन की तलाश करनी है। |
-| resource | String | लोड करने के लिए संसाधन का नाम। |
+| प्रकार | प्रकार | एक Type जो उस असेंबली को निर्दिष्ट करता है जिसमें रिसोर्स खोजा जाना है। |
+| रिसोर्स | String | लोड करने के लिए रिसोर्स नाम। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, Size) {#constructor_4}
 
-का एक नया उदाहरण प्रारंभ करता है[`Icon`](../) निर्दिष्ट स्ट्रीम से निर्दिष्ट आकार का वर्ग।
+निर्दिष्ट स्ट्रीम से निर्दिष्ट आकार का [`Icon`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Icon(Stream stream, Size size)
@@ -121,21 +121,21 @@ public Icon(Stream stream, Size size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | वह स्ट्रीम जिसमें आइकन डेटा है। |
-| size | Size | आइकन का वांछित आकार। |
+| stream | Stream | स्ट्रीम जिसमें आइकन डेटा है। |
+| आकार | आकार | आइकन का इच्छित आकार। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, int, int) {#constructor_6}
 
-का एक नया उदाहरण प्रारंभ करता है[`Icon`](../) निर्दिष्ट फ़ाइल से निर्दिष्ट चौड़ाई और ऊंचाई के साथ वर्ग .
+निर्दिष्ट फ़ाइल से निर्दिष्ट चौड़ाई और ऊँचाई के साथ [`Icon`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Icon(string fileName, int width, int height)
@@ -143,21 +143,21 @@ public Icon(string fileName, int width, int height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fileName | String | फ़ाइल का नाम और पथ जिसमें शामिल हैIcon आंकड़े। |
-| width | Int32 | की वांछित चौड़ाईIcon. |
-| height | Int32 | वांछित ऊंचाईIcon. |
+| fileName | String | फ़ाइल का नाम और पाथ जिसमें Icon डेटा है। |
+| चौड़ाई | Int32 | आइकन की वांछित चौड़ाई। |
+| ऊँचाई | Int32 | आइकन की वांछित ऊँचाई। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, int, int) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`Icon`](../) वर्ग और आइकन का एक संस्करण खोजने का प्रयास करता है जो अनुरोधित आकार से मेल खाता है..
+एक नया उदाहरण प्रारंभ करता है [`Icon`](../) क्लास का और अनुरोधित आकार से मेल खाने वाला आइकन संस्करण खोजने का प्रयास करता है।
 
 ```csharp
 public Icon(Icon original, int width, int height)
@@ -165,21 +165,21 @@ public Icon(Icon original, int width, int height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| original | Icon | से अलग आकार लोड करने के लिए आइकन। |
-| width | Int32 | नए आइकन की चौड़ाई। |
-| height | Int32 | नए आइकन की ऊंचाई। |
+| original | आइकन | विभिन्न आकार से लोड करने के लिए आइकन। |
+| चौड़ाई | Int32 | नए आइकन की चौड़ाई। |
+| ऊँचाई | Int32 | नए आइकन की ऊँचाई। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, int, int) {#constructor_3}
 
-का एक नया उदाहरण प्रारंभ करता है[`Icon`](../) वर्ग निर्दिष्ट डेटा स्ट्रीम से और निर्दिष्ट चौड़ाई और ऊंचाई के साथ।
+निर्दिष्ट डेटा स्ट्रीम से और निर्दिष्ट चौड़ाई और ऊँचाई के साथ [`Icon`](../) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Icon(Stream stream, int width, int height)
@@ -187,14 +187,14 @@ public Icon(Stream stream, int width, int height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | वह डेटा स्ट्रीम जिससे आइकन लोड करना है. |
-| width | Int32 | आइकन की चौड़ाई, पिक्सेल में. |
-| height | Int32 | आइकन की ऊंचाई, पिक्सेल में. |
+| stream | Stream | आइकन लोड करने के लिए डेटा स्ट्रीम। |
+| चौड़ाई | Int32 | आइकन की चौड़ाई, पिक्सेल में। |
+| ऊँचाई | Int32 | आइकन की ऊँचाई, पिक्सेल में। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

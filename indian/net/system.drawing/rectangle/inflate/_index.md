@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Inflate
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. एक बनत हैRectangle ज नर्दष्ट रश से बढ़ हुआ है.
+title: "Rectangle.Inflate"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle विधि। निर्दिष्ट मात्रा द्वारा विस्तारित एक Rectangle बनाता है"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/rectangle/inflate/
 ---
 ## Inflate(Rectangle, int, int)
 
-एक बनाता है[`Rectangle`](../) जो निर्दिष्ट राशि से बढ़ा हुआ है.
+निर्दिष्ट मात्रा द्वारा विस्तारित एक [`Rectangle`](../) बनाता है।
 
 ```csharp
 public static Rectangle Inflate(Rectangle rect, int x, int y)
@@ -16,25 +16,25 @@ public static Rectangle Inflate(Rectangle rect, int x, int y)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | फुलाए जाने के लिए एक आयत। |
-| x | Int32 | द्वारा निर्दिष्ट आयत को फुलाए जाने की राशि*rect* क्षैतिज रूप से। |
-| y | Int32 | द्वारा निर्दिष्ट आयत को फुलाए जाने की राशि*rect* लंबवत। |
+| rect | Rectangle | विस्तारित करने के लिए एक Rectangle। |
+| x | Int32 | *rect* द्वारा निर्दिष्ट Rectangle को क्षैतिज रूप से विस्तारित करने की मात्रा। |
+| y | Int32 | *rect* द्वारा निर्दिष्ट Rectangle को लंबवत रूप से विस्तारित करने की मात्रा। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-रिटर्न ए[`Rectangle`](../) जिसे निर्दिष्ट राशि से फुलाया जाता है।
+निर्दिष्ट मात्रा द्वारा विस्तारित एक [`Rectangle`](../) लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(int, int) {#inflate}
 
-इसे बढ़ाता हैRectangle निर्दिष्ट राशि से.
+इस Rectangle को निर्दिष्ट मात्रा से बड़ा करता है।
 
 ```csharp
 public void Inflate(int width, int height)
@@ -42,20 +42,20 @@ public void Inflate(int width, int height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| width | Int32 | इसे फुलाए जाने की राशिRectangle क्षैतिज रूप से। |
-| height | Int32 | इसे फुलाए जाने की राशिRectangle लंबवत। |
+| चौड़ाई | Int32 | इस Rectangle को क्षैतिज रूप से विस्तारित करने की मात्रा। |
+| ऊँचाई | Int32 | इस Rectangle को लंबवत रूप से विस्तारित करने की मात्रा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(Size) {#inflate_1}
 
-इसे बढ़ाता हैRectangle निर्दिष्ट राशि से.
+इस Rectangle को निर्दिष्ट मात्रा से बड़ा करता है।
 
 ```csharp
 public void Inflate(Size size)
@@ -63,13 +63,13 @@ public void Inflate(Size size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| size | Size | इसे फुलाए जाने के लिए आकारRectangle. |
+| आकार | आकार | इस Rectangle को विस्तारित करने का आकार। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

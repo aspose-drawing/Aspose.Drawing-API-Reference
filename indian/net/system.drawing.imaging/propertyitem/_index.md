@@ -1,14 +1,14 @@
 ---
-title: Class PropertyItem
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.PropertyItem कक्ष. इमेज फ़इल में शमल करने के लए मेटडेट प्रपर्ट क इनकैप्सुलेट करत है. इनहेरट करने यग्य नहं.
+title: "क्लास PropertyItem"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.PropertyItem क्लास। एक इमेज फ़ाइल में शामिल की जाने वाली मेटाडेटा प्रॉपर्टी को संलग्न करता है। विरासत में नहीं ले सकता।"
 type: docs
-weight: 870
+weight: 850
 url: /hi/net/system.drawing.imaging/propertyitem/
 ---
 ## PropertyItem class
 
-इमेज फ़ाइल में शामिल करने के लिए मेटाडेटा प्रॉपर्टी को इनकैप्सुलेट करता है. इनहेरिट करने योग्य नहीं.
+एक मेटाडाटा प्रॉपर्टी को समेटता है जिसे इमेज फ़ाइल में शामिल किया जाएगा। विरासत में नहीं मिलती।
 
 ```csharp
 public sealed class PropertyItem
@@ -18,14 +18,14 @@ public sealed class PropertyItem
 
 | नाम | विवरण |
 | --- | --- |
-| [Id](../../system.drawing.imaging/propertyitem/id/) { get; set; } | संपत्ति की आईडी प्राप्त या सेट करता है। |
-| [Len](../../system.drawing.imaging/propertyitem/len/) { get; set; } | की लंबाई (बाइट्स में) प्राप्त या सेट करता है[`Value`](./value/) संपत्ति। |
-| [Type](../../system.drawing.imaging/propertyitem/type/) { get; set; } | एक पूर्णांक प्राप्त या सेट करता है जो इसमें निहित डेटा के प्रकार को परिभाषित करता है[`Value`](./value/) संपत्ति. |
-| [Value](../../system.drawing.imaging/propertyitem/value/) { get; set; } | संपत्ति आइटम का मान प्राप्त या सेट करता है। |
+| [Id](../../system.drawing.imaging/propertyitem/id/) { get; set; } | प्रॉपर्टी की ID प्राप्त करता या सेट करता है। |
+| [Len](../../system.drawing.imaging/propertyitem/len/) { get; set; } | [`Value`](./value/) प्रॉपर्टी की लंबाई (बाइट्स में) प्राप्त करता या सेट करता है। |
+| [Type](../../system.drawing.imaging/propertyitem/type/) { get; set; } | [`Value`](./value/) प्रॉपर्टी में मौजूद डेटा के प्रकार को परिभाषित करने वाला पूर्णांक प्राप्त करता या सेट करता है। |
+| [Value](../../system.drawing.imaging/propertyitem/value/) { get; set; } | प्रॉपर्टी आइटम का मान प्राप्त करता या सेट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point तरक. नर्दष्ट करत है क क्य यहPoint नर्दष्ट के समन नर्देशंक शमल हैंObject .
+title: "Point.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point विधि। यह निर्दिष्ट करता है कि यह Point निर्दिष्ट Object के समान निर्देशांक रखता है या नहीं"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/point/equals/
 ---
 ## Equals(object) {#equals_1}
 
-निर्दिष्ट करता है कि क्या यहPoint निर्दिष्ट के समान निर्देशांक शामिल हैंObject .
+निर्दिष्ट ऑब्जेक्ट के समान निर्देशांक इस Point में हैं या नहीं, यह निर्दिष्ट करता है।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | Object परीक्षा करना। |
+| ऑब्जेक्ट | Object | परीक्षण के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`सत्य` अगर ओबीजे एक बिंदु है और इसके समान निर्देशांक हैंPoint .
+`true` यदि obj एक Point है और इस Point के समान निर्देशांक रखता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Point) {#equals}
 
-परीक्षण करता है कि क्या अन्य[`Point`](../) संरचना का यही स्थान है[`Point`](../) संरचना.
+जाँचता है कि अन्य [`Point`](../) संरचना का स्थान इस [`Point`](../) संरचना के समान है या नहीं।
 
 ```csharp
 public bool Equals(Point other)
@@ -40,16 +40,16 @@ public bool Equals(Point other)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| other | Point | अन्य बिंदु परीक्षण करने के लिए |
+| other | Point | परीक्षण के लिए अन्य बिंदु |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` अगर कोई और[`Point`](../) संरचना और इसके X और Y गुण इसके संगत गुणों के बराबर हैं[`Point`](../) संरचना; अन्यथा,`असत्य` .
+यह विधि `true` लौटाती है यदि अन्य [`Point`](../) संरचना और उसकी X तथा Y गुण इस [`Point`](../) संरचना के संबंधित गुणों के बराबर हों; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

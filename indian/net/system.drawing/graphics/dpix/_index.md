@@ -1,27 +1,27 @@
 ---
-title: Graphics.DpiX
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. इसक क्षैतज रज़ल्यूशन प्रप्त करत हैGraphics .
+title: "Graphics.DpiX"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics की क्षैतिज रिज़ॉल्यूशन प्राप्त करता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/graphics/dpix/
 ---
 ## Graphics.DpiX property
 
-इसका क्षैतिज रिज़ॉल्यूशन प्राप्त करता हैGraphics .
+इस Graphics का क्षैतिज रिज़ॉल्यूशन प्राप्त करता है।
 
 ```csharp
 public float DpiX { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसके द्वारा समर्थित क्षैतिज रिज़ॉल्यूशन के लिए डॉट्स प्रति इंच में मानGraphics.
+इस Graphics द्वारा समर्थित क्षैतिज रिज़ॉल्यूशन के लिए डॉट्स प्रति इंच में मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

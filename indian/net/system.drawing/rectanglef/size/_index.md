@@ -1,28 +1,28 @@
 ---
-title: RectangleF.Size
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF संपत्त. इसक आकर प्रप्त य सेट करत हैRectangleF .
+title: "RectangleF.Size"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF गुण। इस RectangleF का आकार प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 130
 url: /hi/net/system.drawing/rectanglef/size/
 ---
 ## RectangleF.Size property
 
-इसका आकार प्राप्त या सेट करता हैRectangleF .
+इस RectangleF का आकार प्राप्त करता है या सेट करता है।
 
 ```csharp
 public SizeF Size { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एSizeFजो इसकी चौड़ाई और ऊंचाई का प्रतिनिधित्व करता हैRectangleF संरचना।
+एक SizeF जो इस RectangleF संरचना की चौड़ाई और ऊँचाई का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

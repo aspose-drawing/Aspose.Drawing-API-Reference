@@ -1,24 +1,24 @@
 ---
-title: PathGradientBrush.WrapMode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PathGradientBrush संपत्त. ह जत है य सेट करत हैWrapMode ज इसके लए रैप मड क इंगत करत हैPathGradientBrush .
+title: "PathGradientBrush.WrapMode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PathGradientBrush प्रॉपर्टी। इस PathGradientBrush के लिए रैप मोड दर्शाने वाला WrapMode प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing.drawing2d/pathgradientbrush/wrapmode/
 ---
 ## PathGradientBrush.WrapMode property
 
-हो जाता है या सेट करता हैWrapMode जो इसके लिए रैप मोड को इंगित करता हैPathGradientBrush .
+इस PathGradientBrush के लिए रैप मोड दर्शाने वाला WrapMode प्राप्त करता या सेट करता है।
 
 ```csharp
 public WrapMode WrapMode { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [WrapMode](../../wrapmode/)
 * class [PathGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

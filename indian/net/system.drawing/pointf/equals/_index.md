@@ -1,14 +1,14 @@
 ---
-title: PointF.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PointF तरक. नर्दष्ट करत है क क्य यहPointF नर्दष्ट के समन नर्देशंक शमल हैंObject .
+title: "PointF.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PointF मेथड। निर्दिष्ट ऑब्जेक्ट के समान निर्देशांक इस PointF में हैं या नहीं निर्दिष्ट करता है"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/pointf/equals/
 ---
 ## Equals(object) {#equals_1}
 
-निर्दिष्ट करता है कि क्या यहPointF निर्दिष्ट के समान निर्देशांक शामिल हैंObject .
+यह निर्दिष्ट करता है कि यह PointF निर्दिष्ट ऑब्जेक्ट के समान निर्देशांक रखता है या नहीं।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | Object परीक्षा करना। |
+| ऑब्जेक्ट | Object | परीक्षण के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि सत्य लौटाती है यदि*obj* एक हैPointF और इसके समान निर्देशांक हैंPoint .
+यह मेथड `true` लौटाता है यदि *obj* एक PointF है और इस Point के समान निर्देशांक रखता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(PointF) {#equals}
 
-परीक्षण करता है कि क्या अन्य[`PointF`](../) संरचना का यही स्थान है[`PointF`](../) संरचना.
+परीक्षण करता है कि क्या अन्य [`PointF`](../) संरचना का स्थान इस [`PointF`](../) संरचना के समान है।
 
 ```csharp
 public bool Equals(PointF other)
@@ -40,16 +40,16 @@ public bool Equals(PointF other)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| other | PointF | अन्य बिंदु परीक्षण करने के लिए |
+| other | PointF | परीक्षण के लिए अन्य बिंदु |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` अगर कोई और[`PointF`](../) संरचना और इसके X और Y गुण इसके संगत गुणों के बराबर हैं[`PointF`](../) संरचना; अन्यथा,`असत्य` .
+यह मेथड `true` लौटाता है यदि अन्य [`PointF`](../) संरचना और उसकी X तथा Y प्रॉपर्टी इस [`PointF`](../) संरचना की संबंधित प्रॉपर्टियों के बराबर हैं; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

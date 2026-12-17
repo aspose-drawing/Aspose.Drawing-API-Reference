@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.AddClosedCurve
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. इस पथ में एक बंद वक्र जड़त है एक कर्डनल स्पलइन वक्र क उपयग कय जत है क्यंक वक्र सरण में प्रत्येक बंदु के मध्यम से यत्र करत है
+title: "GraphicsPath.AddClosedCurve"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। इस पाथ में एक बंद कर्व जोड़ता है। एक कार्डिनल स्प्लाइन कर्व का उपयोग किया जाता है क्योंकि कर्व एरे के प्रत्येक बिंदु से होकर गुजरता है।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing.drawing2d/graphicspath/addclosedcurve/
 ---
 ## AddClosedCurve(PointF[]) {#addclosedcurve}
 
-इस पथ में एक बंद वक्र जोड़ता है। एक कार्डिनल स्पलाइन वक्र का उपयोग किया जाता है क्योंकि वक्र सरणी में प्रत्येक बिंदु के माध्यम से यात्रा करता है।
+इस पथ में एक बंद वक्र जोड़ता है। एक कार्डिनल स्प्लाइन वक्र का उपयोग किया जाता है क्योंकि यह वक्र एरे के प्रत्येक बिंदु से होकर गुजरता है।
 
 ```csharp
 public void AddClosedCurve(PointF[] points)
@@ -16,20 +16,20 @@ public void AddClosedCurve(PointF[] points)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | PointF[] | की सरणीPointF संरचनाएं जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। |
+| बिंदु | PointF[] | एक एरे जिसमें PointF संरचनाएँ होती हैं जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddClosedCurve(PointF[], float) {#addclosedcurve_1}
 
-इस पथ में एक बंद वक्र जोड़ता है। एक कार्डिनल स्पलाइन वक्र का उपयोग किया जाता है क्योंकि वक्र सरणी में प्रत्येक बिंदु के माध्यम से यात्रा करता है।
+इस पथ में एक बंद वक्र जोड़ता है। एक कार्डिनल स्प्लाइन वक्र का उपयोग किया जाता है क्योंकि यह वक्र एरे के प्रत्येक बिंदु से होकर गुजरता है।
 
 ```csharp
 public void AddClosedCurve(PointF[] points, float tension)
@@ -37,14 +37,14 @@ public void AddClosedCurve(PointF[] points, float tension)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | PointF[] | प्वाइंटएफ संरचनाओं की एक सरणी जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती है। |
-| tension | Single | से 1 के बीच का मान जो उस राशि को निर्दिष्ट करता है जो वक्र बिंदुओं के बीच झुकता है, जिसमें 0 सबसे छोटा वक्र (सबसे तेज कोना) और 1 सबसे चिकना वक्र है। |
+| बिंदु | PointF[] | एक एरे जिसमें PointF संरचनाएँ होती हैं जो वक्र को परिभाषित करने वाले बिंदुओं का प्रतिनिधित्व करती हैं। |
+| तनाव | Single | 0 से 1 के बीच का मान जो बिंदुओं के बीच कर्व के मोड़ की मात्रा निर्दिष्ट करता है, जहाँ 0 सबसे छोटा कर्व (तीखा कोना) है और 1 सबसे स्मूद कर्व है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

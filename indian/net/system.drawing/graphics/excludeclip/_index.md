@@ -1,14 +1,14 @@
 ---
-title: Graphics.ExcludeClip
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. इसके क्लप क्षेत्र क अपडेट करत हैGraphics ए द्वर नर्दष्ट क्षेत्र क बहर करने के लएRegion .
+title: "Graphics.ExcludeClip"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। इस Graphics के क्लिप रीजन को अपडेट करता है ताकि एक Region द्वारा निर्दिष्ट क्षेत्र को बाहर रखा जा सके"
 type: docs
 weight: 470
 url: /hi/net/system.drawing/graphics/excludeclip/
 ---
 ## ExcludeClip(Region) {#excludeclip_1}
 
-इसके क्लिप क्षेत्र को अपडेट करता हैGraphics ए द्वारा निर्दिष्ट क्षेत्र को बाहर करने के लिएRegion .
+इस Graphics के क्लिप क्षेत्र को अपडेट करता है ताकि Region द्वारा निर्दिष्ट क्षेत्र को बाहर रखा जा सके।
 
 ```csharp
 public void ExcludeClip(Region region)
@@ -16,20 +16,20 @@ public void ExcludeClip(Region region)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| region | Region | Region जो क्षेत्र को क्लिप क्षेत्र से बाहर करने के लिए निर्दिष्ट करता है। |
+| region | Region | Region जो क्लिप रीजन से बाहर रखने वाले क्षेत्र को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ExcludeClip(Rectangle) {#excludeclip}
 
-इसके क्लिप क्षेत्र को अपडेट करता हैGraphics ए द्वारा निर्दिष्ट क्षेत्र को बाहर करने के लिएRectangle
+इस Graphics के क्लिप क्षेत्र को अपडेट करता है ताकि Rectangle द्वारा निर्दिष्ट क्षेत्र को बाहर रखा जा सके।
 
 ```csharp
 public void ExcludeClip(Rectangle rect)
@@ -37,13 +37,13 @@ public void ExcludeClip(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle जो आयत को क्लिप क्षेत्र से बाहर करने के लिए निर्दिष्ट करता है। |
+| rect | Rectangle | Rectangle जो क्लिप रीजन से बाहर रखने वाले आयत को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Shield
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemIcons संपत्त. एक आइकन ऑब्जेक्ट प्रप्त करत है जसमें शल्ड आइकन हत है
+title: "SystemIcons.Shield"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemIcons प्रॉपर्टी। एक Icon ऑब्जेक्ट प्राप्त करता है जिसमें शील्ड आइकन शामिल है"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/systemicons/shield/
 ---
 ## SystemIcons.Shield property
 
-एक आइकन ऑब्जेक्ट प्राप्त करता है जिसमें शील्ड आइकन होता है।
+शिल्ड आइकन वाला एक Icon ऑब्जेक्ट प्राप्त करता है।
 
 ```csharp
 public static Icon Shield { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एक आइकन ऑब्जेक्ट जिसमें शील्ड आइकन होता है।
+शील्ड आइकन शामिल करने वाला एक Icon ऑब्जेक्ट।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* नाम स्थान [System.Drawing](../../systemicons/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

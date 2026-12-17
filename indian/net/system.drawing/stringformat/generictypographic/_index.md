@@ -1,27 +1,27 @@
 ---
-title: StringFormat.GenericTypographic
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StringFormat संपत्त. एक समन्य टइपग्रफ़क प्रप्त करत हैStringFormat वस्तु.
+title: "StringFormat.GenericTypographic"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StringFormat प्रॉपर्टी. एक generic typographic StringFormat ऑब्जेक्ट को प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/stringformat/generictypographic/
 ---
 ## StringFormat.GenericTypographic property
 
-एक सामान्य टाइपोग्राफ़िक प्राप्त करता हैStringFormat वस्तु.
+एक सामान्य टाइपोग्राफिक StringFormat ऑब्जेक्ट प्राप्त करता है।
 
 ```csharp
 public static StringFormat GenericTypographic { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक सामान्य टाइपोग्राफिकStringFormat वस्तु।
+एक generic typographic StringFormat ऑब्जेक्ट।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

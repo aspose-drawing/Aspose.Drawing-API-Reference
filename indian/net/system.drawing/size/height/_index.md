@@ -1,23 +1,23 @@
 ---
-title: Size.Height
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size संपत्त. इसके लंबवत घटक क प्रप्त य सेट करत हैSize .
+title: "Size.Height"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size प्रॉपर्टी। इस Size का ऊर्ध्वाधर घटक प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/size/height/
 ---
 ## Size.Height property
 
-इसके लंबवत घटक को प्राप्त या सेट करता हैSize .
+इस Size का ऊर्ध्वाधर घटक प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int Height { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

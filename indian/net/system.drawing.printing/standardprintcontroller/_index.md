@@ -1,28 +1,28 @@
 ---
-title: Class StandardPrintController
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Printing.StandardPrintController कक्ष. एक प्रंट नयंत्रक नर्दष्ट करत है ज एक प्रंटर क जनकर भेजत है
+title: "क्लास StandardPrintController"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Printing.StandardPrintController क्लास। वह प्रिंट कंट्रोलर निर्दिष्ट करता है जो प्रिंटर को जानकारी भेजता है।"
 type: docs
-weight: 1030
+weight: 990
 url: /hi/net/system.drawing.printing/standardprintcontroller/
 ---
 ## StandardPrintController class
 
-एक प्रिंट नियंत्रक निर्दिष्ट करता है जो एक प्रिंटर को जानकारी भेजता है।
+एक प्रिंट कंट्रोलर निर्दिष्ट करता है जो प्रिंटर को जानकारी भेजता है।
 
 ```csharp
 public class StandardPrintController
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
 | [StandardPrintController](standardprintcontroller/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Printing](../../system.drawing.printing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

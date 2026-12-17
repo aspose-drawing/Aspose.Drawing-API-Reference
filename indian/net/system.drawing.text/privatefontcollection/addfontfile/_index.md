@@ -1,14 +1,14 @@
 ---
-title: PrivateFontCollection.AddFontFile
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PrivateFontCollection तरक. इसमें नर्दष्ट फ़इल से एक फ़न्ट जड़त हैPrivateFontCollection .
+title: "PrivateFontCollection.AddFontFile"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PrivateFontCollection मेथड। निर्दिष्ट फ़ाइल से एक फ़ॉन्ट इस PrivateFontCollection में जोड़ता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.text/privatefontcollection/addfontfile/
 ---
 ## PrivateFontCollection.AddFontFile method
 
-इसमें निर्दिष्ट फ़ाइल से एक फ़ॉन्ट जोड़ता हैPrivateFontCollection .
+निर्दिष्ट फ़ाइल से फ़ॉन्ट को इस PrivateFontCollection में जोड़ता है।
 
 ```csharp
 public void AddFontFile(string filename)
@@ -16,19 +16,19 @@ public void AddFontFile(string filename)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| filename | String | एString जिसमें जोड़ने के लिए फ़ॉन्ट का फ़ाइल नाम शामिल है। |
+| filename | String | एक स्ट्रिंग जिसमें जोड़ने वाले फ़ॉन्ट की फ़ाइल का नाम होता है। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | फ़ाइल का नाम शून्य या खाली नहीं होना चाहिए। |
-| FileNotFoundException | निर्दिष्ट फ़ॉन्ट समर्थित नहीं है या फ़ॉन्ट फ़ाइल नहीं मिल सकती है। |
+| ArgumentNullException | फ़ाइल नाम null या खाली नहीं होना चाहिए। |
+| FileNotFoundException | निर्दिष्ट फ़ॉन्ट समर्थित नहीं है या फ़ॉन्ट फ़ाइल नहीं मिल सकी। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PrivateFontCollection](../)
-* नाम स्थान [System.Drawing.Text](../../privatefontcollection/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

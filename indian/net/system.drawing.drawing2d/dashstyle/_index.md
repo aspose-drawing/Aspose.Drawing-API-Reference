@@ -1,14 +1,14 @@
 ---
-title: Enum DashStyle
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.DashStyle एनुम. के सथ खंच गई धरशय लइनं क शैल नर्दष्ट करत हैPen वस्तु.
+title: "एनम DashStyle"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.DashStyle एनम। Pen ऑब्जेक्ट से खींची गई डैश्ड लाइनों की शैली को निर्दिष्ट करता है।"
 type: docs
 weight: 220
 url: /hi/net/system.drawing.drawing2d/dashstyle/
 ---
 ## DashStyle enumeration
 
-के साथ खींची गई धराशायी लाइनों की शैली निर्दिष्ट करता हैPen वस्तु.
+Pen ऑब्जेक्ट से खींची गई डैश्ड लाइनों की शैली को निर्दिष्ट करता है।
 
 ```csharp
 public enum DashStyle
@@ -16,18 +16,18 @@ public enum DashStyle
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
 | Solid | `0` | एक ठोस रेखा निर्दिष्ट करता है। |
-| Dash | `1` | डैश वाली रेखा निर्दिष्ट करता है। |
-| Dot | `2` | बिंदुओं वाली एक रेखा निर्दिष्ट करता है। |
-| DashDot | `3` | डैश-डॉट. के दोहराए जाने वाले पैटर्न वाली रेखा को निर्दिष्ट करता है |
-| DashDotDot | `4` | डैश-डॉट-डॉट. के दोहराए जाने वाले पैटर्न वाली रेखा को निर्दिष्ट करता है |
+| Dash | `1` | डैश से बनी रेखा निर्दिष्ट करता है। |
+| Dot | `2` | डॉट्स से बनी रेखा निर्दिष्ट करता है। |
+| DashDot | `3` | डैश-डॉट के दोहराव वाले पैटर्न से बनी रेखा निर्दिष्ट करता है। |
+| DashDotDot | `4` | डैश-डॉट-डॉट के दोहराव वाले पैटर्न से बनी रेखा निर्दिष्ट करता है। |
 | Custom | `5` | उपयोगकर्ता-परिभाषित कस्टम डैश शैली निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

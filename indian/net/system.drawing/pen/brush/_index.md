@@ -1,24 +1,24 @@
 ---
-title: Pen.Brush
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen संपत्त. ब्रश प्रप्त करत है य सेट करत है ज इसक वशेषतओं क नर्धरत करत हैPen .
+title: "Pen.Brush"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen प्रॉपर्टी। इस Pen के गुणों को निर्धारित करने वाले Brush को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/pen/brush/
 ---
 ## Pen.Brush property
 
-ब्रश प्राप्त करता है या सेट करता है जो इसकी विशेषताओं को निर्धारित करता हैPen .
+इस Pen के गुणों को निर्धारित करने वाले ब्रश को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Brush Brush { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

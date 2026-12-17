@@ -1,28 +1,28 @@
 ---
-title: Pens.Chartreuse
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. चर्टरेज़ प्रप्त करत हैPen .
+title: "Pens.Chartreuse"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। चार्ट्रूज़ Pen प्राप्त करता है"
 type: docs
 weight: 150
 url: /hi/net/system.drawing/pens/chartreuse/
 ---
 ## Pens.Chartreuse property
 
-चार्टरेज़ प्राप्त करता हैPen .
+चार्ट्रूज़ पेन प्राप्त करता है।
 
 ```csharp
 public static Pen Chartreuse { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-चार्टरेसPen .
+यह चार्ट्रूज़ Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

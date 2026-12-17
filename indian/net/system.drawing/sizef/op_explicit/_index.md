@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Explicit
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. नर्दष्ट क परवर्तत करत हैSizeF एक के लएPointF .
+title: "SizeF.op_Explicit"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF method. निर्दिष्ट SizeF को PointF में परिवर्तित करता है."
 type: docs
 weight: 160
 url: /hi/net/system.drawing/sizef/op_explicit/
 ---
 ## SizeF Explicit operator
 
-निर्दिष्ट को परिवर्तित करता है[`SizeF`](../) एक के लिए[`PointF`](../../pointf/) .
+निर्दिष्ट [`SizeF`](../) को [`PointF`](../../pointf/) में परिवर्तित करता है.
 
 ```csharp
 public static explicit operator PointF(SizeF size)
@@ -16,17 +16,17 @@ public static explicit operator PointF(SizeF size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| size | SizeF | प्रकार का मान[`SizeF`](../). |
+| size | SizeF | [`SizeF`](../) प्रकार का Value. |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रकार का परिणाम[`PointF`](../../pointf/).
+[`PointF`](../../pointf/) प्रकार का Result.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

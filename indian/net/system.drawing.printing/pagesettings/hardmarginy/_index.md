@@ -1,27 +1,27 @@
 ---
-title: PageSettings.HardMarginY
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PageSettings संपत्त. पृष्ठ के शर्ष पर हर्ड मर्जन के एक इंच के सवें हस्से में वईनर्देशंक प्रप्त करत है
+title: "PageSettings.HardMarginY"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PageSettings प्रॉपर्टी। पृष्ठ के शीर्ष पर हार्ड मार्जिन के y-निर्देशांक को इंच के सैकड़ों हिस्सों में प्राप्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing.printing/pagesettings/hardmarginy/
 ---
 ## PageSettings.HardMarginY property
 
-पृष्ठ के शीर्ष पर हार्ड मार्जिन के एक इंच के सौवें हिस्से में वाई-निर्देशांक प्राप्त करता है।
+पृष्ठ के शीर्ष पर हार्ड मार्जिन का y-निर्देशांक, इंच के सैकड़ों हिस्सों में, प्राप्त करता है।
 
 ```csharp
 public float HardMarginY { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-वाई-निर्देशांक, एक इंच के सौवें हिस्से में, पृष्ठ के शीर्ष पर हार्ड मार्जिन का।
+पृष्ठ के शीर्ष पर हार्ड मार्जिन का y-निर्देशांक, इंच के सैकड़ों हिस्सों में।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PageSettings](../)
-* नाम स्थान [System.Drawing.Printing](../../pagesettings/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

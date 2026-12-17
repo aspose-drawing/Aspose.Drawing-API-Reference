@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.NextMarker
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPathIterator तरक. बढ़त हैGraphicsPathIteratorपथ में अगले मर्कर के लए और आउट पैरमटर के मध्यम से इंडेक्स प्ररंभ करें और इंडेक्स क रकें
+title: "GraphicsPathIterator.NextMarker"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPathIterator मेथड। GraphicsPathIterator को पाथ में अगले मार्कर तक बढ़ाता है और आउट पैरामीटर के माध्यम से प्रारंभ और समाप्ति इंडेक्स लौटाता है।"
 type: docs
 weight: 80
 url: /hi/net/system.drawing.drawing2d/graphicspathiterator/nextmarker/
 ---
 ## NextMarker(out int, out int) {#nextmarker}
 
-बढ़ाता है[`GraphicsPathIterator`](../)पथ में अगले मार्कर के लिए और [आउट] पैरामीटर के माध्यम से इंडेक्स प्रारंभ करें और इंडेक्स को रोकें।
+[`GraphicsPathIterator`](../) को पाथ में अगले मार्कर तक बढ़ाता है और [out] पैरामीटर के माध्यम से प्रारंभ और समाप्ति इंडेक्स लौटाता है।
 
 ```csharp
 public int NextMarker(out int startIndex, out int endIndex)
@@ -16,24 +16,24 @@ public int NextMarker(out int startIndex, out int endIndex)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| startIndex | Int32& | [बाहर] इस पैरामीटर को दिया गया पूर्णांक संदर्भ उस बिंदु का सूचकांक प्राप्त करता है जो उपपथ शुरू करता है। |
-| endIndex | Int32& | [बाहर] इस पैरामीटर को प्रदान किया गया पूर्णांक संदर्भ उस बिंदु का सूचकांक प्राप्त करता है जो उपपथ को समाप्त करता है जिससे स्टार्टइंडेक्स इंगित करता है। |
+| startIndex | Int32& | [out] इस पैरामीटर को प्रदान किया गया पूर्णांक संदर्भ उपपथ को शुरू करने वाले बिंदु का सूचकांक प्राप्त करता है. |
+| endIndex | Int32& | [out] इस पैरामीटर को प्रदान किया गया पूर्णांक संदर्भ उस बिंदु का सूचकांक प्राप्त करता है जो उस उपपथ को समाप्त करता है, जिसके लिए startIndex संकेत करता है. |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इस मार्कर और अगले के बीच अंकों की संख्या।
+इस मार्कर और अगले के बीच पॉइंट्स की संख्या।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## NextMarker(GraphicsPath) {#nextmarker_1}
 
-यह[`GraphicsPathIterator`](../) वस्तु में एक है[`GraphicsPath`](../../graphicspath/) इससे जुड़ी वस्तु। यह विधि संबद्ध को बढ़ाती है[`GraphicsPath`](../../graphicspath/) अपने पथ में अगले मार्कर पर और वर्तमान मार्कर और अगले मार्कर (या पथ के अंत) के बीच निहित सभी बिंदुओं को एक सेकंड में कॉपी करता है[`GraphicsPath`](../../graphicspath/) ऑब्जेक्ट पैरामीटर में पारित किया गया।
+यह [`GraphicsPathIterator`](../) ऑब्जेक्ट एक जुड़े हुए [`GraphicsPath`](../../graphicspath/) ऑब्जेक्ट को रखता है। यह मेथड जुड़े हुए [`GraphicsPath`](../../graphicspath/) को उसके पाथ में अगले मार्कर तक बढ़ाता है और वर्तमान मार्कर और अगले मार्कर (या पाथ के अंत) के बीच सभी पॉइंट्स को पैरामीटर में पास किए गए दूसरे [`GraphicsPath`](../../graphicspath/) ऑब्जेक्ट में कॉपी करता है।
 
 ```csharp
 public int NextMarker(GraphicsPath path)
@@ -41,17 +41,17 @@ public int NextMarker(GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | [`GraphicsPath`](../../graphicspath/) वह वस्तु जिस पर बिंदुओं की प्रतिलिपि बनाई जाएगी। |
+| path | GraphicsPath | वह [`GraphicsPath`](../../graphicspath/) ऑब्जेक्ट जिसमें पॉइंट्स कॉपी किए जाएंगे। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इस मार्कर और अगले के बीच अंकों की संख्या।
+इस मार्कर और अगले के बीच पॉइंट्स की संख्या।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../graphicspath/)
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

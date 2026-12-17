@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkKhaki
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. कल खक ह जत हैPen .
+title: "Pens.DarkKhaki"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. गहरा ख़ाकी Pen प्राप्त करता है"
 type: docs
 weight: 270
 url: /hi/net/system.drawing/pens/darkkhaki/
 ---
 ## Pens.DarkKhaki property
 
-काली खाकी हो जाती हैPen .
+गहरा खाकी पेन प्राप्त करता है।
 
 ```csharp
 public static Pen DarkKhaki { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-डार्क खाकीPen .
+यह गहरा ख़ाकी Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

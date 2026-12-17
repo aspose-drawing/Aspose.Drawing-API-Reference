@@ -1,14 +1,14 @@
 ---
-title: Rectangle.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. परक्षण करत है क क्य द हैंRectangle संरचनएं स्थन य आकर में भन्न हत हैं
+title: "Rectangle.op_Inequality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle method. परीक्षण करता है कि क्या दो Rectangle संरचनाएँ स्थान या आकार में भिन्न हैं"
 type: docs
 weight: 280
 url: /hi/net/system.drawing/rectangle/op_inequality/
 ---
 ## Rectangle Inequality operator
 
-परीक्षण करता है कि क्या दो हैंRectangle संरचनाएं स्थान या आकार में भिन्न होती हैं।
+जाँचता है कि दो Rectangle संरचनाओं का स्थान या आकार अलग है या नहीं।
 
 ```csharp
 public static bool operator !=(Rectangle left, Rectangle right)
@@ -16,17 +16,17 @@ public static bool operator !=(Rectangle left, Rectangle right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Rectangle | Rectangleसंरचना जो असमानता ऑपरेटर के बाईं ओर है। |
-| right | Rectangle | Rectangle संरचना जो असमानता ऑपरेटर के दाईं ओर है। |
+| बाएँ | Rectangle | असमता ऑपरेटर के बाएँ स्थित Rectangle संरचना। |
+| दाएँ | Rectangle | असमता ऑपरेटर के दाएँ स्थित Rectangle संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह ऑपरेटर रिटर्न करता है`सत्य` यदि दोनों में से कोई X, Y, चौड़ाई या ऊँचाई के गुण हैंRectangle संरचनाएं असमान हैं; अन्यथा`असत्य` .
+यदि दो Rectangle संरचनाओं के X, Y, Width या Height गुणों में से कोई भी असमान हो तो यह ऑपरेटर `true` लौटाता है; अन्यथा `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

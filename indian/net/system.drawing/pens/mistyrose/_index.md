@@ -1,28 +1,28 @@
 ---
-title: Pens.MistyRose
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. धुंधल गुलब ह जत हैPen .
+title: "Pens.MistyRose"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। मिस्टी रोज़ Pen प्राप्त करता है"
 type: docs
 weight: 930
 url: /hi/net/system.drawing/pens/mistyrose/
 ---
 ## Pens.MistyRose property
 
-धुंधला गुलाब हो जाता हैPen .
+धुंधली गुलाब Pen प्राप्त करता है।
 
 ```csharp
 public static Pen MistyRose { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-मिस्टी गुलाबPen .
+मिस्टी रोज़ Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

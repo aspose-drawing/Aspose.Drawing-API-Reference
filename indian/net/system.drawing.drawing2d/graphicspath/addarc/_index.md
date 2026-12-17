@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.AddArc
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. वर्तमन आकृत में एक अण्डकर चप जड़त है
+title: "GraphicsPath.AddArc"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। वर्तमान आकृति में एक दीर्घवृत्तीय आर्क जोड़ता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing.drawing2d/graphicspath/addarc/
 ---
 ## AddArc(RectangleF, float, float) {#addarc_1}
 
-वर्तमान आकृति में एक अण्डाकार चाप जोड़ता है।
+वर्तमान आकृति में एक दीर्घवृत्तीय चाप जोड़ता है।
 
 ```csharp
 public void AddArc(RectangleF rect, float startAngle, float sweepAngle)
@@ -16,22 +16,22 @@ public void AddArc(RectangleF rect, float startAngle, float sweepAngle)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | एक आयतF जो उस दीर्घवृत्त की आयताकार सीमा का प्रतिनिधित्व करता है जिससे चाप लिया जाता है। |
-| startAngle | Single | चाप का प्रारंभिक कोण, x-अक्ष से दक्षिणावर्त डिग्री में मापा जाता है। |
-| sweepAngle | Single | startAngle और चाप के अंत के बीच का कोण। |
+| rect | RectangleF | एक RectangleF जो उस दीर्घवृत्त की आयताकार सीमाओं का प्रतिनिधित्व करता है जिससे आर्क लिया गया है। |
+| startAngle | Single | आर्क का प्रारंभिक कोण, x-अक्ष से घड़ी की दिशा में डिग्री में मापा गया। |
+| sweepAngle | Single | startAngle और आर्क के अंत के बीच का कोण। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddArc(float, float, float, float, float, float) {#addarc}
 
-वर्तमान आकृति में एक अण्डाकार चाप जोड़ता है।
+वर्तमान आकृति में एक दीर्घवृत्तीय चाप जोड़ता है।
 
 ```csharp
 public void AddArc(float x, float y, float width, float height, float startAngle, float sweepAngle)
@@ -39,17 +39,17 @@ public void AddArc(float x, float y, float width, float height, float startAngle
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Single | एक्स समन्वय। |
-| y | Single | वाई समन्वय। |
-| width | Single | चौड़ाई। |
-| height | Single | ऊंचाई। |
-| startAngle | Single | प्रारंभ कोण। |
+| x | Single | x निर्देशांक। |
+| y | Single | y निर्देशांक। |
+| चौड़ाई | Single | चौड़ाई। |
+| ऊँचाई | Single | ऊँचाई। |
+| startAngle | Single | प्रारंभिक कोण। |
 | sweepAngle | Single | स्वीप कोण। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

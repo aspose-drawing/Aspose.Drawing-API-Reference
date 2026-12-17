@@ -1,64 +1,64 @@
 ---
-title: Struct SizeF
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.SizeF struct. फ्लटंगपइंट नंबरं क ऑर्डर क गई जड़ क स्टर करत है आमतर पर आयत क चड़ई और ऊंचई
+title: "संरचना SizeF"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.SizeF struct. आमतौर पर आयत की चौड़ाई और ऊँचाई को दर्शाने वाले फ्लोटिंग‑पॉइंट संख्याओं की क्रमबद्ध जोड़ी को संग्रहीत करता है।"
 type: docs
-weight: 1090
+weight: 1050
 url: /hi/net/system.drawing/sizef/
 ---
 ## SizeF structure
 
-फ्लोटिंग-पॉइंट नंबरों की ऑर्डर की गई जोड़ी को स्टोर करता है, आमतौर पर आयत की चौड़ाई और ऊंचाई।
+फ़्लोटिंग-पॉइंट संख्याओं की क्रमबद्ध जोड़ी संग्रहीत करता है, आमतौर पर आयत की चौड़ाई और ऊँचाई।
 
 ```csharp
 public struct SizeF : IEquatable<SizeF>
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [SizeF](sizef/#constructor_1)(PointF) | का एक नया उदाहरण प्रारंभ करता है`SizeF` संरचना. |
-| [SizeF](sizef/#constructor_2)(SizeF) | का एक नया उदाहरण प्रारंभ करता है`SizeF` संरचना. |
-| [SizeF](sizef/#constructor)(float, float) | निर्दिष्ट आयामों से आकारएफ संरचना का एक नया उदाहरण प्रारंभ करता है। |
+| [SizeF](sizef/#constructor_1)(PointF) | `SizeF` struct का नया उदाहरण आरंभ करता है। |
+| [SizeF](sizef/#constructor_2)(SizeF) | `SizeF` struct का नया उदाहरण आरंभ करता है। |
+| [SizeF](sizef/#constructor)(float, float) | निर्दिष्ट आयामों से SizeF संरचना का नया उदाहरण प्रारंभ करता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Height](../../system.drawing/sizef/height/) { get; set; } | इस साइजएफ संरचना के लंबवत घटक को प्राप्त या सेट करता है। |
-| [IsEmpty](../../system.drawing/sizef/isempty/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि क्या यहSizeF संरचना की चौड़ाई और ऊंचाई शून्य है. |
-| [Width](../../system.drawing/sizef/width/) { get; set; } | इस साइजएफ संरचना के क्षैतिज घटक को प्राप्त या सेट करता है। |
+| [Height](../../system.drawing/sizef/height/) { get; set; } | इस SizeF संरचना के ऊर्ध्वाधर घटक को प्राप्त करता है या सेट करता है। |
+| [IsEmpty](../../system.drawing/sizef/isempty/) { get; } | एक मान प्राप्त करता है जो दर्शाता है कि इस SizeF संरचना की चौड़ाई और ऊँचाई शून्य है या नहीं। |
+| [Width](../../system.drawing/sizef/width/) { get; set; } | इस SizeF संरचना के क्षैतिज घटक को प्राप्त करता है या सेट करता है। |
 
-## तरीकों
-
-| नाम | विवरण |
-| --- | --- |
-| static [Add](../../system.drawing/sizef/add/)(SizeF, SizeF) | एक की चौड़ाई और ऊंचाई जोड़ता हैSizeF दूसरे की चौड़ाई और ऊंचाई की संरचनाSizeF संरचना. |
-| static [Subtract](../../system.drawing/sizef/subtract/)(SizeF, SizeF) | एक की चौड़ाई और ऊंचाई घटाता हैSizeF दूसरे की चौड़ाई और ऊंचाई से संरचनाSizeF संरचना. |
-| override [Equals](../../system.drawing/sizef/equals/#equals_1)(object) | यह देखने के लिए परीक्षण करता है कि निर्दिष्ट वस्तु a है या नहींSizeF इसके समान आयामों वाली संरचनाSizeF संरचना. |
-| [Equals](../../system.drawing/sizef/equals/#equals)(SizeF) | परीक्षण करता है कि क्या अन्य`SizeF` संरचना का इसका आकार समान है`SizeF` संरचना. |
-| override [GetHashCode](../../system.drawing/sizef/gethashcode/)() | इसके लिए हैश कोड लौटाता हैSizeF संरचना. |
-| [ToPointF](../../system.drawing/sizef/topointf/)() | परिवर्तित करता है aSizeF ए के लिए संरचनाPointF संरचना. |
-| [ToSize](../../system.drawing/sizef/tosize/)() | परिवर्तित करता है aSizeF ए के लिए संरचनाSize संरचना. |
-| override [ToString](../../system.drawing/sizef/tostring/)() | इसकी विशेषताओं को परिवर्तित करता है`SizeF` एक मानव पठनीय स्ट्रिंग के लिए. |
-| [operator +](../../system.drawing/sizef/op_addition/) | एक की चौड़ाई और ऊंचाई जोड़ता हैSizeF दूसरे की चौड़ाई और ऊंचाई की संरचनाSizeF संरचना. |
-| [operator /](../../system.drawing/sizef/op_division/) | विभाजित करता है`SizeF` ए द्वाराSingle , उत्पादन`SizeF` . |
-| [operator ==](../../system.drawing/sizef/op_equality/) | परीक्षण करता है कि क्या दो हैंSizeF संरचनाएं बराबर हैं. |
-| [explicit operator](../../system.drawing/sizef/op_explicit/) | निर्दिष्ट को परिवर्तित करता है`SizeF` एक के लिए[`PointF`](../pointf/) . |
-| [operator !=](../../system.drawing/sizef/op_inequality/) | परीक्षण करता है कि क्या दो हैंSizeF संरचनाएं भिन्न हैं. |
-| [operator *](../../system.drawing/sizef/op_multiply/#op_multiply) | गुणा करता है`SizeF` ए द्वाराSingle , उत्पादन`SizeF` . (2 operators) |
-| [operator -](../../system.drawing/sizef/op_subtraction/) | एक की चौड़ाई और ऊंचाई घटाता हैSizeF दूसरे की चौड़ाई और ऊंचाई से संरचनाSizeF संरचना. |
-
-## खेत
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/sizef/empty/) | हो जाता हैSizeF संरचना जिसमें ए हैHeight औरWidth 0. का मान |
+| static [Add](../../system.drawing/sizef/add/)(SizeF, SizeF) | एक SizeF संरचना की चौड़ाई और ऊँचाई को दूसरी SizeF संरचना की चौड़ाई और ऊँचाई में जोड़ता है। |
+| static [Subtract](../../system.drawing/sizef/subtract/)(SizeF, SizeF) | एक SizeF संरचना की चौड़ाई और ऊँचाई को दूसरी SizeF संरचना की चौड़ाई और ऊँचाई से घटाता है। |
+| override [Equals](../../system.drawing/sizef/equals/#equals_1)(object) | जाँचता है कि निर्दिष्ट वस्तु इस SizeF संरचना के समान आयामों वाली SizeF संरचना है या नहीं। |
+| [Equals](../../system.drawing/sizef/equals/#equals)(SizeF) | जाँचता है कि अन्य `SizeF` संरचना का आकार इस `SizeF` संरचना के समान है या नहीं। |
+| override [GetHashCode](../../system.drawing/sizef/gethashcode/)() | इस SizeF संरचना के लिए एक हैश कोड लौटाता है। |
+| [ToPointF](../../system.drawing/sizef/topointf/)() | एक SizeF संरचना को PointF संरचना में परिवर्तित करता है। |
+| [ToSize](../../system.drawing/sizef/tosize/)() | एक SizeF संरचना को Size संरचना में परिवर्तित करता है। |
+| override [ToString](../../system.drawing/sizef/tostring/)() | इस `SizeF` के गुणों को मानव-पठनीय स्ट्रिंग में परिवर्तित करता है। |
+| [operator +](../../system.drawing/sizef/op_addition/) | एक SizeF संरचना की चौड़ाई और ऊँचाई को दूसरी SizeF संरचना की चौड़ाई और ऊँचाई में जोड़ता है। |
+| [operator /](../../system.drawing/sizef/op_division/) | `SizeF` को एक Single द्वारा विभाजित करके `SizeF` उत्पन्न करता है। |
+| [operator ==](../../system.drawing/sizef/op_equality/) | जाँचता है कि दो SizeF संरचनाएँ समान हैं या नहीं। |
+| [explicit operator](../../system.drawing/sizef/op_explicit/) | निर्दिष्ट `SizeF` को एक [`PointF`](../pointf/) में परिवर्तित करता है। |
+| [operator !=](../../system.drawing/sizef/op_inequality/) | जाँचता है कि दो SizeF संरचनाएँ अलग हैं या नहीं। |
+| [operator *](../../system.drawing/sizef/op_multiply/#op_multiply) | `SizeF` को एक Single से गुणा करके `SizeF` उत्पन्न करता है। (2 ऑपरेटर) |
+| [operator -](../../system.drawing/sizef/op_subtraction/) | एक SizeF संरचना की चौड़ाई और ऊँचाई को दूसरी SizeF संरचना की चौड़ाई और ऊँचाई से घटाता है। |
 
-### यह सभी देखें
+## Fields
 
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+| नाम | विवरण |
+| --- | --- |
+| static readonly [Empty](../../system.drawing/sizef/empty/) | एक SizeF संरचना प्राप्त करता है जिसकी ऊँचाई और चौड़ाई का मान 0 है। |
+
+### संबंधित देखें
+
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

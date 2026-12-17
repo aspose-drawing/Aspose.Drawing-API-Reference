@@ -1,28 +1,28 @@
 ---
-title: Pens.LightGoldenrodYellow
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. क हल्क सुनहर पल पल मलत हैPen .
+title: "Pens.LightGoldenrodYellow"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। हल्का सुनहरा पीला Pen प्राप्त करता है"
 type: docs
 weight: 670
 url: /hi/net/system.drawing/pens/lightgoldenrodyellow/
 ---
 ## Pens.LightGoldenrodYellow property
 
-को हल्का सुनहरा पीला पीला मिलता हैPen .
+लाइट गोल्डनरॉड येलो पेन प्राप्त करता है.
 
 ```csharp
 public static Pen LightGoldenrodYellow { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-हल्का सुनहरा पीलाPen .
+यह हल्का सुनहरा पीला Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

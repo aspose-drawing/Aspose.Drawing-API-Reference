@@ -1,27 +1,27 @@
 ---
-title: ColorPalette.Flags
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorPalette संपत्त. एक मन प्रप्त करत है ज नर्दष्ट करत है क रंगं क सरण में रंग जनकर क व्यख्य कैसे करें
+title: "ColorPalette.Flags"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorPalette प्रॉपर्टी। एक मान प्राप्त करता है जो रंगों की सरणी में रंग जानकारी की व्याख्या कैसे की जाए, यह निर्दिष्ट करता है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing.imaging/colorpalette/flags/
 ---
 ## ColorPalette.Flags property
 
-एक मान प्राप्त करता है जो निर्दिष्ट करता है कि रंगों की सरणी में रंग जानकारी की व्याख्या कैसे करें।
+रंगों की सरणी में रंग जानकारी की व्याख्या कैसे की जाए, यह निर्दिष्ट करने वाला मान प्राप्त करता है।
 
 ```csharp
 public int Flags { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-निम्नलिखित ध्वज मान मान्य हैं: 0x00000001 सरणी में रंग मानों में अल्फा जानकारी होती है। 0x00000002 सरणी में रंग ग्रेस्केल मान हैं।
+निम्नलिखित फ़्लैग मान मान्य हैं: 0x00000001 सरणी में रंग मान अल्फा जानकारी शामिल करते हैं। 0x00000002 सरणी में रंग ग्रेस्केल मान हैं। 0x00000004 सरणी में रंग हाफटोन मान हैं।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorPalette](../)
-* नाम स्थान [System.Drawing.Imaging](../../colorpalette/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colorpalette/)
+* assembly [Aspose.Drawing](../../../)
 
 

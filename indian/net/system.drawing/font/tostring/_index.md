@@ -1,27 +1,27 @@
 ---
-title: Font.ToString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font तरक. इसक एक मनवपठनय स्ट्रंग प्रतनधत्व देत हैFont .
+title: "Font.ToString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font मेथड। इस Font का मानव-पठनीय स्ट्रिंग प्रतिनिधित्व लौटाता है"
 type: docs
 weight: 230
 url: /hi/net/system.drawing/font/tostring/
 ---
 ## Font.ToString method
 
-इसका एक मानव-पठनीय स्ट्रिंग प्रतिनिधित्व देता हैFont .
+इस Font का मानव-पठनीय स्ट्रिंग प्रतिनिधित्व लौटाता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक स्ट्रिंग जो इसका प्रतिनिधित्व करती हैFont .
+एक स्ट्रिंग जो इस Font का प्रतिनिधित्व करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

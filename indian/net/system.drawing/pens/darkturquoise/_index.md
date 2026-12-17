@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkTurquoise
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. गहरे फ़रज़ रंग क ह जत हैPen .
+title: "Pens.DarkTurquoise"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। गहरा फ़िरोज़ा Pen प्राप्त करता है"
 type: docs
 weight: 370
 url: /hi/net/system.drawing/pens/darkturquoise/
 ---
 ## Pens.DarkTurquoise property
 
-गहरे फ़िरोज़ा रंग का हो जाता हैPen .
+गहरा फ़िरोज़ा पेन प्राप्त करता है।
 
 ```csharp
 public static Pen DarkTurquoise { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-डार्क फ़िरोज़ाPen .
+यह गहरा फ़िरोज़ा Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

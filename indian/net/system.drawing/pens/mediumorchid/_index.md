@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumOrchid
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. मध्यम आर्कड प्रप्त करत हैPen .
+title: "Pens.MediumOrchid"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। मध्यम ऑर्चिड Pen प्राप्त करता है"
 type: docs
 weight: 840
 url: /hi/net/system.drawing/pens/mediumorchid/
 ---
 ## Pens.MediumOrchid property
 
-मध्यम आर्किड प्राप्त करता हैPen .
+मीडियम ऑर्चिड पेन प्राप्त करता है.
 
 ```csharp
 public static Pen MediumOrchid { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-मध्यम आर्किडPen .
+यह मध्यम ऑर्चिड Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

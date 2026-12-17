@@ -1,14 +1,14 @@
 ---
-title: Graphics.RotateTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. नर्दष्ट रटेशन क इसके रूपंतरण मैट्रक्स पर लगू करत हैGraphics .
+title: "Graphics.RotateTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics विधि। इस Graphics के ट्रांसफ़ॉर्मेशन मैट्रिक्स पर निर्दिष्ट घूर्णन लागू करती है।"
 type: docs
 weight: 680
 url: /hi/net/system.drawing/graphics/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-निर्दिष्ट रोटेशन को इसके रूपांतरण मैट्रिक्स पर लागू करता हैGraphics .
+निर्दिष्ट घूर्णन को इस Graphics के परिवर्तन मैट्रिक्स पर लागू करता है।
 
 ```csharp
 public void RotateTransform(float angle)
@@ -16,19 +16,19 @@ public void RotateTransform(float angle)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| angle | Single | डिग्री में रोटेशन का कोण। |
+| angle | Single | डिग्री में घूर्णन का कोण। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-निर्दिष्ट रोटेशन को इसके रूपांतरण मैट्रिक्स पर लागू करता हैGraphics निर्दिष्ट क्रम में.
+निर्दिष्ट क्रम में इस Graphics के परिवर्तन मैट्रिक्स पर निर्दिष्ट घूर्णन को लागू करता है।
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
@@ -36,14 +36,14 @@ public void RotateTransform(float angle, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| angle | Single | डिग्री में रोटेशन का कोण। |
-| order | MatrixOrder | के सदस्यMatrixOrder गणना जो निर्दिष्ट करती है कि रोटेशन संलग्न है या मैट्रिक्स परिवर्तन के लिए पूर्वनिर्धारित है। |
+| angle | Single | डिग्री में घूर्णन का कोण। |
+| order | MatrixOrder | MatrixOrder enumeration का सदस्य जो निर्धारित करता है कि घूर्णन मैट्रिक्स ट्रांसफ़ॉर्मेशन में जोड़ दिया जाए या पहले से मौजूद में जोड़ा जाए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

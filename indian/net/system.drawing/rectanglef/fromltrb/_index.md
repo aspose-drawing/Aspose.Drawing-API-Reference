@@ -1,14 +1,14 @@
 ---
-title: RectangleF.FromLTRB
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. नर्दष्ट स्थनं पर ऊपरबएं कने और नचलेदएं कने के सथ एक आयतएफ संरचन बनत है
+title: "RectangleF.FromLTRB"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF मेथड। निर्दिष्ट स्थानों पर ऊपरी-बाएँ और निचले-दाएँ कोने के साथ एक RectangleF स्ट्रक्चर बनाता है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/rectanglef/fromltrb/
 ---
 ## RectangleF.FromLTRB method
 
-निर्दिष्ट स्थानों पर ऊपरी-बाएं कोने और निचले-दाएं कोने के साथ एक आयतएफ संरचना बनाता है।
+निर्दिष्ट स्थानों पर ऊपरी‑बाएँ कोना और निचले‑दाएँ कोने के साथ एक RectangleF संरचना बनाता है।
 
 ```csharp
 public static RectangleF FromLTRB(float left, float top, float right, float bottom)
@@ -16,19 +16,19 @@ public static RectangleF FromLTRB(float left, float top, float right, float bott
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Single | आयताकार क्षेत्र के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| top | Single | आयताकार क्षेत्र के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| right | Single | आयताकार क्षेत्र के निचले-दाएं कोने का x-निर्देशांक। |
-| bottom | Single | आयताकार क्षेत्र के निचले-दाएं कोने का y-निर्देशांक। |
+| बाएँ | Single | आयताकार क्षेत्र के ऊपरी-बाएँ कोने का x-निर्देशांक। |
+| ऊपर | Single | आयताकार क्षेत्र के ऊपरी-बाएँ कोने का y-निर्देशांक। |
+| दाएँ | Single | आयताकार क्षेत्र के निचले-दाएँ कोने का x-निर्देशांक। |
+| नीचे | Single | आयताकार क्षेत्र के निचले-दाएँ कोने का y-निर्देशांक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-नया RectangleF जिसे यह विधि बनाती है।
+यह विधि द्वारा बनाई गई नई RectangleF।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

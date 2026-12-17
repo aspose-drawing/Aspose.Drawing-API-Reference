@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.SetBlendTriangularShape
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: LinearGradientBrush तरक. बच के रंग के सथ एक रेखय ग्रेडएंट बनत है और दनं सरं पर एक ह रंग के लए एक रैखक फलऑफ़ बनत है
+title: "LinearGradientBrush.SetBlendTriangularShape"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "LinearGradientBrush मेथड। केंद्र रंग के साथ एक रैखिक ग्रेडिएंट बनाता है और दोनों सिरों पर एकल रंग तक रैखिक फ़ॉलऑफ़ करता है।"
 type: docs
 weight: 140
 url: /hi/net/system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/
 ---
 ## SetBlendTriangularShape(float) {#setblendtriangularshape}
 
-बीच के रंग के साथ एक रेखीय ग्रेडिएंट बनाता है और दोनों सिरों पर एक ही रंग के लिए एक रैखिक फॉलऑफ़ बनाता है।
+एक रैखिक ग्रेडिएंट बनाता है जिसमें मध्य रंग और दोनों सिरों पर एकल रंग तक रैखिक फॉलऑफ़ होता है।
 
 ```csharp
 public void SetBlendTriangularShape(float focus)
@@ -16,19 +16,19 @@ public void SetBlendTriangularShape(float focus)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| focus | Single | 0 से 1 तक का मान जो ग्रेडिएंट के केंद्र को निर्दिष्ट करता है (वह बिंदु जहां ग्रेडिएंट केवल अंतिम रंग से बना होता है)। |
+| focus | Single | 0 से 1 के बीच का मान जो ग्रेडिएंट के केंद्र को निर्दिष्ट करता है (वह बिंदु जहाँ ग्रेडिएंट केवल समाप्ति रंग से बना होता है)। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetBlendTriangularShape(float, float) {#setblendtriangularshape_1}
 
-बीच के रंग के साथ एक रेखीय ग्रेडिएंट बनाता है और दोनों सिरों पर एक ही रंग के लिए एक रैखिक फॉलऑफ़ बनाता है।
+एक रैखिक ग्रेडिएंट बनाता है जिसमें मध्य रंग और दोनों सिरों पर एकल रंग तक रैखिक फॉलऑफ़ होता है।
 
 ```csharp
 public void SetBlendTriangularShape(float focus, float scale)
@@ -36,13 +36,13 @@ public void SetBlendTriangularShape(float focus, float scale)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| focus | Single | 0 से 1 तक का मान जो ग्रेडिएंट के केंद्र को निर्दिष्ट करता है (वह बिंदु जहां ग्रेडिएंट केवल अंतिम रंग से बना होता है)। |
-| scale | Single | से 1 तक का एक मान जो निर्दिष्ट करता है कि रंग कितनी तेजी से शुरुआती color से शुरू होते हैं*focus* (अंतिम रंग) |
+| focus | Single | 0 से 1 के बीच का मान जो ग्रेडिएंट के केंद्र को निर्दिष्ट करता है (वह बिंदु जहाँ ग्रेडिएंट केवल समाप्ति रंग से बना होता है)। |
+| scale | Single | 0 से 1 तक का मान जो यह निर्दिष्ट करता है कि प्रारंभिक रंग से *focus* (समाप्ति रंग) तक रंग कितनी तेज़ी से फ़ॉलऑफ़ होते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

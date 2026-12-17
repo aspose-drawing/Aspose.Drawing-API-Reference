@@ -1,24 +1,24 @@
 ---
-title: MetafileHeader.Bounds
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: MetafileHeader संपत्त. ह जत हैRectangle ज संबंधत क समत करत हैMetafile .
+title: "MetafileHeader.Bounds"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "MetafileHeader प्रॉपर्टी। संबंधित Metafile को सीमित करने वाला एक Rectangle प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.imaging/metafileheader/bounds/
 ---
 ## MetafileHeader.Bounds property
 
-हो जाता है[`Rectangle`](../../../system.drawing/rectangle/) जो संबंधित को सीमित करता है[`Metafile`](../../metafile/) .
+संबंधित [`Metafile`](../../metafile/) को सीमित करने वाला एक [`Rectangle`](../../../system.drawing/rectangle/) प्राप्त करता है।
 
 ```csharp
 public Rectangle Bounds { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [MetafileHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafileheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

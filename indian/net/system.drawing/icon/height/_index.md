@@ -1,27 +1,27 @@
 ---
-title: Icon.Height
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Icon संपत्त. इसक ऊंचई प्रप्त करत हैIcon .
+title: "Icon.Height"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Icon प्रॉपर्टी। इस Icon की ऊँचाई प्राप्त करता है"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/icon/height/
 ---
 ## Icon.Height property
 
-इसकी ऊंचाई प्राप्त करता हैIcon .
+इस Icon की ऊँचाई प्राप्त करता है।
 
 ```csharp
 public int Height { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-इसकी ऊंचाईIcon .
+इस Icon की ऊँचाई।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

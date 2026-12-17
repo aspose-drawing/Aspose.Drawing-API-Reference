@@ -1,24 +1,24 @@
 ---
-title: SystemFonts.CaptionFont
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemFonts संपत्त. ह जत हैFont जसक उपयग windows. के टइटल बर में टेक्स्ट प्रदर्शत करने के लए कय जत है
+title: "SystemFonts.CaptionFont"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemFonts प्रॉपर्टी। एक फ़ॉन्ट प्राप्त करता है जो विंडोज़ की टाइटल बार में टेक्स्ट प्रदर्शित करने के लिए उपयोग किया जाता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/systemfonts/captionfont/
 ---
 ## SystemFonts.CaptionFont property
 
-हो जाता हैFont जिसका उपयोग windows. के टाइटल बार में टेक्स्ट प्रदर्शित करने के लिए किया जाता है
+विंडोज़ की टाइटल बार में टेक्स्ट प्रदर्शित करने के लिए उपयोग किए जाने वाले फ़ॉन्ट को प्राप्त करता है।
 
 ```csharp
 public static Font CaptionFont { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* नाम स्थान [System.Drawing](../../systemfonts/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

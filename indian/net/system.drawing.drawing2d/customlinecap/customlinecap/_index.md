@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap.CustomLineCap
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CustomLineCap नर्मत. क एक नय उदहरण प्ररंभ करत हैCustomLineCap वर्ग नर्दष्ट रूपरेख के सथ और भरें.
+title: "CustomLineCap.CustomLineCap"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CustomLineCap कंस्ट्रक्टर। निर्दिष्ट रूपरेखा और भराव के साथ CustomLineCap क्लास का एक नया उदाहरण आरंभ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/customlinecap/customlinecap/
 ---
 ## CustomLineCap(GraphicsPath, GraphicsPath) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`CustomLineCap`](../) वर्ग निर्दिष्ट रूपरेखा के साथ और भरें.
+निर्दिष्ट रूपरेखा और भराव के साथ [`CustomLineCap`](../) क्लास का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath)
@@ -16,21 +16,21 @@ public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fillPath | GraphicsPath | एGraphicsPath ऑब्जेक्ट जो कस्टम कैप के लिए भरण को परिभाषित करता है। |
-| strokePath | GraphicsPath | एGraphicsPath ऑब्जेक्ट जो कस्टम कैप की रूपरेखा को परिभाषित करता है। |
+| fillPath | GraphicsPath | एक GraphicsPath ऑब्जेक्ट जो कस्टम कैप के भराव को परिभाषित करता है। |
+| strokePath | GraphicsPath | एक GraphicsPath ऑब्जेक्ट जो कस्टम कैप की रूपरेखा को परिभाषित करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../graphicspath/)
 * class [CustomLineCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../customlinecap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CustomLineCap(GraphicsPath, GraphicsPath, LineCap) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`CustomLineCap`](../) वर्ग निर्दिष्ट मौजूदा सेLineCap निर्दिष्ट रूपरेखा के साथ गणना और भरें.
+निर्दिष्ट मौजूदा LineCap एन्‍युमरेशन से निर्दिष्ट रूपरेखा और भराव के साथ [`CustomLineCap`](../) क्लास का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap baseCap)
@@ -38,23 +38,23 @@ public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap bas
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fillPath | GraphicsPath | एGraphicsPath ऑब्जेक्ट जो कस्टम कैप के लिए भरण को परिभाषित करता है। |
-| strokePath | GraphicsPath | एGraphicsPath ऑब्जेक्ट जो कस्टम कैप की रूपरेखा को परिभाषित करता है। |
-| baseCap | LineCap | लाइन कैप जिससे कस्टम कैप बनाना है। |
+| fillPath | GraphicsPath | एक GraphicsPath ऑब्जेक्ट जो कस्टम कैप के भराव को परिभाषित करता है। |
+| strokePath | GraphicsPath | एक GraphicsPath ऑब्जेक्ट जो कस्टम कैप की रूपरेखा को परिभाषित करता है। |
+| baseCap | LineCap | कस्टम कैप बनाने के लिए उपयोग किया जाने वाला लाइन कैप। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../graphicspath/)
 * enum [LineCap](../../linecap/)
 * class [CustomLineCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../customlinecap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CustomLineCap(GraphicsPath, GraphicsPath, LineCap, float) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`CustomLineCap`](../) वर्ग निर्दिष्ट मौजूदा सेLineCap निर्दिष्ट रूपरेखा, भरण और इनसेट के साथ गणना.
+निर्दिष्ट मौजूदा LineCap एन्‍युमरेशन से निर्दिष्ट रूपरेखा, भराव और इनसेट के साथ [`CustomLineCap`](../) क्लास का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap baseCap, 
@@ -63,17 +63,17 @@ public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap bas
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fillPath | GraphicsPath | एGraphicsPath ऑब्जेक्ट जो कस्टम कैप के लिए भरण को परिभाषित करता है। |
-| strokePath | GraphicsPath | एGraphicsPath ऑब्जेक्ट जो कस्टम कैप की रूपरेखा को परिभाषित करता है। |
-| baseCap | LineCap | लाइन कैप जिससे कस्टम कैप बनाना है। |
-| baseInset | Single | टोपी और रेखा के बीच की दूरी। |
+| fillPath | GraphicsPath | एक GraphicsPath ऑब्जेक्ट जो कस्टम कैप के भराव को परिभाषित करता है। |
+| strokePath | GraphicsPath | एक GraphicsPath ऑब्जेक्ट जो कस्टम कैप की रूपरेखा को परिभाषित करता है। |
+| baseCap | LineCap | कस्टम कैप बनाने के लिए उपयोग किया जाने वाला लाइन कैप। |
+| baseInset | Single | कैप और लाइन के बीच की दूरी। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../graphicspath/)
 * enum [LineCap](../../linecap/)
 * class [CustomLineCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../customlinecap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

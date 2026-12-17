@@ -1,14 +1,14 @@
 ---
-title: CharacterRange.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CharacterRange तरक. यह इंगत करने वल मन प्रप्त करत है क यह ऑब्जेक्ट नर्दष्ट ऑब्जेक्ट के बरबर है य नहं
+title: "CharacterRange.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CharacterRange मेथड। एक मान प्राप्त करता है जो दर्शाता है कि यह ऑब्जेक्ट निर्दिष्ट ऑब्जेक्ट के बराबर है या नहीं।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/characterrange/equals/
 ---
 ## CharacterRange.Equals method
 
-यह इंगित करने वाला मान प्राप्त करता है कि यह ऑब्जेक्ट निर्दिष्ट ऑब्जेक्ट के बराबर है या नहीं।
+एक मान प्राप्त करता है जो दर्शाता है कि यह ऑब्जेक्ट निर्दिष्ट ऑब्जेक्ट के बराबर है या नहीं।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,16 +16,16 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | समानता के लिए तुलना की जाने वाली वस्तु .. |
+| ऑब्जेक्ट | Object | समानता के लिए तुलना करने वाला ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`सत्य` निर्दिष्ट वस्तु को इंगित करने के लिए इस उदाहरण के समान प्रथम और लंबाई मान के साथ एक उदाहरण है; अन्यथा,`असत्य` .
+`true` यह दर्शाने के लिए कि निर्दिष्ट ऑब्जेक्ट इस इंस्टेंस के समान First और Length मान वाला एक उदाहरण है; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [CharacterRange](../)
-* नाम स्थान [System.Drawing](../../characterrange/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

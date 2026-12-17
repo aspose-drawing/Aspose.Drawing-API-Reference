@@ -1,28 +1,28 @@
 ---
-title: Pens.HotPink
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. गर्म गुलब ह जत हैPen .
+title: "Pens.HotPink"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. गर्म गुलाबी पेन प्राप्त करता है."
 type: docs
 weight: 550
 url: /hi/net/system.drawing/pens/hotpink/
 ---
 ## Pens.HotPink property
 
-गर्म गुलाबी हो जाता हैPen .
+हॉट पिंक पेन प्राप्त करता है।
 
 ```csharp
 public static Pen HotPink { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-गर्म गुलाबीPen .
+यह गर्म गुलाबी पेन.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

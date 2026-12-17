@@ -1,28 +1,28 @@
 ---
-title: Pens.Firebrick
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. फयरब्रक प्रप्त करत हैPen .
+title: "Pens.Firebrick"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है यह फायरब्रिक पेन"
 type: docs
 weight: 430
 url: /hi/net/system.drawing/pens/firebrick/
 ---
 ## Pens.Firebrick property
 
-फायरब्रिक प्राप्त करता हैPen .
+फ़ायरब्रिक पेन प्राप्त करता है।
 
 ```csharp
 public static Pen Firebrick { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-फायरब्रिकPen .
+यह फायरब्रिक पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

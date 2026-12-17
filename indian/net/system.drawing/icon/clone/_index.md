@@ -1,27 +1,27 @@
 ---
-title: Icon.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Icon तरक. क्लन करत हैIcon  डुप्लकेट इमेज बनन.
+title: "Icon.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Icon मेथड। Icon को क्लोन करके एक डुप्लिकेट इमेज बनाता है"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/icon/clone/
 ---
 ## Icon.Clone method
 
-क्लोन करता हैIcon , डुप्लीकेट इमेज बनाना.
+Icon को क्लोन करता है, एक डुप्लिकेट छवि बनाते हुए।
 
 ```csharp
 public object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक वस्तु जिसे कास्ट किया जा सकता हैIcon .
+एक ऑब्जेक्ट जिसे Icon में कास्ट किया जा सकता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../)
-* नाम स्थान [System.Drawing](../../icon/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

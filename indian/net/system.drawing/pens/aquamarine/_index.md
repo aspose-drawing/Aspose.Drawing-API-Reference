@@ -1,28 +1,28 @@
 ---
-title: Pens.Aquamarine
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. एक्वमरन प्रप्त करत हैPen .
+title: "Pens.Aquamarine"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है एक्वामरीन पेन"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/pens/aquamarine/
 ---
 ## Pens.Aquamarine property
 
-एक्वामरीन प्राप्त करता हैPen .
+aquamarine पेन प्राप्त करता है।
 
 ```csharp
 public static Pen Aquamarine { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एक्वामरीनPen .
+यह एक्वामरीन पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

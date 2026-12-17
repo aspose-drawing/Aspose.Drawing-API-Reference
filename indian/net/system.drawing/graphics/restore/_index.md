@@ -1,14 +1,14 @@
 ---
-title: Graphics.Restore
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. इसक स्थत क पुनर्स्थपत करत हैGraphics एक द्वर प्रतनधत्व रज्य के लएGraphicsState .
+title: "Graphics.Restore"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। इस Graphics की स्थिति को GraphicsState द्वारा प्रतिनिधित्व की गई स्थिति में पुनर्स्थापित करता है।"
 type: docs
 weight: 670
 url: /hi/net/system.drawing/graphics/restore/
 ---
 ## Graphics.Restore method
 
-इसकी स्थिति को पुनर्स्थापित करता है[`Graphics`](../) एक द्वारा प्रतिनिधित्व राज्य के लिए[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+इस [`Graphics`](../) की स्थिति को [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) द्वारा प्रतिनिधित्व की गई स्थिति में पुनर्स्थापित करता है।
 
 ```csharp
 public void Restore(GraphicsState gstate)
@@ -16,13 +16,13 @@ public void Restore(GraphicsState gstate)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| gstate | GraphicsState | गस्टेट। |
+| gstate | GraphicsState | gstate। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

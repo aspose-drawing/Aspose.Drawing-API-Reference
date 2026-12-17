@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmf
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: MetafileHeader तरक. एक मन लटत है ज इंगत करत है क संबंधत है य नहंMetafile Windows उन्नत मेटफ़इल स्वरूप में है.
+title: "MetafileHeader.IsEmf"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "MetafileHeader मेथड। यह एक मान लौटाता है जो दर्शाता है कि संबंधित Metafile विंडोज़ एन्हांस्ड मेटाफाइल फ़ॉर्मेट में है या नहीं।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing.imaging/metafileheader/isemf/
 ---
 ## MetafileHeader.IsEmf method
 
-एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../../metafile/) Windows उन्नत मेटाफ़ाइल स्वरूप में है.
+एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../../metafile/) विंडोज़ एन्हांस्ड मेटाफाइल फ़ॉर्मेट में है या नहीं।
 
 ```csharp
 public bool IsEmf()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सही है अगर संबद्ध है[`Metafile`](../../metafile/) विंडोज एन्हांस्ड मेटाफाइल फॉर्मेट में है; अन्यथा झूठा।
+यदि संबंधित [`Metafile`](../../metafile/) विंडोज़ एन्हांस्ड मेटाफाइल फ़ॉर्मेट में है तो true; अन्यथा false.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetafileHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafileheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Graphics.FromImage
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. नर्दष्ट छव से एक नय ग्रफक्स बनत है
+title: "Graphics.FromImage"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics विधि। निर्दिष्ट Image से एक नया Graphics बनाती है।"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/graphics/fromimage/
 ---
 ## Graphics.FromImage method
 
-निर्दिष्ट छवि से एक नया ग्राफिक्स बनाता है।
+निर्दिष्ट इमेज से नया ग्राफ़िक्स बनाता है।
 
 ```csharp
 public static Graphics FromImage(Image image)
@@ -16,17 +16,17 @@ public static Graphics FromImage(Image image)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | वह चित्र जिससे नया ग्राफ़िक्स बनाना है. |
+| image | Image | Image जिससे नया Graphics बनाया जाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-निर्दिष्ट छवि के लिए एक नया ग्राफिक्स।
+निर्दिष्ट Image के लिए नया Graphics।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

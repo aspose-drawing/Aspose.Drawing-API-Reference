@@ -1,56 +1,56 @@
 ---
-title: Class EncoderParameter
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.EncoderParameter कक्ष. एक छव एन्कडर के लए मन य मनं क सरण पस करने के लए प्रयुक्त हत है
+title: "क्लास EncoderParameter"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.EncoderParameter क्लास। इमेज एन्कोडर को एक मान या मानों की एरे पास करने के लिए उपयोग की जाती है।"
 type: docs
-weight: 700
+weight: 690
 url: /hi/net/system.drawing.imaging/encoderparameter/
 ---
 ## EncoderParameter class
 
-एक छवि एन्कोडर के लिए मान, या मानों की सरणी पास करने के लिए प्रयुक्त होता है।
+इमेज एन्कोडर को मान या मानों की एरे पास करने के लिए उपयोग किया जाता है।
 
 ```csharp
 public sealed class EncoderParameter : IDisposable
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [EncoderParameter](encoderparameter/#constructor)(Encoder, byte) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter` निर्दिष्ट के साथ वर्गEncoder object और एक अहस्ताक्षरित 8-बिट पूर्णांक। सेट करता हैValueType संपत्ति सेValueTypeByte , और सेट करता हैNumberOfValues गुण 1. |
-| [EncoderParameter](encoderparameter/#constructor_2)(Encoder, byte[]) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और अहस्ताक्षरित 8-बिट पूर्णांकों की एक सरणी। सेट करता हैValueType संपत्ति कोValueTypeByte , और सेट करता हैNumberOfValues सरणी में तत्वों की संख्या के लिए गुण। |
-| [EncoderParameter](encoderparameter/#constructor_11)(Encoder, long) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और एक 64-बिट पूर्णांक। सेट करता हैValueType संपत्ति सेValueTypeLong (32 बिट), और the सेट करता हैNumberOfValues संपत्ति 1. |
-| [EncoderParameter](encoderparameter/#constructor_13)(Encoder, long[]) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और 64-बिट पूर्णांकों की एक सरणी। सेट करता हैValueType संपत्ति कोValueTypeLong (32-बिट), और set theNumberOfValues सरणी में तत्वों की संख्या के लिए गुण। |
-| [EncoderParameter](encoderparameter/#constructor_4)(Encoder, short) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और एक, 16-बिट पूर्णांक। सेट करता हैValueType संपत्ति सेValueTypeShort , और सेट करता हैNumberOfValues गुण 1. |
-| [EncoderParameter](encoderparameter/#constructor_5)(Encoder, short[]) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder ऑब्जेक्ट और 16-बिट पूर्णांकों की एक सरणी। सेट करता हैValueType संपत्ति कोValueTypeShort , और the सेट करता हैNumberOfValues सरणी में तत्वों की संख्या के लिए गुण। |
-| [EncoderParameter](encoderparameter/#constructor_15)(Encoder, string) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और एक वर्ण स्ट्रिंग। स्ट्रिंग को से पहले एक अशक्त-समाप्त ASCII स्ट्रिंग में परिवर्तित कर दिया जाता है, जिसमें इसे संग्रहीत किया जाता हैEncoderParameter वस्तु। सेट करता हैValueType संपत्ति कोValueTypeAscii , और सेट NumberOfValues NULL टर्मिनेटर सहित ASCII स्ट्रिंग की लंबाई की संपत्ति। |
-| [EncoderParameter](encoderparameter/#constructor_1)(Encoder, byte, bool) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और एक 8-बिट मान। सेट करता हैValueType संपत्ति सेValueTypeUndefined याValueTypeByte , और सेट करता हैNumberOfValues संपत्ति 1. |
-| [EncoderParameter](encoderparameter/#constructor_3)(Encoder, byte[], bool) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और बाइट्स की एक सरणी। सेट करता हैValueType संपत्ति कोValueTypeUndefined या ValueTypeByte , और सेट करता हैNumberOfValues सरणी में तत्वों की संख्या के लिए गुण. |
-| [EncoderParameter](encoderparameter/#constructor_6)(Encoder, int, int) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoderऑब्जेक्ट और 32-बिट पूर्णांकों की एक जोड़ी। पूर्णांकों की जोड़ी एक अंश का प्रतिनिधित्व करती है, पहला पूर्णांक अंश है, और दूसरा पूर्णांक भाजक है। सेट करता हैValueType संपत्ति कोValueTypeRational , और सेट करता हैNumberOfValues संपत्ति 1. |
-| [EncoderParameter](encoderparameter/#constructor_9)(Encoder, int[], int[]) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और 32-बिट पूर्णांकों की दो सरणियाँ। दो सरणियाँ भिन्नों की एक सरणी का प्रतिनिधित्व करती हैं। सेट करता हैValueType संपत्ति कोValueTypeRational , और सेट करता हैNumberOfValuesमें तत्वों की संख्या के लिए संपत्ति*numerator* सरणी, जो तत्वों की संख्या के समान होनी चाहिए*denominator* सरणी। |
-| [EncoderParameter](encoderparameter/#constructor_12)(Encoder, long, long) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder ऑब्जेक्ट और 64-बिट पूर्णांकों की एक जोड़ी। पूर्णांकों की जोड़ी पूर्णांकों की एक श्रेणी का प्रतिनिधित्व करती है, पहला पूर्णांक श्रेणी में सबसे छोटी संख्या है, और दूसरा पूर्णांक श्रेणी में सबसे बड़ी संख्या है। सेट करता हैValueType संपत्ति कोValueTypeLongRange , और सेट करता हैNumberOfValues संपत्ति 1. |
-| [EncoderParameter](encoderparameter/#constructor_14)(Encoder, long[], long[]) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और 64-बिट पूर्णांकों की दो सरणियाँ। दो सरणियाँ एक सरणी पूर्णांक श्रेणियों का प्रतिनिधित्व करती हैं। सेट करता हैValueType संपत्ति कोValueTypeLongRange , और सेट करता हैNumberOfValuesमें तत्वों की संख्या के लिए संपत्ति*rangebegin* सरणी, जो तत्वों की संख्या के समान होनी चाहिए*rangeend* सरणी. |
-| [EncoderParameter](encoderparameter/#constructor_7)(Encoder, int, int, int) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder ऑब्जेक्ट और तीन पूर्णांक जो मानों की संख्या निर्दिष्ट करते हैं, मानों का डेटा प्रकार, और इसमें संग्रहीत मानों के लिए सूचकEncoderParameter वस्तु. |
-| [EncoderParameter](encoderparameter/#constructor_8)(Encoder, int, int, int, int) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder ऑब्जेक्ट और चार, 32-बिट पूर्णांक। चार पूर्णांक भिन्नों की एक श्रेणी का प्रतिनिधित्व करते हैं। पहले दो पूर्णांक सीमा में सबसे छोटे अंश का प्रतिनिधित्व करते हैं, और शेष दो पूर्णांक सीमा के सबसे बड़े अंश का प्रतिनिधित्व करते हैं। सेट करता हैValueType संपत्ति to ValueTypeRationalRange , और सेट NumberOfValues संपत्ति 1. |
-| [EncoderParameter](encoderparameter/#constructor_10)(Encoder, int[], int[], int[], int[]) | का एक नया उदाहरण प्रारंभ करता है`EncoderParameter`निर्दिष्ट के साथ वर्गEncoder वस्तु और 32-बिट पूर्णांकों की चार सरणियाँ। चार सरणियाँ एक सरणी परिमेय श्रेणी का प्रतिनिधित्व करती हैं।ValueType संपत्ति कोValueTypeRationalRange , और सेट करता हैNumberOfValues गुण in तत्वों की संख्या के लिए*numerator1* सरणी, जो अन्य तीन सरणियों में तत्वों की संख्या के समान होनी चाहिए। |
+| [EncoderParameter](encoderparameter/#constructor)(Encoder, byte) | `EncoderParameter` क्लास का नया इंस्टेंस निर्दिष्ट Encoder ऑब्जेक्ट और एक अनसाइनड 8-बिट इन्टेजर के साथ इनिशियलाइज़ करता है। ValueType प्रॉपर्टी को ValueTypeByte सेट करता है, और NumberOfValues प्रॉपर्टी को 1 सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_2)(Encoder, byte[]) | `EncoderParameter` क्लास का नया इंस्टेंस निर्दिष्ट Encoder ऑब्जेक्ट और अनसाइनड 8-बिट इन्टेजर्स की एरे के साथ इनिशियलाइज़ करता है। ValueType प्रॉपर्टी को ValueTypeByte सेट करता है, और NumberOfValues प्रॉपर्टी को एरे में तत्वों की संख्या के बराबर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_11)(Encoder, long) | `EncoderParameter` क्लास का नया इंस्टेंस निर्दिष्ट Encoder ऑब्जेक्ट और एक 64-बिट इन्टेजर के साथ इनिशियलाइज़ करता है। ValueType प्रॉपर्टी को ValueTypeLong (32 बिट) सेट करता है, और NumberOfValues प्रॉपर्टी को 1 सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_13)(Encoder, long[]) | निर्दिष्ट Encoder ऑब्जेक्ट और 64-बिट पूर्णांक की एक सरणी के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। ValueType प्रॉपर्टी को ValueTypeLong (32-बिट) पर सेट करता है, और NumberOfValues प्रॉपर्टी को सरणी में तत्वों की संख्या पर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_4)(Encoder, short) | निर्दिष्ट Encoder ऑब्जेक्ट और एक 16-बिट पूर्णांक के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। ValueType प्रॉपर्टी को ValueTypeShort पर सेट करता है, और NumberOfValues प्रॉपर्टी को 1 पर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_5)(Encoder, short[]) | निर्दिष्ट Encoder ऑब्जेक्ट और 16-बिट पूर्णांकों की एक सरणी के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। ValueType प्रॉपर्टी को ValueTypeShort पर सेट करता है, और NumberOfValues प्रॉपर्टी को सरणी में तत्वों की संख्या पर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_15)(Encoder, string) | निर्दिष्ट Encoder ऑब्जेक्ट और एक कैरेक्टर स्ट्रिंग के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। स्ट्रिंग को EncoderParameter ऑब्जेक्ट में संग्रहीत करने से पहले एक null‑terminated ASCII स्ट्रिंग में परिवर्तित किया जाता है। ValueType प्रॉपर्टी को ValueTypeAscii पर सेट करता है, और NumberOfValues प्रॉपर्टी को ASCII स्ट्रिंग की लंबाई (NULL टर्मिनेटर सहित) पर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_1)(Encoder, byte, bool) | निर्दिष्ट Encoder ऑब्जेक्ट और एक 8-बिट मान के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। ValueType प्रॉपर्टी को ValueTypeUndefined या ValueTypeByte पर सेट करता है, और NumberOfValues प्रॉपर्टी को 1 पर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_3)(Encoder, byte[], bool) | निर्दिष्ट Encoder ऑब्जेक्ट और बाइट्स की एक सरणी के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। ValueType प्रॉपर्टी को ValueTypeUndefined या ValueTypeByte पर सेट करता है, और NumberOfValues प्रॉपर्टी को सरणी में तत्वों की संख्या पर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_6)(Encoder, int, int) | निर्दिष्ट Encoder ऑब्जेक्ट और दो 32-बिट पूर्णांकों की जोड़ी के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। यह पूर्णांकों की जोड़ी एक भिन्न को दर्शाती है, पहला पूर्णांक अंश (न्यूमेरटर) है, और दूसरा पूर्णांक हर (डिनॉमिनेटर) है। ValueType प्रॉपर्टी को ValueTypeRational पर सेट करता है, और NumberOfValues प्रॉपर्टी को 1 पर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_9)(Encoder, int[], int[]) | निर्दिष्ट Encoder ऑब्जेक्ट और दो 32-बिट पूर्णांकों की सरणियों के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। ये दो सरणियाँ भिन्नों की एक सरणी को दर्शाती हैं। ValueType प्रॉपर्टी को ValueTypeRational पर सेट करता है, और NumberOfValues प्रॉपर्टी को *numerator* सरणी में तत्वों की संख्या पर सेट करता है, जो *denominator* सरणी में तत्वों की संख्या के बराबर होना चाहिए। |
+| [EncoderParameter](encoderparameter/#constructor_12)(Encoder, long, long) | निर्दिष्ट Encoder ऑब्जेक्ट और दो 64-बिट पूर्णांकों की जोड़ी के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। यह पूर्णांकों की जोड़ी एक पूर्णांक रेंज को दर्शाती है, पहला पूर्णांक रेंज में सबसे छोटा संख्या है, और दूसरा पूर्णांक रेंज में सबसे बड़ी संख्या है। ValueType प्रॉपर्टी को ValueTypeLongRange पर सेट करता है, और NumberOfValues प्रॉपर्टी को 1 पर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_14)(Encoder, long[], long[]) | निर्दिष्ट Encoder ऑब्जेक्ट और दो 64-बिट पूर्णांकों की सरणियों के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। ये दो सरणियाँ पूर्णांक रेंजों की एक सरणी को दर्शाती हैं। ValueType प्रॉपर्टी को ValueTypeLongRange पर सेट करता है, और NumberOfValues प्रॉपर्टी को *rangebegin* सरणी में तत्वों की संख्या पर सेट करता है, जो *rangeend* सरणी में तत्वों की संख्या के बराबर होना चाहिए। |
+| [EncoderParameter](encoderparameter/#constructor_7)(Encoder, int, int, int) | निर्दिष्ट Encoder ऑब्जेक्ट और तीन पूर्णांकों के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है, जो मानों की संख्या, मानों का डेटा प्रकार, और EncoderParameter ऑब्जेक्ट में संग्रहीत मानों के पॉइंटर को निर्दिष्ट करते हैं। |
+| [EncoderParameter](encoderparameter/#constructor_8)(Encoder, int, int, int, int) | निर्दिष्ट Encoder ऑब्जेक्ट और चार 32-बिट पूर्णांकों के साथ `EncoderParameter` क्लास की नई इंस्टेंस को आरंभ करता है। ये चार पूर्णांक भिन्नों की एक रेंज को दर्शाते हैं। पहले दो पूर्णांक रेंज में सबसे छोटा भिन्न दर्शाते हैं, और शेष दो पूर्णांक रेंज में सबसे बड़ा भिन्न दर्शाते हैं। ValueType प्रॉपर्टी को ValueTypeRationalRange पर सेट करता है, और NumberOfValues प्रॉपर्टी को 1 पर सेट करता है। |
+| [EncoderParameter](encoderparameter/#constructor_10)(Encoder, int[], int[], int[], int[]) | निर्दिष्ट Encoder ऑब्जेक्ट और 32-बिट पूर्णांकों के चार एरे के साथ `EncoderParameter` क्लास का नया उदाहरण आरंभ करता है। ये चार एरे एक एरे रैशनल रेंजेज़ का प्रतिनिधित्व करते हैं। एक रैशनल रेंज न्यूनतम अंश मान से अधिकतम अंश मान तक के सभी भिन्नों का सेट है। ValueType प्रॉपर्टी को ValueTypeRationalRange पर सेट करता है, और NumberOfValues प्रॉपर्टी को *numerator1* एरे में तत्वों की संख्या पर सेट करता है, जो अन्य तीन एरे में तत्वों की संख्या के समान होना चाहिए। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Encoder](../../system.drawing.imaging/encoderparameter/encoder/) { get; set; } | हो जाता है या सेट करता हैEncoder इससे जुड़ी वस्तुEncoderParameter वस्तु. Encoder ऑब्जेक्ट वैश्विक रूप से अद्वितीय पहचानकर्ता (GUID) को समाहित करता है जो श्रेणी निर्दिष्ट करता है (उदाहरण के लिएQuality ,ColorDepth , याCompression ) इसमें संग्रहीत पैरामीटर काEncoderParameter वस्तु. |
-| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues/) { get; } | इसमें संग्रहीत मानों की सरणी में तत्वों की संख्या प्राप्त करता हैEncoderParameter वस्तु. |
+| [Encoder](../../system.drawing.imaging/encoderparameter/encoder/) { get; set; } | इस EncoderParameter ऑब्जेक्ट से संबंधित Encoder ऑब्जेक्ट को प्राप्त करता है या सेट करता है। Encoder ऑब्जेक्ट वैश्विक रूप से अद्वितीय पहचानकर्ता (GUID) को समाहित करता है जो इस EncoderParameter ऑब्जेक्ट में संग्रहीत पैरामीटर की श्रेणी (उदाहरण के लिए Quality, ColorDepth, या Compression) को निर्दिष्ट करता है। |
+| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues/) { get; } | इस EncoderParameter ऑब्जेक्ट में संग्रहीत मानों के एरे में तत्वों की संख्या प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameter/dispose/)() | इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैEncoderParameter वस्तु. |
+| [Dispose](../../system.drawing.imaging/encoderparameter/dispose/)() | इस EncoderParameter ऑब्जेक्ट द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

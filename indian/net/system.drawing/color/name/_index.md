@@ -1,23 +1,23 @@
 ---
-title: Color.Name
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. इसक नम मलत हैColor .
+title: "Color.Name"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color property. इस Color का नाम प्राप्त करता है"
 type: docs
 weight: 1530
 url: /hi/net/system.drawing/color/name/
 ---
 ## Color.Name property
 
-इसका नाम मिलता हैColor .
+इस Color का नाम प्राप्त करता है।
 
 ```csharp
 public string Name { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

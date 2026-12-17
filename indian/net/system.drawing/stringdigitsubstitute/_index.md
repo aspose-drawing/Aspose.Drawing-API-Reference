@@ -1,14 +1,14 @@
 ---
-title: Enum StringDigitSubstitute
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.StringDigitSubstitute एनुम. दStringDigitSubstitute गणन नर्दष्ट करत है क उपयगकर्त के लकेल य भष के अनुसर स्ट्रंग में digit क कैसे प्रतस्थपत कय जए
+title: "Enum StringDigitSubstitute"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.StringDigitSubstitute enum. StringDigitSubstitute एन्यूमरेशन यह निर्दिष्ट करता है कि उपयोगकर्ता के लोकेल या भाषा के अनुसार स्ट्रिंग में अंकों को कैसे बदलना है।"
 type: docs
-weight: 1120
+weight: 1080
 url: /hi/net/system.drawing/stringdigitsubstitute/
 ---
 ## StringDigitSubstitute enumeration
 
-दStringDigitSubstitute गणना निर्दिष्ट करती है कि उपयोगकर्ता के लोकेल या भाषा के अनुसार स्ट्रिंग में digit को कैसे प्रतिस्थापित किया जाए।
+StringDigitSubstitute एन्यूमरेशन यह निर्दिष्ट करता है कि उपयोगकर्ता के लोकेल या भाषा के अनुसार स्ट्रिंग में अंकों को कैसे प्रतिस्थापित किया जाए।
 
 ```csharp
 public enum StringDigitSubstitute
@@ -16,16 +16,16 @@ public enum StringDigitSubstitute
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| User | `0` | उपयोगकर्ता परिभाषित प्रतिस्थापन योजना निर्दिष्ट करता है। |
-| None | `1` | प्रतिस्थापन अक्षम करने के लिए निर्दिष्ट करता है। |
-| National | `2` | प्रतिस्थापन अंक निर्दिष्ट करता है जो उपयोगकर्ता के लोकेल की आधिकारिक राष्ट्रीय भाषा से मेल खाता है। |
-| Traditional | `3` | उन प्रतिस्थापन अंकों को निर्दिष्ट करता है जो उपयोगकर्ता की मूल लिपि या भाषा के अनुरूप होते हैं, जो उपयोगकर्ता के लोकेल की आधिकारिक राष्ट्रीय भाषा से भिन्न हो सकते हैं। |
+| User | `0` | एक उपयोगकर्ता-परिभाषित प्रतिस्थापन योजना निर्दिष्ट करता है। |
+| None | `1` | प्रतिस्थापनों को अक्षम करने के लिए निर्दिष्ट करता है। |
+| National | `2` | उपयोगकर्ता के locale की आधिकारिक राष्ट्रीय भाषा के अनुरूप प्रतिस्थापन अंकों को निर्दिष्ट करता है। |
+| Traditional | `3` | उपयोगकर्ता की मूल लिपि या भाषा के अनुरूप प्रतिस्थापन अंकों को निर्दिष्ट करता है, जो उपयोगकर्ता के locale की आधिकारिक राष्ट्रीय भाषा से अलग हो सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

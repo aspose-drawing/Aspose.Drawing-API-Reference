@@ -1,14 +1,14 @@
 ---
-title: Region.Exclude
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. इसे अपडेट करत हैRegion इसके इंटरयर क केवल वह हस्स शमल करने के लए ज नर्दष्ट के सथ प्रतच्छेद नहं करत हैRectangleF संरचन.
+title: "Region.Exclude"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। इस Region को केवल उसके आंतरिक भाग के उस हिस्से को रखने के लिए अपडेट करता है जो निर्दिष्ट RectangleF संरचना के साथ प्रतिच्छेद नहीं करता।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/region/exclude/
 ---
 ## Exclude(RectangleF) {#exclude_2}
 
-इसे अपडेट करता हैRegion इसके इंटीरियर का केवल वह हिस्सा शामिल करने के लिए जो निर्दिष्ट के साथ प्रतिच्छेद नहीं करता हैRectangleF संरचना.
+इस Region को अपडेट करता है ताकि इसमें केवल उसका वह अंदरूनी भाग शामिल हो जो निर्दिष्ट RectangleF संरचना के साथ प्रतिच्छेद नहीं करता।
 
 ```csharp
 public void Exclude(RectangleF rect)
@@ -16,20 +16,20 @@ public void Exclude(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF इससे बाहर करने के लिए संरचनाRegion. |
+| rect | RectangleF | इस Region से बाहर करने के लिए RectangleF संरचना। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Rectangle) {#exclude_1}
 
-इसे अपडेट करता हैRegion इसके आंतरिक भाग का केवल वह भाग शामिल करने के लिए जो निर्दिष्ट के साथ को प्रतिच्छेद नहीं करता हैRectangle संरचना.
+इस Region को अपडेट करता है ताकि इसमें केवल उसका वह अंदरूनी भाग शामिल हो जो निर्दिष्ट Rectangle संरचना के साथ प्रतिच्छेद नहीं करता।
 
 ```csharp
 public void Exclude(Rectangle rect)
@@ -37,20 +37,20 @@ public void Exclude(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle इससे बाहर करने के लिए संरचनाRegion. |
+| rect | Rectangle | इस Region से बाहर करने के लिए Rectangle संरचना। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(GraphicsPath) {#exclude}
 
-इसे अपडेट करता हैRegion इसके इंटीरियर का केवल वह हिस्सा शामिल करने के लिए जो निर्दिष्ट के साथ प्रतिच्छेद नहीं करता हैGraphicsPath .
+इस Region को अपडेट करता है ताकि इसमें केवल उसका वह अंदरूनी भाग शामिल हो जो निर्दिष्ट GraphicsPath के साथ प्रतिच्छेद नहीं करता।
 
 ```csharp
 public void Exclude(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Exclude(GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | GraphicsPath इससे बाहर करने के लिएRegion. |
+| path | GraphicsPath | इस Region से बाहर करने के लिए GraphicsPath। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Region) {#exclude_3}
 
-इसे अपडेट करता हैRegion इसके आंतरिक भाग का केवल वह भाग शामिल करने के लिए जो निर्दिष्ट के साथ को प्रतिच्छेद नहीं करता हैRegion .
+इस Region को अपडेट करता है ताकि इसमें केवल उसका वह अंदरूनी भाग शामिल हो जो निर्दिष्ट Region के साथ प्रतिच्छेद नहीं करता।
 
 ```csharp
 public void Exclude(Region region)
@@ -79,12 +79,12 @@ public void Exclude(Region region)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| region | Region | Region इससे बाहर करने के लिएRegion. |
+| region | Region | इस Region से बाहर करने के लिए Region। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

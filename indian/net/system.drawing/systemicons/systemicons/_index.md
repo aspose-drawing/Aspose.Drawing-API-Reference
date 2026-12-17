@@ -1,7 +1,7 @@
 ---
-title: SystemIcons.SystemIcons
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemIcons नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "SystemIcons.SystemIcons"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemIcons कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/systemicons/systemicons/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing/systemicons/systemicons/
 public SystemIcons()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [SystemIcons](../)
-* नाम स्थान [System.Drawing](../../systemicons/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

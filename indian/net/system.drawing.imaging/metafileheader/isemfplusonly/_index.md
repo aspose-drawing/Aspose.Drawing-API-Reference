@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmfPlusOnly
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: MetafileHeader तरक. एक मन लटत है ज इंगत करत है क संबंधत है य नहंMetafile समर्थन करत है केवल वंडज एन्हंस्ड मेटफइल प्लस प्ररूप
+title: "MetafileHeader.IsEmfPlusOnly"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "MetafileHeader मेथड। यह एक मान लौटाता है जो दर्शाता है कि संबंधित Metafile केवल विंडोज़ एन्हांस्ड मेटाफाइल प्लस फ़ॉर्मेट का समर्थन करता है या नहीं।"
 type: docs
 weight: 160
 url: /hi/net/system.drawing.imaging/metafileheader/isemfplusonly/
 ---
 ## MetafileHeader.IsEmfPlusOnly method
 
-एक मान लौटाता है जो इंगित करता है कि संबंधित है या नहीं[`Metafile`](../../metafile/) समर्थन करता है केवल विंडोज एन्हांस्ड मेटाफाइल प्लस प्रारूप।
+एक मान लौटाता है जो दर्शाता है कि संबंधित [`Metafile`](../../metafile/) केवल विंडोज़ एन्हांस्ड मेटाफाइल प्लस फ़ॉर्मेट का समर्थन करता है या नहीं।
 
 ```csharp
 public bool IsEmfPlusOnly()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है अगर संबद्ध है[`Metafile`](../../metafile/) केवल विंडोज एन्हांस्ड मेटाफाइल प्लस फॉर्मेट का समर्थन करता है; अन्यथा, गलत।
+यदि संबंधित [`Metafile`](../../metafile/) केवल विंडोज़ एन्हांस्ड मेटाफाइल प्लस फ़ॉर्मेट का समर्थन करता है तो true; अन्यथा false.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [MetafileHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafileheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

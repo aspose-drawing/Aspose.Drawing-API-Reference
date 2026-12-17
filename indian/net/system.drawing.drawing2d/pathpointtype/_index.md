@@ -1,14 +1,14 @@
 ---
-title: Enum PathPointType
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.PathPointType एनुम. बंदु के प्रकर क नर्दष्ट करत हैGraphicsPath वस्तु.
+title: "Enum PathPointType"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.PathPointType enum. GraphicsPath वस्तु में बिंदु के प्रकार को निर्दिष्ट करता है।"
 type: docs
-weight: 410
+weight: 400
 url: /hi/net/system.drawing.drawing2d/pathpointtype/
 ---
 ## PathPointType enumeration
 
-बिंदु के प्रकार को निर्दिष्ट करता हैGraphicsPath वस्तु.
+GraphicsPath ऑब्जेक्ट में बिंदु के प्रकार को निर्दिष्ट करता है।
 
 ```csharp
 public enum PathPointType
@@ -16,20 +16,20 @@ public enum PathPointType
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Start | `0` | का शुरुआती बिंदुGraphicsPath वस्तु. |
+| Start | `0` | GraphicsPath ऑब्जेक्ट का प्रारंभिक बिंदु। |
 | Line | `1` | एक रेखा खंड। |
-| Bezier | `3` | एक डिफ़ॉल्ट बेजियर वक्र. |
-| PathTypeMask | `7` | एक मुखौटा बिंदु। |
-| DashMode | `16` | संबंधित खंड डैश किया गया है। |
-| PathMarker | `32` | एक पथ चिह्नक. |
-| CloseSubpath | `128` | एक उपपथ का समापन बिंदु। |
-| Bezier3 | `3` | एक घन बेज़ियर वक्र. |
+| Bezier | `3` | एक डिफ़ॉल्ट Bézier वक्र। |
+| PathTypeMask | `7` | एक मास्क बिंदु। |
+| DashMode | `16` | संबंधित खंड डैश्ड है। |
+| PathMarker | `32` | एक पाथ मार्कर। |
+| CloseSubpath | `128` | सबपाथ का अंत बिंदु। |
+| Bezier3 | `3` | एक क्यूबिक Bézier वक्र। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

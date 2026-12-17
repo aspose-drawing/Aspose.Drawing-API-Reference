@@ -1,14 +1,14 @@
 ---
-title: Color.FromArgb
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color तरक. एक बनत हैColor 32बट ARGB मन से संरचन.
+title: "Color.FromArgb"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color मेथड। एक Color संरचना को 32bit ARGB मान से बनाता है"
 type: docs
 weight: 1430
 url: /hi/net/system.drawing/color/fromargb/
 ---
 ## FromArgb(int) {#fromargb}
 
-एक बनाता हैColor 32-बिट ARGB मान से संरचना.
+32-बिट ARGB मान से एक Color संरचना बनाता है।
 
 ```csharp
 public static Color FromArgb(int argb)
@@ -18,21 +18,21 @@ public static Color FromArgb(int argb)
 | --- | --- | --- |
 | argb | Int32 | 32-बिट ARGB मान निर्दिष्ट करने वाला मान। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Color संरचना जो यह विधि बनाती है।
+यह मेथड द्वारा बनाई गई Color संरचना।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, Color) {#fromargb_3}
 
-एक बनाता हैColor निर्दिष्ट से संरचनाColorसंरचना, लेकिन नए निर्दिष्ट अल्फा मान के साथ। यद्यपि यह विधि 32-बिट मान को अल्फा मान के लिए पारित करने की अनुमति देती है, मान 8 बिट्स तक सीमित है।
+निर्दिष्ट Color संरचना से, लेकिन नए निर्दिष्ट अल्फा मान के साथ, एक Color संरचना बनाता है। यद्यपि यह मेथड अल्फा मान के लिए 32-बिट मान पास करने की अनुमति देता है, मान 8 बिट तक सीमित रहता है।
 
 ```csharp
 public static Color FromArgb(int alpha, Color baseColor)
@@ -40,24 +40,24 @@ public static Color FromArgb(int alpha, Color baseColor)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| alpha | Int32 | नए के लिए अल्फा मानColor. मान्य मान 0 से 255 हैं। |
-| baseColor | Color | Color जिससे नया बनाना हैColor. |
+| alpha | Int32 | नए Color के लिए अल्फा मान। मान्य मान 0 से 255 तक हैं। |
+| baseColor | Color | जिस Color से नया Color बनाया जाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Color कि यह विधि बनाती है।
+इस विधि द्वारा निर्मित Color।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int) {#fromargb_1}
 
-एक बनाता हैColor निर्दिष्ट 8-बिट रंग मानों (लाल, हरा और नीला) से संरचना। प्रत्येक घटक का मान 8 बिट तक सीमित है.
+निर्दिष्ट 8-बिट रंग मानों (लाल, हरा, और नीला) से एक Color संरचना बनाता है। अल्फा मान स्वचालित रूप से 255 (पूरी तरह अपारदर्शी) होता है। यद्यपि यह मेथड प्रत्येक रंग घटक के लिए 32-बिट मान पास करने की अनुमति देता है, प्रत्येक घटक का मान 8 बिट तक सीमित रहता है।
 
 ```csharp
 public static Color FromArgb(int red, int green, int blue)
@@ -65,25 +65,25 @@ public static Color FromArgb(int red, int green, int blue)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| red | Int32 | नए के लिए लाल घटक मानColor. मान्य मान 0 से 255 हैं। |
-| green | Int32 | नए के लिए हरा घटक मानColor. मान्य मान 0 से 255 हैं। |
-| blue | Int32 | नए के लिए नीला घटक मानColor. मान्य मान 0 से 255 हैं। |
+| लाल | Int32 | नए Color के लाल घटक का मान। मान्य मान 0 से 255 तक हैं। |
+| हरा | Int32 | नए Color के हरे घटक का मान। मान्य मान 0 से 255 तक हैं। |
+| नीला | Int32 | नए Color के नीले घटक का मान। मान्य मान 0 से 255 तक हैं। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Color कि यह विधि बनाती है।
+इस विधि द्वारा निर्मित Color।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int, int) {#fromargb_2}
 
-चार एआरजीबी घटक (अल्फा, लाल, हरा और नीला) मानों से रंग संरचना बनाता है। हालांकि यह विधि प्रत्येक घटक के लिए 32-बिट मान पारित करने की अनुमति देती है, प्रत्येक घटक का मान 8 बिट्स तक सीमित है .
+चार ARGB घटकों (अल्फा, लाल, हरा, और नीला) के मानों से एक Color संरचना बनाता है। यद्यपि यह मेथड प्रत्येक घटक के लिए 32-बिट मान पास करने की अनुमति देता है, प्रत्येक घटक का मान 8 बिट तक सीमित है।
 
 ```csharp
 public static Color FromArgb(int alpha, int red, int green, int blue)
@@ -91,19 +91,19 @@ public static Color FromArgb(int alpha, int red, int green, int blue)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| alpha | Int32 | अल्फा घटक। मान्य मान 0 से 255 हैं। |
-| red | Int32 | लाल घटक। मान्य मान 0 से 255 हैं। |
-| green | Int32 | हरा घटक। मान्य मान 0 से 255 हैं। |
-| blue | Int32 | नीला घटक। मान्य मान 0 से 255 हैं। |
+| alpha | Int32 | अल्फा घटक। मान्य मान 0 से 255 तक हैं। |
+| लाल | Int32 | लाल घटक। मान्य मान 0 से 255 तक हैं। |
+| हरा | Int32 | हरा घटक। मान्य मान 0 से 255 तक हैं। |
+| नीला | Int32 | नीला घटक। मान्य मान 0 से 255 तक हैं। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-वह रंग जो इस विधि से बनता है।
+इस विधि द्वारा निर्मित Color।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

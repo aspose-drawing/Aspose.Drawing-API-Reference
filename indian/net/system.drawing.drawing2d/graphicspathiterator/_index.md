@@ -1,50 +1,50 @@
 ---
-title: Class GraphicsPathIterator
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.GraphicsPathIterator कक्ष. में उपपथ के मध्यम से पुनरवृत करने क क्षमत प्रदन करत हैGraphicsPath और प्रत्येक उपपथ में नहत आकृतयं के प्रकरं क परक्षण करें यह वर्ग इनहेरट नहं कय ज सकत है
+title: "क्लास GraphicsPathIterator"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.GraphicsPathIterator क्लास। यह GraphicsPath में उप-पाथों के माध्यम से इटरेट करने और प्रत्येक उप-पाथ में मौजूद आकारों के प्रकारों का परीक्षण करने की क्षमता प्रदान करता है। यह क्लास विरासत में नहीं ली जा सकती।"
 type: docs
 weight: 270
 url: /hi/net/system.drawing.drawing2d/graphicspathiterator/
 ---
 ## GraphicsPathIterator class
 
-में उपपथ के माध्यम से पुनरावृति करने की क्षमता प्रदान करता हैGraphicsPath और प्रत्येक उपपथ में निहित आकृतियों के प्रकारों का परीक्षण करें। यह वर्ग इनहेरिट नहीं किया जा सकता है।
+GraphicsPath में उपपथों के माध्यम से इटरेट करने और प्रत्येक उपपथ में मौजूद आकारों के प्रकारों का परीक्षण करने की क्षमता प्रदान करता है। यह क्लास विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class GraphicsPathIterator : IDisposable
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [GraphicsPathIterator](graphicspathiterator/)(GraphicsPath) | का एक नया उदाहरण प्रारंभ करता है`GraphicsPathIterator` वर्ग. |
+| [GraphicsPathIterator](graphicspathiterator/)(GraphicsPath) | `GraphicsPathIterator` क्लास का एक नया इंस्टेंस प्रारंभ करता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
 | [Count](../../system.drawing.drawing2d/graphicspathiterator/count/) { get; } | पथ में बिंदुओं की संख्या प्राप्त करता है। |
-| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount/) { get; } | पथ में उपपथों की संख्या प्राप्त करता है। |
+| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount/) { get; } | पथ में उपमार्गों की संख्या प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata/)(ref PointF[], ref byte[], int, int) | संबंधित के ग्राफ़िक्सपाथ.पाथपॉइंट्स गुण और ग्राफ़िक्सपाथ.पाथटाइप्स गुण arrays की प्रतिलिपि बनाता है[`GraphicsPath`](../graphicspath/) दो निर्दिष्ट सरणियों में। |
-| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose/)() | अप्रबंधित संसाधनों को मुक्त करने, जारी करने या रीसेट करने से संबंधित एप्लिकेशन-परिभाषित कार्य करता है। |
-| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate/)(ref PointF[], ref byte[]) | संबंधित के ग्राफ़िक्सपाथ.पाथपॉइंट्स गुण और ग्राफ़िक्सपाथ.पाथटाइप्स गुण arrays की प्रतिलिपि बनाता है[`GraphicsPath`](../graphicspath/) दो निर्दिष्ट सरणियों में। |
-| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve/)() | इंगित करता है कि इससे जुड़ा पथ है या नहीं`GraphicsPathIterator` एक वक्र है. |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker_1)(GraphicsPath) | यह`GraphicsPathIterator` वस्तु में एक है[`GraphicsPath`](../graphicspath/) इससे जुड़ी वस्तु। यह विधि संबद्ध को बढ़ाती है[`GraphicsPath`](../graphicspath/) अपने पथ में अगले मार्कर पर और वर्तमान मार्कर और अगले मार्कर (या पथ के अंत) के बीच निहित सभी बिंदुओं को एक सेकंड में कॉपी करता है[`GraphicsPath`](../graphicspath/) ऑब्जेक्ट पैरामीटर में पारित किया गया। |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker)(out int, out int) | बढ़ाता है`GraphicsPathIterator`पथ में अगले मार्कर के लिए और [आउट] पैरामीटर के माध्यम से इंडेक्स प्रारंभ करें और इंडेक्स को रोकें। |
-| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype/)(out byte, out int, out int) | डेटा बिंदुओं के अगले समूह का आरंभिक सूचकांक और अंतिम सूचकांक प्राप्त करता है जो सभी एक ही प्रकार के होते हैं। |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath_1)(GraphicsPath, out bool) | इसके संबंधित पथ से अगला आंकड़ा (उपपथ) प्राप्त करता है`GraphicsPathIterator` . |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath)(out int, out int, out bool) | चलता है`GraphicsPathIterator` पथ में अगले उपपथ के लिए। अगले उपपथ का प्रारंभ अनुक्रमणिका और अंत अनुक्रमणिका [आउट] पैरामीटर में समाहित हैं। |
-| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind/)() | इसे रिवाइंड करता है`GraphicsPathIterator` इसके संबद्ध पथ की शुरुआत के लिए। |
+| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata/)(ref PointF[], ref byte[], int, int) | संबंधित [`GraphicsPath`](../graphicspath/) की GraphicsPath.PathPoints प्रॉपर्टी और GraphicsPath.PathTypes प्रॉपर्टी एरे को दो निर्दिष्ट एरे में कॉपी करता है। |
+| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose/)() | अनुप्रयोग-परिभाषित कार्यों को निष्पादित करता है जो अनमैनेज्ड संसाधनों को मुक्त करने, जारी करने या रीसेट करने से संबंधित होते हैं। |
+| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate/)(ref PointF[], ref byte[]) | संबंधित [`GraphicsPath`](../graphicspath/) की GraphicsPath.PathPoints प्रॉपर्टी और GraphicsPath.PathTypes प्रॉपर्टी एरे को दो निर्दिष्ट एरे में कॉपी करता है। |
+| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve/)() | यह संकेत देता है कि इस `GraphicsPathIterator` से जुड़ा पाथ एक कर्व शामिल करता है या नहीं। |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker_1)(GraphicsPath) | इस `GraphicsPathIterator` ऑब्जेक्ट के साथ एक [`GraphicsPath`](../graphicspath/) ऑब्जेक्ट जुड़ा हुआ है। यह मेथड संबंधित [`GraphicsPath`](../graphicspath/) को उसके पाथ में अगले मार्कर तक बढ़ाता है और वर्तमान मार्कर और अगले मार्कर (या पाथ के अंत) के बीच मौजूद सभी बिंदुओं को पैरामीटर में पास किए गए दूसरे [`GraphicsPath`](../graphicspath/) ऑब्जेक्ट में कॉपी करता है। |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker)(out int, out int) | Increments the `GraphicsPathIterator` को पथ में अगले मार्कर तक बढ़ाता है और [out] पैरामीटर के माध्यम से प्रारंभ और समाप्ति सूचकांक लौटाता है। |
+| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype/)(out byte, out int, out int) | सभी समान प्रकार के अगले डेटा बिंदुओं के समूह के प्रारंभिक और समाप्ति सूचकांक प्राप्त करता है। |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath_1)(GraphicsPath, out bool) | Gets the next figure (subpath) इस `GraphicsPathIterator` के संबंधित पथ से अगला आकृति (सबपाथ) प्राप्त करता है। |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath)(out int, out int, out bool) | Moves the `GraphicsPathIterator` को पथ में अगले सबपाथ तक ले जाता है। अगले सबपाथ का प्रारंभ सूचकांक और समाप्ति सूचकांक [out] पैरामीटर में शामिल होते हैं। |
+| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind/)() | Rewinds this `GraphicsPathIterator` को उसके संबंधित पथ की शुरुआत में रीवाइंड करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Thistle
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. थस्ल प्रप्त करत हैPen .
+title: "Pens.Thistle"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. थिसल पेन प्राप्त करता है."
 type: docs
 weight: 1320
 url: /hi/net/system.drawing/pens/thistle/
 ---
 ## Pens.Thistle property
 
-थीस्ल प्राप्त करता हैPen .
+थिसल Pen प्राप्त करता है।
 
 ```csharp
 public static Pen Thistle { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-थीस्लPen .
+यह थिसल पेन.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

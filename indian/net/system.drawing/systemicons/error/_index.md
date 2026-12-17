@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Error
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemIcons संपत्त. एक ह जत हैIcon ऑब्जेक्ट जसमें सस्टम त्रुट आइकन है WIN32 IDI_ERROR.
+title: "SystemIcons.Error"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemIcons property. सिस्टम एरर आइकन WIN32 IDI_ERROR को सम्मिलित करने वाला Icon ऑब्जेक्ट प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/systemicons/error/
 ---
 ## SystemIcons.Error property
 
-एक हो जाता हैIcon ऑब्जेक्ट जिसमें सिस्टम त्रुटि आइकन है (WIN32: IDI_ERROR).
+सिस्टम त्रुटि आइकन (WIN32: IDI_ERROR) वाला एक Icon ऑब्जेक्ट प्राप्त करता है।
 
 ```csharp
 public static Icon Error { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एकIcon ऑब्जेक्ट जिसमें सिस्टम त्रुटि आइकन है.
+एक Icon ऑब्जेक्ट जिसमें सिस्टम एरर आइकन सम्मिलित है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* नाम स्थान [System.Drawing](../../systemicons/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Bitmap.MakeTransparent
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap तरक. इसके लए नर्दष्ट रंग क परदर्श बनत हैBitmap .
+title: "Bitmap.MakeTransparent"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap method. इस Bitmap के लिए निर्दिष्ट रंग को पारदर्शी बनाता है।"
 type: docs
 weight: 140
 url: /hi/net/system.drawing/bitmap/maketransparent/
 ---
 ## MakeTransparent() {#maketransparent}
 
-इसके लिए निर्दिष्ट रंग को पारदर्शी बनाता हैBitmap .
+इस `Bitmap` के लिए निर्दिष्ट रंग को पारदर्शी बनाता है।
 
 ```csharp
 public void MakeTransparent()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MakeTransparent(Color) {#maketransparent_1}
 
-इसके लिए निर्दिष्ट रंग को पारदर्शी बनाता हैBitmap .
+इस `Bitmap` के लिए निर्दिष्ट रंग को पारदर्शी बनाता है।
 
 ```csharp
 public void MakeTransparent(Color transparentColor)
@@ -32,20 +32,20 @@ public void MakeTransparent(Color transparentColor)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| transparentColor | Color | Color संरचना जो पारदर्शी बनाने के लिए रंग का प्रतिनिधित्व करती है। |
+| transparentColor | Color | रंग को पारदर्शी बनाने के लिए प्रतिनिधित्व करने वाली Color संरचना। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | छवि प्रारूपBitmap एक आइकन प्रारूप है। |
-| Exception | ऑपरेशन विफल रहा। |
+| InvalidOperationException | Bitmap का इमेज फ़ॉर्मेट एक आइकन फ़ॉर्मेट है। |
+| अपवाद | ऑपरेशन विफल हो गया। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

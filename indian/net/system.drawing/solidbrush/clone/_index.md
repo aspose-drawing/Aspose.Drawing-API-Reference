@@ -1,27 +1,27 @@
 ---
-title: SolidBrush.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SolidBrush तरक. इसक सटक प्रत बनत हैSolidBrush वस्तु.
+title: "SolidBrush.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SolidBrush मेथड। इस SolidBrush ऑब्जेक्ट की एक सटीक प्रति बनाता है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/solidbrush/clone/
 ---
 ## SolidBrush.Clone method
 
-इसकी सटीक प्रति बनाता हैSolidBrush वस्तु.
+इस SolidBrush ऑब्जेक्ट की एक सटीक प्रति बनाता है।
 
 ```csharp
 public override object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-SolidBrush ऑब्जेक्ट जो यह विधि बनाता है।
+इस मेथड द्वारा निर्मित SolidBrush ऑब्जेक्ट।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [SolidBrush](../)
-* नाम स्थान [System.Drawing](../../solidbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

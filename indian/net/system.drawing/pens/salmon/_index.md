@@ -1,28 +1,28 @@
 ---
-title: Pens.Salmon
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. समन मलत हैPen .
+title: "Pens.Salmon"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. प्राप्त करता है सैल्मन Pen"
 type: docs
 weight: 1180
 url: /hi/net/system.drawing/pens/salmon/
 ---
 ## Pens.Salmon property
 
-सामन मिलता हैPen .
+सैल्मन Pen प्राप्त करता है।
 
 ```csharp
 public static Pen Salmon { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-सामनPen .
+सैल्मन Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

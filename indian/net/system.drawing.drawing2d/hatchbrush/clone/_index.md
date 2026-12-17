@@ -1,27 +1,27 @@
 ---
-title: HatchBrush.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: HatchBrush तरक. इसक सटक प्रत बनत हैHatchBrush वस्तु.
+title: "HatchBrush.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "HatchBrush मेथड। इस HatchBrush ऑब्जेक्ट की एक सटीक प्रति बनाता है।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing.drawing2d/hatchbrush/clone/
 ---
 ## HatchBrush.Clone method
 
-इसकी सटीक प्रति बनाता हैHatchBrush वस्तु.
+इस HatchBrush ऑब्जेक्ट की एक सटीक प्रति बनाता है।
 
 ```csharp
 public override object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-HatchBrush यह विधि वस्तु के रूप में बनाता है, कास्ट करता है।
+यह मेथड द्वारा निर्मित HatchBrush, जिसे ऑब्जेक्ट के रूप में कास्ट किया गया है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [HatchBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../hatchbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

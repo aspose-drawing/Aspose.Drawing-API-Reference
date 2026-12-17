@@ -1,14 +1,14 @@
 ---
-title: Class DrawingSettings
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.DrawingSettings कक्ष. कुछ सुवधओं क उपयग करने के ममले में ड्रइंग लइब्रेर के व्यवहर क समयजत करने क अनुमत देत है ज अभ तक पूर तरह से लगू नहं हुए हैं
+title: "क्लास DrawingSettings"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.DrawingSettings क्लास। ड्राइंग लाइब्रेरी के व्यवहार को समायोजित करने की अनुमति देता है जब कुछ सुविधाओं का उपयोग किया जाता है जो अभी पूरी तरह लागू नहीं हुई हैं।"
 type: docs
-weight: 490
+weight: 480
 url: /hi/net/system.drawing/drawingsettings/
 ---
 ## DrawingSettings class
 
-कुछ सुविधाओं का उपयोग करने के मामले में ड्राइंग लाइब्रेरी के व्यवहार को समायोजित करने की अनुमति देता है जो अभी तक पूरी तरह से लागू नहीं हुए हैं।
+कुछ ऐसी सुविधाओं के उपयोग के मामले में जो अभी पूरी तरह लागू नहीं हुई हैं, ड्रॉइंग लाइब्रेरी के व्यवहार को समायोजित करने की अनुमति देता है।
 
 ```csharp
 public static class DrawingSettings
@@ -18,11 +18,11 @@ public static class DrawingSettings
 
 | नाम | विवरण |
 | --- | --- |
-| static [StrictMode](../../system.drawing/drawingsettings/strictmode/) { get; set; } | एक मान प्राप्त करता है या सेट करता है जो इंगित करता है कि लागू नहीं की गई सुविधाओं की अधिक सख्त पकड़ सक्षम है या नहीं। |
+| static [StrictMode](../../system.drawing/drawingsettings/strictmode/) { get; set; } | एक मान प्राप्त करता है या सेट करता है जो यह दर्शाता है कि लागू नहीं की गई सुविधाओं की अधिक कड़ी पकड़ सक्षम है या नहीं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

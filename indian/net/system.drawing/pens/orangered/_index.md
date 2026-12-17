@@ -1,28 +1,28 @@
 ---
-title: Pens.OrangeRed
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. नरंग लल ह जत हैPen .
+title: "Pens.OrangeRed"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। नारंगी लाल Pen प्राप्त करता है"
 type: docs
 weight: 1010
 url: /hi/net/system.drawing/pens/orangered/
 ---
 ## Pens.OrangeRed property
 
-नारंगी लाल हो जाता हैPen .
+नारंगी लाल Pen प्राप्त करता है।
 
 ```csharp
 public static Pen OrangeRed { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-नारंगी लालPen .
+यह नारंगी लाल Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. परक्षण करत है क क्य द हैंSizeF संरचनएं भन्न हैं.
+title: "SizeF.op_Inequality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF method. दो SizeF संरचनाओं में अंतर है या नहीं परीक्षण करता है."
 type: docs
 weight: 170
 url: /hi/net/system.drawing/sizef/op_inequality/
 ---
 ## SizeF Inequality operator
 
-परीक्षण करता है कि क्या दो हैंSizeF संरचनाएं भिन्न हैं.
+जाँचता है कि दो SizeF संरचनाएँ अलग हैं या नहीं।
 
 ```csharp
 public static bool operator !=(SizeF sz1, SizeF sz2)
@@ -16,17 +16,17 @@ public static bool operator !=(SizeF sz1, SizeF sz2)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| sz1 | SizeF | SizeF असमानता ऑपरेटर के बाईं ओर संरचना। |
-| sz2 | SizeF | SizeF असमानता ऑपरेटर के अधिकार पर संरचना। |
+| sz1 | SizeF | असमानता ऑपरेटर के बाएँ पक्ष में स्थित SizeF संरचना. |
+| sz2 | SizeF | असमानता ऑपरेटर के दाएँ पक्ष में स्थित SizeF संरचना. |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह ऑपरेटर सत्य लौटाता है यदि*sz1* और*sz2* अलग या तो चौड़ाई या ऊंचाई में; झूठा अगर*sz1* और*sz2* बराबर हैं।
+यह ऑपरेटर true लौटाता है यदि *sz1* और *sz2* चौड़ाई या ऊँचाई में अलग हैं; false यदि *sz1* और *sz2* समान हैं.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

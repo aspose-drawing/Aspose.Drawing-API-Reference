@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumSpringGreen
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. मध्यम वसंत हर ह जत हैPen .
+title: "Pens.MediumSpringGreen"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। मध्यम स्प्रिंग ग्रीन पेन प्राप्त करता है"
 type: docs
 weight: 880
 url: /hi/net/system.drawing/pens/mediumspringgreen/
 ---
 ## Pens.MediumSpringGreen property
 
-मध्यम वसंत हरा हो जाता हैPen .
+मीडियम स्प्रिंग ग्रीन पेन प्राप्त करता है.
 
 ```csharp
 public static Pen MediumSpringGreen { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-मध्यम वसंत हराPen .
+मध्यम स्प्रिंग ग्रीन पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: SystemColors.Info
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemColors संपत्त. ए ह जत हैColor संरचन ज टूलटप क पृष्ठभूम क रंग है
+title: "SystemColors.Info"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemColors प्रॉपर्टी। एक Color संरचना प्राप्त करता है जो टूलटिप की पृष्ठभूमि का रंग है"
 type: docs
 weight: 240
 url: /hi/net/system.drawing/systemcolors/info/
 ---
 ## SystemColors.Info property
 
-ए हो जाता हैColor संरचना जो टूलटिप की पृष्ठभूमि का रंग है।
+एक Color संरचना प्राप्त करता है जो एक ToolTip की पृष्ठभूमि का रंग है।
 
 ```csharp
 public static Color Info { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* नाम स्थान [System.Drawing](../../systemcolors/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.LightGray
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. हल्क ग्रे ह जत हैPen .
+title: "Pens.LightGray"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। हल्के ग्रे Pen प्राप्त करता है"
 type: docs
 weight: 680
 url: /hi/net/system.drawing/pens/lightgray/
 ---
 ## Pens.LightGray property
 
-हल्का ग्रे हो जाता हैPen .
+लाइट ग्रे पेन प्राप्त करता है.
 
 ```csharp
 public static Pen LightGray { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-हल्का ग्रेPen .
+यह हल्का ग्रे Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

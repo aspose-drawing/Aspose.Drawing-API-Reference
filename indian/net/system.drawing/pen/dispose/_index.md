@@ -1,27 +1,27 @@
 ---
-title: Pen.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen तरक. इस पेन द्वर उपयग कए गए सभ संसधनं क जर करत है
+title: "Pen.Dispose"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen मेथड। इस Pen द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है।"
 type: docs
 weight: 200
 url: /hi/net/system.drawing/pen/dispose/
 ---
 ## Pen.Dispose method
 
-इस पेन द्वारा उपयोग किए गए सभी संसाधनों को जारी करता है।
+इस Pen द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है।
 
 ```csharp
 public void Dispose()
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि वास्तव में कुछ नहीं करती है। यह सिर्फ System.Drawing API. के साथ संगतता के लिए है
+यह मेथड वास्तव में कुछ नहीं करता। यह केवल System.Drawing API के साथ संगतता के लिए है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

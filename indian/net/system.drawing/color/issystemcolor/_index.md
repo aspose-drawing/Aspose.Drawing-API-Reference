@@ -1,27 +1,27 @@
 ---
-title: Color.IsSystemColor
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यहColor संरचन एक प्रणल रंग है एक सस्टम रंग एक रंग है जसक उपयग वंडज डस्प्ले एलमेंट में कय जत है सस्टम रंगं क इसके तत्वं द्वर दर्शय जत हैKnownColor गणन.
+title: "Color.IsSystemColor"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color प्रॉपर्टी। यह मान प्राप्त करता है जो दर्शाता है कि यह Color संरचना एक सिस्टम रंग है या नहीं। सिस्टम रंग वह रंग है जो Windows डिस्प्ले तत्व में उपयोग किया जाता है। सिस्टम रंग KnownColor enumeration के तत्वों द्वारा प्रतिनिधित्व किए जाते हैं।"
 type: docs
 weight: 1520
 url: /hi/net/system.drawing/color/issystemcolor/
 ---
 ## Color.IsSystemColor property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यहColor संरचना एक प्रणाली रंग है। एक सिस्टम रंग एक रंग है जिसका उपयोग विंडोज डिस्प्ले एलिमेंट में किया जाता है। सिस्टम रंगों को इसके तत्वों द्वारा दर्शाया जाता है[`KnownColor`](../../knowncolor/) गणना.
+एक मान प्राप्त करता है जो दर्शाता है कि यह Color संरचना एक सिस्टम रंग है या नहीं। एक सिस्टम रंग वह रंग है जो Windows डिस्प्ले तत्व में उपयोग किया जाता है। सिस्टम रंगों को [`KnownColor`](../../knowncolor/) enumeration के तत्वों द्वारा दर्शाया जाता है।
 
 ```csharp
 public bool IsSystemColor { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`सत्य` यदि यह हो तोColor या तो का उपयोग कर एक सिस्टम रंग से बनाया गया थाString) विधि याKnownColor) तरीका; अन्यथा,`असत्य` .
+`true` यदि यह Color सिस्टम रंग से String) मेथड या KnownColor) मेथड का उपयोग करके बनाया गया हो; अन्यथा, `false`.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

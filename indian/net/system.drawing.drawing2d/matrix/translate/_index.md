@@ -1,14 +1,14 @@
 ---
-title: Matrix.Translate
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix तरक. नर्दष्ट अनुवद वेक्टर ऑफ़सेटएक्स और ऑफ़सेटवई क इस मैट्रक्स में अनुवद वेक्टर क आगे बढ़कर लगू करत है
+title: "Matrix.Translate"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix मेथड। निर्दिष्ट अनुवाद वेक्टर offsetX और offsetY को इस मैट्रिक्स पर लागू करता है, अनुवाद वेक्टर को पहले जोड़कर।"
 type: docs
 weight: 180
 url: /hi/net/system.drawing.drawing2d/matrix/translate/
 ---
 ## Translate(float, float) {#translate}
 
-निर्दिष्ट अनुवाद वेक्टर (ऑफ़सेटएक्स और ऑफ़सेटवाई) को इस मैट्रिक्स में अनुवाद वेक्टर को आगे बढ़ाकर लागू करता है।
+निर्दिष्ट translation वेक्टर (offsetX और offsetY) को इस Matrix पर translation वेक्टर को पहले जोड़कर लागू करता है।
 
 ```csharp
 public void Translate(float offsetX, float offsetY)
@@ -16,20 +16,20 @@ public void Translate(float offsetX, float offsetY)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| offsetX | Single | वह x मान जिससे इस मैट्रिक्स का अनुवाद करना है. |
-| offsetY | Single | वह y मान जिससे इस मैट्रिक्स का अनुवाद करना है. |
+| offsetX | Single | इस मैट्रिक्स को अनुवादित करने के लिए x मान। |
+| offsetY | Single | इस मैट्रिक्स को अनुवादित करने के लिए y मान। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Translate(float, float, MatrixOrder) {#translate_1}
 
-निर्दिष्ट अनुवाद वेक्टर को निर्दिष्ट क्रम में इस मैट्रिक्स पर लागू करता है।
+निर्दिष्ट translation वेक्टर को इस Matrix पर निर्दिष्ट क्रम में लागू करता है।
 
 ```csharp
 public void Translate(float offsetX, float offsetY, MatrixOrder order)
@@ -37,15 +37,15 @@ public void Translate(float offsetX, float offsetY, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| offsetX | Single | वह x मान जिससे इस मैट्रिक्स का अनुवाद करना है. |
-| offsetY | Single | वह y मान जिससे इस मैट्रिक्स का अनुवाद करना है. |
-| order | MatrixOrder | एक मैट्रिक्स ऑर्डर जो ऑर्डर निर्दिष्ट करता है (जोड़ें या प्रीपेन्ड करें) जिसमें अनुवाद इस मैट्रिक्स पर लागू होता है। |
+| offsetX | Single | इस मैट्रिक्स को अनुवादित करने के लिए x मान। |
+| offsetY | Single | इस मैट्रिक्स को अनुवादित करने के लिए y मान। |
+| order | MatrixOrder | एक MatrixOrder जो इस मैट्रिक्स पर अनुवाद लागू करने के क्रम (append या prepend) को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

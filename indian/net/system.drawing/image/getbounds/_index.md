@@ -1,14 +1,14 @@
 ---
-title: Image.GetBounds
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. नर्दष्ट इकई में छव क सम प्रप्त करत है
+title: "Image.GetBounds"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image मेथड। निर्दिष्ट इकाई में इमेज की सीमाएँ प्राप्त करता है।"
 type: docs
 weight: 200
 url: /hi/net/system.drawing/image/getbounds/
 ---
 ## Image.GetBounds method
 
-निर्दिष्ट इकाई में छवि की सीमा प्राप्त करता है।
+निर्दिष्ट इकाई में छवि की सीमाएँ प्राप्त करता है।
 
 ```csharp
 public RectangleF GetBounds(ref GraphicsUnit pageUnit)
@@ -16,18 +16,18 @@ public RectangleF GetBounds(ref GraphicsUnit pageUnit)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pageUnit | GraphicsUnit& | निम्न में से एकGraphicsUnit बाउंडिंग आयत के लिए माप की इकाई को इंगित करने वाले मान। |
+| pageUnit | GraphicsUnit& | GraphicsUnit मानों में से एक, जो बाउंडिंग आयत के माप इकाई को दर्शाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-RectangleF जो निर्दिष्ट इकाई में छवि की सीमा का प्रतिनिधित्व करता है।
+निर्दिष्ट इकाई में इमेज की सीमाओं को दर्शाने वाला RectangleF।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

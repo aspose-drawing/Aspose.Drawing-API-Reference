@@ -1,30 +1,30 @@
 ---
-title: Region.Region
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region नर्मत. क एक नय उदहरण प्ररंभ करत हैRegion वर्ग.
+title: "Region.Region"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region कंस्ट्रक्टर। Region क्लास का नया इंस्टेंस प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/region/region/
 ---
 ## Region() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`Region`](../) वर्ग.
+`[Region](../)` क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public Region()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Region(RectangleF) {#constructor_4}
 
-का एक नया उदाहरण प्रारंभ करता है[`Region`](../) निर्दिष्ट से वर्गRectangleF संरचना.
+निर्दिष्ट RectangleF संरचना से `[Region](../)` क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public Region(RectangleF rect)
@@ -32,20 +32,20 @@ public Region(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | एRectangleF संरचना जो नए के इंटीरियर को परिभाषित करती हैRegion. |
+| rect | RectangleF | एक RectangleF संरचना जो नए Region के अंदरूनी भाग को परिभाषित करती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Region(Rectangle) {#constructor_3}
 
-का एक नया उदाहरण प्रारंभ करता है[`Region`](../) निर्दिष्ट से वर्गRectangle संरचना.
+निर्दिष्ट Rectangle संरचना से `[Region](../)` क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public Region(Rectangle rect)
@@ -53,20 +53,20 @@ public Region(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | एRectangle संरचना जो नए के इंटीरियर को परिभाषित करती हैRegion. |
+| rect | Rectangle | एक Rectangle संरचना जो नए Region के अंदरूनी भाग को परिभाषित करती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Region(GraphicsPath) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`Region`](../) निर्दिष्ट के साथ वर्गGraphicsPath .
+निर्दिष्ट GraphicsPath के साथ `[Region](../)` क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public Region(GraphicsPath path)
@@ -74,20 +74,20 @@ public Region(GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | एGraphicsPathजो नए को परिभाषित करता हैRegion. |
+| path | GraphicsPath | एक GraphicsPath जो नए Region को परिभाषित करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Region(RegionData) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`Region`](../) निर्दिष्ट डेटा से वर्ग।
+निर्दिष्ट डेटा से `[Region](../)` क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public Region(RegionData rgnData)
@@ -95,13 +95,13 @@ public Region(RegionData rgnData)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rgnData | RegionData | ए[`RegionData`](../../../system.drawing.drawing2d/regiondata/) जो नए के इंटीरियर को परिभाषित करता हैRegion . |
+| rgnData | RegionData | एक [`RegionData`](../../../system.drawing.drawing2d/regiondata/) जो नई Region के आंतरिक भाग को परिभाषित करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [RegionData](../../../system.drawing.drawing2d/regiondata/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

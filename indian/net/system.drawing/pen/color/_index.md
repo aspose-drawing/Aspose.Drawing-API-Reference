@@ -1,28 +1,28 @@
 ---
-title: Pen.Color
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen संपत्त. इसक रंग प्रप्त य सेट करत हैPen .
+title: "Pen.Color"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen प्रॉपर्टी. इस पेन का रंग प्राप्त करता है या सेट करता है"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/pen/color/
 ---
 ## Pen.Color property
 
-इसका रंग प्राप्त या सेट करता हैPen .
+इस Pen का रंग प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Color Color { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ए`Color` संरचना जो इस के रंग का प्रतिनिधित्व करती हैPen .
+एक `Color` संरचना जो इस पेन का रंग दर्शाती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

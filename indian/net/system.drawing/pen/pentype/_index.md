@@ -1,28 +1,28 @@
 ---
-title: Pen.PenType
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen संपत्त. इस पेन से बनई गई रेखओं क शैल प्रप्त करत है.
+title: "Pen.PenType"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen प्रॉपर्टी। इस Pen से खींची गई लाइनों की शैली प्राप्त करता है।"
 type: docs
 weight: 150
 url: /hi/net/system.drawing/pen/pentype/
 ---
 ## Pen.PenType property
 
-इस पेन से बनाई गई रेखाओं की शैली प्राप्त करता है.
+इस Pen से खींची गई लाइनों की शैली को प्राप्त करता है।
 
 ```csharp
 public PenType PenType { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ए`PenType` गणना जो इसके साथ खींची गई रेखाओं की शैली को निर्दिष्ट करती है[`Pen`](../) .
+एक `PenType` एन्यूमरेशन जो इस [`Pen`](../) से खींची गई लाइनों की शैली को निर्दिष्ट करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [PenType](../../../system.drawing.drawing2d/pentype/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CharacterRange.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CharacterRange तरक. द क तुलन करत हैCharacterRange वस्तुओं यह इंगत करने वल मन प्रप्त करत है क क्य पहल और लंबई दनं क मन हैCharacterRange वस्तुएं बरबर हैं
+title: "CharacterRange.op_Equality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CharacterRange मेथड। दो CharacterRange ऑब्जेक्ट्स की तुलना करता है। एक मान प्राप्त करता है जो दर्शाता है कि दो CharacterRange ऑब्जेक्ट्स के First और Length मान समान हैं या नहीं।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/characterrange/op_equality/
 ---
 ## CharacterRange Equality operator
 
-दो की तुलना करता हैCharacterRange वस्तुओं। यह इंगित करने वाला मान प्राप्त करता है कि क्या पहला और लंबाई दोनों का मान हैCharacterRange वस्तुएं बराबर हैं।
+दो CharacterRange ऑब्जेक्ट्स की तुलना करता है। एक मान प्राप्त करता है जो दर्शाता है कि दो CharacterRange ऑब्जेक्ट्स के First और Length मान समान हैं या नहीं।
 
 ```csharp
 public static bool operator ==(CharacterRange cr1, CharacterRange cr2)
@@ -16,17 +16,17 @@ public static bool operator ==(CharacterRange cr1, CharacterRange cr2)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| cr1 | CharacterRange | एCharacterRange समानता के लिए तुलना करना। |
-| cr2 | CharacterRange | एCharacterRange समानता के लिए तुलना करना। |
+| cr1 | CharacterRange | समानता की तुलना के लिए एक CharacterRange। |
+| cr2 | CharacterRange | समानता की तुलना के लिए एक CharacterRange। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`सत्य` यह इंगित करने के लिए कि दो कैरेक्टररेंज ऑब्जेक्ट्स में पहले और लंबाई मान समान हैं; अन्यथा,`असत्य` .
+`true` यह दर्शाने के लिए कि दो CharacterRange ऑब्जेक्ट्स के First और Length मान समान हैं; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [CharacterRange](../)
-* नाम स्थान [System.Drawing](../../characterrange/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

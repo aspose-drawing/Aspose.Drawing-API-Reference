@@ -1,27 +1,27 @@
 ---
-title: SizeF.GetHashCode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. इसके लए हैश कड लटत हैSizeF संरचन.
+title: "SizeF.GetHashCode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF method. इस SizeF संरचना के लिए एक हैश कोड लौटाता है।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/sizef/gethashcode/
 ---
 ## SizeF.GetHashCode method
 
-इसके लिए हैश कोड लौटाता हैSizeF संरचना.
+इस SizeF संरचना के लिए एक हैश कोड लौटाता है।
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक पूर्णांक मान जो इसके लिए हैश मान निर्दिष्ट करता हैSizeF संरचना.
+एक पूर्णांक मान जो इस SizeF संरचना के लिए हैश मान निर्दिष्ट करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Graphics.RenderingOrigin
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. इसके रेंडरंग मूल क प्रप्त य सेट करत हैGraphics डइथरंग और हैच ब्रश के लए.
+title: "Graphics.RenderingOrigin"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics के रेंडरिंग मूल को डिथरिंग और हैच ब्रश के लिए प्राप्त या सेट करती है।"
 type: docs
 weight: 150
 url: /hi/net/system.drawing/graphics/renderingorigin/
 ---
 ## Graphics.RenderingOrigin property
 
-इसके रेंडरिंग मूल को प्राप्त या सेट करता हैGraphics डाइथरिंग और हैच ब्रश के लिए.
+डिथरिंग और हैच ब्रश के लिए इस Graphics का रेंडरिंग मूल बिंदु प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Point RenderingOrigin { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एPoint संरचना जो 8-बिट्स-प्रति-पिक्सेल और 16-बिट्स-प्रति-पिक्सेल डाइथरिंग के लिए डाइथर ओरिजिन का प्रतिनिधित्व करती है और इसका उपयोग हैच ब्रश के लिए ओरिजिन सेट करने के लिए भी किया जाता है।
+एक Point संरचना जो 8-बिट-प्रति-पिक्सेल और 16-बिट-प्रति-पिक्सेल डिथरिंग के लिए डिथर मूल को दर्शाती है और हैच ब्रश के मूल को सेट करने के लिए भी उपयोग की जाती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../point/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

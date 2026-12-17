@@ -1,14 +1,14 @@
 ---
-title: Image.RemovePropertyItem
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. इसमें से नर्दष्ट संपत्त आइटम क हटत हैImage .
+title: "Image.RemovePropertyItem"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image मेथड। इस Image से निर्दिष्ट प्रॉपर्टी आइटम को हटाता है।"
 type: docs
 weight: 240
 url: /hi/net/system.drawing/image/removepropertyitem/
 ---
 ## Image.RemovePropertyItem method
 
-इसमें से निर्दिष्ट संपत्ति आइटम को हटाता हैImage .
+इस Image से निर्दिष्ट प्रॉपर्टी आइटम को हटाता है।
 
 ```csharp
 public abstract void RemovePropertyItem(int propid)
@@ -16,12 +16,12 @@ public abstract void RemovePropertyItem(int propid)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| propid | Int32 | निकाले जाने वाले गुण आइटम की आईडी. |
+| प्रॉपिड | Int32 | प्रॉपर्टी आइटम को हटाने का ID। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.OliveDrab
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. जैतून जैस ह जत हैPen .
+title: "Pens.OliveDrab"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. olive drab Pen प्राप्त करता है"
 type: docs
 weight: 990
 url: /hi/net/system.drawing/pens/olivedrab/
 ---
 ## Pens.OliveDrab property
 
-जैतून जैसा हो जाता हैPen .
+जैतून ड्रैब Pen प्राप्त करता है।
 
 ```csharp
 public static Pen OliveDrab { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-जैतून का केकड़ाPen .
+यह olive drab Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

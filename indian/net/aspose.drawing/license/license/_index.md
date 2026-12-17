@@ -1,22 +1,22 @@
 ---
-title: License.License
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: License नर्मत. इस वर्ग क एक नय उदहरण आरंभ करत है
+title: "License.License"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "License कंस्ट्रक्टर। इस क्लास की नई इंस्टेंस को प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.drawing/license/license/
 ---
 ## License constructor
 
-इस वर्ग का एक नया उदाहरण आरंभ करता है।
+इस क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public License()
 ```
 
-### उदाहरण
+## उदाहरण
 
-इस उदाहरण में, MyLicense.lic नामक एक लाइसेंस फ़ाइल को फ़ोल्डर में खोजने का प्रयास किया जाएगा जिसमें है घटक, कॉलिंग असेंबली वाले फ़ोल्डर में, एंट्री असेंबली के फ़ोल्डर में और फिर कॉलिंग असेंबली के एम्बेडेड संसाधनों में।
+इस उदाहरण में, घटक वाली फ़ोल्डर, कॉलिंग असेंबली वाली फ़ोल्डर, एंट्री असेंबली वाली फ़ोल्डर और फिर कॉलिंग असेंबली के एम्बेडेड रिसोर्सेज़ में MyLicense.lic नाम की लाइसेंस फ़ाइल खोजने का प्रयास किया जाएगा।
 
 ```csharp
 [C#]
@@ -31,17 +31,17 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
-घटक जार फ़ाइल:
+घटक jar फ़ाइल:
 
 ```csharp
 License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [License](../)
-* नाम स्थान [Aspose.Drawing](../../license/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../license/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

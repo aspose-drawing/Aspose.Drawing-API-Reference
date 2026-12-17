@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumPurple
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. मध्यम बैंगन ह जत हैPen .
+title: "Pens.MediumPurple"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. medium purple Pen प्राप्त करता है"
 type: docs
 weight: 850
 url: /hi/net/system.drawing/pens/mediumpurple/
 ---
 ## Pens.MediumPurple property
 
-मध्यम बैंगनी हो जाता हैPen .
+मीडियम पर्पल पेन प्राप्त करता है.
 
 ```csharp
 public static Pen MediumPurple { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-मध्यम बैंगनीPen .
+यह medium purple Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

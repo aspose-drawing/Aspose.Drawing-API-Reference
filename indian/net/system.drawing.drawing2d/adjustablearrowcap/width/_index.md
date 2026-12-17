@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.Width
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: AdjustableArrowCap संपत्त. एर कैप क चड़ई प्रप्त य सेट करत है
+title: "AdjustableArrowCap.Width"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "AdjustableArrowCap प्रॉपर्टी। तीर कैप की चौड़ाई को प्राप्त या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing.drawing2d/adjustablearrowcap/width/
 ---
 ## AdjustableArrowCap.Width property
 
-एरो कैप की चौड़ाई प्राप्त या सेट करता है।
+तीर कैप की चौड़ाई को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public float Width { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ऐरो कैप की इकाइयों में चौड़ाई.
+तीर कैप की चौड़ाई, इकाइयों में।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [AdjustableArrowCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

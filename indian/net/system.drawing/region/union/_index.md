@@ -1,14 +1,14 @@
 ---
-title: Region.Union
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. इसे अपडेट करत हैRegion स्वयं और नर्दष्ट के संघ के लएRectangleF संरचन.
+title: "Region.Union"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। इस Region को स्वयं और निर्दिष्ट RectangleF संरचना के संघ में अपडेट करता है"
 type: docs
 weight: 180
 url: /hi/net/system.drawing/region/union/
 ---
 ## Union(RectangleF) {#union_2}
 
-इसे अपडेट करता हैRegion स्वयं और निर्दिष्ट के संघ के लिएRectangleF संरचना.
+इस Region को स्वयं और निर्दिष्ट RectangleF संरचना के संघ में अपडेट करता है।
 
 ```csharp
 public void Union(RectangleF rect)
@@ -16,24 +16,24 @@ public void Union(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF इसके साथ एकजुट होने के लिए संरचनाRegion. |
+| rect | RectangleF | RectangleF संरचना को इस Region के साथ मिलाने के लिए। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-संघ अनंत क्षेत्र को अनंत के रूप में छोड़ देता है।
+Union अनंत क्षेत्र को अनंत ही रहने देता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Rectangle) {#union_1}
 
-इसे अपडेट करता हैRegion स्वयं और निर्दिष्ट के संघ के लिएRectangle संरचना.
+इस Region को स्वयं और निर्दिष्ट Rectangle संरचना के संघ में अपडेट करता है।
 
 ```csharp
 public void Union(Rectangle rect)
@@ -41,24 +41,24 @@ public void Union(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle इसके साथ एकजुट होने के लिए संरचनाRegion. |
+| rect | Rectangle | Rectangle संरचना को इस Region के साथ मिलाने के लिए। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-संघ अनंत क्षेत्र को अनंत के रूप में छोड़ देता है।
+Union अनंत क्षेत्र को अनंत ही रहने देता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(GraphicsPath) {#union}
 
-इसे अपडेट करता हैRegion स्वयं और निर्दिष्ट के संघ के लिएGraphicsPath .
+इस Region को स्वयं और निर्दिष्ट GraphicsPath के संघ में अपडेट करता है।
 
 ```csharp
 public void Union(GraphicsPath path)
@@ -66,24 +66,24 @@ public void Union(GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | GraphicsPath इसके साथ एकजुट होनाRegion. |
+| path | GraphicsPath | GraphicsPath को इस Region के साथ मिलाने के लिए। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-संघ अनंत क्षेत्र को अनंत के रूप में छोड़ देता है।
+Union अनंत क्षेत्र को अनंत ही रहने देता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Region) {#union_3}
 
-इसे अपडेट करता हैRegion स्वयं और निर्दिष्ट के संघ के लिएRegion .
+इस Region को स्वयं और निर्दिष्ट Region के संघ में अपडेट करता है।
 
 ```csharp
 public void Union(Region region)
@@ -91,16 +91,16 @@ public void Union(Region region)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| region | Region | Region इसके साथ एकजुट होनाRegion. |
+| region | Region | Region को इस Region के साथ मिलाने के लिए। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-संघ अनंत क्षेत्र को अनंत के रूप में छोड़ देता है।
+Union अनंत क्षेत्र को अनंत ही रहने देता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

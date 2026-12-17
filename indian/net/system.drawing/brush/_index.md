@@ -1,29 +1,29 @@
 ---
-title: Class Brush
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Brush कक्ष. आयत दर्घवृत्त पई बहुभुज और पथ जैसे ग्रफकल आकृतयं के अंदरून भग क भरने के लए उपयग क जने वल वस्तुओं क परभषत करत है
+title: "क्लास Brush"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Brush क्लास. आयत, दीर्घवृत्त, पाई, बहुभुज और पाथ जैसी ग्राफ़िकल आकृतियों के अंदर को भरने के लिए उपयोग की जाने वाली वस्तुओं को परिभाषित करती है।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/brush/
 ---
 ## Brush class
 
-आयत, दीर्घवृत्त, पाई, बहुभुज और पथ जैसे ग्राफिकल आकृतियों के अंदरूनी भाग को भरने के लिए उपयोग की जाने वाली वस्तुओं को परिभाषित करता है।
+आयत, अण्डाकार, पाई, बहुभुज और पाथ जैसे ग्राफ़िकल आकारों के आंतरिक भाग को भरने के लिए उपयोग किए जाने वाले ऑब्जेक्ट्स को परिभाषित करता है।
 
 ```csharp
 public abstract class Brush : IDisposable
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| abstract [Clone](../../system.drawing/brush/clone/)() | जब व्युत्पन्न वर्ग में ओवरराइड किया जाता है, तो इसकी एक सटीक प्रति बनाता हैBrush . |
-| [Dispose](../../system.drawing/brush/dispose/)() | इस ब्रश ऑब्जेक्ट द्वारा उपयोग किए जाने वाले सभी संसाधनों को रिलीज़ करता है। |
+| abstract [Clone](../../system.drawing/brush/clone/)() | जब एक व्युत्पन्न क्लास में ओवरराइड किया जाता है, तो यह इस Brush की सटीक प्रतिलिपि बनाता है। |
+| [Dispose](../../system.drawing/brush/dispose/)() | इस Brush वस्तु द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

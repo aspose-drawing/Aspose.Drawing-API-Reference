@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawArc
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. आयतएफ संरचन द्वर नर्दष्ट अंडकर के एक हस्से क प्रतनधत्व करने वल एक चप खंचत है
+title: "Graphics.DrawArc"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। एक आर्क बनाता है जो RectangleF संरचना द्वारा निर्दिष्ट अण्डाकार के एक भाग का प्रतिनिधित्व करता है।"
 type: docs
 weight: 260
 url: /hi/net/system.drawing/graphics/drawarc/
 ---
 ## DrawArc(Pen, RectangleF, float, float) {#drawarc_1}
 
-आयतएफ संरचना द्वारा निर्दिष्ट अंडाकार के एक हिस्से का प्रतिनिधित्व करने वाला एक चाप खींचता है।
+RectangleF संरचना द्वारा निर्दिष्ट अंडाकार के एक भाग को दर्शाने वाला आर्क बनाता है।
 
 ```csharp
 public void DrawArc(Pen pen, RectangleF rect, float startAngle, float sweepAngle)
@@ -16,24 +16,24 @@ public void DrawArc(Pen pen, RectangleF rect, float startAngle, float sweepAngle
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | कलम जो चाप के रंग, चौड़ाई और शैली को निर्धारित करती है। |
-| rect | RectangleF | आयतएफ संरचना जो दीर्घवृत्त की सीमाओं को परिभाषित करती है। |
-| startAngle | Single | डिग्री में कोण एक्स-अक्ष से चाप के प्रारंभिक बिंदु तक दक्षिणावर्त मापा जाता है। |
-| sweepAngle | Single | चाप के अंतिम बिंदु तक startAngle पैरामीटर से दक्षिणावर्त मापा गया डिग्री में कोण। |
+| पेन | पेन | पेन जो आर्क का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| rect | RectangleF | RectangleF संरचना जो अंडाकार की सीमाओं को परिभाषित करती है। |
+| startAngle | Single | कोण डिग्री में, x-अक्ष से घड़ी की दिशा में मापा जाता है, आर्क के प्रारंभिक बिंदु तक। |
+| sweepAngle | Single | कोण डिग्री में, startAngle पैरामीटर से घड़ी की दिशा में मापा जाता है, आर्क के समाप्ति बिंदु तक। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawArc(Pen, float, float, float, float, float, float) {#drawarc}
 
-निर्देशांक, चौड़ाई और ऊंचाई की एक जोड़ी द्वारा निर्दिष्ट दीर्घवृत्त के एक हिस्से का प्रतिनिधित्व करने वाला एक चाप बनाता है।
+निर्दिष्ट निर्देशांक जोड़े, चौड़ाई और ऊँचाई द्वारा अंडाकार के एक भाग को दर्शाने वाला आर्क बनाता है।
 
 ```csharp
 public void DrawArc(Pen pen, float x, float y, float width, float height, float startAngle, 
@@ -42,19 +42,19 @@ public void DrawArc(Pen pen, float x, float y, float width, float height, float 
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pen | Pen | कलम जो चाप के रंग, चौड़ाई और शैली को निर्धारित करती है। |
-| x | Single | दीर्घवृत्त को परिभाषित करने वाले आयत के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Single | दीर्घवृत्त को परिभाषित करने वाले आयत के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| width | Single | दीर्घवृत्त को परिभाषित करने वाले आयत की चौड़ाई। |
-| height | Single | दीर्घवृत्त को परिभाषित करने वाले आयत की ऊँचाई। |
-| startAngle | Single | डिग्री में कोण एक्स-अक्ष से चाप के प्रारंभिक बिंदु तक दक्षिणावर्त मापा जाता है। |
-| sweepAngle | Single | चाप के अंतिम बिंदु तक startAngle पैरामीटर से दक्षिणावर्त मापा गया डिग्री में कोण। |
+| पेन | पेन | पेन जो आर्क का रंग, चौड़ाई और शैली निर्धारित करता है। |
+| x | Single | आयत के ऊपरी-बाएँ कोने का x-निर्देशांक, जो अण्डाकार को परिभाषित करता है। |
+| y | Single | आयत के ऊपरी-बाएँ कोने का y-निर्देशांक, जो अण्डाकार को परिभाषित करता है। |
+| चौड़ाई | Single | अण्डाकार को परिभाषित करने वाले आयत की चौड़ाई। |
+| ऊँचाई | Single | अण्डाकार को परिभाषित करने वाले आयत की ऊँचाई। |
+| startAngle | Single | कोण डिग्री में, x-अक्ष से घड़ी की दिशा में मापा जाता है, आर्क के प्रारंभिक बिंदु तक। |
+| sweepAngle | Single | कोण डिग्री में, startAngle पैरामीटर से घड़ी की दिशा में मापा जाता है, आर्क के समाप्ति बिंदु तक। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

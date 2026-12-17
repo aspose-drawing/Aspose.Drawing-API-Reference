@@ -1,28 +1,28 @@
 ---
-title: Pens.PapayaWhip
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. क पपत व्हप मलPen .
+title: "Pens.PapayaWhip"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है पपीता व्हिप पेन"
 type: docs
 weight: 1070
 url: /hi/net/system.drawing/pens/papayawhip/
 ---
 ## Pens.PapayaWhip property
 
-को पपीता व्हिप मिलाPen .
+पपाया व्हिप Pen प्राप्त करता है।
 
 ```csharp
 public static Pen PapayaWhip { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-पपीता कोड़ाPen .
+पपीता व्हिप पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

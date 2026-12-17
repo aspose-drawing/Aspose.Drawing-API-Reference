@@ -1,24 +1,24 @@
 ---
-title: Font.Unit
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font संपत्त. इसके लए मप क इकई प्रप्त करत हैFont .
+title: "Font.Unit"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font प्रॉपर्टी। इस Font के लिए माप इकाई प्राप्त करता है"
 type: docs
 weight: 170
 url: /hi/net/system.drawing/font/unit/
 ---
 ## Font.Unit property
 
-इसके लिए माप की इकाई प्राप्त करता हैFont .
+इस Font के लिए माप इकाई प्राप्त करता है।
 
 ```csharp
 public GraphicsUnit Unit { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

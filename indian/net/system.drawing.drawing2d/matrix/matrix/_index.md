@@ -1,30 +1,30 @@
 ---
-title: Matrix.Matrix
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix नर्मत. मैट्रक्स वर्ग के एक नए उदहरण क पहचन मैट्रक्स के रूप में आरंभ करत है
+title: "Matrix.Matrix"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix कंस्ट्रक्टर। Matrix क्लास का एक नया इंस्टेंस पहचान मैट्रिक्स के रूप में इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/matrix/matrix/
 ---
 ## Matrix() {#constructor}
 
-मैट्रिक्स वर्ग के एक नए उदाहरण को पहचान मैट्रिक्स के रूप में आरंभ करता है।
+Matrix क्लास का एक नया इंस्टेंस पहचान मैट्रिक्स के रूप में आरंभ करता है।
 
 ```csharp
 public Matrix()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(float, float, float, float, float, float) {#constructor_1}
 
-निर्दिष्ट तत्वों के साथ मैट्रिक्स वर्ग का एक नया उदाहरण शुरू करता है।
+Matrix क्लास का एक नया इंस्टेंस निर्दिष्ट तत्वों के साथ आरंभ करता है।
 
 ```csharp
 public Matrix(float m11, float m12, float m21, float m22, float dx, float dy)
@@ -32,24 +32,24 @@ public Matrix(float m11, float m12, float m21, float m22, float dx, float dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| m11 | Single | नए मैट्रिक्स की पहली पंक्ति और पहले कॉलम में मान। |
-| m12 | Single | नए मैट्रिक्स की पहली पंक्ति और दूसरे कॉलम में मान। |
-| m21 | Single | नई मैट्रिक्स की दूसरी पंक्ति और पहले कॉलम में मान। |
-| m22 | Single | नई मैट्रिक्स की दूसरी पंक्ति और दूसरे कॉलम में मान। |
-| dx | Single | नई मैट्रिक्स की तीसरी पंक्ति और पहले कॉलम में मान। |
+| m11 | Single | नए Matrix की पहली पंक्ति और पहले कॉलम में मान। |
+| m12 | Single | नए Matrix की पहली पंक्ति और दूसरे कॉलम में मान। |
+| m21 | Single | नए मैट्रिक्स की दूसरी पंक्ति और पहले कॉलम में मान। |
+| m22 | Single | नए मैट्रिक्स की दूसरी पंक्ति और दूसरे कॉलम में मान। |
+| dx | Single | नए मैट्रिक्स की तीसरी पंक्ति और पहले कॉलम में मान। |
 | dy | Single | नए मैट्रिक्स की तीसरी पंक्ति और दूसरे कॉलम में मान। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(Rectangle, Point[]) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`Matrix`](../) निर्दिष्ट आयत और बिंदुओं की सरणी द्वारा परिभाषित ज्यामितीय परिवर्तन के लिए वर्ग .
+निर्दिष्ट आयत और बिंदुओं की एरे द्वारा परिभाषित ज्यामितीय रूपांतरण के लिए [`Matrix`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Matrix(Rectangle rect, Point[] plgpts)
@@ -57,22 +57,22 @@ public Matrix(Rectangle rect, Point[] plgpts)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | एRectangle संरचना जो रूपांतरित होने वाले आयत का प्रतिनिधित्व करती है। |
-| plgpts | Point[] | तीन की एक सरणीPoint संरचनाएं जो एक समांतर चतुर्भुज के बिंदुओं का प्रतिनिधित्व करती हैं जिसमें आयत के ऊपरी-बाएँ, ऊपरी-दाएँ और निचले-बाएँ कोनों को बदलना है। समांतर चतुर्भुज का निचला-दायाँ कोना पहले तीन कोनों से निहित होता है। |
+| rect | Rectangle | एक Rectangle संरचना जो परिवर्तित होने वाली आयत का प्रतिनिधित्व करती है। |
+| plgpts | Point[] | तीन Point संरचनाओं की एक एरे जो एक समानांतर चतुर्भुज के बिंदुओं का प्रतिनिधित्व करती है, जिसमें आयत के ऊपर-बाएँ, ऊपर-दाएँ और नीचे-बाएँ कोने परिवर्तित किए जाएंगे। समानांतर चतुर्भुज का नीचे-दाएँ कोना पहले तीन कोनों से अनुमानित होता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * struct [Point](../../../system.drawing/point/)
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(RectangleF, PointF[]) {#constructor_3}
 
-का एक नया उदाहरण प्रारंभ करता है[`Matrix`](../) निर्दिष्ट आयत और बिंदुओं की सरणी द्वारा परिभाषित ज्यामितीय परिवर्तन के लिए वर्ग .
+निर्दिष्ट आयत और बिंदुओं की एरे द्वारा परिभाषित ज्यामितीय रूपांतरण के लिए [`Matrix`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Matrix(RectangleF rect, PointF[] plgpts)
@@ -80,15 +80,15 @@ public Matrix(RectangleF rect, PointF[] plgpts)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | एRectangleF संरचना जो रूपांतरित होने वाले आयत का प्रतिनिधित्व करती है। |
-| plgpts | PointF[] | तीन की एक सरणीPointF संरचनाएं जो एक समांतर चतुर्भुज के बिंदुओं का प्रतिनिधित्व करती हैं जिसमें आयत के ऊपरी-बाएँ, ऊपरी-दाएँ और निचले-बाएँ कोनों को बदलना है। समांतर चतुर्भुज का निचला-दायाँ कोना पहले तीन कोनों से निहित होता है। |
+| rect | RectangleF | एक RectangleF संरचना जो परिवर्तित होने वाली आयत का प्रतिनिधित्व करती है। |
+| plgpts | PointF[] | तीन PointF संरचनाओं की एक एरे जो एक समानांतर चतुर्भुज के बिंदुओं का प्रतिनिधित्व करती है, जिसमें आयत के ऊपर-बाएँ, ऊपर-दाएँ और नीचे-बाएँ कोने परिवर्तित किए जाएंगे। समानांतर चतुर्भुज का नीचे-दाएँ कोना पहले तीन कोनों से अनुमानित होता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

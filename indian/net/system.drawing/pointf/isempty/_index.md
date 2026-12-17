@@ -1,23 +1,23 @@
 ---
-title: PointF.IsEmpty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PointF संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यहPointF खल है.
+title: "PointF.IsEmpty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PointF प्रॉपर्टी। यह मान प्राप्त करता है जो दर्शाता है कि यह PointF खाली है या नहीं"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/pointf/isempty/
 ---
 ## PointF.IsEmpty property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यहPointF खाली है.
+यह दर्शाता है कि यह PointF खाली है या नहीं, ऐसा मान प्राप्त करता है।
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../)
-* नाम स्थान [System.Drawing](../../pointf/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

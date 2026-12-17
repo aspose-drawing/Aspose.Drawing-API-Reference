@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Value
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PropertyItem संपत्त. संपत्त आइटम क मन प्रप्त य सेट करत है
+title: "PropertyItem.Value"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PropertyItem प्रॉपर्टी। प्रॉपर्टी आइटम का मान प्राप्त करता है या सेट करता है"
 type: docs
 weight: 40
 url: /hi/net/system.drawing.imaging/propertyitem/value/
 ---
 ## PropertyItem.Value property
 
-संपत्ति आइटम का मान प्राप्त या सेट करता है।
+प्रॉपर्टी आइटम का मान प्राप्त करता या सेट करता है।
 
 ```csharp
 public byte[] Value { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक बाइट सरणी जो संपत्ति आइटम के मान का प्रतिनिधित्व करती हैю
+एक बाइट एरे जो प्रॉपर्टी आइटम के मान का प्रतिनिधित्व करता हैю
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PropertyItem](../)
-* नाम स्थान [System.Drawing.Imaging](../../propertyitem/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

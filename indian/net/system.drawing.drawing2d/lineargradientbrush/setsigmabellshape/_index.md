@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.SetSigmaBellShape
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: LinearGradientBrush तरक. घंट के आकर के वक्र के आधर पर ग्रेडएंट फ़लऑफ़ बनत है
+title: "LinearGradientBrush.SetSigmaBellShape"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "LinearGradientBrush मेथड। बेल-आकार की वक्र पर आधारित ग्रेडिएंट फ़ॉलऑफ़ बनाता है।"
 type: docs
 weight: 150
 url: /hi/net/system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/
 ---
 ## SetSigmaBellShape(float) {#setsigmabellshape}
 
-घंटी के आकार के वक्र के आधार पर ग्रेडिएंट फ़ॉलऑफ़ बनाता है।
+एक घंटी-आकार की वक्र पर आधारित ग्रेडिएंट फॉलऑफ़ बनाता है।
 
 ```csharp
 public void SetSigmaBellShape(float focus)
@@ -16,19 +16,19 @@ public void SetSigmaBellShape(float focus)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| focus | Single | 0 से 1 तक का मान जो ग्रेडिएंट के केंद्र को निर्दिष्ट करता है (वह बिंदु जहां शुरुआती रंग और अंतिम रंग समान रूप से मिश्रित होते हैं)। |
+| focus | Single | 0 से 1 के बीच का मान जो ग्रेडिएंट के केंद्र को निर्दिष्ट करता है (वह बिंदु जहाँ प्रारंभिक रंग और समाप्ति रंग समान रूप से मिश्रित होते हैं)। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetSigmaBellShape(float, float) {#setsigmabellshape_1}
 
-घंटी के आकार के वक्र के आधार पर ग्रेडिएंट फ़ॉलऑफ़ बनाता है।
+एक घंटी-आकार की वक्र पर आधारित ग्रेडिएंट फॉलऑफ़ बनाता है।
 
 ```csharp
 public void SetSigmaBellShape(float focus, float scale)
@@ -36,13 +36,13 @@ public void SetSigmaBellShape(float focus, float scale)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| focus | Single | 0 से 1 तक का मान जो ग्रेडिएंट के केंद्र को निर्दिष्ट करता है (वह बिंदु जहां ग्रेडिएंट केवल अंतिम रंग से बना होता है)। |
-| scale | Single | 0 से 1 तक का एक मान जो निर्दिष्ट करता है कि रंग कितनी तेजी से गिरते हैं से*focus*. |
+| focus | Single | 0 से 1 के बीच का मान जो ग्रेडिएंट के केंद्र को निर्दिष्ट करता है (वह बिंदु जहाँ ग्रेडिएंट केवल समाप्ति रंग से बना होता है)। |
+| scale | Single | 0 से 1 तक का मान जो यह निर्दिष्ट करता है कि रंग *focus* से कितनी तेज़ी से फ़ॉलऑफ़ होते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

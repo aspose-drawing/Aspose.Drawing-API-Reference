@@ -1,14 +1,14 @@
 ---
-title: Bitmap.SetResolution
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap तरक. इसके लए संकल्प सेट करत हैBitmap .
+title: "Bitmap.SetResolution"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap method. इस Bitmap की रिज़ॉल्यूशन सेट करता है।"
 type: docs
 weight: 200
 url: /hi/net/system.drawing/bitmap/setresolution/
 ---
 ## Bitmap.SetResolution method
 
-इसके लिए संकल्प सेट करता हैBitmap .
+इस `Bitmap` के लिए रिज़ॉल्यूशन सेट करता है।
 
 ```csharp
 public void SetResolution(float xDpi, float yDpi)
@@ -16,13 +16,13 @@ public void SetResolution(float xDpi, float yDpi)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| xDpi | Single | क्षैतिज संकल्प, प्रति इंच डॉट्स मेंBitmap. |
-| yDpi | Single | ऊर्ध्वाधर संकल्प, डॉट्स प्रति इंच मेंBitmap. |
+| xDpi | Single | Bitmap की क्षैतिज रिज़ॉल्यूशन, डॉट्स प्रति इंच में। |
+| yDpi | Single | Bitmap की लंबवत रिज़ॉल्यूशन, डॉट्स प्रति इंच में। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

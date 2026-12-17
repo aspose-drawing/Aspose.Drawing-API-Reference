@@ -1,28 +1,28 @@
 ---
-title: Pens.LightBlue
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. हल्क नल ह जत हैPen .
+title: "Pens.LightBlue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। लाइट ब्लू Pen प्राप्त करता है"
 type: docs
 weight: 640
 url: /hi/net/system.drawing/pens/lightblue/
 ---
 ## Pens.LightBlue property
 
-हल्का नीला हो जाता हैPen .
+लाइट ब्लू पेन प्राप्त करता है।
 
 ```csharp
 public static Pen LightBlue { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-हल्का नीलाPen .
+लाइट ब्लू Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

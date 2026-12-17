@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. नर्धरत करत है क नर्दष्ट कय गय है य नहंObject  इस उदहरण के बरबर है
+title: "RectangleF.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF मेथड। निर्धारित करता है कि निर्दिष्ट ऑब्जेक्ट इस इंस्टेंस के बराबर है या नहीं"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/rectanglef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-निर्धारित करता है कि निर्दिष्ट किया गया है या नहींObject , इस उदाहरण के बराबर है।
+निर्दिष्ट Object इस उदाहरण के बराबर है या नहीं निर्धारित करता है।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | Object इस उदाहरण के साथ तुलना करने के लिए। |
+| ऑब्जेक्ट | Object | इस उदाहरण के साथ तुलना करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-`सत्य` यदि निर्दिष्टObject इस उदाहरण के बराबर है; अन्यथा,`असत्य` .
+`true` यदि निर्दिष्ट ऑब्जेक्ट इस इंस्टेंस के बराबर है; अन्यथा `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(RectangleF) {#equals}
 
-परीक्षण करता है कि क्या अन्य[`RectangleF`](../) संरचना में इसका स्थान और आकार समान है[`RectangleF`](../) संरचना.
+परीक्षण करता है कि अन्य [`RectangleF`](../) संरचना का स्थान और आकार इस [`RectangleF`](../) संरचना के समान है या नहीं।
 
 ```csharp
 public bool Equals(RectangleF other)
@@ -42,14 +42,14 @@ public bool Equals(RectangleF other)
 | --- | --- | --- |
 | other | RectangleF | परीक्षण के लिए अन्य आयत |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि वापस आती है`सत्य` अगर कोई और[`RectangleF`](../) संरचना और इसके X, Y, चौड़ाई और ऊँचाई के गुण इसके संगत गुणों के बराबर हैं[`RectangleF`](../) संरचना; अन्यथा,`असत्य` .
+यह मेथड `true` लौटाता है यदि अन्य [`RectangleF`](../) संरचना और उसके X, Y, Width, और Height गुण इस [`RectangleF`](../) संरचना के संबंधित गुणों के बराबर हैं; अन्यथा `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.op_Implicit
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point तरक. नर्दष्ट क परवर्तत करत हैPoint ए के लए संरचनPointF संरचन.
+title: "Point.op_Implicit"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point मेथड। निर्दिष्ट Point संरचना को PointF संरचना में परिवर्तित करता है"
 type: docs
 weight: 180
 url: /hi/net/system.drawing/point/op_implicit/
 ---
 ## Point Implicit operator
 
-निर्दिष्ट को परिवर्तित करता हैPoint ए के लिए संरचनाPointF संरचना.
+निर्दिष्ट Point संरचना को PointF संरचना में परिवर्तित करता है।
 
 ```csharp
 public static implicit operator PointF(Point p)
@@ -16,17 +16,17 @@ public static implicit operator PointF(Point p)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| p | Point | Point परिवर्तित किया जाना है। |
+| p | Point | परिवर्तित किए जाने वाला Point। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-PointF जो धर्मान्तरण से उत्पन्न होता है।
+परिवर्तन से प्राप्त होने वाला PointF।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

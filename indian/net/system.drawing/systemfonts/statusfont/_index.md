@@ -1,24 +1,24 @@
 ---
-title: SystemFonts.StatusFont
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SystemFonts संपत्त. ह जत हैFont जसक उपयग स्टेटस बर में टेक्स्ट प्रदर्शत करने के लए कय जत है
+title: "SystemFonts.StatusFont"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SystemFonts प्रॉपर्टी। एक फ़ॉन्ट प्राप्त करता है जो स्टेटस बार में टेक्स्ट दिखाने के लिए उपयोग किया जाता है।"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/systemfonts/statusfont/
 ---
 ## SystemFonts.StatusFont property
 
-हो जाता हैFont जिसका उपयोग स्टेटस बार में टेक्स्ट प्रदर्शित करने के लिए किया जाता है।
+स्थिति पट्टी में पाठ प्रदर्शित करने के लिए उपयोग किया जाने वाला फ़ॉन्ट प्राप्त करता है।
 
 ```csharp
 public static Font StatusFont { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* नाम स्थान [System.Drawing](../../systemfonts/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

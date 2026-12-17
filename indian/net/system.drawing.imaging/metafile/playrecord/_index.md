@@ -1,14 +1,14 @@
 ---
-title: Metafile.PlayRecord
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metafile तरक. एक व्यक्तगत मेटफ़इल रकर्ड चलत है
+title: "Metafile.PlayRecord"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metafile मेथड। एक व्यक्तिगत metafile रिकॉर्ड चलाता है"
 type: docs
 weight: 120
 url: /hi/net/system.drawing.imaging/metafile/playrecord/
 ---
 ## Metafile.PlayRecord method
 
-एक व्यक्तिगत मेटाफ़ाइल रिकॉर्ड चलाता है।
+एक व्यक्तिगत मेटाफाइल रिकॉर्ड चलाता है।
 
 ```csharp
 public void PlayRecord(EmfPlusRecordType recordType, int flags, int dataSize, byte[] dataArray)
@@ -16,16 +16,16 @@ public void PlayRecord(EmfPlusRecordType recordType, int flags, int dataSize, by
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| recordType | EmfPlusRecordType | का तत्वEmfPlusRecordType जो चलाए जा रहे मेटाफ़ाइल रिकॉर्ड के प्रकार को निर्दिष्ट करता है। |
-| flags | Int32 | झंडे का एक सेट जो रिकॉर्ड की विशेषताओं को निर्दिष्ट करता है। |
+| recordType | EmfPlusRecordType | EmfPlusRecordType का वह तत्व जो चलाए जा रहे metafile रिकॉर्ड के प्रकार को निर्दिष्ट करता है। |
+| flags | Int32 | फ़्लैग्स का एक सेट जो रिकॉर्ड के गुणों को निर्दिष्ट करता है। |
 | dataSize | Int32 | रिकॉर्ड डेटा में बाइट्स की संख्या। |
-| dataArray | Byte[] | बाइट्स की एक सरणी जिसमें रिकॉर्ड डेटा होता है। |
+| डेटा एरे | Byte[] | बाइट्स की एक एरे जो रिकॉर्ड डेटा को समाहित करती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [EmfPlusRecordType](../../emfplusrecordtype/)
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

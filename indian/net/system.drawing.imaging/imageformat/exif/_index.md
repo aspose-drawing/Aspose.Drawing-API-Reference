@@ -1,23 +1,23 @@
 ---
-title: ImageFormat.Exif
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageFormat संपत्त. वनमेय छव फ़इल EXIF प्ररूप प्रप्त करत है
+title: "ImageFormat.Exif"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageFormat प्रॉपर्टी। Exchangeable Image File EXIF फ़ॉर्मेट प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/system.drawing.imaging/imageformat/exif/
 ---
 ## ImageFormat.Exif property
 
-विनिमेय छवि फ़ाइल (EXIF) प्रारूप प्राप्त करता है।
+Exchangeable Image File (EXIF) फ़ॉर्मेट प्राप्त करता है।
 
 ```csharp
 public static ImageFormat Exif { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageFormat](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

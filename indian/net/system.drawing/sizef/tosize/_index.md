@@ -1,28 +1,28 @@
 ---
-title: SizeF.ToSize
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. परवर्तत करत है aSizeF ए के लए संरचनSize संरचन.
+title: "SizeF.ToSize"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF मेथड। एक SizeF संरचना को Size संरचना में परिवर्तित करता है।"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/sizef/tosize/
 ---
 ## SizeF.ToSize method
 
-परिवर्तित करता है aSizeF ए के लिए संरचनाSize संरचना.
+एक SizeF संरचना को Size संरचना में परिवर्तित करता है।
 
 ```csharp
 public Size ToSize()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-रिटर्न एSize संरचना.
+एक Size संरचना लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../../size/)
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

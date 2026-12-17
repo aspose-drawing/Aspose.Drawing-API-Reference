@@ -1,14 +1,14 @@
 ---
-title: RectangleF.op_Implicit
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. नर्दष्ट आयत संरचन क आयतएफ संरचन में परवर्तत करत है
+title: "RectangleF.op_Implicit"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF विधि। निर्दिष्ट Rectangle संरचना को RectangleF संरचना में बदलता है"
 type: docs
 weight: 250
 url: /hi/net/system.drawing/rectanglef/op_implicit/
 ---
 ## RectangleF Implicit operator
 
-निर्दिष्ट आयत संरचना को आयतएफ संरचना में परिवर्तित करता है।
+निर्दिष्ट Rectangle संरचना को RectangleF संरचना में परिवर्तित करता है।
 
 ```csharp
 public static implicit operator RectangleF(Rectangle r)
@@ -16,17 +16,17 @@ public static implicit operator RectangleF(Rectangle r)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| r | Rectangle | कन्वर्ट करने के लिए आयत संरचना। |
+| r | Rectangle | परिवर्तित करने के लिए Rectangle संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-आयतएफ संरचना जो निर्दिष्ट आयत संरचना से परिवर्तित होती है।
+RectangleF संरचना जो निर्दिष्ट Rectangle संरचना से परिवर्तित की गई है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

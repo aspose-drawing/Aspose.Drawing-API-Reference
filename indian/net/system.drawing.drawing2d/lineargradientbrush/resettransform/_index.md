@@ -1,23 +1,23 @@
 ---
-title: LinearGradientBrush.ResetTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: LinearGradientBrush तरक. रसेट करत हैTransform पहचन के लए संपत्त
+title: "LinearGradientBrush.ResetTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "LinearGradientBrush मेथड। Transform प्रॉपर्टी को पहचान (identity) पर रीसेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/system.drawing.drawing2d/lineargradientbrush/resettransform/
 ---
 ## LinearGradientBrush.ResetTransform method
 
-रीसेट करता हैTransform पहचान के लिए संपत्ति।
+Transform प्रॉपर्टी को पहचान (identity) पर रीसेट करता है।
 
 ```csharp
 public void ResetTransform()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LinearGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

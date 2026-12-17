@@ -1,14 +1,14 @@
 ---
-title: Matrix.Rotate
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Matrix तरक. इसके आगे जड़ेंMatrix एक दक्षणवर्त घुमव मूल के चरं ओर और नर्दष्ट कण से
+title: "Matrix.Rotate"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Matrix मेथड। मूल बिंदु के चारों ओर निर्दिष्ट कोण के साथ इस Matrix में घड़ी की दिशा में घुमाव को पहले जोड़ता है (prepend)।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing.drawing2d/matrix/rotate/
 ---
 ## Rotate(float) {#rotate}
 
-इसके आगे जोड़ेंMatrix एक दक्षिणावर्त घुमाव, मूल के चारों ओर और निर्दिष्ट कोण से।
+इस Matrix में मूल बिंदु के चारों ओर और निर्दिष्ट कोण द्वारा एक घड़ी की दिशा में घूर्णन को पहले जोड़ता है।
 
 ```csharp
 public void Rotate(float angle)
@@ -16,19 +16,19 @@ public void Rotate(float angle)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| angle | Single | रोटेशन का कोण, डिग्री में। |
+| angle | Single | घूर्णन का कोण, डिग्री में। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Rotate(float, MatrixOrder) {#rotate_1}
 
-इसके लिए मूल (शून्य x और y निर्देशांक) के आसपास कोण पैरामीटर में निर्दिष्ट राशि का दक्षिणावर्त घुमाव लागू करता हैMatrix .
+इस Matrix के लिए मूल बिंदु (शून्य x और y निर्देशांक) के चारों ओर angle पैरामीटर में निर्दिष्ट मात्रा का घड़ी की दिशा में घूर्णन लागू करता है।
 
 ```csharp
 public void Rotate(float angle, MatrixOrder order)
@@ -36,14 +36,14 @@ public void Rotate(float angle, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| angle | Single | रोटेशन का कोण, डिग्री में। |
-| order | MatrixOrder | एMatrixOrder जो उस क्रम को निर्दिष्ट करता है (जोड़ें या पहले जोड़ें) जिसमें रोटेशन को लागू किया जाता हैMatrix. |
+| angle | Single | घूर्णन का कोण, डिग्री में। |
+| order | MatrixOrder | एक MatrixOrder जो यह निर्दिष्ट करता है कि इस Matrix पर घुमाव को किस क्रम (append या prepend) में लागू किया जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../matrix/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

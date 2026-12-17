@@ -1,14 +1,14 @@
 ---
-title: Image.GetFrameCount
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. नर्दष्ट आयम के फ्रेम क संख्य देत है
+title: "Image.GetFrameCount"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image मेथड। निर्दिष्ट आयाम के फ्रेम्स की संख्या लौटाता है।"
 type: docs
 weight: 210
 url: /hi/net/system.drawing/image/getframecount/
 ---
 ## Image.GetFrameCount method
 
-निर्दिष्ट आयाम के फ्रेम की संख्या देता है।
+निर्दिष्ट आयाम के फ्रेमों की संख्या लौटाता है।
 
 ```csharp
 public int GetFrameCount(FrameDimension dimension)
@@ -16,17 +16,17 @@ public int GetFrameCount(FrameDimension dimension)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dimension | FrameDimension | एFrameDimension जो आयाम प्रकार की पहचान निर्दिष्ट करता है। |
+| dimension | FrameDimension | एक FrameDimension जो dimension प्रकार की पहचान निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-निर्दिष्ट आयाम में फ्रेम की संख्या।
+निर्दिष्ट आयाम में फ्रेम्स की संख्या।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FrameDimension](../../../system.drawing.imaging/framedimension/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

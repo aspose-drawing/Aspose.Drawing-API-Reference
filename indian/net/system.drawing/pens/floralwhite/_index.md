@@ -1,28 +1,28 @@
 ---
-title: Pens.FloralWhite
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. पुष्प सफेद ह जत हैPen .
+title: "Pens.FloralWhite"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. फ़्लोरल व्हाइट पेन प्राप्त करता है"
 type: docs
 weight: 440
 url: /hi/net/system.drawing/pens/floralwhite/
 ---
 ## Pens.FloralWhite property
 
-पुष्प सफेद हो जाता हैPen .
+फ्लोरल व्हाइट पेन प्राप्त करता है।
 
 ```csharp
 public static Pen FloralWhite { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-पुष्प सफेदPen .
+फ़्लोरल व्हाइट पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

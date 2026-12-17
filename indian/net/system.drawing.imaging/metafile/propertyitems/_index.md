@@ -1,28 +1,28 @@
 ---
-title: Metafile.PropertyItems
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metafile संपत्त. इसमें संग्रहत सभ संपत्त आइटम मेटडेट के टुकड़े प्रप्त करत हैImage .
+title: "Metafile.PropertyItems"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metafile प्रॉपर्टी। इस Image में संग्रहीत सभी प्रॉपर्टी आइटम मेटाडेटा के टुकड़े प्राप्त करता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing.imaging/metafile/propertyitems/
 ---
 ## Metafile.PropertyItems property
 
-इसमें संग्रहीत सभी संपत्ति आइटम (मेटाडेटा के टुकड़े) प्राप्त करता हैImage .
+इस Image में संग्रहीत सभी प्रॉपर्टी आइटम्स (मेटाडेटा के टुकड़े) प्राप्त करता है।
 
 ```csharp
 public override PropertyItem[] PropertyItems { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-की एक सरणी[`PropertyItem`](../../propertyitem/) ऑब्जेक्ट्स, छवि में संग्रहीत प्रत्येक संपत्ति आइटम के लिए एक।
+एक एरे जिसमें [`PropertyItem`](../../propertyitem/) ऑब्जेक्ट्स हैं, प्रत्येक प्रॉपर्टी आइटम के लिए जो इमेज में संग्रहीत है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PropertyItem](../../propertyitem/)
 * class [Metafile](../)
-* नाम स्थान [System.Drawing.Imaging](../../metafile/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

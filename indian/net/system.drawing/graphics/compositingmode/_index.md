@@ -1,28 +1,28 @@
 ---
-title: Graphics.CompositingMode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. एक मन प्रप्त करत है य सेट करत है ज यह नर्दष्ट करत है क इससे मश्रत छवयं कैसे खंच जत हैंGraphics .
+title: "Graphics.CompositingMode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। एक मान प्राप्त करता है या सेट करता है जो यह निर्दिष्ट करता है कि सम्मिलित छवियों को इस Graphics पर कैसे ड्रॉ किया जाता है।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/graphics/compositingmode/
 ---
 ## Graphics.CompositingMode property
 
-एक मान प्राप्त करता है या सेट करता है जो यह निर्दिष्ट करता है कि इससे मिश्रित छवियां कैसे खींची जाती हैंGraphics .
+एक मान प्राप्त करता है या सेट करता है जो यह निर्दिष्ट करता है कि संयुक्त छवियों को इस Graphics पर कैसे खींचा जाता है।
 
 ```csharp
 public CompositingMode CompositingMode { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-यह गुण इसके सदस्य को निर्दिष्ट करता हैCompositingMode गणना। डिफ़ॉल्ट हैSourceOver .
+यह प्रॉपर्टी CompositingMode एन्यूमरेशन का एक सदस्य निर्दिष्ट करती है। डिफ़ॉल्ट SourceOver है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [CompositingMode](../../../system.drawing.drawing2d/compositingmode/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

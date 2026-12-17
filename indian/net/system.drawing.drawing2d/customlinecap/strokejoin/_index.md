@@ -1,24 +1,24 @@
 ---
-title: CustomLineCap.StrokeJoin
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CustomLineCap संपत्त. ह जत है य सेट करत हैLineJoin गणन ज यह नर्धरत करत है क कैसे पंक्तयँ इसे लखत हैं CustomLineCap ऑब्जेक्ट शमल ह गए हैं
+title: "CustomLineCap.StrokeJoin"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CustomLineCap property. इस CustomLineCap ऑब्जेक्ट को बनाने वाली लाइनों के जुड़ने के तरीके को निर्धारित करने वाले LineJoin एनीमरेशन को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/system.drawing.drawing2d/customlinecap/strokejoin/
 ---
 ## CustomLineCap.StrokeJoin property
 
-हो जाता है या सेट करता हैLineJoin गणन जो यह निर्धारित करता है कि कैसे पंक्तियाँ इसे लिखती हैं CustomLineCap ऑब्जेक्ट शामिल हो गए हैं।
+LineJoin एन्यूमरेशन को प्राप्त या सेट करता है जो निर्धारित करता है कि इस CustomLineCap ऑब्जेक्ट को बनाते हुए रेखाएँ कैसे जुड़ी हैं।
 
 ```csharp
 public LineJoin StrokeJoin { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [LineJoin](../../linejoin/)
 * class [CustomLineCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../customlinecap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

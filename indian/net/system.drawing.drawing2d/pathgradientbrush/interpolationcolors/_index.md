@@ -1,24 +1,24 @@
 ---
-title: PathGradientBrush.InterpolationColors
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PathGradientBrush संपत्त. ह जत है य सेट करत हैColorBlendज एक बहुरंग रैखक ढल क परभषत करत है
+title: "PathGradientBrush.InterpolationColors"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PathGradientBrush प्रॉपर्टी। एक ColorBlend प्राप्त करता है या सेट करता है जो बहु-रंगीय रैखिक ग्रेडिएंट को परिभाषित करता है"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.drawing2d/pathgradientbrush/interpolationcolors/
 ---
 ## PathGradientBrush.InterpolationColors property
 
-हो जाता है या सेट करता हैColorBlendजो एक बहुरंगा रैखिक ढाल को परिभाषित करता है।
+एक बहु‑रंगी रैखिक ग्रेडिएंट को परिभाषित करने वाले ColorBlend को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ColorBlend InterpolationColors { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorBlend](../../colorblend/)
 * class [PathGradientBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

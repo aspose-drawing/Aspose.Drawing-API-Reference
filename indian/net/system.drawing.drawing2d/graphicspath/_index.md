@@ -1,104 +1,111 @@
 ---
-title: Class GraphicsPath
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.GraphicsPath कक्ष. जुड़ हुई रेखओं और वक्रं क एक श्रृंखल क प्रतनधत्व करत है
+title: "Class GraphicsPath"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.GraphicsPath class. जुड़ी हुई लाइनों और वक्रों की श्रृंखला को दर्शाता है।"
 type: docs
 weight: 260
 url: /hi/net/system.drawing.drawing2d/graphicspath/
 ---
 ## GraphicsPath class
 
-जुड़ी हुई रेखाओं और वक्रों की एक श्रृंखला का प्रतिनिधित्व करता है।
+जुड़ी हुई लाइनों और वक्रों की श्रृंखला को दर्शाता है।
 
 ```csharp
 public class GraphicsPath : IDisposable
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [GraphicsPath](graphicspath/#constructor)() | ग्राफ़िक्सपाथ क्लास के एक नए इंस्टेंस को वैकल्पिक के फ़िलमोड मान के साथ आरंभ करता है। |
-| [GraphicsPath](graphicspath/#constructor_1)(FillMode) | का एक नया उदाहरण प्रारंभ करता है`GraphicsPath`निर्दिष्ट के साथ वर्गFillMode गणना. |
-| [GraphicsPath](graphicspath/#constructor_2)(PointF[], byte[]) | का एक नया उदाहरण प्रारंभ करता है`GraphicsPath` निर्दिष्ट के साथ वर्ग[`PathPointType`](../pathpointtype/) औरPointF सरणियाँ। |
-| [GraphicsPath](graphicspath/#constructor_4)(Point[], byte[]) | का एक नया उदाहरण प्रारंभ करता है`GraphicsPath` निर्दिष्ट के साथ वर्ग[`PathPointType`](../pathpointtype/) औरPoint सरणियाँ। |
-| [GraphicsPath](graphicspath/#constructor_3)(PointF[], byte[], FillMode) | का एक नया उदाहरण प्रारंभ करता है`GraphicsPath` निर्दिष्ट के साथ वर्गPathPointType औरPointF सरणियों और निर्दिष्ट के साथFillMode गणना तत्व.. |
-| [GraphicsPath](graphicspath/#constructor_5)(Point[], byte[], FillMode) | का एक नया उदाहरण प्रारंभ करता है`GraphicsPath` निर्दिष्ट के साथ वर्गPathPointType औरPoint सरणियों और निर्दिष्ट के साथFillMode गणना तत्व.. |
+| [GraphicsPath](graphicspath/#constructor)() | GraphicsPath क्लास का एक नया उदाहरण FillMode मान Alternate के साथ प्रारंभ करता है। |
+| [GraphicsPath](graphicspath/#constructor_1)(FillMode) | निर्दिष्ट FillMode enumeration के साथ `GraphicsPath` क्लास का एक नया उदाहरण प्रारंभ करता है। |
+| [GraphicsPath](graphicspath/#constructor_2)(PointF[], byte[]) | निर्दिष्ट [`PathPointType`](../pathpointtype/) और PointF सरणियों के साथ `GraphicsPath` क्लास का एक नया उदाहरण प्रारंभ करता है। |
+| [GraphicsPath](graphicspath/#constructor_4)(Point[], byte[]) | निर्दिष्ट [`PathPointType`](../pathpointtype/) और Point एरेज़ के साथ `GraphicsPath` क्लास का नया उदाहरण आरंभ करता है। |
+| [GraphicsPath](graphicspath/#constructor_3)(PointF[], byte[], FillMode) | निर्दिष्ट PathPointType और PointF एरेज़ तथा निर्दिष्ट FillMode एनीमरेशन तत्व के साथ `GraphicsPath` क्लास का नया उदाहरण आरंभ करता है.. |
+| [GraphicsPath](graphicspath/#constructor_5)(Point[], byte[], FillMode) | निर्दिष्ट PathPointType और Point एरेज़ तथा निर्दिष्ट FillMode एनीमरेशन तत्व के साथ `GraphicsPath` क्लास का नया उदाहरण आरंभ करता है.. |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [FillMode](../../system.drawing.drawing2d/graphicspath/fillmode/) { get; set; } | एक फिलमोड गणना प्राप्त या सेट करता है जो यह निर्धारित करता है कि इस ग्राफ़िक्सपाथ में आकृतियों के अंदरूनी भाग कैसे भरे जाते हैं। |
-| [PathData](../../system.drawing.drawing2d/graphicspath/pathdata/) { get; } | हो जाता हैPathData जो इसके लिए बिंदुओं और प्रकारों की सरणियों को समाहित करता हैGraphicsPath |
-| [PathPoints](../../system.drawing.drawing2d/graphicspath/pathpoints/) { get; } | पथ में अंक प्राप्त करता है। |
-| [PathTypes](../../system.drawing.drawing2d/graphicspath/pathtypes/) { get; } | में संबंधित बिंदुओं के प्रकार प्राप्त करता हैPathPoints सरणी. |
-| [PointCount](../../system.drawing.drawing2d/graphicspath/pointcount/) { get; } | में तत्वों की संख्या प्राप्त करता हैPathPoints याPathTypes सरणी. |
+| [FillMode](../../system.drawing.drawing2d/graphicspath/fillmode/) { get; set; } | इस GraphicsPath में आकृतियों के अंतरों को कैसे भरा जाता है, यह निर्धारित करने वाले FillMode एनीमरेशन को प्राप्त करता है या सेट करता है। |
+| [PathData](../../system.drawing.drawing2d/graphicspath/pathdata/) { get; } | इस GraphicsPath के लिए बिंदुओं और प्रकारों के एरेज़ को सम्मिलित करने वाला PathData प्राप्त करता है। |
+| [PathPoints](../../system.drawing.drawing2d/graphicspath/pathpoints/) { get; } | पथ में बिंदुओं को प्राप्त करता है। |
+| [PathTypes](../../system.drawing.drawing2d/graphicspath/pathtypes/) { get; } | PathPoints एरे में संबंधित बिंदुओं के प्रकारों को प्राप्त करता है। |
+| [PointCount](../../system.drawing.drawing2d/graphicspath/pointcount/) { get; } | PathPoints या PathTypes एरे में तत्वों की संख्या प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [AddArc](../../system.drawing.drawing2d/graphicspath/addarc/#addarc_1)(RectangleF, float, float) | वर्तमान आकृति में एक अण्डाकार चाप जोड़ता है। |
-| [AddArc](../../system.drawing.drawing2d/graphicspath/addarc/#addarc)(float, float, float, float, float, float) | वर्तमान आकृति में एक अण्डाकार चाप जोड़ता है। |
-| [AddBezier](../../system.drawing.drawing2d/graphicspath/addbezier/#addbezier_1)(PointF, PointF, PointF, PointF) | वर्तमान आकृति में घन बेज़ियर वक्र जोड़ता है. |
-| [AddBezier](../../system.drawing.drawing2d/graphicspath/addbezier/#addbezier)(float, float, float, float, float, float, float, float) | वर्तमान आकृति में घन बेज़ियर वक्र जोड़ता है. |
-| [AddBeziers](../../system.drawing.drawing2d/graphicspath/addbeziers/#addbeziers)(PointF[]) | मौजूदा आकृति में कनेक्टेड क्यूबिक बेज़ियर कर्व्स का एक क्रम जोड़ता है। |
-| [AddBeziers](../../system.drawing.drawing2d/graphicspath/addbeziers/#addbeziers_1)(Point[]) | मौजूदा आकृति में कनेक्टेड क्यूबिक बेज़ियर कर्व्स का एक क्रम जोड़ता है। |
-| [AddClosedCurve](../../system.drawing.drawing2d/graphicspath/addclosedcurve/#addclosedcurve)(PointF[]) | इस पथ में एक बंद वक्र जोड़ता है। एक कार्डिनल स्पलाइन वक्र का उपयोग किया जाता है क्योंकि वक्र सरणी में प्रत्येक बिंदु के माध्यम से यात्रा करता है। |
-| [AddClosedCurve](../../system.drawing.drawing2d/graphicspath/addclosedcurve/#addclosedcurve_1)(PointF[], float) | इस पथ में एक बंद वक्र जोड़ता है। एक कार्डिनल स्पलाइन वक्र का उपयोग किया जाता है क्योंकि वक्र सरणी में प्रत्येक बिंदु के माध्यम से यात्रा करता है। |
-| [AddCurve](../../system.drawing.drawing2d/graphicspath/addcurve/#addcurve)(PointF[]) | वर्तमान आकृति में एक तख़्ता वक्र जोड़ता है। एक कार्डिनल स्पलाइन वक्र का उपयोग किया जाता है क्योंकि वक्र सरणी में प्रत्येक बिंदु के माध्यम से यात्रा करता है। |
-| [AddCurve](../../system.drawing.drawing2d/graphicspath/addcurve/#addcurve_3)(Point[]) | वर्तमान आकृति में एक तख़्ता वक्र जोड़ता है। एक कार्डिनल स्पलाइन वक्र का उपयोग किया जाता है क्योंकि वक्र सरणी में प्रत्येक बिंदु के माध्यम से यात्रा करता है। |
-| [AddCurve](../../system.drawing.drawing2d/graphicspath/addcurve/#addcurve_2)(PointF[], float) | वर्तमान आकृति में एक तख़्ता वक्र जोड़ता है। |
-| [AddCurve](../../system.drawing.drawing2d/graphicspath/addcurve/#addcurve_1)(PointF[], int, int, float) | वर्तमान आकृति में एक तख़्ता वक्र जोड़ता है। |
-| [AddEllipse](../../system.drawing.drawing2d/graphicspath/addellipse/#addellipse_1)(RectangleF) | वर्तमान पथ में दीर्घवृत्त जोड़ता है। |
-| [AddEllipse](../../system.drawing.drawing2d/graphicspath/addellipse/#addellipse)(float, float, float, float) | वर्तमान पथ में दीर्घवृत्त जोड़ता है। |
-| [AddLine](../../system.drawing.drawing2d/graphicspath/addline/#addline_1)(PointF, PointF) | इस ग्राफ़िक्सपाथ में एक लाइन सेगमेंट जोड़ता है. |
-| [AddLine](../../system.drawing.drawing2d/graphicspath/addline/#addline)(float, float, float, float) | इस ग्राफ़िक्सपाथ में एक लाइन सेगमेंट जोड़ता है. |
-| [AddLines](../../system.drawing.drawing2d/graphicspath/addlines/#addlines)(PointF[]) | इसके अंत में कनेक्टेड लाइन सेगमेंट की एक श्रृंखला जोड़ता हैGraphicsPath . |
-| [AddLines](../../system.drawing.drawing2d/graphicspath/addlines/#addlines_1)(Point[]) | इसके अंत में कनेक्टेड लाइन सेगमेंट की एक श्रृंखला जोड़ता हैGraphicsPath . |
-| [AddPath](../../system.drawing.drawing2d/graphicspath/addpath/)(GraphicsPath, bool) | निर्दिष्ट ग्राफ़िक्सपाथ को इस पथ में जोड़ता है। |
-| [AddPie](../../system.drawing.drawing2d/graphicspath/addpie/#addpie_1)(Rectangle, float, float) | इस पथ में पाई आकार की रूपरेखा जोड़ता है. |
-| [AddPie](../../system.drawing.drawing2d/graphicspath/addpie/#addpie)(float, float, float, float, float, float) | इस पथ में पाई आकार की रूपरेखा जोड़ता है. |
-| [AddPolygon](../../system.drawing.drawing2d/graphicspath/addpolygon/#addpolygon)(PointF[]) | इस पथ में एक बहुभुज जोड़ता है. |
-| [AddPolygon](../../system.drawing.drawing2d/graphicspath/addpolygon/#addpolygon_1)(Point[]) | इस पथ में एक बहुभुज जोड़ता है. |
+| [AddArc](../../system.drawing.drawing2d/graphicspath/addarc/#addarc_1)(RectangleF, float, float) | वर्तमान आकृति में एक दीर्घवृत्तीय चाप जोड़ता है। |
+| [AddArc](../../system.drawing.drawing2d/graphicspath/addarc/#addarc)(float, float, float, float, float, float) | वर्तमान आकृति में एक दीर्घवृत्तीय चाप जोड़ता है। |
+| [AddBezier](../../system.drawing.drawing2d/graphicspath/addbezier/#addbezier_1)(PointF, PointF, PointF, PointF) | वर्तमान आकृति में एक क्यूबिक बीज़ियर वक्र जोड़ता है। |
+| [AddBezier](../../system.drawing.drawing2d/graphicspath/addbezier/#addbezier)(float, float, float, float, float, float, float, float) | वर्तमान आकृति में एक क्यूबिक बीज़ियर वक्र जोड़ता है। |
+| [AddBeziers](../../system.drawing.drawing2d/graphicspath/addbeziers/#addbeziers)(PointF[]) | वर्तमान आकृति में जुड़े हुए क्यूबिक बीज़ियर वक्रों की श्रृंखला जोड़ता है। |
+| [AddBeziers](../../system.drawing.drawing2d/graphicspath/addbeziers/#addbeziers_1)(Point[]) | वर्तमान आकृति में जुड़े हुए क्यूबिक बीज़ियर वक्रों की श्रृंखला जोड़ता है। |
+| [AddClosedCurve](../../system.drawing.drawing2d/graphicspath/addclosedcurve/#addclosedcurve)(PointF[]) | इस पथ में एक बंद वक्र जोड़ता है। एक कार्डिनल स्प्लाइन वक्र का उपयोग किया जाता है क्योंकि यह वक्र एरे के प्रत्येक बिंदु से होकर गुजरता है। |
+| [AddClosedCurve](../../system.drawing.drawing2d/graphicspath/addclosedcurve/#addclosedcurve_1)(PointF[], float) | इस पथ में एक बंद वक्र जोड़ता है। एक कार्डिनल स्प्लाइन वक्र का उपयोग किया जाता है क्योंकि यह वक्र एरे के प्रत्येक बिंदु से होकर गुजरता है। |
+| [AddCurve](../../system.drawing.drawing2d/graphicspath/addcurve/#addcurve)(PointF[]) | वर्तमान आकृति में एक स्प्लाइन वक्र जोड़ता है। एक कार्डिनल स्प्लाइन वक्र का उपयोग किया जाता है क्योंकि यह वक्र एरे के प्रत्येक बिंदु से होकर गुजरता है। |
+| [AddCurve](../../system.drawing.drawing2d/graphicspath/addcurve/#addcurve_3)(Point[]) | वर्तमान आकृति में एक स्प्लाइन वक्र जोड़ता है। एक कार्डिनल स्प्लाइन वक्र का उपयोग किया जाता है क्योंकि यह वक्र एरे के प्रत्येक बिंदु से होकर गुजरता है। |
+| [AddCurve](../../system.drawing.drawing2d/graphicspath/addcurve/#addcurve_2)(PointF[], float) | वर्तमान आकृति में एक स्प्लाइन वक्र जोड़ता है। |
+| [AddCurve](../../system.drawing.drawing2d/graphicspath/addcurve/#addcurve_1)(PointF[], int, int, float) | वर्तमान आकृति में एक स्प्लाइन वक्र जोड़ता है। |
+| [AddEllipse](../../system.drawing.drawing2d/graphicspath/addellipse/#addellipse_1)(RectangleF) | वर्तमान पथ में एक दीर्घवृत्त जोड़ता है। |
+| [AddEllipse](../../system.drawing.drawing2d/graphicspath/addellipse/#addellipse)(float, float, float, float) | वर्तमान पथ में एक दीर्घवृत्त जोड़ता है। |
+| [AddLine](../../system.drawing.drawing2d/graphicspath/addline/#addline_1)(PointF, PointF) | इस GraphicsPath में एक रेखा खंड जोड़ता है। |
+| [AddLine](../../system.drawing.drawing2d/graphicspath/addline/#addline)(float, float, float, float) | इस GraphicsPath में एक रेखा खंड जोड़ता है। |
+| [AddLines](../../system.drawing.drawing2d/graphicspath/addlines/#addlines)(PointF[]) | इस GraphicsPath के अंत में जुड़े हुए रेखा खंडों की श्रृंखला जोड़ता है। |
+| [AddLines](../../system.drawing.drawing2d/graphicspath/addlines/#addlines_1)(Point[]) | इस GraphicsPath के अंत में जुड़े हुए रेखा खंडों की श्रृंखला जोड़ता है। |
+| [AddPath](../../system.drawing.drawing2d/graphicspath/addpath/)(GraphicsPath, bool) | निर्दिष्ट GraphicsPath को इस पथ में जोड़ता है। |
+| [AddPie](../../system.drawing.drawing2d/graphicspath/addpie/#addpie_1)(Rectangle, float, float) | इस पथ में पाई आकार की रूपरेखा जोड़ता है। |
+| [AddPie](../../system.drawing.drawing2d/graphicspath/addpie/#addpie)(float, float, float, float, float, float) | इस पथ में पाई आकार की रूपरेखा जोड़ता है। |
+| [AddPolygon](../../system.drawing.drawing2d/graphicspath/addpolygon/#addpolygon)(PointF[]) | इस पथ में एक बहुभुज जोड़ता है। |
+| [AddPolygon](../../system.drawing.drawing2d/graphicspath/addpolygon/#addpolygon_1)(Point[]) | इस पथ में एक बहुभुज जोड़ता है। |
 | [AddRectangle](../../system.drawing.drawing2d/graphicspath/addrectangle/#addrectangle)(Rectangle) | इस पथ में एक आयत जोड़ता है। |
 | [AddRectangle](../../system.drawing.drawing2d/graphicspath/addrectangle/#addrectangle_1)(RectangleF) | इस पथ में एक आयत जोड़ता है। |
-| [AddRectangles](../../system.drawing.drawing2d/graphicspath/addrectangles/#addrectangles)(RectangleF[]) | इस पथ में आयतों की एक श्रृंखला जोड़ता है। |
-| [AddRectangles](../../system.drawing.drawing2d/graphicspath/addrectangles/#addrectangles_1)(Rectangle[]) | इस पथ में आयतों की एक श्रृंखला जोड़ता है। |
-| [AddString](../../system.drawing.drawing2d/graphicspath/addstring/#addstring)(string, FontFamily, int, float, Point, StringFormat) | इस पथ में एक टेक्स्ट स्ट्रिंग जोड़ता है। |
-| [AddString](../../system.drawing.drawing2d/graphicspath/addstring/#addstring_1)(string, FontFamily, int, float, PointF, StringFormat) | इस पथ में एक टेक्स्ट स्ट्रिंग जोड़ता है। |
-| [AddString](../../system.drawing.drawing2d/graphicspath/addstring/#addstring_2)(string, FontFamily, int, float, Rectangle, StringFormat) | इस पथ में एक टेक्स्ट स्ट्रिंग जोड़ता है। |
-| [AddString](../../system.drawing.drawing2d/graphicspath/addstring/#addstring_3)(string, FontFamily, int, float, RectangleF, StringFormat) | इस पथ में एक टेक्स्ट स्ट्रिंग जोड़ता है। |
-| [Clone](../../system.drawing.drawing2d/graphicspath/clone/)() | वर्तमान पाथ ऑब्जेक्ट की प्रतिलिपि बनाएँ। |
-| [CloseAllFigures](../../system.drawing.drawing2d/graphicspath/closeallfigures/)() | इस पथ में सभी खुले आंकड़े बंद करता है और एक नया आंकड़ा शुरू करता है। यह प्रत्येक खुली आकृति को उसके अंतिम बिंदु से उसके प्रारंभिक बिंदु तक एक रेखा जोड़कर बंद कर देता है। |
-| [CloseFigure](../../system.drawing.drawing2d/graphicspath/closefigure/)() | मौजूदा आंकड़े को बंद करता है और एक नया आंकड़ा शुरू करता है। यदि वर्तमान आकृति में जुड़ी हुई रेखाओं और वक्रों का एक क्रम है, तो विधि समापन बिंदु से प्रारंभिक बिंदु तक एक रेखा को जोड़कर लूप को बंद कर देती है। |
-| [Dispose](../../system.drawing.drawing2d/graphicspath/dispose/)() | इस ग्राफ़िक्सपाथ द्वारा उपयोग किए जाने वाले सभी संसाधनों को रिलीज़ करता है। |
-| [Flatten](../../system.drawing.drawing2d/graphicspath/flatten/#flatten)() | इस पथ में प्रत्येक वक्र को कनेक्टेड लाइन सेगमेंट के अनुक्रम में परिवर्तित करता है। |
-| [Flatten](../../system.drawing.drawing2d/graphicspath/flatten/#flatten_1)(Matrix) | निर्दिष्ट परिवर्तन लागू करता है और फिर इसमें प्रत्येक वक्र को परिवर्तित करता हैGraphicsPath . |
-| [Flatten](../../system.drawing.drawing2d/graphicspath/flatten/#flatten_2)(Matrix, float) | इसमें प्रत्येक वक्र को परिवर्तित करता हैGraphicsPath कनेक्टेड लाइन सेगमेंट के अनुक्रम में। |
-| [GetBounds](../../system.drawing.drawing2d/graphicspath/getbounds/#getbounds)() | एक आयत लौटाता है जो इसे सीमित करता हैGraphicsPath . |
-| [GetBounds](../../system.drawing.drawing2d/graphicspath/getbounds/#getbounds_1)(Matrix) | एक आयत लौटाता है जो इसे सीमित करता हैGraphicsPath जब यह पथ is निर्दिष्ट द्वारा परिवर्तित हो जाता हैMatrix . |
-| [GetBounds](../../system.drawing.drawing2d/graphicspath/getbounds/#getbounds_2)(Matrix, Pen) | एक आयत लौटाता है जो इसे सीमित करता हैGraphicsPath जब वर्तमान पथ is निर्दिष्ट द्वारा रूपांतरित होMatrix और निर्दिष्ट के साथ खींचाPen . |
-| [GetLastPoint](../../system.drawing.drawing2d/graphicspath/getlastpoint/)() | इसके पाथपॉइंट्स सरणी में अंतिम बिंदु प्राप्त करता है`GraphicsPath` . |
-| [IsOutlineVisible](../../system.drawing.drawing2d/graphicspath/isoutlinevisible/)(PointF, Pen) | इंगित करता है कि निर्दिष्ट बिंदु इस की रूपरेखा के भीतर (नीचे) निहित है या नहींGraphicsPath जब निर्दिष्ट के साथ खींचा गयाPen . |
-| [IsVisible](../../system.drawing.drawing2d/graphicspath/isvisible/)(PointF) | इंगित करता है कि निर्दिष्ट बिंदु इसमें शामिल है या नहींGraphicsPath . |
-| [Reset](../../system.drawing.drawing2d/graphicspath/reset/)() | खाली करता है[`PathPoints`](./pathpoints/) और[`PathTypes`](./pathtypes/) arrays और सेट करता है[`FillMode`](../fillmode/) कोAlternate . |
-| [Reverse](../../system.drawing.drawing2d/graphicspath/reverse/)() | में बिंदुओं के क्रम को उलट देता है[`PathPoints`](./pathpoints/)इस की सरणी`GraphicsPath` . |
-| [SetMarkers](../../system.drawing.drawing2d/graphicspath/setmarkers/)() | इस पर मार्कर सेट करता है`GraphicsPath` . |
-| [StartFigure](../../system.drawing.drawing2d/graphicspath/startfigure/)() | मौजूदा आंकड़े को बंद किए बिना एक नया आंकड़ा शुरू करता है। पथ में जोड़े गए सभी बाद के बिंदु इस नए आंकड़े में जोड़े जाते हैं। |
-| [Transform](../../system.drawing.drawing2d/graphicspath/transform/)(Matrix) | इस ग्राफ़िक्सपाथ पर ट्रांसफ़ॉर्म मैट्रिक्स लागू करता है। |
-| [Warp](../../system.drawing.drawing2d/graphicspath/warp/#warp)(PointF[], RectangleF) | इसके लिए एक आयत और एक समांतर चतुर्भुज द्वारा परिभाषित एक ताना परिवर्तन लागू करता है`GraphicsPath` . |
-| [Warp](../../system.drawing.drawing2d/graphicspath/warp/#warp_1)(PointF[], RectangleF, Matrix) | इसमें एक आयत और एक समांतर चतुर्भुज द्वारा परिभाषित एक ताना परिवर्तन लागू होता है`GraphicsPath`. |
-| [Warp](../../system.drawing.drawing2d/graphicspath/warp/#warp_2)(PointF[], RectangleF, Matrix, WarpMode) | इसमें एक आयत और एक समांतर चतुर्भुज द्वारा परिभाषित एक ताना परिवर्तन लागू होता है`GraphicsPath`. |
-| [Warp](../../system.drawing.drawing2d/graphicspath/warp/#warp_3)(PointF[], RectangleF, Matrix, WarpMode, float) | इसमें एक आयत और एक समांतर चतुर्भुज द्वारा परिभाषित एक ताना परिवर्तन लागू होता है`GraphicsPath`. |
+| [AddRectangles](../../system.drawing.drawing2d/graphicspath/addrectangles/#addrectangles)(RectangleF[]) | इस पथ में आयतों की श्रृंखला जोड़ता है। |
+| [AddRectangles](../../system.drawing.drawing2d/graphicspath/addrectangles/#addrectangles_1)(Rectangle[]) | इस पथ में आयतों की श्रृंखला जोड़ता है। |
+| [AddString](../../system.drawing.drawing2d/graphicspath/addstring/#addstring)(string, FontFamily, int, float, Point, StringFormat) | इस पथ में एक पाठ स्ट्रिंग जोड़ता है। |
+| [AddString](../../system.drawing.drawing2d/graphicspath/addstring/#addstring_1)(string, FontFamily, int, float, PointF, StringFormat) | इस पथ में एक पाठ स्ट्रिंग जोड़ता है। |
+| [AddString](../../system.drawing.drawing2d/graphicspath/addstring/#addstring_2)(string, FontFamily, int, float, Rectangle, StringFormat) | इस पथ में एक पाठ स्ट्रिंग जोड़ता है। |
+| [AddString](../../system.drawing.drawing2d/graphicspath/addstring/#addstring_3)(string, FontFamily, int, float, RectangleF, StringFormat) | इस पथ में एक पाठ स्ट्रिंग जोड़ता है। |
+| [Clone](../../system.drawing.drawing2d/graphicspath/clone/)() | वर्तमान पथ वस्तु की एक प्रति बनाएं। |
+| [CloseAllFigures](../../system.drawing.drawing2d/graphicspath/closeallfigures/)() | इस पथ में सभी खुले आकृतियों को बंद करता है और एक नई आकृति शुरू करता है। यह प्रत्येक खुले आकृति को उसके अंत बिंदु से प्रारंभ बिंदु तक एक रेखा जोड़कर बंद करता है। |
+| [CloseFigure](../../system.drawing.drawing2d/graphicspath/closefigure/)() | वर्तमान आकृति को बंद करता है और एक नई आकृति शुरू करता है। यदि वर्तमान आकृति में जुड़े हुए रेखाओं और वक्रों की श्रृंखला है, तो यह विधि अंत बिंदु को प्रारंभिक बिंदु से जोड़कर लूप को बंद कर देती है। |
+| [Dispose](../../system.drawing.drawing2d/graphicspath/dispose/)() | इस GraphicsPath द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है। |
+| [Flatten](../../system.drawing.drawing2d/graphicspath/flatten/#flatten)() | इस पथ में प्रत्येक वक्र को जुड़े हुए रेखा खंडों की श्रृंखला में बदलता है। |
+| [Flatten](../../system.drawing.drawing2d/graphicspath/flatten/#flatten_1)(Matrix) | निर्दिष्ट ट्रांसफ़ॉर्म लागू करता है और फिर इस GraphicsPath में प्रत्येक वक्र को बदलता है। |
+| [Flatten](../../system.drawing.drawing2d/graphicspath/flatten/#flatten_2)(Matrix, float) | इस GraphicsPath में प्रत्येक वक्र को जुड़े हुए रेखा खंडों की श्रृंखला में बदलता है। |
+| [GetBounds](../../system.drawing.drawing2d/graphicspath/getbounds/#getbounds)() | एक आयत लौटाता है जो इस GraphicsPath को सीमित करती है। |
+| [GetBounds](../../system.drawing.drawing2d/graphicspath/getbounds/#getbounds_1)(Matrix) | एक आयत लौटाता है जो इस GraphicsPath को सीमित करती है जब यह पथ निर्दिष्ट मैट्रिक्स द्वारा परिवर्तित किया जाता है। |
+| [GetBounds](../../system.drawing.drawing2d/graphicspath/getbounds/#getbounds_2)(Matrix, Pen) | एक आयत लौटाता है जो इस GraphicsPath को सीमित करती है जब वर्तमान पथ को निर्दिष्ट मैट्रिक्स द्वारा परिवर्तित किया जाता है और निर्दिष्ट पेन से चित्रित किया जाता है। |
+| [GetLastPoint](../../system.drawing.drawing2d/graphicspath/getlastpoint/)() | इस `GraphicsPath` के PathPoints एरे में अंतिम बिंदु प्राप्त करता है। |
+| [IsOutlineVisible](../../system.drawing.drawing2d/graphicspath/isoutlinevisible/)(PointF, Pen) | निर्दिष्ट पेन से चित्रित होने पर यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath की रूपरेखा (के नीचे) के भीतर स्थित है या नहीं। |
+| [IsVisible](../../system.drawing.drawing2d/graphicspath/isvisible/#isvisible_4)(Point) | यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं। |
+| [IsVisible](../../system.drawing.drawing2d/graphicspath/isvisible/#isvisible_6)(PointF) | यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं। |
+| [IsVisible](../../system.drawing.drawing2d/graphicspath/isvisible/#isvisible_2)(float, float) | यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं। |
+| [IsVisible](../../system.drawing.drawing2d/graphicspath/isvisible/#isvisible)(int, int) | यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं। |
+| [IsVisible](../../system.drawing.drawing2d/graphicspath/isvisible/#isvisible_5)(Point, Graphics) | निर्दिष्ट ग्राफ़िक्स का उपयोग करके यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं। |
+| [IsVisible](../../system.drawing.drawing2d/graphicspath/isvisible/#isvisible_7)(PointF, Graphics) | निर्दिष्ट ग्राफ़िक्स का उपयोग करके यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं। |
+| [IsVisible](../../system.drawing.drawing2d/graphicspath/isvisible/#isvisible_3)(float, float, Graphics) | निर्दिष्ट ग्राफ़िक्स का उपयोग करके यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं। |
+| [IsVisible](../../system.drawing.drawing2d/graphicspath/isvisible/#isvisible_1)(int, int, Graphics) | निर्दिष्ट ग्राफ़िक्स का उपयोग करके यह दर्शाता है कि निर्दिष्ट बिंदु इस GraphicsPath के भीतर स्थित है या नहीं। |
+| [Reset](../../system.drawing.drawing2d/graphicspath/reset/)() | [`PathPoints`](./pathpoints/) और [`PathTypes`](./pathtypes/) एरे को खाली करता है और [`FillMode`](../fillmode/) को Alternate पर सेट करता है। |
+| [Reverse](../../system.drawing.drawing2d/graphicspath/reverse/)() | इस `GraphicsPath` के [`PathPoints`](./pathpoints/) एरे में बिंदुओं के क्रम को उलट देता है। |
+| [SetMarkers](../../system.drawing.drawing2d/graphicspath/setmarkers/)() | इस `GraphicsPath` पर एक मार्कर सेट करता है। |
+| [StartFigure](../../system.drawing.drawing2d/graphicspath/startfigure/)() | वर्तमान आकृति को बंद किए बिना एक नई आकृति शुरू करता है। पथ में जोड़े गए सभी बाद के बिंदु इस नई आकृति में जोड़ दिए जाते हैं। |
+| [Transform](../../system.drawing.drawing2d/graphicspath/transform/)(Matrix) | इस GraphicsPath पर एक ट्रांसफ़ॉर्म मैट्रिक्स लागू करता है। |
+| [Warp](../../system.drawing.drawing2d/graphicspath/warp/#warp)(PointF[], RectangleF) | एक आयत और समानांतर चतुर्भुज द्वारा परिभाषित वार्प ट्रांसफ़ॉर्म को इस `GraphicsPath` पर लागू करता है। |
+| [Warp](../../system.drawing.drawing2d/graphicspath/warp/#warp_1)(PointF[], RectangleF, Matrix) | एक आयत और समानांतर चतुर्भुज द्वारा परिभाषित वार्प ट्रांसफ़ॉर्म को इस `GraphicsPath` पर लागू करता है। |
+| [Warp](../../system.drawing.drawing2d/graphicspath/warp/#warp_2)(PointF[], RectangleF, Matrix, WarpMode) | एक आयत और समानांतर चतुर्भुज द्वारा परिभाषित वार्प ट्रांसफ़ॉर्म को इस `GraphicsPath` पर लागू करता है। |
+| [Warp](../../system.drawing.drawing2d/graphicspath/warp/#warp_3)(PointF[], RectangleF, Matrix, WarpMode, float) | एक आयत और समानांतर चतुर्भुज द्वारा परिभाषित वार्प ट्रांसफ़ॉर्म को इस `GraphicsPath` पर लागू करता है। |
 | [Widen](../../system.drawing.drawing2d/graphicspath/widen/#widen)(Pen) | पथ में एक अतिरिक्त रूपरेखा जोड़ता है। |
-| [Widen](../../system.drawing.drawing2d/graphicspath/widen/#widen_1)(Pen, Matrix) | में एक अतिरिक्त रूपरेखा जोड़ता हैGraphicsPath . |
-| [Widen](../../system.drawing.drawing2d/graphicspath/widen/#widen_2)(Pen, Matrix, float) | इसे बदलता हैGraphicsPath वक्र के साथ जो उस क्षेत्र को घेरता है जो निर्दिष्ट पेन द्वारा इस पथ को खींचे जाने पर भर जाता है। |
+| [Widen](../../system.drawing.drawing2d/graphicspath/widen/#widen_1)(Pen, Matrix) | GraphicsPath में एक अतिरिक्त रूपरेखा जोड़ता है। |
+| [Widen](../../system.drawing.drawing2d/graphicspath/widen/#widen_2)(Pen, Matrix, float) | इस GraphicsPath को उन वक्रों से बदलता है जो उस क्षेत्र को घेरते हैं जो निर्दिष्ट पेन द्वारा इस पथ को चित्रित करने पर भरा जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

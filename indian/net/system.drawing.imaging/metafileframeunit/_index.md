@@ -1,14 +1,14 @@
 ---
-title: Enum MetafileFrameUnit
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Imaging.MetafileFrameUnit एनुम. मेटफ़इल के आकर और स्थत के लए उपयग कए जने वले आयत के लए मप क इकई नर्दष्ट करत है यह नर्मण के दरन नर्दष्ट कय गय हैMetafile वस्तु.
+title: "एनम MetafileFrameUnit"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Imaging.MetafileFrameUnit enum. एक आयत के लिए माप इकाई निर्दिष्ट करता है जिसका उपयोग एक मेटाफाइल को आकार देने और स्थित करने के लिए किया जाता है। यह मेटाफाइल ऑब्जेक्ट के निर्माण के दौरान निर्दिष्ट किया जाता है।"
 type: docs
-weight: 810
+weight: 800
 url: /hi/net/system.drawing.imaging/metafileframeunit/
 ---
 ## MetafileFrameUnit enumeration
 
-मेटाफ़ाइल के आकार और स्थिति के लिए उपयोग किए जाने वाले आयत के लिए माप की इकाई निर्दिष्ट करता है। यह निर्माण के दौरान निर्दिष्ट किया गया हैMetafile वस्तु.
+मेटाफाइल के आकार और स्थिति निर्धारित करने के लिए उपयोग किए जाने वाले आयत के माप इकाई को निर्दिष्ट करता है। यह Metafile ऑब्जेक्ट के निर्माण के दौरान निर्दिष्ट किया जाता है।
 
 ```csharp
 public enum MetafileFrameUnit
@@ -16,18 +16,18 @@ public enum MetafileFrameUnit
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Pixel | `2` | माप की इकाई 1 पिक्सेल है. |
-| Point | `3` | माप की इकाई 1 प्रिंटर का बिंदु है। |
-| Inch | `4` | माप की इकाई 1 इंच है। |
-| Document | `5` | माप की इकाई एक इंच का 1/300 है। |
+| Pixel | `2` | माप इकाई 1 पिक्सेल है। |
+| Point | `3` | माप इकाई 1 प्रिंटर पॉइंट है। |
+| Inch | `4` | माप इकाई 1 इंच है। |
+| Document | `5` | माप की इकाई 1/300 इंच है। |
 | Millimeter | `6` | माप की इकाई 1 मिलीमीटर है। |
-| GdiCompatible | `7` | माप की इकाई 0.01 मिलीमीटर है। GDI. के साथ संगतता के लिए प्रदान किया गया |
+| GdiCompatible | `7` | माप की इकाई 0.01 मिलीमीटर है। GDI के साथ संगतता के लिए प्रदान किया गया है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Imaging](../../system.drawing.imaging/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

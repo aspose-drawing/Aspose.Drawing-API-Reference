@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.GetLastPoint
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. इसके पथपइंट्स सरण में अंतम बंदु प्रप्त करत हैGraphicsPath .
+title: "GraphicsPath.GetLastPoint"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। इस GraphicsPath के PathPoints एरे में अंतिम बिंदु प्राप्त करता है।"
 type: docs
 weight: 270
 url: /hi/net/system.drawing.drawing2d/graphicspath/getlastpoint/
 ---
 ## GraphicsPath.GetLastPoint method
 
-इसके पाथपॉइंट्स सरणी में अंतिम बिंदु प्राप्त करता है[`GraphicsPath`](../) .
+इस [`GraphicsPath`](../) के PathPoints एरे में अंतिम बिंदु प्राप्त करता है।
 
 ```csharp
 public PointF GetLastPoint()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसकी PathPoints सरणी में अंतिम बिंदु[`GraphicsPath`](../).
+इस [`GraphicsPath`](../) के PathPoints एरे में अंतिम बिंदु।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

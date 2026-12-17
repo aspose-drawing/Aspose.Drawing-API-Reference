@@ -1,14 +1,14 @@
 ---
-title: Size.Add
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. एक क चड़ई और ऊंचई जड़त हैSize चड़ई और ऊंचई के लए संरचन अन्यSize संरचन.
+title: "Size.Add"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। एक Size संरचना की चौड़ाई और ऊँचाई को दूसरी Size संरचना की चौड़ाई और ऊँचाई में जोड़ता है।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/size/add/
 ---
 ## Size.Add method
 
-एक की चौड़ाई और ऊंचाई जोड़ता हैSize चौड़ाई और ऊंचाई के लिए संरचना अन्यSize संरचना.
+एक Size संरचना की चौड़ाई और ऊँचाई को दूसरी Size संरचना की चौड़ाई और ऊँचाई में जोड़ता है।
 
 ```csharp
 public static Size Add(Size sz1, Size sz2)
@@ -16,17 +16,17 @@ public static Size Add(Size sz1, Size sz2)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| sz1 | Size | पहलाSize जमा करना। |
-| sz2 | Size | दूसराSize जमा करना। |
+| sz1 | आकार | पहला Size जिसे जोड़ना है। |
+| sz2 | आकार | दूसरा Size जिसे जोड़ना है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एSize संरचना जो अतिरिक्त ऑपरेशन का परिणाम है।
+एक Size संरचना जो जोड़ ऑपरेशन का परिणाम है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

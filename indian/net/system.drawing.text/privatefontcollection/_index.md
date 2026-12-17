@@ -1,43 +1,43 @@
 ---
-title: Class PrivateFontCollection
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Text.PrivateFontCollection कक्ष. क्लइंट एप्लकेशन द्वर प्रदन क गई फ़न्ट फ़इलं से नर्मत फ़न्ट परवरं क संग्रह प्रदन करत है
+title: "क्लास PrivateFontCollection"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Text.PrivateFontCollection क्लास। क्लाइंट एप्लिकेशन द्वारा प्रदान किए गए फ़ॉन्ट फ़ाइलों से निर्मित फ़ॉन्ट परिवारों का संग्रह प्रदान करता है।"
 type: docs
-weight: 1240
+weight: 1190
 url: /hi/net/system.drawing.text/privatefontcollection/
 ---
 ## PrivateFontCollection class
 
-क्लाइंट एप्लिकेशन द्वारा प्रदान की गई फ़ॉन्ट फ़ाइलों से निर्मित फ़ॉन्ट परिवारों का संग्रह प्रदान करता है।
+क्लाइंट एप्लिकेशन द्वारा प्रदान किए गए फ़ॉन्ट फ़ाइलों से निर्मित फ़ॉन्ट फ़ैमिली का संग्रह प्रदान करता है।
 
 ```csharp
 public sealed class PrivateFontCollection : FontCollection
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [PrivateFontCollection](privatefontcollection/)() | का एक नया उदाहरण प्रारंभ करता है`PrivateFontCollection` वर्ग. |
+| [PrivateFontCollection](privatefontcollection/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | की सरणी प्राप्त करता हैFontFamily इससे जुड़ी वस्तुएंFontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | इस FontCollection से जुड़े FontFamily ऑब्जेक्ट्स की एरे प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | इसमें निर्दिष्ट फ़ाइल से एक फ़ॉन्ट जोड़ता हैPrivateFontCollection . |
-| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | इसमें सिस्टम मेमोरी में निहित फ़ॉन्ट जोड़ता हैPrivateFontCollection . |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैFontCollection . |
+| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | निर्दिष्ट फ़ाइल से फ़ॉन्ट को इस PrivateFontCollection में जोड़ता है। |
+| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | सिस्टम मेमोरी में मौजूद फ़ॉन्ट को इस PrivateFontCollection में जोड़ता है। |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | इस FontCollection द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontCollection](../fontcollection/)
-* नाम स्थान [System.Drawing.Text](../../system.drawing.text/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

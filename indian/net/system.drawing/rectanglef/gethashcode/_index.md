@@ -1,7 +1,7 @@
 ---
-title: RectangleF.GetHashCode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. इस उदहरण के लए एक हैश कड लटत है
+title: "RectangleF.GetHashCode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF मेथड। इस इंस्टेंस के लिए एक हैश कोड लौटाता है"
 type: docs
 weight: 200
 url: /hi/net/system.drawing/rectanglef/gethashcode/
@@ -14,14 +14,14 @@ url: /hi/net/system.drawing/rectanglef/gethashcode/
 public override int GetHashCode()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इस उदाहरण के लिए एक हैश कोड, हैशिंग एल्गोरिदम और हैश टेबल जैसी डेटा संरचनाओं में उपयोग के लिए उपयुक्त है।
+इस इंस्टेंस के लिए एक हैश कोड, जो हैशिंग एल्गोरिदम और हैश टेबल जैसे डेटा संरचनाओं में उपयोग के लिए उपयुक्त है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

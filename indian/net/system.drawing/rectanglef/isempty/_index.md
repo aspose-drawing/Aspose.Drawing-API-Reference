@@ -1,27 +1,27 @@
 ---
-title: RectangleF.IsEmpty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्यWidth यHeight इस क संपत्त RectangleF शून्य. क मन है
+title: "RectangleF.IsEmpty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF प्रॉपर्टी। यह मान प्राप्त करता है जो दर्शाता है कि इस RectangleF की Width या Height प्रॉपर्टी का मान शून्य है या नहीं"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/rectanglef/isempty/
 ---
 ## RectangleF.IsEmpty property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्याWidth याHeight इस की संपत्ति RectangleF शून्य. का मान है
+एक मान प्राप्त करता है जो दर्शाता है कि इस RectangleF की Width या Height प्रॉपर्टी का मान शून्य है या नहीं।
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह संपत्ति सच हो जाती है अगरWidth याHeight इस की संपत्ति RectangleF शून्य का मान है; अन्यथा झूठा।
+यदि इस RectangleF की Width या Height प्रॉपर्टी का मान शून्य है तो यह प्रॉपर्टी true लौटाती है; अन्यथा false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

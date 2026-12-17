@@ -1,14 +1,14 @@
 ---
-title: Font.Font
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font नर्मत. क एक नय उदहरण प्ररंभ करत हैFont वर्ग नर्दष्ट मजूद क उपयग करत हैFont औरFontStyle गणन ..
+title: "Font.Font"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font constructor. निर्दिष्ट मौजूदा Font और FontStyle एन्उमरेशन का उपयोग करके Font क्लास का एक नया उदाहरण प्रारंभ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/font/font/
 ---
 ## Font(Font, FontStyle) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग निर्दिष्ट मौजूदा का उपयोग करता हैFont औरFontStyle गणना ..
+`[`Font`](../)` क्लास का एक नया उदाहरण प्रारंभ करता है, जो निर्दिष्ट मौजूदा Font और FontStyle एन्उमरेशन का उपयोग करता है।
 
 ```csharp
 public Font(Font prototype, FontStyle newStyle)
@@ -16,21 +16,21 @@ public Font(Font prototype, FontStyle newStyle)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| prototype | Font | अस्तित्वFont जिससे नया बनाना हैFont. |
-| newStyle | FontStyle | FontStyleनए में आवेदन करने के लिएFont . के एकाधिक मानFontStyle गणना को OR ऑपरेटर के साथ जोड़ा जा सकता है। |
+| prototype | फ़ॉन्ट | वह मौजूदा Font जिससे नया Font बनाया जाएगा। |
+| newStyle | FontStyle | नए Font पर लागू करने के लिए FontStyle। FontStyle एन्उमरेशन के कई मान OR ऑपरेटर के साथ संयोजित किए जा सकते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग.
+`[`Font`](../)` क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Font(FontFamily family, float emSize)
@@ -38,21 +38,21 @@ public Font(FontFamily family, float emSize)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| family | FontFamily | FontFamily नए काFont. |
-| emSize | Single | नए फ़ॉन्ट का एम-आकार, बिंदुओं में। |
+| family | FontFamily | नए Font का FontFamily। |
+| emSize | Single | नए फ़ॉन्ट का em-size, पॉइंट्स में। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../../fontfamily/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग एक निर्दिष्ट आकार और शैली का उपयोग कर रहा है..
+निर्दिष्ट आकार और शैली का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style)
@@ -60,23 +60,23 @@ public Font(FontFamily family, float emSize, FontStyle style)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| family | FontFamily | FontFamily नए काFont. |
-| emSize | Single | नए फ़ॉन्ट का एम-आकार, बिंदुओं में। |
-| style | FontStyle | FontStyle नए फ़ॉन्ट का। |
+| family | FontFamily | नए Font का FontFamily। |
+| emSize | Single | नए फ़ॉन्ट का em-size, पॉइंट्स में। |
+| style | FontStyle | नए फ़ॉन्ट की FontStyle। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../../fontfamily/)
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit) {#constructor_3}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग एक निर्दिष्ट आकार, शैली, और इकाई का उपयोग कर।
+निर्दिष्ट आकार, शैली और यूनिट का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit)
@@ -84,25 +84,25 @@ public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| family | FontFamily | FontFamily नए काFont. |
-| emSize | Single | द्वारा निर्दिष्ट इकाइयों में नए फ़ॉन्ट का एम-आकार*unit* पैरामीटर। |
-| style | FontStyle | FontStyle नए फ़ॉन्ट का। |
-| unit | GraphicsUnit | GraphicsUnit नए फ़ॉन्ट का। |
+| family | FontFamily | नए Font का FontFamily। |
+| emSize | Single | नए फ़ॉन्ट का em-size, *unit* पैरामीटर द्वारा निर्दिष्ट इकाइयों में। |
+| style | FontStyle | नए फ़ॉन्ट की FontStyle। |
+| unit | GraphicsUnit | नए फ़ॉन्ट का GraphicsUnit। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../../fontfamily/)
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte) {#constructor_4}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग एक निर्दिष्ट आकार, शैली, इकाई और वर्ण सेट का उपयोग कर रहा है..
+निर्दिष्ट आकार, शैली, यूनिट और कैरेक्टर सेट का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
@@ -110,26 +110,26 @@ public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| family | FontFamily | FontFamily नए काFont. |
-| emSize | Single | द्वारा निर्दिष्ट इकाइयों में नए फ़ॉन्ट का एम-आकार*unit* पैरामीटर। |
-| style | FontStyle | FontStyle नए फ़ॉन्ट का। |
-| unit | GraphicsUnit | GraphicsUnit नए फ़ॉन्ट का। |
-| gdiCharSet | Byte | GDI वर्ण नए फ़ॉन्ट के लिए उपयोग के लिए सेट है। |
+| family | FontFamily | नए Font का FontFamily। |
+| emSize | Single | नए फ़ॉन्ट का em-size, *unit* पैरामीटर द्वारा निर्दिष्ट इकाइयों में। |
+| style | FontStyle | नए फ़ॉन्ट की FontStyle। |
+| unit | GraphicsUnit | नए फ़ॉन्ट का GraphicsUnit। |
+| gdiCharSet | Byte | नए फ़ॉन्ट के लिए उपयोग करने वाला GDI कैरेक्टर सेट। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../../fontfamily/)
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_5}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग एक निर्दिष्ट आकार, शैली, इकाई और वर्ण सेट का उपयोग कर रहा है..
+निर्दिष्ट आकार, शैली, यूनिट और कैरेक्टर सेट का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
@@ -138,27 +138,27 @@ public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| family | FontFamily | FontFamily नए काFont. |
-| emSize | Single | द्वारा निर्दिष्ट इकाइयों में नए फ़ॉन्ट का एम-आकार*unit* पैरामीटर। |
-| style | FontStyle | FontStyle नए फ़ॉन्ट का। |
-| unit | GraphicsUnit | GraphicsUnit नए फ़ॉन्ट का। |
-| gdiCharSet | Byte | GDI वर्ण नए फ़ॉन्ट के लिए उपयोग के लिए सेट है। |
-| gdiVerticalFont | Boolean | एक बूलियन मान जो दर्शाता है कि नया फ़ॉन्ट GDI वर्टिकल फ़ॉन्ट से लिया गया है या नहीं। |
+| family | FontFamily | नए Font का FontFamily। |
+| emSize | Single | नए फ़ॉन्ट का em-size, *unit* पैरामीटर द्वारा निर्दिष्ट इकाइयों में। |
+| style | FontStyle | नए फ़ॉन्ट की FontStyle। |
+| unit | GraphicsUnit | नए फ़ॉन्ट का GraphicsUnit। |
+| gdiCharSet | Byte | नए फ़ॉन्ट के लिए उपयोग करने वाला GDI कैरेक्टर सेट। |
+| gdiVerticalFont | Boolean | एक Boolean मान जो दर्शाता है कि नया फ़ॉन्ट GDI वर्टिकल फ़ॉन्ट से व्युत्पन्न है या नहीं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../../fontfamily/)
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, GraphicsUnit) {#constructor_6}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग एक निर्दिष्ट आकार और इकाई का उपयोग कर। शैली को सेट करता हैRegular .
+निर्दिष्ट आकार और यूनिट का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है। शैली को Regular सेट करता है।
 
 ```csharp
 public Font(FontFamily family, float emSize, GraphicsUnit unit)
@@ -166,23 +166,23 @@ public Font(FontFamily family, float emSize, GraphicsUnit unit)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| family | FontFamily | FontFamily नए काFont. |
-| emSize | Single | द्वारा निर्दिष्ट इकाइयों में नए फ़ॉन्ट का एम-आकार*unit* पैरामीटर। |
-| unit | GraphicsUnit | GraphicsUnit नए फ़ॉन्ट का। |
+| family | FontFamily | नए Font का FontFamily। |
+| emSize | Single | नए फ़ॉन्ट का em-size, *unit* पैरामीटर द्वारा निर्दिष्ट इकाइयों में। |
+| unit | GraphicsUnit | नए फ़ॉन्ट का GraphicsUnit। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../../fontfamily/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float) {#constructor_7}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग एक निर्दिष्ट आकार का उपयोग कर।
+निर्दिष्ट आकार का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Font(string familyName, float emSize)
@@ -190,20 +190,20 @@ public Font(string familyName, float emSize)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| familyName | String | नए के लिए FontFamily का एक स्ट्रिंग प्रतिनिधित्वFont. |
-| emSize | Single | नए फ़ॉन्ट का एम-आकार, बिंदुओं में। |
+| familyName | String | नए फ़ॉन्ट के लिए FontFamily का स्ट्रिंग प्रतिनिधित्व। |
+| emSize | Single | नए फ़ॉन्ट का em-size, पॉइंट्स में। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle) {#constructor_8}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग एक निर्दिष्ट आकार और शैली का उपयोग कर .
+निर्दिष्ट आकार और शैली का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style)
@@ -211,22 +211,22 @@ public Font(string familyName, float emSize, FontStyle style)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| familyName | String | नए के लिए FontFamily का एक स्ट्रिंग प्रतिनिधित्वFont. |
-| emSize | Single | नए फ़ॉन्ट का एम-आकार, बिंदुओं में। |
-| style | FontStyle | FontStyle नए फ़ॉन्ट का। |
+| familyName | String | नए फ़ॉन्ट के लिए FontFamily का स्ट्रिंग प्रतिनिधित्व। |
+| emSize | Single | नए फ़ॉन्ट का em-size, पॉइंट्स में। |
+| style | FontStyle | नए फ़ॉन्ट की FontStyle। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit) {#constructor_9}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग एक निर्दिष्ट आकार, शैली, और इकाई का उपयोग कर।
+निर्दिष्ट आकार, शैली और यूनिट का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit)
@@ -234,24 +234,24 @@ public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| familyName | String | का एक स्ट्रिंग प्रतिनिधित्वFontFamily नए के लिएFont. |
-| emSize | Single | द्वारा निर्दिष्ट इकाइयों में नए फ़ॉन्ट का एम-आकार*unit* पैरामीटर। |
-| style | FontStyle | FontStyle नए फ़ॉन्ट का। |
-| unit | GraphicsUnit | GraphicsUnit नए फ़ॉन्ट का। |
+| familyName | String | नए फ़ॉन्ट के लिए FontFamily का स्ट्रिंग प्रतिनिधित्व। |
+| emSize | Single | नए फ़ॉन्ट का em-size, *unit* पैरामीटर द्वारा निर्दिष्ट इकाइयों में। |
+| style | FontStyle | नए फ़ॉन्ट की FontStyle। |
+| unit | GraphicsUnit | नए फ़ॉन्ट का GraphicsUnit। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte) {#constructor_10}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../)एक निर्दिष्ट आकार, शैली, इकाई और वर्ण सेट का उपयोग करते हुए वर्ग।
+निर्दिष्ट आकार, शैली, यूनिट और कैरेक्टर सेट का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
@@ -259,25 +259,25 @@ public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| familyName | String | नए के लिए FontFamily का एक स्ट्रिंग प्रतिनिधित्वFont. |
-| emSize | Single | द्वारा निर्दिष्ट इकाइयों में नए फ़ॉन्ट का एम-आकार*unit* पैरामीटर। |
-| style | FontStyle | FontStyle नए फ़ॉन्ट का। |
-| unit | GraphicsUnit | GraphicsUnit नए फ़ॉन्ट का। |
-| gdiCharSet | Byte | एByte जो इस फ़ॉन्ट के लिए उपयोग करने के लिए GDI वर्ण सेट निर्दिष्ट करता है। |
+| familyName | String | नए फ़ॉन्ट के लिए FontFamily का स्ट्रिंग प्रतिनिधित्व। |
+| emSize | Single | नए फ़ॉन्ट का em-size, *unit* पैरामीटर द्वारा निर्दिष्ट इकाइयों में। |
+| style | FontStyle | नए फ़ॉन्ट की FontStyle। |
+| unit | GraphicsUnit | नए फ़ॉन्ट का GraphicsUnit। |
+| gdiCharSet | Byte | एक Byte जो इस फ़ॉन्ट के लिए उपयोग करने वाले GDI कैरेक्टर सेट को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_11}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग निर्दिष्ट आकार, शैली, इकाई, और वर्ण सेट का उपयोग कर।
+निर्दिष्ट आकार, शैली, यूनिट और कैरेक्टर सेट का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
@@ -286,26 +286,26 @@ public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| familyName | String | नए के लिए FontFamily का एक स्ट्रिंग प्रतिनिधित्वFont. |
-| emSize | Single | द्वारा निर्दिष्ट इकाइयों में नए फ़ॉन्ट का एम-आकार*unit* पैरामीटर। |
-| style | FontStyle | FontStyle नए फ़ॉन्ट का। |
-| unit | GraphicsUnit | GraphicsUnit नए फ़ॉन्ट का। |
-| gdiCharSet | Byte | एByte जो इस फ़ॉन्ट के लिए उपयोग करने के लिए GDI वर्ण सेट निर्दिष्ट करता है। |
-| gdiVerticalFont | Boolean | एक बूलियन मान जो दर्शाता है कि newFont एक GDI वर्टिकल फ़ॉन्ट से लिया गया है। |
+| familyName | String | नए फ़ॉन्ट के लिए FontFamily का स्ट्रिंग प्रतिनिधित्व। |
+| emSize | Single | नए फ़ॉन्ट का em-size, *unit* पैरामीटर द्वारा निर्दिष्ट इकाइयों में। |
+| style | FontStyle | नए फ़ॉन्ट की FontStyle। |
+| unit | GraphicsUnit | नए फ़ॉन्ट का GraphicsUnit। |
+| gdiCharSet | Byte | एक Byte जो इस फ़ॉन्ट के लिए उपयोग करने वाले GDI कैरेक्टर सेट को निर्दिष्ट करता है। |
+| gdiVerticalFont | Boolean | एक Boolean मान जो दर्शाता है कि नया फ़ॉन्ट GDI वर्टिकल फ़ॉन्ट से व्युत्पन्न है या नहीं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, GraphicsUnit) {#constructor_12}
 
-का एक नया उदाहरण प्रारंभ करता है[`Font`](../) वर्ग एक निर्दिष्ट आकार और इकाई का उपयोग कर। शैली पर सेट हैRegular .
+निर्दिष्ट आकार और यूनिट का उपयोग करके [`Font`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है। शैली को Regular सेट किया गया है।
 
 ```csharp
 public Font(string familyName, float emSize, GraphicsUnit unit)
@@ -313,15 +313,15 @@ public Font(string familyName, float emSize, GraphicsUnit unit)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| familyName | String | नए के लिए FontFamily का एक स्ट्रिंग प्रतिनिधित्वFont. |
-| emSize | Single | द्वारा निर्दिष्ट इकाइयों में नए फ़ॉन्ट का एम-आकार*unit* पैरामीटर। |
-| unit | GraphicsUnit | GraphicsUnit नए फ़ॉन्ट का। |
+| familyName | String | नए फ़ॉन्ट के लिए FontFamily का स्ट्रिंग प्रतिनिधित्व। |
+| emSize | Single | नए फ़ॉन्ट का em-size, *unit* पैरामीटर द्वारा निर्दिष्ट इकाइयों में। |
+| unit | GraphicsUnit | नए फ़ॉन्ट का GraphicsUnit। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

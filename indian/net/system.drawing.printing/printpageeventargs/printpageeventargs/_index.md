@@ -1,7 +1,7 @@
 ---
-title: PrintPageEventArgs.PrintPageEventArgs
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PrintPageEventArgs नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "PrintPageEventArgs.PrintPageEventArgs"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PrintPageEventArgs कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.printing/printpageeventargs/printpageeventargs/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing.printing/printpageeventargs/printpageeventargs/
 public PrintPageEventArgs()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PrintPageEventArgs](../)
-* नाम स्थान [System.Drawing.Printing](../../printpageeventargs/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

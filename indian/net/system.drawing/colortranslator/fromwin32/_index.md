@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.FromWin32
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorTranslator तरक. Windows रंग मन क GDI में अनुवद करत हैColor संरचन.
+title: "ColorTranslator.FromWin32"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorTranslator विधि। Windows रंग मान को GDI Color संरचना में अनुवादित करता है"
 type: docs
 weight: 40
 url: /hi/net/system.drawing/colortranslator/fromwin32/
 ---
 ## ColorTranslator.FromWin32 method
 
-Windows रंग मान का GDI+ में अनुवाद करता हैColor संरचना.
+Windows रंग मान को GDI+ Color संरचना में अनुवादित करता है।
 
 ```csharp
 public static Color FromWin32(int win32Color)
@@ -16,17 +16,17 @@ public static Color FromWin32(int win32Color)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| win32Color | Int32 | अनुवाद करने के लिए विंडोज़ रंग। |
+| win32Color | Int32 | अनुवाद करने के लिए Windows रंग। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Color संरचना जो अनुवादित विंडोज रंग का प्रतिनिधित्व करती है।
+Color संरचना जो अनुवादित Windows रंग को दर्शाती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* नाम स्थान [System.Drawing](../../colortranslator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

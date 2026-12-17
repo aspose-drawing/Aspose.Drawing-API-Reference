@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Union
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: RectangleF तरक. सबसे छट संभव तसर आयत बनत है जसमें संघ बनने वले दनं आयत शमल ह सकते हैं
+title: "RectangleF.Union"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "RectangleF method. दो आयतों के संघ को बनाते हुए दोनों को समाहित कर सकने वाला सबसे छोटा संभव तीसरा आयत बनाता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/rectanglef/union/
 ---
 ## RectangleF.Union method
 
-सबसे छोटा संभव तीसरा आयत बनाता है जिसमें संघ बनाने वाले दोनों आयत शामिल हो सकते हैं।
+संघ बनाते दो आयतों को सम्मिलित करने वाला सबसे छोटा संभव तृतीय आयत बनाता है।
 
 ```csharp
 public static RectangleF Union(RectangleF a, RectangleF b)
@@ -16,17 +16,17 @@ public static RectangleF Union(RectangleF a, RectangleF b)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| a | RectangleF | संघ के लिए पहला आयत। |
-| b | RectangleF | संघ के लिए दूसरा आयत। |
+| a | RectangleF | पहली आयत जिसका संघ होना है। |
+| b | RectangleF | दूसरी आयत जिसका संघ होना है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक तिहाईRectangleF संरचना जिसमें संघ बनाने वाले दोनों आयत शामिल हैं।
+एक तीसरा RectangleF स्ट्रक्चर जो दो आयतों के संघ को बनाते हुए दोनों को समाहित करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../)
-* नाम स्थान [System.Drawing](../../rectanglef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

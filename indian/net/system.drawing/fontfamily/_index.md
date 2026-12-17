@@ -1,53 +1,53 @@
 ---
-title: Class FontFamily
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.FontFamily कक्ष. एक समन मूल डज़इन और शैलयं में कुछ भन्नत वले प्रकर के चेहरे के समूह क परभषत करत है इस वर्ग क वरसत में नहं लय ज सकत है
+title: "क्लास FontFamily"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.FontFamily क्लास। समान मूल डिजाइन और शैलियों में कुछ विविधताओं वाले टाइप फेस के समूह को परिभाषित करती है। इस क्लास को विरासत में नहीं लिया जा सकता।"
 type: docs
-weight: 510
+weight: 500
 url: /hi/net/system.drawing/fontfamily/
 ---
 ## FontFamily class
 
-एक समान मूल डिज़ाइन और शैलियों में कुछ भिन्नता वाले प्रकार के चेहरे के समूह को परिभाषित करता है। इस वर्ग को विरासत में नहीं लिया जा सकता है।
+एक समूह परिभाषित करता है जिसमें समान मूल डिजाइन और शैलियों में कुछ विविधताएँ वाले टाइपफेस होते हैं। इस क्लास को विरासत में नहीं लिया जा सकता।
 
 ```csharp
 public sealed class FontFamily : IDisposable
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
-| [FontFamily](fontfamily/#constructor)(string) | का एक नया उदाहरण प्रारंभ करता है`FontFamily` वर्ग निर्दिष्ट नाम के साथ. |
-| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | का एक नया उदाहरण प्रारंभ करता है`FontFamily` वर्ग. |
+| [FontFamily](fontfamily/#constructor)(string) | `FontFamily` क्लास का नया इंस्टेंस निर्दिष्ट नाम के साथ इनिशियलाइज़ करता है। |
+| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | `FontFamily` क्लास का नया इंस्टेंस इनिशियलाइज़ करता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | एक सामान्य मोनोस्पेस प्राप्त करता हैFontFamily . |
-| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | बिना सेरिफ़ के एक सामान्य प्राप्त करता हैFontFamily वस्तु. |
-| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | एक सामान्य सेरिफ़ प्राप्त करता हैFontFamily . |
-| [Name](../../system.drawing/fontfamily/name/) { get; } | इसका नाम मिलता हैFontFamily . |
-| static [Families](../../system.drawing/fontfamily/families/) { get; } | एक सरणी प्राप्त करता है जिसमें सभी शामिल हैंFontFamily वर्तमान ग्राफिक्स संदर्भ से जुड़ी वस्तुएं। |
+| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | एक सामान्य मोनोस्पेस FontFamily प्राप्त करता है। |
+| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | एक सामान्य सैंस-सेरिफ FontFamily ऑब्जेक्ट प्राप्त करता है। |
+| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | एक सामान्य सेरिफ FontFamily प्राप्त करता है। |
+| [Name](../../system.drawing/fontfamily/name/) { get; } | इस FontFamily का नाम प्राप्त करता है। |
+| static [Families](../../system.drawing/fontfamily/families/) { get; } | एक एरे प्राप्त करता है जिसमें वर्तमान ग्राफ़िक्स कॉन्टेक्स्ट से जुड़े सभी FontFamily ऑब्जेक्ट्स होते हैं। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Dispose](../../system.drawing/fontfamily/dispose/)() | इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैFontFamily . |
-| override [Equals](../../system.drawing/fontfamily/equals/)(object) | इंगित करता है कि निर्दिष्ट वस्तु एक है या नहींFontFamily और इसके समान हैFontFamily . |
-| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | डिज़ाइन इकाइयों में सेल एसेंट लौटाता हैFontFamily निर्दिष्ट शैली का। |
-| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | डिजाईन इकाइयों में सेल डीसेंट लौटाता हैFontFamily निर्दिष्ट शैली का। |
-| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | निर्दिष्ट शैली के लिए ईएम वर्ग की फ़ॉन्ट डिजाइन इकाइयों में ऊंचाई प्राप्त करता है। |
-| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | इसके लिए हैश कोड प्राप्त करता हैFontFamily . |
-| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | की डिज़ाइन इकाइयों में, पंक्ति रिक्ति लौटाता हैFontFamily निर्दिष्ट शैली का। पंक्ति रिक्ति पाठ की दो लगातार पंक्तियों की आधार रेखाओं के बीच की ऊर्ध्वाधर दूरी है। |
-| [GetName](../../system.drawing/fontfamily/getname/)(int) | निर्दिष्ट भाषा में, इसका नाम लौटाता हैFontFamily . |
-| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | निर्दिष्ट करता है कि निर्दिष्ट किया गया है या नहींFontStyle गणना उपलब्ध है। |
+| [Dispose](../../system.drawing/fontfamily/dispose/)() | इस FontFamily द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है। |
+| override [Equals](../../system.drawing/fontfamily/equals/)(object) | निर्दिष्ट वस्तु एक FontFamily है या नहीं, और क्या यह इस FontFamily के समान है, यह दर्शाता है। |
+| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | निर्दिष्ट शैली की FontFamily का सेल असेंट, डिज़ाइन इकाइयों में, लौटाता है। |
+| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | निर्दिष्ट शैली की FontFamily का सेल डिसेंट, डिज़ाइन इकाइयों में, लौटाता है। |
+| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | निर्दिष्ट शैली के लिए EM वर्ग की ऊँचाई, फ़ॉन्ट डिज़ाइन इकाइयों में, प्राप्त करता है। |
+| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | इस FontFamily के लिए एक हैश कोड प्राप्त करता है। |
+| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | निर्दिष्ट शैली की FontFamily का लाइन स्पेसिंग, डिज़ाइन इकाइयों में, लौटाता है। लाइन स्पेसिंग दो क्रमिक टेक्स्ट लाइनों की बेस लाइनों के बीच की ऊर्ध्वाधर दूरी है। |
+| [GetName](../../system.drawing/fontfamily/getname/)(int) | इस FontFamily का नाम, निर्दिष्ट भाषा में, लौटाता है। |
+| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | निर्दिष्ट FontStyle एन्यूमरेशन उपलब्ध है या नहीं, यह दर्शाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

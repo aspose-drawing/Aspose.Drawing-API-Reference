@@ -1,27 +1,27 @@
 ---
-title: Color.ToString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color तरक. रटर्न एStringज इस उदहरण क प्रतनधत्व करत है
+title: "Color.ToString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color मेथड। एक String लौटाता है जो इस इंस्टेंस का प्रतिनिधित्व करता है"
 type: docs
 weight: 1620
 url: /hi/net/system.drawing/color/tostring/
 ---
 ## Color.ToString method
 
-रिटर्न एStringजो इस उदाहरण का प्रतिनिधित्व करता है।
+इस उदाहरण का प्रतिनिधित्व करने वाली एक String लौटाता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एStringजो इस उदाहरण का प्रतिनिधित्व करता है।
+एक String जो इस इंस्टेंस का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

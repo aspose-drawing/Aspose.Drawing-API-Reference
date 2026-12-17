@@ -1,28 +1,28 @@
 ---
-title: Pens.AliceBlue
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. ऐलस ब्लू ह जत हैPen .
+title: "Pens.AliceBlue"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। एलिस ब्लू पेन प्राप्त करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/pens/aliceblue/
 ---
 ## Pens.AliceBlue property
 
-ऐलिस ब्लू हो जाता हैPen .
+alice blue पेन प्राप्त करता है।
 
 ```csharp
 public static Pen AliceBlue { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ऐलिस नीलाPen .
+एलिस ब्लू पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

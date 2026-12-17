@@ -1,14 +1,14 @@
 ---
-title: Pen.Pen
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pen नर्मत. क एक नय उदहरण प्ररंभ करत हैPen नर्दष्ट के सथ वर्गColor .
+title: "Pen.Pen"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pen कंस्ट्रक्टर। निर्दिष्ट Color के साथ Pen क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/pen/pen/
 ---
 ## Pen(Color) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`Pen`](../) निर्दिष्ट के साथ वर्गColor .
+निर्दिष्ट Color के साथ [`Pen`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Pen(Color color)
@@ -16,20 +16,20 @@ public Pen(Color color)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| color | Color | एColor जो इसके भरण गुणों को निर्धारित करता हैPen. |
+| रंग | Color | एक Color जो इस Pen की फ़िल प्रॉपर्टीज़ निर्धारित करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Brush, float) {#constructor_1}
 
-निर्दिष्ट ब्रश और चौड़ाई के साथ पेन वर्ग का एक नया उदाहरण आरंभ करता है।
+निर्दिष्ट ब्रश और चौड़ाई के साथ Pen क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है।
 
 ```csharp
 public Pen(Brush brush, float width)
@@ -37,21 +37,21 @@ public Pen(Brush brush, float width)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| brush | Brush | एक ब्रश जो इस पेन की विशेषताओं को निर्धारित करता है। |
-| width | Single | नए पेन की चौड़ाई। |
+| brush | Brush | एक Brush जो इस Pen की विशेषताओं को निर्धारित करता है। |
+| चौड़ाई | Single | नए Pen की चौड़ाई। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Brush) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`Pen`](../) निर्दिष्ट के साथ वर्गBrush .
+निर्दिष्ट Brush के साथ [`Pen`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Pen(Brush brush)
@@ -59,20 +59,20 @@ public Pen(Brush brush)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| brush | Brush | एBrush जो इसके भरण गुणों को निर्धारित करता हैPen. |
+| brush | Brush | एक Brush जो इस Pen की फ़िल प्रॉपर्टीज़ निर्धारित करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Color, float) {#constructor_3}
 
-निर्दिष्ट रंग और चौड़ाई गुणों के साथ पेन वर्ग का एक नया उदाहरण प्रारंभ करता है।
+निर्दिष्ट रंग और चौड़ाई गुणों के साथ Pen क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है।
 
 ```csharp
 public Pen(Color color, float width)
@@ -80,14 +80,14 @@ public Pen(Color color, float width)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| color | Color | एक रंग संरचना जो इस पेन के रंग को दर्शाती है। |
-| width | Single | इस पेन की चौड़ाई को दर्शाने वाला एक मान। |
+| रंग | Color | एक Color स्ट्रक्चर जो इस Pen का रंग दर्शाता है। |
+| चौड़ाई | Single | एक मान जो इस Pen की चौड़ाई दर्शाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* नाम स्थान [System.Drawing](../../pen/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

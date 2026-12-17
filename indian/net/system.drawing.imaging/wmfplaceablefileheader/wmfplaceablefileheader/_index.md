@@ -1,7 +1,7 @@
 ---
-title: WmfPlaceableFileHeader.WmfPlaceableFileHeader
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: WmfPlaceableFileHeader नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "WmfPlaceableFileHeader.WmfPlaceableFileHeader"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "WmfPlaceableFileHeader कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.imaging/wmfplaceablefileheader/wmfplaceablefileheader/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing.imaging/wmfplaceablefileheader/wmfplaceablefileheade
 public WmfPlaceableFileHeader()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [WmfPlaceableFileHeader](../)
-* नाम स्थान [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

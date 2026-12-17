@@ -1,23 +1,23 @@
 ---
-title: SizeF.Width
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF संपत्त. इस सइजएफ संरचन के क्षैतज घटक क प्रप्त य सेट करत है
+title: "SizeF.Width"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF property. इस SizeF संरचना का क्षैतिज घटक प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing/sizef/width/
 ---
 ## SizeF.Width property
 
-इस साइजएफ संरचना के क्षैतिज घटक को प्राप्त या सेट करता है।
+इस SizeF संरचना के क्षैतिज घटक को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public float Width { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

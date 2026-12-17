@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Ceiling
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. नर्दष्ट क परवर्तत करत हैRectangleF ए के लए संरचनRectangle गल करके संरचनRectangleF अगले उच्च पूर्णंक मनं के लए मन.
+title: "Rectangle.Ceiling"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle विधि। निर्दिष्ट RectangleF संरचना को Rectangle संरचना में परिवर्तित करता है, RectangleF मानों को अगले उच्च पूर्णांक मान तक गोल करके।"
 type: docs
 weight: 30
 url: /hi/net/system.drawing/rectangle/ceiling/
 ---
 ## Rectangle.Ceiling method
 
-निर्दिष्ट को परिवर्तित करता हैRectangleF ए के लिए संरचनाRectangle गोल करके संरचनाRectangleF अगले उच्च पूर्णांक मानों के लिए मान.
+निर्दिष्ट RectangleF संरचना को Rectangle संरचना में बदलता है, RectangleF मानों को अगले बड़े पूर्णांक में गोल करके।
 
 ```csharp
 public static Rectangle Ceiling(RectangleF value)
@@ -16,17 +16,17 @@ public static Rectangle Ceiling(RectangleF value)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| value | RectangleF | RectangleF संरचना को परिवर्तित किया जाना है। |
+| value | RectangleF | परिवर्तित की जाने वाली RectangleF संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-रिटर्न एRectangle.
+एक Rectangle लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

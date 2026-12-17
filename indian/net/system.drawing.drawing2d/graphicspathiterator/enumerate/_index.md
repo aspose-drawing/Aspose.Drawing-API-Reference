@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.Enumerate
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPathIterator तरक. संबंधत के ग्रफ़क्सपथ.पथपइंट्स गुण और ग्रफ़क्सपथ.पथटइप्स गुण arrays क प्रतलप बनत हैGraphicsPath द नर्दष्ट सरणयं में
+title: "GraphicsPathIterator.Enumerate"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPathIterator मेथड। जुड़े हुए GraphicsPath की GraphicsPath.PathPoints प्रॉपर्टी और GraphicsPath.PathTypes प्रॉपर्टी एरेज़ को दो निर्दिष्ट एरेज़ में कॉपी करता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing.drawing2d/graphicspathiterator/enumerate/
 ---
 ## GraphicsPathIterator.Enumerate method
 
-संबंधित के ग्राफ़िक्सपाथ.पाथपॉइंट्स गुण और ग्राफ़िक्सपाथ.पाथटाइप्स गुण arrays की प्रतिलिपि बनाता है[`GraphicsPath`](../../graphicspath/) दो निर्दिष्ट सरणियों में।
+जुड़े हुए [`GraphicsPath`](../../graphicspath/) की GraphicsPath.PathPoints प्रॉपर्टी और GraphicsPath.PathTypes प्रॉपर्टी एरेज़ को दो निर्दिष्ट एरेज़ में कॉपी करता है।
 
 ```csharp
 public int Enumerate(ref PointF[] points, ref byte[] types)
@@ -16,18 +16,18 @@ public int Enumerate(ref PointF[] points, ref byte[] types)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| points | PointF[]& | वापसी पर, System.Drawing.PointF संरचनाओं की एक सरणी होती है जो पथ में बिंदुओं का प्रतिनिधित्व करती है। |
-| types | Byte[]& | वापसी पर, बाइट्स की एक सरणी होती है जो पथ में बिंदुओं के प्रकारों का प्रतिनिधित्व करती है। |
+| बिंदु | PointF[]& | रिटर्न पर, यह System.Drawing.PointF संरचनाओं की एक एरे रखता है जो पथ में बिंदुओं का प्रतिनिधित्व करती है। |
+| प्रकार | Byte[]& | रिटर्न पर, यह बाइट्स की एक एरे रखता है जो पथ में बिंदुओं के प्रकारों का प्रतिनिधित्व करती है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-कॉपी किए गए अंकों की संख्या।
+कॉपी किए गए पॉइंट्स की संख्या।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPathIterator](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

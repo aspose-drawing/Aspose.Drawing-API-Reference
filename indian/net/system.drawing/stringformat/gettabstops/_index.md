@@ -1,14 +1,14 @@
 ---
-title: StringFormat.GetTabStops
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StringFormat तरक. इसके लए टैब स्टप प्रप्त करत हैStringFormat वस्तु.
+title: "StringFormat.GetTabStops"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StringFormat मेथड. इस StringFormat ऑब्जेक्ट के लिए टैब स्टॉप्स को प्राप्त करता है।"
 type: docs
 weight: 130
 url: /hi/net/system.drawing/stringformat/gettabstops/
 ---
 ## StringFormat.GetTabStops method
 
-इसके लिए टैब स्टॉप प्राप्त करता हैStringFormat वस्तु.
+इस StringFormat ऑब्जेक्ट के टैब स्टॉप्स प्राप्त करता है।
 
 ```csharp
 public float[] GetTabStops(out float firstTabOffset)
@@ -16,16 +16,16 @@ public float[] GetTabStops(out float firstTabOffset)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| firstTabOffset | Single& | टेक्स्ट लाइन की शुरुआत और पहले टैब स्टॉप के बीच स्पेस की संख्या। |
+| firstTabOffset | Single& | पाठ पंक्ति की शुरुआत और पहले टैब स्टॉप के बीच के स्पेस की संख्या। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-टैब स्टॉप के बीच दूरियों की एक सरणी (रिक्तियों की संख्या में)।
+टैब स्टॉप्स के बीच दूरी (स्पेस की संख्या में) की एक एरे।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

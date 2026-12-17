@@ -1,27 +1,27 @@
 ---
-title: Graphics.IsClipEmpty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. एक मन प्रप्त करत है ज दर्शत है क यह क्लपंग क्षेत्र है य नहंGraphics खल है.
+title: "Graphics.IsClipEmpty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। यह मान प्राप्त करता है जो दर्शाता है कि इस Graphics का क्लिपिंग क्षेत्र खाली है या नहीं।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/graphics/isclipempty/
 ---
 ## Graphics.IsClipEmpty property
 
-एक मान प्राप्त करता है जो दर्शाता है कि यह क्लिपिंग क्षेत्र है या नहींGraphics खाली है.
+एक मान प्राप्त करता है जो यह दर्शाता है कि इस Graphics का क्लिपिंग क्षेत्र खाली है या नहीं।
 
 ```csharp
 public bool IsClipEmpty { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`सत्य` अगर इस की कतरन क्षेत्रGraphics खाली है; अन्यथा,`असत्य` .
+`true` यदि इस Graphics का क्लिपिंग क्षेत्र खाली है; अन्यथा, `false`।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

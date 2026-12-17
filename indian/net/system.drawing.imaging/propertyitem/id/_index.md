@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Id
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PropertyItem संपत्त. संपत्त क आईड प्रप्त य सेट करत है
+title: "PropertyItem.Id"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PropertyItem प्रॉपर्टी। प्रॉपर्टी की ID प्राप्त करता है या सेट करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.imaging/propertyitem/id/
 ---
 ## PropertyItem.Id property
 
-संपत्ति की आईडी प्राप्त या सेट करता है।
+प्रॉपर्टी की ID प्राप्त करता या सेट करता है।
 
 ```csharp
 public int Id { get; set; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-पूर्णांक जो संपत्ति की आईडी का प्रतिनिधित्व करता है।
+एक पूर्णांक जो प्रॉपर्टी की ID का प्रतिनिधित्व करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PropertyItem](../)
-* नाम स्थान [System.Drawing.Imaging](../../propertyitem/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

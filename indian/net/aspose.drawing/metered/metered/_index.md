@@ -1,23 +1,23 @@
 ---
-title: Metered.Metered
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Metered नर्मत. क एक नय उदहरण प्ररंभ करत हैMetered वर्ग.
+title: "Metered.Metered"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Metered कन्स्ट्रक्टर। Metered क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.drawing/metered/metered/
 ---
 ## Metered constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`Metered`](../) वर्ग.
+[`Metered`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Metered()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Metered](../)
-* नाम स्थान [Aspose.Drawing](../../metered/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

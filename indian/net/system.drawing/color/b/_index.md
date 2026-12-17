@@ -1,27 +1,27 @@
 ---
-title: Color.B
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. इसक नल घटक मन प्रप्त करत हैColor संरचन.
+title: "Color.B"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color प्रॉपर्टी। इस Color संरचना का नीला घटक मान प्राप्त करता है।"
 type: docs
 weight: 1470
 url: /hi/net/system.drawing/color/b/
 ---
 ## Color.B property
 
-इसका नीला घटक मान प्राप्त करता हैColor संरचना.
+इस Color संरचना का नीला घटक मान प्राप्त करता है।
 
 ```csharp
 public byte B { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसका नीला घटक मूल्यColor.
+इस Color का नीला घटक मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

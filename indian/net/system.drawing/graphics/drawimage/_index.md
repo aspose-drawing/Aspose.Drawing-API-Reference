@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawImage
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. एक नर्देशंक जड़ द्वर नर्दष्ट स्थन पर अपने मूल भतक आकर क उपयग करते हुए नर्दष्ट छव बनत है
+title: "Graphics.DrawImage"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। निर्दिष्ट इमेज को उसके मूल भौतिक आकार में एक कोऑर्डिनेट जोड़े द्वारा निर्दिष्ट स्थान पर ड्रॉ करता है"
 type: docs
 weight: 340
 url: /hi/net/system.drawing/graphics/drawimage/
 ---
 ## DrawImage(Image, int, int) {#drawimage}
 
-एक निर्देशांक जोड़ी द्वारा निर्दिष्ट स्थान पर, अपने मूल भौतिक आकार का उपयोग करते हुए, निर्दिष्ट छवि बनाता है।
+निर्दिष्ट चित्र को उसकी मूल भौतिक आकार का उपयोग करके, निर्देशांक जोड़े द्वारा निर्दिष्ट स्थान पर बनाता है।
 
 ```csharp
 public void DrawImage(Image image, int x, int y)
@@ -16,22 +16,22 @@ public void DrawImage(Image image, int x, int y)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| x | Int32 | खींची गई छवि के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Int32 | खींची गई छवि के ऊपरी-बाएँ कोने का y-निर्देशांक। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| x | Int32 | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का x-कोऑर्डिनेट। |
+| y | Int32 | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का y-कोऑर्डिनेट। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, float, float) {#drawimage_3}
 
-निर्दिष्ट आरेखित करता हैImage निर्दिष्ट स्थान पर अपने मूल भौतिक आकार का उपयोग करते हुए.
+निर्दिष्ट Image को उसकी मूल भौतिक आकार का उपयोग करके, निर्दिष्ट स्थान पर बनाता है।
 
 ```csharp
 public void DrawImage(Image image, float x, float y)
@@ -39,22 +39,22 @@ public void DrawImage(Image image, float x, float y)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| x | Single | खींची गई छवि के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Single | खींची गई छवि के ऊपरी-बाएँ कोने का y-निर्देशांक। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| x | Single | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का x-कोऑर्डिनेट। |
+| y | Single | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का y-कोऑर्डिनेट। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Point) {#drawimage_6}
 
-निर्दिष्ट स्थान पर, इसके मूल भौतिक आकार का उपयोग करते हुए निर्दिष्ट छवि बनाता है।
+निर्दिष्ट Image को उसकी मूल भौतिक आकार का उपयोग करके, निर्दिष्ट स्थान पर बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Point point)
@@ -62,22 +62,22 @@ public void DrawImage(Image image, Point point)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| point | Point | खींची गई छवि के ऊपरी-बाएँ कोने के स्थान का प्रतिनिधित्व करने वाली बिंदु संरचना। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| बिंदु | Point | खींची गई छवि के ऊपरी-बाएँ कोने के स्थान को दर्शाने वाली Point संरचना। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Point[]) {#drawimage_11}
 
-निर्दिष्ट आरेखित करता हैЕ:Image निर्दिष्ट स्थान पर और निर्दिष्ट आकार और आकार के साथ।
+निर्दिष्ट Е:Image को निर्दिष्ट स्थान पर, तथा निर्दिष्ट आकार और माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Point[] destPoints)
@@ -85,22 +85,22 @@ public void DrawImage(Image image, Point[] destPoints)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| destPoints | Point[] | तीन का ऐरेPoint संरचनाएं जो समांतर चतुर्भुज को परिभाषित करती हैं। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destPoints | Point[] | एक समानांतर चतुर्भुज को परिभाषित करने वाले तीन Point संरचनाओं की सरणी। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, PointF) {#drawimage_7}
 
-निर्दिष्ट आरेखित करता हैImage निर्दिष्ट स्थान पर अपने मूल भौतिक आकार का उपयोग करते हुए.
+निर्दिष्ट Image को उसकी मूल भौतिक आकार का उपयोग करके, निर्दिष्ट स्थान पर बनाता है।
 
 ```csharp
 public void DrawImage(Image image, PointF point)
@@ -108,22 +108,22 @@ public void DrawImage(Image image, PointF point)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| point | PointF | PointF संरचना जो खींची गई छवि के ऊपरी-बाएँ कोने का प्रतिनिधित्व करती है। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| बिंदु | PointF | खींची गई छवि के ऊपरी-बाएँ कोने को दर्शाने वाली PointF संरचना। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, PointF[]) {#drawimage_8}
 
-निर्दिष्ट आरेखित करता हैImage निर्दिष्ट स्थान पर और निर्दिष्ट आकार और आकार के साथ।
+निर्दिष्ट Image को निर्दिष्ट स्थान पर, तथा निर्दिष्ट आकार और माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, PointF[] destPoints)
@@ -131,22 +131,22 @@ public void DrawImage(Image image, PointF[] destPoints)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| destPoints | PointF[] | तीन का ऐरेPointF संरचनाएं जो समांतर चतुर्भुज को परिभाषित करती हैं। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destPoints | PointF[] | एक समानांतर चतुर्भुज को परिभाषित करने वाले तीन PointF संरचनाओं की सरणी। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, int, int, int, int) {#drawimage_1}
 
-निर्दिष्ट छवि को निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ बनाता है।
+निर्दिष्ट Image को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, int x, int y, int width, int height)
@@ -154,24 +154,24 @@ public void DrawImage(Image image, int x, int y, int width, int height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| x | Int32 | खींची गई छवि के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Int32 | खींची गई छवि के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| width | Int32 | खींची गई छवि की चौड़ाई। |
-| height | Int32 | खींची गई छवि की ऊँचाई। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| x | Int32 | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का x-कोऑर्डिनेट। |
+| y | Int32 | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का y-कोऑर्डिनेट। |
+| चौड़ाई | Int32 | खींची गई छवि की चौड़ाई। |
+| ऊँचाई | Int32 | खींची गई छवि की ऊँचाई। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Rectangle) {#drawimage_14}
 
-निर्दिष्ट छवि को निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ बनाता है।
+निर्दिष्ट Image को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Rectangle rect)
@@ -179,22 +179,22 @@ public void DrawImage(Image image, Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| rect | Rectangle | आयत जो खींची गई छवि के स्थान और आकार को निर्दिष्ट करता है। |
+| image | Image | ड्रॉ करने के लिए Image। |
+| rect | Rectangle | खींची गई छवि के स्थान और आकार को निर्दिष्ट करने वाला आयत। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, RectangleF) {#drawimage_20}
 
-निर्दिष्ट छवि को निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ बनाता है।
+निर्दिष्ट Image को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, RectangleF rect)
@@ -202,22 +202,22 @@ public void DrawImage(Image image, RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| rect | RectangleF | आयत जो खींची गई छवि के स्थान और आकार को निर्दिष्ट करता है। |
+| image | Image | ड्रॉ करने के लिए Image। |
+| rect | RectangleF | खींची गई छवि के स्थान और आकार को निर्दिष्ट करने वाला आयत। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, float, float, float, float) {#drawimage_4}
 
-निर्दिष्ट आरेखित करता हैImage , निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ, अपने मूल भौतिक आकार का उपयोग करते हुए।
+निर्दिष्ट Image को उसकी मूल भौतिक आकार का उपयोग करके, निर्दिष्ट स्थान पर तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, float x, float y, float width, float height)
@@ -225,24 +225,24 @@ public void DrawImage(Image image, float x, float y, float width, float height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| x | Single | खींची गई छवि के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Single | खींची गई छवि के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| width | Single | खींची गई छवि की चौड़ाई। |
-| height | Single | खींची गई छवि की ऊंचाई। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| x | Single | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का x-कोऑर्डिनेट। |
+| y | Single | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का y-कोऑर्डिनेट। |
+| चौड़ाई | Single | ड्रॉ की गई इमेज की चौड़ाई। |
+| ऊँचाई | Single | ड्रॉ की गई इमेज की ऊँचाई। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, int, int, Rectangle, GraphicsUnit) {#drawimage_2}
 
-एक निर्दिष्ट स्थान पर छवि का एक भाग बनाता है।
+एक चित्र के भाग को निर्दिष्ट स्थान पर बनाता है।
 
 ```csharp
 public void DrawImage(Image image, int x, int y, Rectangle srcRect, GraphicsUnit srcUnit)
@@ -250,26 +250,26 @@ public void DrawImage(Image image, int x, int y, Rectangle srcRect, GraphicsUnit
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| x | Int32 | खींची गई छवि के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Int32 | खींची गई छवि के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| srcRect | Rectangle | Rectangle संरचना जो छवि वस्तु के हिस्से को आकर्षित करने के लिए निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्यGraphicsUnit गणना जो srcRect पैरामीटर द्वारा उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करती है। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| x | Int32 | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का x-कोऑर्डिनेट। |
+| y | Int32 | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का y-कोऑर्डिनेट। |
+| srcRect | Rectangle | चित्र वस्तु के उस भाग को खींचने के लिए निर्दिष्ट करने वाली Rectangle संरचना। |
+| srcUnit | GraphicsUnit | GraphicsUnit एन्यूमरेशन का सदस्य जो srcRect पैरामीटर द्वारा उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, float, float, RectangleF, GraphicsUnit) {#drawimage_5}
 
-एक निर्दिष्ट स्थान पर छवि का एक भाग बनाता है।
+एक चित्र के भाग को निर्दिष्ट स्थान पर बनाता है।
 
 ```csharp
 public void DrawImage(Image image, float x, float y, RectangleF srcRect, GraphicsUnit srcUnit)
@@ -277,26 +277,26 @@ public void DrawImage(Image image, float x, float y, RectangleF srcRect, Graphic
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| x | Single | खींची गई छवि के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| y | Single | खींची गई छवि के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| srcRect | RectangleF | RectangleF संरचना जो छवि वस्तु के हिस्से को आकर्षित करने के लिए निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्यGraphicsUnit गणना जो srcRect पैरामीटर द्वारा उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करती है। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| x | Single | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का x-कोऑर्डिनेट। |
+| y | Single | ड्रॉ की गई इमेज के ऊपरी-बाएँ कोने का y-कोऑर्डिनेट। |
+| srcRect | RectangleF | चित्र वस्तु के उस भाग को खींचने के लिए निर्दिष्ट करने वाली RectangleF संरचना। |
+| srcUnit | GraphicsUnit | GraphicsUnit एन्यूमरेशन का सदस्य जो srcRect पैरामीटर द्वारा उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, PointF[], RectangleF, GraphicsUnit) {#drawimage_9}
 
-निर्दिष्ट छवि के निर्दिष्ट भाग को निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ बनाता है।
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, PointF[] destPoints, RectangleF srcRect, GraphicsUnit srcUnit)
@@ -304,26 +304,26 @@ public void DrawImage(Image image, PointF[] destPoints, RectangleF srcRect, Grap
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| destPoints | PointF[] | समांतर चतुर्भुज को परिभाषित करने वाली तीन पॉइंटएफ संरचनाओं की सरणी। |
-| srcRect | RectangleF | रेक्टेंगलएफ संरचना जो छवि ऑब्जेक्ट के हिस्से को आकर्षित करने के लिए निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | ग्राफ़िक्सयूनिट गणना का सदस्य जो द्वारा उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करता है*srcRect* पैरामीटर। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destPoints | PointF[] | एक समानांतर चतुर्भुज को परिभाषित करने वाले तीन PointF संरचनाओं की सरणी। |
+| srcRect | RectangleF | चित्र वस्तु के उस भाग को खींचने के लिए निर्दिष्ट करने वाली RectangleF संरचना। |
+| srcUnit | GraphicsUnit | GraphicsUnit एन्यूमरेशन का सदस्य जो *srcRect* पैरामीटर द्वारा उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Point[], Rectangle, GraphicsUnit) {#drawimage_12}
 
-निर्दिष्ट के निर्दिष्ट भाग को खींचता हैImage निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ.
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Point[] destPoints, Rectangle srcRect, GraphicsUnit srcUnit)
@@ -331,26 +331,26 @@ public void DrawImage(Image image, Point[] destPoints, Rectangle srcRect, Graphi
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| destPoints | Point[] | तीन का ऐरेPoint संरचनाएं जो समांतर चतुर्भुज को परिभाषित करती हैं। |
-| srcRect | Rectangle | Rectangleसंरचना जो छवि वस्तु के हिस्से को आकर्षित करने के लिए निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्यGraphicsUnit गणना जो द्वारा उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करती है*srcRect* पैरामीटर। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destPoints | Point[] | एक समानांतर चतुर्भुज को परिभाषित करने वाले तीन Point संरचनाओं की सरणी। |
+| srcRect | Rectangle | चित्र वस्तु के उस भाग को खींचने के लिए निर्दिष्ट करने वाली Rectangle संरचना। |
+| srcUnit | GraphicsUnit | GraphicsUnit एन्यूमरेशन का सदस्य जो *srcRect* पैरामीटर द्वारा उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Point](../../point/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Point[], Rectangle, GraphicsUnit, ImageAttributes) {#drawimage_13}
 
-निर्दिष्ट के निर्दिष्ट भाग को खींचता हैImage निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ.
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Point[] destPoints, Rectangle srcRect, GraphicsUnit srcUnit, 
@@ -359,13 +359,13 @@ public void DrawImage(Image image, Point[] destPoints, Rectangle srcRect, Graphi
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| destPoints | Point[] | तीन का ऐरेPoint संरचनाएं जो समांतर चतुर्भुज को परिभाषित करती हैं। |
-| srcRect | Rectangle | Rectangleसंरचना जो छवि वस्तु के हिस्से को आकर्षित करने के लिए निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | के सदस्यGraphicsUnit गणना जो द्वारा उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करती है*srcRect* पैरामीटर। |
-| imageAttr | ImageAttributes | ImageAttributes जो इमेज ऑब्जेक्ट के लिए रीकलरिंग और गामा जानकारी निर्दिष्ट करता है। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destPoints | Point[] | एक समानांतर चतुर्भुज को परिभाषित करने वाले तीन Point संरचनाओं की सरणी। |
+| srcRect | Rectangle | चित्र वस्तु के उस भाग को खींचने के लिए निर्दिष्ट करने वाली Rectangle संरचना। |
+| srcUnit | GraphicsUnit | GraphicsUnit एन्यूमरेशन का सदस्य जो *srcRect* पैरामीटर द्वारा उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
+| imageAttr | ImageAttributes | चित्र वस्तु के लिए पुनःरंगाई और गामा जानकारी निर्दिष्ट करने वाला ImageAttributes। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Point](../../point/)
@@ -373,14 +373,14 @@ public void DrawImage(Image image, Point[] destPoints, Rectangle srcRect, Graphi
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, PointF[], RectangleF, GraphicsUnit, ImageAttributes) {#drawimage_10}
 
-निर्दिष्ट छवि के निर्दिष्ट भाग को निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ बनाता है।
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, PointF[] destPoints, RectangleF srcRect, GraphicsUnit srcUnit, 
@@ -389,13 +389,13 @@ public void DrawImage(Image image, PointF[] destPoints, RectangleF srcRect, Grap
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| destPoints | PointF[] | समांतर चतुर्भुज को परिभाषित करने वाली तीन पॉइंटएफ संरचनाओं की सरणी। |
-| srcRect | RectangleF | रेक्टेंगलएफ संरचना जो छवि ऑब्जेक्ट के हिस्से को आकर्षित करने के लिए निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | ग्राफ़िक्सयूनिट गणना का सदस्य जो द्वारा उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करता है*srcRect* पैरामीटर। |
-| imageAttr | ImageAttributes | ImageAttributes जो इमेज ऑब्जेक्ट के लिए रीकलरिंग और गामा जानकारी निर्दिष्ट करता है। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destPoints | PointF[] | एक समानांतर चतुर्भुज को परिभाषित करने वाले तीन PointF संरचनाओं की सरणी। |
+| srcRect | RectangleF | चित्र वस्तु के उस भाग को खींचने के लिए निर्दिष्ट करने वाली RectangleF संरचना। |
+| srcUnit | GraphicsUnit | GraphicsUnit एन्यूमरेशन का सदस्य जो *srcRect* पैरामीटर द्वारा उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
+| imageAttr | ImageAttributes | चित्र वस्तु के लिए पुनःरंगाई और गामा जानकारी निर्दिष्ट करने वाला ImageAttributes। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [PointF](../../pointf/)
@@ -403,14 +403,14 @@ public void DrawImage(Image image, PointF[] destPoints, RectangleF srcRect, Grap
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Rectangle, Rectangle, GraphicsUnit) {#drawimage_19}
 
-निर्दिष्ट छवि के निर्दिष्ट भाग को निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ बनाता है।
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Rectangle destRect, Rectangle srcRect, GraphicsUnit srcUnit)
@@ -418,25 +418,25 @@ public void DrawImage(Image image, Rectangle destRect, Rectangle srcRect, Graphi
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| destRect | Rectangle | आयत संरचना जो खींची गई छवि के स्थान और आकार को निर्दिष्ट करती है। आयत को फिट करने के लिए छवि को बढ़ाया जाता है। |
-| srcRect | Rectangle | आयत संरचना जो छवि वस्तु के भाग को आकर्षित करने के लिए निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | ग्राफ़िक्सयूनिट गणना का सदस्य जो इसके द्वारा उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करता है*srcRect* पैरामीटर। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destRect | Rectangle | खींची गई छवि के स्थान और आकार को निर्दिष्ट करने वाली Rectangle संरचना। छवि को आयत में फिट करने के लिए स्केल किया जाता है। |
+| srcRect | Rectangle | चित्र वस्तु के उस भाग को खींचने के लिए निर्दिष्ट करने वाली Rectangle संरचना। |
+| srcUnit | GraphicsUnit | GraphicsUnit एन्यूमरेशन का सदस्य जो *srcRect* पैरामीटर द्वारा उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Rectangle, int, int, int, int, GraphicsUnit, ImageAttributes) {#drawimage_16}
 
-निर्दिष्ट छवि के निर्दिष्ट भाग को निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ बनाता है।
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Rectangle destRect, int srcX, int srcY, int srcWidth, 
@@ -445,30 +445,30 @@ public void DrawImage(Image image, Rectangle destRect, int srcX, int srcY, int s
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| destRect | Rectangle | आयत संरचना जो खींची गई छवि के स्थान और आकार को निर्दिष्ट करती है। आयत को फिट करने के लिए छवि को बढ़ाया जाता है। |
-| srcX | Int32 | खींची जाने वाली स्रोत छवि के भाग के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| srcY | Int32 | खींची जाने वाली स्रोत छवि के भाग के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| srcWidth | Int32 | खींचने के लिए स्रोत छवि के हिस्से की चौड़ाई। |
-| srcHeight | Int32 | खींचने के लिए स्रोत छवि के हिस्से की ऊंचाई। |
-| srcUnit | GraphicsUnit | ग्राफ़िक्सयूनिट गणना का सदस्य जो माप की इकाइयों को निर्दिष्ट करता है जिसका उपयोग स्रोत आयत को निर्धारित करने के लिए किया जाता है। |
-| imageAttr | ImageAttributes | ImageAttributes जो इमेज ऑब्जेक्ट के लिए रीकलरिंग और गामा जानकारी निर्दिष्ट करता है। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destRect | Rectangle | खींची गई छवि के स्थान और आकार को निर्दिष्ट करने वाली Rectangle संरचना। छवि को आयत में फिट करने के लिए स्केल किया जाता है। |
+| srcX | Int32 | खींचे जाने वाले स्रोत छवि के भाग के ऊपरी-बाएँ कोने का x-निर्देशांक। |
+| srcY | Int32 | खींचे जाने वाले स्रोत छवि के भाग के ऊपरी-बाएँ कोने का y-निर्देशांक। |
+| srcWidth | Int32 | ड्रॉ करने के लिए स्रोत छवि के भाग की चौड़ाई। |
+| srcHeight | Int32 | ड्रॉ करने के लिए स्रोत छवि के भाग की ऊँचाई। |
+| srcUnit | GraphicsUnit | GraphicsUnit enumeration का सदस्य जो स्रोत आयत निर्धारित करने के लिए उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
+| imageAttr | ImageAttributes | चित्र वस्तु के लिए पुनःरंगाई और गामा जानकारी निर्दिष्ट करने वाला ImageAttributes। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, RectangleF, RectangleF, GraphicsUnit) {#drawimage_21}
 
-निर्दिष्ट छवि के निर्दिष्ट भाग को निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ बनाता है।
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, RectangleF destRect, RectangleF srcRect, GraphicsUnit srcUnit)
@@ -476,25 +476,25 @@ public void DrawImage(Image image, RectangleF destRect, RectangleF srcRect, Grap
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | चित्र बनाने के लिए। |
-| destRect | RectangleF | आयतएफ संरचना जो खींची गई छवि के स्थान और आकार को निर्दिष्ट करती है। आयत को फिट करने के लिए छवि को बढ़ाया जाता है। |
-| srcRect | RectangleF | रेक्टेंगलएफ संरचना जो छवि ऑब्जेक्ट के हिस्से को आकर्षित करने के लिए निर्दिष्ट करती है। |
-| srcUnit | GraphicsUnit | ग्राफ़िक्सयूनिट गणना का सदस्य जो इसके द्वारा उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करता है*srcRect* पैरामीटर। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destRect | RectangleF | RectangleF संरचना जो ड्रॉ की गई छवि का स्थान और आकार निर्दिष्ट करती है। छवि को आयत में फिट करने के लिए स्केल किया जाता है। |
+| srcRect | RectangleF | चित्र वस्तु के उस भाग को खींचने के लिए निर्दिष्ट करने वाली RectangleF संरचना। |
+| srcUnit | GraphicsUnit | GraphicsUnit एन्यूमरेशन का सदस्य जो *srcRect* पैरामीटर द्वारा उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Rectangle, int, int, int, int, GraphicsUnit) {#drawimage_15}
 
-निर्दिष्ट के निर्दिष्ट भाग को खींचता हैImage निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ.
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Rectangle destRect, int srcX, int srcY, int srcWidth, 
@@ -503,28 +503,28 @@ public void DrawImage(Image image, Rectangle destRect, int srcX, int srcY, int s
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| destRect | Rectangle | Rectangle संरचना जो खींची गई छवि के स्थान और आकार को निर्दिष्ट करती है। छवि को आयत में फ़िट करने के लिए स्केल किया गया है। |
-| srcX | Int32 | खींची जाने वाली स्रोत छवि के भाग के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| srcY | Int32 | खींची जाने वाली स्रोत छवि के भाग के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| srcWidth | Int32 | खींचने के लिए स्रोत छवि के हिस्से की चौड़ाई। |
-| srcHeight | Int32 | खींचने के लिए स्रोत छवि के हिस्से की ऊंचाई |
-| srcUnit | GraphicsUnit | के सदस्यGraphicsUnit गणना जो स्रोत आयत को निर्धारित करने के लिए उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करती है। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destRect | Rectangle | खींची गई छवि के स्थान और आकार को निर्दिष्ट करने वाली Rectangle संरचना। छवि को आयत में फिट करने के लिए स्केल किया जाता है। |
+| srcX | Int32 | खींचे जाने वाले स्रोत छवि के भाग के ऊपरी-बाएँ कोने का x-निर्देशांक। |
+| srcY | Int32 | खींचे जाने वाले स्रोत छवि के भाग के ऊपरी-बाएँ कोने का y-निर्देशांक। |
+| srcWidth | Int32 | ड्रॉ करने के लिए स्रोत छवि के भाग की चौड़ाई। |
+| srcHeight | Int32 | ड्रॉ करने के लिए स्रोत छवि के भाग की ऊँचाई |
+| srcUnit | GraphicsUnit | GraphicsUnit enumeration का सदस्य जो स्रोत आयत निर्धारित करने के लिए उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Rectangle, float, float, float, float, GraphicsUnit) {#drawimage_17}
 
-निर्दिष्ट के निर्दिष्ट भाग को खींचता हैImage निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ.
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Rectangle destRect, float srcX, float srcY, float srcWidth, 
@@ -533,28 +533,28 @@ public void DrawImage(Image image, Rectangle destRect, float srcX, float srcY, f
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| destRect | Rectangle | Rectangle संरचना जो खींची गई छवि के स्थान और आकार को निर्दिष्ट करती है। छवि को आयत में फ़िट करने के लिए स्केल किया गया है। |
-| srcX | Single | खींची जाने वाली स्रोत छवि के भाग के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| srcY | Single | खींची जाने वाली स्रोत छवि के भाग के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| srcWidth | Single | खींचने के लिए स्रोत छवि के हिस्से की चौड़ाई। |
-| srcHeight | Single | खींचने के लिए स्रोत छवि के हिस्से की ऊंचाई |
-| srcUnit | GraphicsUnit | के सदस्यGraphicsUnit गणना जो स्रोत आयत को निर्धारित करने के लिए उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करती है। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destRect | Rectangle | खींची गई छवि के स्थान और आकार को निर्दिष्ट करने वाली Rectangle संरचना। छवि को आयत में फिट करने के लिए स्केल किया जाता है। |
+| srcX | Single | खींचे जाने वाले स्रोत छवि के भाग के ऊपरी-बाएँ कोने का x-निर्देशांक। |
+| srcY | Single | खींचे जाने वाले स्रोत छवि के भाग के ऊपरी-बाएँ कोने का y-निर्देशांक। |
+| srcWidth | Single | ड्रॉ करने के लिए स्रोत छवि के भाग की चौड़ाई। |
+| srcHeight | Single | ड्रॉ करने के लिए स्रोत छवि के भाग की ऊँचाई |
+| srcUnit | GraphicsUnit | GraphicsUnit enumeration का सदस्य जो स्रोत आयत निर्धारित करने के लिए उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImage(Image, Rectangle, float, float, float, float, GraphicsUnit, ImageAttributes) {#drawimage_18}
 
-निर्दिष्ट के निर्दिष्ट भाग को खींचता हैImage निर्दिष्ट स्थान पर और निर्दिष्ट आकार के साथ.
+निर्दिष्ट Image के निर्दिष्ट भाग को निर्दिष्ट स्थान पर, तथा निर्दिष्ट माप में बनाता है।
 
 ```csharp
 public void DrawImage(Image image, Rectangle destRect, float srcX, float srcY, float srcWidth, 
@@ -563,23 +563,23 @@ public void DrawImage(Image image, Rectangle destRect, float srcX, float srcY, f
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | Image आकर्षित करने के लिए। |
-| destRect | Rectangle | Rectangle संरचना जो खींची गई छवि के स्थान और आकार को निर्दिष्ट करती है। छवि को आयत में फ़िट करने के लिए स्केल किया गया है। |
-| srcX | Single | खींची जाने वाली स्रोत छवि के भाग के ऊपरी-बाएँ कोने का x-निर्देशांक। |
-| srcY | Single | खींची जाने वाली स्रोत छवि के भाग के ऊपरी-बाएँ कोने का y-निर्देशांक। |
-| srcWidth | Single | खींचने के लिए स्रोत छवि के हिस्से की चौड़ाई। |
-| srcHeight | Single | खींचने के लिए स्रोत छवि के हिस्से की ऊंचाई |
-| srcUnit | GraphicsUnit | के सदस्यGraphicsUnit गणना जो स्रोत आयत को निर्धारित करने के लिए उपयोग की जाने वाली माप की इकाइयों को निर्दिष्ट करती है। |
-| imageAttrs | ImageAttributes | ImageAttributes जो इमेज ऑब्जेक्ट के लिए रीकलरिंग और गामा जानकारी निर्दिष्ट करता है। |
+| image | Image | ड्रॉ करने के लिए इमेज। |
+| destRect | Rectangle | खींची गई छवि के स्थान और आकार को निर्दिष्ट करने वाली Rectangle संरचना। छवि को आयत में फिट करने के लिए स्केल किया जाता है। |
+| srcX | Single | खींचे जाने वाले स्रोत छवि के भाग के ऊपरी-बाएँ कोने का x-निर्देशांक। |
+| srcY | Single | खींचे जाने वाले स्रोत छवि के भाग के ऊपरी-बाएँ कोने का y-निर्देशांक। |
+| srcWidth | Single | ड्रॉ करने के लिए स्रोत छवि के भाग की चौड़ाई। |
+| srcHeight | Single | ड्रॉ करने के लिए स्रोत छवि के भाग की ऊँचाई |
+| srcUnit | GraphicsUnit | GraphicsUnit enumeration का सदस्य जो स्रोत आयत निर्धारित करने के लिए उपयोग किए जाने वाले माप इकाइयों को निर्दिष्ट करता है। |
+| imageAttrs | ImageAttributes | चित्र वस्तु के लिए पुनःरंगाई और गामा जानकारी निर्दिष्ट करने वाला ImageAttributes। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

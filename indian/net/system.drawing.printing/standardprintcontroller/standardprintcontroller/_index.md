@@ -1,7 +1,7 @@
 ---
-title: StandardPrintController.StandardPrintController
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StandardPrintController नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "StandardPrintController.StandardPrintController"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StandardPrintController कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.printing/standardprintcontroller/standardprintcontroller/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing.printing/standardprintcontroller/standardprintcontro
 public StandardPrintController()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [StandardPrintController](../)
-* नाम स्थान [System.Drawing.Printing](../../standardprintcontroller/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../standardprintcontroller/)
+* assembly [Aspose.Drawing](../../../)
 
 

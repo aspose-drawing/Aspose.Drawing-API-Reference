@@ -1,14 +1,14 @@
 ---
-title: Bitmap.GetPixel
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap तरक. इसमें नर्दष्ट पक्सेल क रंग प्रप्त करत हैBitmap .
+title: "Bitmap.GetPixel"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap मेथड। इस Bitmap में निर्दिष्ट पिक्सेल का रंग प्राप्त करता है"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/bitmap/getpixel/
 ---
 ## Bitmap.GetPixel method
 
-इसमें निर्दिष्ट पिक्सेल का रंग प्राप्त करता हैBitmap .
+इस `Bitmap` में निर्दिष्ट पिक्सेल का रंग प्राप्त करता है।
 
 ```csharp
 public Color GetPixel(int x, int y)
@@ -16,18 +16,18 @@ public Color GetPixel(int x, int y)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Int32 | पुनर्प्राप्त करने के लिए पिक्सेल का x-निर्देशांक। |
-| y | Int32 | पुनर्प्राप्त करने के लिए पिक्सेल का y-निर्देशांक। |
+| x | Int32 | प्राप्त करने वाले पिक्सेल का x-निर्देशांक। |
+| y | Int32 | प्राप्त करने वाले पिक्सेल का y-निर्देशांक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एColor संरचना जो निर्दिष्ट पिक्सेल के रंग का प्रतिनिधित्व करती है।
+एक Color संरचना जो निर्दिष्ट पिक्सेल का रंग दर्शाती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

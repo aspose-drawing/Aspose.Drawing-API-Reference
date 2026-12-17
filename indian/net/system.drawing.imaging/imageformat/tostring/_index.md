@@ -1,27 +1,27 @@
 ---
-title: ImageFormat.ToString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageFormat तरक. इसे परवर्तत करत हैImageFormat मनवपठनय स्ट्रंग पर आपत्त.
+title: "ImageFormat.ToString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageFormat मेथड। इस ImageFormat ऑब्जेक्ट को मानव‑पठनीय स्ट्रिंग में परिवर्तित करता है"
 type: docs
 weight: 150
 url: /hi/net/system.drawing.imaging/imageformat/tostring/
 ---
 ## ImageFormat.ToString method
 
-इसे परिवर्तित करता हैImageFormat मानव-पठनीय स्ट्रिंग पर आपत्ति.
+इस ImageFormat ऑब्जेक्ट को मानव‑पठनीय स्ट्रिंग में परिवर्तित करता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक स्ट्रिंग जो इसका प्रतिनिधित्व करती हैImageFormat वस्तु।
+एक स्ट्रिंग जो इस ImageFormat ऑब्जेक्ट का प्रतिनिधित्व करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageFormat](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

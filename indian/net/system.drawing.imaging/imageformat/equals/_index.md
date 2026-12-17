@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Equals
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageFormat तरक. एक मन लटत है ज इंगत करत है क नर्दष्ट वस्तु एक है य नहंImageFormat वस्तु ज इसके बरबर हैImageFormat वस्तु.
+title: "ImageFormat.Equals"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageFormat मेथड। एक मान लौटाता है जो दर्शाता है कि निर्दिष्ट ऑब्जेक्ट एक ImageFormat ऑब्जेक्ट है जो इस ImageFormat ऑब्जेक्ट के बराबर है"
 type: docs
 weight: 130
 url: /hi/net/system.drawing.imaging/imageformat/equals/
 ---
 ## ImageFormat.Equals method
 
-एक मान लौटाता है जो इंगित करता है कि निर्दिष्ट वस्तु एक है या नहींImageFormat वस्तु जो इसके बराबर हैImageFormat वस्तु.
+एक मान लौटाता है जो दर्शाता है कि क्या निर्दिष्ट ऑब्जेक्ट इस ImageFormat ऑब्जेक्ट के बराबर ImageFormat ऑब्जेक्ट है।
 
 ```csharp
 public override bool Equals(object o)
@@ -16,16 +16,16 @@ public override bool Equals(object o)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| o | Object | परीक्षण की जाने वाली वस्तु। |
+| o | Object | परीक्षण करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच अगर*o* एकImageFormat वस्तु जो इसके बराबर हैImageFormat वस्तु; अन्यथा झूठा।
+यदि *o* एक ImageFormat ऑब्जेक्ट है जो इस ImageFormat ऑब्जेक्ट के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageFormat](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

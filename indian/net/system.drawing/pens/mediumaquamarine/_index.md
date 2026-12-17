@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumAquamarine
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. मध्यम एक्वमरन प्रप्त करत हैPen .
+title: "Pens.MediumAquamarine"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। मध्यम एक्वामरीन पेन प्राप्त करता है"
 type: docs
 weight: 820
 url: /hi/net/system.drawing/pens/mediumaquamarine/
 ---
 ## Pens.MediumAquamarine property
 
-मध्यम एक्वामरीन प्राप्त करता हैPen .
+मीडियम एक्वामरीन पेन प्राप्त करता है.
 
 ```csharp
 public static Pen MediumAquamarine { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-मध्यम एक्वामरीनPen .
+यह मध्यम एक्वामरीन पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

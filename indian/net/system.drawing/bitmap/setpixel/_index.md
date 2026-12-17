@@ -1,14 +1,14 @@
 ---
-title: Bitmap.SetPixel
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap तरक. इसमें नर्दष्ट पक्सेल क रंग सेट करत हैBitmap .
+title: "Bitmap.SetPixel"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap मेथड। इस Bitmap में निर्दिष्ट पिक्सेल का रंग सेट करता है।"
 type: docs
 weight: 180
 url: /hi/net/system.drawing/bitmap/setpixel/
 ---
 ## Bitmap.SetPixel method
 
-इसमें निर्दिष्ट पिक्सेल का रंग सेट करता हैBitmap .
+इस `Bitmap` में निर्दिष्ट पिक्सेल का रंग सेट करता है।
 
 ```csharp
 public void SetPixel(int x, int y, Color color)
@@ -16,15 +16,15 @@ public void SetPixel(int x, int y, Color color)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| x | Int32 | सेट किए जाने वाले पिक्सेल का x-निर्देशांक। |
-| y | Int32 | सेट किए जाने वाले पिक्सेल का y-निर्देशांक। |
-| color | Color | एColor संरचना जो निर्दिष्ट पिक्सेल को असाइन करने के लिए color का प्रतिनिधित्व करती है। |
+| x | Int32 | सेट करने वाले पिक्सेल का x-निर्देशांक। |
+| y | Int32 | सेट करने वाले पिक्सेल का y-निर्देशांक। |
+| रंग | Color | एक Color स्ट्रक्चर जो निर्दिष्ट पिक्सेल को असाइन करने वाले रंग का प्रतिनिधित्व करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

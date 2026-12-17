@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.CloseAllFigures
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. इस पथ में सभ खुले आंकड़े बंद करत है और एक नय आंकड़ शुरू करत है यह प्रत्येक खुल आकृत क उसके अंतम बंदु से उसके प्ररंभक बंदु तक एक रेख जड़कर बंद कर देत है
+title: "GraphicsPath.CloseAllFigures"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। इस पाथ में सभी खुले फ़िगर्स को बंद करता है और एक नया फ़िगर शुरू करता है। यह प्रत्येक खुले फ़िगर को उसके अंत बिंदु को प्रारंभ बिंदु से जोड़ने वाली रेखा से बंद करता है।"
 type: docs
 weight: 220
 url: /hi/net/system.drawing.drawing2d/graphicspath/closeallfigures/
 ---
 ## GraphicsPath.CloseAllFigures method
 
-इस पथ में सभी खुले आंकड़े बंद करता है और एक नया आंकड़ा शुरू करता है। यह प्रत्येक खुली आकृति को उसके अंतिम बिंदु से उसके प्रारंभिक बिंदु तक एक रेखा जोड़कर बंद कर देता है।
+इस पथ में सभी खुले आकृतियों को बंद करता है और एक नई आकृति शुरू करता है। यह प्रत्येक खुले आकृति को उसके अंत बिंदु से प्रारंभ बिंदु तक एक रेखा जोड़कर बंद करता है।
 
 ```csharp
 public void CloseAllFigures()
@@ -16,14 +16,14 @@ public void CloseAllFigures()
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| NotImplementedException | तरीका लागू नहीं किया। |
+| NotImplementedException | विधि लागू नहीं की गई है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetCellAscent
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily तरक. डज़इन इकइयं में सेल एसेंट लटत हैFontFamily नर्दष्ट शैल क
+title: "FontFamily.GetCellAscent"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily मेथड। निर्दिष्ट शैली के FontFamily की डिज़ाइन इकाइयों में सेल एसेन्ट लौटाता है।"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/fontfamily/getcellascent/
 ---
 ## FontFamily.GetCellAscent method
 
-डिज़ाइन इकाइयों में सेल एसेंट लौटाता हैFontFamily निर्दिष्ट शैली का।
+निर्दिष्ट शैली की FontFamily का सेल असेंट, डिज़ाइन इकाइयों में, लौटाता है।
 
 ```csharp
 public int GetCellAscent(FontStyle style)
@@ -16,17 +16,17 @@ public int GetCellAscent(FontStyle style)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| style | FontStyle | एFontStyleजिसमें फ़ॉन्ट के लिए शैली की जानकारी होती है। |
+| style | FontStyle | एक FontStyle जो फ़ॉन्ट के लिए शैली जानकारी रखता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसके लिए सेल चढ़ाईFontFamily जो निर्दिष्ट का उपयोग करता हैFontStyle.
+यह FontFamily के लिए सेल एसेन्ट जो निर्दिष्ट FontStyle का उपयोग करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

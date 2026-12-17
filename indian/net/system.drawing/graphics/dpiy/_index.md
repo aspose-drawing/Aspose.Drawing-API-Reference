@@ -1,27 +1,27 @@
 ---
-title: Graphics.DpiY
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. इसक लंबवत रज़ल्यूशन प्रप्त करत हैGraphics .
+title: "Graphics.DpiY"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। इस Graphics की वर्टिकल रिज़ॉल्यूशन प्राप्त करता है"
 type: docs
 weight: 80
 url: /hi/net/system.drawing/graphics/dpiy/
 ---
 ## Graphics.DpiY property
 
-इसका लंबवत रिज़ॉल्यूशन प्राप्त करता हैGraphics .
+इस Graphics का लंबवत रिज़ॉल्यूशन प्राप्त करता है।
 
 ```csharp
 public float DpiY { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-लंबवत रिज़ॉल्यूशन के लिए डॉट्स प्रति इंच में मान, इसके द्वारा समर्थित Graphics.
+इस Graphics द्वारा समर्थित वर्टिकल रिज़ॉल्यूशन के लिए डॉट्स प्रति इंच में मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

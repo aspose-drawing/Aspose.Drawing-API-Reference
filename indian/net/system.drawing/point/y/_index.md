@@ -1,23 +1,23 @@
 ---
-title: Point.Y
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point संपत्त. इस बंदु क yनर्देशंक प्रप्त य सेट करत है
+title: "Point.Y"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point प्रॉपर्टी। इस Point का ycoordinate प्राप्त करता है या सेट करता है"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/point/y/
 ---
 ## Point.Y property
 
-इस बिंदु का y-निर्देशांक प्राप्त या सेट करता है।
+इस Point की y-निर्देशांक को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int Y { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

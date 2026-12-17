@@ -1,27 +1,27 @@
 ---
-title: Delegate Image.GetThumbnailImageAbort
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: यह नर्धरत करने के लए कलबैक वध प्रदन करत है क कबGetThumbnailImage वध समय से पहले नष्पदन क रद्द कर देन चहए
+title: "Delegate Image.GetThumbnailImageAbort"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "एक कॉलबैक मेथड प्रदान करता है जो यह निर्धारित करता है कि GetThumbnailImage मेथड को कब पूर्वनिर्धारित रूप से निष्पादन रद्द करना चाहिए।"
 type: docs
-weight: 590
+weight: 580
 url: /hi/net/system.drawing/image.getthumbnailimageabort/
 ---
 ## Image.GetThumbnailImageAbort delegate
 
-यह निर्धारित करने के लिए कॉलबैक विधि प्रदान करता है कि कब[`GetThumbnailImage`](../image/getthumbnailimage/) विधि समय से पहले निष्पादन को रद्द कर देना चाहिए।
+एक कॉलबैक मेथड प्रदान करता है जो यह निर्धारित करता है कि [`GetThumbnailImage`](../image/getthumbnailimage/) मेथड को कब पूर्वनिर्धारित रूप से निष्पादन रद्द करना चाहिए।
 
 ```csharp
 public delegate bool GetThumbnailImageAbort();
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यह विधि सत्य लौटाती है यदि यह निर्णय लेती है कि[`GetThumbnailImage`](../image/getthumbnailimage/) विधि को समय से पहले निष्पादन बंद कर देना चाहिए; अन्यथा, यह झूठा लौटाता है।
+यदि यह तय करता है कि [`GetThumbnailImage`](../image/getthumbnailimage/) मेथड को पूर्वनिर्धारित रूप से निष्पादन रोकना चाहिए तो यह मेथड true लौटाता है; अन्यथा यह false लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../image/)
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

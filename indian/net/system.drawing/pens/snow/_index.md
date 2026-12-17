@@ -1,28 +1,28 @@
 ---
-title: Pens.Snow
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. हमपत हत हैPen .
+title: "Pens.Snow"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। बर्फ Pen प्राप्त करता है"
 type: docs
 weight: 1270
 url: /hi/net/system.drawing/pens/snow/
 ---
 ## Pens.Snow property
 
-हिमपात होता हैPen .
+स्नो Pen प्राप्त करता है।
 
 ```csharp
 public static Pen Snow { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-बर्फPen .
+यह बर्फ Pen।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

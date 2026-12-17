@@ -1,28 +1,28 @@
 ---
-title: Pens.BlueViolet
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. नल बैंगन ह जत हैPen .
+title: "Pens.BlueViolet"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। प्राप्त करता है ब्लूवायलेट पेन"
 type: docs
 weight: 110
 url: /hi/net/system.drawing/pens/blueviolet/
 ---
 ## Pens.BlueViolet property
 
-नीला बैंगनी हो जाता हैPen .
+blue violet पेन प्राप्त करता है।
 
 ```csharp
 public static Pen BlueViolet { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-नीला बैंगनीPen .
+यह ब्लूवायलेट पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

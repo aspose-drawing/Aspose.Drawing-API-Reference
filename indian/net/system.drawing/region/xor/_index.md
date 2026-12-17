@@ -1,14 +1,14 @@
 ---
-title: Region.Xor
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. इसे अपडेट करत हैRegion नर्दष्ट कए गए with के स्वयं के प्रतच्छेदन क संघ से घटकरRectangleF संरचन.
+title: "Region.Xor"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। इस Region को स्वयं और निर्दिष्ट RectangleF संरचना के प्रतिच्छेदन को घटाकर संघ में अपडेट करता है"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/region/xor/
 ---
 ## Xor(RectangleF) {#xor_2}
 
-इसे अपडेट करता हैRegion निर्दिष्ट किए गए with के स्वयं के प्रतिच्छेदन को संघ से घटाकरRectangleF संरचना.
+इस Region को स्वयं और निर्दिष्ट RectangleF संरचना के प्रतिच्छेदन को घटाकर संघ में अपडेट करता है।
 
 ```csharp
 public void Xor(RectangleF rect)
@@ -16,20 +16,20 @@ public void Xor(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF संरचना सेGraphicsPath) इस के साथRegion. |
+| rect | RectangleF | RectangleF संरचना को GraphicsPath) इस Region के साथ। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Rectangle) {#xor_1}
 
-इसे अपडेट करता हैRegion निर्दिष्ट किए गए के साथ स्वयं के प्रतिच्छेदन को संघ से घटाकरRectangle संरचना.
+इस Region को स्वयं और निर्दिष्ट Rectangle संरचना के प्रतिच्छेदन को घटाकर संघ में अपडेट करता है।
 
 ```csharp
 public void Xor(Rectangle rect)
@@ -37,20 +37,20 @@ public void Xor(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle संरचना करने के लिएXor with यहRegion. |
+| rect | Rectangle | Rectangle संरचना को इस Region के साथ Xor करने के लिए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(GraphicsPath) {#xor}
 
-इसे अपडेट करता हैRegion निर्दिष्ट किए गए के साथ स्वयं के प्रतिच्छेदन को संघ से घटाकरGraphicsPath .
+इस Region को स्वयं और निर्दिष्ट GraphicsPath के प्रतिच्छेदन को घटाकर संघ में अपडेट करता है।
 
 ```csharp
 public void Xor(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Xor(GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | GraphicsPath कोXor with यहRegion. |
+| path | GraphicsPath | GraphicsPath को इस Region के साथ Xor करने के लिए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Region) {#xor_3}
 
-इसे अपडेट करता हैRegion निर्दिष्ट किए गए के साथ स्वयं के प्रतिच्छेदन को संघ से घटाकरRegion .
+इस Region को स्वयं और निर्दिष्ट Region के प्रतिच्छेदन को घटाकर संघ में अपडेट करता है।
 
 ```csharp
 public void Xor(Region region)
@@ -79,12 +79,12 @@ public void Xor(Region region)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| region | Region | Region कोXor with यहRegion. |
+| region | Region | Region को इस Region के साथ Xor करने के लिए। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

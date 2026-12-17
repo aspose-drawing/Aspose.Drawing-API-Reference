@@ -1,23 +1,23 @@
 ---
-title: FontFamily.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily तरक. इसके द्वर उपयग कए गए सभ संसधनं क जर करत हैFontFamily .
+title: "FontFamily.Dispose"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily मेथड। इस FontFamily द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है।"
 type: docs
 weight: 60
 url: /hi/net/system.drawing/fontfamily/dispose/
 ---
 ## FontFamily.Dispose method
 
-इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैFontFamily .
+इस FontFamily द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है।
 
 ```csharp
 public void Dispose()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

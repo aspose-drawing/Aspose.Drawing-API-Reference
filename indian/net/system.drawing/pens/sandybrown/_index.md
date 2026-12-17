@@ -1,28 +1,28 @@
 ---
-title: Pens.SandyBrown
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. रेतल भूर ह जत हैPen .
+title: "Pens.SandyBrown"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी। सैंडी ब्राउन पेन प्राप्त करता है"
 type: docs
 weight: 1190
 url: /hi/net/system.drawing/pens/sandybrown/
 ---
 ## Pens.SandyBrown property
 
-रेतीला भूरा हो जाता हैPen .
+सैंडी ब्राउन Pen प्राप्त करता है।
 
 ```csharp
 public static Pen SandyBrown { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-रेतीला भूराPen .
+सैंडी ब्राउन पेन।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

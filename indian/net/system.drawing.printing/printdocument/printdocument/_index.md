@@ -1,7 +1,7 @@
 ---
-title: PrintDocument.PrintDocument
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: PrintDocument नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "PrintDocument.PrintDocument"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "PrintDocument कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.printing/printdocument/printdocument/
@@ -14,10 +14,10 @@ url: /hi/net/system.drawing.printing/printdocument/printdocument/
 public PrintDocument()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [PrintDocument](../)
-* नाम स्थान [System.Drawing.Printing](../../printdocument/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printdocument/)
+* assembly [Aspose.Drawing](../../../)
 
 

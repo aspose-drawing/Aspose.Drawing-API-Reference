@@ -1,30 +1,30 @@
 ---
-title: ImageAttributes.SetNoOp
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ImageAttributes तरक. डफ़ल्ट श्रेण के लए रंग समयजन बंद कर देत है आप कल कर सकते हैंClearNoOp कल से पहले मजूद रंगसमयजन सेटंग्स क पुनर्स्थपत करने क वध SetNoOp वध.
+title: "ImageAttributes.SetNoOp"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ImageAttributes मेथड। डिफ़ॉल्ट श्रेणी के लिए रंग समायोजन को बंद करता है। आप ClearNoOp मेथड को कॉल करके SetNoOp मेथड को कॉल करने से पहले की रंगसमायोजन सेटिंग्स को पुनर्स्थापित कर सकते हैं।"
 type: docs
 weight: 190
 url: /hi/net/system.drawing.imaging/imageattributes/setnoop/
 ---
 ## SetNoOp() {#setnoop}
 
-डिफ़ॉल्ट श्रेणी के लिए रंग समायोजन बंद कर देता है। आप कॉल कर सकते हैं[`ClearNoOp`](../clearnoop/) कॉल से पहले मौजूद रंग-समायोजन सेटिंग्स को पुनर्स्थापित करने की विधि `SetNoOp` विधि.
+डिफ़ॉल्ट श्रेणी के लिए रंग समायोजन को बंद करता है। आप [`ClearNoOp`](../clearnoop/) मेथड को कॉल करके `SetNoOp` मेथड को कॉल करने से पहले की रंग-समायोजन सेटिंग्स को पुनर्स्थापित कर सकते हैं।
 
 ```csharp
 public void SetNoOp()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ImageAttributes](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageattributes/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetNoOp(ColorAdjustType) {#setnoop_1}
 
-निर्दिष्ट श्रेणी के लिए रंग समायोजन बंद कर देता है। आप कॉल कर सकते हैं[`ClearNoOp`](../clearnoop/) विधि रंग-समायोजन सेटिंग्स को पुनर्स्थापित करने के लिए जो कॉल से पहले मौजूद थीं`SetNoOp` विधि.
+निर्दिष्ट श्रेणी के लिए रंग समायोजन को बंद करता है। आप [`ClearNoOp`](../clearnoop/) मेथड को कॉल करके `SetNoOp` मेथड को कॉल करने से पहले की रंग-समायोजन सेटिंग्स को पुनर्स्थापित कर सकते हैं।
 
 ```csharp
 public void SetNoOp(ColorAdjustType type)
@@ -32,13 +32,13 @@ public void SetNoOp(ColorAdjustType type)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| type | ColorAdjustType | का एक तत्वColorAdjustType जो उस श्रेणी को निर्दिष्ट करता है जिसके लिए color सुधार बंद किया गया है। |
+| प्रकार | ColorAdjustType | ColorAdjustType का एक तत्व जो उस श्रेणी को निर्दिष्ट करता है जिसके लिए रंग सुधार बंद किया गया है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* नाम स्थान [System.Drawing.Imaging](../../imageattributes/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

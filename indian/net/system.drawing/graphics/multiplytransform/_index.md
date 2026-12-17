@@ -1,14 +1,14 @@
 ---
-title: Graphics.MultiplyTransform
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. इसके वश्व परवर्तन क गुण करत हैGraphics और नर्दष्ट कयMatrix .
+title: "Graphics.MultiplyTransform"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। इस Graphics के विश्व परिवर्तन को निर्दिष्ट Matrix के साथ गुणा करता है।"
 type: docs
 weight: 630
 url: /hi/net/system.drawing/graphics/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-इसके विश्व परिवर्तन को गुणा करता हैGraphics और निर्दिष्ट कियाMatrix .
+इस Graphics के विश्व परिवर्तन को निर्दिष्ट Matrix के साथ गुणा करता है।
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
@@ -16,20 +16,20 @@ public void MultiplyTransform(Matrix matrix)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | 4x4Matrix जो विश्व परिवर्तन को गुणा करता है। |
+| matrix | Matrix | विश्व परिवर्तन को गुणा करने वाला 4x4 Matrix। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-इसके विश्व परिवर्तन को गुणा करता हैGraphics और निर्दिष्ट Matrix निर्दिष्ट क्रम में.
+निर्दिष्ट क्रम में इस Graphics के विश्व परिवर्तन को निर्दिष्ट Matrix के साथ गुणा करता है।
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
@@ -37,15 +37,15 @@ public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| matrix | Matrix | 4x4Matrix जो विश्व परिवर्तन को गुणा करता है। |
-| order | MatrixOrder | के सदस्यMatrixOrderगणना जो गुणन के क्रम को निर्धारित करती है। |
+| matrix | Matrix | विश्व परिवर्तन को गुणा करने वाला 4x4 Matrix। |
+| order | MatrixOrder | गुणा के क्रम को निर्धारित करने वाले MatrixOrder एन्यूमरेशन का सदस्य। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

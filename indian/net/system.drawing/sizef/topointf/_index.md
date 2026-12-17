@@ -1,28 +1,28 @@
 ---
-title: SizeF.ToPointF
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: SizeF तरक. परवर्तत करत है aSizeF ए के लए संरचनPointF संरचन.
+title: "SizeF.ToPointF"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "SizeF मेथड। एक SizeF संरचना को PointF संरचना में परिवर्तित करता है।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/sizef/topointf/
 ---
 ## SizeF.ToPointF method
 
-परिवर्तित करता है aSizeF ए के लिए संरचनाPointF संरचना.
+एक SizeF संरचना को PointF संरचना में परिवर्तित करता है।
 
 ```csharp
 public PointF ToPointF()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-रिटर्न एPointF संरचना।
+एक PointF संरचना लौटाता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* नाम स्थान [System.Drawing](../../sizef/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

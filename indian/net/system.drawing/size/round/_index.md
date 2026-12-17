@@ -1,14 +1,14 @@
 ---
-title: Size.Round
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. नर्दष्ट क परवर्तत करत हैSizeF ए के लए संरचनSizestructure के मनं क गल करकेSizeF नकटतम पूर्णंक मनं क संरचन
+title: "Size.Round"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। निर्दिष्ट SizeF संरचना को Size संरचना में बदलता है, SizeF संरचना के मानों को निकटतम पूर्णांक मानों तक गोल करके।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/size/round/
 ---
 ## Size.Round method
 
-निर्दिष्ट को परिवर्तित करता हैSizeF ए के लिए संरचनाSizestructure के मानों को गोल करकेSizeF निकटतम पूर्णांक मानों की संरचना।
+निर्दिष्ट SizeF संरचना को Size संरचना में परिवर्तित करता है, SizeF संरचना के मानों को निकटतम पूर्णांक मान तक गोल करके।
 
 ```csharp
 public static Size Round(SizeF value)
@@ -16,17 +16,17 @@ public static Size Round(SizeF value)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| value | SizeF | SizeF कनवर्ट करने के लिए संरचना। |
+| value | SizeF | परिवर्तित करने के लिए SizeF संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Size संरचना इस विधि में परिवर्तित हो जाती है।
+जिस Size संरचना में यह मेथड परिवर्तित करता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

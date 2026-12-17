@@ -1,27 +1,27 @@
 ---
-title: Font.SizeInPoints
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font संपत्त. इसक एमसइज़ पइंट्स में प्रप्त करत हैFont .
+title: "Font.SizeInPoints"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font प्रॉपर्टी। यह मान प्राप्त करता है जो इस फ़ॉन्ट का इम-साइज़ पॉइंट्स में देता है।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing/font/sizeinpoints/
 ---
 ## Font.SizeInPoints property
 
-इसका एम-साइज़ पॉइंट्स में प्राप्त करता हैFont .
+इस Font का em-size, पॉइंट्स में, प्राप्त करता है।
 
 ```csharp
 public float SizeInPoints { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसका एम-साइज़, पॉइंट्स मेंFont.
+इस फ़ॉन्ट का इम-साइज़, पॉइंट्स में।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

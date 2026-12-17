@@ -1,30 +1,30 @@
 ---
-title: StringFormat.StringFormat
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StringFormat नर्मत. क एक नय उदहरण प्ररंभ करत हैStringFormat वर्ग.
+title: "StringFormat.StringFormat"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StringFormat कंस्ट्रक्टर। StringFormat क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/stringformat/stringformat/
 ---
 ## StringFormat() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`StringFormat`](../) वर्ग.
+[`StringFormat`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public StringFormat()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormat) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`StringFormat`](../) class निर्दिष्ट मौजूदा सेStringFormat वस्तु.
+निर्दिष्ट मौजूदा StringFormat ऑब्जेक्ट से [`StringFormat`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public StringFormat(StringFormat format)
@@ -32,19 +32,19 @@ public StringFormat(StringFormat format)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| format | StringFormat | StringFormat object जिसमें से नया प्रारंभ करना हैStringFormat वस्तु। |
+| फ़ॉर्मेट | StringFormat | StringFormat ऑब्जेक्ट जिससे नया StringFormat ऑब्जेक्ट इनिशियलाइज़ किया जाएगा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormatFlags, int) {#constructor_3}
 
-का एक नया उदाहरण प्रारंभ करता है[`StringFormat`](../) निर्दिष्ट के साथ वर्ग[`StringFormatFlags`](../../stringformatflags/) गणना और भाषा.
+निर्दिष्ट [`StringFormatFlags`](../../stringformatflags/) एनेमरेशन और भाषा के साथ [`StringFormat`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public StringFormat(StringFormatFlags options, int language)
@@ -52,21 +52,21 @@ public StringFormat(StringFormatFlags options, int language)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| options | StringFormatFlags | [`StringFormatFlags`](../../stringformatflags/) नए के लिए गणना[`StringFormat`](../) वस्तु। |
-| language | Int32 | एक मान जो पाठ की भाषा को इंगित करता है। |
+| options | StringFormatFlags | नए [`StringFormat`](../) ऑब्जेक्ट के लिए [`StringFormatFlags`](../../stringformatflags/) एनेमरेशन। |
+| भाषा | Int32 | पाठ की भाषा को दर्शाने वाला मान। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [StringFormatFlags](../../stringformatflags/)
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormatFlags) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`StringFormat`](../)निर्दिष्ट के साथ वर्गStringFormatFlags गणना.
+निर्दिष्ट StringFormatFlags एनेमरेशन के साथ [`StringFormat`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public StringFormat(StringFormatFlags options)
@@ -74,13 +74,13 @@ public StringFormat(StringFormatFlags options)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| options | StringFormatFlags | StringFormatFlags new के लिए गणनाStringFormat वस्तु। |
+| विकल्प | StringFormatFlags | नए StringFormat ऑब्जेक्ट के लिए StringFormatFlags एनेमरेशन। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [StringFormatFlags](../../stringformatflags/)
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

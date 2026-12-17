@@ -1,23 +1,23 @@
 ---
-title: CustomLineCap.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: CustomLineCap तरक. इसके द्वर उपयग कए गए सभ संसधनं क जर करत हैCustomLineCap वस्तु.
+title: "CustomLineCap.Dispose"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "CustomLineCap method. इस CustomLineCap ऑब्जेक्ट द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है।"
 type: docs
 weight: 70
 url: /hi/net/system.drawing.drawing2d/customlinecap/dispose/
 ---
 ## CustomLineCap.Dispose method
 
-इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैCustomLineCap वस्तु.
+इस CustomLineCap ऑब्जेक्ट द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है।
 
 ```csharp
 public void Dispose()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [CustomLineCap](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../customlinecap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

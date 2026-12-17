@@ -1,27 +1,27 @@
 ---
-title: Brush.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Brush तरक. जब व्युत्पन्न वर्ग में ओवररइड कय जत है त इसक एक सटक प्रत बनत हैBrush .
+title: "Brush.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Brush मेथड. जब एक व्युत्पन्न वर्ग में ओवरराइड किया जाता है तो इस Brush की एक सटीक प्रतिलिपि बनाता है."
 type: docs
 weight: 10
 url: /hi/net/system.drawing/brush/clone/
 ---
 ## Brush.Clone method
 
-जब व्युत्पन्न वर्ग में ओवरराइड किया जाता है, तो इसकी एक सटीक प्रति बनाता हैBrush .
+जब एक व्युत्पन्न क्लास में ओवरराइड किया जाता है, तो यह इस Brush की सटीक प्रतिलिपि बनाता है।
 
 ```csharp
 public abstract object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-नईBrush कि यह विधि बनाती है।
+यह मेथड द्वारा बनाया गया नया Brush.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Brush](../)
-* नाम स्थान [System.Drawing](../../brush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brush/)
+* assembly [Aspose.Drawing](../../../)
 
 

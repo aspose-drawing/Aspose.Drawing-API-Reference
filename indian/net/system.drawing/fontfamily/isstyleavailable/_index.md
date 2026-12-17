@@ -1,14 +1,14 @@
 ---
-title: FontFamily.IsStyleAvailable
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily तरक. नर्दष्ट करत है क नर्दष्ट कय गय है य नहंFontStyle गणन उपलब्ध है
+title: "FontFamily.IsStyleAvailable"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily मेथड. यह दर्शाता है कि निर्दिष्ट FontStyle एन्यूमरेशन उपलब्ध है या नहीं"
 type: docs
 weight: 140
 url: /hi/net/system.drawing/fontfamily/isstyleavailable/
 ---
 ## FontFamily.IsStyleAvailable method
 
-निर्दिष्ट करता है कि निर्दिष्ट किया गया है या नहींFontStyle गणना उपलब्ध है।
+निर्दिष्ट FontStyle एन्यूमरेशन उपलब्ध है या नहीं, यह दर्शाता है।
 
 ```csharp
 public bool IsStyleAvailable(FontStyle style)
@@ -16,17 +16,17 @@ public bool IsStyleAvailable(FontStyle style)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| style | FontStyle | FontStyle परीक्षा करना। |
+| style | FontStyle | परीक्षण करने के लिए FontStyle। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सत्य यदि निर्दिष्ट हैFontStyle उपलब्ध है; अन्यथा झूठा।
+यदि निर्दिष्ट FontStyle उपलब्ध है तो true; अन्यथा false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

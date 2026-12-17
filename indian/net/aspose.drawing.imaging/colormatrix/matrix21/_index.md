@@ -1,0 +1,23 @@
+---
+title: "ColorMatrix.Matrix21"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorMatrix प्रॉपर्टी। इस ColorMatrix की दूसरी पंक्ति और पहले कॉलम पर तत्व को प्राप्त करता है या सेट करता है।"
+type: docs
+weight: 140
+url: /hi/net/aspose.drawing.imaging/colormatrix/matrix21/
+---
+## ColorMatrix.Matrix21 property
+
+इस ColorMatrix की दूसरी पंक्ति और पहला स्तंभ में तत्व को प्राप्त करता है या सेट करता है।
+
+```csharp
+public float Matrix21 { get; set; }
+```
+
+### संबंधित देखें
+
+* class [ColorMatrix](../)
+* namespace [Aspose.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

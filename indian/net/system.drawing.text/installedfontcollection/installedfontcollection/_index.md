@@ -1,23 +1,23 @@
 ---
-title: InstalledFontCollection.InstalledFontCollection
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: InstalledFontCollection नर्मत. क एक नय उदहरण प्ररंभ करत हैInstalledFontCollection वर्ग.
+title: "InstalledFontCollection.InstalledFontCollection"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "InstalledFontCollection कंस्ट्रक्टर। InstalledFontCollection क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.text/installedfontcollection/installedfontcollection/
 ---
 ## InstalledFontCollection constructor
 
-का एक नया उदाहरण प्रारंभ करता हैInstalledFontCollection वर्ग.
+InstalledFontCollection क्लास का एक नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public InstalledFontCollection()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [InstalledFontCollection](../)
-* नाम स्थान [System.Drawing.Text](../../installedfontcollection/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../installedfontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

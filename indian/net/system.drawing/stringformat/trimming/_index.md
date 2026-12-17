@@ -1,24 +1,24 @@
 ---
-title: StringFormat.Trimming
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StringFormat संपत्त. ह जत है य सेट करत हैStringTrimming इसके लए गणनStringFormat वस्तु.
+title: "StringFormat.Trimming"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StringFormat प्रॉपर्टी। इस StringFormat ऑब्जेक्ट के लिए StringTrimming एनीमरेशन प्राप्त करता है या सेट करता है"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/stringformat/trimming/
 ---
 ## StringFormat.Trimming property
 
-हो जाता है या सेट करता हैStringTrimming इसके लिए गणनाStringFormat वस्तु.
+इस StringFormat ऑब्जेक्ट के लिए StringTrimming एनम को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public StringTrimming Trimming { get; set; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [StringTrimming](../../stringtrimming/)
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

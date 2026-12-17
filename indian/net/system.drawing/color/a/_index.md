@@ -1,27 +1,27 @@
 ---
-title: Color.A
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color संपत्त. इसक अल्फ घटक मन प्रप्त करत हैColor संरचन.
+title: "Color.A"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color प्रॉपर्टी। इस Color संरचना का अल्फा घटक मान प्राप्त करता है"
 type: docs
 weight: 1460
 url: /hi/net/system.drawing/color/a/
 ---
 ## Color.A property
 
-इसका अल्फा घटक मान प्राप्त करता हैColor संरचना.
+इस Color संरचना का अल्फा घटक मान प्राप्त करता है।
 
 ```csharp
 public byte A { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसका अल्फा घटक मानColor.
+इस Color का अल्फा घटक मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

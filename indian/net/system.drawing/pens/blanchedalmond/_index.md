@@ -1,28 +1,28 @@
 ---
-title: Pens.BlanchedAlmond
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. ब्लैंच्ड बदम प्रप्त करत हैPen .
+title: "Pens.BlanchedAlmond"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. blanched almond Pen प्राप्त करता है"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/pens/blanchedalmond/
 ---
 ## Pens.BlanchedAlmond property
 
-ब्लैंच्ड बादाम प्राप्त करता हैPen .
+blanched almond पेन प्राप्त करता है।
 
 ```csharp
 public static Pen BlanchedAlmond { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-फूला हुआ बादामPen .
+यह blanched almond Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

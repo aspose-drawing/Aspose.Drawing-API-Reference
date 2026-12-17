@@ -1,14 +1,14 @@
 ---
-title: Size.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. परक्षण करत है क क्य द हैंSize संरचनएं बरबर हैं.
+title: "Size.op_Equality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। दो Size संरचनाओं के समान होने की जाँच करता है।"
 type: docs
 weight: 160
 url: /hi/net/system.drawing/size/op_equality/
 ---
 ## Size Equality operator
 
-परीक्षण करता है कि क्या दो हैंSize संरचनाएं बराबर हैं.
+जाँचता है कि क्या दो Size संरचनाएँ समान हैं।
 
 ```csharp
 public static bool operator ==(Size sz1, Size sz2)
@@ -16,17 +16,17 @@ public static bool operator ==(Size sz1, Size sz2)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| sz1 | Size | Size समानता ऑपरेटर के बाईं ओर संरचना। |
-| sz2 | Size | Size समानता ऑपरेटर के अधिकार पर संरचना। |
+| sz1 | आकार | समानता ऑपरेटर के बाएँ पक्ष में स्थित Size संरचना। |
+| sz2 | आकार | समानता ऑपरेटर के दाएँ पक्ष में Size संरचना। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच अगर*sz1* और*sz2* समान चौड़ाई और ऊंचाई है; अन्यथा, झूठा।
+यदि *sz1* और *sz2* की चौड़ाई और ऊँचाई समान हों तो true; अन्यथा false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Size.IsEmpty
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यहSize चड़ई और ऊंचई 0. है
+title: "Size.IsEmpty"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size प्रॉपर्टी। एक मान प्राप्त करता है जो दर्शाता है कि यह Size की चौड़ाई और ऊँचाई 0 है या नहीं।"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/size/isempty/
 ---
 ## Size.IsEmpty property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यहSize चौड़ाई और ऊंचाई 0. है
+एक मान प्राप्त करता है जो दर्शाता है कि इस Size की चौड़ाई और ऊँचाई 0 है या नहीं।
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

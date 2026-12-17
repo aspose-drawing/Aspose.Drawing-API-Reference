@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Union
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Rectangle तरक. ह जत हैRectangle संरचन जसमें द क मलन हत हैRectangle संरचनएं.
+title: "Rectangle.Union"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Rectangle मेथड। दो Rectangle संरचनाओं के संघ को सम्मिलित करने वाली एक Rectangle संरचना प्राप्त करता है"
 type: docs
 weight: 90
 url: /hi/net/system.drawing/rectangle/union/
 ---
 ## Rectangle.Union method
 
-हो जाता हैRectangle संरचना जिसमें दो का मिलन होता हैRectangle संरचनाएं.
+दो Rectangle संरचनाओं के संघ को सम्मिलित करने वाली एक Rectangle संरचना प्राप्त करता है।
 
 ```csharp
 public static Rectangle Union(Rectangle a, Rectangle b)
@@ -16,17 +16,17 @@ public static Rectangle Union(Rectangle a, Rectangle b)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| a | Rectangle | संघ के लिए पहला आयत। |
-| b | Rectangle | संघ के लिए एक दूसरा आयत। |
+| a | Rectangle | पहला आयत जोड़ने के लिए। |
+| b | Rectangle | दूसरा आयत जोड़ने के लिए। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एRectangle संरचना जो दोनों के मिलन को सीमित करती है[`Rectangle`](../) संरचनाएं.
+एक Rectangle संरचना जो दो [`Rectangle`](../) संरचनाओं के संघ को सीमित करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../)
-* नाम स्थान [System.Drawing](../../rectangle/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

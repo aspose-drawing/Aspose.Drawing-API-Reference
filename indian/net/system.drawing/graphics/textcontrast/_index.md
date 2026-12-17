@@ -1,27 +1,27 @@
 ---
-title: Graphics.TextContrast
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics संपत्त. पठ प्रस्तुत करने के लए गम सुधर मन प्रप्त य सेट करत है
+title: "Graphics.TextContrast"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics प्रॉपर्टी। टेक्स्ट रेंडरिंग के लिए गामा करेक्शन मान को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 170
 url: /hi/net/system.drawing/graphics/textcontrast/
 ---
 ## Graphics.TextContrast property
 
-पाठ प्रस्तुत करने के लिए गामा सुधार मान प्राप्त या सेट करता है।
+पाठ रेंडरिंग के लिए गामा सुधार मान प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int TextContrast { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एंटीअलियास और ClearType टेक्स्ट रेंडर करने के लिए इस्तेमाल किया गया गामा सुधार मान.
+एंटीएलियास्ड और ClearType टेक्स्ट रेंडरिंग के लिए उपयोग किया जाने वाला गामा करेक्शन मान।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

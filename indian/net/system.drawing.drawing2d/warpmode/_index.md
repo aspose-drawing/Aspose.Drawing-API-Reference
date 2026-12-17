@@ -1,14 +1,14 @@
 ---
-title: Enum WarpMode
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Drawing2D.WarpMode एनुम. में लगू तन परवर्तन के प्रकर क नर्दष्ट करत हैWarp वध.
+title: "Enum WarpMode"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Drawing2D.WarpMode enum. Warp विधि में लागू किए जाने वाले warp परिवर्तन के प्रकार को निर्दिष्ट करता है"
 type: docs
-weight: 470
+weight: 460
 url: /hi/net/system.drawing.drawing2d/warpmode/
 ---
 ## WarpMode enumeration
 
-में लागू ताना परिवर्तन के प्रकार को निर्दिष्ट करता हैWarp विधि.
+निर्दिष्ट करता है कि Warp विधि में लागू किए गए warp रूपांतरण का प्रकार क्या है।
 
 ```csharp
 public enum WarpMode
@@ -16,14 +16,14 @@ public enum WarpMode
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Perspective | `0` | एक परिप्रेक्ष्य ताना निर्दिष्ट करता है। |
-| Bilinear | `1` | एक द्विरेखीय ताना निर्दिष्ट करता है. |
+| Perspective | `0` | एक परिप्रेक्ष्य warp को निर्दिष्ट करता है। |
+| Bilinear | `1` | एक द्विरैखिक warp को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point तरक. द क तुलन करत हैPoint objects. परणम नर्दष्ट करत है क क्य के मनX यY गुण दनं में सेPoint वस्तुएं असमन हैं
+title: "Point.op_Inequality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point मेथड। दो Point ऑब्जेक्ट्स की तुलना करता है। परिणाम यह निर्दिष्ट करता है कि दो Point ऑब्जेक्ट्स के X या Y प्रॉपर्टी मान असमान हैं या नहीं"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/point/op_inequality/
 ---
 ## Point Inequality operator
 
-दो की तुलना करता हैPoint objects. परिणाम निर्दिष्ट करता है कि क्या के मानX याY गुण दोनों में सेPoint वस्तुएं असमान हैं।
+दो Point ऑब्जेक्ट्स की तुलना करता है। परिणाम यह निर्दिष्ट करता है कि दो Point ऑब्जेक्ट्स की X या Y प्रॉपर्टी मान असमान हैं या नहीं।
 
 ```csharp
 public static bool operator !=(Point left, Point right)
@@ -16,17 +16,17 @@ public static bool operator !=(Point left, Point right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Point | पहलाPoint तुलना करने के लिए। |
-| right | Point | दूसराPoint तुलना करने के लिए। |
+| बाएँ | Point | तुलना करने के लिए पहला Point। |
+| दाएँ | Point | तुलना करने के लिए दूसरा Point। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है अगर या तो के मानX गुण याY गुण का*left* और*right* अलग होना; अन्यथा झूठा।
+*left* और *right* के X या Y प्रॉपर्टी मान अलग हों तो true; अन्यथा false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

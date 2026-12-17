@@ -1,23 +1,23 @@
 ---
-title: Font.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Font तरक. इसके द्वर उपयग कए गए सभ संसधनं क जर करत हैFont .
+title: "Font.Dispose"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Font मेथड। इस Font द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है"
 type: docs
 weight: 190
 url: /hi/net/system.drawing/font/dispose/
 ---
 ## Font.Dispose method
 
-इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैFont .
+इस Font द्वारा उपयोग किए गए सभी संसाधनों को रिलीज़ करता है।
 
 ```csharp
 public void Dispose()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Font](../)
-* नाम स्थान [System.Drawing](../../font/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

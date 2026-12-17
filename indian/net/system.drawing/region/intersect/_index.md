@@ -1,14 +1,14 @@
 ---
-title: Region.Intersect
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Region तरक. इसे अपडेट करत हैRegion नर्दष्ट के सथ स्वयं के प्रतच्छेदन परRectangleF संरचन.
+title: "Region.Intersect"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Region मेथड। इस Region को स्वयं और निर्दिष्ट RectangleF संरचना के प्रतिच्छेदन में अपडेट करता है।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/region/intersect/
 ---
 ## Intersect(RectangleF) {#intersect_2}
 
-इसे अपडेट करता हैRegion निर्दिष्ट के साथ स्वयं के प्रतिच्छेदन परRectangleF संरचना.
+इस Region को निर्दिष्ट RectangleF संरचना के साथ उसके प्रतिच्छेदन में अपडेट करता है।
 
 ```csharp
 public void Intersect(RectangleF rect)
@@ -16,20 +16,20 @@ public void Intersect(RectangleF rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF इसके साथ छेड़छाड़ करने के लिए संरचनाRegion. |
+| rect | RectangleF | इस Region के साथ प्रतिच्छेदन करने के लिए RectangleF संरचना। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Rectangle) {#intersect_1}
 
-इसे अपडेट करता हैRegion निर्दिष्ट के साथ खुद के चौराहे परRectangle संरचना.
+इस Region को निर्दिष्ट Rectangle संरचना के साथ उसके प्रतिच्छेदन में अपडेट करता है।
 
 ```csharp
 public void Intersect(Rectangle rect)
@@ -37,20 +37,20 @@ public void Intersect(Rectangle rect)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle इसके साथ छेड़छाड़ करने के लिए संरचनाRegion. |
+| rect | Rectangle | इस Region के साथ प्रतिच्छेदन करने के लिए Rectangle संरचना। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(GraphicsPath) {#intersect}
 
-इसे अपडेट करता हैRegion निर्दिष्ट के साथ खुद के चौराहे परGraphicsPath .
+इस Region को निर्दिष्ट GraphicsPath के साथ उसके प्रतिच्छेदन में अपडेट करता है।
 
 ```csharp
 public void Intersect(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Intersect(GraphicsPath path)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| path | GraphicsPath | GraphicsPath इसके साथ प्रतिच्छेद करनाRegion. |
+| path | GraphicsPath | इस Region के साथ प्रतिच्छेदन करने के लिए GraphicsPath। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Region) {#intersect_3}
 
-इसे अपडेट करता हैRegion निर्दिष्ट के साथ खुद के चौराहे परRegion .
+इस Region को निर्दिष्ट Region के साथ उसके प्रतिच्छेदन में अपडेट करता है।
 
 ```csharp
 public void Intersect(Region region)
@@ -79,12 +79,12 @@ public void Intersect(Region region)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| region | Region | Region इसके साथ प्रतिच्छेद करनाRegion. |
+| region | Region | इस Region के साथ प्रतिच्छेदन करने के लिए Region। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Region](../)
-* नाम स्थान [System.Drawing](../../region/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: EncoderParameters.EncoderParameters
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: EncoderParameters नर्मत. क एक नय उदहरण प्ररंभ करत हैEncoderParameters वर्ग जसमें नर्दष्ट संख्य ह सकत हैEncoderParameter वस्तुओं.
+title: "EncoderParameters.EncoderParameters"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "EncoderParameters कंस्ट्रक्टर। निर्दिष्ट संख्या में EncoderParameter ऑब्जेक्ट्स को समाहित कर सकने वाले EncoderParameters क्लास का नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.imaging/encoderparameters/encoderparameters/
 ---
 ## EncoderParameters(int) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`EncoderParameters`](../) वर्ग जिसमें निर्दिष्ट संख्या हो सकती हैEncoderParameter वस्तुओं.
+निर्दिष्ट संख्या में EncoderParameter ऑब्जेक्ट्स को समाहित कर सकने वाले [`EncoderParameters`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public EncoderParameters(int count)
@@ -16,28 +16,28 @@ public EncoderParameters(int count)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| count | Int32 | एक पूर्णांक जो की संख्या निर्दिष्ट करता हैEncoderParameterऑब्जेक्ट्स that EncoderParameters वस्तु समा सकती है। |
+| count | Int32 | एक पूर्णांक जो यह निर्दिष्ट करता है कि EncoderParameters ऑब्जेक्ट कितने EncoderParameter ऑब्जेक्ट्स को समाहित कर सकता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [EncoderParameters](../)
-* नाम स्थान [System.Drawing.Imaging](../../encoderparameters/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameters() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`EncoderParameters`](../) वर्ग जिसमें एक हो सकता हैEncoderParameter वस्तु.
+एक EncoderParameter ऑब्जेक्ट को समाहित कर सकने वाले [`EncoderParameters`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public EncoderParameters()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [EncoderParameters](../)
-* नाम स्थान [System.Drawing.Imaging](../../encoderparameters/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 

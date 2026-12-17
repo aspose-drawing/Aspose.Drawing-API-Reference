@@ -1,14 +1,14 @@
 ---
-title: Point.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point तरक. द क तुलन करत हैPoint objects. परणम नर्दष्ट करत है क क्य के मनX औरY गुण दनं में सेPoint वस्तुएं बरबर हैं
+title: "Point.op_Equality"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point विधि। दो Point ऑब्जेक्ट्स की तुलना करता है। परिणाम यह निर्दिष्ट करता है कि दो Point ऑब्जेक्ट्स की X और Y गुणों के मान समान हैं या नहीं"
 type: docs
 weight: 160
 url: /hi/net/system.drawing/point/op_equality/
 ---
 ## Point Equality operator
 
-दो की तुलना करता हैPoint objects. परिणाम निर्दिष्ट करता है कि क्या के मानX औरY गुण दोनों में सेPoint वस्तुएं बराबर हैं।
+दो Point ऑब्जेक्ट्स की तुलना करता है। परिणाम यह निर्दिष्ट करता है कि दो Point ऑब्जेक्ट्स की X और Y प्रॉपर्टी मान समान हैं या नहीं।
 
 ```csharp
 public static bool operator ==(Point left, Point right)
@@ -16,17 +16,17 @@ public static bool operator ==(Point left, Point right)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| left | Point | पहलाPoint तुलना करने के लिए। |
-| right | Point | दूसराPoint तुलना करने के लिए। |
+| बाएँ | Point | तुलना करने के लिए पहला Point। |
+| दाएँ | Point | तुलना करने के लिए दूसरा Point। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच है अगरX औरY का मान *left* और*right* बराबर हैं; अन्यथा झूठा।
+*left* और *right* के X और Y मान समान हों तो true; अन्यथा false।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: StringFormat.DigitSubstitutionLanguage
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: StringFormat संपत्त. उस भष क प्रप्त करत है जसक उपयग तब कय जत है जब स्थनय अंकं क पश्चम अंकं के लए प्रतस्थपत कय जत है
+title: "StringFormat.DigitSubstitutionLanguage"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "StringFormat प्रॉपर्टी। वह भाषा प्राप्त करता है जो स्थानीय अंकों को पश्चिमी अंकों से बदलने पर उपयोग की जाती है।"
 type: docs
 weight: 50
 url: /hi/net/system.drawing/stringformat/digitsubstitutionlanguage/
 ---
 ## StringFormat.DigitSubstitutionLanguage property
 
-उस भाषा को प्राप्त करता है जिसका उपयोग तब किया जाता है जब स्थानीय अंकों को पश्चिमी अंकों के लिए प्रतिस्थापित किया जाता है।
+स्थानीय अंकों को पश्चिमी अंकों से बदलते समय उपयोग की जाने वाली भाषा को प्राप्त करता है।
 
 ```csharp
 public int DigitSubstitutionLanguage { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक राष्ट्रीय भाषा समर्थन (एनएलएस) भाषा पहचानकर्ता जो उस भाषा की पहचान करता है जिसका उपयोग तब किया जाएगा जब स्थानीय अंकों को पश्चिमी अंकों के लिए प्रतिस्थापित किया जाएगा। आप पास कर सकते हैंLCID ए की संपत्तिCultureInfo ऑब्जेक्ट NLS भाषा पहचानकर्ता के रूप में। उदाहरण के लिए, मान लीजिए कि आप एक बनाते हैंCultureInfo a को स्ट्रिंग "ar-EG" पास करके ऑब्जेक्ट करेंCultureInfo निर्माता। अगर आप पास हो जाते हैंLCID उसमें से संपत्ति CultureInfo साथ में वस्तु।Traditional to [`SetDigitSubstitution`](../setdigitsubstitution/) विधि, तो प्रदर्शन समय पर अरबी-इंडिक अंकों को पश्चिमी अंकों के लिए प्रतिस्थापित किया जाएगा।
+एक National Language Support (NLS) भाषा पहचानकर्ता जो उस भाषा को पहचानता है जिसका उपयोग स्थानीय अंकों को पश्चिमी अंकों से बदलने पर किया जाएगा। आप एक CultureInfo ऑब्जेक्ट की LCID प्रॉपर्टी को NLS भाषा पहचानकर्ता के रूप में पास कर सकते हैं। उदाहरण के लिए, मान लीजिए आप एक CultureInfo ऑब्जेक्ट बनाते हैं और स्ट्रिंग \"ar-EG\" को CultureInfo कंस्ट्रक्टर में पास करते हैं। यदि आप उस CultureInfo ऑब्जेक्ट की LCID प्रॉपर्टी को Traditional के साथ [`SetDigitSubstitution`](../setdigitsubstitution/) मेथड में पास करते हैं, तो Arabic-Indic अंकों को प्रदर्शन समय पर पश्चिमी अंकों से बदल दिया जाएगा।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [StringFormat](../)
-* नाम स्थान [System.Drawing](../../stringformat/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

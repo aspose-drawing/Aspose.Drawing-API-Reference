@@ -1,14 +1,14 @@
 ---
-title: Image.SaveAdd
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Image तरक. छव में से कस एक क पछल कल में नर्दष्ट फ़इल य स्ट्रम में एक फ्रेम जड़त है ... वधयं क सहेजें
+title: "Image.SaveAdd"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Image मेथड। पहले किए गए कॉल में निर्दिष्ट फ़ाइल या स्ट्रीम में एक फ्रेम जोड़ता है, जो Image.Save... मेथड्स में से एक था। इस मेथड का उपयोग कई‑फ़्रेम इमेज से चयनित फ्रेम्स को दूसरे कई‑फ़्रेम इमेज में सहेजने के लिए करें।"
 type: docs
 weight: 270
 url: /hi/net/system.drawing/image/saveadd/
 ---
 ## SaveAdd(EncoderParameters) {#saveadd_1}
 
-छवि में से किसी एक को पिछली कॉल में निर्दिष्ट फ़ाइल या स्ट्रीम में एक फ्रेम जोड़ता है। (...) विधियों को सहेजें।
+पहले किए गए Image.Save(...) मेथड कॉल में निर्दिष्ट फ़ाइल या स्ट्रीम में एक फ्रेम जोड़ता है। इस विधि का उपयोग कई-फ़्रेम वाली image से चयनित फ्रेम को दूसरी कई-फ़्रेम वाली image में सहेजने के लिए करें।
 
 ```csharp
 public void SaveAdd(EncoderParameters encoderParams)
@@ -16,20 +16,20 @@ public void SaveAdd(EncoderParameters encoderParams)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| encoderParams | EncoderParameters | एकEncoderParameters जो छवि एन्कोडर द्वारा आवश्यक पैरामीटर रखता है जिसका उपयोग सेव-ऐड ऑपरेशन द्वारा किया जाता है। |
+| encoderParams | EncoderParameters | एक EncoderParameters जो उन पैरामीटर्स को रखता है जो इमेज एन्कोडर द्वारा save‑add ऑपरेशन में उपयोग किए जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SaveAdd(Image, EncoderParameters) {#saveadd}
 
-इमेज.सेव(...) विधियों में से किसी एक के पिछले कॉल में निर्दिष्ट फ़ाइल या स्ट्रीम में एक फ्रेम जोड़ता है।
+पहले किए गए Image.Save(...) मेथड कॉल में निर्दिष्ट फ़ाइल या स्ट्रीम में एक फ्रेम जोड़ता है।
 
 ```csharp
 public void SaveAdd(Image image, EncoderParameters encoderParams)
@@ -37,14 +37,14 @@ public void SaveAdd(Image image, EncoderParameters encoderParams)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| image | Image | एकImage जिसमें जोड़ने के लिए फ्रेम है। |
-| encoderParams | EncoderParameters | एकEncoderParameters जो सेव-ऐड ऑपरेशन द्वारा उपयोग किए जाने वाले छवि एन्कोडर द्वारा आवश्यक पैरामीटर रखता है। |
+| image | Image | एक Image जिसमें जोड़ने के लिए फ्रेम शामिल है। |
+| encoderParams | EncoderParameters | एक EncoderParameters जो उन पैरामीटर्स को रखता है जो इमेज एन्कोडर द्वारा save‑add ऑपरेशन में उपयोग किए जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
 * class [Image](../)
-* नाम स्थान [System.Drawing](../../image/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

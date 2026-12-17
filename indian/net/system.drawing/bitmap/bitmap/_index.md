@@ -1,14 +1,14 @@
 ---
-title: Bitmap.Bitmap
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap नर्मत. क एक नय उदहरण प्ररंभ करत हैBitmap नर्दष्ट आकर के सथ वर्ग
+title: "Bitmap.Bitmap"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap कंस्ट्रक्टर। निर्दिष्ट आकार के साथ Bitmap क्लास का नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/system.drawing/bitmap/bitmap/
 ---
 ## Bitmap(int, int) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../) निर्दिष्ट आकार के साथ वर्ग।
+निर्दिष्ट आकार के साथ [`Bitmap`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Bitmap(int width, int height)
@@ -16,24 +16,24 @@ public Bitmap(int width, int height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| width | Int32 | नए बिटमैप की चौड़ाई, पिक्सल में। |
-| height | Int32 | नए बिटमैप की ऊँचाई, पिक्सेल में। |
+| चौड़ाई | Int32 | नए Bitmap की चौड़ाई, पिक्सेल में। |
+| ऊँचाई | Int32 | नए Bitmap की ऊँचाई, पिक्सेल में। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-इस समय केवल समर्थित आंतरिक बिटमैप प्रारूप इसके समतुल्य है`PixelFormat.Format32bppPArgb` .
+वर्तमान में समर्थित एकमात्र आंतरिक bitmap फ़ॉर्मेट `PixelFormat.Format32bppPArgb` के बराबर है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string) {#constructor_8}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../) वर्ग निर्दिष्ट फ़ाइल से.
+निर्दिष्ट फ़ाइल से [`Bitmap`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Bitmap(string filename)
@@ -41,19 +41,19 @@ public Bitmap(string filename)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| filename | String | बिटमैप फ़ाइल का नाम। |
+| filename | String | bitmap फ़ाइल का नाम। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string, bool) {#constructor_9}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../) वर्ग निर्दिष्ट फ़ाइल से.
+निर्दिष्ट फ़ाइल से [`Bitmap`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Bitmap(string filename, bool useIcm)
@@ -61,20 +61,20 @@ public Bitmap(string filename, bool useIcm)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| filename | String | बिटमैप फ़ाइल का नाम। |
-| useIcm | Boolean | इसके लिए कलर करेक्शन का इस्तेमाल सही हैBitmap; अन्यथा झूठा। |
+| filename | String | bitmap फ़ाइल का नाम। |
+| useIcm | Boolean | true का उपयोग इस Bitmap के लिए रंग सुधार करने के लिए करें; अन्यथा, false। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream) {#constructor_6}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../) निर्दिष्ट डेटा स्ट्रीम से वर्ग।
+निर्दिष्ट डेटा स्ट्रीम से [`Bitmap`](../) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Bitmap(Stream stream)
@@ -82,19 +82,19 @@ public Bitmap(Stream stream)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | छवि लोड करने के लिए उपयोग की जाने वाली डेटा स्ट्रीम। |
+| stream | Stream | इमेज लोड करने के लिए उपयोग किया गया डेटा स्ट्रीम। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream, bool) {#constructor_7}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../) निर्दिष्ट डेटा स्ट्रीम से वर्ग।
+निर्दिष्ट डेटा स्ट्रीम से [`Bitmap`](../) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Bitmap(Stream stream, bool useIcm)
@@ -102,20 +102,20 @@ public Bitmap(Stream stream, bool useIcm)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | छवि लोड करने के लिए उपयोग की जाने वाली डेटा स्ट्रीम। |
-| useIcm | Boolean | `सत्य` इसके लिए कलर करेक्शन का इस्तेमाल करेंBitmap ; अन्यथा,`असत्य`. |
+| stream | Stream | इमेज लोड करने के लिए उपयोग किया गया डेटा स्ट्रीम। |
+| useIcm | Boolean | `true` का उपयोग इस Bitmap के लिए रंग सुधार करने के लिए करें; अन्यथा, `false`। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, PixelFormat) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../) वर्ग निर्दिष्ट आकार और प्रारूप के साथ।
+निर्दिष्ट आकार और फ़ॉर्मेट के साथ [`Bitmap`](../) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Bitmap(int width, int height, PixelFormat format)
@@ -123,22 +123,22 @@ public Bitmap(int width, int height, PixelFormat format)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| width | Int32 | नए की चौड़ाई, पिक्सल मेंBitmap. |
-| height | Int32 | नए की ऊँचाई, पिक्सेल मेंBitmap. |
-| format | PixelFormat | PixelFormat नए के लिए गणनाBitmap. |
+| चौड़ाई | Int32 | नए Bitmap की चौड़ाई, पिक्सेल में। |
+| ऊँचाई | Int32 | नए Bitmap की ऊँचाई, पिक्सेल में। |
+| फ़ॉर्मेट | PixelFormat | नए Bitmap के लिए PixelFormat एन्यूमरेशन। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, int, PixelFormat, int[]) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../) वर्ग निर्दिष्ट आकार और पिक्सेल डेटा के साथ।
+निर्दिष्ट आकार और पिक्सेल डेटा के साथ [`Bitmap`](../) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
@@ -146,24 +146,24 @@ public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| width | Int32 | नए की चौड़ाई, पिक्सल मेंBitmap. |
-| height | Int32 | नए की ऊँचाई, पिक्सेल मेंBitmap. |
-| stride | Int32 | एक स्कैन लाइन की शुरुआत और अगली के बीच बाइट ऑफ़सेट, चार का गुणक होना चाहिए। |
-| format | PixelFormat | PixelFormat नए के लिए गणनाBitmap. |
+| चौड़ाई | Int32 | नए Bitmap की चौड़ाई, पिक्सेल में। |
+| ऊँचाई | Int32 | नए Bitmap की ऊँचाई, पिक्सेल में। |
+| stride | Int32 | एक स्कैन लाइन की शुरुआत और अगली के बीच बाइट ऑफ़सेट, जो चार का गुणज होना चाहिए। |
+| फ़ॉर्मेट | PixelFormat | नए Bitmap के लिए PixelFormat एन्यूमरेशन। |
 | data | Int32[] | पिक्सेल डेटा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image) {#constructor_3}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../) वर्ग निर्दिष्ट मौजूदा छवि से.
+निर्दिष्ट मौजूदा इमेज से [`Bitmap`](../) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Bitmap(Image original)
@@ -171,20 +171,20 @@ public Bitmap(Image original)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| original | Image | Image जिससे नया बनाना हैBitmap. |
+| original | Image | इमेज जिससे नया Bitmap बनाया जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, Size) {#constructor_5}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../)निर्दिष्ट मौजूदा छवि से वर्ग, निर्दिष्ट आकार तक बढ़ाया गया।
+निर्दिष्ट मौजूदा इमेज से, निर्दिष्ट आकार में स्केल किया हुआ, [`Bitmap`](../) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Bitmap(Image original, Size newSize)
@@ -192,22 +192,22 @@ public Bitmap(Image original, Size newSize)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| original | Image | Image जिससे नया बनाना हैBitmap |
-| newSize | Size | Size संरचना जो नए के आकार का प्रतिनिधित्व करती हैBitmap. |
+| original | Image | इमेज जिससे नया Bitmap बनाया जाता है |
+| newSize | आकार | Size संरचना जो नए Bitmap का आकार दर्शाती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * struct [Size](../../size/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, int, int) {#constructor_4}
 
-का एक नया उदाहरण प्रारंभ करता है[`Bitmap`](../) निर्दिष्ट मौजूदा छवि से वर्ग, निर्दिष्ट आकार तक बढ़ाया गया।
+निर्दिष्ट मौजूदा इमेज से, निर्दिष्ट आकार में स्केल किया हुआ, [`Bitmap`](../) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Bitmap(Image original, int width, int height)
@@ -215,15 +215,15 @@ public Bitmap(Image original, int width, int height)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| original | Image | Image जिससे नया बनाना हैBitmap. |
-| width | Int32 | नए की चौड़ाई, पिक्सल मेंBitmap. |
-| height | Int32 | नए की ऊँचाई, पिक्सेल मेंBitmap. |
+| original | Image | इमेज जिससे नया Bitmap बनाया जाता है। |
+| चौड़ाई | Int32 | नए Bitmap की चौड़ाई, पिक्सेल में। |
+| ऊँचाई | Int32 | नए Bitmap की ऊँचाई, पिक्सेल में। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Image](../../image/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: GraphicsPath.Clone
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath तरक. वर्तमन पथ ऑब्जेक्ट क प्रतलप बनएँ
+title: "GraphicsPath.Clone"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath मेथड। वर्तमान पथ ऑब्जेक्ट की एक प्रति बनाता है।"
 type: docs
 weight: 210
 url: /hi/net/system.drawing.drawing2d/graphicspath/clone/
 ---
 ## GraphicsPath.Clone method
 
-वर्तमान पाथ ऑब्जेक्ट की प्रतिलिपि बनाएँ।
+वर्तमान पथ वस्तु की एक प्रति बनाएं।
 
 ```csharp
 public object Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-इसकी सटीक प्रति बनाता है[`GraphicsPath`](../).
+इस [`GraphicsPath`](../) की एक सटीक प्रति बनाता है।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
 | NotImplementedException | लागू नहीं किया गया। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Color.ToKnownColor
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Color तरक. ह जत हैKnownColor इसक मूल्यColor संरचन.
+title: "Color.ToKnownColor"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Color मेथड। इस Color स्ट्रक्चर का KnownColor मान प्राप्त करता है।"
 type: docs
 weight: 1610
 url: /hi/net/system.drawing/color/toknowncolor/
 ---
 ## Color.ToKnownColor method
 
-हो जाता है[`KnownColor`](../../knowncolor/) इसका मूल्यColor संरचना.
+इस Color स्ट्रक्चर का [`KnownColor`](../../knowncolor/) मान प्राप्त करता है।
 
 ```csharp
 public KnownColor ToKnownColor()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-का एक तत्व[`KnownColor`](../../knowncolor/) गणना, यदिColor का उपयोग करके पूर्वनिर्धारित रंग से बनाया गया हैString) विधि याFromKnownColor तरीका; अन्यथा, 0.
+यदि Color को पूर्वनिर्धारित रंग से String) मेथड या FromKnownColor मेथड का उपयोग करके बनाया गया हो, तो यह [`KnownColor`](../../knowncolor/) एनेमरेशन का एक तत्व है; अन्यथा, 0।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* नाम स्थान [System.Drawing](../../color/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

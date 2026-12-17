@@ -1,14 +1,14 @@
 ---
-title: Class FontCollection
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.Text.FontCollection कक्ष. स्थपत और नज फ़न्ट संग्रह के लए एक आधर वर्ग प्रदन करत है
+title: "क्लास FontCollection"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.Text.FontCollection क्लास। स्थापित और निजी फ़ॉन्ट संग्रहों के लिए एक बेस क्लास प्रदान करता है।"
 type: docs
-weight: 1190
+weight: 1150
 url: /hi/net/system.drawing.text/fontcollection/
 ---
 ## FontCollection class
 
-स्थापित और निजी फ़ॉन्ट संग्रह के लिए एक आधार वर्ग प्रदान करता है।
+स्थापित और निजी फ़ॉन्ट संग्रहों के लिए एक बेस क्लास प्रदान करता है।
 
 ```csharp
 public abstract class FontCollection : IDisposable
@@ -18,17 +18,17 @@ public abstract class FontCollection : IDisposable
 
 | नाम | विवरण |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | की सरणी प्राप्त करता हैFontFamily इससे जुड़ी वस्तुएंFontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | इस FontCollection से जुड़े FontFamily ऑब्जेक्ट्स की एरे प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | इसके द्वारा उपयोग किए गए सभी संसाधनों को जारी करता हैFontCollection . |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | इस FontCollection द्वारा उपयोग किए गए सभी संसाधनों को मुक्त करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing.Text](../../system.drawing.text/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

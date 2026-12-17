@@ -1,28 +1,28 @@
 ---
-title: FontCollection.Families
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontCollection संपत्त. क सरण प्रप्त करत हैFontFamily इससे जुड़ वस्तुएंFontCollection .
+title: "FontCollection.Families"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontCollection प्रॉपर्टी। इस FontCollection से जुड़े FontFamily ऑब्जेक्ट्स की एरे प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.text/fontcollection/families/
 ---
 ## FontCollection.Families property
 
-की सरणी प्राप्त करता हैFontFamily इससे जुड़ी वस्तुएंFontCollection .
+इस FontCollection से जुड़े FontFamily ऑब्जेक्ट्स की एरे प्राप्त करता है।
 
 ```csharp
 public FontFamily[] Families { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-की सरणीFontFamily वस्तुओं।
+FontFamily ऑब्जेक्ट्स की एक एरे।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * class [FontCollection](../)
-* नाम स्थान [System.Drawing.Text](../../fontcollection/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../fontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

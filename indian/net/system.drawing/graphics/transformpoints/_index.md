@@ -1,14 +1,14 @@
 ---
-title: Graphics.TransformPoints
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Graphics तरक. वर्तमन दुनय और इसके पृष्ठ परवर्तनं क उपयग करके एक समन्वय स्थन से दूसरे में बंदुओं क एक सरण क रूपंतरत करत हैGraphics .
+title: "Graphics.TransformPoints"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Graphics मेथड। इस Graphics के वर्तमान विश्व और पेज ट्रांसफ़ॉर्मेशन का उपयोग करके बिंदुओं की सरणी को एक कोऑर्डिनेट स्पेस से दूसरे में परिवर्तित करता है।"
 type: docs
 weight: 720
 url: /hi/net/system.drawing/graphics/transformpoints/
 ---
 ## TransformPoints(CoordinateSpace, CoordinateSpace, PointF[]) {#transformpoints}
 
-वर्तमान दुनिया और इसके पृष्ठ परिवर्तनों का उपयोग करके एक समन्वय स्थान से दूसरे में बिंदुओं की एक सरणी को रूपांतरित करता हैGraphics .
+इस Graphics के वर्तमान विश्व और पेज ट्रांसफ़ॉर्मेशन का उपयोग करके बिंदुओं की एक एरे को एक निर्देशांक स्थान से दूसरे में बदलता है।
 
 ```csharp
 public void TransformPoints(CoordinateSpace destSpace, CoordinateSpace srcSpace, PointF[] pts)
@@ -16,23 +16,23 @@ public void TransformPoints(CoordinateSpace destSpace, CoordinateSpace srcSpace,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| destSpace | CoordinateSpace | के सदस्य[`CoordinateSpace`](../../../system.drawing.drawing2d/coordinatespace/) गणना जो गंतव्य समन्वय स्थान निर्दिष्ट करती है। |
-| srcSpace | CoordinateSpace | के सदस्य[`CoordinateSpace`](../../../system.drawing.drawing2d/coordinatespace/) गणना जो स्रोत समन्वय स्थान को निर्दिष्ट करती है। |
-| pts | PointF[] | की श्रंखलाPointF संरचनाएं जो बदलने के लिए बिंदुओं का प्रतिनिधित्व करती हैं। |
+| destSpace | CoordinateSpace | गंतव्य कोऑर्डिनेट स्पेस को निर्दिष्ट करने वाले [`CoordinateSpace`](../../../system.drawing.drawing2d/coordinatespace/) एन्यूमरेशन का सदस्य। |
+| srcSpace | CoordinateSpace | स्रोत कोऑर्डिनेट स्पेस को निर्दिष्ट करने वाले [`CoordinateSpace`](../../../system.drawing.drawing2d/coordinatespace/) एन्यूमरेशन का सदस्य। |
+| pts | PointF[] | बिंदुओं को रूपांतरित करने के लिए प्रतिनिधित्व करने वाले PointF संरचनाओं की सरणी। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [CoordinateSpace](../../../system.drawing.drawing2d/coordinatespace/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TransformPoints(CoordinateSpace, CoordinateSpace, Point[]) {#transformpoints_1}
 
-वर्तमान दुनिया और इसके पृष्ठ परिवर्तनों का उपयोग करके एक समन्वय स्थान से दूसरे में बिंदुओं की एक सरणी को रूपांतरित करता हैGraphics .
+इस Graphics के वर्तमान विश्व और पेज ट्रांसफ़ॉर्मेशन का उपयोग करके बिंदुओं की एक एरे को एक निर्देशांक स्थान से दूसरे में बदलता है।
 
 ```csharp
 public void TransformPoints(CoordinateSpace destSpace, CoordinateSpace srcSpace, Point[] pts)
@@ -40,16 +40,16 @@ public void TransformPoints(CoordinateSpace destSpace, CoordinateSpace srcSpace,
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| destSpace | CoordinateSpace | के सदस्य[`CoordinateSpace`](../../../system.drawing.drawing2d/coordinatespace/) गणना जो गंतव्य समन्वय स्थान निर्दिष्ट करती है। |
-| srcSpace | CoordinateSpace | के सदस्य[`CoordinateSpace`](../../../system.drawing.drawing2d/coordinatespace/) गणना जो स्रोत समन्वय स्थान को निर्दिष्ट करती है। |
-| pts | Point[] | की श्रंखलाPoint संरचनाएं जो बदलने के लिए बिंदुओं का प्रतिनिधित्व करती हैं। |
+| destSpace | CoordinateSpace | गंतव्य कोऑर्डिनेट स्पेस को निर्दिष्ट करने वाले [`CoordinateSpace`](../../../system.drawing.drawing2d/coordinatespace/) एन्यूमरेशन का सदस्य। |
+| srcSpace | CoordinateSpace | स्रोत कोऑर्डिनेट स्पेस को निर्दिष्ट करने वाले [`CoordinateSpace`](../../../system.drawing.drawing2d/coordinatespace/) एन्यूमरेशन का सदस्य। |
+| pts | Point[] | बिंदुओं को रूपांतरित करने के लिए प्रतिनिधित्व करने वाले Point संरचनाओं की सरणी। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [CoordinateSpace](../../../system.drawing.drawing2d/coordinatespace/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* नाम स्थान [System.Drawing](../../graphics/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

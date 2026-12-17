@@ -1,14 +1,14 @@
 ---
-title: Bitmap.UnlockBits
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Bitmap तरक. इसे अनलक करत हैBitmap सस्टम मेमर से.
+title: "Bitmap.UnlockBits"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Bitmap मेथड। इस Bitmap को सिस्टम मेमोरी से अनलॉक करता है"
 type: docs
 weight: 210
 url: /hi/net/system.drawing/bitmap/unlockbits/
 ---
 ## Bitmap.UnlockBits method
 
-इसे अनलॉक करता हैBitmap सिस्टम मेमोरी से.
+इस `Bitmap` को सिस्टम मेमोरी से अनलॉक करता है।
 
 ```csharp
 public void UnlockBits(BitmapData bitmapData)
@@ -16,13 +16,13 @@ public void UnlockBits(BitmapData bitmapData)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| bitmapData | BitmapData | एBitmapData लॉक ऑपरेशन के बारे में जानकारी निर्दिष्ट करना। |
+| bitmapData | BitmapData | एक BitmapData जो लॉक ऑपरेशन के बारे में जानकारी निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [BitmapData](../../../system.drawing.imaging/bitmapdata/)
 * class [Bitmap](../)
-* नाम स्थान [System.Drawing](../../bitmap/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

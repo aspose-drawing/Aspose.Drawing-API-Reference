@@ -1,14 +1,14 @@
 ---
-title: ColorConverter.ConvertFrom
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: ColorConverter तरक. से परवर्तत हत है.
+title: "ColorConverter.ConvertFrom"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "ColorConverter मेथड। से परिवर्तित करता है"
 type: docs
 weight: 20
 url: /hi/net/system.drawing/colorconverter/convertfrom/
 ---
 ## ColorConverter.ConvertFrom method
 
-से परिवर्तित होता है.
+से परिवर्तित करता है।
 
 ```csharp
 public static object ConvertFrom(CultureInfo culture, object value)
@@ -16,21 +16,21 @@ public static object ConvertFrom(CultureInfo culture, object value)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| culture | CultureInfo | संस्कृति। |
-| value | Object | मूल्य। |
+| संस्कृति | CultureInfo | संस्कृति। |
+| value | Object | मान। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
 परिवर्तित रंग लौटाता है।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-तरीका आसान है..
+मेथड सरल किया गया है..
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ColorConverter](../)
-* नाम स्थान [System.Drawing](../../colorconverter/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colorconverter/)
+* assembly [Aspose.Drawing](../../../)
 
 

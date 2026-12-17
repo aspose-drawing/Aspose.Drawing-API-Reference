@@ -1,30 +1,30 @@
 ---
-title: GraphicsPath.GraphicsPath
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: GraphicsPath नर्मत. ग्रफ़क्सपथ क्लस के एक नए इंस्टेंस क वैकल्पक के फ़लमड मन के सथ आरंभ करत है
+title: "GraphicsPath.GraphicsPath"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "GraphicsPath कंस्ट्रक्टर। GraphicsPath क्लास का एक नया इंस्टेंस Alternate FillMode मान के साथ इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/graphicspath/graphicspath/
 ---
 ## GraphicsPath() {#constructor}
 
-ग्राफ़िक्सपाथ क्लास के एक नए इंस्टेंस को वैकल्पिक के फ़िलमोड मान के साथ आरंभ करता है।
+GraphicsPath क्लास का एक नया उदाहरण FillMode मान Alternate के साथ प्रारंभ करता है।
 
 ```csharp
 public GraphicsPath()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(FillMode) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`GraphicsPath`](../)निर्दिष्ट के साथ वर्गFillMode गणना.
+निर्दिष्ट FillMode एनेमरेशन के साथ [`GraphicsPath`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public GraphicsPath(FillMode fillMode)
@@ -32,20 +32,20 @@ public GraphicsPath(FillMode fillMode)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fillMode | FillMode | FillMode गणना जो यह निर्धारित करती है कि इसका आंतरिक कैसा हैGraphicsPath भरा है। |
+| fillMode | FillMode | FillMode एनेमरेशन जो निर्धारित करता है कि इस GraphicsPath का आंतरिक भाग कैसे भरा जाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[]) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`GraphicsPath`](../) निर्दिष्ट के साथ वर्ग[`PathPointType`](../../pathpointtype/) औरPointF सरणियाँ।
+निर्दिष्ट [`PathPointType`](../../pathpointtype/) और PointF एरेज़ के साथ [`GraphicsPath`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types)
@@ -53,25 +53,25 @@ public GraphicsPath(PointF[] pts, byte[] types)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pts | PointF[] | की सरणीPointF संरचनाएं जो इसे बनाने वाले बिंदुओं के निर्देशांक को परिभाषित करती हैं[`GraphicsPath`](../). |
-| types | Byte[] | की सरणी[`PathPointType`](../../pathpointtype/) गणना तत्व जो प्रत्येक संबंधित बिंदु के प्रकार को निर्दिष्ट करता है*pts* सरणी। |
+| pts | PointF[] | PointF स्ट्रक्चर्स का एक एरे जो उन बिंदुओं के निर्देशांक निर्धारित करता है जो इस [`GraphicsPath`](../) को बनाते हैं। |
+| types | Byte[] | एक एरे जिसमें [`PathPointType`](../../pathpointtype/) एनेमरेशन तत्व होते हैं जो *pts* एरे में प्रत्येक संबंधित बिंदु का प्रकार निर्दिष्ट करता है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि वास्तव में कुछ नहीं करती है। यह सिर्फ System.Drawing API. के साथ संगतता के लिए है
+यह मेथड वास्तव में कुछ नहीं करता। यह केवल System.Drawing API के साथ संगतता के लिए है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[]) {#constructor_4}
 
-का एक नया उदाहरण प्रारंभ करता है[`GraphicsPath`](../) निर्दिष्ट के साथ वर्ग[`PathPointType`](../../pathpointtype/) औरPoint सरणियाँ।
+निर्दिष्ट [`PathPointType`](../../pathpointtype/) और Point एरेज़ के साथ [`GraphicsPath`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types)
@@ -79,25 +79,25 @@ public GraphicsPath(Point[] pts, byte[] types)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pts | Point[] | की सरणीPoint संरचनाएं जो इसे बनाने वाले बिंदुओं के निर्देशांक को परिभाषित करती हैं[`GraphicsPath`](../). |
-| types | Byte[] | की सरणी[`PathPointType`](../../pathpointtype/) गणना तत्व जो प्रत्येक संबंधित बिंदु के प्रकार को निर्दिष्ट करता है*pts* सरणी। |
+| pts | Point[] | Point स्ट्रक्चर्स का एक एरे जो उन बिंदुओं के निर्देशांक निर्धारित करता है जो इस [`GraphicsPath`](../) को बनाते हैं। |
+| types | Byte[] | एक एरे जिसमें [`PathPointType`](../../pathpointtype/) एनेमरेशन तत्व होते हैं जो *pts* एरे में प्रत्येक संबंधित बिंदु का प्रकार निर्दिष्ट करता है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि वास्तव में कुछ नहीं करती है। यह सिर्फ System.Drawing API. के साथ संगतता के लिए है
+यह मेथड वास्तव में कुछ नहीं करता। यह केवल System.Drawing API के साथ संगतता के लिए है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[], FillMode) {#constructor_3}
 
-का एक नया उदाहरण प्रारंभ करता है[`GraphicsPath`](../) निर्दिष्ट के साथ वर्गPathPointType औरPointF सरणियों और निर्दिष्ट के साथFillMode गणना तत्व..
+निर्दिष्ट PathPointType और PointF एरेज़, तथा निर्दिष्ट FillMode एनेमरेशन तत्व के साथ [`GraphicsPath`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
@@ -105,23 +105,23 @@ public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pts | PointF[] | की सरणीPointF संरचनाएं जो इसे बनाने वाले बिंदुओं के निर्देशांक को परिभाषित करती हैंGraphicsPath. |
-| types | Byte[] | की सरणीPathPointType गणना तत्व जो pts सरणी में प्रत्येक संबंधित बिंदु के प्रकार को निर्दिष्ट करता है। |
-| fillMode | FillMode | एFillMode गणना जो निर्दिष्ट करती है कि इसमें आकृतियों का आंतरिक भाग कैसा हैGraphicsPath से भरा हुआ है। |
+| pts | PointF[] | PointF स्ट्रक्चर्स का एक एरे जो उन बिंदुओं के निर्देशांक निर्धारित करता है जो इस GraphicsPath को बनाते हैं। |
+| प्रकार | Byte[] | PathPointType एनेमरेशन तत्वों का एक एरे जो pts एरे में प्रत्येक संबंधित बिंदु का प्रकार निर्दिष्ट करता है। |
+| fillMode | FillMode | FillMode एनेमरेशन जो निर्धारित करता है कि इस GraphicsPath में आकारों के आंतरिक भाग कैसे भरे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [PointF](../../../system.drawing/pointf/)
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[], FillMode) {#constructor_5}
 
-का एक नया उदाहरण प्रारंभ करता है[`GraphicsPath`](../) निर्दिष्ट के साथ वर्गPathPointType औरPoint सरणियों और निर्दिष्ट के साथFillMode गणना तत्व..
+निर्दिष्ट PathPointType और Point एरेज़, तथा निर्दिष्ट FillMode एनेमरेशन तत्व के साथ [`GraphicsPath`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
@@ -129,16 +129,16 @@ public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pts | Point[] | की सरणीPoint संरचनाएं जो इसे बनाने वाले बिंदुओं के निर्देशांक को परिभाषित करती हैंGraphicsPath. |
-| types | Byte[] | की सरणीPathPointType गणना तत्व जो pts सरणी में प्रत्येक संबंधित बिंदु के प्रकार को निर्दिष्ट करता है। |
-| fillMode | FillMode | एFillMode गणना जो निर्दिष्ट करती है कि इसमें आकृतियों का आंतरिक भाग कैसा हैGraphicsPath से भरा हुआ है। |
+| pts | Point[] | Point स्ट्रक्चर्स का एक एरे जो उन बिंदुओं के निर्देशांक निर्धारित करता है जो इस GraphicsPath को बनाते हैं। |
+| प्रकार | Byte[] | PathPointType एनेमरेशन तत्वों का एक एरे जो pts एरे में प्रत्येक संबंधित बिंदु का प्रकार निर्दिष्ट करता है। |
+| fillMode | FillMode | FillMode एनेमरेशन जो निर्धारित करता है कि इस GraphicsPath में आकारों के आंतरिक भाग कैसे भरे जाते हैं। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../../system.drawing/point/)
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../graphicspath/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

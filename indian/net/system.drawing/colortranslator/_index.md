@@ -1,39 +1,39 @@
 ---
-title: Class ColorTranslator
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: System.Drawing.ColorTranslator कक्ष. GDI में और से रंगं क अनुवद करत हैColor संरचनएं इस वर्ग क इनहेरट नहं कय ज सकत.
+title: "क्लास ColorTranslator"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "System.Drawing.ColorTranslator क्लास। रंगों को GDI Color संरचनाओं में और उनसे अनुवादित करता है। इस क्लास को विरासत में नहीं लिया जा सकता।"
 type: docs
 weight: 100
 url: /hi/net/system.drawing/colortranslator/
 ---
 ## ColorTranslator class
 
-GDI+ में और से रंगों का अनुवाद करता हैColor संरचनाएं। इस वर्ग को इनहेरिट नहीं किया जा सकता.
+रंगों को GDI+ Color संरचनाओं में और उनसे अनुवादित करता है। यह क्लास विरासत में नहीं ली जा सकती।
 
 ```csharp
 public sealed class ColorTranslator
 ```
 
-## कंस्ट्रक्टर्स
+## निर्माता
 
 | नाम | विवरण |
 | --- | --- |
 | [ColorTranslator](colortranslator/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| static [FromHtml](../../system.drawing/colortranslator/fromhtml/)(string) | एक HTML रंग प्रतिनिधित्व का GDI+ में अनुवाद करता हैColor संरचना. |
-| static [FromOle](../../system.drawing/colortranslator/fromole/)(int) | एक OLE रंग मान का GDI+ में अनुवाद करता हैColor संरचना. |
-| static [FromWin32](../../system.drawing/colortranslator/fromwin32/)(int) | Windows रंग मान का GDI+ में अनुवाद करता हैColor संरचना. |
-| static [ToHtml](../../system.drawing/colortranslator/tohtml/)(Color) | निर्दिष्ट का अनुवाद करता हैColor एक HTML स्ट्रिंग रंग प्रतिनिधित्व के लिए संरचना. |
-| static [ToOle](../../system.drawing/colortranslator/toole/)(Color) | कनवर्ट करता है[`Color`](../color/) रंग की OLE प्रस्तुति के लिए संरचना. |
-| static [ToWin32](../../system.drawing/colortranslator/towin32/)(Color) | कनवर्ट करता है[`Color`](../color/) रंग की Win32 प्रस्तुति के लिए संरचना। |
+| static [FromHtml](../../system.drawing/colortranslator/fromhtml/)(string) | HTML रंग प्रतिनिधित्व को GDI+ Color संरचना में अनुवादित करता है। |
+| static [FromOle](../../system.drawing/colortranslator/fromole/)(int) | OLE रंग मान को GDI+ Color संरचना में अनुवादित करता है। |
+| static [FromWin32](../../system.drawing/colortranslator/fromwin32/)(int) | Windows रंग मान को GDI+ Color संरचना में अनुवादित करता है। |
+| static [ToHtml](../../system.drawing/colortranslator/tohtml/)(Color) | निर्दिष्ट Color संरचना को HTML स्ट्रिंग रंग प्रतिनिधित्व में अनुवादित करता है। |
+| static [ToOle](../../system.drawing/colortranslator/toole/)(Color) | [`Color`](../color/) संरचना को OLE रंग प्रस्तुति में परिवर्तित करता है। |
+| static [ToWin32](../../system.drawing/colortranslator/towin32/)(Color) | [`Color`](../color/) संरचना को Win32 रंग प्रस्तुति में परिवर्तित करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [System.Drawing](../../system.drawing/)
-* सभा [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

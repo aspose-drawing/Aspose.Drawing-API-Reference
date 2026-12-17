@@ -1,14 +1,14 @@
 ---
-title: HatchBrush.HatchBrush
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: HatchBrush नर्मत. क एक नय उदहरण प्ररंभ करत हैHatchBrushनर्दष्ट के सथ वर्गHatchStyle गणन और अग्रभूम रंग.
+title: "HatchBrush.HatchBrush"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "HatchBrush कंस्ट्रक्टर। निर्दिष्ट HatchStyle एनेमरेशन और अग्रभूमि रंग के साथ HatchBrush क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/system.drawing.drawing2d/hatchbrush/hatchbrush/
 ---
 ## HatchBrush(HatchStyle, Color) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`HatchBrush`](../)निर्दिष्ट के साथ वर्गHatchStyle गणना और अग्रभूमि रंग.
+निर्दिष्ट HatchStyle एनेमरेशन और अग्रभूमि रंग के साथ [`HatchBrush`](../) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public HatchBrush(HatchStyle hatchstyle, Color foreColor)
@@ -16,22 +16,22 @@ public HatchBrush(HatchStyle hatchstyle, Color foreColor)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| hatchstyle | HatchStyle | निम्न में से एकHatchStyle वे मान जो इसके द्वारा बनाए गए पैटर्न का प्रतिनिधित्व करते हैंHatchBrush. |
-| foreColor | Color | Colorसंरचना जो इसके द्वारा खींची गई रेखाओं के रंग का प्रतिनिधित्व करती हैHatchBrush. |
+| hatchstyle | HatchStyle | HatchStyle मानों में से एक जो इस HatchBrush द्वारा खींचे गए पैटर्न को दर्शाता है। |
+| foreColor | Color | Color संरचना जो इस HatchBrush द्वारा खींची गई लाइनों के रंग को दर्शाती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [HatchStyle](../../hatchstyle/)
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../hatchbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## HatchBrush(HatchStyle, Color, Color) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`HatchBrush`](../) वर्ग the निर्दिष्ट के साथHatchStyle गणना, अग्रभूमि रंग, और पृष्ठभूमि रंग.
+निर्दिष्ट HatchStyle enumeration, foreground color, और background color के साथ [`HatchBrush`](../) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public HatchBrush(HatchStyle hatchstyle, Color foreColor, Color backColor)
@@ -39,16 +39,16 @@ public HatchBrush(HatchStyle hatchstyle, Color foreColor, Color backColor)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| hatchstyle | HatchStyle | निम्न में से एकHatchStyle वे मान जो इसके द्वारा बनाए गए पैटर्न का प्रतिनिधित्व करते हैंHatchBrush. |
-| foreColor | Color | Color संरचना जो इसके द्वारा खींची गई रेखाओं के रंग का प्रतिनिधित्व करती है HatchBrush. |
-| backColor | Color | Color संरचना जो इसके द्वारा खींची गई रेखाओं के बीच रिक्त स्थान के रंग का प्रतिनिधित्व करती हैHatchBrush. |
+| hatchstyle | HatchStyle | HatchStyle मानों में से एक जो इस HatchBrush द्वारा खींचे गए पैटर्न को दर्शाता है। |
+| foreColor | Color | Color संरचना जो इस HatchBrush द्वारा खींची गई लाइनों के रंग को दर्शाती है। |
+| backColor | Color | यह Color संरचना उस रंग को दर्शाती है जो इस HatchBrush द्वारा खींची गई लाइनों के बीच के अंतराल के रंग को दर्शाती है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [HatchStyle](../../hatchstyle/)
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* नाम स्थान [System.Drawing.Drawing2D](../../hatchbrush/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

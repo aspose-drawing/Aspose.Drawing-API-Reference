@@ -1,27 +1,27 @@
 ---
-title: FrameDimension.ToString
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FrameDimension तरक. इसे परवर्तत करत हैFrameDimension मनवपठनय स्ट्रंग पर आपत्त.
+title: "FrameDimension.ToString"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FrameDimension मेथड। इस FrameDimension ऑब्जेक्ट को मानव-पठनीय स्ट्रिंग में परिवर्तित करता है"
 type: docs
 weight: 80
 url: /hi/net/system.drawing.imaging/framedimension/tostring/
 ---
 ## FrameDimension.ToString method
 
-इसे परिवर्तित करता हैFrameDimension मानव-पठनीय स्ट्रिंग पर आपत्ति.
+इस FrameDimension ऑब्जेक्ट को मानव-पठनीय स्ट्रिंग में परिवर्तित करता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक स्ट्रिंग जो इसका प्रतिनिधित्व करती हैFrameDimension वस्तु।
+एक स्ट्रिंग जो इस FrameDimension ऑब्जेक्ट का प्रतिनिधित्व करती है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [FrameDimension](../)
-* नाम स्थान [System.Drawing.Imaging](../../framedimension/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

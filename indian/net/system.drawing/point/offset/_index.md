@@ -1,14 +1,14 @@
 ---
-title: Point.Offset
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Point तरक. इसक अनुवद करत हैPoint नर्दष्ट रश से.
+title: "Point.Offset"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Point मेथड। निर्दिष्ट मात्रा द्वारा इस Point को स्थानांतरित करता है"
 type: docs
 weight: 130
 url: /hi/net/system.drawing/point/offset/
 ---
 ## Offset(int, int) {#offset}
 
-इसका अनुवाद करता हैPoint निर्दिष्ट राशि से.
+निर्दिष्ट मात्रा द्वारा इस Point को स्थानांतरित करता है।
 
 ```csharp
 public void Offset(int dx, int dy)
@@ -16,20 +16,20 @@ public void Offset(int dx, int dy)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| dx | Int32 | एक्स-निर्देशांक ऑफसेट करने के लिए राशि। |
-| dy | Int32 | वाई-निर्देशांक ऑफसेट करने के लिए राशि। |
+| dx | Int32 | x-coordinate को ऑफसेट करने की मात्रा। |
+| dy | Int32 | y-coordinate को ऑफसेट करने की मात्रा। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Offset(Point) {#offset_1}
 
-इसका अनुवाद करता हैPoint निर्दिष्ट द्वाराPoint .
+निर्दिष्ट Point द्वारा इस Point को स्थानांतरित करता है।
 
 ```csharp
 public void Offset(Point p)
@@ -37,12 +37,12 @@ public void Offset(Point p)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| p | Point | Point इसका इस्तेमाल कियाPoint. |
+| p | Point | इस Point को ऑफसेट करने के लिए उपयोग किया गया Point। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../)
-* नाम स्थान [System.Drawing](../../point/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

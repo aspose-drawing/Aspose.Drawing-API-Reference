@@ -1,28 +1,28 @@
 ---
-title: Pens.LightSalmon
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Pens संपत्त. हल्क समन मलत हैPen .
+title: "Pens.LightSalmon"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Pens प्रॉपर्टी. हल्का सैल्मन Pen प्राप्त करता है"
 type: docs
 weight: 710
 url: /hi/net/system.drawing/pens/lightsalmon/
 ---
 ## Pens.LightSalmon property
 
-हल्का सामन मिलता हैPen .
+लाइट सैल्मन पेन प्राप्त करता है.
 
 ```csharp
 public static Pen LightSalmon { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-हल्का सामनPen .
+यह हल्का सैल्मन Pen.
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* नाम स्थान [System.Drawing](../../pens/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

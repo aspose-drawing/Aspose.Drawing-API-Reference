@@ -1,14 +1,14 @@
 ---
-title: Size.op_Explicit
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: Size तरक. नर्दष्ट क परवर्तत करत हैSize एक के लएPoint .
+title: "Size.op_Explicit"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "Size मेथड। निर्दिष्ट Size को Point में बदलता है।"
 type: docs
 weight: 170
 url: /hi/net/system.drawing/size/op_explicit/
 ---
 ## Size Explicit operator
 
-निर्दिष्ट को परिवर्तित करता हैSize एक के लिएPoint .
+निर्दिष्ट Size को एक Point में परिवर्तित करता है।
 
 ```csharp
 public static explicit operator Point(Size size)
@@ -16,17 +16,17 @@ public static explicit operator Point(Size size)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| size | Size | Size रूपान्तरण करने के लिए। |
+| आकार | आकार | परिवर्तित करने के लिए Size। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-Point संरचना जिसमें यह ऑपरेटर परिवर्तित होता है।
+वह Point संरचना, जिसमें यह ऑपरेटर बदलता है।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * struct [Point](../../point/)
 * struct [Size](../)
-* नाम स्थान [System.Drawing](../../size/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetLineSpacing
-second_title: .NET API संदर्भ के लिए Aspose.Drawing
-description: FontFamily तरक. क डज़इन इकइयं में पंक्त रक्त लटत हैFontFamily नर्दष्ट शैल क पंक्त रक्त पठ क द लगतर पंक्तयं क आधर रेखओं के बच क ऊर्ध्वधर दूर है
+title: "FontFamily.GetLineSpacing"
+second_title: "Aspose.Drawing के लिए .NET API संदर्भ"
+description: "FontFamily मेथड. निर्दिष्ट शैली के FontFamily की डिज़ाइन इकाइयों में लाइन स्पेसिंग लौटाता है। लाइन स्पेसिंग दो क्रमिक टेक्स्ट लाइनों की बेस लाइनों के बीच लंबवत दूरी है।"
 type: docs
 weight: 120
 url: /hi/net/system.drawing/fontfamily/getlinespacing/
 ---
 ## FontFamily.GetLineSpacing method
 
-की डिज़ाइन इकाइयों में, पंक्ति रिक्ति लौटाता हैFontFamily निर्दिष्ट शैली का। पंक्ति रिक्ति पाठ की दो लगातार पंक्तियों की आधार रेखाओं के बीच की ऊर्ध्वाधर दूरी है।
+निर्दिष्ट शैली की FontFamily का लाइन स्पेसिंग, डिज़ाइन इकाइयों में, लौटाता है। लाइन स्पेसिंग दो क्रमिक टेक्स्ट लाइनों की बेस लाइनों के बीच की ऊर्ध्वाधर दूरी है।
 
 ```csharp
 public int GetLineSpacing(FontStyle style)
@@ -16,17 +16,17 @@ public int GetLineSpacing(FontStyle style)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| style | FontStyle | FontStyle लगा देना। |
+| style | FontStyle | लागू करने के लिए FontStyle। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-पाठ की लगातार दो पंक्तियों के बीच की दूरी।
+दो क्रमिक टेक्स्ट लाइनों के बीच की दूरी।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* नाम स्थान [System.Drawing](../../fontfamily/)
-* सभा [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 
