@@ -1,0 +1,37 @@
+---
+title: "Aufzählung StringFormatFlags"
+second_title: "Aspose.Drawing für .NET API-Referenz"
+description: "Aspose.Drawing.StringFormatFlags Aufzählung. Gibt die Anzeige- und Layoutinformationen für Textzeichenketten an."
+type: docs
+weight: 1100
+url: /de/net/aspose.drawing/stringformatflags/
+---
+## StringFormatFlags enumeration
+
+Gibt die Anzeige- und Layoutinformationen für Textzeichenketten an.
+
+```csharp
+[Flags]
+public enum StringFormatFlags
+```
+
+### Werte
+
+| Name | Wert | Beschreibung |
+| --- | --- | --- |
+| DirectionRightToLeft | `1` | Text wird von rechts nach links angezeigt. |
+| DirectionVertical | `2` | Text ist vertikal ausgerichtet. |
+| FitBlackBox | `4` | Teile von Zeichen dürfen über das Layoutrechteck der Zeichenkette hinausragen. Standardmäßig werden Zeichen neu positioniert, um ein Überragen zu vermeiden. |
+| DisplayFormatControl | `20` | Steuerzeichen wie das Links‑nach‑Rechts‑Markierungszeichen werden in der Ausgabe mit einem repräsentativen Glyphen angezeigt. |
+| NoFontFallback | `400` | Das Ausweichen auf alternative Schriftarten für Zeichen, die in der angeforderten Schriftart nicht unterstützt werden, ist deaktiviert. Fehlende Zeichen werden mit dem fehlenden Glyphen der Schriftart angezeigt, üblicherweise ein offenes Quadrat. |
+| MeasureTrailingSpaces | `800` | Beinhaltet das nachfolgende Leerzeichen am Ende jeder Zeile. Standardmäßig schließt das von der MeasureString‑Methode zurückgegebene Begrenzungsrechteck das Leerzeichen am Zeilenende aus. Setzen Sie dieses Flag, um dieses Leerzeichen in die Messung einzubeziehen. |
+| NoWrap | `1000` | Der Zeilenumbruch zwischen Zeilen beim Formatieren innerhalb eines Rechtecks ist deaktiviert. Dieses Flag wird impliziert, wenn anstelle eines Rechtecks ein Punkt übergeben wird oder wenn das angegebene Rechteck eine Zeilenlänge von Null hat. |
+| LineLimit | `2000` | Nur ganze Zeilen werden im Formatierungsrechteck angeordnet. Standardmäßig wird das Layout bis zum Ende des Textes fortgesetzt, oder bis keine weiteren Zeilen mehr sichtbar sind aufgrund des Abschneidens, je nachdem, was zuerst eintritt. Beachten Sie, dass die Standardeinstellungen zulassen, dass die letzte Zeile teilweise von einem Formatierungsrechteck verdeckt wird, das kein ganzzahliges Vielfaches der Zeilenhöhe ist. Um sicherzustellen, dass nur ganze Zeilen angezeigt werden, geben Sie diesen Wert an und achten Sie darauf, ein Formatierungsrechteck bereitzustellen, das mindestens so hoch ist wie die Höhe einer Zeile. |
+| NoClip | `4000` | Überstehende Teile von Glyphen und nicht umbrochener Text, die außerhalb des Formatierungsrechtecks reichen, dürfen angezeigt werden. Standardmäßig werden alle Texte und Glyphen‑Teile, die außerhalb des Formatierungsrechtecks liegen, abgeschnitten. |
+
+### Siehe auch
+
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
+
+
