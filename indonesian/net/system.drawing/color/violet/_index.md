@@ -1,27 +1,27 @@
 ---
-title: Color.Violet
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFEE82EE.
+title: "Color.Violet"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang didefinisikan sistem yang memiliki nilai ARGB FFEE82EE"
 type: docs
 weight: 1360
 url: /id/net/system.drawing/color/violet/
 ---
 ## Color.Violet property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFEE82EE.
+Mendapatkan warna yang didefinisikan sistem yang memiliki nilai ARGB #FFEE82EE.
 
 ```csharp
 public static Color Violet { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

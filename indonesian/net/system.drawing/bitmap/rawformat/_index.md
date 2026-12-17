@@ -1,28 +1,28 @@
 ---
-title: Bitmap.RawFormat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap Properti. Mendapat format file iniImage .
+title: "Bitmap.RawFormat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Bitmap. Mendapatkan format file dari Image ini"
 type: docs
 weight: 80
 url: /id/net/system.drawing/bitmap/rawformat/
 ---
 ## Bitmap.RawFormat property
 
-Mendapat format file iniImage .
+Mendapatkan format file dari Image ini.
 
 ```csharp
 public override ImageFormat RawFormat { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuImageFormat yang mewakili format file iniImage.
+ImageFormat yang mewakili format file dari Image ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../../../system.drawing.imaging/imageformat/)
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

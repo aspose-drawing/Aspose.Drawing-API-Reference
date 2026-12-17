@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Inequality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. Menguji apakah duaSizeF strukturnya berbeda.
+title: "SizeF.op_Inequality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Menguji apakah dua struktur SizeF berbeda"
 type: docs
 weight: 170
 url: /id/net/system.drawing/sizef/op_inequality/
 ---
 ## SizeF Inequality operator
 
-Menguji apakah duaSizeF strukturnya berbeda.
+Menguji apakah dua struktur SizeF berbeda.
 
 ```csharp
 public static bool operator !=(SizeF sz1, SizeF sz2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sz1 | SizeF | ItuSizeF struktur di sebelah kiri operator pertidaksamaan. |
-| sz2 | SizeF | ItuSizeF struktur di sebelah kanan operator pertidaksamaan. |
+| sz1 | SizeF | Struktur SizeF di sebelah kiri operator ketidaksamaan. |
+| sz2 | SizeF | Struktur SizeF di sebelah kanan operator ketidaksamaan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Operator ini mengembalikan true jika*sz1* Dan*sz2* differ lebar atau tinggi; salah jika*sz1* Dan*sz2* adalah sama.
+Operator ini mengembalikan true jika *sz1* dan *sz2* berbeda baik dalam lebar maupun tinggi; false jika *sz1* dan *sz2* sama.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Aspose.Drawing.Metered kelas. Menyediakan metode untuk menyetel kunci terukur.
+title: "Kelas Metered"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Aspose.Drawing.Metered class. Menyediakan metode untuk mengatur kunci bermeter"
 type: docs
-weight: 20
+weight: 870
 url: /id/net/aspose.drawing/metered/
 ---
 ## Metered class
 
-Menyediakan metode untuk menyetel kunci terukur.
+Menyediakan metode untuk mengatur kunci bermeter.
 
 ```csharp
 public sealed class Metered : IDisposable
@@ -16,22 +16,22 @@ public sealed class Metered : IDisposable
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Metered](metered/)() | Menginisialisasi instance baru dari`Metered` kelas. |
+| [Metered](metered/)() | Menginisialisasi sebuah instance baru dari kelas `Metered`. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Dispose](../../aspose.drawing/metered/dispose/)() | Melakukan tugas yang ditentukan aplikasi terkait dengan membebaskan, melepaskan, atau menyetel ulang sumber daya yang tidak dikelola. |
-| [SetMeteredKey](../../aspose.drawing/metered/setmeteredkey/)(string, string) | Menetapkan kunci publik dan pribadi terukur |
-| static [GetConsumptionCredit](../../aspose.drawing/metered/getconsumptioncredit/)() | Mendapat kredit konsumsi. |
-| static [GetConsumptionQuantity](../../aspose.drawing/metered/getconsumptionquantity/)() | Mendapat ukuran file konsumsi. |
+| [Dispose](../../aspose.drawing/metered/dispose/)() | Melakukan tugas yang ditentukan aplikasi terkait dengan membebaskan, melepaskan, atau mereset sumber daya yang tidak dikelola. |
+| [SetMeteredKey](../../aspose.drawing/metered/setmeteredkey/)(string, string) | Mengatur kunci publik dan privat yang bermeter. |
+| static [GetConsumptionCredit](../../aspose.drawing/metered/getconsumptioncredit/)() | Mendapatkan kredit konsumsi. |
+| static [GetConsumptionQuantity](../../aspose.drawing/metered/getconsumptionquantity/)() | Mendapatkan ukuran file konsumsi. |
 
-### Contoh
+## Contoh
 
-Dalam contoh ini, upaya akan dilakukan untuk menyetel kunci publik dan pribadi terukur
+Dalam contoh ini, akan dicoba untuk mengatur kunci publik dan privat yang bermeter.
 
 ```csharp
 [C#]
@@ -53,9 +53,9 @@ Metered matered = new Metered();
 matered.setMeteredKey("PublicKey", "PrivateKey");
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Drawing](../../aspose.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
 
 

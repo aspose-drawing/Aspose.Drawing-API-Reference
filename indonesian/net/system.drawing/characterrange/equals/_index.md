@@ -1,31 +1,31 @@
 ---
-title: CharacterRange.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: CharacterRange metode. Mendapat nilai yang menunjukkan apakah objek ini setara dengan objek yang ditentukan.
+title: "CharacterRange.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode CharacterRange. Mendapatkan nilai yang menunjukkan apakah objek ini setara dengan objek yang ditentukan"
 type: docs
 weight: 40
 url: /id/net/system.drawing/characterrange/equals/
 ---
 ## CharacterRange.Equals method
 
-Mendapat nilai yang menunjukkan apakah objek ini setara dengan objek yang ditentukan.
+Mendapatkan nilai yang menunjukkan apakah objek ini setara dengan objek yang ditentukan.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| obj | Object | Objek untuk dibandingkan untuk kesetaraan .. |
+| obj | Object | Objek yang akan dibandingkan untuk kesetaraan.. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` untuk menunjukkan objek yang ditentukan adalah instance dengan nilai First dan Length yang sama dengan instance ini; jika tidak,`PALSU` .
+`true` untuk menunjukkan objek yang ditentukan adalah sebuah instance dengan nilai First dan Length yang sama dengan instance ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [CharacterRange](../)
-* ruang nama [System.Drawing](../../characterrange/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

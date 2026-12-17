@@ -1,31 +1,31 @@
 ---
-title: FontFamily.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily metode. Menunjukkan apakah objek yang ditentukan adalah aFontFamily dan identik dengan iniFontFamily .
+title: "FontFamily.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode FontFamily. Menunjukkan apakah objek yang ditentukan adalah FontFamily dan identik dengan FontFamily ini"
 type: docs
 weight: 70
 url: /id/net/system.drawing/fontfamily/equals/
 ---
 ## FontFamily.Equals method
 
-Menunjukkan apakah objek yang ditentukan adalah aFontFamily dan identik dengan iniFontFamily .
+Menunjukkan apakah objek yang ditentukan adalah FontFamily dan identik dengan FontFamily ini.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | obj | Object | Objek yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika*obj* adalahFontFamily dan identik dengan iniFontFamily ; jika tidak,`PALSU` .
+`true` jika *obj* adalah FontFamily dan identik dengan FontFamily ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

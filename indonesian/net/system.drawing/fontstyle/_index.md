@@ -1,9 +1,9 @@
 ---
-title: Enum FontStyle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.FontStyle enum. Menentukan informasi gaya yang diterapkan pada teks.
+title: "Enum FontStyle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Enum System.Drawing.FontStyle. Menentukan informasi gaya yang diterapkan pada teks"
 type: docs
-weight: 520
+weight: 510
 url: /id/net/system.drawing/fontstyle/
 ---
 ## FontStyle enumeration
@@ -17,17 +17,17 @@ public enum FontStyle
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
 | Regular | `0` | Teks normal. |
 | Bold | `1` | Teks tebal. |
 | Italic | `2` | Teks miring. |
 | Underline | `4` | Teks bergaris bawah. |
-| Strikeout | `8` | Teks dengan garis di tengah. |
+| Strikeout | `8` | Teks dengan garis melalui tengah. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

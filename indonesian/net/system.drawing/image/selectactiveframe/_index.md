@@ -1,33 +1,33 @@
 ---
-title: Image.SelectActiveFrame
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Memilih bingkai yang ditentukan oleh dimensi dan indeks.
+title: "Image.SelectActiveFrame"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Image. Memilih frame yang ditentukan oleh dimensi dan indeks."
 type: docs
 weight: 280
 url: /id/net/system.drawing/image/selectactiveframe/
 ---
 ## Image.SelectActiveFrame method
 
-Memilih bingkai yang ditentukan oleh dimensi dan indeks.
+Memilih frame yang ditentukan oleh dimensi dan indeks.
 
 ```csharp
 public int SelectActiveFrame(FrameDimension dimension, int frameIndex)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dimension | FrameDimension | AFrameDimension yang menentukan identitas jenis dimensi. |
-| frameIndex | Int32 | Indeks bingkai aktif. |
+| dimension | FrameDimension | Sebuah FrameDimension yang menentukan identitas tipe dimensi. |
+| frameIndex | Int32 | Indeks dari frame yang aktif. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Selalu mengembalikan 0.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FrameDimension](../../../system.drawing.imaging/framedimension/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

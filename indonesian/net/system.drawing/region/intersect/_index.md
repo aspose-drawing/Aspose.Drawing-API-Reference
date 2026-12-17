@@ -1,90 +1,90 @@
 ---
-title: Region.Intersect
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Memperbarui iniRegion ke persimpangan dirinya sendiri dengan yang ditentukan RectangleF struktur.
+title: "Region.Intersect"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Memperbarui Region ini menjadi irisan dirinya dengan struktur RectangleF yang ditentukan"
 type: docs
 weight: 100
 url: /id/net/system.drawing/region/intersect/
 ---
 ## Intersect(RectangleF) {#intersect_2}
 
-Memperbarui iniRegion ke persimpangan dirinya sendiri dengan yang ditentukan RectangleF struktur.
+Memperbarui Region ini menjadi irisan dirinya dengan struktur RectangleF yang ditentukan.
 
 ```csharp
 public void Intersect(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ItuRectangleF struktur untuk bersinggungan dengan iniRegion. |
+| rect | RectangleF | Struktur RectangleF untuk diiris dengan Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Rectangle) {#intersect_1}
 
-Memperbarui iniRegion ke persimpangan dirinya dengan yang ditentukanRectangle struktur.
+Memperbarui Region ini menjadi irisan dirinya dengan struktur Rectangle yang ditentukan.
 
 ```csharp
 public void Intersect(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ItuRectangle struktur untuk bersinggungan dengan iniRegion. |
+| rect | Rectangle | Struktur Rectangle untuk diiris dengan Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(GraphicsPath) {#intersect}
 
-Memperbarui iniRegion ke persimpangan dirinya dengan yang ditentukanGraphicsPath .
+Memperbarui Region ini menjadi irisan dirinya dengan GraphicsPath yang ditentukan.
 
 ```csharp
 public void Intersect(GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | ItuGraphicsPath untuk bersinggungan dengan iniRegion. |
+| path | GraphicsPath | GraphicsPath untuk diiris dengan Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Region) {#intersect_3}
 
-Memperbarui iniRegion ke persimpangan dirinya dengan yang ditentukanRegion .
+Memperbarui Region ini menjadi irisan dirinya dengan Region yang ditentukan.
 
 ```csharp
 public void Intersect(Region region)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| region | Region | ItuRegion untuk bersinggungan dengan iniRegion. |
+| region | Region | Region untuk diiris dengan Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

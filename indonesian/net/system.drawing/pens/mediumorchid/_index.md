@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumOrchid
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat anggrek sedangPen .
+title: "Pens.MediumOrchid"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna anggrek sedang."
 type: docs
 weight: 840
 url: /id/net/system.drawing/pens/mediumorchid/
 ---
 ## Pens.MediumOrchid property
 
-Mendapat anggrek sedangPen .
+Mendapatkan Pen medium orchid.
 
 ```csharp
 public static Pen MediumOrchid { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Anggrek sedangPen .
+Pen anggrek sedang.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

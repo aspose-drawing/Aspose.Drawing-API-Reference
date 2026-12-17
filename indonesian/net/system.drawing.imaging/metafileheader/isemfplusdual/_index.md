@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmfPlusDual
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader metode. Mengembalikan nilai yang menunjukkan apakah terkaitMetafile dalam format metafile Dual yang disempurnakan. Format ini mendukung format plus dan disempurnakan.
+title: "MetafileHeader.IsEmfPlusDual"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode MetafileHeader. Mengembalikan nilai yang menunjukkan apakah Metafile yang terkait berada dalam format Dual enhanced metafile. Format ini mendukung baik format enhanced maupun enhanced plus."
 type: docs
 weight: 150
 url: /id/net/system.drawing.imaging/metafileheader/isemfplusdual/
 ---
 ## MetafileHeader.IsEmfPlusDual method
 
-Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../../metafile/) dalam format metafile Dual yang disempurnakan. Format ini mendukung format plus dan disempurnakan.
+Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../../metafile/) yang terkait berada dalam format Dual enhanced metafile. Format ini mendukung baik format enhanced maupun enhanced plus.
 
 ```csharp
 public bool IsEmfPlusDual()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika dikaitkan[`Metafile`](../../metafile/) dalam format metafile Ganda yang disempurnakan; jika tidak, salah.
+True jika [`Metafile`](../../metafile/) yang terkait berada dalam format Dual enhanced metafile; lainnya, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

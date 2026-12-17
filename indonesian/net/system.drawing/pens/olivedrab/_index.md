@@ -1,28 +1,28 @@
 ---
-title: Pens.OliveDrab
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat zaitun menjemukanPen .
+title: "Pens.OliveDrab"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen olive drab"
 type: docs
 weight: 990
 url: /id/net/system.drawing/pens/olivedrab/
 ---
 ## Pens.OliveDrab property
 
-Mendapat zaitun menjemukanPen .
+Mendapatkan Pen zaitun kusam.
 
 ```csharp
 public static Pen OliveDrab { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Zaitun menjemukanPen .
+Pen olive drab.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

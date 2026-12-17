@@ -1,23 +1,23 @@
 ---
-title: ImageCodecInfo.FormatID
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageCodecInfo Properti. Mendapat atau menyetel aGuid struktur yang berisi GUID yang mengidentifikasi format codec.
+title: "ImageCodecInfo.FormatID"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ImageCodecInfo. Mendapatkan atau mengatur struktur Guid yang berisi GUID yang mengidentifikasi format codec."
 type: docs
 weight: 50
 url: /id/net/system.drawing.imaging/imagecodecinfo/formatid/
 ---
 ## ImageCodecInfo.FormatID property
 
-Mendapat atau menyetel aGuid struktur yang berisi GUID yang mengidentifikasi format codec.
+Mendapatkan atau mengatur struktur Guid yang berisi GUID yang mengidentifikasi format codec.
 
 ```csharp
 public Guid FormatID { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageCodecInfo](../)
-* ruang nama [System.Drawing.Imaging](../../imagecodecinfo/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

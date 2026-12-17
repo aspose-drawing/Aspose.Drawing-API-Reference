@@ -1,23 +1,23 @@
 ---
-title: ImageAttributes.ImageAttributes
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes konstruktor. Menginisialisasi instance baru dariImageAttributes kelas.
+title: "ImageAttributes.ImageAttributes"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor ImageAttributes. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/imageattributes/imageattributes/
 ---
 ## ImageAttributes constructor
 
-Menginisialisasi instance baru dari[`ImageAttributes`](../) kelas.
+Konstruktor default.
 
 ```csharp
 public ImageAttributes()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

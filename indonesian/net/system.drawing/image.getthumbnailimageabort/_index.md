@@ -1,27 +1,27 @@
 ---
-title: Delegate Image.GetThumbnailImageAbort
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Menyediakan metode callback untuk menentukan kapanGetThumbnailImage metode harus membatalkan eksekusi sebelum waktunya.
+title: "Delegate Image.GetThumbnailImageAbort"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Menyediakan metode callback untuk menentukan kapan metode GetThumbnailImage harus membatalkan eksekusi secara prematur."
 type: docs
-weight: 590
+weight: 580
 url: /id/net/system.drawing/image.getthumbnailimageabort/
 ---
 ## Image.GetThumbnailImageAbort delegate
 
-Menyediakan metode callback untuk menentukan kapan[`GetThumbnailImage`](../image/getthumbnailimage/) metode harus membatalkan eksekusi sebelum waktunya.
+Menyediakan metode callback untuk menentukan kapan metode [`GetThumbnailImage`](../image/getthumbnailimage/) harus membatalkan eksekusi secara prematur.
 
 ```csharp
 public delegate bool GetThumbnailImageAbort();
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan true jika memutuskan bahwa[`GetThumbnailImage`](../image/getthumbnailimage/) metode harus menghentikan eksekusi sebelum waktunya; jika tidak, ia mengembalikan false.
+Metode ini mengembalikan true jika memutuskan bahwa metode [`GetThumbnailImage`](../image/getthumbnailimage/) harus menghentikan eksekusi secara prematur; jika tidak, mengembalikan false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../image/)
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

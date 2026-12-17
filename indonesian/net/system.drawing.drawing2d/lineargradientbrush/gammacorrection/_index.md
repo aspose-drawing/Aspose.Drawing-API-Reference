@@ -1,23 +1,23 @@
 ---
-title: LinearGradientBrush.GammaCorrection
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush Properti. Mendapat atau menetapkan nilai yang menunjukkan apakah koreksi gamma diaktifkan untuk iniLinearGradientBrush .
+title: "LinearGradientBrush.GammaCorrection"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti LinearGradientBrush. Mendapatkan atau mengatur nilai yang menunjukkan apakah koreksi gamma diaktifkan untuk LinearGradientBrush ini."
 type: docs
 weight: 30
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/gammacorrection/
 ---
 ## LinearGradientBrush.GammaCorrection property
 
-Mendapat atau menetapkan nilai yang menunjukkan apakah koreksi gamma diaktifkan untuk iniLinearGradientBrush .
+Mendapatkan atau mengatur nilai yang menunjukkan apakah koreksi gamma diaktifkan untuk LinearGradientBrush ini.
 
 ```csharp
 public bool GammaCorrection { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

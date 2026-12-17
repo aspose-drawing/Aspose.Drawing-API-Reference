@@ -1,28 +1,28 @@
 ---
-title: Pens.SeaGreen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Menghijaukan lautPen .
+title: "Pens.SeaGreen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna hijau laut."
 type: docs
 weight: 1200
 url: /id/net/system.drawing/pens/seagreen/
 ---
 ## Pens.SeaGreen property
 
-Menghijaukan lautPen .
+Mendapatkan Pen berwarna hijau laut.
 
 ```csharp
 public static Pen SeaGreen { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Laut hijauPen .
+Pen hijau laut.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

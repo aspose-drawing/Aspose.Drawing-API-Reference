@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.EmfPlusHeaderSize
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader Properti. Mendapat ukuran dalam byte dari metafile yang ditingkatkan plus file header.
+title: "MetafileHeader.EmfPlusHeaderSize"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetafileHeader. Mendapatkan ukuran dalam byte dari file header metafile yang ditingkatkan plus."
 type: docs
 weight: 40
 url: /id/net/system.drawing.imaging/metafileheader/emfplusheadersize/
 ---
 ## MetafileHeader.EmfPlusHeaderSize property
 
-Mendapat ukuran, dalam byte, dari metafile yang ditingkatkan plus file header.
+Mendapatkan ukuran, dalam byte, dari metafile yang ditingkatkan beserta file header.
 
 ```csharp
 public int EmfPlusHeaderSize { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

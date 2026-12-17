@@ -1,23 +1,23 @@
 ---
-title: Image.HorizontalResolution
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapat resolusi horizontal dalam piksel per inci dari iniImage .
+title: "Image.HorizontalResolution"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mendapatkan resolusi horizontal dalam piksel per inci dari Image ini."
 type: docs
 weight: 70
 url: /id/net/system.drawing/image/horizontalresolution/
 ---
 ## Image.HorizontalResolution property
 
-Mendapat resolusi horizontal, dalam piksel per inci, dari iniImage .
+Mendapatkan resolusi horizontal, dalam piksel per inci, dari Image ini.
 
 ```csharp
 public float HorizontalResolution { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

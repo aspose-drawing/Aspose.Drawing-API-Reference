@@ -1,28 +1,28 @@
 ---
-title: ColorMap.NewColor
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorMap Properti. Mendapat atau menyetel yang baruColor struktur yang akan dikonversi.
+title: "ColorMap.NewColor"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorMap. Mendapatkan atau mengatur struktur Color baru yang akan dikonversi"
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/colormap/newcolor/
 ---
 ## ColorMap.NewColor property
 
-Mendapat atau menyetel yang baruColor struktur yang akan dikonversi.
+Mendapatkan atau mengatur struktur Color baru yang akan dikonversi.
 
 ```csharp
 public Color NewColor { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Yang baruColor struktur yang akan dikonversi.
+Struktur Color baru yang akan dikonversi.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorMap](../)
-* ruang nama [System.Drawing.Imaging](../../colormap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormap/)
+* assembly [Aspose.Drawing](../../../)
 
 

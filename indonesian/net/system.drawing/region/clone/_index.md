@@ -1,27 +1,27 @@
 ---
-title: Region.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Membuat salinan persis dari iniRegion .
+title: "Region.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Membuat salinan tepat dari Region ini"
 type: docs
 weight: 20
 url: /id/net/system.drawing/region/clone/
 ---
 ## Region.Clone method
 
-Membuat salinan persis dari iniRegion .
+Membuat salinan tepat dari Region ini.
 
 ```csharp
 public Region Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuRegion yang dibuat oleh metode ini.
+Region yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

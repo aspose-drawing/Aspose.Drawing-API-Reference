@@ -1,28 +1,28 @@
 ---
-title: Pens.LightGray
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat abuabu terangPen .
+title: "Pens.LightGray"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna abu-abu muda."
 type: docs
 weight: 680
 url: /id/net/system.drawing/pens/lightgray/
 ---
 ## Pens.LightGray property
 
-Mendapat abu-abu terangPen .
+Mendapatkan Pen light gray.
 
 ```csharp
 public static Pen LightGray { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Abu-abu mudaPen .
+Pen abu-abu muda.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkKhaki
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan khaki gelapPen .
+title: "Pens.DarkKhaki"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen khaki gelap."
 type: docs
 weight: 270
 url: /id/net/system.drawing/pens/darkkhaki/
 ---
 ## Pens.DarkKhaki property
 
-Mendapatkan khaki gelapPen .
+Mendapatkan pena khaki gelap.
 
 ```csharp
 public static Pen DarkKhaki { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Khaki gelapPen .
+Pen khaki gelap.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,406 +1,406 @@
 ---
-title: Region.IsVisible
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Menguji apakah titik yang ditentukan terkandung di dalamnyaRegion .
+title: "Region.IsVisible"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Menguji apakah titik yang ditentukan berada di dalam Region ini"
 type: docs
 weight: 130
 url: /id/net/system.drawing/region/isvisible/
 ---
 ## IsVisible(float, float) {#isvisible_3}
 
-Menguji apakah titik yang ditentukan terkandung di dalamnyaRegion .
+Menguji apakah titik yang ditentukan berada di dalam Region ini.
 
 ```csharp
 public bool IsVisible(float x, float y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | x | Single | Koordinat x dari titik yang akan diuji. |
 | y | Single | Koordinat y dari titik yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar ketika titik yang ditentukan terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika titik yang ditentukan berada di dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF) {#isvisible_9}
 
-Menguji apakah yang ditentukanPointF struktur terkandung di dalamnyaRegion .
+Menguji apakah struktur PointF yang ditentukan berada di dalam Region ini.
 
 ```csharp
 public bool IsVisible(PointF point)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| point | PointF | ItuPointF struktur untuk diuji. |
+| titik | PointF | Struktur PointF untuk diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar kapan*point* terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika *point* berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, Graphics) {#isvisible_6}
 
-Menguji apakah titik yang ditentukan terkandung di dalamnyaRegion saat digambar menggunakan yang ditentukanGraphics.
+Menguji apakah titik yang ditentukan berada di dalam Region ini ketika digambar menggunakan Graphics yang ditentukan.
 
 ```csharp
 public bool IsVisible(float x, float y, Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | x | Single | Koordinat x dari titik yang akan diuji. |
 | y | Single | Koordinat y dari titik yang akan diuji. |
-| g | Graphics | AGraphics yang mewakili konteks grafis. |
+| g | Graphics | Graphics yang mewakili konteks grafis. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar ketika titik yang ditentukan terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika titik yang ditentukan berada di dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF, Graphics) {#isvisible_10}
 
-Menguji apakah yang ditentukanPointF struktur terkandung di dalamnyaRegion saat digambar menggunakan yang ditentukanGraphics .
+Menguji apakah struktur PointF yang ditentukan berada di dalam Region ini ketika digambar menggunakan Graphics yang ditentukan.
 
 ```csharp
 public bool IsVisible(PointF point, Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| point | PointF | ItuPointF struktur untuk diuji. |
-| g | Graphics | AGraphics yang mewakili konteks grafis. |
+| titik | PointF | Struktur PointF untuk diuji. |
+| g | Graphics | Graphics yang mewakili konteks grafis. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar kapan*point* terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika *point* berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_4}
 
-Menguji apakah ada bagian dari persegi panjang yang ditentukan di dalamnyaRegion .
+Menguji apakah bagian mana pun dari rectangle yang ditentukan berada di dalam Region ini.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | Koordinat x sudut kiri atas persegi panjang yang akan diuji. |
-| y | Single | Koordinat y sudut kiri atas persegi panjang yang akan diuji. |
-| width | Single | Lebar persegi panjang untuk diuji. |
-| height | Single | Tinggi persegi panjang yang akan diuji. |
+| x | Single | Koordinat x dari sudut kiri atas persegi panjang untuk diuji. |
+| y | Single | Koordinat y dari sudut kiri atas persegi panjang untuk diuji. |
+| lebar | Single | Lebar persegi panjang untuk diuji. |
+| tinggi | Single | Tinggi persegi panjang untuk diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar jika ada bagian dari persegi panjang yang ditentukan di dalam thisRegion obyek; jika tidak, salah.
+true ketika sebagian dari persegi panjang yang ditentukan berada dalam objek Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_13}
 
-Menguji apakah ada bagian yang ditentukanRectangleF struktur terkandung dalam iniRegion .
+Menguji apakah bagian mana pun dari struktur RectangleF yang ditentukan berada di dalam Region ini.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ItuRectangleF struktur untuk diuji. |
+| rect | RectangleF | Struktur RectangleF untuk diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar ketika setiap bagian dari*rect* terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika sebagian dari *rect* berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float, Graphics) {#isvisible_5}
 
-Menguji apakah ada bagian dari persegi panjang yang ditentukan di dalamnyaRegion saat digambar menggunakan yang ditentukanGraphics .
+Menguji apakah bagian mana pun dari rectangle yang ditentukan berada di dalam Region ini ketika digambar menggunakan Graphics yang ditentukan.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height, Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | Koordinat x sudut kiri atas persegi panjang yang akan diuji. |
-| y | Single | Koordinat y sudut kiri atas persegi panjang yang akan diuji. |
-| width | Single | Lebar persegi panjang untuk diuji. |
-| height | Single | Tinggi persegi panjang yang akan diuji. |
-| g | Graphics | AGraphics yang mewakili konteks grafis. |
+| x | Single | Koordinat x dari sudut kiri atas persegi panjang untuk diuji. |
+| y | Single | Koordinat y dari sudut kiri atas persegi panjang untuk diuji. |
+| lebar | Single | Lebar persegi panjang untuk diuji. |
+| tinggi | Single | Tinggi persegi panjang untuk diuji. |
+| g | Graphics | Graphics yang mewakili konteks grafis. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar ketika setiap bagian dari persegi panjang yang ditentukan terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika sebagian dari persegi panjang yang ditentukan berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF, Graphics) {#isvisible_14}
 
-Menguji apakah ada bagian yang ditentukanRectangleF struktur terkandung dalam iniRegion saat digambar menggunakan yang ditentukanGraphics .
+Menguji apakah bagian mana pun dari struktur RectangleF yang ditentukan berada di dalam Region ini ketika digambar menggunakan Graphics yang ditentukan.
 
 ```csharp
 public bool IsVisible(RectangleF rect, Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ItuRectangleF struktur untuk diuji. |
-| g | Graphics | AGraphics yang mewakili konteks grafis. |
+| rect | RectangleF | Struktur RectangleF untuk diuji. |
+| g | Graphics | Graphics yang mewakili konteks grafis. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar kapan*rect* terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika *rect* berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, Graphics) {#isvisible_2}
 
-Menguji apakah titik yang ditentukan terkandung di dalamnyaRegion objek saat digambar menggunakan yang ditentukanGraphics objek.
+Menguji apakah titik yang ditentukan berada di dalam objek Region ini ketika digambar menggunakan objek Graphics yang ditentukan.
 
 ```csharp
 public bool IsVisible(int x, int y, Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | x | Int32 | Koordinat x dari titik yang akan diuji. |
 | y | Int32 | Koordinat y dari titik yang akan diuji. |
-| g | Graphics | AGraphics yang mewakili konteks grafis. |
+| g | Graphics | Graphics yang mewakili konteks grafis. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar ketika titik yang ditentukan terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika titik yang ditentukan berada di dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_7}
 
-Menguji apakah yang ditentukanPoint struktur terkandung di dalamnyaRegion .
+Menguji apakah struktur Point yang ditentukan berada di dalam Region ini.
 
 ```csharp
 public bool IsVisible(Point point)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| point | Point | ItuPoint struktur untuk diuji. |
+| titik | Point | Struktur Point untuk diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar kapan*point* terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika *point* berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point, Graphics) {#isvisible_8}
 
-Menguji apakah yang ditentukanPoint struktur terkandung di dalamnyaRegion saat digambar menggunakan yang ditentukanGraphics .
+Menguji apakah struktur Point yang ditentukan berada di dalam Region ini ketika digambar menggunakan Graphics yang ditentukan.
 
 ```csharp
 public bool IsVisible(Point point, Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| point | Point | ItuPoint struktur untuk diuji. |
-| g | Graphics | AGraphics yang mewakili konteks grafis. |
+| titik | Point | Struktur Point untuk diuji. |
+| g | Graphics | Graphics yang mewakili konteks grafis. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar kapan*point* terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika *point* berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible}
 
-Menguji apakah ada bagian dari persegi panjang yang ditentukan di dalamnyaRegion .
+Menguji apakah bagian mana pun dari rectangle yang ditentukan berada di dalam Region ini.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Int32 | Koordinat x sudut kiri atas persegi panjang yang akan diuji. |
-| y | Int32 | Koordinat y sudut kiri atas persegi panjang yang akan diuji. |
-| width | Int32 | Lebar persegi panjang untuk diuji. |
-| height | Int32 | Tinggi persegi panjang yang akan diuji. |
+| x | Int32 | Koordinat x dari sudut kiri atas persegi panjang untuk diuji. |
+| y | Int32 | Koordinat y dari sudut kiri atas persegi panjang untuk diuji. |
+| lebar | Int32 | Lebar persegi panjang untuk diuji. |
+| tinggi | Int32 | Tinggi persegi panjang untuk diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar ketika setiap bagian dari persegi panjang yang ditentukan terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika sebagian dari persegi panjang yang ditentukan berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_11}
 
-Menguji apakah ada bagian yang ditentukanRectangle struktur terkandung dalam this Region .
+Menguji apakah bagian mana pun dari struktur Rectangle yang ditentukan berada di dalam Region ini.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ItuRectangle struktur untuk diuji. |
+| rect | Rectangle | Struktur Rectangle untuk diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan nilai true jika ada bagian dari*rect* terkandung dalam iniRegion; jika tidak, salah.
+Metode ini mengembalikan true ketika sebagian dari *rect* berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int, Graphics) {#isvisible_1}
 
-Menguji apakah ada bagian dari persegi panjang yang ditentukan di dalamnyaRegion saat digambar menggunakan yang ditentukanGraphics .
+Menguji apakah bagian mana pun dari rectangle yang ditentukan berada di dalam Region ini ketika digambar menggunakan Graphics yang ditentukan.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height, Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Int32 | Koordinat x sudut kiri atas persegi panjang yang akan diuji. |
-| y | Int32 | Koordinat y sudut kiri atas persegi panjang yang akan diuji. |
-| width | Int32 | Lebar persegi panjang untuk diuji. |
-| height | Int32 | Tinggi persegi panjang yang akan diuji. |
-| g | Graphics | AGraphics yang mewakili konteks grafis. |
+| x | Int32 | Koordinat x dari sudut kiri atas persegi panjang untuk diuji. |
+| y | Int32 | Koordinat y dari sudut kiri atas persegi panjang untuk diuji. |
+| lebar | Int32 | Lebar persegi panjang untuk diuji. |
+| tinggi | Int32 | Tinggi persegi panjang untuk diuji. |
+| g | Graphics | Graphics yang mewakili konteks grafis. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar ketika setiap bagian dari persegi panjang yang ditentukan terkandung di dalamnyaRegion; jika tidak, salah.
+true ketika sebagian dari persegi panjang yang ditentukan berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle, Graphics) {#isvisible_12}
 
-Menguji apakah ada bagian yang ditentukanRectangle struktur terkandung dalam iniRegion saat digambar menggunakan yang ditentukanGraphics .
+Menguji apakah bagian mana pun dari struktur Rectangle yang ditentukan berada di dalam Region ini ketika digambar menggunakan Graphics yang ditentukan.
 
 ```csharp
 public bool IsVisible(Rectangle rect, Graphics g)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ItuRectangle struktur untuk diuji. |
-| g | Graphics | AGraphics yang mewakili konteks grafis. |
+| rect | Rectangle | Struktur Rectangle untuk diuji. |
+| g | Graphics | Graphics yang mewakili konteks grafis. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar ketika setiap bagian dari*rect* terkandung dalam iniRegion; jika tidak, salah.
+true ketika sebagian dari *rect* berada dalam Region ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

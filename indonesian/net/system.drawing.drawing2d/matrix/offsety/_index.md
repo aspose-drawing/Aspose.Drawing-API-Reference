@@ -1,23 +1,23 @@
 ---
-title: Matrix.OffsetY
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix Properti. Mendapat nilai terjemahan y dy nilai atau elemen pada baris ketiga dan kolom kedua Matriks ini.
+title: "Matrix.OffsetY"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Matrix. Mendapatkan nilai translasi y (nilai dy) atau elemen pada baris ketiga kolom kedua dari Matrix ini."
 type: docs
 weight: 60
 url: /id/net/system.drawing.drawing2d/matrix/offsety/
 ---
 ## Matrix.OffsetY property
 
-Mendapat nilai terjemahan y (`dy` nilai, atau elemen pada baris ketiga dan kolom kedua) Matriks ini.
+Mendapatkan nilai translasi y (nilai `dy`, atau elemen pada baris ketiga dan kolom kedua) dari Matrix ini.
 
 ```csharp
 public float OffsetY { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

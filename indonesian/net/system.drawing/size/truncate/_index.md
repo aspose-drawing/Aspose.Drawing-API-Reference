@@ -1,32 +1,32 @@
 ---
-title: Size.Truncate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. Mengonversi yang ditentukanSizeF struktur ke aSize structure dengan memotong nilainilaiSizeF struktur ke nilai integer yang lebih rendah berikutnya.
+title: "Size.Truncate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Mengonversi struktur SizeF yang ditentukan menjadi struktur Size dengan memotong nilai-nilai struktur SizeF ke nilai integer terdekat ke bawah."
 type: docs
 weight: 70
 url: /id/net/system.drawing/size/truncate/
 ---
 ## Size.Truncate method
 
-Mengonversi yang ditentukanSizeF struktur ke aSize structure dengan memotong nilai-nilaiSizeF struktur ke nilai integer yang lebih rendah berikutnya.
+Mengonversi struktur SizeF yang ditentukan menjadi struktur Size dengan memotong nilai-nilai struktur SizeF ke nilai integer terdekat yang lebih rendah.
 
 ```csharp
 public static Size Truncate(SizeF value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| value | SizeF | ItuSizeF struktur untuk dikonversi. |
+| value | SizeF | Struktur SizeF yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuSize struktur metode ini dikonversi ke.
+Struktur Size yang dikonversi oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

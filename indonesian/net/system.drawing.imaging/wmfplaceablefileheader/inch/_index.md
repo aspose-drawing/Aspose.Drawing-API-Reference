@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Inch
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: WmfPlaceableFileHeader Properti. Mendapat atau mengatur jumlah twips per inci.
+title: "WmfPlaceableFileHeader.Inch"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "WmfPlaceableFileHeader properti. Mendapatkan atau mengatur jumlah twips per inci"
 type: docs
 weight: 80
 url: /id/net/system.drawing.imaging/wmfplaceablefileheader/inch/
 ---
 ## WmfPlaceableFileHeader.Inch property
 
-Mendapat atau mengatur jumlah twips per inci.
+Mendapatkan atau mengatur jumlah twip per inci.
 
 ```csharp
 public short Inch { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Jumlah twip per inci.
+Jumlah twips per inci.
 
-### Lihat juga
+### Lihat Juga
 
 * class [WmfPlaceableFileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

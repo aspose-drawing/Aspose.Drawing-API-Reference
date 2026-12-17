@@ -1,69 +1,69 @@
 ---
-title: Point.Point
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point konstruktor. Menginisialisasi instance baru dariPoint struct dengan koordinat yang ditentukan.
+title: "Point.Point"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor Point. Menginisialisasi instance baru dari struct Point dengan koordinat yang ditentukan."
 type: docs
 weight: 10
 url: /id/net/system.drawing/point/point/
 ---
 ## Point(int, int) {#constructor_1}
 
-Menginisialisasi instance baru dari[`Point`](../) struct dengan koordinat yang ditentukan.
+Menginisialisasi instance baru dari struct [`Point`](../) dengan koordinat yang ditentukan.
 
 ```csharp
 public Point(int x, int y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Int32 | Posisi titik horizontal. |
-| y | Int32 | Posisi titik vertikal. |
+| x | Int32 | Posisi horizontal titik. |
+| y | Int32 | Posisi vertikal titik. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Point(Size) {#constructor_2}
 
-Menginisialisasi instance baru dari[`Point`](../) struktur dari a[`Size`](../../size/) .
+Menginisialisasi instance baru dari struct [`Point`](../) dari sebuah [`Size`](../../size/).
 
 ```csharp
 public Point(Size sz)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sz | Size | Objek ukuran. |
+| sz | Ukuran | Objek ukuran. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Point(int) {#constructor}
 
-Menginisialisasi instance baru dari[`Point`](../) struct menggunakan koordinat yang ditentukan oleh nilai integer.
+Menginisialisasi instance baru dari struct [`Point`](../) menggunakan koordinat yang ditentukan oleh nilai integer.
 
 ```csharp
 public Point(int dw)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dw | Int32 | Nilai bilangan bulat. |
+| dw | Int32 | Nilai integer. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

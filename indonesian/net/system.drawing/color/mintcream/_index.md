@@ -1,27 +1,27 @@
 ---
-title: Color.MintCream
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFF5FFFA.
+title: "Color.MintCream"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem dengan nilai ARGB FFF5FFFA"
 type: docs
 weight: 920
 url: /id/net/system.drawing/color/mintcream/
 ---
 ## Color.MintCream property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFF5FFFA.
+Mendapatkan warna yang didefinisikan oleh sistem yang memiliki nilai ARGB #FFF5FFFA.
 
 ```csharp
 public static Color MintCream { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

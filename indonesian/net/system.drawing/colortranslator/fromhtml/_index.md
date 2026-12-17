@@ -1,32 +1,32 @@
 ---
-title: ColorTranslator.FromHtml
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorTranslator metode. Menerjemahkan representasi warna HTML ke GDIColor struktur.
+title: "ColorTranslator.FromHtml"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ColorTranslator. Menerjemahkan representasi warna HTML ke struktur GDI Color"
 type: docs
 weight: 20
 url: /id/net/system.drawing/colortranslator/fromhtml/
 ---
 ## ColorTranslator.FromHtml method
 
-Menerjemahkan representasi warna HTML ke GDI+Color struktur.
+Menerjemahkan representasi warna HTML ke struktur Warna GDI+.
 
 ```csharp
 public static Color FromHtml(string htmlColor)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| htmlColor | String | Representasi string dari warna Html untuk diterjemahkan. |
+| htmlColor | String | Representasi string dari warna Html yang akan diterjemahkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuColor struktur yang mewakili warna HTML yang diterjemahkan atauEmpty jika htmlColor adalah nol.
+Struktur Color yang merepresentasikan warna HTML yang diterjemahkan atau Empty jika htmlColor bernilai null.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* ruang nama [System.Drawing](../../colortranslator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

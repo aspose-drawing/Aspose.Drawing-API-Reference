@@ -1,7 +1,7 @@
 ---
-title: SystemFonts.DefaultFont
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemFonts Properti. Mendapatkan font default yang dapat digunakan aplikasi untuk kotak dialog dan formulir.
+title: "SystemFonts.DefaultFont"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemFonts. Mendapatkan font default yang dapat digunakan aplikasi untuk kotak dialog dan formulir"
 type: docs
 weight: 20
 url: /id/net/system.drawing/systemfonts/defaultfont/
@@ -14,15 +14,15 @@ Mendapatkan font default yang dapat digunakan aplikasi untuk kotak dialog dan fo
 public static Font DefaultFont { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-DefaultFont dari sistem. Nilai yang dikembalikan akan bervariasi tergantung pada sistem operasi pengguna dan pengaturan budaya lokal sistem mereka.
+Font default sistem. Nilai yang dikembalikan akan bervariasi tergantung pada sistem operasi pengguna dan pengaturan budaya lokal sistem mereka.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* ruang nama [System.Drawing](../../systemfonts/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

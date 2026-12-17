@@ -1,27 +1,27 @@
 ---
-title: Rectangle.ToString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Mengubah atribut iniRectangle ke string yang dapat dibaca manusia.
+title: "Rectangle.ToString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Mengonversi atribut Rectangle ini menjadi string yang dapat dibaca manusia"
 type: docs
 weight: 260
 url: /id/net/system.drawing/rectangle/tostring/
 ---
 ## Rectangle.ToString method
 
-Mengubah atribut ini[`Rectangle`](../) ke string yang dapat dibaca manusia.
+Mengonversi atribut [`Rectangle`](../) ini menjadi string yang dapat dibaca manusia.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Metode ini mengembalikan presentasi yang dapat dibaca manusia dari objek ini..
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

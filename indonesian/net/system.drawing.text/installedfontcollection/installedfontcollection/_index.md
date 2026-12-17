@@ -1,23 +1,23 @@
 ---
-title: InstalledFontCollection.InstalledFontCollection
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: InstalledFontCollection konstruktor. Menginisialisasi instance baru dariInstalledFontCollection kelas.
+title: "InstalledFontCollection.InstalledFontCollection"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "InstalledFontCollection constructor. Menginisialisasi sebuah instance baru dari kelas InstalledFontCollection"
 type: docs
 weight: 10
 url: /id/net/system.drawing.text/installedfontcollection/installedfontcollection/
 ---
 ## InstalledFontCollection constructor
 
-Menginisialisasi instance baru dariInstalledFontCollection kelas.
+Menginisialisasi instance baru dari kelas InstalledFontCollection.
 
 ```csharp
 public InstalledFontCollection()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [InstalledFontCollection](../)
-* ruang nama [System.Drawing.Text](../../installedfontcollection/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../installedfontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

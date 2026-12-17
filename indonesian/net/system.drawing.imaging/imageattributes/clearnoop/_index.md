@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.ClearNoOp
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menghapus pengaturan NoOp untuk kategori default.
+title: "ImageAttributes.ClearNoOp"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode ImageAttributes. Menghapus pengaturan NoOp untuk kategori default."
 type: docs
 weight: 60
 url: /id/net/system.drawing.imaging/imageattributes/clearnoop/
@@ -14,31 +14,31 @@ Menghapus pengaturan NoOp untuk kategori default.
 public void ClearNoOp()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearNoOp(ColorAdjustType) {#clearnoop_1}
 
-Menghapus pengaturan NoOp untuk kategori tertentu.
+Menghapus pengaturan NoOp untuk kategori yang ditentukan.
 
 ```csharp
 public void ClearNoOp(ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang pengaturan NoOp dihapus. |
+| tipe | ColorAdjustType | Elemen dari ColorAdjustType yang menentukan kategori di mana pengaturan NoOp dihapus. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

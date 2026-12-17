@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkSlateGray
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat warna abuabu gelapPen .
+title: "Pens.DarkSlateGray"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen abu-abu batu gelap."
 type: docs
 weight: 360
 url: /id/net/system.drawing/pens/darkslategray/
 ---
 ## Pens.DarkSlateGray property
 
-Mendapat warna abu-abu gelapPen .
+Mendapatkan pena abu-abu slate gelap.
 
 ```csharp
 public static Pen DarkSlateGray { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Abu-abu gelapPen .
+Pen abu-abu batu gelap.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pen.Transform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapatkan atau menyetel salinan transformasi geometrik untuk iniPen .
+title: "Pen.Transform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur salinan transformasi geometris untuk Pen ini."
 type: docs
 weight: 170
 url: /id/net/system.drawing/pen/transform/
 ---
 ## Pen.Transform property
 
-Mendapatkan atau menyetel salinan transformasi geometrik untuk iniPen .
+Mendapatkan atau mengatur salinan transformasi geometrik untuk Pen ini.
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Salinan dariMatrix yang mewakili transformasi geometris untuk iniPen .
+Salinan Matrix yang mewakili transformasi geometris untuk Pen ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

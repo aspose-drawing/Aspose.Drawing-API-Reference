@@ -1,49 +1,49 @@
 ---
-title: PathGradientBrush.RotateTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathGradientBrush metode. Memutar transformasi geometrik lokal dengan jumlah yang ditentukan. Metode ini menambahkan rotasi ke transformasi.
+title: "PathGradientBrush.RotateTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PathGradientBrush. Memutar transformasi geometrik lokal sebesar jumlah yang ditentukan. Metode ini menambahkan rotasi ke depan transformasi"
 type: docs
 weight: 140
 url: /id/net/system.drawing.drawing2d/pathgradientbrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Memutar transformasi geometrik lokal dengan jumlah yang ditentukan. Metode ini menambahkan rotasi ke transformasi.
+Memutar transformasi geometris lokal dengan jumlah yang ditentukan. Metode ini menambahkan rotasi ke depan transformasi.
 
 ```csharp
 public void RotateTransform(float angle)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut (tingkat) rotasi. |
+| sudut | Single | Sudut (rentang) rotasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-Memutar transformasi geometris lokal dengan jumlah yang ditentukan dalam urutan yang ditentukan.
+Memutar transformasi geometrik lokal dengan jumlah yang ditentukan dalam urutan yang ditentukan.
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut (tingkat) rotasi. |
-| order | MatrixOrder | AMatrixOrder yang menentukan apakah akan menambahkan atau menambahkan matriks rotasi. |
+| sudut | Single | Sudut (rentang) rotasi. |
+| urutan | MatrixOrder | Sebuah MatrixOrder yang menentukan apakah akan menambahkan atau menempatkan matriks rotasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

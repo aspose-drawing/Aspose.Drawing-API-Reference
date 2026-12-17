@@ -1,52 +1,52 @@
 ---
-title: RectangleF.Intersect
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Mengembalikan aRectangleF struktur yang mewakili persimpangan dua persegi panjang. Jika tidak ada persimpangan dan kosongRectangleF dikembalikan.
+title: "RectangleF.Intersect"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Mengembalikan struktur RectangleF yang mewakili irisan dua persegi panjang. Jika tidak ada irisan, RectangleF kosong dikembalikan."
 type: docs
 weight: 50
 url: /id/net/system.drawing/rectanglef/intersect/
 ---
 ## Intersect(RectangleF, RectangleF)
 
-Mengembalikan aRectangleF struktur yang mewakili persimpangan dua persegi panjang. Jika tidak ada persimpangan, dan kosongRectangleF dikembalikan.
+Mengembalikan struktur RectangleF yang mewakili irisan dua persegi panjang. Jika tidak ada irisan, RectangleF kosong dikembalikan.
 
 ```csharp
 public static RectangleF Intersect(RectangleF a, RectangleF b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| a | RectangleF | Persegi panjang pertama yang berpotongan. |
-| b | RectangleF | Persegi panjang kedua untuk berpotongan. |
+| a | RectangleF | Persegi panjang pertama untuk diiris. |
+| b | RectangleF | Persegi panjang kedua untuk diiris. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-KetigaRectangleF struktur yang ukurannya mewakili tumpang tindih area dari dua persegi panjang yang ditentukan.
+Struktur RectangleF ketiga yang ukurannya mewakili area tumpang tindih dari dua persegi panjang yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(RectangleF)
 
-Menggantikan iniRectangleF struktur dengan persimpangan dirinya sendiri dan yang ditentukan RectangleF struktur.
+Mengganti struktur RectangleF ini dengan irisan antara dirinya sendiri dan struktur RectangleF yang ditentukan.
 
 ```csharp
 public void Intersect(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | Persegi panjang untuk berpotongan. |
+| rect | RectangleF | Persegi panjang untuk diinterseksi. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

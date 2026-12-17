@@ -1,28 +1,28 @@
 ---
-title: Pens.Thistle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat thistlePen .
+title: "Pens.Thistle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna thistle"
 type: docs
 weight: 1320
 url: /id/net/system.drawing/pens/thistle/
 ---
 ## Pens.Thistle property
 
-Mendapat thistlePen .
+Mendapatkan Pen berwarna thistle.
 
 ```csharp
 public static Pen Thistle { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-WiduriPen .
+Pen berwarna thistle.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

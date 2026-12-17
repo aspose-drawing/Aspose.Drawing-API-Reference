@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.Height
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: AdjustableArrowCap Properti. Mendapat atau menyetel ketinggian tutup panah.
+title: "AdjustableArrowCap.Height"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti AdjustableArrowCap. Mendapatkan atau mengatur tinggi ujung panah"
 type: docs
 weight: 30
 url: /id/net/system.drawing.drawing2d/adjustablearrowcap/height/
 ---
 ## AdjustableArrowCap.Height property
 
-Mendapat atau menyetel ketinggian tutup panah.
+Mendapatkan atau mengatur tinggi penutup panah.
 
 ```csharp
 public float Height { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Tinggi tutup panah.
+Tinggi ujung panah.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AdjustableArrowCap](../)
-* ruang nama [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

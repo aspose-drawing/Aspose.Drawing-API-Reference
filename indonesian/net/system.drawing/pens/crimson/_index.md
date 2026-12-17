@@ -1,28 +1,28 @@
 ---
-title: Pens.Crimson
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat crimsonPen .
+title: "Pens.Crimson"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen merah tua"
 type: docs
 weight: 200
 url: /id/net/system.drawing/pens/crimson/
 ---
 ## Pens.Crimson property
 
-Mendapat crimsonPen .
+Mendapatkan pena merah tua.
 
 ```csharp
 public static Pen Crimson { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Merah tuaPen .
+Pen merah tua.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

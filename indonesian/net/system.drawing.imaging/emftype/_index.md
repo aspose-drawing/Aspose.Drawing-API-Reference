@@ -1,14 +1,14 @@
 ---
-title: Enum EmfType
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Imaging.EmfType enum. Menentukan sifat record yang ditempatkan di file Enhanced Metafile EMF. Pencacahan ini digunakan oleh beberapa konstruktor diMetafile kelas.
+title: "Enum EmfType"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Imaging.EmfType enum. Menentukan sifat rekaman yang ditempatkan dalam file Enhanced Metafile EMF. Enumerasi ini digunakan oleh beberapa konstruktor dalam kelas Metafile."
 type: docs
-weight: 680
+weight: 670
 url: /id/net/system.drawing.imaging/emftype/
 ---
 ## EmfType enumeration
 
-Menentukan sifat record yang ditempatkan di file Enhanced Metafile (EMF). Pencacahan ini digunakan oleh beberapa konstruktor diMetafile kelas.
+Menentukan sifat catatan yang ditempatkan dalam file Enhanced Metafile (EMF). Enumerasi ini digunakan oleh beberapa konstruktor dalam kelas Metafile.
 
 ```csharp
 public enum EmfType
@@ -16,15 +16,15 @@ public enum EmfType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| EmfOnly | `3` | Menentukan bahwa semua catatan dalam metafile adalah catatan EMF, yang dapat ditampilkan oleh GDI atau GDI+. |
-| EmfPlusOnly | `4` | Menentukan bahwa semua catatan dalam metafile adalah catatan EMF+, yang dapat ditampilkan oleh GDI+ tetapi tidak oleh GDI. |
-| EmfPlusDual | `5` | Menentukan bahwa semua catatan EMF+ di metafile dikaitkan dengan catatan EMF alternatif. Jenis file metaEmfPlusDual dapat ditampilkan oleh GDI atau oleh GDI+. |
+| EmfOnly | `3` | Menentukan bahwa semua rekaman dalam metafile adalah rekaman EMF, yang dapat ditampilkan oleh GDI atau GDI+. |
+| EmfPlusOnly | `4` | Menentukan bahwa semua rekaman dalam metafile adalah rekaman EMF+, yang dapat ditampilkan oleh GDI+ tetapi tidak oleh GDI. |
+| EmfPlusDual | `5` | Menentukan bahwa semua rekaman EMF+ dalam metafile terkait dengan rekaman EMF alternatif. Metafile tipe EmfPlusDual dapat ditampilkan oleh GDI atau oleh GDI+. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

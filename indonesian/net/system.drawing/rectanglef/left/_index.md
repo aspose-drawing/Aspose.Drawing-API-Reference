@@ -1,7 +1,7 @@
 ---
-title: RectangleF.Left
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF Properti. Mendapatkan koordinat x dari tepi kiri struktur RectangleF ini.
+title: "RectangleF.Left"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti RectangleF. Mendapatkan koordinat x dari tepi kiri struktur RectangleF ini."
 type: docs
 weight: 100
 url: /id/net/system.drawing/rectanglef/left/
@@ -14,10 +14,10 @@ Mendapatkan koordinat x dari tepi kiri struktur RectangleF ini.
 public float Left { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

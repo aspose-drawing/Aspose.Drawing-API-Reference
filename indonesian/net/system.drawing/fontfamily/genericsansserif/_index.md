@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GenericSansSerif
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily Properti. Mendapat sans serif generikFontFamily objek.
+title: "FontFamily.GenericSansSerif"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti FontFamily. Mendapatkan objek FontFamily sans serif generik"
 type: docs
 weight: 30
 url: /id/net/system.drawing/fontfamily/genericsansserif/
 ---
 ## FontFamily.GenericSansSerif property
 
-Mendapat sans serif generikFontFamily objek.
+Mendapatkan objek FontFamily sans serif generik.
 
 ```csharp
 public static FontFamily GenericSansSerif { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AFontFamily objek yang mewakili font sans serif generik.
+Objek FontFamily yang mewakili font sans serif generik.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

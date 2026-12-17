@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddLine
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan segmen garis ke GraphicsPath ini.
+title: "GraphicsPath.AddLine"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan segmen garis ke GraphicsPath ini"
 type: docs
 weight: 130
 url: /id/net/system.drawing.drawing2d/graphicspath/addline/
@@ -14,17 +14,17 @@ Menambahkan segmen garis ke GraphicsPath ini.
 public void AddLine(PointF pt1, PointF pt2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt1 | PointF | PointF yang mewakili titik awal garis. |
-| pt2 | PointF | PointF yang mewakili titik akhir garis. |
+| pt1 | PointF | Sebuah PointF yang mewakili titik awal garis. |
+| pt2 | PointF | Sebuah PointF yang mewakili titik akhir garis. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -36,17 +36,17 @@ Menambahkan segmen garis ke GraphicsPath ini.
 public void AddLine(float x1, float y1, float x2, float y2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | x1 | Single | Koordinat x dari titik awal garis. |
 | y1 | Single | Koordinat y dari titik awal garis. |
-| x2 | Single | Koordinat x titik akhir garis. |
+| x2 | Single | Koordinat x dari titik akhir garis. |
 | y2 | Single | Koordinat y dari titik akhir garis. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

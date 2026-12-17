@@ -1,23 +1,23 @@
 ---
-title: Size.Width
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size Properti. Mendapat atau menyetel komponen horizontal iniSize .
+title: "Size.Width"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Size. Mendapatkan atau mengatur komponen horizontal dari Size ini."
 type: docs
 weight: 100
 url: /id/net/system.drawing/size/width/
 ---
 ## Size.Width property
 
-Mendapat atau menyetel komponen horizontal iniSize .
+Mengambil atau mengatur komponen horizontal dari Size ini.
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

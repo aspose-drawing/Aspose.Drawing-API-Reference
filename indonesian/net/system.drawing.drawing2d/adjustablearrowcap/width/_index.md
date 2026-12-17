@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.Width
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: AdjustableArrowCap Properti. Mendapat atau mengatur lebar tutup panah.
+title: "AdjustableArrowCap.Width"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti AdjustableArrowCap. Mendapatkan atau mengatur lebar ujung panah"
 type: docs
 weight: 50
 url: /id/net/system.drawing.drawing2d/adjustablearrowcap/width/
 ---
 ## AdjustableArrowCap.Width property
 
-Mendapat atau mengatur lebar tutup panah.
+Mendapatkan atau mengatur lebar penutup panah.
 
 ```csharp
 public float Width { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Lebar, dalam satuan, tutup panah.
+Lebar, dalam satuan, dari ujung panah.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AdjustableArrowCap](../)
-* ruang nama [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

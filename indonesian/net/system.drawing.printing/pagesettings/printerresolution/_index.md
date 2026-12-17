@@ -1,28 +1,28 @@
 ---
-title: PageSettings.PrinterResolution
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PageSettings Properti. Mendapat atau menyetel resolusi printer untuk halaman.
+title: "PageSettings.PrinterResolution"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PageSettings. Mendapatkan atau mengatur resolusi printer untuk halaman"
 type: docs
 weight: 50
 url: /id/net/system.drawing.printing/pagesettings/printerresolution/
 ---
 ## PageSettings.PrinterResolution property
 
-Mendapat atau menyetel resolusi printer untuk halaman.
+Mendapatkan atau mengatur resolusi printer untuk halaman.
 
 ```csharp
 public PrinterResolution PrinterResolution { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-A`PrinterResolution` yang menentukan resolusi printer untuk halaman tersebut. Standarnya adalah resolusi standar printer.
+Sebuah `PrinterResolution` yang menentukan resolusi printer untuk halaman. Defaultnya adalah resolusi default printer.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrinterResolution](../../printerresolution/)
 * class [PageSettings](../)
-* ruang nama [System.Drawing.Printing](../../pagesettings/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

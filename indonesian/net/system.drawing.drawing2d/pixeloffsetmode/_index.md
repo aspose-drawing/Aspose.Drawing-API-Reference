@@ -1,14 +1,14 @@
 ---
-title: Enum PixelOffsetMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.PixelOffsetMode enum. Menentukan bagaimana piksel diimbangi selama rendering.
+title: "Enum PixelOffsetMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Enum System.Drawing.Drawing2D.PixelOffsetMode. Menentukan bagaimana piksel di-offset selama proses rendering."
 type: docs
-weight: 440
+weight: 430
 url: /id/net/system.drawing.drawing2d/pixeloffsetmode/
 ---
 ## PixelOffsetMode enumeration
 
-Menentukan bagaimana piksel diimbangi selama rendering.
+Menentukan bagaimana piksel di-offset selama proses rendering.
 
 ```csharp
 public enum PixelOffsetMode
@@ -16,18 +16,18 @@ public enum PixelOffsetMode
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
 | Invalid | `-1` | Menentukan mode yang tidak valid. |
 | Default | `0` | Menentukan mode default. |
-| HighSpeed | `1` | Menentukan rendering dengan kecepatan tinggi dan kualitas rendah. |
-| HighQuality | `2` | Menentukan kualitas tinggi, rendering kecepatan rendah. |
+| HighSpeed | `1` | Menentukan rendering kecepatan tinggi, kualitas rendah. |
+| HighQuality | `2` | Menentukan rendering kualitas tinggi, kecepatan rendah. |
 | None | `3` | Menentukan tidak ada offset piksel. |
-| Half | `4` | Menentukan bahwa piksel diimbangi dengan -.5 unit, baik secara horizontal maupun vertikal, untuk antialiasing kecepatan tinggi. |
+| Half | `4` | Menentukan bahwa piksel di-offset sebesar -.5 unit, baik secara horizontal maupun vertikal, untuk antialiasing kecepatan tinggi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

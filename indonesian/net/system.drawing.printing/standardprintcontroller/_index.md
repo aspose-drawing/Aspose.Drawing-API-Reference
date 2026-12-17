@@ -1,14 +1,14 @@
 ---
-title: Class StandardPrintController
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Printing.StandardPrintController kelas. Menentukan pengontrol cetak yang mengirim informasi ke printer.
+title: "Kelas StandardPrintController"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Printing.StandardPrintController. Menentukan kontroler cetak yang mengirimkan informasi ke printer."
 type: docs
-weight: 1030
+weight: 990
 url: /id/net/system.drawing.printing/standardprintcontroller/
 ---
 ## StandardPrintController class
 
-Menentukan pengontrol cetak yang mengirim informasi ke printer.
+Specifies a print controller that sends information to a printer.
 
 ```csharp
 public class StandardPrintController
@@ -16,13 +16,13 @@ public class StandardPrintController
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
 | [StandardPrintController](standardprintcontroller/)() | Konstruktor default. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Printing](../../system.drawing.printing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

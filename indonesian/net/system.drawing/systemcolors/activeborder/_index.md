@@ -1,24 +1,24 @@
 ---
-title: SystemColors.ActiveBorder
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemColors Properti. Mendapat aColor struktur yang merupakan warna batas jendela aktif.
+title: "SystemColors.ActiveBorder"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemColors. Mengembalikan struktur Color yang merupakan warna batas jendela yang aktif"
 type: docs
 weight: 10
 url: /id/net/system.drawing/systemcolors/activeborder/
 ---
 ## SystemColors.ActiveBorder property
 
-Mendapat aColor struktur yang merupakan warna batas jendela aktif.
+Mendapatkan struktur Color yang merupakan warna dari batas jendela aktif.
 
 ```csharp
 public static Color ActiveBorder { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* ruang nama [System.Drawing](../../systemcolors/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

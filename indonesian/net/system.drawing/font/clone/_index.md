@@ -1,27 +1,27 @@
 ---
-title: Font.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font metode. Membuat salinan persis dari iniFont .
+title: "Font.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Font. Membuat salinan persis dari Font ini"
 type: docs
 weight: 180
 url: /id/net/system.drawing/font/clone/
 ---
 ## Font.Clone method
 
-Membuat salinan persis dari iniFont .
+Membuat salinan persis dari Font ini.
 
 ```csharp
 public Font Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuFont metode ini membuat, dilemparkan sebagaiObject.
+Font yang dibuat metode ini, di-cast sebagai Object.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

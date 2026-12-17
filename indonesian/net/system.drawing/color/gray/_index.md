@@ -1,7 +1,7 @@
 ---
-title: Color.Gray
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF808080.
+title: "Color.Gray"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB FF808080"
 type: docs
 weight: 510
 url: /id/net/system.drawing/color/gray/
@@ -14,14 +14,14 @@ Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FF808080.
 public static Color Gray { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColorstrcture mewakili warna yang ditentukan sistem.
+Sebuah struktur Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

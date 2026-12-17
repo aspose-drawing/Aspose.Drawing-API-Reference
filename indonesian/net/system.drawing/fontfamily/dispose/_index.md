@@ -1,23 +1,23 @@
 ---
-title: FontFamily.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily metode. Merilis semua sumber daya yang digunakan oleh iniFontFamily .
+title: "FontFamily.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode FontFamily. Membebaskan semua sumber daya yang digunakan oleh FontFamily ini"
 type: docs
 weight: 60
 url: /id/net/system.drawing/fontfamily/dispose/
 ---
 ## FontFamily.Dispose method
 
-Merilis semua sumber daya yang digunakan oleh iniFontFamily .
+Melepaskan semua sumber daya yang digunakan oleh FontFamily ini.
 
 ```csharp
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

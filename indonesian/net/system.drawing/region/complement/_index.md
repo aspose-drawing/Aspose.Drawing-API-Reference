@@ -1,90 +1,90 @@
 ---
-title: Region.Complement
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Memperbarui iniRegion mengandung bagian yang ditentukanRectangleF structure yang tidak bersinggungan dengan iniRegion .
+title: "Region.Complement"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Memperbarui Region ini untuk berisi bagian dari struktur RectangleF yang ditentukan yang tidak berpotongan dengan Region ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing/region/complement/
 ---
 ## Complement(RectangleF) {#complement_2}
 
-Memperbarui iniRegion mengandung bagian yang ditentukanRectangleF structure yang tidak bersinggungan dengan iniRegion .
+Memperbarui Region ini untuk berisi bagian dari struktur RectangleF yang ditentukan yang tidak berpotongan dengan Region ini.
 
 ```csharp
 public void Complement(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ItuRectangleF struktur untuk melengkapi iniRegion. |
+| rect | RectangleF | Struktur RectangleF untuk melengkapi Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Rectangle) {#complement_1}
 
-Memperbarui iniRegion mengandung bagian yang ditentukanRectangle structure yang tidak bersinggungan dengan iniRegion .
+Memperbarui Region ini untuk berisi bagian dari struktur Rectangle yang ditentukan yang tidak berpotongan dengan Region ini.
 
 ```csharp
 public void Complement(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ItuRectangle struktur untuk melengkapi iniRegion. |
+| rect | Rectangle | Struktur Rectangle untuk melengkapi Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(GraphicsPath) {#complement}
 
-Memperbarui iniRegion mengandung bagian yang ditentukanGraphicsPath itu tidak tidak bersinggungan dengan iniRegion .
+Memperbarui Region ini untuk berisi bagian dari GraphicsPath yang ditentukan yang tidak berpotongan dengan Region ini.
 
 ```csharp
 public void Complement(GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | ItuGraphicsPath untuk melengkapi iniRegion. |
+| path | GraphicsPath | GraphicsPath untuk melengkapi Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Region) {#complement_3}
 
-Memperbarui iniRegion mengandung bagian yang ditentukanRegionitu tidak bersinggungan dengan iniRegion .
+Memperbarui Region ini untuk berisi bagian dari Region yang ditentukan yang tidak berpotongan dengan Region ini.
 
 ```csharp
 public void Complement(Region region)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| region | Region | ItuRegion objek untuk melengkapi iniRegion obyek. |
+| region | Region | Objek Region untuk melengkapi objek Region ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

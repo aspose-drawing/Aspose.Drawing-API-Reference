@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.LogicalDpiX
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader Properti. Mendapatkan resolusi horizontal logis dalam titik per inci terkaitMetafile .
+title: "MetafileHeader.LogicalDpiX"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetafileHeader. Mendapatkan resolusi horizontal logis dalam dot per inci dari Metafile yang terkait"
 type: docs
 weight: 50
 url: /id/net/system.drawing.imaging/metafileheader/logicaldpix/
 ---
 ## MetafileHeader.LogicalDpiX property
 
-Mendapatkan resolusi horizontal logis, dalam titik per inci, terkait[`Metafile`](../../metafile/) .
+Mendapatkan resolusi horizontal logis, dalam dot per inci, dari [`Metafile`](../../metafile/) yang terkait.
 
 ```csharp
 public int LogicalDpiX { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

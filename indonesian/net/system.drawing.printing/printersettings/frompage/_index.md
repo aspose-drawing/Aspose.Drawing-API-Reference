@@ -1,7 +1,7 @@
 ---
-title: PrinterSettings.FromPage
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrinterSettings Properti. Mendapatkan nomor halaman dari halaman pertama yang akan dicetak.
+title: "PrinterSettings.FromPage"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PrinterSettings. Mendapatkan nomor halaman pertama yang akan dicetak"
 type: docs
 weight: 30
 url: /id/net/system.drawing.printing/printersettings/frompage/
@@ -14,20 +14,20 @@ Mendapatkan nomor halaman dari halaman pertama yang akan dicetak.
 public static int FromPage { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nomor halaman dari halaman pertama yang akan dicetak.
+Nomor halaman pertama yang akan dicetak.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Itu`FromPage` nilai properti kurang dari nol. |
+| ArgumentException | Nilai properti `FromPage` kurang dari nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrinterSettings](../)
-* ruang nama [System.Drawing.Printing](../../printersettings/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Graphics.DpiX
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat resolusi horizontal iniGraphics .
+title: "Graphics.DpiX"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan resolusi horizontal dari Graphics ini"
 type: docs
 weight: 70
 url: /id/net/system.drawing/graphics/dpix/
 ---
 ## Graphics.DpiX property
 
-Mendapat resolusi horizontal iniGraphics .
+Mendapatkan resolusi horizontal dari Graphics ini.
 
 ```csharp
 public float DpiX { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai, dalam titik per inci, untuk resolusi horizontal yang didukung oleh iniGraphics.
+Nilai, dalam dot per inci, untuk resolusi horizontal yang didukung oleh Graphics ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

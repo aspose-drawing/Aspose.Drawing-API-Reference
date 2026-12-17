@@ -1,27 +1,27 @@
 ---
-title: ImageCodecInfo.GetImageEncoders
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageCodecInfo metode. Mengembalikan arrayImageCodecInfoobjek yang berisi informasi tentang pembuat enkode gambar yang terpasang di GDI.
+title: "ImageCodecInfo.GetImageEncoders"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageCodecInfo. Mengembalikan array objek ImageCodecInfo yang berisi informasi tentang encoder gambar yang dibangun dalam GDI."
 type: docs
 weight: 110
 url: /id/net/system.drawing.imaging/imagecodecinfo/getimageencoders/
 ---
 ## ImageCodecInfo.GetImageEncoders method
 
-Mengembalikan arrayImageCodecInfoobjek yang berisi informasi tentang pembuat enkode gambar yang terpasang di GDI+.
+Mengembalikan array objek ImageCodecInfo yang berisi informasi tentang encoder gambar yang dibangun dalam GDI+.
 
 ```csharp
 public static ImageCodecInfo[] GetImageEncoders()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Sebuah array dariImageCodecInfo objek. Masing-masingImageCodecInfo objek dalam larik berisi informasi tentang salah satu pembuat enkode gambar bawaan.
+Array objek ImageCodecInfo. Setiap objek ImageCodecInfo dalam array berisi informasi tentang salah satu encoder gambar bawaan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageCodecInfo](../)
-* ruang nama [System.Drawing.Imaging](../../imagecodecinfo/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

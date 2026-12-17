@@ -1,55 +1,55 @@
 ---
-title: Point.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Menentukan apakah iniPoint berisi koordinat yang sama seperti yang ditentukanObject .
+title: "Point.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Menentukan apakah Point ini berisi koordinat yang sama dengan Objek yang ditentukan."
 type: docs
 weight: 110
 url: /id/net/system.drawing/point/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Menentukan apakah iniPoint berisi koordinat yang sama seperti yang ditentukanObject .
+Menentukan apakah Point ini berisi koordinat yang sama dengan Object yang ditentukan.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| obj | Object | ItuObject untuk mengetes. |
+| obj | Object | Objek yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika obj adalah Titik dan memiliki koordinat yang sama seperti iniPoint .
+`true` jika obj adalah Point dan memiliki koordinat yang sama dengan Point ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Point) {#equals}
 
-Tes apakah lainnya[`Point`](../) struktur memiliki lokasi yang sama ini[`Point`](../) struktur.
+Menguji apakah struktur [`Point`](../) lain memiliki lokasi yang sama dengan struktur [`Point`](../) ini.
 
 ```csharp
 public bool Equals(Point other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| other | Point | Poin lain untuk diuji |
+| other | Point | Titik lain untuk diuji |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika lainnya[`Point`](../) struktur dan properti X dan Y-nya sama dengan properti yang sesuai dari ini[`Point`](../) struktur; jika tidak,`PALSU` .
+Metode ini mengembalikan `true` jika struktur [`Point`](../) lain dan properti X serta Y-nya sama dengan properti yang bersesuaian pada struktur [`Point`](../) ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,58 +1,58 @@
 ---
-title: Size.op_Division
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. MembagiSize oleh sebuahInt32 memproduksiSize .
+title: "Size.op_Division"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Membagi Size dengan Int32 menghasilkan Size"
 type: docs
 weight: 150
 url: /id/net/system.drawing/size/op_division/
 ---
 ## operator / {#op_division}
 
-Membagi[`Size`](../) oleh sebuahInt32 memproduksi[`Size`](../) .
+Membagi [`Size`](../) dengan Int32 menghasilkan [`Size`](../).
 
 ```csharp
 public static Size operator /(Size left, int right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Size | Jenis dividen[`Size`](../). |
-| right | Int32 | Pembagi jenisInt32. |
+| left | Size | Dividen dengan tipe [`Size`](../). |
+| kanan | Int32 | Divisor bertipe Int32. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Hasil tipe[`Size`](../).
+Hasil bertipe [`Size`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator / {#op_division_1}
 
-Membagi[`Size`](../) oleh aSingle memproduksi[`SizeF`](../../sizef/) .
+Membagi [`Size`](../) dengan Single menghasilkan [`SizeF`](../../sizef/).
 
 ```csharp
 public static SizeF operator /(Size left, float right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Size | Jenis dividen[`Size`](../). |
-| right | Single | Pembagi jenisInt32. |
+| left | Size | Dividen dengan tipe [`Size`](../). |
+| kanan | Single | Divisor bertipe Int32. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Hasil tipe[`SizeF`](../../sizef/).
+Hasil bertipe [`SizeF`](../../sizef/).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,48 +1,48 @@
 ---
-title: PathGradientBrush.SetBlendTriangularShape
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathGradientBrush metode. Membuat gradien dengan warna tengah dan falloff linier ke satu warna di sekitarnya.
+title: "PathGradientBrush.SetBlendTriangularShape"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PathGradientBrush. Membuat gradien dengan warna tengah dan penurunan linier ke satu warna di sekitarnya"
 type: docs
 weight: 160
 url: /id/net/system.drawing.drawing2d/pathgradientbrush/setblendtriangularshape/
 ---
 ## SetBlendTriangularShape(float) {#setblendtriangularshape}
 
-Membuat gradien dengan warna tengah dan falloff linier ke satu warna di sekitarnya.
+Membuat gradien dengan warna pusat dan penurunan linear ke satu warna di sekitarnya.
 
 ```csharp
 public void SetBlendTriangularShape(float focus)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| focus | Single | Nilai dari 0 hingga 1 yang menentukan di mana, di sepanjang radial mana pun dari pusat jalur ke batas jalur, warna pusat akan berada pada intensitas tertinggi. Nilai 1 (default) menempatkan intensitas tertinggi di tengah dari jalan. |
+| fokus | Single | Nilai antara 0 hingga 1 yang menentukan di mana, sepanjang radial apa pun dari pusat jalur ke batas jalur, warna pusat akan berada pada intensitas tertinggi. Nilai 1 (default) menempatkan intensitas tertinggi di pusat jalur. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetBlendTriangularShape(float, float) {#setblendtriangularshape_1}
 
-Membuat gradien dengan warna tengah dan falloff linier ke setiap warna di sekitarnya.
+Membuat gradien dengan warna pusat dan penurunan linear ke setiap warna di sekitarnya.
 
 ```csharp
 public void SetBlendTriangularShape(float focus, float scale)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| focus | Single | Nilai dari 0 hingga 1 yang menentukan di mana, di sepanjang radial mana pun dari pusat jalur ke batas jalur, warna pusat akan berada pada intensitas tertinggi. Nilai 1 (default) menempatkan intensitas tertinggi di tengah dari jalan. |
-| scale | Single | Nilai dari 0 hingga 1 yang menentukan intensitas maksimum warna pusat yang didapat dicampur dengan warna batas. Nilai 1 menyebabkan intensitas warna pusat tertinggi, dan ini adalah nilai default. |
+| fokus | Single | Nilai antara 0 hingga 1 yang menentukan di mana, sepanjang radial apa pun dari pusat jalur ke batas jalur, warna pusat akan berada pada intensitas tertinggi. Nilai 1 (default) menempatkan intensitas tertinggi di pusat jalur. |
+| skala | Single | Nilai antara 0 hingga 1 yang menentukan intensitas maksimum warna pusat yang dicampur dengan warna batas. Nilai 1 menghasilkan intensitas tertinggi yang mungkin dari warna pusat, dan nilai ini adalah nilai default. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

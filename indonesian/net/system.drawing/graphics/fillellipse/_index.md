@@ -1,55 +1,55 @@
 ---
-title: Graphics.FillEllipse
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mengisi interior elips yang ditentukan oleh persegi panjang pembatas yang ditentukan oleh struktur RectangleF.
+title: "Graphics.FillEllipse"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mengisi bagian dalam elips yang didefinisikan oleh persegi panjang pembatas yang ditentukan oleh struktur RectangleF."
 type: docs
 weight: 490
 url: /id/net/system.drawing/graphics/fillellipse/
 ---
 ## FillEllipse(Brush, RectangleF) {#fillellipse_1}
 
-Mengisi interior elips yang ditentukan oleh persegi panjang pembatas yang ditentukan oleh struktur RectangleF.
+Mengisi bagian dalam elips yang didefinisikan oleh persegi panjang pembatas yang ditentukan oleh struktur RectangleF.
 
 ```csharp
 public void FillEllipse(Brush brush, RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | Kuas yang menentukan karakteristik isian. |
-| rect | RectangleF | Struktur RectangleF yang merepresentasikan persegi panjang pembatas yang mendefinisikan elips. |
+| brush | Brush | Brush yang menentukan karakteristik pengisian. |
+| rect | RectangleF | Struktur RectangleF yang mewakili persegi panjang pembatas yang mendefinisikan elips. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillEllipse(Brush, float, float, float, float) {#fillellipse}
 
-Mengisi bagian dalam elips yang ditentukan oleh persegi panjang pembatas yang ditentukan oleh sepasang koordinat, lebar, dan tinggi.
+Mengisi bagian dalam elips yang didefinisikan oleh persegi panjang pembatas yang ditentukan oleh sepasang koordinat, lebar, dan tinggi.
 
 ```csharp
 public void FillEllipse(Brush brush, float x, float y, float width, float height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | Brush yang menentukan karakteristik isian. |
-| x | Single | Koordinat x sudut kiri atas persegi panjang pembatas yang menentukan elips. |
-| y | Single | Koordinat y sudut kiri atas persegi panjang pembatas yang menentukan elips. |
-| width | Single | Lebar persegi panjang pembatas yang mendefinisikan elips. |
-| height | Single | Ketinggian persegi panjang pembatas yang mendefinisikan elips. |
+| brush | Brush | Brush yang menentukan karakteristik pengisian. |
+| x | Single | Koordinat x dari sudut kiri atas rectangle pembatas yang mendefinisikan elips. |
+| y | Single | Koordinat y dari sudut kiri atas rectangle pembatas yang mendefinisikan elips. |
+| lebar | Single | Lebar rectangle pembatas yang mendefinisikan elips. |
+| tinggi | Single | Tinggi rectangle pembatas yang mendefinisikan elips. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

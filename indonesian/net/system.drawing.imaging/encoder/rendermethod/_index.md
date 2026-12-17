@@ -1,23 +1,23 @@
 ---
-title: Encoder.RenderMethod
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Encoder bidang. MerupakanEncoder objek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter metode render.
+title: "Encoder.RenderMethod"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Encoder bidang. Mewakili objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter metode render."
 type: docs
 weight: 70
 url: /id/net/system.drawing.imaging/encoder/rendermethod/
 ---
 ## Encoder.RenderMethod field
 
-MerupakanEncoder objek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter metode render.
+Mewakili objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter metode render.
 
 ```csharp
 public static readonly Encoder RenderMethod;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../)
-* ruang nama [System.Drawing.Imaging](../../encoder/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

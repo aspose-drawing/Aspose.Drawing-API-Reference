@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.SetMarkers
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menetapkan penanda untuk iniGraphicsPath .
+title: "GraphicsPath.SetMarkers"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menetapkan penanda pada GraphicsPath ini."
 type: docs
 weight: 320
 url: /id/net/system.drawing.drawing2d/graphicspath/setmarkers/
 ---
 ## GraphicsPath.SetMarkers method
 
-Menetapkan penanda untuk ini[`GraphicsPath`](../) .
+Menetapkan penanda pada [`GraphicsPath`](../) ini.
 
 ```csharp
 public void SetMarkers()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

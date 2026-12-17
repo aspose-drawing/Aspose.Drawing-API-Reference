@@ -1,28 +1,28 @@
 ---
-title: Pens.FloralWhite
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat bunga putihPen .
+title: "Pens.FloralWhite"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen putih floral"
 type: docs
 weight: 440
 url: /id/net/system.drawing/pens/floralwhite/
 ---
 ## Pens.FloralWhite property
 
-Mendapat bunga putihPen .
+Mendapatkan Pen putih bunga.
 
 ```csharp
 public static Pen FloralWhite { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Bunga putihPen .
+Pen putih floral.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

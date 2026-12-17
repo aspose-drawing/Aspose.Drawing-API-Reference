@@ -1,32 +1,32 @@
 ---
-title: Size.op_Implicit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. Mengonversi yang ditentukanSize ke aSizeF .
+title: "Size.op_Implicit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Mengonversi Size yang ditentukan menjadi SizeF"
 type: docs
 weight: 180
 url: /id/net/system.drawing/size/op_implicit/
 ---
 ## Size Implicit operator
 
-Mengonversi yang ditentukanSize ke aSizeF .
+Mengonversi Size yang ditentukan menjadi SizeF.
 
 ```csharp
 public static implicit operator SizeF(Size p)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| p | Size | ItuSize untuk mengubah. |
+| p | Ukuran | Size yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuSizeF struktur yang dikonversi oleh operator ini.
+Struktur SizeF yang menjadi target konversi operator ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

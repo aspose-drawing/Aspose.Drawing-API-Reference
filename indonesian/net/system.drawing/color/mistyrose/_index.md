@@ -1,27 +1,27 @@
 ---
-title: Color.MistyRose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFFFE4E1.
+title: "Color.MistyRose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB FFFFE4E1"
 type: docs
 weight: 930
 url: /id/net/system.drawing/color/mistyrose/
 ---
 ## Color.MistyRose property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFFFE4E1.
+Mendapatkan warna yang didefinisikan oleh sistem yang memiliki nilai ARGB #FFFFE4E1.
 
 ```csharp
 public static Color MistyRose { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

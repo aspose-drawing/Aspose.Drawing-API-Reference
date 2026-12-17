@@ -1,27 +1,27 @@
 ---
-title: Color.IsEmpty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapat nilai yang menunjukkan apakah iniColor struktur tidak diinisialisasi.
+title: "Color.IsEmpty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan nilai yang menunjukkan apakah struktur Color ini belum diinisialisasi"
 type: docs
 weight: 1490
 url: /id/net/system.drawing/color/isempty/
 ---
 ## Color.IsEmpty property
 
-Mendapat nilai yang menunjukkan apakah iniColor struktur tidak diinisialisasi.
+Mendapatkan nilai yang menunjukkan apakah struktur Color ini belum diinisialisasi.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Properti ini mengembalikan true jika warna ini tidak diinisialisasi; jika tidak, false.
+Properti ini mengembalikan true jika warna ini belum diinisialisasi; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: StringFormat.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat metode. Membuat salinan yang tepat dari iniStringFormat obyek.
+title: "StringFormat.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode StringFormat. Membuat salinan persis dari objek StringFormat ini"
 type: docs
 weight: 110
 url: /id/net/system.drawing/stringformat/clone/
 ---
 ## StringFormat.Clone method
 
-Membuat salinan yang tepat dari ini[`StringFormat`](../) obyek.
+Membuat salinan persis dari objek [`StringFormat`](../) ini.
 
 ```csharp
 public StringFormat Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`StringFormat`](../) objek yang dibuat metode ini.
+Objek [`StringFormat`](../) yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: StringFormat.DigitSubstitutionLanguage
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat Properti. Mendapatkan bahasa yang digunakan saat digit lokal diganti dengan digit barat.
+title: "StringFormat.DigitSubstitutionLanguage"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti StringFormat. Mendapatkan bahasa yang digunakan ketika digit lokal digantikan dengan digit barat"
 type: docs
 weight: 50
 url: /id/net/system.drawing/stringformat/digitsubstitutionlanguage/
 ---
 ## StringFormat.DigitSubstitutionLanguage property
 
-Mendapatkan bahasa yang digunakan saat digit lokal diganti dengan digit barat.
+Mendapatkan bahasa yang digunakan ketika digit lokal digantikan dengan digit barat.
 
 ```csharp
 public int DigitSubstitutionLanguage { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Pengidentifikasi bahasa Dukungan Bahasa Nasional (NLS) yang mengidentifikasi bahasa yang akan digunakan saat digit lokal diganti dengan digit barat. Anda dapat melewatiLCID properti dari aCultureInfo objek sebagai pengidentifikasi bahasa NLS. Misalnya, Anda membuatCultureInfo objek dengan meneruskan string "ar-EG" ke aCultureInfo konstruktor. Jika Anda lulusLCID property dari ituCultureInfo objek beserta.Traditional ke itu[`SetDigitSubstitution`](../setdigitsubstitution/) metode, maka digit Arab-Indikasi akan diganti dengan digit barat pada waktu tampilan.
+Pengidentifikasi bahasa National Language Support (NLS) yang mengidentifikasi bahasa yang akan digunakan ketika digit lokal digantikan dengan digit barat. Anda dapat meneruskan properti LCID dari objek CultureInfo sebagai pengidentifikasi bahasa NLS. Misalnya, anggap Anda membuat objek CultureInfo dengan meneruskan string "ar-EG" ke konstruktor CultureInfo. Jika Anda meneruskan properti LCID dari objek CultureInfo tersebut bersama dengan .Traditional ke metode [`SetDigitSubstitution`](../setdigitsubstitution/), maka digit Arab-Indic akan digantikan dengan digit barat pada saat tampilan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

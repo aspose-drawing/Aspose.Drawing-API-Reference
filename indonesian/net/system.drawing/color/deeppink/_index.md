@@ -1,27 +1,27 @@
 ---
-title: Color.DeepPink
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFFF1493.
+title: "Color.DeepPink"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang didefinisikan sistem yang memiliki nilai ARGB FFFF1493"
 type: docs
 weight: 390
 url: /id/net/system.drawing/color/deeppink/
 ---
 ## Color.DeepPink property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFFF1493.
+Mendapatkan warna yang didefinisikan oleh sistem dengan nilai ARGB #FFFF1493.
 
 ```csharp
 public static Color DeepPink { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

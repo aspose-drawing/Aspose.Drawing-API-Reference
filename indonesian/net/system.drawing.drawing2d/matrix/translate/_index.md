@@ -1,51 +1,51 @@
 ---
-title: Matrix.Translate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix metode. Menerapkan vektor terjemahan yang ditentukan offsetX dan offsetY ke Matriks ini dengan menambahkan vektor terjemahan.
+title: "Matrix.Translate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Matrix. Menerapkan vektor translasi yang ditentukan offsetX dan offsetY ke Matrix ini dengan menambahkan vektor translasi di depan."
 type: docs
 weight: 180
 url: /id/net/system.drawing.drawing2d/matrix/translate/
 ---
 ## Translate(float, float) {#translate}
 
-Menerapkan vektor terjemahan yang ditentukan (offsetX dan offsetY) ke Matriks ini dengan menambahkan vektor terjemahan.
+Menerapkan vektor translasi yang ditentukan (offsetX dan offsetY) ke Matrix ini dengan menambahkan vektor translasi di depan.
 
 ```csharp
 public void Translate(float offsetX, float offsetY)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| offsetX | Single | Nilai x yang digunakan untuk menerjemahkan Matriks ini. |
-| offsetY | Single | Nilai y yang digunakan untuk menerjemahkan Matriks ini. |
+| offsetX | Single | Nilai x yang digunakan untuk mentranslasi Matriks ini. |
+| offsetY | Single | Nilai y yang digunakan untuk mentranslasi Matriks ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Translate(float, float, MatrixOrder) {#translate_1}
 
-Menerapkan vektor terjemahan yang ditentukan ke Matriks ini dalam urutan yang ditentukan.
+Menerapkan vektor translasi yang ditentukan ke Matrix ini dalam urutan yang ditentukan.
 
 ```csharp
 public void Translate(float offsetX, float offsetY, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| offsetX | Single | Nilai x yang digunakan untuk menerjemahkan Matriks ini. |
-| offsetY | Single | Nilai y yang digunakan untuk menerjemahkan Matriks ini. |
-| order | MatrixOrder | MatrixOrder yang menentukan urutan (tambahkan atau awali) di mana terjemahan diterapkan ke Matrix ini. |
+| offsetX | Single | Nilai x yang digunakan untuk mentranslasi Matriks ini. |
+| offsetY | Single | Nilai y yang digunakan untuk mentranslasi Matriks ini. |
+| urutan | MatrixOrder | Sebuah MatrixOrder yang menentukan urutan (menambahkan atau mendahului) penerapan translasi pada Matriks ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

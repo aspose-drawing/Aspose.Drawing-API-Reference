@@ -1,28 +1,28 @@
 ---
-title: Bitmap.Palette
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap Properti. Mendapatkan atau menyetel palet warna yang digunakan untuk iniImage .
+title: "Bitmap.Palette"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Bitmap. Mendapatkan atau mengatur palet warna yang digunakan untuk Image ini"
 type: docs
 weight: 40
 url: /id/net/system.drawing/bitmap/palette/
 ---
 ## Bitmap.Palette property
 
-Mendapatkan atau menyetel palet warna yang digunakan untuk iniImage .
+Mendapatkan atau mengatur palet warna yang digunakan untuk Image ini.
 
 ```csharp
 public override ColorPalette Palette { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColorPalette yang mewakili palet warna yang digunakan untuk iniImage.
+Sebuah ColorPalette yang mewakili palet warna yang digunakan untuk Image ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorPalette](../../../system.drawing.imaging/colorpalette/)
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.MediumSeaGreen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF3CB371.
+title: "Color.MediumSeaGreen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF3CB371"
 type: docs
 weight: 860
 url: /id/net/system.drawing/color/mediumseagreen/
 ---
 ## Color.MediumSeaGreen property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FF3CB371.
+Mendapatkan warna yang didefinisikan oleh sistem yang memiliki nilai ARGB #FF3CB371.
 
 ```csharp
 public static Color MediumSeaGreen { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

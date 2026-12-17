@@ -1,24 +1,24 @@
 ---
-title: LinearGradientBrush.Rectangle
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush Properti. Mendapat bidang persegi panjang yang menentukan titik awal dan akhir gradien.
+title: "LinearGradientBrush.Rectangle"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti LinearGradientBrush. Mendapatkan wilayah persegi panjang yang mendefinisikan titik awal dan akhir gradien."
 type: docs
 weight: 60
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/rectangle/
 ---
 ## LinearGradientBrush.Rectangle property
 
-Mendapat bidang persegi panjang yang menentukan titik awal dan akhir gradien.
+Mengambil wilayah persegi panjang yang mendefinisikan titik awal dan akhir dari gradien.
 
 ```csharp
 public RectangleF Rectangle { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

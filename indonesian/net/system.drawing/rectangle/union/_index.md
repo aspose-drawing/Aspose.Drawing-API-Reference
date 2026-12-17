@@ -1,32 +1,32 @@
 ---
-title: Rectangle.Union
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Mendapat aRectangle struktur yang mengandung penyatuan duaRectangle struktur.
+title: "Rectangle.Union"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Mendapatkan struktur Rectangle yang berisi gabungan dua struktur Rectangle."
 type: docs
 weight: 90
 url: /id/net/system.drawing/rectangle/union/
 ---
 ## Rectangle.Union method
 
-Mendapat aRectangle struktur yang mengandung penyatuan duaRectangle struktur.
+Mendapatkan struktur Rectangle yang berisi gabungan dari dua struktur Rectangle.
 
 ```csharp
 public static Rectangle Union(Rectangle a, Rectangle b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| a | Rectangle | Sebuah persegi panjang pertama untuk penyatuan. |
-| b | Rectangle | Sebuah persegi panjang kedua untuk penyatuan. |
+| a | Rectangle | Sebuah persegi pertama untuk digabungkan. |
+| b | Rectangle | Sebuah persegi kedua untuk digabungkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ARectangle struktur yang membatasi penyatuan keduanya[`Rectangle`](../) struktur.
+Sebuah struktur Rectangle yang membatasi gabungan dari dua struktur [`Rectangle`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

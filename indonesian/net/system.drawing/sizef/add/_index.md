@@ -1,32 +1,32 @@
 ---
-title: SizeF.Add
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. Menambahkan lebar dan tinggi dari satuSizeF struktur dengan lebar dan tinggi yang lainSizeF struktur.
+title: "SizeF.Add"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Menambahkan lebar dan tinggi satu struktur SizeF ke lebar dan tinggi struktur SizeF lainnya"
 type: docs
 weight: 30
 url: /id/net/system.drawing/sizef/add/
 ---
 ## SizeF.Add method
 
-Menambahkan lebar dan tinggi dari satuSizeF struktur dengan lebar dan tinggi yang lainSizeF struktur.
+Menambahkan lebar dan tinggi dari satu struktur SizeF ke lebar dan tinggi struktur SizeF lainnya.
 
 ```csharp
 public static SizeF Add(SizeF sz1, SizeF sz2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| sz1 | SizeF | PertamaSizeF struktur untuk ditambahkan. |
-| sz2 | SizeF | KeduaSizeF struktur untuk ditambahkan. |
+| sz1 | SizeF | Struktur SizeF pertama yang akan ditambahkan. |
+| sz2 | SizeF | Struktur SizeF kedua yang akan ditambahkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ASizeF struktur yang merupakan hasil operasi penjumlahan.
+Struktur SizeF yang merupakan hasil operasi penjumlahan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

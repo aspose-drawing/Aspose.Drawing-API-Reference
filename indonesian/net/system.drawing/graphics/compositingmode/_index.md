@@ -1,28 +1,28 @@
 ---
-title: Graphics.CompositingMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat atau menyetel nilai yang menentukan cara gambar gabungan digambar ke siniGraphics .
+title: "Graphics.CompositingMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan atau mengatur nilai yang menentukan bagaimana gambar yang digabungkan digambar ke Graphics ini"
 type: docs
 weight: 50
 url: /id/net/system.drawing/graphics/compositingmode/
 ---
 ## Graphics.CompositingMode property
 
-Mendapat atau menyetel nilai yang menentukan cara gambar gabungan digambar ke siniGraphics .
+Mendapatkan atau mengatur nilai yang menentukan bagaimana gambar gabungan digambar ke Graphics ini.
 
 ```csharp
 public CompositingMode CompositingMode { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Properti ini menentukan anggota dariCompositingMode pencacahan. Standarnya adalahSourceOver .
+Properti ini menentukan anggota dari enumerasi CompositingMode. Nilai default adalah SourceOver.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [CompositingMode](../../../system.drawing.drawing2d/compositingmode/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

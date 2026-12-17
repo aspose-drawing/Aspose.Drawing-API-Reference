@@ -1,28 +1,28 @@
 ---
-title: SizeF.ToPointF
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. Mengonversi aSizeF struktur ke aPointF struktur.
+title: "SizeF.ToPointF"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Mengonversi struktur SizeF menjadi struktur PointF"
 type: docs
 weight: 100
 url: /id/net/system.drawing/sizef/topointf/
 ---
 ## SizeF.ToPointF method
 
-Mengonversi aSizeF struktur ke aPointF struktur.
+Mengonversi struktur SizeF menjadi struktur PointF.
 
 ```csharp
 public PointF ToPointF()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-pengembalian aPointF struktur.
+Mengembalikan struktur PointF.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: RectangleF.IntersectsWith
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Menentukan apakah persegi panjang ini berpotongan denganrect .
+title: "RectangleF.IntersectsWith"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Menentukan apakah persegi panjang ini berpotongan dengan rect"
 type: docs
 weight: 210
 url: /id/net/system.drawing/rectanglef/intersectswith/
 ---
 ## RectangleF.IntersectsWith method
 
-Menentukan apakah persegi panjang ini berpotongan dengan*rect* .
+Menentukan apakah persegi panjang ini berpotongan dengan *rect*.
 
 ```csharp
 public bool IntersectsWith(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | rect | RectangleF | Persegi panjang untuk diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan nilai true jika ada persimpangan.
+Metode ini mengembalikan true jika ada interseksi apa pun.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

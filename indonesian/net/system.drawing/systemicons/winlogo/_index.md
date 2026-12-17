@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.WinLogo
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemIcons Properti. MendapatIcon objek yang berisi ikon logo Windows WIN32 IDI_WINLOGO.
+title: "SystemIcons.WinLogo"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemIcons. Mendapatkan objek Icon yang berisi ikon logo Windows WIN32 IDI_WINLOGO"
 type: docs
 weight: 110
 url: /id/net/system.drawing/systemicons/winlogo/
 ---
 ## SystemIcons.WinLogo property
 
-MendapatIcon objek yang berisi ikon logo Windows (WIN32: IDI_WINLOGO).
+Mendapatkan objek Icon yang berisi ikon logo Windows (WIN32: IDI_WINLOGO).
 
 ```csharp
 public static Icon WinLogo { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-AnIcon objek yang berisi ikon winlogo.
+Objek Icon yang berisi ikon winlogo.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* ruang nama [System.Drawing](../../systemicons/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

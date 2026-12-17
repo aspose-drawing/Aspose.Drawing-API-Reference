@@ -1,27 +1,27 @@
 ---
-title: Icon.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Icon metode. MenggandakanIcon  membuat gambar duplikat.
+title: "Icon.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Icon. Menggandakan Icon dengan membuat gambar duplikat"
 type: docs
 weight: 80
 url: /id/net/system.drawing/icon/clone/
 ---
 ## Icon.Clone method
 
-MenggandakanIcon , membuat gambar duplikat.
+Mengkloning Icon, membuat gambar duplikat.
 
 ```csharp
 public object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Objek yang dapat dilemparkan keIcon .
+Objek yang dapat di-cast menjadi Icon.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

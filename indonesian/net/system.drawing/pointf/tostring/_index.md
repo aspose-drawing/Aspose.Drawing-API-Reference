@@ -1,27 +1,27 @@
 ---
-title: PointF.ToString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF metode. Mengubah atribut iniPointF ke string yang dapat dibaca manusia.
+title: "PointF.ToString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode PointF. Mengonversi atribut PointF ini menjadi string yang dapat dibaca manusia"
 type: docs
 weight: 100
 url: /id/net/system.drawing/pointf/tostring/
 ---
 ## PointF.ToString method
 
-Mengubah atribut ini[`PointF`](../) ke string yang dapat dibaca manusia.
+Mengonversi atribut [`PointF`](../) ini menjadi string yang dapat dibaca manusia.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Metode ini mengembalikan presentasi yang dapat dibaca manusia dari objek ini..
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

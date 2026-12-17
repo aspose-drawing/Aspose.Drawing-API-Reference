@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.ClearRemapTable
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menghapus tabel remap warna untuk kategori default.
+title: "ImageAttributes.ClearRemapTable"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode ImageAttributes. Menghapus tabel colorremap untuk kategori default."
 type: docs
 weight: 90
 url: /id/net/system.drawing.imaging/imageattributes/clearremaptable/
@@ -14,11 +14,11 @@ Menghapus tabel remap warna untuk kategori default.
 public void ClearRemapTable()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -30,15 +30,15 @@ Menghapus tabel remap warna untuk kategori tertentu.
 public void ClearRemapTable(ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang tabel remap dibersihkan. |
+| tipe | ColorAdjustType | Elemen dari ColorAdjustType yang menentukan kategori di mana tabel remap dihapus. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Matrix.IsIdentity
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix Properti. Mendapat nilai yang menunjukkan apakah Matriks ini adalah matriks identitas.
+title: "Matrix.IsIdentity"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Matrix. Mengembalikan nilai yang menunjukkan apakah Matrix ini adalah matriks identitas."
 type: docs
 weight: 30
 url: /id/net/system.drawing.drawing2d/matrix/isidentity/
 ---
 ## Matrix.IsIdentity property
 
-Mendapat nilai yang menunjukkan apakah Matriks ini adalah matriks identitas.
+Mendapatkan nilai yang menunjukkan apakah Matrix ini adalah matriks identitas.
 
 ```csharp
 public bool IsIdentity { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

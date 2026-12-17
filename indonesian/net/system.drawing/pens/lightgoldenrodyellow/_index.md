@@ -1,28 +1,28 @@
 ---
-title: Pens.LightGoldenrodYellow
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat goldenrod muda berwarna kuningPen .
+title: "Pens.LightGoldenrodYellow"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen kuning goldenrod terang"
 type: docs
 weight: 670
 url: /id/net/system.drawing/pens/lightgoldenrodyellow/
 ---
 ## Pens.LightGoldenrodYellow property
 
-Mendapat goldenrod muda berwarna kuningPen .
+Mendapatkan Pen light goldenrod yellow.
 
 ```csharp
 public static Pen LightGoldenrodYellow { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Goldenrod muda berwarna kuningPen .
+Pen kuning goldenrod terang.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

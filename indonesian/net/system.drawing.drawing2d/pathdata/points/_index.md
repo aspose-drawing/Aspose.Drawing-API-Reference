@@ -1,28 +1,28 @@
 ---
-title: PathData.Points
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathData Properti. Mendapat atau menetapkan arrayPointF struktur yang mewakili titiktitik di mana jalur dibangun.
+title: "PathData.Points"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PathData. Mendapatkan atau mengatur array struktur PointF yang mewakili titik-titik yang membentuk jalur."
 type: docs
 weight: 20
 url: /id/net/system.drawing.drawing2d/pathdata/points/
 ---
 ## PathData.Points property
 
-Mendapat atau menetapkan arrayPointF struktur yang mewakili titik-titik di mana jalur dibangun.
+Mendapatkan atau mengatur array struktur PointF yang mewakili titik-titik yang membentuk jalur.
 
 ```csharp
 public PointF[] Points { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-TA array dariPointF objek yang mewakili titik-titik di mana jalan dibangun.
+Array PointF yang mewakili titik-titik yang membentuk jalur.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathData](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathdata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

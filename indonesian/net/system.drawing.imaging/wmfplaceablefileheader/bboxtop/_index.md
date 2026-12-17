@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.BboxTop
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: WmfPlaceableFileHeader Properti. Mendapat atau menyetel koordinat y sudut kiri atas persegi panjang pembatas gambar metafile pada perangkat keluaran.
+title: "WmfPlaceableFileHeader.BboxTop"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti WmfPlaceableFileHeader. Mendapatkan atau mengatur koordinat y sudut kiri-atas dari persegi pembatas gambar metafile pada perangkat keluaran."
 type: docs
 weight: 50
 url: /id/net/system.drawing.imaging/wmfplaceablefileheader/bboxtop/
 ---
 ## WmfPlaceableFileHeader.BboxTop property
 
-Mendapat atau menyetel koordinat y sudut kiri atas persegi panjang pembatas gambar metafile pada perangkat keluaran.
+Mendapatkan atau mengatur koordinat y dari sudut kiri-atas dari persegi panjang pembatas gambar metafile pada perangkat keluaran.
 
 ```csharp
 public short BboxTop { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koordinat y sudut kiri atas persegi panjang pembatas gambar metafile pada perangkat keluaran.
+Koordinat y sudut kiri-atas dari persegi pembatas gambar metafile pada perangkat keluaran.
 
-### Lihat juga
+### Lihat Juga
 
 * class [WmfPlaceableFileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

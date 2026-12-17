@@ -1,28 +1,28 @@
 ---
-title: Pens.Gold
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat emasPen .
+title: "Pens.Gold"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen emas"
 type: docs
 weight: 490
 url: /id/net/system.drawing/pens/gold/
 ---
 ## Pens.Gold property
 
-Mendapat emasPen .
+Mendapatkan Pen emas.
 
 ```csharp
 public static Pen Gold { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-EmasPen .
+Pen emas.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

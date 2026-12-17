@@ -1,27 +1,27 @@
 ---
-title: Rectangle.IsEmpty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle Properti. Mendapat nilai yang menunjukkan apakah semua properti numerik iniRectangle memiliki nilai nol.
+title: "Rectangle.IsEmpty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Rectangle. Mendapatkan nilai yang menunjukkan apakah semua properti numerik dari Rectangle ini memiliki nilai nol."
 type: docs
 weight: 120
 url: /id/net/system.drawing/rectangle/isempty/
 ---
 ## Rectangle.IsEmpty property
 
-Mendapat nilai yang menunjukkan apakah semua properti numerik ini[`Rectangle`](../) memiliki nilai nol.
+Mendapatkan nilai yang menunjukkan apakah semua properti numerik dari [`Rectangle`](../) ini memiliki nilai nol.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Properti ini kembali`BENAR` jikaWidth ,Height ,X , danY properti ini[`Rectangle`](../) semuanya memiliki nilai nol; jika tidak,`PALSU` .
+Properti ini mengembalikan `true` jika properti Width, Height, X, dan Y dari [`Rectangle`](../) ini semuanya bernilai nol; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

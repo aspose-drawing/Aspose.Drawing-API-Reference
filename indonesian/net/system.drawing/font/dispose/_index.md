@@ -1,23 +1,23 @@
 ---
-title: Font.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font metode. Merilis semua sumber daya yang digunakan oleh iniFont .
+title: "Font.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Font. Membebaskan semua sumber daya yang digunakan oleh Font ini"
 type: docs
 weight: 190
 url: /id/net/system.drawing/font/dispose/
 ---
 ## Font.Dispose method
 
-Merilis semua sumber daya yang digunakan oleh iniFont .
+Membebaskan semua sumber daya yang digunakan oleh Font ini.
 
 ```csharp
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

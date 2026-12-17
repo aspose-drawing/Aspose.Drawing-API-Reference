@@ -1,7 +1,7 @@
 ---
-title: Color.PaleGoldenrod
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFEEE8AA.
+title: "Color.PaleGoldenrod"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Color properti. Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB FFEEE8AA"
 type: docs
 weight: 1030
 url: /id/net/system.drawing/color/palegoldenrod/
@@ -14,14 +14,14 @@ Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFEEE8AA.
 public static Color PaleGoldenrod { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

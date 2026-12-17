@@ -1,7 +1,7 @@
 ---
-title: FrameDimension.Resolution
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FrameDimension Properti. Mendapatkan dimensi resolusi.
+title: "FrameDimension.Resolution"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti FrameDimension. Mendapatkan dimensi resolusi."
 type: docs
 weight: 30
 url: /id/net/system.drawing.imaging/framedimension/resolution/
@@ -14,10 +14,10 @@ Mendapatkan dimensi resolusi.
 public static FrameDimension Resolution { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [FrameDimension](../)
-* ruang nama [System.Drawing.Imaging](../../framedimension/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

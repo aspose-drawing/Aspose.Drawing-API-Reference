@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.MiddleInset
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: AdjustableArrowCap Properti. Mendapat atau menyetel jumlah unit antara garis tepi tutup panah dan isian.
+title: "AdjustableArrowCap.MiddleInset"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti AdjustableArrowCap. Mendapatkan atau mengatur jumlah unit antara outline dari tutup panah dan isi."
 type: docs
 weight: 40
 url: /id/net/system.drawing.drawing2d/adjustablearrowcap/middleinset/
 ---
 ## AdjustableArrowCap.MiddleInset property
 
-Mendapat atau menyetel jumlah unit antara garis tepi tutup panah dan isian.
+Mendapatkan atau mengatur jumlah unit antara garis luar penutup panah dan isinya.
 
 ```csharp
 public float MiddleInset { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jumlah unit antara garis batas tutup panah dan isi tutup panah.
+Jumlah unit antara outline dari tutup panah dan isi tutup panah.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AdjustableArrowCap](../)
-* ruang nama [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

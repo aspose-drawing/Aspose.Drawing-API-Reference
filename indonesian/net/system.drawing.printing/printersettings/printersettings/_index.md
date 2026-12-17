@@ -1,7 +1,7 @@
 ---
-title: PrinterSettings.PrinterSettings
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrinterSettings konstruktor. Konstruktor default.
+title: "PrinterSettings.PrinterSettings"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor PrinterSettings. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing.printing/printersettings/printersettings/
@@ -14,10 +14,10 @@ Konstruktor default.
 public PrinterSettings()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrinterSettings](../)
-* ruang nama [System.Drawing.Printing](../../printersettings/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

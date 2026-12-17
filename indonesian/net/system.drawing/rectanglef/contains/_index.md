@@ -1,81 +1,81 @@
 ---
-title: RectangleF.Contains
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Menentukan apakah titik yang ditentukan terkandung di dalamnyaRectangleF struktur.
+title: "RectangleF.Contains"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Menentukan apakah titik yang ditentukan berada di dalam struktur RectangleF ini"
 type: docs
 weight: 180
 url: /id/net/system.drawing/rectanglef/contains/
 ---
 ## Contains(float, float) {#contains}
 
-Menentukan apakah titik yang ditentukan terkandung di dalamnyaRectangleF struktur.
+Menentukan apakah titik yang ditentukan berada di dalam struktur RectangleF ini.
 
 ```csharp
 public bool Contains(float x, float y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | koordinat x dari titik yang akan diuji. |
+| x | Single | Koordinat x dari titik yang akan diuji. |
 | y | Single | Koordinat y dari titik yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika titik yang didefinisikan oleh x dan y terkandung di dalamnyaRectangleF struktur; jika tidak`PALSU` .
+Metode ini mengembalikan `true` jika titik yang didefinisikan oleh x dan y berada di dalam struktur RectangleF ini; jika tidak `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(PointF) {#contains_1}
 
-Menentukan apakah titik yang ditentukan terkandung di dalamnyaRectangleF struktur.
+Menentukan apakah titik yang ditentukan berada di dalam struktur RectangleF ini.
 
 ```csharp
 public bool Contains(PointF pt)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | PointF | ItuPointF untuk mengetes. |
+| pt | PointF | PointF yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika titik yang diwakili oleh parameter pt terkandung di dalamnyaRectangleF struktur; jika tidak`PALSU` .
+Metode ini mengembalikan `true` jika titik yang direpresentasikan oleh parameter pt berada di dalam struktur RectangleF ini; jika tidak `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(RectangleF) {#contains_2}
 
-Menentukan apakah wilayah persegi panjang diwakili oleh*rect* sepenuhnya terkandung dalam iniRectangleF struktur.
+Menentukan apakah wilayah persegi panjang yang direpresentasikan oleh *rect* sepenuhnya berada di dalam struktur RectangleF ini.
 
 ```csharp
 public bool Contains(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | ItuRectangleF untuk mengetes. |
+| rect | RectangleF | RectangleF yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika daerah persegi panjang diwakili oleh*rect* seluruhnya terkandung dalam wilayah persegi panjang yang diwakili oleh iniRectangleF ; jika tidak`PALSU` .
+Metode ini mengembalikan `true` jika wilayah persegi panjang yang direpresentasikan oleh *rect* sepenuhnya berada di dalam wilayah persegi panjang yang direpresentasikan oleh RectangleF ini; jika tidak `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

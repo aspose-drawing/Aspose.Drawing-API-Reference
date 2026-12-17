@@ -1,32 +1,32 @@
 ---
-title: FontFamily.IsStyleAvailable
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontFamily metode. Menunjukkan apakah yang ditentukanFontStyle pencacahan tersedia.
+title: "FontFamily.IsStyleAvailable"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode FontFamily. Menunjukkan apakah enumerasi FontStyle yang ditentukan tersedia"
 type: docs
 weight: 140
 url: /id/net/system.drawing/fontfamily/isstyleavailable/
 ---
 ## FontFamily.IsStyleAvailable method
 
-Menunjukkan apakah yang ditentukanFontStyle pencacahan tersedia.
+Menunjukkan apakah enumerasi FontStyle yang ditentukan tersedia.
 
 ```csharp
 public bool IsStyleAvailable(FontStyle style)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| style | FontStyle | ItuFontStyle untuk mengetes. |
+| gaya | FontStyle | FontStyle yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar jika ditentukanFontStyle tersedia; jika tidak, salah.
+true jika FontStyle yang ditentukan tersedia; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* ruang nama [System.Drawing](../../fontfamily/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: PathGradientBrush.Transform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathGradientBrush Properti. Mendapat atau menyetel salinan dariMatrix yang mendefinisikan transform geometris lokal untuk iniPathGradientBrush .
+title: "PathGradientBrush.Transform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PathGradientBrush. Mendapatkan atau mengatur salinan Matrix yang mendefinisikan transformasi geometris lokal untuk PathGradientBrush ini"
 type: docs
 weight: 90
 url: /id/net/system.drawing.drawing2d/pathgradientbrush/transform/
 ---
 ## PathGradientBrush.Transform property
 
-Mendapat atau menyetel salinan dariMatrix yang mendefinisikan transform geometris lokal untuk iniPathGradientBrush .
+Mendapatkan atau mengatur salinan Matrix yang mendefinisikan transformasi geometrik lokal untuk PathGradientBrush ini.
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../matrix/)
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

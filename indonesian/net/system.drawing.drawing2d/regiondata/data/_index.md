@@ -1,27 +1,27 @@
 ---
-title: RegionData.Data
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RegionData Properti. Mendapat atau menetapkan array byte yang menentukanRegion objek.
+title: "RegionData.Data"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti RegionData. Mendapatkan atau mengatur array byte yang menentukan objek Region"
 type: docs
 weight: 10
 url: /id/net/system.drawing.drawing2d/regiondata/data/
 ---
 ## RegionData.Data property
 
-Mendapat atau menetapkan array byte yang menentukanRegion objek.
+Mengambil atau mengatur array byte yang menentukan objek Region.
 
 ```csharp
 public byte[] Data { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Array byte yang menentukanRegion objek.
+Array byte yang menentukan objek Region.
 
-### Lihat juga
+### Lihat Juga
 
 * class [RegionData](../)
-* ruang nama [System.Drawing.Drawing2D](../../regiondata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../regiondata/)
+* assembly [Aspose.Drawing](../../../)
 
 

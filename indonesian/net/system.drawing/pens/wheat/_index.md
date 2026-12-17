@@ -1,28 +1,28 @@
 ---
-title: Pens.Wheat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat gandumPen .
+title: "Pens.Wheat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen gandum"
 type: docs
 weight: 1370
 url: /id/net/system.drawing/pens/wheat/
 ---
 ## Pens.Wheat property
 
-Mendapat gandumPen .
+Mendapatkan Pen berwarna gandum.
 
 ```csharp
 public static Pen Wheat { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-GandumPen .
+Pen gandum.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

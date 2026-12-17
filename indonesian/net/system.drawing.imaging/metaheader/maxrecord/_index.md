@@ -1,23 +1,23 @@
 ---
-title: MetaHeader.MaxRecord
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetaHeader Properti. Mendapat atau menetapkan ukuran dalam byte dari record terbesar dalam asosiasiMetafile objek.
+title: "MetaHeader.MaxRecord"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetaHeader. Mendapatkan dan mengatur ukuran dalam byte dari rekaman terbesar dalam objek Metafile yang terkait."
 type: docs
 weight: 30
 url: /id/net/system.drawing.imaging/metaheader/maxrecord/
 ---
 ## MetaHeader.MaxRecord property
 
-Mendapat atau menetapkan ukuran, dalam byte, dari record terbesar dalam asosiasi[`Metafile`](../../metafile/) objek.
+Mendapatkan atau mengatur ukuran, dalam byte, dari rekaman terbesar dalam objek [`Metafile`](../../metafile/) yang terkait.
 
 ```csharp
 public int MaxRecord { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetaHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metaheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

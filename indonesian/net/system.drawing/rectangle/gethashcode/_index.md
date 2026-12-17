@@ -1,27 +1,27 @@
 ---
-title: Rectangle.GetHashCode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Mengembalikan kode hash untuk iniRectangle struktur. Untuk informasi tentang penggunaan kode hash lihat GetHashCode .
+title: "Rectangle.GetHashCode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Mengembalikan kode hash untuk struktur Rectangle ini. Untuk informasi tentang penggunaan kode hash, lihat GetHashCode"
 type: docs
 weight: 230
 url: /id/net/system.drawing/rectangle/gethashcode/
 ---
 ## Rectangle.GetHashCode method
 
-Mengembalikan kode hash untuk iniRectangle struktur. Untuk informasi tentang penggunaan kode hash, lihat GetHashCode .
+Mengembalikan kode hash untuk struktur Rectangle ini. Untuk informasi tentang penggunaan kode hash, lihat GetHashCode .
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Integer yang mewakili kode hash untuk persegi panjang ini.
+Bilangan bulat yang mewakili kode hash untuk rectangle ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

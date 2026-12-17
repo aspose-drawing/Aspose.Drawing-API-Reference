@@ -1,32 +1,32 @@
 ---
-title: Size.Round
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. Mengonversi yang ditentukanSizeF struktur ke aSizestructure dengan membulatkan nilai dariSizeF struktur ke nilai integer terdekat.
+title: "Size.Round"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Mengonversi struktur SizeF yang ditentukan menjadi struktur Size dengan membulatkan nilai-nilai struktur SizeF ke nilai integer terdekat."
 type: docs
 weight: 50
 url: /id/net/system.drawing/size/round/
 ---
 ## Size.Round method
 
-Mengonversi yang ditentukanSizeF struktur ke aSizestructure dengan membulatkan nilai dariSizeF struktur ke nilai integer terdekat.
+Mengonversi struktur SizeF yang ditentukan menjadi struktur Size dengan membulatkan nilai-nilai struktur SizeF ke nilai integer terdekat.
 
 ```csharp
 public static Size Round(SizeF value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| value | SizeF | ItuSizeF struktur untuk dikonversi. |
+| value | SizeF | Struktur SizeF yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuSize struktur metode ini dikonversi ke.
+Struktur Size yang dikonversi oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

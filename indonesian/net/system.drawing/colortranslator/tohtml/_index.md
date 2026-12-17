@@ -1,32 +1,32 @@
 ---
-title: ColorTranslator.ToHtml
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorTranslator metode. Menerjemahkan yang ditentukanColor struktur ke representasi warna string HTML.
+title: "ColorTranslator.ToHtml"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ColorTranslator. Menerjemahkan struktur Color yang ditentukan ke representasi warna string HTML"
 type: docs
 weight: 50
 url: /id/net/system.drawing/colortranslator/tohtml/
 ---
 ## ColorTranslator.ToHtml method
 
-Menerjemahkan yang ditentukanColor struktur ke representasi warna string HTML.
+Menerjemahkan struktur Warna yang ditentukan ke representasi warna string HTML.
 
 ```csharp
 public static string ToHtml(Color c)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| c | Color | ItuColor struktur untuk diterjemahkan. |
+| c | Color | Struktur Color untuk diterjemahkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-String yang mewakili warna HTML.
+String yang merepresentasikan warna HTML.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* ruang nama [System.Drawing](../../colortranslator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

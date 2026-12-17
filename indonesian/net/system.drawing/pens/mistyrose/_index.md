@@ -1,28 +1,28 @@
 ---
-title: Pens.MistyRose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat mawar berkabutPen .
+title: "Pens.MistyRose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen misty rose"
 type: docs
 weight: 930
 url: /id/net/system.drawing/pens/mistyrose/
 ---
 ## Pens.MistyRose property
 
-Mendapat mawar berkabutPen .
+Mendapatkan Pen mawar berkabut.
 
 ```csharp
 public static Pen MistyRose { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Mawar berkabutPen .
+Pen misty rose.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Brushes.MidnightBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Brushes Properti. Mendapat sistem yang ditentukanBrush obyek.
+title: "Brushes.BiruTengahMalam"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Brushes. Mendapatkan objek Brush yang ditentukan sistem."
 type: docs
 weight: 910
 url: /id/net/system.drawing/brushes/midnightblue/
 ---
 ## Brushes.MidnightBlue property
 
-Mendapat sistem yang ditentukan[`Brush`](../../brush/) obyek.
+Mendapatkan objek [`Brush`](../../brush/) yang ditentukan sistem.
 
 ```csharp
 public static Brush MidnightBlue { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-A[`Brush`](../../brush/) objek diatur ke warna yang ditentukan sistem.
+Objek [`Brush`](../../brush/) yang diatur ke warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * class [Brushes](../)
-* ruang nama [System.Drawing](../../brushes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brushes/)
+* assembly [Aspose.Drawing](../../../)
 
 

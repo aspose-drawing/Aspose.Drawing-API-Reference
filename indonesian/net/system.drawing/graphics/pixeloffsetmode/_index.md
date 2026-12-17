@@ -1,28 +1,28 @@
 ---
-title: Graphics.PixelOffsetMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat atau menyetel nilai yang menentukan bagaimana piksel diimbangi selama rendering iniGraphics .
+title: "Graphics.PixelOffsetMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan atau mengatur nilai yang menentukan bagaimana piksel di-offset selama rendering Graphics ini"
 type: docs
 weight: 140
 url: /id/net/system.drawing/graphics/pixeloffsetmode/
 ---
 ## Graphics.PixelOffsetMode property
 
-Mendapat atau menyetel nilai yang menentukan bagaimana piksel diimbangi selama rendering iniGraphics .
+Mendapatkan atau mengatur nilai yang menentukan bagaimana piksel di-offset selama render Graphics ini.
 
 ```csharp
 public PixelOffsetMode PixelOffsetMode { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Properti ini menentukan anggota dariPixelOffsetMode pencacahan.
+Properti ini menentukan anggota dari enumerasi PixelOffsetMode.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [PixelOffsetMode](../../../system.drawing.drawing2d/pixeloffsetmode/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

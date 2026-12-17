@@ -1,28 +1,28 @@
 ---
-title: Pen.LineJoin
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel gaya gabungan untuk ujung dua garis berurutan yang digambar dengan Pena ini.
+title: "Pen.LineJoin"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur gaya sambungan untuk ujung dua garis berurutan yang digambar dengan Pen ini."
 type: docs
 weight: 130
 url: /id/net/system.drawing/pen/linejoin/
 ---
 ## Pen.LineJoin property
 
-Mendapat atau menyetel gaya gabungan untuk ujung dua garis berurutan yang digambar dengan Pena ini.
+Mendapatkan atau mengatur gaya sambungan untuk ujung dua garis berurutan yang digambar dengan Pen ini.
 
 ```csharp
 public LineJoin LineJoin { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Saat ini Mitre join benar-benar berfungsi sebagai MitreClipped.
+Saat ini sambungan Miter sebenarnya berfungsi sebagai MiterClipped.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [LineJoin](../../../system.drawing.drawing2d/linejoin/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

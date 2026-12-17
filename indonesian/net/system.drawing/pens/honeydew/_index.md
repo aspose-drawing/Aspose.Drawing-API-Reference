@@ -1,28 +1,28 @@
 ---
-title: Pens.Honeydew
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat embun maduPen .
+title: "Pens.Honeydew"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen honeydew"
 type: docs
 weight: 540
 url: /id/net/system.drawing/pens/honeydew/
 ---
 ## Pens.Honeydew property
 
-Mendapat embun maduPen .
+Mendapatkan Pen honeydew.
 
 ```csharp
 public static Pen Honeydew { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Embun maduPen .
+Pen honeydew.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Font.Size
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font Properti. Mendapat ukuran em dari iniFont diukur dalam satuan yang ditentukan oleh the Unit properti.
+title: "Font.Size"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Font. Mendapatkan ukuran em dari Font ini yang diukur dalam satuan yang ditentukan oleh properti Unit"
 type: docs
 weight: 110
 url: /id/net/system.drawing/font/size/
 ---
 ## Font.Size property
 
-Mendapat ukuran em dari iniFont diukur dalam satuan yang ditentukan oleh the Unit properti.
+Mendapatkan ukuran em dari Font ini yang diukur dalam satuan yang ditentukan oleh properti Unit.
 
 ```csharp
 public float Size { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

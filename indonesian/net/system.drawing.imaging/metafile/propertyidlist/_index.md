@@ -1,27 +1,27 @@
 ---
-title: Metafile.PropertyIdList
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile Properti. Mendapat ID dari item properti yang disimpan di siniImage .
+title: "Metafile.PropertyIdList"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Metafile. Mendapatkan ID dari item properti yang disimpan dalam Image ini"
 type: docs
 weight: 60
 url: /id/net/system.drawing.imaging/metafile/propertyidlist/
 ---
 ## Metafile.PropertyIdList property
 
-Mendapat ID dari item properti yang disimpan di siniImage .
+Mendapatkan ID dari item properti yang disimpan dalam Image ini.
 
 ```csharp
 public override int[] PropertyIdList { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Larik ID properti, satu untuk setiap item properti yang disimpan dalam gambar ini.
+Array dari ID properti, satu untuk setiap item properti yang disimpan dalam gambar ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

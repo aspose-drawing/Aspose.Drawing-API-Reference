@@ -1,32 +1,32 @@
 ---
-title: PointF.op_Equality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF metode. Membandingkan duaPointFstruktur. Hasil menentukan apakah nilainilai dariX DanY properties dari keduanyaPointF strukturnya sama.
+title: "PointF.op_Equality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode PointF. Membandingkan dua struktur PointF. Hasilnya menentukan apakah nilai properti X dan Y dari kedua struktur PointF tersebut sama"
 type: docs
 weight: 120
 url: /id/net/system.drawing/pointf/op_equality/
 ---
 ## PointF Equality operator
 
-Membandingkan duaPointFstruktur. Hasil menentukan apakah nilai-nilai dariX DanY properties dari keduanyaPointF strukturnya sama.
+Bandingkan dua struktur PointF. Hasilnya menentukan apakah nilai properti X dan Y dari dua struktur PointF tersebut sama.
 
 ```csharp
 public static bool operator ==(PointF left, PointF right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | PointF | PertamaPointF untuk membandingkan. |
-| right | PointF | KeduaPointF untuk membandingkan. |
+| kiri | PointF | PointF pertama untuk dibandingkan. |
+| kanan | PointF | PointF kedua untuk dibandingkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar jikaX DanY nilai kiri dan kanan PointF strukturnya sama; jika tidak, salah.
+true jika nilai X dan Y dari struktur PointF kiri dan kanan sama; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,59 +1,59 @@
 ---
-title: PointF.Subtract
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF metode. Menerjemahkan aPointF oleh negatif dari yang diberikanSize .
+title: "PointF.Subtract"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode PointF. Mentranslasi PointF dengan nilai negatif dari Size yang diberikan"
 type: docs
 weight: 40
 url: /id/net/system.drawing/pointf/subtract/
 ---
 ## Subtract(PointF, Size) {#subtract}
 
-Menerjemahkan a[`PointF`](../) oleh negatif dari yang diberikan[`Size`](../../size/) .
+Mentranslasi [`PointF`](../) dengan nilai negatif dari [`Size`](../../size/) yang diberikan.
 
 ```csharp
 public static PointF Subtract(PointF pt, Size sz)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | PointF | Itu[`PointF`](../) untuk menerjemahkan. |
-| sz | Size | Itu[`Size`](../../size/) yang menentukan angka untuk menerjemahkan dari koordinat*pt*. |
+| pt | PointF | [`PointF`](../) untuk ditranslasi. |
+| sz | Size | [`Size`](../../size/) yang menentukan angka-angka untuk ditranslasi dari koordinat *pt*. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Terjemahannya[`PointF`](../) .
+[`PointF`](../) yang telah ditranslasi.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Subtract(PointF, SizeF) {#subtract_1}
 
-Menerjemahkan a[`PointF`](../) oleh negatif dari yang diberikan[`Size`](../../size/) .
+Mentranslasi [`PointF`](../) dengan nilai negatif dari [`Size`](../../size/) yang diberikan.
 
 ```csharp
 public static PointF Subtract(PointF pt, SizeF sz)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | PointF | Itu[`PointF`](../) untuk menerjemahkan. |
-| sz | SizeF | Itu[`SizeF`](../../sizef/) yang menentukan angka untuk menerjemahkan dari koordinat*pt*. |
+| pt | PointF | [`PointF`](../) untuk ditranslasi. |
+| sz | SizeF | [`SizeF`](../../sizef/) yang menentukan angka-angka untuk ditranslasi dari koordinat *pt*. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Terjemahannya[`PointF`](../) .
+[`PointF`](../) yang telah ditranslasi.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

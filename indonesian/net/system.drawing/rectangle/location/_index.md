@@ -1,24 +1,24 @@
 ---
-title: Rectangle.Location
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle Properti. Mendapat atau menetapkan koordinat sudut kiri atas iniRectangle struktur.
+title: "Rectangle.Location"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Rectangle. Mendapatkan atau mengatur koordinat sudut kiri atas struktur Rectangle ini."
 type: docs
 weight: 140
 url: /id/net/system.drawing/rectangle/location/
 ---
 ## Rectangle.Location property
 
-Mendapat atau menetapkan koordinat sudut kiri atas iniRectangle struktur.
+Menampilkan atau mengatur koordinat sudut kiri atas dari struktur Rectangle ini.
 
 ```csharp
 public Point Location { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

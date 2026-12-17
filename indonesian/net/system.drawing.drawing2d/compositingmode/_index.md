@@ -1,7 +1,7 @@
 ---
-title: Enum CompositingMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.CompositingMode enum. Menentukan bagaimana warna sumber digabungkan dengan warna latar belakang.
+title: "Enum CompositingMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Drawing2D.CompositingMode enum. Menentukan bagaimana warna sumber digabungkan dengan warna latar belakang."
 type: docs
 weight: 170
 url: /id/net/system.drawing.drawing2d/compositingmode/
@@ -16,14 +16,14 @@ public enum CompositingMode
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| SourceOver | `0` | Menentukan bahwa saat sebuah warna dirender, warna tersebut dicampur dengan warna latar belakang. Campuran tersebut ditentukan oleh komponen alfa dari warna yang dirender. |
-| SourceCopy | `1` | Menentukan bahwa ketika sebuah warna dirender, warna latar belakang akan ditimpa. |
+| SourceOver | `0` | Menentukan bahwa ketika warna dirender, warna tersebut dicampur dengan warna latar belakang. Pencampuran ditentukan oleh komponen alfa dari warna yang dirender. |
+| SourceCopy | `1` | Menentukan bahwa ketika warna dirender, warna tersebut menimpa warna latar belakang. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

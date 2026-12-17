@@ -1,32 +1,32 @@
 ---
-title: ColorTranslator.ToWin32
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorTranslator metode. KonversiColor struktur untuk presentasi warna Win32.
+title: "ColorTranslator.ToWin32"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ColorTranslator. Mengonversi struktur Color ke representasi Win32 warna"
 type: docs
 weight: 70
 url: /id/net/system.drawing/colortranslator/towin32/
 ---
 ## ColorTranslator.ToWin32 method
 
-Konversi[`Color`](../../color/) struktur untuk presentasi warna Win32.
+Mengonversi struktur [`Color`](../../color/) ke representasi Win32 warna.
 
 ```csharp
 public static int ToWin32(Color c)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| c | Color | [`Color`](../../color/) struktur untuk dikonversi. |
+| c | Color | struktur [`Color`](../../color/) untuk dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai yang mewakili format warna Win32.
+Nilai yang merepresentasikan format Win32 warna.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* ruang nama [System.Drawing](../../colortranslator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.SetNoOp
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Mematikan penyesuaian warna untuk kategori default. Anda dapat memanggilClearNoOp metode untuk mengembalikan pengaturan penyesuaian warna yang ada sebelum call keSetNoOp metode.
+title: "ImageAttributes.SetNoOp"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Mematikan penyesuaian warna untuk kategori default. Anda dapat memanggil metode ClearNoOp untuk mengembalikan pengaturan penyesuaian warna yang ada sebelum pemanggilan metode SetNoOp."
 type: docs
 weight: 190
 url: /id/net/system.drawing.imaging/imageattributes/setnoop/
 ---
 ## SetNoOp() {#setnoop}
 
-Mematikan penyesuaian warna untuk kategori default. Anda dapat memanggil[`ClearNoOp`](../clearnoop/) metode untuk mengembalikan pengaturan penyesuaian warna yang ada sebelum call ke`SetNoOp` metode.
+Mematikan penyesuaian warna untuk kategori default. Anda dapat memanggil metode [`ClearNoOp`](../clearnoop/) untuk mengembalikan pengaturan penyesuaian warna yang ada sebelum pemanggilan metode `SetNoOp`.
 
 ```csharp
 public void SetNoOp()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetNoOp(ColorAdjustType) {#setnoop_1}
 
-Mematikan penyesuaian warna untuk kategori tertentu. Anda dapat menghubungi[`ClearNoOp`](../clearnoop/) untuk mengembalikan pengaturan penyesuaian warna yang ada sebelum call ke`SetNoOp` metode.
+Mematikan penyesuaian warna untuk kategori yang ditentukan. Anda dapat memanggil metode [`ClearNoOp`](../clearnoop/) untuk mengembalikan pengaturan penyesuaian warna yang ada sebelum pemanggilan metode `SetNoOp`.
 
 ```csharp
 public void SetNoOp(ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang koreksi color dimatikan. |
+| tipe | ColorAdjustType | Elemen ColorAdjustType yang menentukan kategori untuk mana koreksi warna dimatikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

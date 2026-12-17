@@ -1,27 +1,27 @@
 ---
-title: Image.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Merilis semua sumber daya yang digunakan oleh Gambar ini.
+title: "Image.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Image metode. Membebaskan semua sumber daya yang digunakan oleh Image ini."
 type: docs
 weight: 190
 url: /id/net/system.drawing/image/dispose/
 ---
 ## Image.Dispose method
 
-Merilis semua sumber daya yang digunakan oleh Gambar ini.
+Melepaskan semua sumber daya yang digunakan oleh Image ini.
 
 ```csharp
 public virtual void Dispose()
 ```
 
-### Perkataan
+## Catatan
 
-Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan System.Drawing API.
+Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan API System.Drawing.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

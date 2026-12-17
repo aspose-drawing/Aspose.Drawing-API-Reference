@@ -1,27 +1,27 @@
 ---
-title: Matrix.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix metode. Membuat salinan persis dari Matriks ini.
+title: "Matrix.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Matrix. Membuat salinan persis dari Matrix ini."
 type: docs
 weight: 70
 url: /id/net/system.drawing.drawing2d/matrix/clone/
 ---
 ## Matrix.Clone method
 
-Membuat salinan persis dari Matriks ini.
+Membuat salinan tepat dari Matrix ini.
 
 ```csharp
 public Matrix Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Matriks yang dibuat oleh metode ini.
+Matrix yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

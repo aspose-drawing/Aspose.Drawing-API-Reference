@@ -1,32 +1,32 @@
 ---
-title: ColorMatrix.Item
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorMatrix Properti. Mendapat atau mengatur elemen pada baris dan kolom yang ditentukan diColorMatrix .
+title: "ColorMatrix.Item"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ColorMatrix. Mendapatkan atau mengatur elemen pada baris dan kolom yang ditentukan dalam ColorMatrix."
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/colormatrix/item/
 ---
 ## ColorMatrix indexer
 
-Mendapat atau mengatur elemen pada baris dan kolom yang ditentukan diColorMatrix .
+Mendapatkan atau mengatur elemen pada baris dan kolom yang ditentukan dalam ColorMatrix.
 
 ```csharp
 public float this[int row, int column] { get; set; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Description |
 | --- | --- |
-| row | Deretan elemen. |
-| column | Kolom elemen. |
+| baris | Baris elemen. |
+| kolom | Kolom elemen. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Elemen pada baris dan kolom yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMatrix](../)
-* ruang nama [System.Drawing.Imaging](../../colormatrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

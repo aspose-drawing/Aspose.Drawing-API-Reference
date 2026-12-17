@@ -1,32 +1,32 @@
 ---
-title: Graphics.DrawLine
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menggambar garis yang menghubungkan duaPoint struktur.
+title: "Graphics.DrawLine"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menggambar sebuah garis yang menghubungkan dua struktur Point"
 type: docs
 weight: 370
 url: /id/net/system.drawing/graphics/drawline/
 ---
 ## DrawLine(Pen, Point, Point) {#drawline_2}
 
-Menggambar garis yang menghubungkan duaPoint struktur.
+Menggambar garis yang menghubungkan dua struktur Point.
 
 ```csharp
 public void DrawLine(Pen pen, Point pt1, Point pt2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | pen | Pen | Pen yang menentukan warna, lebar, dan gaya garis. |
-| pt1 | Point | Point struktur yang mewakili titik pertama yang terhubung. |
-| pt2 | Point | Point struktur yang mewakili titik kedua untuk menghubungkan. |
+| pt1 | Point | Struktur Point yang mewakili titik pertama yang akan dihubungkan. |
+| pt2 | Point | Struktur Point yang mewakili titik kedua yang akan dihubungkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -38,20 +38,20 @@ Menggambar garis yang menghubungkan dua titik yang ditentukan oleh pasangan koor
 public void DrawLine(Pen pen, int x1, int y1, int x2, int y2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pen | Pen | Pena yang menentukan warna, lebar, dan corak garis. |
+| pen | Pen | Pen yang menentukan warna, lebar, dan gaya garis. |
 | x1 | Int32 | Koordinat x dari titik pertama. |
 | y1 | Int32 | Koordinat y dari titik pertama. |
 | x2 | Int32 | Koordinat x dari titik kedua. |
 | y2 | Int32 | Koordinat y dari titik kedua. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -63,19 +63,19 @@ Menggambar garis yang menghubungkan dua struktur PointF.
 public void DrawLine(Pen pen, PointF pt1, PointF pt2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pen | Pen | Pena yang menentukan warna, lebar, dan corak garis. |
-| pt1 | PointF | Struktur PointF yang mewakili titik pertama yang terhubung. |
-| pt2 | PointF | Struktur PointF yang mewakili titik kedua untuk terhubung. |
+| pen | Pen | Pen yang menentukan warna, lebar, dan gaya garis. |
+| pt1 | PointF | Struktur PointF yang mewakili titik pertama yang akan dihubungkan. |
+| pt2 | PointF | Struktur PointF yang mewakili titik kedua yang akan dihubungkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -87,19 +87,19 @@ Menggambar garis yang menghubungkan dua titik yang ditentukan oleh pasangan koor
 public void DrawLine(Pen pen, float x1, float y1, float x2, float y2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pen | Pen | Pena yang menentukan warna, lebar, dan corak garis. |
+| pen | Pen | Pen yang menentukan warna, lebar, dan gaya garis. |
 | x1 | Single | Koordinat x dari titik pertama. |
 | y1 | Single | Koordinat y dari titik pertama. |
 | x2 | Single | Koordinat x dari titik kedua. |
 | y2 | Single | Koordinat y dari titik kedua. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

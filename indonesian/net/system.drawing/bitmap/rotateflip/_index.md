@@ -1,28 +1,28 @@
 ---
-title: Bitmap.RotateFlip
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap metode. Metode ini memutar membalik atau memutar dan membalikImage .
+title: "Bitmap.RotateFlip"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Bitmap. Metode ini memutar, membalik, atau memutar dan membalik Image"
 type: docs
 weight: 170
 url: /id/net/system.drawing/bitmap/rotateflip/
 ---
 ## Bitmap.RotateFlip method
 
-Metode ini memutar, membalik, atau memutar dan membalikImage .
+Metode ini memutar, membalik, atau memutar dan membalik Image.
 
 ```csharp
 public override void RotateFlip(RotateFlipType rotateFlipType)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rotateFlipType | RotateFlipType | ARotateFlipType anggota yang menentukan jenis rotation dan flip untuk diterapkan pada gambar. |
+| rotateFlipType | RotateFlipType | Anggota RotateFlipType yang menentukan jenis rotasi dan pembalikan yang akan diterapkan pada gambar. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [RotateFlipType](../../rotatefliptype/)
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

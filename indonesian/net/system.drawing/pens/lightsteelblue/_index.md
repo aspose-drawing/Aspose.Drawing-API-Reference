@@ -1,28 +1,28 @@
 ---
-title: Pens.LightSteelBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat warna biru baja mudaPen .
+title: "Pens.LightSteelBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen light steel blue"
 type: docs
 weight: 750
 url: /id/net/system.drawing/pens/lightsteelblue/
 ---
 ## Pens.LightSteelBlue property
 
-Mendapat warna biru baja mudaPen .
+Mendapatkan Pen light steel blue.
 
 ```csharp
 public static Pen LightSteelBlue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Biru baja mudaPen .
+Pen light steel blue.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

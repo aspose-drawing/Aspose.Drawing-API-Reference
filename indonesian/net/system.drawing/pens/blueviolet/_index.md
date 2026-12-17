@@ -1,28 +1,28 @@
 ---
-title: Pens.BlueViolet
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat violet biruPen .
+title: "Pens.BlueViolet"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen blue violet"
 type: docs
 weight: 110
 url: /id/net/system.drawing/pens/blueviolet/
 ---
 ## Pens.BlueViolet property
 
-Mendapat violet biruPen .
+Mendapatkan Pen blue violet.
 
 ```csharp
 public static Pen BlueViolet { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Ungu biruPen .
+Pen blue violet.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

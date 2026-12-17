@@ -1,14 +1,14 @@
 ---
-title: Class PrintEventArgs
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Printing.PrintEventArgs kelas. Menyediakan data untukBeginPrint DanEndPrint acara.
+title: "Kelas PrintEventArgs"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Printing.PrintEventArgs. Menyediakan data untuk peristiwa BeginPrint dan EndPrint."
 type: docs
-weight: 980
+weight: 940
 url: /id/net/system.drawing.printing/printeventargs/
 ---
 ## PrintEventArgs class
 
-Menyediakan data untukBeginPrint DanEndPrint acara.
+Menyediakan data untuk peristiwa BeginPrint dan EndPrint.
 
 ```csharp
 public class PrintEventArgs
@@ -16,17 +16,17 @@ public class PrintEventArgs
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
 | [PrintEventArgs](printeventargs/)() | Konstruktor default. |
 
-### Perkataan
+## Catatan
 
-Belum diterapkan.
+Belum diimplementasikan.
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Printing](../../system.drawing.printing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

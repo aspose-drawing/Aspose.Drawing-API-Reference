@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddEllipse
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan elips ke jalur saat ini.
+title: "GraphicsPath.AddEllipse"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan sebuah elips ke jalur saat ini"
 type: docs
 weight: 120
 url: /id/net/system.drawing.drawing2d/graphicspath/addellipse/
@@ -14,16 +14,16 @@ Menambahkan elips ke jalur saat ini.
 public void AddEllipse(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF yang merepresentasikan persegi panjang pembatas yang mendefinisikan elips. |
+| rect | RectangleF | Sebuah RectangleF yang mewakili persegi pembatas yang mendefinisikan elips. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -35,17 +35,17 @@ Menambahkan elips ke jalur saat ini.
 public void AddEllipse(float x, float y, float width, float height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | Koordinat x sudut kiri atas persegi panjang pembatas yang menentukan elips. |
-| y | Single | Koordinat y sudut kiri atas persegi panjang pembatas yang menentukan elips. |
-| width | Single | Lebar persegi panjang pembatas yang mendefinisikan elips. |
-| height | Single | Ketinggian persegi panjang pembatas yang mendefinisikan elips. |
+| x | Single | Koordinat x dari sudut kiri atas rectangle pembatas yang mendefinisikan elips. |
+| y | Single | Koordinat y dari sudut kiri atas persegi panjang pembatas yang mendefinisikan elips. |
+| lebar | Single | Lebar persegi panjang pembatas yang mendefinisikan elips. |
+| tinggi | Single | Tinggi persegi panjang pembatas yang mendefinisikan elips. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

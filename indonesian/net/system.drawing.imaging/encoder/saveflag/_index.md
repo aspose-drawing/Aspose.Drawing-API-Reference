@@ -1,23 +1,23 @@
 ---
-title: Encoder.SaveFlag
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Encoder bidang. MerupakanEncoderobjek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter simpan bendera.
+title: "Encoder.SaveFlag"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Bidang Encoder. Mewakili objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter flag penyimpanan"
 type: docs
 weight: 80
 url: /id/net/system.drawing.imaging/encoder/saveflag/
 ---
 ## Encoder.SaveFlag field
 
-MerupakanEncoderobjek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter simpan bendera.
+Mewakili objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter flag penyimpanan.
 
 ```csharp
 public static readonly Encoder SaveFlag;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../)
-* ruang nama [System.Drawing.Imaging](../../encoder/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,375 +1,375 @@
 ---
-title: EncoderParameter.EncoderParameter
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: EncoderParameter konstruktor. Menginisialisasi instance baru dariEncoderParameter kelas dengan yang ditentukanEncoder object dan satu integer 8bit yang tidak ditandatangani. MengaturValueType properti keValueTypeByte  dan mengaturNumberOfValues properti ke 1.
+title: "EncoderParameter.EncoderParameter"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor EncoderParameter. Menginisialisasi sebuah instance baru dari kelas EncoderParameter dengan objek Encoder yang ditentukan dan satu integer tak bertanda 8-bit. Mengatur properti ValueType menjadi ValueTypeByte dan mengatur properti NumberOfValues menjadi 1"
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/encoderparameter/encoderparameter/
 ---
 ## EncoderParameter(Encoder, byte) {#constructor}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../) kelas dengan yang ditentukanEncoder object dan satu integer 8-bit yang tidak ditandatangani. MengaturValueType properti keValueTypeByte , dan mengaturNumberOfValues properti ke 1.
+Menginisialisasi sebuah instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan satu integer tak bertanda 8-bit. Mengatur properti ValueType menjadi ValueTypeByte, dan mengatur properti NumberOfValues menjadi 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| value | Byte | Integer 8-bit unsigned yang menentukan nilai stored diEncoderParameter obyek. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| value | Byte | Integer tak bertanda 8-bit yang menentukan nilai yang disimpan dalam objek EncoderParameter. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, byte, bool) {#constructor_1}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan satu nilai 8-bit. MengaturValueType properti keValueTypeUndefined atauValueTypeByte , dan aturNumberOfValues properti ke 1.
+Menginisialisasi sebuah instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan satu nilai 8-bit. Mengatur properti ValueType menjadi ValueTypeUndefined atau ValueTypeByte, dan mengatur properti NumberOfValues menjadi 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte value, bool undefined)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| value | Byte | Sebuah byte yang menentukan nilai yang disimpan dalamEncoderParameter obyek. |
-| undefined | Boolean | Jika benar, theValueType properti disetel ke ValueTypeUndefined ; jika tidak, theValueType Properti diatur keValueTypeByte. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| value | Byte | Byte yang menentukan nilai yang disimpan dalam objek EncoderParameter. |
+| undefined | Boolean | Jika true, properti ValueType diatur menjadi ValueTypeUndefined; jika tidak, properti ValueType diatur menjadi ValueTypeByte. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, short) {#constructor_4}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan satu, bilangan bulat 16-bit. MengaturValueType properti keValueTypeShort , dan mengaturNumberOfValues properti ke 1.
+Menginisialisasi sebuah instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan satu integer 16-bit. Mengatur properti ValueType menjadi ValueTypeShort, dan mengatur properti NumberOfValues menjadi 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, short value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| value | Int16 | Bilangan bulat 16-bit yang menentukan nilai yang disimpan di EncoderParameter obyek. Harus nonnegatif. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| value | Int16 | Integer 16-bit yang menentukan nilai yang disimpan dalam objek EncoderParameter. Harus tidak negatif. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long) {#constructor_11}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan satu bilangan bulat 64-bit. MengaturValueType properti keValueTypeLong (32 bit), dan atur the NumberOfValues properti ke 1.
+Menginisialisasi sebuah instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan satu integer 64-bit. Mengatur properti ValueType menjadi ValueTypeLong (32 bit), dan mengatur properti NumberOfValues menjadi 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, long value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| value | Int64 | Bilangan bulat 64-bit yang menentukan nilai yang disimpan dalamEncoderParameter object. Harus nonnegatif. Parameter ini diubah menjadi bilangan bulat 32-bit sebelum disimpan diEncoderParameter obyek. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| value | Int64 | Integer 64-bit yang menentukan nilai yang disimpan dalam objek EncoderParameter. Harus tidak negatif. Parameter ini dikonversi menjadi integer 32-bit sebelum disimpan dalam objek EncoderParameter. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int, int) {#constructor_6}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoderobjek dan sepasang bilangan bulat 32-bit. Pasangan bilangan bulat mewakili pecahan, bilangan bulat pertama menjadi pembilang, dan bilangan bulat kedua menjadi penyebut. MenetapkanValueType properti untukValueTypeRational , dan aturNumberOfValues properti ke 1.
+Menginisialisasi sebuah instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan sepasang integer 32-bit. Sepasang integer tersebut mewakili sebuah pecahan, integer pertama sebagai pembilang, dan integer kedua sebagai penyebut. Mengatur properti ValueType menjadi ValueTypeRational, dan mengatur properti NumberOfValues menjadi 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int numerator, int denominator)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| numerator | Int32 | Bilangan bulat 32-bit yang mewakili pembilang pecahan. Harus nonnegatif. |
-| denominator | Int32 | Bilangan bulat 32-bit yang mewakili penyebut pecahan. Harus nonnegatif. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| pembilang | Int32 | Sebuah integer 32-bit yang mewakili pembilang sebuah pecahan. Harus tidak negatif. |
+| penyebut | Int32 | Sebuah integer 32-bit yang mewakili penyebut sebuah pecahan. Harus tidak negatif. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long, long) {#constructor_12}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan sepasang bilangan bulat 64-bit. Pasangan bilangan bulat mewakili rentang bilangan bulat, bilangan bulat pertama adalah angka terkecil dalam rentang, dan bilangan bulat kedua adalah angka terbesar dalam rentang. MengaturValueType properti untukValueTypeLongRange , dan aturNumberOfValues properti ke 1.
+Menginisialisasi sebuah instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan sepasang integer 64-bit. Sepasang integer tersebut mewakili rentang integer, integer pertama sebagai angka terkecil dalam rentang, dan integer kedua sebagai angka terbesar dalam rentang. Mengatur properti ValueType menjadi ValueTypeLongRange, dan mengatur properti NumberOfValues menjadi 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, long rangebegin, long rangeend)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| rangebegin | Int64 | Bilangan bulat 64-bit yang mewakili angka terkecil dalam rentang bilangan bulat. Harus nonnegatif. Parameter ini dikonversi menjadi bilangan bulat 32-bit sebelum disimpan diEncoderParameter obyek. |
-| rangeend | Int64 | Bilangan bulat 64-bit yang mewakili angka terbesar dalam rentang bilangan bulat. Harus nonnegatif. Parameter ini dikonversi menjadi bilangan bulat 32-bit sebelum disimpan diEncoderParameter obyek. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| rangebegin | Int64 | Integer 64-bit yang mewakili angka terkecil dalam rentang integer. Harus tidak negatif. Parameter ini dikonversi menjadi integer 32-bit sebelum disimpan dalam objek EncoderParameter. |
+| rangeend | Int64 | Integer 64-bit yang mewakili angka terbesar dalam rentang bilangan bulat. Harus tidak negatif. Parameter ini dikonversi menjadi integer 32-bit sebelum disimpan dalam objek EncoderParameter. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int, int, int, int) {#constructor_8}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan empat, bilangan bulat 32-bit. Empat bilangan bulat mewakili rentang pecahan. Dua bilangan bulat pertama mewakili pecahan terkecil dalam rentang tersebut, dan dua bilangan bulat lainnya mewakili pecahan terbesar dalam rentang tersebut. MengaturValueType properti ke ValueTypeRationalRange , dan sets ituNumberOfValues properti ke 1.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan empat integer 32-bit. Empat integer tersebut mewakili rentang pecahan. Dua integer pertama mewakili pecahan terkecil dalam rentang, dan dua integer sisanya mewakili pecahan terbesar dalam rentang. Menetapkan properti ValueType ke ValueTypeRationalRange, dan menetapkan properti NumberOfValues ke 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int numerator1, int demoninator1, int numerator2, 
     int demoninator2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| numerator1 | Int32 | Bilangan bulat 32-bit yang mewakili pembilang pecahan terkecil dalam rentang. Harus bukan negatif. |
-| demoninator1 | Int32 | Bilangan bulat 32-bit yang mewakili penyebut pecahan terkecil dalam rentang. Harus bukan negatif. |
-| numerator2 | Int32 | Bilangan bulat 32-bit yang mewakili pembilang pecahan terbesar dalam rentang. Harus bukan negatif. |
-| demoninator2 | Int32 | Bilangan bulat 32-bit yang mewakili penyebut pecahan terbesar dalam rentang. Harus bukan negatif. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| numerator1 | Int32 | Integer 32-bit yang mewakili pembilang pecahan terkecil dalam rentang. Harus tidak negatif. |
+| demoninator1 | Int32 | Integer 32-bit yang mewakili penyebut pecahan terkecil dalam rentang. Harus tidak negatif. |
+| numerator2 | Int32 | Integer 32-bit yang mewakili pembilang pecahan terbesar dalam rentang. Harus tidak negatif. |
+| demoninator2 | Int32 | Integer 32-bit yang mewakili penyebut pecahan terbesar dalam rentang. Harus tidak negatif. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, string) {#constructor_15}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan string karakter. String diubah menjadi string ASCII yang diakhiri null sebelum disimpan diEncoderParameter obyek. MengaturValueType properti keValueTypeAscii , dan sets ituNumberOfValues properti dengan panjang string ASCII termasuk terminator NULL.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan sebuah string karakter. String tersebut dikonversi menjadi string ASCII berakhiran null sebelum disimpan dalam objek EncoderParameter. Menetapkan properti ValueType ke ValueTypeAscii, dan menetapkan properti NumberOfValues ke panjang string ASCII termasuk terminator NULL.
 
 ```csharp
 public EncoderParameter(Encoder encoder, string value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| value | String | AString yang menentukan nilai stored diEncoderParameter obyek. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| value | String | String yang menentukan nilai yang disimpan dalam objek EncoderParameter. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, byte[]) {#constructor_2}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan array bilangan bulat 8-bit yang tidak ditandatangani. MengaturValueType properti untukValueTypeByte , dan aturNumberOfValues properti ke jumlah elemen dalam array.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan sebuah array integer tak bertanda 8-bit. Menetapkan properti ValueType ke ValueTypeByte, dan menetapkan properti NumberOfValues ke jumlah elemen dalam array.
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte[] value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| value | Byte[] | Larik bilangan bulat 8-bit unsigned yang menentukan nilai yang disimpan diEncoderParameter obyek. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| value | Byte[] | Array integer tak bertanda 8-bit yang menentukan nilai yang disimpan dalam objek EncoderParameter. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, byte[], bool) {#constructor_3}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan array byte. MengaturValueType properti keValueTypeUndefined or ValueTypeByte , dan mengaturNumberOfValues properti ke jumlah elemen dalam array.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan sebuah array byte. Menetapkan properti ValueType ke ValueTypeUndefined atau ValueTypeByte, dan menetapkan properti NumberOfValues ke jumlah elemen dalam array.
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte[] value, bool undefined)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoderobjek yang merangkum pengidentifikasi unique global dari kategori parameter. |
-| value | Byte[] | Array byte yang menentukan nilai yang disimpan dalamEncoderParameter obyek. |
-| undefined | Boolean | Jika benar, theValueType properti disetel ke ValueTypeUndefined ; jika tidak, ituValueType properti disetel keValueTypeByte. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| value | Byte[] | Array byte yang menentukan nilai yang disimpan dalam objek EncoderParameter. |
+| undefined | Boolean | Jika true, properti ValueType diatur menjadi ValueTypeUndefined; jika tidak, properti ValueType diatur menjadi ValueTypeByte. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, short[]) {#constructor_5}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan array bilangan bulat 16-bit. MengaturValueType properti keValueTypeShort , dan atur the NumberOfValues properti ke jumlah elemen dalam array.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan sebuah array integer 16-bit. Menetapkan properti ValueType ke ValueTypeShort, dan menetapkan properti NumberOfValues ke jumlah elemen dalam array.
 
 ```csharp
 public EncoderParameter(Encoder encoder, short[] value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| value | Int16[] | Array bilangan bulat 16-bit yang menentukan nilai yang disimpan dalamEncoderParameter object. Bilangan bulat dalam larik harus nonnegatif. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| value | Int16[] | Array integer 16-bit yang menentukan nilai yang disimpan dalam objek EncoderParameter. Integer dalam array harus tidak negatif. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long[]) {#constructor_13}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan array bilangan bulat 64-bit. MengaturValueType properti keValueTypeLong (32-bit), dan sets ituNumberOfValues properti ke jumlah elemen dalam array.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan sebuah array integer 64-bit. Menetapkan properti ValueType ke ValueTypeLong (32-bit), dan menetapkan properti NumberOfValues ke jumlah elemen dalam array.
 
 ```csharp
 public EncoderParameter(Encoder encoder, long[] value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| value | Int64[] | Larik bilangan bulat 64-bit yang menentukan nilai yang disimpan diEncoderParameter obyek. Bilangan bulat dalam larik harus nonnegatif. Bilangan bulat 64-bit dikonversi menjadi bilangan bulat 32-bit sebelum disimpan diEncoderParameter obyek. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| value | Int64[] | Array integer 64-bit yang menentukan nilai yang disimpan dalam objek EncoderParameter. Integer dalam array harus tidak negatif. Integer 64-bit dikonversi menjadi integer 32-bit sebelum disimpan dalam objek EncoderParameter. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int[], int[]) {#constructor_9}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan dua larik bilangan bulat 32-bit. Kedua larik mewakili larik pecahan. MengaturValueType properti untukValueTypeRational , dan aturNumberOfValuesproperti ke jumlah elemen di*numerator* array, yang harus sama dengan jumlah elemen di*denominator* Himpunan.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan dua array integer 32-bit. Kedua array tersebut mewakili sebuah array pecahan. Menetapkan properti ValueType ke ValueTypeRational, dan menetapkan properti NumberOfValues ke jumlah elemen dalam array *numerator*, yang harus sama dengan jumlah elemen dalam array *denominator*.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int[] numerator, int[] denominator)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| numerator | Int32[] | Larik bilangan bulat 32-bit yang menentukan pembilang pecahan. Bilangan bulat dalam larik harus nonnegatif. |
-| denominator | Int32[] | Larik bilangan bulat 32-bit yang menentukan penyebut pecahan. Bilangan bulat dalam larik harus nonnegatif. Penyebut dari indeks tertentu dipasangkan dengan pembilang dari indeks yang sama. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| pembilang | Int32[] | Array bilangan bulat 32-bit yang menentukan pembilang pecahan. Bilangan bulat dalam array harus tidak negatif. |
+| penyebut | Int32[] | Array bilangan bulat 32-bit yang menentukan penyebut pecahan. Bilangan bulat dalam array harus tidak negatif. Penyebut pada indeks tertentu dipasangkan dengan pembilang pada indeks yang sama. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long[], long[]) {#constructor_14}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan dua larik bilangan bulat 64-bit. Kedua larik mewakili larik integer ranges. MengaturValueType properti untukValueTypeLongRange , dan aturNumberOfValuesproperti ke jumlah elemen di*rangebegin* array, yang harus sama dengan jumlah elemen di*rangeend* larik.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan dua array integer 64-bit. Kedua array tersebut mewakili sebuah array rentang integer. Menetapkan properti ValueType ke ValueTypeLongRange, dan menetapkan properti NumberOfValues ke jumlah elemen dalam array *rangebegin*, yang harus sama dengan jumlah elemen dalam array *rangeend*.
 
 ```csharp
 public EncoderParameter(Encoder encoder, long[] rangebegin, long[] rangeend)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter. |
-| rangebegin | Int64[] | Larik bilangan bulat 64-bit yang menentukan nilai minimum untuk rentang bilangan bulat. Bilangan bulat dalam larik harus nonnegatif. Bilangan bulat 64-bit dikonversi menjadi bilangan bulat 32-bit sebelum disimpan diEncoderParameter obyek. |
-| rangeend | Int64[] | Larik bilangan bulat 64-bit yang menentukan nilai maksimum untuk rentang bilangan bulat. Bilangan bulat dalam larik harus nonnegatif. Bilangan bulat 64-bit dikonversi menjadi bilangan bulat 32-bit sebelum disimpan diEncoderParameters obyek. Nilai maksimum dari indeks tertentu dipasangkan dengan nilai minimum dari indeks yang sama. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| rangebegin | Int64[] | Array integer 64-bit yang menentukan nilai minimum untuk rentang integer. Integer dalam array harus tidak negatif. Integer 64-bit dikonversi menjadi integer 32-bit sebelum disimpan dalam objek EncoderParameter. |
+| rangeend | Int64[] | Sebuah array berisi bilangan bulat 64-bit yang menentukan nilai maksimum untuk rentang bilangan bulat. Bilangan bulat dalam array harus tidak negatif. Bilangan bulat 64-bit dikonversi menjadi bilangan bulat 32-bit sebelum disimpan dalam objek EncoderParameters. Nilai maksimum pada indeks tertentu dipasangkan dengan nilai minimum pada indeks yang sama. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int[], int[], int[], int[]) {#constructor_10}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan empat larik bilangan bulat 32-bit. Empat larik mewakili larik rentang rasional. Rentang rasional adalah himpunan semua pecahan dari nilai pecahan minimum hingga nilai pecahan maksimum. AturValueType properti untukValueTypeRationalRange , dan aturNumberOfValues properti dengan jumlah elemen in tersebut*numerator1* array, yang harus sama dengan jumlah elemen di tiga array lainnya.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan empat array berisi bilangan bulat 32-bit. Empat array tersebut mewakili rentang rasional array. Rentang rasional adalah kumpulan semua pecahan dari nilai pecahan minimum hingga nilai pecahan maksimum. Mengatur properti ValueType menjadi ValueTypeRationalRange, dan mengatur properti NumberOfValues menjadi jumlah elemen dalam array *numerator1*, yang harus sama dengan jumlah elemen dalam tiga array lainnya.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int[] numerator1, int[] denominator1, int[] numerator2, 
     int[] denominator2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter . |
-| numerator1 | Int32[] | Larik bilangan bulat 32-bit yang menentukan pembilang dari nilai minimum untuk rentang. Bilangan bulat dalam larik harus tak negatif. |
-| denominator1 | Int32[] | Larik bilangan bulat 32-bit yang menentukan penyebut nilai minimum untuk rentang. Bilangan bulat dalam larik harus tak negatif. |
-| numerator2 | Int32[] | Larik bilangan bulat 32-bit yang menentukan pembilang dari nilai maksimum untuk rentang. Bilangan bulat dalam larik harus tak negatif. |
-| denominator2 | Int32[] | Larik bilangan bulat 32-bit yang menentukan penyebut nilai maksimum untuk rentang. Bilangan bulat dalam larik harus tak negatif. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| numerator1 | Int32[] | Sebuah array integer 32-bit yang menentukan pembilang nilai minimum untuk rentang. Integer dalam array harus tidak negatif. |
+| denominator1 | Int32[] | Sebuah array integer 32-bit yang menentukan penyebut nilai minimum untuk rentang. Integer dalam array harus tidak negatif. |
+| numerator2 | Int32[] | Sebuah array integer 32-bit yang menentukan pembilang nilai maksimum untuk rentang. Integer dalam array harus tidak negatif. |
+| denominator2 | Int32[] | Sebuah array integer 32-bit yang menentukan penyebut nilai maksimum untuk rentang. Integer dalam array harus tidak negatif. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int, int, int) {#constructor_7}
 
-Menginisialisasi instance baru dari[`EncoderParameter`](../)kelas dengan yang ditentukan Encoder objek dan tiga bilangan bulat yang menentukan jumlah nilai, tipe data dari nilai, dan pointer ke nilai yang disimpan diEncoderParameter objek.
+Menginisialisasi instance baru dari kelas [`EncoderParameter`](../) dengan objek Encoder yang ditentukan dan tiga bilangan bulat yang menentukan jumlah nilai, tipe data nilai, dan pointer ke nilai yang disimpan dalam objek EncoderParameter.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int numberOfValues, int type, int value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| encoder | Encoder | SebuahEncoder objek yang merangkum pengidentifikasi unik global dari kategori parameter . |
-| numberOfValues | Int32 | Bilangan bulat yang menentukan jumlah nilai yang disimpan di tersebutEncoderParameter obyek. ItuNumberOfValues properti diatur ke nilai ini. |
-| type | Int32 | Seorang anggota dariEncoderParameterValueType pencacahan yang menentukan type data dari nilai-nilai yang disimpan dalamEncoderParameter obyek. ItuType dan ValueType properti diatur ke nilai ini. |
-| value | Int32 | Pointer ke array nilai dari tipe yang ditentukan oleh*type* parameter. |
+| encoder | Encoder | Objek Encoder yang mengenkapsulasi pengidentifikasi unik global dari kategori parameter. |
+| numberOfValues | Int32 | Sebuah bilangan bulat yang menentukan jumlah nilai yang disimpan dalam objek EncoderParameter. Properti NumberOfValues diatur ke nilai ini. |
+| tipe | Int32 | Anggota dari enumerasi EncoderParameterValueType yang menentukan tipe data nilai yang disimpan dalam objek EncoderParameter. Properti Type dan ValueType diatur ke nilai ini. |
+| value | Int32 | Pointer ke sebuah array nilai dengan tipe yang ditentukan oleh parameter *type*. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 

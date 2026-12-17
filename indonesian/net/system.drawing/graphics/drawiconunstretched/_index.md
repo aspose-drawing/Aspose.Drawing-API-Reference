@@ -1,30 +1,30 @@
 ---
-title: Graphics.DrawIconUnstretched
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menggambar gambar yang diwakili oleh yang ditentukanIcon tanpa menskalakan gambar.
+title: "Graphics.DrawIconUnstretched"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menggambar gambar yang diwakili oleh Icon yang ditentukan tanpa memperbesar gambar."
 type: docs
 weight: 330
 url: /id/net/system.drawing/graphics/drawiconunstretched/
 ---
 ## Graphics.DrawIconUnstretched method
 
-Menggambar gambar yang diwakili oleh yang ditentukanIcon tanpa menskalakan gambar.
+Menggambar gambar yang diwakili oleh Icon yang ditentukan tanpa menskalakan gambar.
 
 ```csharp
 public void DrawIconUnstretched(Icon icon, Rectangle targetRect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| icon | Icon | Icon menggambar. |
-| targetRect | Rectangle | Rectangle struktur yang menentukan lokasi dan ukuran gambar yang dihasilkan. Gambar tidak diskalakan agar pas dengan persegi panjang ini, tetapi mempertahankan ukuran aslinya. Jika gambar lebih besar dari persegi panjang, dipotong agar muat di dalamnya. |
+| icon | Icon | Icon untuk digambar. |
+| targetRect | Rectangle | Struktur Rectangle yang menentukan lokasi dan ukuran gambar yang dihasilkan. Gambar tidak diperbesar untuk menyesuaikan rectangle ini, tetapi mempertahankan ukuran aslinya. Jika gambar lebih besar dari rectangle, gambar akan dipotong agar muat di dalamnya. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../../icon/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

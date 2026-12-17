@@ -1,23 +1,23 @@
 ---
-title: MetaHeader.Version
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetaHeader Properti. Mendapat atau menyetel nomor versi dari format header.
+title: "MetaHeader.Version"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetaHeader. Mendapatkan atau mengatur nomor versi format header"
 type: docs
 weight: 80
 url: /id/net/system.drawing.imaging/metaheader/version/
 ---
 ## MetaHeader.Version property
 
-Mendapat atau menyetel nomor versi dari format header.
+Mendapatkan atau mengatur nomor versi format header.
 
 ```csharp
 public short Version { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetaHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metaheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

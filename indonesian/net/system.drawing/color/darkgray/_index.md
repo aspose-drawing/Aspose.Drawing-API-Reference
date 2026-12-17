@@ -1,27 +1,27 @@
 ---
-title: Color.DarkGray
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFA9A9A9.
+title: "Color.DarkGray"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem dengan nilai ARGB FFA9A9A9"
 type: docs
 weight: 250
 url: /id/net/system.drawing/color/darkgray/
 ---
 ## Color.DarkGray property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFA9A9A9.
+Mendapatkan warna yang didefinisikan oleh sistem dengan nilai ARGB #FFA9A9A9.
 
 ```csharp
 public static Color DarkGray { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

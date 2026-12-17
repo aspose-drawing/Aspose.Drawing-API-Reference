@@ -1,28 +1,28 @@
 ---
-title: Graphics.RenderingOrigin
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics Properti. Mendapat atau menyetel asal rendering iniGraphics untuk dithering dan untuk sikat penetasan.
+title: "Graphics.RenderingOrigin"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Graphics. Mendapatkan atau mengatur asal rendering dari Graphics ini untuk dithering dan kuas hatch"
 type: docs
 weight: 150
 url: /id/net/system.drawing/graphics/renderingorigin/
 ---
 ## Graphics.RenderingOrigin property
 
-Mendapat atau menyetel asal rendering iniGraphics untuk dithering dan untuk sikat penetasan.
+Mendapatkan atau mengatur asal render dari Graphics ini untuk dithering dan kuas hatch.
 
 ```csharp
 public Point RenderingOrigin { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-APoint struktur yang merepresentasikan asal dither untuk dithering 8-bit-per-piksel dan 16-bit-per-piksel dan juga digunakan untuk menyetel asal kuas penetasan.
+Struktur Point yang mewakili asal dither untuk dithering 8-bit-per-piksel dan 16-bit-per-piksel serta juga digunakan untuk mengatur asal kuas hatch.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

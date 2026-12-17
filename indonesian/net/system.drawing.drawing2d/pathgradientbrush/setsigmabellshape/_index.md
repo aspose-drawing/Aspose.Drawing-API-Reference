@@ -1,48 +1,48 @@
 ---
-title: PathGradientBrush.SetSigmaBellShape
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathGradientBrush metode. Membuat kuas gradien yang mengubah warna mulai dari pusat jalur ke luar hingga batas jalur. Transisi dari satu warna ke warna lainnya didasarkan pada kurva berbentuk lonceng.
+title: "PathGradientBrush.SetSigmaBellShape"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PathGradientBrush. Membuat kuas gradien yang mengubah warna mulai dari pusat jalur ke arah batas jalur. Transisi dari satu warna ke warna lain didasarkan pada kurva berbentuk lonceng"
 type: docs
 weight: 170
 url: /id/net/system.drawing.drawing2d/pathgradientbrush/setsigmabellshape/
 ---
 ## SetSigmaBellShape(float) {#setsigmabellshape}
 
-Membuat kuas gradien yang mengubah warna mulai dari pusat jalur ke luar hingga batas jalur. Transisi dari satu warna ke warna lainnya didasarkan pada kurva berbentuk lonceng.
+Membuat kuas gradien yang mengubah warna mulai dari pusat jalur ke luar hingga batas jalur. Transisi dari satu warna ke warna lain didasarkan pada kurva berbentuk lonceng.
 
 ```csharp
 public void SetSigmaBellShape(float focus)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| focus | Single | Nilai dari 0 hingga 1 yang menentukan di mana, di sepanjang radial mana pun dari pusat jalur ke batas jalur, warna pusat akan berada pada intensitas tertinggi. Nilai 1 (default) menempatkan intensitas tertinggi di tengah dari jalan. |
+| fokus | Single | Nilai antara 0 hingga 1 yang menentukan di mana, sepanjang radial apa pun dari pusat jalur ke batas jalur, warna pusat akan berada pada intensitas tertinggi. Nilai 1 (default) menempatkan intensitas tertinggi di pusat jalur. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetSigmaBellShape(float, float) {#setsigmabellshape_1}
 
-Membuat kuas gradien yang mengubah warna mulai dari pusat jalur ke luar hingga batas jalur. Transisi dari satu warna ke warna lainnya didasarkan pada kurva berbentuk lonceng.
+Membuat kuas gradien yang mengubah warna mulai dari pusat jalur ke luar hingga batas jalur. Transisi dari satu warna ke warna lain didasarkan pada kurva berbentuk lonceng.
 
 ```csharp
 public void SetSigmaBellShape(float focus, float scale)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| focus | Single | Nilai dari 0 hingga 1 yang menentukan di mana, di sepanjang radial mana pun dari pusat jalur ke batas jalur, warna pusat akan berada pada intensitas tertinggi. Nilai 1 (default) menempatkan intensitas tertinggi di tengah dari jalan. |
-| scale | Single | Nilai dari 0 hingga 1 yang menentukan intensitas maksimum warna pusat yang didapat dicampur dengan warna batas. Nilai 1 menyebabkan intensitas warna pusat tertinggi, dan ini adalah nilai default. |
+| fokus | Single | Nilai antara 0 hingga 1 yang menentukan di mana, sepanjang radial apa pun dari pusat jalur ke batas jalur, warna pusat akan berada pada intensitas tertinggi. Nilai 1 (default) menempatkan intensitas tertinggi di pusat jalur. |
+| skala | Single | Nilai antara 0 hingga 1 yang menentukan intensitas maksimum warna pusat yang dicampur dengan warna batas. Nilai 1 menghasilkan intensitas tertinggi yang mungkin dari warna pusat, dan nilai ini adalah nilai default. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

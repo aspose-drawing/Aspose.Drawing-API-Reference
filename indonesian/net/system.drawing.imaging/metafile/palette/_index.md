@@ -1,28 +1,28 @@
 ---
-title: Metafile.Palette
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile Properti. Mendapatkan atau menyetel palet warna yang digunakan untuk iniImage .
+title: "Metafile.Palette"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Metafile. Mendapatkan atau mengatur palet warna yang digunakan untuk Image ini"
 type: docs
 weight: 40
 url: /id/net/system.drawing.imaging/metafile/palette/
 ---
 ## Metafile.Palette property
 
-Mendapatkan atau menyetel palet warna yang digunakan untuk iniImage .
+Mendapatkan atau mengatur palet warna yang digunakan untuk Image ini.
 
 ```csharp
 public override ColorPalette Palette { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColorPalette yang mewakili palet warna yang digunakan untuk iniImage.
+Sebuah ColorPalette yang mewakili palet warna yang digunakan untuk Image ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorPalette](../../colorpalette/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

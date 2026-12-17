@@ -1,49 +1,49 @@
 ---
-title: ImageAttributes.SetOutputChannelColorProfile
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Mengatur file profil warna saluran keluaran untuk kategori default.
+title: "ImageAttributes.SetOutputChannelColorProfile"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Menetapkan berkas profil warna saluran keluaran untuk kategori default."
 type: docs
 weight: 210
 url: /id/net/system.drawing.imaging/imageattributes/setoutputchannelcolorprofile/
 ---
 ## SetOutputChannelColorProfile(string) {#setoutputchannelcolorprofile}
 
-Mengatur file profil warna saluran keluaran untuk kategori default.
+Menetapkan file profil warna saluran output untuk kategori default.
 
 ```csharp
 public void SetOutputChannelColorProfile(string colorProfileFilename)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| colorProfileFilename | String | Nama jalur file profil warna. Jika file profil warna ada di direktori %SystemRoot%\System32\Spool\Drivers\Color, parameter ini bisa berupa nama file. Jika tidak, parameter ini harus berupa nama jalur yang sepenuhnya memenuhi syarat. |
+| colorProfileFilename | String | Nama jalur berkas profil-warna. Jika berkas profil-warna berada di direktori %SystemRoot%\System32\Spool\Drivers\Color, parameter ini dapat berupa nama berkas. Jika tidak, parameter ini harus berupa nama jalur lengkap. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetOutputChannelColorProfile(string, ColorAdjustType) {#setoutputchannelcolorprofile_1}
 
-Mengatur file profil warna saluran keluaran untuk kategori tertentu.
+Mengatur file profil warna saluran output untuk kategori tertentu.
 
 ```csharp
 public void SetOutputChannelColorProfile(string colorProfileFilename, ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| colorProfileFilename | String | Nama jalur file profil warna. Jika file profil warna ada di direktori %SystemRoot%\System32\Spool\Drivers\Color, parameter ini bisa berupa nama file. Jika tidak, parameter ini harus berupa nama jalur yang sepenuhnya memenuhi syarat. |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang mengatur file profil warna saluran keluaran. |
+| colorProfileFilename | String | Nama jalur berkas profil-warna. Jika berkas profil-warna berada di direktori %SystemRoot%\System32\Spool\Drivers\Color, parameter ini dapat berupa nama berkas. Jika tidak, parameter ini harus berupa nama jalur lengkap. |
+| tipe | ColorAdjustType | Elemen ColorAdjustType yang menentukan kategori untuk mana berkas profil-warna saluran keluaran diatur. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

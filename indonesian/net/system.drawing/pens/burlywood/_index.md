@@ -1,28 +1,28 @@
 ---
-title: Pens.BurlyWood
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat kayu kekarPen .
+title: "Pens.BurlyWood"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna kayu tebal."
 type: docs
 weight: 130
 url: /id/net/system.drawing/pens/burlywood/
 ---
 ## Pens.BurlyWood property
 
-Mendapat kayu kekarPen .
+Mendapatkan Pen burly wood.
 
 ```csharp
 public static Pen BurlyWood { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Kayu kekarPen .
+Pen kayu tebal.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,22 +1,22 @@
 ---
-title: License.License
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: License konstruktor. Menginisialisasi instance baru dari kelas ini.
+title: "License.License"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor License. Menginisialisasi instance baru dari kelas ini."
 type: docs
 weight: 10
 url: /id/net/aspose.drawing/license/license/
 ---
 ## License constructor
 
-Menginisialisasi instance baru dari kelas ini.
+Menginisialisasi sebuah instance baru dari kelas ini.
 
 ```csharp
 public License()
 ```
 
-### Contoh
+## Contoh
 
-Dalam contoh ini, upaya akan dilakukan untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi  komponen, di folder yang berisi rakitan pemanggil, di folder rakitan entri, lalu di sumber daya tertanam rakitan pemanggil.
+Dalam contoh ini, akan dicoba menemukan file lisensi bernama MyLicense.lic di folder yang berisi komponen, di folder yang berisi assembly pemanggil, di folder assembly entri, dan kemudian di sumber daya tersemat dari assembly pemanggil.
 
 ```csharp
 [C#]
@@ -38,10 +38,10 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [License](../)
-* ruang nama [Aspose.Drawing](../../license/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../license/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

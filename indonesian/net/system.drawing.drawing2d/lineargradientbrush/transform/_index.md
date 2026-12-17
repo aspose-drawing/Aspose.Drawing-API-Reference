@@ -1,24 +1,24 @@
 ---
-title: LinearGradientBrush.Transform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush Properti. Mendapat atau menyetel salinanMatrix yang mendefinisikan transform geometris lokal untuk iniLinearGradientBrush .
+title: "LinearGradientBrush.Transform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti LinearGradientBrush. Mendapatkan atau mengatur salinan Matrix yang mendefinisikan transformasi geometris lokal untuk LinearGradientBrush ini."
 type: docs
 weight: 70
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/transform/
 ---
 ## LinearGradientBrush.Transform property
 
-Mendapat atau menyetel salinanMatrix yang mendefinisikan transform geometris lokal untuk iniLinearGradientBrush .
+Mendapatkan atau mengatur salinan Matrix yang mendefinisikan transformasi geometrik lokal untuk LinearGradientBrush ini.
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../matrix/)
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

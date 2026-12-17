@@ -1,7 +1,7 @@
 ---
-title: ColorConverter.ColorConverter
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorConverter konstruktor. Konstruktor default.
+title: "ColorConverter.ColorConverter"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor ColorConverter. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing/colorconverter/colorconverter/
@@ -14,10 +14,10 @@ Konstruktor default.
 public ColorConverter()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorConverter](../)
-* ruang nama [System.Drawing](../../colorconverter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colorconverter/)
+* assembly [Aspose.Drawing](../../../)
 
 

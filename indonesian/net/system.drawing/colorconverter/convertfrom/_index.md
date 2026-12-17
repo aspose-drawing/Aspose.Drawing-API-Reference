@@ -1,36 +1,36 @@
 ---
-title: ColorConverter.ConvertFrom
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorConverter metode. Konversi dari.
+title: "ColorConverter.ConvertFrom"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ColorConverter. Mengonversi dari"
 type: docs
 weight: 20
 url: /id/net/system.drawing/colorconverter/convertfrom/
 ---
 ## ColorConverter.ConvertFrom method
 
-Konversi dari.
+Mengonversi dari.
 
 ```csharp
 public static object ConvertFrom(CultureInfo culture, object value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | culture | CultureInfo | Budaya. |
 | value | Object | Nilai. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Mengembalikan warna yang dikonversi.
 
-### Perkataan
+## Catatan
 
 Metode disederhanakan..
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorConverter](../)
-* ruang nama [System.Drawing](../../colorconverter/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colorconverter/)
+* assembly [Aspose.Drawing](../../../)
 
 

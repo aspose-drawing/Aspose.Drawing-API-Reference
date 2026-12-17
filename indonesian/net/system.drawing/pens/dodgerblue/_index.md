@@ -1,28 +1,28 @@
 ---
-title: Pens.DodgerBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Membuat dodger berwarna biruPen .
+title: "Pens.DodgerBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen dodger blue"
 type: docs
 weight: 420
 url: /id/net/system.drawing/pens/dodgerblue/
 ---
 ## Pens.DodgerBlue property
 
-Membuat dodger berwarna biruPen .
+Mendapatkan Pen biru dodger.
 
 ```csharp
 public static Pen DodgerBlue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Biru dodgerPen .
+Pen dodger blue.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: GraphicsPathIterator.GraphicsPathIterator
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPathIterator konstruktor. Menginisialisasi instance baru dariGraphicsPathIterator kelas.
+title: "GraphicsPathIterator.GraphicsPathIterator"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor GraphicsPathIterator. Menginisialisasi sebuah instance baru dari kelas GraphicsPathIterator"
 type: docs
 weight: 10
 url: /id/net/system.drawing.drawing2d/graphicspathiterator/graphicspathiterator/
 ---
 ## GraphicsPathIterator constructor
 
-Menginisialisasi instance baru dari[`GraphicsPathIterator`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`GraphicsPathIterator`](../).
 
 ```csharp
 public GraphicsPathIterator(GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | ItuGraphicsPath objek yang kelas pembantu ini akan diinisialisasi. |
+| path | GraphicsPath | Objek GraphicsPath yang akan diinisialisasi oleh kelas pembantu ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../graphicspath/)
 * class [GraphicsPathIterator](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

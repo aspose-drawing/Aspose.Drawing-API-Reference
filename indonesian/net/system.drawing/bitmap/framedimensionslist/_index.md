@@ -1,27 +1,27 @@
 ---
-title: Bitmap.FrameDimensionsList
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap Properti. Mendapat larik GUID yang mewakili dimensi bingkai di dalamnyaImage .
+title: "Bitmap.FrameDimensionsList"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Bitmap. Mendapatkan array GUID yang mewakili dimensi frame dalam Image ini"
 type: docs
 weight: 20
 url: /id/net/system.drawing/bitmap/framedimensionslist/
 ---
 ## Bitmap.FrameDimensionsList property
 
-Mendapat larik GUID yang mewakili dimensi bingkai di dalamnyaImage .
+Mendapatkan array GUID yang mewakili dimensi frame dalam Image ini.
 
 ```csharp
 public override Guid[] FrameDimensionsList { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Larik GUID yang menentukan dimensi bingkai di dalamnyaImage dari yang paling signifikan hingga yang paling tidak signifikan.
+Array GUID yang menentukan dimensi frame dalam Image ini dari yang paling signifikan hingga yang paling tidak signifikan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

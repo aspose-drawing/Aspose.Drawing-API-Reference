@@ -1,27 +1,27 @@
 ---
-title: LinearGradientBrush.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush metode. Membuat salinan persis dari iniLinearGradientBrush .
+title: "LinearGradientBrush.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode LinearGradientBrush. Membuat salinan persis dari LinearGradientBrush ini"
 type: docs
 weight: 90
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/clone/
 ---
 ## LinearGradientBrush.Clone method
 
-Membuat salinan persis dari iniLinearGradientBrush .
+Membuat salinan persis dari LinearGradientBrush ini.
 
 ```csharp
 public override object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuLinearGradientBrush metode ini membuat, dilemparkan sebagai objek.
+LinearGradientBrush yang dibuat oleh metode ini, di-cast sebagai objek.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

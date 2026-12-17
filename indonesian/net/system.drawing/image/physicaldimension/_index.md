@@ -1,7 +1,7 @@
 ---
-title: Image.PhysicalDimension
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapatkan lebar dan tinggi gambar ini.
+title: "Image.PhysicalDimension"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mendapatkan lebar dan tinggi gambar ini."
 type: docs
 weight: 90
 url: /id/net/system.drawing/image/physicaldimension/
@@ -14,15 +14,15 @@ Mendapatkan lebar dan tinggi gambar ini.
 public SizeF PhysicalDimension { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ASizeF struktur yang mewakili lebar dan tinggi iniImage .
+Struktur SizeF yang mewakili lebar dan tinggi Image ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

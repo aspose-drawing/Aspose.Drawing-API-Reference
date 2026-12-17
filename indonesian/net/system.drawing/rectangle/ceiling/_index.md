@@ -1,32 +1,32 @@
 ---
-title: Rectangle.Ceiling
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Mengonversi yang ditentukanRectangleF struktur ke aRectangle struktur dengan membulatkanRectangleF nilai ke nilai integer berikutnya yang lebih tinggi.
+title: "Rectangle.Ceiling"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Mengonversi struktur RectangleF yang ditentukan menjadi struktur Rectangle dengan membulatkan nilai RectangleF ke nilai integer berikutnya yang lebih tinggi"
 type: docs
 weight: 30
 url: /id/net/system.drawing/rectangle/ceiling/
 ---
 ## Rectangle.Ceiling method
 
-Mengonversi yang ditentukanRectangleF struktur ke aRectangle struktur dengan membulatkanRectangleF nilai ke nilai integer berikutnya yang lebih tinggi.
+Mengonversi struktur RectangleF yang ditentukan menjadi struktur Rectangle dengan membulatkan nilai RectangleF ke nilai integer berikutnya yang lebih tinggi.
 
 ```csharp
 public static Rectangle Ceiling(RectangleF value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| value | RectangleF | ItuRectangleF struktur yang akan dikonversi. |
+| value | RectangleF | Struktur RectangleF yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-pengembalian aRectangle.
+Mengembalikan sebuah Rectangle.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

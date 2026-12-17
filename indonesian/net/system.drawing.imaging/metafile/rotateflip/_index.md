@@ -1,28 +1,28 @@
 ---
-title: Metafile.RotateFlip
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile metode. Metode ini memutar membalik atau memutar dan membalikImage .
+title: "Metafile.RotateFlip"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metafile metode. Metode ini memutar balik atau memutar dan membalik Gambar."
 type: docs
 weight: 140
 url: /id/net/system.drawing.imaging/metafile/rotateflip/
 ---
 ## Metafile.RotateFlip method
 
-Metode ini memutar, membalik, atau memutar dan membalikImage .
+Metode ini memutar, membalik, atau memutar dan membalik Image.
 
 ```csharp
 public override void RotateFlip(RotateFlipType rotateFlipType)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rotateFlipType | RotateFlipType | ARotateFlipType anggota yang menentukan jenis rotation dan flip untuk diterapkan pada gambar. |
+| rotateFlipType | RotateFlipType | Anggota RotateFlipType yang menentukan jenis rotasi dan pembalikan yang akan diterapkan pada gambar. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [RotateFlipType](../../../system.drawing/rotatefliptype/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

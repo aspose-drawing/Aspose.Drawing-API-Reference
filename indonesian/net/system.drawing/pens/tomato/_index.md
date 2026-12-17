@@ -1,28 +1,28 @@
 ---
-title: Pens.Tomato
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat tomatPen .
+title: "Pens.Tomato"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen tomat"
 type: docs
 weight: 1330
 url: /id/net/system.drawing/pens/tomato/
 ---
 ## Pens.Tomato property
 
-Mendapat tomatPen .
+Mendapatkan Pen berwarna tomat.
 
 ```csharp
 public static Pen Tomato { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-TomatPen .
+Pen tomat.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

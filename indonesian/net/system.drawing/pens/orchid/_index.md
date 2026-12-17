@@ -1,28 +1,28 @@
 ---
-title: Pens.Orchid
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat anggrekPen .
+title: "Pens.Orchid"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen anggrek."
 type: docs
 weight: 1020
 url: /id/net/system.drawing/pens/orchid/
 ---
 ## Pens.Orchid property
 
-Mendapat anggrekPen .
+Mendapatkan Pen anggrek.
 
 ```csharp
 public static Pen Orchid { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-AnggrekPen .
+Pen anggrek.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

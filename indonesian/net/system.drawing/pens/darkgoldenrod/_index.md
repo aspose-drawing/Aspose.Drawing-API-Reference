@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkGoldenrod
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat goldenrod gelapPen .
+title: "Pens.DarkGoldenrod"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen goldenrod gelap"
 type: docs
 weight: 240
 url: /id/net/system.drawing/pens/darkgoldenrod/
 ---
 ## Pens.DarkGoldenrod property
 
-Mendapat goldenrod gelapPen .
+Mendapatkan pena goldenrod gelap.
 
 ```csharp
 public static Pen DarkGoldenrod { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Goldenrod gelapPen .
+Pen goldenrod gelap.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

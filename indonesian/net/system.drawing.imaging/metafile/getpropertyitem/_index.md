@@ -1,32 +1,32 @@
 ---
-title: Metafile.GetPropertyItem
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile metode. Mendapat item properti yang ditentukan dari siniImage .
+title: "Metafile.GetPropertyItem"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metafile metode. Mendapatkan item properti yang ditentukan dari Gambar ini."
 type: docs
 weight: 110
 url: /id/net/system.drawing.imaging/metafile/getpropertyitem/
 ---
 ## Metafile.GetPropertyItem method
 
-Mendapat item properti yang ditentukan dari siniImage .
+Mendapatkan item properti yang ditentukan dari Image ini.
 
 ```csharp
 public override PropertyItem GetPropertyItem(int propid)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| propid | Int32 | ID item properti yang akan didapatkan. |
+| propid | Int32 | ID item properti yang akan diambil. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`PropertyItem`](../../propertyitem/) metode ini didapat.
+Item [`PropertyItem`](../../propertyitem/) yang diambil metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PropertyItem](../../propertyitem/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

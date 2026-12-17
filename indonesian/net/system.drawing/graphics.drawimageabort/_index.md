@@ -1,31 +1,31 @@
 ---
-title: Delegate Graphics.DrawImageAbort
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Menyediakan metode panggilan balik untuk memutuskan kapanDrawImage metode harus membatalkan eksekusi sebelum waktunya dan berhenti menggambar gambar.
+title: "Delegate Graphics.DrawImageAbort"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Menyediakan metode callback untuk menentukan kapan metode DrawImage harus membatalkan eksekusi secara prematur dan menghentikan proses menggambar gambar."
 type: docs
-weight: 540
+weight: 530
 url: /id/net/system.drawing/graphics.drawimageabort/
 ---
 ## Graphics.DrawImageAbort delegate
 
-Menyediakan metode panggilan balik untuk memutuskan kapan[`DrawImage`](../graphics/drawimage/) metode harus membatalkan eksekusi sebelum waktunya dan berhenti menggambar gambar.
+Menyediakan metode callback untuk menentukan kapan metode [`DrawImage`](../graphics/drawimage/) harus membatalkan eksekusi secara prematur dan menghentikan proses menggambar gambar.
 
 ```csharp
 public delegate bool DrawImageAbort(IntPtr callbackdata);
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| callbackdata | IntPtr | Penunjuk internal yang menentukan data untuk metode panggilan balik. Parameter ini tidak dilewatkan oleh semua[`DrawImage`](../graphics/drawimage/) kelebihan beban. Anda dapat menguji ketidakhadirannya dengan memeriksa nilainyaZero . |
+| callbackdata | IntPtr | Penunjuk internal yang menentukan data untuk metode callback. Parameter ini tidak diberikan oleh semua overload [`DrawImage`](../graphics/drawimage/). Anda dapat menguji ketidakhadirannya dengan memeriksa nilai Zero. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini mengembalikan true jika memutuskan bahwa[`DrawImage`](../graphics/drawimage/) metode harus sebelum waktunya menghentikan eksekusi. Kalau tidak, ia mengembalikan false untuk menunjukkan bahwa[`DrawImage`](../graphics/drawimage/) metode harus melanjutkan eksekusi.
+Metode ini mengembalikan true jika memutuskan bahwa metode [`DrawImage`](../graphics/drawimage/) harus menghentikan eksekusi secara prematur. Jika tidak, mengembalikan false untuk menunjukkan bahwa metode [`DrawImage`](../graphics/drawimage/) harus melanjutkan eksekusi.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../graphics/)
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

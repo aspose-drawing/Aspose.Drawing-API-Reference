@@ -1,59 +1,59 @@
 ---
-title: PointF.op_Addition
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF metode. Menerjemahkan aPointF oleh yang diberikanSize .
+title: "PointF.op_Addition"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PointF. Mentranslasi PointF dengan Size yang diberikan"
 type: docs
 weight: 110
 url: /id/net/system.drawing/pointf/op_addition/
 ---
 ## operator + {#op_addition}
 
-Menerjemahkan a[`PointF`](../) oleh yang diberikan[`Size`](../../size/) .
+Mentranslasi sebuah [`PointF`](../) dengan sebuah [`Size`](../../size/) yang diberikan.
 
 ```csharp
 public static PointF operator +(PointF pt, Size sz)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | PointF | Itu[`PointF`](../) menambahkan. |
-| sz | Size | Itu[`Size`](../../size/) menambahkan |
+| pt | PointF | [`PointF`](../) yang akan ditambahkan. |
+| sz | Size | [`Size`](../../size/) yang akan ditambahkan |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`PointF`](../) itu adalah hasil dari operasi penjumlahan.
+[`PointF`](../) yang merupakan hasil dari operasi penjumlahan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator + {#op_addition_1}
 
-Menerjemahkan a[`PointF`](../) oleh yang diberikan[`SizeF`](../../sizef/) .
+Mentranslasi sebuah [`PointF`](../) dengan sebuah [`SizeF`](../../sizef/) yang diberikan.
 
 ```csharp
 public static PointF operator +(PointF pt, SizeF sz)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | PointF | Itu[`PointF`](../) menambahkan. |
-| sz | SizeF | Itu[`SizeF`](../../sizef/) menambahkan |
+| pt | PointF | [`PointF`](../) yang akan ditambahkan. |
+| sz | SizeF | [`SizeF`](../../sizef/) yang akan ditambahkan |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`PointF`](../) itu adalah hasil dari operasi penjumlahan.
+[`PointF`](../) yang merupakan hasil dari operasi penjumlahan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

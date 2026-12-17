@@ -1,32 +1,32 @@
 ---
-title: Point.op_Explicit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Membuat aSizedengan koordinat yang ditentukanPoint .
+title: "Point.op_Explicit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Membuat Size dengan koordinat Point yang ditentukan."
 type: docs
 weight: 170
 url: /id/net/system.drawing/point/op_explicit/
 ---
 ## Point Explicit operator
 
-Membuat a[`Size`](../../size/)dengan koordinat yang ditentukan[`Point`](../) .
+Membuat sebuah [`Size`](../../size/) dengan koordinat [`Point`](../) yang ditentukan.
 
 ```csharp
 public static explicit operator Size(Point p)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| p | Point | Itu[`Point`](../) untuk dikonversi. |
+| p | Point | [`Point`](../) yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`Size`](../../size/) yang dihasilkan dari konversi.
+[`Size`](../../size/) yang dihasilkan dari konversi.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

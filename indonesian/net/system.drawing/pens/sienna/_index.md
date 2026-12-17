@@ -1,28 +1,28 @@
 ---
-title: Pens.Sienna
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat siennaPen .
+title: "Pens.Sienna"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen sienna"
 type: docs
 weight: 1220
 url: /id/net/system.drawing/pens/sienna/
 ---
 ## Pens.Sienna property
 
-Mendapat siennaPen .
+Mendapatkan Pen berwarna sienna.
 
 ```csharp
 public static Pen Sienna { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-SienaPen .
+Pen sienna.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

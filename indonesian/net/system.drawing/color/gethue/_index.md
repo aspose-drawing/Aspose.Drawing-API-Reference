@@ -1,27 +1,27 @@
 ---
-title: Color.GetHue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Mendapatkan nilai huesaturationbrightness HSB dalam derajat untuk iniColor struktur.
+title: "Color.GetHue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Mendapatkan nilai hue HSB (hue, saturation, brightness) dalam derajat untuk struktur Color ini"
 type: docs
 weight: 1580
 url: /id/net/system.drawing/color/gethue/
 ---
 ## Color.GetHue method
 
-Mendapatkan nilai hue-saturation-brightness (HSB), dalam derajat, untuk iniColor struktur.
+Mendapatkan nilai hue hue-saturation-brightness (HSB), dalam derajat, untuk struktur Color ini.
 
 ```csharp
 public float GetHue()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Rona, dalam derajat, dari ini[`Color`](../). Rona diukur dalam derajat, mulai dari 0,0 hingga 360,0, dalam ruang warna HSB.
+Hue, dalam derajat, dari [`Color`](../) ini. Hue diukur dalam derajat, berkisar dari 0,0 hingga 360,0, dalam ruang warna HSB.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum GenericFontFamilies
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Text.GenericFontFamilies enum. Menentukan generikFontFamily objek.
+title: "Enum GenericFontFamilies"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Enum System.Drawing.Text.GenericFontFamilies. Menentukan objek FontFamily generik."
 type: docs
-weight: 1200
+weight: 1160
 url: /id/net/system.drawing.text/genericfontfamilies/
 ---
 ## GenericFontFamilies enumeration
 
-Menentukan generikFontFamily objek.
+Menentukan objek FontFamily generik.
 
 ```csharp
 public enum GenericFontFamilies
@@ -16,15 +16,15 @@ public enum GenericFontFamilies
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| Serif | `0` | Serif generikFontFamily objek. |
-| SansSerif | `1` | Sans Serif generikFontFamily objek. |
-| Monospace | `2` | Monospace generikFontFamily objek. |
+| Serif | `0` | Sebuah objek FontFamily Serif generik. |
+| SansSerif | `1` | Sebuah objek FontFamily Sans Serif generik. |
+| Monospace | `2` | Sebuah objek FontFamily Monospace generik. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Text](../../system.drawing.text/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

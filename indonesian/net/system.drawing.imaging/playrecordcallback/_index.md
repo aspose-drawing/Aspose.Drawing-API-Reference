@@ -1,31 +1,31 @@
 ---
-title: Delegate PlayRecordCallback
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Delegasi ini tidak digunakan. Untuk contoh pencacahan rekaman metafile lihatEnumerateMetafile .
+title: "Delegasi PlayRecordCallback"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Delegasi ini tidak digunakan. Untuk contoh enumerasi record metafile lihat EnumerateMetafile"
 type: docs
-weight: 860
+weight: 840
 url: /id/net/system.drawing.imaging/playrecordcallback/
 ---
 ## PlayRecordCallback delegate
 
-Delegasi ini tidak digunakan. Untuk contoh pencacahan rekaman metafile, lihat[`EnumerateMetafile`](../../system.drawing/graphics/enumeratemetafile/) .
+Delegasi ini tidak digunakan. Untuk contoh enumerasi record metafile, lihat [`EnumerateMetafile`](../../system.drawing/graphics/enumeratemetafile/).
 
 ```csharp
 public delegate void PlayRecordCallback(EmfPlusRecordType recordType, int flags, int dataSize, 
     IntPtr recordData);
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| recordType | EmfPlusRecordType | Argumen tidak digunakan. |
-| flags | Int32 | Argumen tidak digunakan. |
-| dataSize | Int32 | Argumen tidak digunakan. |
-| recordData | IntPtr | Argumen tidak digunakan. |
+| recordType | EmfPlusRecordType | Argumen ini tidak digunakan. |
+| flags | Int32 | Argumen ini tidak digunakan. |
+| dataSize | Int32 | Argumen ini tidak digunakan. |
+| recordData | IntPtr | Argumen ini tidak digunakan. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [EmfPlusRecordType](../emfplusrecordtype/)
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

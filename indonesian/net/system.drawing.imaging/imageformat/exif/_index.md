@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.Exif
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat Properti. Mendapatkan format Exchangeable Image File EXIF.
+title: "ImageFormat.Exif"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ImageFormat. Mendapatkan format EXIF Exchangeable Image File"
 type: docs
 weight: 40
 url: /id/net/system.drawing.imaging/imageformat/exif/
@@ -14,10 +14,10 @@ Mendapatkan format Exchangeable Image File (EXIF).
 public static ImageFormat Exif { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

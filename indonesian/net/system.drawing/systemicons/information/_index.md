@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Information
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemIcons Properti. MendapatIcon objek yang berisi ikon informasi sistem WIN32 IDI_INFORMATION.
+title: "SystemIcons.Information"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemIcons. Mendapatkan objek Icon yang berisi ikon informasi sistem WIN32 IDI_INFORMATION"
 type: docs
 weight: 70
 url: /id/net/system.drawing/systemicons/information/
 ---
 ## SystemIcons.Information property
 
-MendapatIcon objek yang berisi ikon informasi sistem (WIN32: IDI_INFORMATION).
+Mendapatkan objek Icon yang berisi ikon informasi sistem (WIN32: IDI_INFORMATION).
 
 ```csharp
 public static Icon Information { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-AnIcon objek yang berisi ikon informasi sistem.
+Objek Icon yang berisi ikon informasi sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* ruang nama [System.Drawing](../../systemicons/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

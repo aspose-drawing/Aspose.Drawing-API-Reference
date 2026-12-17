@@ -1,23 +1,23 @@
 ---
-title: GraphicsPathIterator.Count
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPathIterator Properti. Mendapat jumlah poin di jalur.
+title: "GraphicsPathIterator.Count"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti GraphicsPathIterator. Mendapatkan jumlah titik dalam jalur."
 type: docs
 weight: 20
 url: /id/net/system.drawing.drawing2d/graphicspathiterator/count/
 ---
 ## GraphicsPathIterator.Count property
 
-Mendapat jumlah poin di jalur.
+Mengambil jumlah titik dalam path.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPathIterator](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

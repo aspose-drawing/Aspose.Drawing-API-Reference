@@ -1,28 +1,28 @@
 ---
-title: FontCollection.Families
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FontCollection Properti. Mendapat array dariFontFamily objek yang terkait dengan iniFontCollection .
+title: "FontCollection.Families"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "FontCollection property. Mendapatkan array objek FontFamily yang terkait dengan FontCollection ini"
 type: docs
 weight: 10
 url: /id/net/system.drawing.text/fontcollection/families/
 ---
 ## FontCollection.Families property
 
-Mendapat array dariFontFamily objek yang terkait dengan iniFontCollection .
+Mendapatkan array objek FontFamily yang terkait dengan FontCollection ini.
 
 ```csharp
 public FontFamily[] Families { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Sebuah array dariFontFamily objek.
+Sebuah array objek FontFamily.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * class [FontCollection](../)
-* ruang nama [System.Drawing.Text](../../fontcollection/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../fontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: RectangleF.op_Implicit
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF metode. Mengubah struktur Rectangle yang ditentukan menjadi struktur RectangleF.
+title: "RectangleF.op_Implicit"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode RectangleF. Mengonversi struktur Rectangle yang ditentukan ke struktur RectangleF."
 type: docs
 weight: 250
 url: /id/net/system.drawing/rectanglef/op_implicit/
 ---
 ## RectangleF Implicit operator
 
-Mengubah struktur Rectangle yang ditentukan menjadi struktur RectangleF.
+Mengonversi struktur Rectangle yang ditentukan menjadi struktur RectangleF.
 
 ```csharp
 public static implicit operator RectangleF(Rectangle r)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| r | Rectangle | Struktur Rectangle untuk dikonversi. |
+| r | Rectangle | Struktur Rectangle yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Struktur RectangleF yang dikonversi dari struktur Rectangle yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

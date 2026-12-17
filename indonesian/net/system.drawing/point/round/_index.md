@@ -1,32 +1,32 @@
 ---
-title: Point.Round
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Mengonversi yang ditentukanPointF ke objek Point dengan membulatkanPoint nilai ke bilangan bulat terdekat.
+title: "Point.Round"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Mengonversi PointF yang ditentukan menjadi objek Point dengan membulatkan nilai Point ke bilangan bulat terdekat."
 type: docs
 weight: 50
 url: /id/net/system.drawing/point/round/
 ---
 ## Point.Round method
 
-Mengonversi yang ditentukanPointF ke objek Point dengan membulatkanPoint nilai ke bilangan bulat terdekat.
+Mengonversi PointF yang ditentukan menjadi objek Point dengan membulatkan nilai Point ke bilangan bulat terdekat.
 
 ```csharp
 public static Point Round(PointF value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| value | PointF | ItuPointF untuk mengubah. |
+| value | PointF | PointF yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuPoint metode ini mengkonversi ke.
+Point yang dikonversi oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

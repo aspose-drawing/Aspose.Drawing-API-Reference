@@ -1,53 +1,53 @@
 ---
-title: Graphics.FillRectangles
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mengisi interior rangkaian persegi panjang yang ditentukan olehRectangle struktur.
+title: "Graphics.FillRectangles"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mengisi bagian dalam serangkaian persegi panjang yang ditentukan oleh struktur Rectangle."
 type: docs
 weight: 540
 url: /id/net/system.drawing/graphics/fillrectangles/
 ---
 ## FillRectangles(Brush, Rectangle[]) {#fillrectangles_1}
 
-Mengisi interior rangkaian persegi panjang yang ditentukan olehRectangle struktur.
+Mengisi bagian dalam serangkaian persegi panjang yang ditentukan oleh struktur Rectangle.
 
 ```csharp
 public void FillRectangles(Brush brush, Rectangle[] rects)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | Brush yang menentukan karakteristik isian. |
-| rects | Rectangle[] | Susunan dariRectangle struktur yang mewakili persegi panjang untuk diisi. |
+| brush | Brush | Brush yang menentukan karakteristik pengisian. |
+| rects | Rectangle[] | Array struktur Rectangle yang mewakili persegi panjang yang akan diisi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillRectangles(Brush, RectangleF[]) {#fillrectangles}
 
-Mengisi interior rangkaian persegi panjang yang ditentukan olehRectangleF struktur.
+Mengisi bagian dalam serangkaian persegi panjang yang ditentukan oleh struktur RectangleF.
 
 ```csharp
 public void FillRectangles(Brush brush, RectangleF[] rects)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| brush | Brush | Brush yang menentukan karakteristik isian. |
-| rects | RectangleF[] | Susunan dariRectangleF struktur yang mewakili persegi panjang untuk diisi. |
+| brush | Brush | Brush yang menentukan karakteristik pengisian. |
+| rects | RectangleF[] | Array struktur RectangleF yang mewakili persegi panjang yang akan diisi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Brush](../../brush/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

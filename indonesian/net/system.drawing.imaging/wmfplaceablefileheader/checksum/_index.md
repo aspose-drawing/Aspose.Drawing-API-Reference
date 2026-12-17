@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Checksum
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: WmfPlaceableFileHeader Properti. Mendapat atau menetapkan nilai checksum untuk sepuluh KATA sebelumnya di header.
+title: "WmfPlaceableFileHeader.Checksum"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti WmfPlaceableFileHeader. Mendapatkan atau mengatur nilai checksum untuk sepuluh WORD sebelumnya dalam header."
 type: docs
 weight: 60
 url: /id/net/system.drawing.imaging/wmfplaceablefileheader/checksum/
 ---
 ## WmfPlaceableFileHeader.Checksum property
 
-Mendapat atau menetapkan nilai checksum untuk sepuluh KATA sebelumnya di header.
+Mendapatkan atau mengatur nilai checksum untuk sepuluh WORD sebelumnya dalam header.
 
 ```csharp
 public short Checksum { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai checksum untuk sepuluh KATA sebelumnya di header.
+Nilai checksum untuk sepuluh WORD sebelumnya dalam header.
 
-### Lihat juga
+### Lihat Juga
 
 * class [WmfPlaceableFileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

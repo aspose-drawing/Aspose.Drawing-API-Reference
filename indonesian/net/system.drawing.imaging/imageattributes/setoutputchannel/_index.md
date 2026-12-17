@@ -1,51 +1,51 @@
 ---
-title: ImageAttributes.SetOutputChannel
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Mengatur saluran keluaran CMYK cyanmagentakuninghitam untuk kategori default.
+title: "ImageAttributes.SetOutputChannel"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Menetapkan saluran keluaran CMYK cyanmagentayellowblack untuk kategori default."
 type: docs
 weight: 200
 url: /id/net/system.drawing.imaging/imageattributes/setoutputchannel/
 ---
 ## SetOutputChannel(ColorChannelFlag) {#setoutputchannel}
 
-Mengatur saluran keluaran CMYK (cyan-magenta-kuning-hitam) untuk kategori default.
+Menetapkan saluran output CMYK (cyan-magenta-yellow-black) untuk kategori default.
 
 ```csharp
 public void SetOutputChannel(ColorChannelFlag flags)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| flags | ColorChannelFlag | Elemen dariColorChannelFlag yang menentukan saluran keluaran. |
+| flags | ColorChannelFlag | Elemen ColorChannelFlag yang menentukan saluran keluaran. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorChannelFlag](../../colorchannelflag/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetOutputChannel(ColorChannelFlag, ColorAdjustType) {#setoutputchannel_1}
 
-Mengatur saluran keluaran CMYK (cyan-magenta-kuning-hitam) untuk kategori tertentu.
+Menetapkan saluran output CMYK (cyan-magenta-yellow-black) untuk kategori yang ditentukan.
 
 ```csharp
 public void SetOutputChannel(ColorChannelFlag flags, ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| flags | ColorChannelFlag | Elemen dariColorChannelFlag yang menentukan saluran keluaran. |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori untuk mana saluran output diatur. |
+| flags | ColorChannelFlag | Elemen ColorChannelFlag yang menentukan saluran keluaran. |
+| tipe | ColorAdjustType | Elemen ColorAdjustType yang menentukan kategori untuk mana saluran keluaran diatur. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorChannelFlag](../../colorchannelflag/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

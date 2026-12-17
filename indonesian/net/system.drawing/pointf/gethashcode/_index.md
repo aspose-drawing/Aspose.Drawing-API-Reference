@@ -1,7 +1,7 @@
 ---
-title: PointF.GetHashCode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PointF metode. Mengembalikan kode hash untuk instance ini.
+title: "PointF.GetHashCode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PointF. Mengembalikan kode hash untuk instance ini."
 type: docs
 weight: 90
 url: /id/net/system.drawing/pointf/gethashcode/
@@ -14,14 +14,14 @@ Mengembalikan kode hash untuk instance ini.
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Kode hash untuk instance ini, cocok untuk digunakan dalam algoritme hashing dan struktur data seperti tabel hash.
+Kode hash untuk instance ini, cocok untuk digunakan dalam algoritma hashing dan struktur data seperti tabel hash.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../)
-* ruang nama [System.Drawing](../../pointf/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

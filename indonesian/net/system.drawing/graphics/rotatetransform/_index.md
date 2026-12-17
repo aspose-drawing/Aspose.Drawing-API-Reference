@@ -1,49 +1,49 @@
 ---
-title: Graphics.RotateTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menerapkan rotasi yang ditentukan ke matriks transformasi iniGraphics .
+title: "Graphics.RotateTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menerapkan rotasi yang ditentukan ke matriks transformasi dari Graphics ini"
 type: docs
 weight: 680
 url: /id/net/system.drawing/graphics/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Menerapkan rotasi yang ditentukan ke matriks transformasi iniGraphics .
+Menerapkan rotasi yang ditentukan ke matriks transformasi dari Graphics ini.
 
 ```csharp
 public void RotateTransform(float angle)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut rotasi dalam derajat. |
+| sudut | Single | Sudut rotasi dalam derajat. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-Menerapkan rotasi yang ditentukan ke matriks transformasi iniGraphics dalam urutan yang ditentukan.
+Menerapkan rotasi yang ditentukan ke matriks transformasi dari Graphics ini dalam urutan yang ditentukan.
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut rotasi dalam derajat. |
-| order | MatrixOrder | Anggota dariMatrixOrder pencacahan yang menentukan apakah rotasi ditambahkan atau ditambahkan ke transformasi matriks. |
+| sudut | Single | Sudut rotasi dalam derajat. |
+| urutan | MatrixOrder | Anggota enumerasi MatrixOrder yang menentukan apakah rotasi ditambahkan atau ditempatkan di depan transformasi matriks. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

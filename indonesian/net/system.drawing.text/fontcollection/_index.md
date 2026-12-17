@@ -1,14 +1,14 @@
 ---
-title: Class FontCollection
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Text.FontCollection kelas. Menyediakan kelas dasar untuk koleksi font pribadi dan terinstal.
+title: "Class FontCollection"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Text.FontCollection. Menyediakan kelas dasar untuk koleksi font yang terpasang dan privat."
 type: docs
-weight: 1190
+weight: 1150
 url: /id/net/system.drawing.text/fontcollection/
 ---
 ## FontCollection class
 
-Menyediakan kelas dasar untuk koleksi font pribadi dan terinstal.
+Menyediakan kelas dasar untuk koleksi font yang terpasang dan pribadi.
 
 ```csharp
 public abstract class FontCollection : IDisposable
@@ -16,19 +16,19 @@ public abstract class FontCollection : IDisposable
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Mendapat array dariFontFamily objek yang terkait dengan iniFontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Mendapatkan array objek FontFamily yang terkait dengan FontCollection ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Merilis semua sumber daya yang digunakan oleh iniFontCollection . |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Menghapus semua sumber daya yang digunakan oleh FontCollection ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Text](../../system.drawing.text/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

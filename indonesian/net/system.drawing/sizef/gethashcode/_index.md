@@ -1,27 +1,27 @@
 ---
-title: SizeF.GetHashCode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. Mengembalikan kode hash untuk iniSizeF struktur.
+title: "SizeF.GetHashCode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Mengembalikan kode hash untuk struktur SizeF ini"
 type: docs
 weight: 90
 url: /id/net/system.drawing/sizef/gethashcode/
 ---
 ## SizeF.GetHashCode method
 
-Mengembalikan kode hash untuk iniSizeF struktur.
+Mengembalikan kode hash untuk struktur SizeF ini.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai integer yang menentukan nilai hash untuk iniSizeF struktur.
+Nilai integer yang menentukan nilai hash untuk struktur SizeF ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

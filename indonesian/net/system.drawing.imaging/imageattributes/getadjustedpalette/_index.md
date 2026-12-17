@@ -1,30 +1,30 @@
 ---
-title: ImageAttributes.GetAdjustedPalette
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menyesuaikan warna dalam palet menurut pengaturan penyesuaian kategori tertentu.
+title: "ImageAttributes.GetAdjustedPalette"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Menyesuaikan warna dalam palet sesuai dengan pengaturan penyesuaian dari kategori yang ditentukan"
 type: docs
 weight: 130
 url: /id/net/system.drawing.imaging/imageattributes/getadjustedpalette/
 ---
 ## ImageAttributes.GetAdjustedPalette method
 
-Menyesuaikan warna dalam palet menurut pengaturan penyesuaian kategori tertentu.
+Menyesuaikan warna dalam palet sesuai dengan pengaturan penyesuaian untuk kategori tertentu.
 
 ```csharp
 public void GetAdjustedPalette(ColorPalette palette, ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| palette | ColorPalette | AColorPalettebahwa pada input berisi palet yang akan disesuaikan, dan pada output berisi palet yang disesuaikan. |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang pengaturan adjustment akan diterapkan ke palet. |
+| palet | ColorPalette | ColorPalette yang pada input berisi palet yang akan disesuaikan, dan pada output berisi palet yang telah disesuaikan. |
+| tipe | ColorAdjustType | Elemen ColorAdjustType yang menentukan kategori yang pengaturan penyesuaianannya akan diterapkan pada palet. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorPalette](../../colorpalette/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

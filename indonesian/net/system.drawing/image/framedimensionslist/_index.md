@@ -1,27 +1,27 @@
 ---
-title: Image.FrameDimensionsList
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapat larik GUID yang mewakili dimensi bingkai di dalamnyaImage .
+title: "Image.FrameDimensionsList"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mengambil array GUID yang mewakili dimensi frame dalam Image ini."
 type: docs
 weight: 50
 url: /id/net/system.drawing/image/framedimensionslist/
 ---
 ## Image.FrameDimensionsList property
 
-Mendapat larik GUID yang mewakili dimensi bingkai di dalamnyaImage .
+Mendapatkan array GUID yang mewakili dimensi frame dalam Image ini.
 
 ```csharp
 public abstract Guid[] FrameDimensionsList { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Larik GUID yang menentukan dimensi bingkai di dalamnyaImage dari yang paling signifikan hingga yang paling tidak signifikan.
+Array GUID yang menentukan dimensi frame dalam Image ini dari yang paling signifikan hingga yang paling tidak signifikan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Font.FontFamily
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font Properti. MendapatkanFontFamily terkait dengan iniFont .
+title: "Font.FontFamily"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Font. Mendapatkan FontFamily yang terkait dengan Font ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing/font/fontfamily/
 ---
 ## Font.FontFamily property
 
-MendapatkanFontFamily terkait dengan iniFont .
+Mendapatkan FontFamily yang terkait dengan Font ini.
 
 ```csharp
 public FontFamily FontFamily { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuFontFamily terkait dengan iniFont.
+FontFamily yang terkait dengan Font ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FontFamily](../../fontfamily/)
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

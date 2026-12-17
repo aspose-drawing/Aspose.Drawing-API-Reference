@@ -1,24 +1,24 @@
 ---
-title: TextureBrush.Image
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: TextureBrush Properti. Mendapatkan objek Image yang diasosiasikan dengan objek TextureBrush ini.
+title: "TextureBrush.Image"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti TextureBrush. Mendapatkan objek Image yang terkait dengan objek TextureBrush ini."
 type: docs
 weight: 20
 url: /id/net/system.drawing/texturebrush/image/
 ---
 ## TextureBrush.Image property
 
-Mendapatkan objek Image yang diasosiasikan dengan objek TextureBrush ini.
+Mendapatkan objek Image yang terkait dengan objek TextureBrush ini.
 
 ```csharp
 public Image Image { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../../image/)
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

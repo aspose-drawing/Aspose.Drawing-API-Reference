@@ -1,28 +1,28 @@
 ---
-title: Pen.DashCap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel gaya topi yang digunakan di akhir tanda hubung yang membentuk garis putusputus yang digambar dengan this Pen .
+title: "Pen.DashCap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur gaya penutup yang digunakan di akhir dash yang membentuk garis putus-putus yang digambar dengan Pen ini"
 type: docs
 weight: 80
 url: /id/net/system.drawing/pen/dashcap/
 ---
 ## Pen.DashCap property
 
-Mendapat atau menyetel gaya topi yang digunakan di akhir tanda hubung yang membentuk garis putus-putus yang digambar dengan this Pen .
+Mendapatkan atau mengatur gaya cap yang digunakan di akhir garis putus-putus yang membentuk garis putus-putus yang digambar dengan Pen ini.
 
 ```csharp
 public DashCap DashCap { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Salah satu dariDashCap nilai yang mewakili gaya topi yang digunakan di awal dan akhir tanda hubung yang membentuk garis putus-putus yang digambar dengan iniPen.
+Salah satu nilai DashCap yang mewakili gaya penutup yang digunakan di awal dan akhir dash yang membentuk garis putus-putus yang digambar dengan Pen ini.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [DashCap](../../../system.drawing.drawing2d/dashcap/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Color.op_Inequality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Menguji apakah dua ditentukanColor strukturnya berbeda.
+title: "Color.op_Inequality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Menguji apakah dua struktur Color yang ditentukan berbeda"
 type: docs
 weight: 1640
 url: /id/net/system.drawing/color/op_inequality/
 ---
 ## Color Inequality operator
 
-Menguji apakah dua ditentukanColor strukturnya berbeda.
+Menguji apakah dua struktur Color yang ditentukan berbeda.
 
 ```csharp
 public static bool operator !=(Color left, Color right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Color | ItuColor yang ada di sebelah kiri operator pertidaksamaan. |
-| right | Color | ItuColor yang ada di sebelah kanan operator pertidaksamaan. |
+| kiri | Color | Color yang berada di sebelah kiri operator ketidaksamaan. |
+| kanan | Color | Color yang berada di sebelah kanan operator ketidaksamaan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika duaColor strukturnya berbeda; jika tidak,`PALSU` .
+`true` jika dua struktur Color berbeda; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

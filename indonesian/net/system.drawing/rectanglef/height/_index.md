@@ -1,23 +1,23 @@
 ---
-title: RectangleF.Height
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF Properti. Mendapat atau mengatur tinggi struktur RectangleF ini.
+title: "RectangleF.Height"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti RectangleF. Mendapatkan atau mengatur tinggi dari struktur RectangleF ini"
 type: docs
 weight: 80
 url: /id/net/system.drawing/rectanglef/height/
 ---
 ## RectangleF.Height property
 
-Mendapat atau mengatur tinggi struktur RectangleF ini.
+Mendapatkan atau mengatur tinggi dari struktur RectangleF ini.
 
 ```csharp
 public float Height { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

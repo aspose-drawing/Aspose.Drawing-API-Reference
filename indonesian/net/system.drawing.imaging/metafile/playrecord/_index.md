@@ -1,31 +1,31 @@
 ---
-title: Metafile.PlayRecord
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile metode. Memutar rekaman metafile individual.
+title: "Metafile.PlayRecord"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Metafile. Memutar satu rekaman metafile individu"
 type: docs
 weight: 120
 url: /id/net/system.drawing.imaging/metafile/playrecord/
 ---
 ## Metafile.PlayRecord method
 
-Memutar rekaman metafile individual.
+Memutar sebuah rekaman metafile individu.
 
 ```csharp
 public void PlayRecord(EmfPlusRecordType recordType, int flags, int dataSize, byte[] dataArray)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| recordType | EmfPlusRecordType | Elemen dariEmfPlusRecordType yang menentukan jenis rekaman metafile yang sedang diputar. |
-| flags | Int32 | Satu set flag yang menentukan atribut record. |
+| recordType | EmfPlusRecordType | Elemen dari EmfPlusRecordType yang menentukan jenis rekaman metafile yang sedang diputar. |
+| flags | Int32 | Sekumpulan flag yang menentukan atribut rekaman. |
 | dataSize | Int32 | Jumlah byte dalam data rekaman. |
 | dataArray | Byte[] | Array byte yang berisi data rekaman. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [EmfPlusRecordType](../../emfplusrecordtype/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

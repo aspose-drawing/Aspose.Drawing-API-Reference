@@ -1,59 +1,59 @@
 ---
-title: GraphicsPathIterator.NextSubpath
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPathIterator metode. MemindahkanGraphicsPathIterator ke subpath berikutnya di path. Indeks awal dan indeks akhir dari subjalur berikutnya dimuat dalam parameter keluar.
+title: "GraphicsPathIterator.NextSubpath"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPathIterator. Memindahkan GraphicsPathIterator ke subpath berikutnya dalam path. Indeks mulai dan indeks akhir dari subpath berikutnya terdapat dalam parameter out."
 type: docs
 weight: 100
 url: /id/net/system.drawing.drawing2d/graphicspathiterator/nextsubpath/
 ---
 ## NextSubpath(out int, out int, out bool) {#nextsubpath}
 
-Memindahkan[`GraphicsPathIterator`](../) ke subpath berikutnya di path. Indeks awal dan indeks akhir dari subjalur berikutnya dimuat dalam parameter [keluar].
+Memindahkan [`GraphicsPathIterator`](../) ke subpath berikutnya dalam path. Indeks mulai dan indeks akhir dari subpath berikutnya terdapat dalam parameter [out].
 
 ```csharp
 public int NextSubpath(out int startIndex, out int endIndex, out bool isClosed)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| startIndex | Int32& | [keluar] Menerima indeks awal dari subjalur berikutnya. |
-| endIndex | Int32& | [keluar] Menerima indeks akhir dari subjalur berikutnya. |
-| isClosed | Boolean& | [keluar] Menunjukkan apakah subjalur ditutup. |
+| startIndex | Int32& | [out] Menerima indeks mulai dari subpath berikutnya. |
+| endIndex | Int32& | [out] Menerima indeks akhir dari subpath berikutnya. |
+| isClosed | Boolean& | [out] Menunjukkan apakah subpath tertutup. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Jumlah titik data dalam gambar yang diambil (subjalur). Jika tidak ada lagi angka untuk diambil, nol dikembalikan.
+Jumlah titik data dalam gambar (subpath) yang diambil. Jika tidak ada lagi gambar yang dapat diambil, nilai nol dikembalikan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPathIterator](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## NextSubpath(GraphicsPath, out bool) {#nextsubpath_1}
 
-Mendapat angka berikutnya (subjalur) dari jalur terkait ini[`GraphicsPathIterator`](../) .
+Mendapatkan gambar (subpath) berikutnya dari path yang terkait dengan [`GraphicsPathIterator`](../) ini.
 
 ```csharp
 public int NextSubpath(GraphicsPath path, out bool isClosed)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| path | GraphicsPath | A[`GraphicsPath`](../../graphicspath/) yaitu mengatur titik datanya agar cocok dengan titik data dari gambar yang diambil (subjalur) untuk iterator ini. |
-| isClosed | Boolean& | [keluar] Menunjukkan apakah subjalur saat ini ditutup. Benar jika angka tertutup, selain itu salah. |
+| path | GraphicsPath | Sebuah [`GraphicsPath`](../../graphicspath/) yang akan memiliki titik datanya diatur agar cocok dengan titik data dari gambar (subpath) yang diambil untuk iterator ini. |
+| isClosed | Boolean& | [out] Menunjukkan apakah subpath saat ini tertutup. Nilainya true jika gambar tertutup, jika tidak false. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Jumlah titik data dalam gambar yang diambil (subjalur). Jika tidak ada lagi angka untuk diambil, nol dikembalikan.
+Jumlah titik data dalam gambar (subpath) yang diambil. Jika tidak ada lagi gambar yang dapat diambil, nilai nol dikembalikan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsPath](../../graphicspath/)
 * class [GraphicsPathIterator](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

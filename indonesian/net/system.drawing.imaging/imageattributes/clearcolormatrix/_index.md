@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.ClearColorMatrix
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menghapus matriks penyesuaian warna untuk kategori default.
+title: "ImageAttributes.ClearColorMatrix"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageAttributes. Menghapus matriks penyesuaian warna untuk kategori default."
 type: docs
 weight: 40
 url: /id/net/system.drawing.imaging/imageattributes/clearcolormatrix/
@@ -14,31 +14,31 @@ Menghapus matriks penyesuaian warna untuk kategori default.
 public void ClearColorMatrix()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearColorMatrix(ColorAdjustType) {#clearcolormatrix_1}
 
-Menghapus matriks penyesuaian warna untuk kategori tertentu.
+Menghapus matriks penyesuaian warna untuk kategori yang ditentukan.
 
 ```csharp
 public void ClearColorMatrix(ColorAdjustType type)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| type | ColorAdjustType | Elemen dariColorAdjustType yang menentukan kategori yang mana matriks penyesuaian warna dibersihkan. |
+| tipe | ColorAdjustType | Elemen dari ColorAdjustType yang menentukan kategori di mana matriks penyesuaian warna dihapus. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

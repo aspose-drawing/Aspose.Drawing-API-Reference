@@ -1,28 +1,28 @@
 ---
-title: Icon.Size
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Icon Properti. Mendapat ukuran iniIcon .
+title: "Icon.Size"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Icon. Mendapatkan ukuran Ikon ini"
 type: docs
 weight: 60
 url: /id/net/system.drawing/icon/size/
 ---
 ## Icon.Size property
 
-Mendapat ukuran iniIcon .
+Mendapatkan ukuran Icon ini.
 
 ```csharp
 public Size Size { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-ASize struktur yang menentukan lebar dan tinggi iniIcon .
+Struktur Size yang menentukan lebar dan tinggi Ikon ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

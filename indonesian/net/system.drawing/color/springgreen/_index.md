@@ -1,27 +1,27 @@
 ---
-title: Color.SpringGreen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF00FF7F.
+title: "Color.SpringGreen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF00FF7F"
 type: docs
 weight: 1280
 url: /id/net/system.drawing/color/springgreen/
 ---
 ## Color.SpringGreen property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FF00FF7F.
+Mendapatkan warna yang didefinisikan sistem yang memiliki nilai ARGB #FF00FF7F.
 
 ```csharp
 public static Color SpringGreen { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,52 +1,52 @@
 ---
-title: Rectangle.Intersect
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Mengembalikan sepertigaRectangle struktur yang mewakili persimpangan dari dua lainnyaRectangle struktur. Jika tidak ada persimpangan kosongRectangle dikembalikan.
+title: "Rectangle.Intersect"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Mengembalikan struktur Rectangle ketiga yang mewakili perpotongan dari dua struktur Rectangle lainnya. Jika tidak ada perpotongan, Rectangle kosong dikembalikan."
 type: docs
 weight: 60
 url: /id/net/system.drawing/rectangle/intersect/
 ---
 ## Intersect(Rectangle, Rectangle)
 
-Mengembalikan sepertigaRectangle struktur yang mewakili persimpangan dari dua lainnyaRectangle struktur. Jika tidak ada persimpangan, kosongRectangle dikembalikan.
+Mengembalikan struktur Rectangle ketiga yang mewakili irisan dari dua struktur Rectangle lainnya. Jika tidak ada irisan, Rectangle kosong dikembalikan.
 
 ```csharp
 public static Rectangle Intersect(Rectangle a, Rectangle b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| a | Rectangle | Persegi panjang pertama yang berpotongan. |
-| b | Rectangle | Persegi panjang kedua untuk berpotongan. |
+| a | Rectangle | Persegi panjang pertama untuk diiris. |
+| b | Rectangle | Persegi panjang kedua untuk diiris. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ARectangle yang mewakili persimpangan dari*a* Dan*b*.
+Sebuah Rectangle yang mewakili perpotongan antara *a* dan *b*.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Rectangle)
 
-Menggantikan iniRectangle dengan perpotongan dirinya dan yang ditentukanRectangle .
+Mengganti Rectangle ini dengan irisan antara dirinya sendiri dan Rectangle yang ditentukan.
 
 ```csharp
 public void Intersect(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | ItuRectangle dengan mana untuk berpotongan. |
+| rect | Rectangle | Rectangle yang akan dipotong. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,22 +1,22 @@
 ---
-title: Image.Flags
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image Properti. Mendapat bilangan bulat yang mewakili kombinasi bitwise dariImageFlags untuk Gambar ini.
+title: "Image.Flags"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Image. Mengambil integer yang mewakili kombinasi bitwise dari ImageFlags untuk Image ini."
 type: docs
 weight: 40
 url: /id/net/system.drawing/image/flags/
 ---
 ## Image.Flags property
 
-Mendapat bilangan bulat yang mewakili kombinasi bitwise dari[`ImageFlags`](../../../system.drawing.imaging/imageflags/) untuk Gambar ini.
+Mengambil integer yang mewakili kombinasi bitwise dari [`ImageFlags`](../../../system.drawing.imaging/imageflags/) untuk Image ini.
 
 ```csharp
 public int Flags { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Nilai integer yang dikembalikan dari metode ini akan sesuai dengan jumlah dari[`ImageFlags`](../../../system.drawing.imaging/imageflags/) .
+Nilai integer yang dikembalikan dari metode ini akan sesuai dengan jumlah dari [`ImageFlags`](../../../system.drawing.imaging/imageflags/).
 
 ### Pengecualian
 
@@ -24,10 +24,10 @@ Nilai integer yang dikembalikan dari metode ini akan sesuai dengan jumlah dari[`
 | --- | --- |
 | NotImplementedException | Fitur belum diimplementasikan |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Encoder.LuminanceTable
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Encoder bidang. MerupakanEncoder objek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter tabel pencahayaan.
+title: "Encoder.LuminanceTable"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Bidang Encoder. Mewakili objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter tabel luminansi"
 type: docs
 weight: 50
 url: /id/net/system.drawing.imaging/encoder/luminancetable/
 ---
 ## Encoder.LuminanceTable field
 
-MerupakanEncoder objek yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter tabel pencahayaan.
+Mewakili objek Encoder yang diinisialisasi dengan pengidentifikasi unik global untuk kategori parameter tabel luminansi.
 
 ```csharp
 public static readonly Encoder LuminanceTable;
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Encoder](../)
-* ruang nama [System.Drawing.Imaging](../../encoder/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

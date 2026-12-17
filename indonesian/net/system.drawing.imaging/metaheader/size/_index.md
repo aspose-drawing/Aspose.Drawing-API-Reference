@@ -1,23 +1,23 @@
 ---
-title: MetaHeader.Size
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetaHeader Properti. Mendapat atau menetapkan ukuran dalam byte dari yang terkaitMetafile objek.
+title: "MetaHeader.Size"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetaHeader. Mendapatkan atau mengatur ukuran dalam byte dari objek Metafile yang terkait"
 type: docs
 weight: 60
 url: /id/net/system.drawing.imaging/metaheader/size/
 ---
 ## MetaHeader.Size property
 
-Mendapat atau menetapkan ukuran, dalam byte, dari yang terkait[`Metafile`](../../metafile/) objek.
+Mendapatkan atau mengatur ukuran, dalam byte, dari objek [`Metafile`](../../metafile/) yang terkait.
 
 ```csharp
 public int Size { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetaHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metaheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

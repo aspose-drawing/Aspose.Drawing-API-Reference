@@ -1,14 +1,14 @@
 ---
-title: Class PathData
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.PathData kelas. Berisi data grafis yang menyusun aGraphicsPath obyek. Kelas ini tidak dapat diwariskan.
+title: "Kelas PathData"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Drawing2D.PathData. Berisi data grafis yang membentuk objek GraphicsPath. Kelas ini tidak dapat diwariskan."
 type: docs
-weight: 390
+weight: 380
 url: /id/net/system.drawing.drawing2d/pathdata/
 ---
 ## PathData class
 
-Berisi data grafis yang menyusun aGraphicsPath obyek. Kelas ini tidak dapat diwariskan.
+Berisi data grafis yang membentuk objek GraphicsPath. Kelas ini tidak dapat diwariskan.
 
 ```csharp
 public sealed class PathData
@@ -16,20 +16,20 @@ public sealed class PathData
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
 | [PathData](pathdata/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Points](../../system.drawing.drawing2d/pathdata/points/) { get; set; } | Mendapat atau menetapkan arrayPointF struktur yang mewakili titik-titik di mana jalur dibangun. |
-| [Types](../../system.drawing.drawing2d/pathdata/types/) { get; set; } | Mendapat atau menetapkan jenis titik yang sesuai di jalur. |
+| [Points](../../system.drawing.drawing2d/pathdata/points/) { get; set; } | Mendapatkan atau mengatur array struktur PointF yang mewakili titik-titik yang membentuk jalur. |
+| [Types](../../system.drawing.drawing2d/pathdata/types/) { get; set; } | Mendapatkan atau mengatur tipe-tipe titik yang bersesuaian dalam jalur. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: RectangleF.Bottom
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF Properti. Mendapat koordinat y yang merupakan jumlah dari Y dan Tinggi dari struktur RectangleF ini.
+title: "RectangleF.Bottom"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti RectangleF. Mendapatkan koordinat y yang merupakan jumlah dari Y dan Height dari struktur RectangleF ini."
 type: docs
 weight: 70
 url: /id/net/system.drawing/rectanglef/bottom/
 ---
 ## RectangleF.Bottom property
 
-Mendapat koordinat y yang merupakan jumlah dari Y dan Tinggi dari struktur RectangleF ini.
+Mendapatkan koordinat y yang merupakan hasil penjumlahan Y dan Tinggi dari struktur RectangleF ini.
 
 ```csharp
 public float Bottom { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

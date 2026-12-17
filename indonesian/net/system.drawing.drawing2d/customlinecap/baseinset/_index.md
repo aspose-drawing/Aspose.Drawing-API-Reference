@@ -1,23 +1,23 @@
 ---
-title: CustomLineCap.BaseInset
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: CustomLineCap Properti. Mendapat atau mengatur jarak antara tutup dan garis.
+title: "CustomLineCap.BaseInset"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti CustomLineCap. Mendapatkan atau mengatur jarak antara tutup dan garis"
 type: docs
 weight: 30
 url: /id/net/system.drawing.drawing2d/customlinecap/baseinset/
 ---
 ## CustomLineCap.BaseInset property
 
-Mendapat atau mengatur jarak antara tutup dan garis.
+Mendapatkan atau mengatur jarak antara tutup dan garis.
 
 ```csharp
 public float BaseInset { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CustomLineCap](../)
-* ruang nama [System.Drawing.Drawing2D](../../customlinecap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ImageAttributes.ClearBrushRemapTable
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Menghapus tabel remap warna kuas iniImageAttributes objek.
+title: "ImageAttributes.ClearBrushRemapTable"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode ImageAttributes. Menghapus tabel colorremap kuas dari objek ImageAttributes ini."
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/imageattributes/clearbrushremaptable/
 ---
 ## ImageAttributes.ClearBrushRemapTable method
 
-Menghapus tabel remap warna kuas iniImageAttributes objek.
+Menghapus tabel remap warna kuas dari objek ImageAttributes ini.
 
 ```csharp
 public void ClearBrushRemapTable()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

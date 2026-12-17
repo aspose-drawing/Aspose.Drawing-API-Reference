@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.Filled
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: AdjustableArrowCap Properti. Mendapat atau menetapkan nilai yang menunjukkan apakah batas panah terisi.
+title: "AdjustableArrowCap.Filled"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti AdjustableArrowCap. Mendapatkan atau mengatur nilai yang menunjukkan apakah ujung panah terisi"
 type: docs
 weight: 20
 url: /id/net/system.drawing.drawing2d/adjustablearrowcap/filled/
 ---
 ## AdjustableArrowCap.Filled property
 
-Mendapat atau menetapkan nilai yang menunjukkan apakah batas panah terisi.
+Mendapatkan atau mengatur nilai yang menunjukkan apakah penutup panah terisi.
 
 ```csharp
 public bool Filled { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Properti ini benar jika tutup panah diisi; jika tidak, false.
+Properti ini bernilai true jika ujung panah terisi; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AdjustableArrowCap](../)
-* ruang nama [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

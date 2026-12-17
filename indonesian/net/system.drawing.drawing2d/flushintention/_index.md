@@ -1,14 +1,14 @@
 ---
-title: Enum FlushIntention
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.FlushIntention enum. Menentukan apakah perintah dalam tumpukan grafik segera dihentikan dibilas atau dijalankan sesegera mungkin.
+title: "Enum FlushIntention"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Drawing2D.FlushIntention enum. Menentukan apakah perintah dalam tumpukan grafis dihentikan dan dibuang segera atau dieksekusi sesegera mungkin."
 type: docs
 weight: 240
 url: /id/net/system.drawing.drawing2d/flushintention/
 ---
 ## FlushIntention enumeration
 
-Menentukan apakah perintah dalam tumpukan grafik segera dihentikan (dibilas) atau dijalankan sesegera mungkin.
+Menentukan apakah perintah dalam tumpukan grafis dihentikan (dibersihkan) segera atau dijalankan sesegera mungkin.
 
 ```csharp
 public enum FlushIntention
@@ -16,14 +16,14 @@ public enum FlushIntention
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| Flush | `0` | Menentukan bahwa stack dari semua operasi grafik akan segera dihapus. |
-| Sync | `1` | Menentukan bahwa semua operasi grafik pada tumpukan dieksekusi sesegera mungkin. Ini menyinkronkan status grafik. |
+| Flush | `0` | Menentukan bahwa tumpukan semua operasi grafis dibuang segera. |
+| Sync | `1` | Menentukan bahwa semua operasi grafis pada tumpukan dijalankan sesegera mungkin. Ini menyinkronkan status grafis. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

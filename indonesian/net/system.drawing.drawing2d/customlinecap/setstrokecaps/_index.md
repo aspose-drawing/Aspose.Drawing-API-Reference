@@ -1,29 +1,29 @@
 ---
-title: CustomLineCap.SetStrokeCaps
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: CustomLineCap metode. Menetapkan batas yang digunakan untuk memulai dan mengakhiri baris yang membentuk batas khusus ini.
+title: "CustomLineCap.SetStrokeCaps"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode CustomLineCap. Mengatur penutup (caps) yang digunakan untuk memulai dan mengakhiri garis-garis yang membentuk penutup khusus ini."
 type: docs
 weight: 90
 url: /id/net/system.drawing.drawing2d/customlinecap/setstrokecaps/
 ---
 ## CustomLineCap.SetStrokeCaps method
 
-Menetapkan batas yang digunakan untuk memulai dan mengakhiri baris yang membentuk batas khusus ini.
+Mengatur caps yang digunakan untuk memulai dan mengakhiri garis yang membentuk custom cap ini.
 
 ```csharp
 public void SetStrokeCaps(LineCap startCap, LineCap endCap)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| startCap | LineCap | ItuLineCap pencacahan digunakan pada awal baris dalam batas ini. |
-| endCap | LineCap | ItuLineCappencacahan digunakan pada akhir baris dalam batas ini. |
+| startCap | LineCap | Enumerasi LineCap yang digunakan di awal sebuah garis dalam penutup ini. |
+| endCap | LineCap | Enumerasi LineCap yang digunakan di akhir sebuah garis dalam penutup ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [LineCap](../../linecap/)
 * class [CustomLineCap](../)
-* ruang nama [System.Drawing.Drawing2D](../../customlinecap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

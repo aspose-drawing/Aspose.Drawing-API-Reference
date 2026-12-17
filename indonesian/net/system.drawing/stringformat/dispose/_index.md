@@ -1,23 +1,23 @@
 ---
-title: StringFormat.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat metode. Merilis semua sumber daya yang digunakan oleh iniStringFormat objek.
+title: "StringFormat.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode StringFormat. Membebaskan semua sumber daya yang digunakan oleh objek StringFormat ini"
 type: docs
 weight: 120
 url: /id/net/system.drawing/stringformat/dispose/
 ---
 ## StringFormat.Dispose method
 
-Merilis semua sumber daya yang digunakan oleh iniStringFormat objek.
+Melepaskan semua sumber daya yang digunakan oleh objek StringFormat ini.
 
 ```csharp
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

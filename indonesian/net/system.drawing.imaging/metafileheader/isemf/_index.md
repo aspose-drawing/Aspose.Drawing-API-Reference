@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmf
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader metode. Mengembalikan nilai yang menunjukkan apakah terkaitMetafile ada dalam format metafile yang disempurnakan Windows.
+title: "MetafileHeader.IsEmf"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode MetafileHeader. Mengembalikan nilai yang menunjukkan apakah Metafile yang terkait berada dalam format Windows enhanced metafile"
 type: docs
 weight: 120
 url: /id/net/system.drawing.imaging/metafileheader/isemf/
 ---
 ## MetafileHeader.IsEmf method
 
-Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../../metafile/) ada dalam format metafile yang disempurnakan Windows.
+Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../../metafile/) yang terkait berada dalam format Windows enhanced metafile.
 
 ```csharp
 public bool IsEmf()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika dikaitkan[`Metafile`](../../metafile/) dalam format metafile yang disempurnakan Windows; jika tidak, salah.
+True jika [`Metafile`](../../metafile/) yang terkait berada dalam format Windows enhanced metafile; lainnya, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

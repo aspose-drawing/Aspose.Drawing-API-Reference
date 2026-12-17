@@ -1,7 +1,7 @@
 ---
-title: Graphics.DrawPath
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menggambar GraphicsPath.
+title: "Graphics.DrawPath"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menggambar sebuah GraphicsPath"
 type: docs
 weight: 390
 url: /id/net/system.drawing/graphics/drawpath/
@@ -14,17 +14,17 @@ Menggambar GraphicsPath.
 public void DrawPath(Pen pen, GraphicsPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | pen | Pen | Pen yang menentukan warna, lebar, dan gaya jalur. |
 | path | GraphicsPath | GraphicsPath untuk menggambar. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

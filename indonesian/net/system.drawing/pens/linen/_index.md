@@ -1,28 +1,28 @@
 ---
-title: Pens.Linen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat linenPen .
+title: "Pens.Linen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen linen"
 type: docs
 weight: 790
 url: /id/net/system.drawing/pens/linen/
 ---
 ## Pens.Linen property
 
-Mendapat linenPen .
+Mendapatkan Pen linen.
 
 ```csharp
 public static Pen Linen { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-LinenPen .
+Pen linen.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

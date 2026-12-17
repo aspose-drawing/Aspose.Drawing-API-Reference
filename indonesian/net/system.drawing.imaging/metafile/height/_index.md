@@ -1,23 +1,23 @@
 ---
-title: Metafile.Height
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile Properti. Mendapat tinggi dalam piksel dari iniMetafile .
+title: "Metafile.Height"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metafile properti. Mendapatkan tinggi dalam piksel dari Metafile ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing.imaging/metafile/height/
 ---
 ## Metafile.Height property
 
-Mendapat tinggi, dalam piksel, dari iniMetafile .
+Mendapatkan tinggi, dalam piksel, dari Metafile ini.
 
 ```csharp
 public override int Height { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

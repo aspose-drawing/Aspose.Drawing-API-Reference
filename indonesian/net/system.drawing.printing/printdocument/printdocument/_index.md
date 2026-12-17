@@ -1,7 +1,7 @@
 ---
-title: PrintDocument.PrintDocument
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrintDocument konstruktor. Konstruktor default.
+title: "PrintDocument.PrintDocument"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor PrintDocument. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing.printing/printdocument/printdocument/
@@ -14,10 +14,10 @@ Konstruktor default.
 public PrintDocument()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrintDocument](../)
-* ruang nama [System.Drawing.Printing](../../printdocument/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printdocument/)
+* assembly [Aspose.Drawing](../../../)
 
 

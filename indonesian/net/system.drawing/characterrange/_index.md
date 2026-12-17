@@ -1,7 +1,7 @@
 ---
-title: Struct CharacterRange
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.CharacterRange struct. Menentukan rentang posisi karakter dalam sebuah string.
+title: "Struktur CharacterRange"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Struktur System.Drawing.CharacterRange. Menentukan rentang posisi karakter dalam sebuah string."
 type: docs
 weight: 70
 url: /id/net/system.drawing/characterrange/
@@ -16,29 +16,29 @@ public struct CharacterRange
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [CharacterRange](characterrange/)(int, int) | Menginisialisasi instance baru dari`CharacterRange` struct, menentukan rentang posisi karakter dalam sebuah string. |
+| [CharacterRange](characterrange/)(int, int) | Menginisialisasi instance baru dari struktur `CharacterRange`, menentukan rentang posisi karakter dalam sebuah string. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [First](../../system.drawing/characterrange/first/) { get; set; } | Mendapat atau mengatur posisi string dari karakter pertama iniCharacterRange . |
-| [Length](../../system.drawing/characterrange/length/) { get; set; } | Mendapat atau menetapkan jumlah posisi dalam hal iniCharacterRange . |
+| [First](../../system.drawing/characterrange/first/) { get; set; } | Mendapatkan atau mengatur posisi dalam string dari karakter pertama pada CharacterRange ini. |
+| [Length](../../system.drawing/characterrange/length/) { get; set; } | Mendapatkan atau mengatur jumlah posisi dalam CharacterRange ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| override [Equals](../../system.drawing/characterrange/equals/)(object) | Mendapat nilai yang menunjukkan apakah objek ini setara dengan objek yang ditentukan. |
+| override [Equals](../../system.drawing/characterrange/equals/)(object) | Mendapatkan nilai yang menunjukkan apakah objek ini setara dengan objek yang ditentukan. |
 | override [GetHashCode](../../system.drawing/characterrange/gethashcode/)() | Mengembalikan kode hash untuk instance ini. |
-| [operator ==](../../system.drawing/characterrange/op_equality/) | Membandingkan duaCharacterRange objek. Mendapat nilai yang menunjukkan apakah nilai First dan Length keduanyaCharacterRange objek sama. |
-| [operator !=](../../system.drawing/characterrange/op_inequality/) | Membandingkan duaCharacterRange objek. Mendapat nilai yang menunjukkan apakah nilai Pertama atau Panjang dari keduanyaCharacterRange objek tidak sama. |
+| [operator ==](../../system.drawing/characterrange/op_equality/) | Membandingkan dua objek CharacterRange. Mengembalikan nilai yang menunjukkan apakah nilai First dan Length dari kedua objek CharacterRange tersebut sama. |
+| [operator !=](../../system.drawing/characterrange/op_inequality/) | Membandingkan dua objek CharacterRange. Mengembalikan nilai yang menunjukkan apakah nilai First atau Length dari kedua objek CharacterRange tersebut tidak sama. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing](../../system.drawing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

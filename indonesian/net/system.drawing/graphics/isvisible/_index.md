@@ -1,211 +1,211 @@
 ---
-title: Graphics.IsVisible
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menunjukkan apakah yang ditentukanPointF struktur terkandung dalam wilayah klip terlihat iniGraphics .
+title: "Graphics.IsVisible"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menunjukkan apakah struktur PointF yang ditentukan berada dalam wilayah klip yang terlihat dari Graphics ini."
 type: docs
 weight: 600
 url: /id/net/system.drawing/graphics/isvisible/
 ---
 ## IsVisible(PointF) {#isvisible_5}
 
-Menunjukkan apakah yang ditentukanPointF struktur terkandung dalam wilayah klip terlihat iniGraphics .
+Menunjukkan apakah struktur PointF yang ditentukan berada di dalam wilayah klip yang terlihat dari Graphics ini.
 
 ```csharp
 public bool IsVisible(PointF point)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| point | PointF | PointF struktur untuk menguji visibilitas. |
+| titik | PointF | Struktur PointF untuk menguji visibilitas. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika titik yang ditentukan oleh*point* parameter terkandung dalam klip yang terlihat region iniGraphics ; jika tidak,`PALSU` .
+`true` jika titik yang didefinisikan oleh parameter *point* berada dalam wilayah klip yang terlihat dari Graphics ini; selainnya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible_1}
 
-Menunjukkan apakah persegi panjang yang ditentukan oleh sepasang koordinat, lebar, dan tinggi terkandung dalam wilayah klip yang terlihat iniGraphics .
+Menunjukkan apakah persegi panjang yang ditentukan oleh sepasang koordinat, lebar, dan tinggi berada di dalam wilayah klip yang terlihat dari Graphics ini.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Int32 | Koordinat x sudut kiri atas persegi panjang untuk menguji visibilitas. |
-| y | Int32 | Koordinat y sudut kiri atas persegi panjang untuk menguji visibilitas. |
-| width | Int32 | Lebar persegi panjang untuk menguji visibilitas. |
-| height | Int32 | Ketinggian persegi panjang untuk menguji visibilitas. |
+| x | Int32 | Koordinat x dari sudut kiri atas persegi panjang yang akan diuji visibilitasnya. |
+| y | Int32 | Koordinat y dari sudut kiri atas persegi panjang yang akan diuji visibilitasnya. |
+| lebar | Int32 | Lebar persegi panjang yang akan diuji visibilitasnya. |
+| tinggi | Int32 | Tinggi persegi panjang yang akan diuji visibilitasnya. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika persegi panjang didefinisikan oleh*x* ,*y* ,*width* , dan*height*parameter terkandung dalam wilayah klip yang terlihat iniGraphics ; jika tidak,`PALSU` .
+`true` jika persegi panjang yang didefinisikan oleh parameter *x*, *y*, *width*, dan *height* berada dalam wilayah klip yang terlihat dari Graphics ini; selainnya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_6}
 
-Menunjukkan apakah persegi panjang ditentukan oleh aRectangle struktur terkandung dalam wilayah klip terlihat iniGraphics .
+Menunjukkan apakah persegi panjang yang ditentukan oleh struktur Rectangle berada di dalam wilayah klip yang terlihat dari Graphics ini.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle struktur untuk menguji visibilitas. |
+| rect | Rectangle | Struktur Rectangle untuk menguji visibilitas. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika persegi panjang ditentukan oleh*rect* parameter terkandung dalam wilayah klip yang terlihat iniGraphics ; jika tidak,`PALSU` .
+`true` jika persegi panjang yang ditentukan oleh parameter *rect* berada dalam wilayah klip yang terlihat dari Graphics ini; selainnya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_3}
 
-Menunjukkan apakah persegi panjang yang ditentukan oleh sepasang koordinat, lebar, dan tinggi terkandung dalam wilayah klip yang terlihat iniGraphics .
+Menunjukkan apakah persegi panjang yang ditentukan oleh sepasang koordinat, lebar, dan tinggi berada di dalam wilayah klip yang terlihat dari Graphics ini.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | Koordinat x sudut kiri atas persegi panjang untuk menguji visibilitas. |
-| y | Single | Koordinat y sudut kiri atas persegi panjang untuk menguji visibilitas. |
-| width | Single | Lebar persegi panjang untuk menguji visibilitas. |
-| height | Single | Ketinggian persegi panjang untuk menguji visibilitas. |
+| x | Single | Koordinat x dari sudut kiri atas persegi panjang yang akan diuji visibilitasnya. |
+| y | Single | Koordinat y dari sudut kiri atas persegi panjang yang akan diuji visibilitasnya. |
+| lebar | Single | Lebar persegi panjang yang akan diuji visibilitasnya. |
+| tinggi | Single | Tinggi persegi panjang yang akan diuji visibilitasnya. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika persegi panjang didefinisikan oleh*x* ,*y* ,*width* , dan*height*parameter terkandung dalam wilayah klip yang terlihat iniGraphics ; jika tidak,`PALSU` .
+`true` jika persegi panjang yang didefinisikan oleh parameter *x*, *y*, *width*, dan *height* berada dalam wilayah klip yang terlihat dari Graphics ini; selainnya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_7}
 
-Menunjukkan apakah persegi panjang ditentukan oleh aRectangleF struktur terkandung dalam wilayah klip terlihat iniGraphics .
+Menunjukkan apakah persegi panjang yang ditentukan oleh struktur RectangleF berada di dalam wilayah klip yang terlihat dari Graphics ini.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF struktur untuk menguji visibilitas. |
+| rect | RectangleF | Struktur RectangleF untuk menguji visibilitas. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika persegi panjang ditentukan oleh*rect* parameter terkandung dalam wilayah klip yang terlihat iniGraphics ; jika tidak,`PALSU` .
+`true` jika persegi panjang yang ditentukan oleh parameter *rect* berada dalam wilayah klip yang terlihat dari Graphics ini; selainnya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int) {#isvisible}
 
-Menunjukkan apakah titik yang ditentukan oleh sepasang koordinat terdapat dalam wilayah klip yang terlihat iniGraphics .
+Menunjukkan apakah titik yang ditentukan oleh sepasang koordinat berada di dalam wilayah klip yang terlihat dari Graphics ini.
 
 ```csharp
 public bool IsVisible(int x, int y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Int32 | Koordinat x titik untuk menguji visibilitas. |
-| y | Int32 | Koordinat y titik untuk menguji visibilitas. |
+| x | Int32 | Koordinat x dari titik yang akan diuji visibilitasnya. |
+| y | Int32 | Koordinat y dari titik yang akan diuji untuk visibilitas. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika titik yang ditentukan oleh*x* Dan*y* parameter terkandung dalam klip yang terlihat region iniGraphics ; jika tidak,`PALSU` .
+`true` jika titik yang didefinisikan oleh parameter *x* dan *y* berada dalam wilayah klip yang terlihat dari Graphics ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_4}
 
-Menunjukkan apakah yang ditentukanPoint struktur terkandung dalam wilayah klip terlihat iniGraphics .
+Menunjukkan apakah struktur Point yang ditentukan berada di dalam wilayah klip yang terlihat dari Graphics ini.
 
 ```csharp
 public bool IsVisible(Point point)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| point | Point | Point struktur untuk menguji visibilitas. |
+| titik | Point | Struktur Point untuk menguji visibilitas. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika intinya terkandung dalam wilayah klip yang terlihat iniGraphics ; jika tidak,`PALSU` .
+`true` jika titik berada dalam wilayah klip yang terlihat dari Graphics ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../point/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float) {#isvisible_2}
 
-Menunjukkan apakah titik yang ditentukan oleh sepasang koordinat terdapat dalam wilayah klip yang terlihat iniGraphics .
+Menunjukkan apakah titik yang ditentukan oleh sepasang koordinat berada di dalam wilayah klip yang terlihat dari Graphics ini.
 
 ```csharp
 public bool IsVisible(float x, float y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | Koordinat x titik untuk menguji visibilitas. |
-| y | Single | Koordinat y titik untuk menguji visibilitas. |
+| x | Single | Koordinat x dari titik yang akan diuji visibilitasnya. |
+| y | Single | Koordinat y dari titik yang akan diuji untuk visibilitas. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika titik yang ditentukan oleh*x* Dan*y* parameter terkandung dalam klip yang terlihat region iniGraphics ; jika tidak,`PALSU` .
+`true` jika titik yang didefinisikan oleh parameter *x* dan *y* berada dalam wilayah klip yang terlihat dari Graphics ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

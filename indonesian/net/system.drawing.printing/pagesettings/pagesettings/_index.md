@@ -1,7 +1,7 @@
 ---
-title: PageSettings.PageSettings
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PageSettings konstruktor. Konstruktor default.
+title: "PageSettings.PageSettings"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor PageSettings. Konstruktor default."
 type: docs
 weight: 10
 url: /id/net/system.drawing.printing/pagesettings/pagesettings/
@@ -14,10 +14,10 @@ Konstruktor default.
 public PageSettings()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PageSettings](../)
-* ruang nama [System.Drawing.Printing](../../pagesettings/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

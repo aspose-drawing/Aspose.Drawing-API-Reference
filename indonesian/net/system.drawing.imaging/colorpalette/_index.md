@@ -1,14 +1,14 @@
 ---
-title: Class ColorPalette
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Imaging.ColorPalette kelas. Menentukan larik warna yang membentuk palet warna. Warnanya adalah warna ARGB 32bit. Tidak dapat diwariskan.
+title: "Kelas ColorPalette"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Imaging.ColorPalette class. Mendefinisikan array warna yang membentuk palet warna. Warna-warna tersebut adalah warna ARGB 32-bit. Tidak dapat diwariskan."
 type: docs
-weight: 660
+weight: 650
 url: /id/net/system.drawing.imaging/colorpalette/
 ---
 ## ColorPalette class
 
-Menentukan larik warna yang membentuk palet warna. Warnanya adalah warna ARGB 32-bit. Tidak dapat diwariskan.
+Mendefinisikan array warna yang membentuk palet warna. Warnanya adalah warna ARGB 32-bit. Tidak dapat diwariskan.
 
 ```csharp
 public sealed class ColorPalette
@@ -16,14 +16,14 @@ public sealed class ColorPalette
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Entries](../../system.drawing.imaging/colorpalette/entries/) { get; } | Mendapat arrayColor struktur. |
-| [Flags](../../system.drawing.imaging/colorpalette/flags/) { get; } | Mendapat nilai yang menentukan cara menginterpretasikan informasi warna dalam larik warna. |
+| [Entries](../../system.drawing.imaging/colorpalette/entries/) { get; } | Mendapatkan array struktur Color. |
+| [Flags](../../system.drawing.imaging/colorpalette/flags/) { get; } | Mendapatkan nilai yang menentukan cara menafsirkan informasi warna dalam array warna. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Imaging](../../system.drawing.imaging/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

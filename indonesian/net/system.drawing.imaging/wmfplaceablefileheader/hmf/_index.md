@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Hmf
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: WmfPlaceableFileHeader Properti. Mendapat atau menyetel pegangan metafile di memori.
+title: "WmfPlaceableFileHeader.Hmf"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "WmfPlaceableFileHeader properti. Mendapatkan atau mengatur handle metafile dalam memori"
 type: docs
 weight: 70
 url: /id/net/system.drawing.imaging/wmfplaceablefileheader/hmf/
 ---
 ## WmfPlaceableFileHeader.Hmf property
 
-Mendapat atau menyetel pegangan metafile di memori.
+Mendapatkan atau mengatur handle metafile dalam memori.
 
 ```csharp
 public short Hmf { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Pegangan metafile di memori.
+Handle metafile dalam memori.
 
-### Lihat juga
+### Lihat Juga
 
 * class [WmfPlaceableFileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

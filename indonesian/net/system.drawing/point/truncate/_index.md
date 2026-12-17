@@ -1,32 +1,32 @@
 ---
-title: Point.Truncate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Mengubah PointF menjadi Titik dengan melakukan operasi pemotongan pada semua koordinat.
+title: "Point.Truncate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Mengonversi PointF menjadi Point dengan melakukan operasi pemotongan pada semua koordinat."
 type: docs
 weight: 70
 url: /id/net/system.drawing/point/truncate/
 ---
 ## Point.Truncate method
 
-Mengubah PointF menjadi Titik dengan melakukan operasi pemotongan pada semua koordinat.
+Mengonversi sebuah PointF menjadi Point dengan melakukan operasi pemotongan pada semua koordinat.
 
 ```csharp
 public static Point Truncate(PointF value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| value | PointF | Itu[`PointF`](../../pointf/) untuk memotong. |
+| value | PointF | [`PointF`](../../pointf/) untuk dipotong. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`Point`](../) itu adalah hasil dari operasi truncate.
+[`Point`](../) yang merupakan hasil dari operasi pemotongan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

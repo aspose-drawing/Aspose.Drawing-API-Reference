@@ -1,28 +1,28 @@
 ---
-title: Pen.CustomStartCap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat atau menyetel batas khusus untuk digunakan di awal garis yang digambar dengan iniPen .
+title: "Pen.CustomStartCap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan atau mengatur cap khusus yang digunakan di awal garis yang digambar dengan Pen ini"
 type: docs
 weight: 70
 url: /id/net/system.drawing/pen/customstartcap/
 ---
 ## Pen.CustomStartCap property
 
-Mendapat atau menyetel batas khusus untuk digunakan di awal garis yang digambar dengan iniPen .
+Mendapatkan atau mengatur cap khusus yang digunakan di awal garis yang digambar dengan Pen ini.
 
 ```csharp
 public CustomLineCap CustomStartCap { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ACustomLineCap yang mewakili tutup yang digunakan di awal lines digambar dengan iniPen.
+Sebuah CustomLineCap yang mewakili cap yang digunakan di awal garis yang digambar dengan Pen ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CustomLineCap](../../../system.drawing.drawing2d/customlinecap/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

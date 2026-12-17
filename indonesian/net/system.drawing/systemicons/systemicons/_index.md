@@ -1,7 +1,7 @@
 ---
-title: SystemIcons.SystemIcons
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemIcons konstruktor. Konstruktor default.
+title: "SystemIcons.SystemIcons"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor SystemIcons. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing/systemicons/systemicons/
@@ -14,10 +14,10 @@ Konstruktor default.
 public SystemIcons()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SystemIcons](../)
-* ruang nama [System.Drawing](../../systemicons/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.CornflowerBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF6495ED.
+title: "Color.CornflowerBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB FF6495ED"
 type: docs
 weight: 180
 url: /id/net/system.drawing/color/cornflowerblue/
 ---
 ## Color.CornflowerBlue property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FF6495ED.
+Mendapatkan warna yang didefinisikan oleh sistem dengan nilai ARGB #FF6495ED.
 
 ```csharp
 public static Color CornflowerBlue { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

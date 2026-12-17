@@ -1,7 +1,7 @@
 ---
-title: RectangleF.RectangleF
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: RectangleF konstruktor. Menginisialisasi instance baru dari struktur RectangleF dengan lokasi dan ukuran yang ditentukan.
+title: "RectangleF.RectangleF"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor RectangleF. Menginisialisasi instance baru dari struktur RectangleF dengan lokasi dan ukuran yang ditentukan."
 type: docs
 weight: 10
 url: /id/net/system.drawing/rectanglef/rectanglef/
@@ -14,18 +14,18 @@ Menginisialisasi instance baru dari struktur RectangleF dengan lokasi dan ukuran
 public RectangleF(PointF location, SizeF size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| location | PointF | PointF yang mewakili sudut kiri atas wilayah persegi panjang. |
-| size | SizeF | SizeF yang mewakili lebar dan tinggi wilayah persegi panjang. |
+| lokasi | PointF | Sebuah PointF yang merepresentasikan sudut kiri-atas dari wilayah persegi panjang. |
+| ukuran | SizeF | Sebuah SizeF yang merepresentasikan lebar dan tinggi dari wilayah persegi panjang. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,17 +37,17 @@ Menginisialisasi instance baru dari struktur RectangleF dengan lokasi dan ukuran
 public RectangleF(float x, float y, float width, float height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| x | Single | Koordinat x sudut kiri atas persegi panjang. |
-| y | Single | Koordinat y sudut kiri atas persegi panjang. |
-| width | Single | Lebar persegi panjang. |
-| height | Single | Tinggi persegi panjang. |
+| x | Single | Koordinat x dari sudut kiri-atas persegi panjang. |
+| y | Single | Koordinat y dari sudut kiri-atas persegi panjang. |
+| lebar | Single | Lebar persegi panjang. |
+| tinggi | Single | Tinggi persegi panjang. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../)
-* ruang nama [System.Drawing](../../rectanglef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

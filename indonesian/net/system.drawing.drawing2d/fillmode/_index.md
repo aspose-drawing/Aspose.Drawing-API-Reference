@@ -1,7 +1,7 @@
 ---
-title: Enum FillMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.FillMode enum. Menentukan bagaimana interior jalur tertutup diisi.
+title: "Enum FillMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Enum System.Drawing.Drawing2D.FillMode. Menentukan bagaimana interior jalur tertutup diisi."
 type: docs
 weight: 230
 url: /id/net/system.drawing.drawing2d/fillmode/
@@ -16,14 +16,14 @@ public enum FillMode
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Description |
 | --- | --- | --- |
-| Alternate | `0` | Menentukan mode pengisian alternatif. |
-| Winding | `1` | Menentukan mode isi belitan. |
+| Alternate | `0` | Menentukan mode isi alternatif. |
+| Winding | `1` | Menentukan mode isi winding. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

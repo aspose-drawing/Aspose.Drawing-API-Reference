@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Reserved
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: WmfPlaceableFileHeader Properti. Dicadangkan. Jangan gunakan.
+title: "WmfPlaceableFileHeader.Reserved"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "WmfPlaceableFileHeader properti. Reserved. Jangan gunakan"
 type: docs
 weight: 100
 url: /id/net/system.drawing.imaging/wmfplaceablefileheader/reserved/
 ---
 ## WmfPlaceableFileHeader.Reserved property
 
-Dicadangkan. Jangan gunakan.
+Dipesan. Jangan gunakan.
 
 ```csharp
 public int Reserved { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Dicadangkan. Jangan gunakan .
+Reserved. Jangan gunakan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [WmfPlaceableFileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

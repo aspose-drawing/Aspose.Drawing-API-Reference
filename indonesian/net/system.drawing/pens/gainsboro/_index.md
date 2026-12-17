@@ -1,28 +1,28 @@
 ---
-title: Pens.Gainsboro
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat gainsboroPen .
+title: "Pens.Gainsboro"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen gainsboro"
 type: docs
 weight: 470
 url: /id/net/system.drawing/pens/gainsboro/
 ---
 ## Pens.Gainsboro property
 
-Mendapat gainsboroPen .
+Mendapatkan Pen gainsboro.
 
 ```csharp
 public static Pen Gainsboro { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Keuntungan boroPen .
+Pen gainsboro.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

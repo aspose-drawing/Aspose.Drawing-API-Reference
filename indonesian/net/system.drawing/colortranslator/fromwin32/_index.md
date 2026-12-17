@@ -1,32 +1,32 @@
 ---
-title: ColorTranslator.FromWin32
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorTranslator metode. Menerjemahkan nilai warna Windows ke GDIColor struktur.
+title: "ColorTranslator.FromWin32"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ColorTranslator. Menerjemahkan nilai warna Windows ke struktur GDI Color."
 type: docs
 weight: 40
 url: /id/net/system.drawing/colortranslator/fromwin32/
 ---
 ## ColorTranslator.FromWin32 method
 
-Menerjemahkan nilai warna Windows ke GDI+Color struktur.
+Menerjemahkan nilai warna Windows ke struktur Warna GDI+.
 
 ```csharp
 public static Color FromWin32(int win32Color)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| win32Color | Int32 | Warna Windows untuk diterjemahkan. |
+| win32Color | Int32 | Warna Windows yang akan diterjemahkan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuColor struktur yang mewakili warna Windows yang diterjemahkan.
+Struktur Color yang mewakili warna Windows yang diterjemahkan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* ruang nama [System.Drawing](../../colortranslator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

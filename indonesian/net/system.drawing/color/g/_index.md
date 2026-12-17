@@ -1,27 +1,27 @@
 ---
-title: Color.G
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapat nilai komponen hijau iniColor struktur.
+title: "Color.G"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan nilai komponen hijau dari struktur Color ini"
 type: docs
 weight: 1480
 url: /id/net/system.drawing/color/g/
 ---
 ## Color.G property
 
-Mendapat nilai komponen hijau iniColor struktur.
+Mendapatkan nilai komponen hijau dari struktur Color ini.
 
 ```csharp
 public byte G { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai komponen hijau iniColor.
+Nilai komponen hijau dari Color ini.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

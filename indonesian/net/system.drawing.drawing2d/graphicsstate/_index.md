@@ -1,22 +1,22 @@
 ---
-title: Class GraphicsState
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.GraphicsState kelas. Mewakili status aGraphics obyek. Objek ini dikembalikan oleh panggilan ke metode Simpan. Kelas ini tidak dapat diwariskan.
+title: "Kelas GraphicsState"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Drawing2D.GraphicsState. Mewakili keadaan objek Graphics. Objek ini dikembalikan oleh pemanggilan metode Save. Kelas ini tidak dapat diwariskan."
 type: docs
 weight: 280
 url: /id/net/system.drawing.drawing2d/graphicsstate/
 ---
 ## GraphicsState class
 
-Mewakili status a[`Graphics`](../../system.drawing/graphics/) obyek. Objek ini dikembalikan oleh panggilan ke metode Simpan. Kelas ini tidak dapat diwariskan.
+Mewakili keadaan objek [`Graphics`](../../system.drawing/graphics/). Objek ini dikembalikan oleh pemanggilan metode Save. Kelas ini tidak dapat diwariskan.
 
 ```csharp
 public class GraphicsState
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

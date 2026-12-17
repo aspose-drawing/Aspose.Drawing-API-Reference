@@ -1,55 +1,55 @@
 ---
-title: SizeF.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. Tes untuk melihat apakah objek yang ditentukan adalah aSizeF struktur dengan dimensi yang sama seperti iniSizeF struktur.
+title: "SizeF.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Menguji apakah objek yang ditentukan adalah struktur SizeF dengan dimensi yang sama dengan struktur SizeF ini"
 type: docs
 weight: 80
 url: /id/net/system.drawing/sizef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Tes untuk melihat apakah objek yang ditentukan adalah aSizeF struktur dengan dimensi yang sama seperti iniSizeF struktur.
+Menguji apakah objek yang ditentukan adalah struktur SizeF dengan dimensi yang sama dengan struktur SizeF ini.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| obj | Object | ItuObject untuk mengetes. |
+| obj | Object | Objek yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika obj adalah aSizeF dan memiliki lebar dan tinggi yang sama dengan SizeF ini; jika tidak,`PALSU` .
+Metode ini mengembalikan `true` jika obj adalah SizeF dan memiliki lebar serta tinggi yang sama dengan SizeF ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(SizeF) {#equals}
 
-Tes apakah lainnya[`SizeF`](../) struktur memiliki ukuran yang sama ini[`SizeF`](../) struktur.
+Menguji apakah struktur lain [`SizeF`](../) memiliki ukuran yang sama dengan struktur [`SizeF`](../) ini.
 
 ```csharp
 public bool Equals(SizeF other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| other | SizeF | Ukuran lain untuk menguji |
+| other | SizeF | Ukuran lain untuk diuji |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Metode ini kembali`BENAR` jika lainnya[`SizeF`](../) struktur dan properti Lebar dan Tingginya sama dengan properti yang sesuai dari ini[`SizeF`](../) struktur; jika tidak,`PALSU` .
+Metode ini mengembalikan `true` jika struktur lain [`SizeF`](../) dan properti Width serta Height-nya sama dengan properti yang bersesuaian pada struktur [`SizeF`](../) ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Region.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Merilis semua sumber daya yang digunakan oleh iniRegion .
+title: "Region.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Membebaskan semua sumber daya yang digunakan oleh Region ini"
 type: docs
 weight: 40
 url: /id/net/system.drawing/region/dispose/
 ---
 ## Region.Dispose method
 
-Merilis semua sumber daya yang digunakan oleh iniRegion .
+Melepaskan semua sumber daya yang digunakan oleh Region ini.
 
 ```csharp
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

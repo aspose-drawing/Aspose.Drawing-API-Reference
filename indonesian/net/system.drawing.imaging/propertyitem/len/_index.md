@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Len
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PropertyItem Properti. Mendapat atau menyetel panjang dalam byte fileValue Properti.
+title: "PropertyItem.Len"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PropertyItem. Mendapatkan atau mengatur panjang dalam byte dari properti Value"
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/propertyitem/len/
 ---
 ## PropertyItem.Len property
 
-Mendapat atau menyetel panjang (dalam byte) file[`Value`](../value/) Properti.
+Mendapatkan atau mengatur panjang (dalam byte) dari properti [`Value`](../value/).
 
 ```csharp
 public int Len { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Bilangan bulat yang mewakili panjang (dalam byte) dari[`Value`](../value/) larik byte.
+Bilangan bulat yang mewakili panjang (dalam byte) dari array byte [`Value`](../value/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [PropertyItem](../)
-* ruang nama [System.Drawing.Imaging](../../propertyitem/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

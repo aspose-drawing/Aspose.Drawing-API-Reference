@@ -1,27 +1,27 @@
 ---
-title: PathGradientBrush.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathGradientBrush metode. Membuat salinan persis dari iniPathGradientBrush .
+title: "PathGradientBrush.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PathGradientBrush. Membuat salinan persis dari PathGradientBrush ini"
 type: docs
 weight: 110
 url: /id/net/system.drawing.drawing2d/pathgradientbrush/clone/
 ---
 ## PathGradientBrush.Clone method
 
-Membuat salinan persis dari iniPathGradientBrush .
+Membuat salinan persis dari PathGradientBrush ini.
 
 ```csharp
 public override object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuPathGradientBrush metode ini membuat, dilemparkan sebagai objek.
+PathGradientBrush yang dibuat oleh metode ini, dikast sebagai objek.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

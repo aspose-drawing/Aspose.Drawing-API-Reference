@@ -1,85 +1,85 @@
 ---
-title: GraphicsPath.Widen
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan kerangka tambahan ke jalur.
+title: "GraphicsPath.Widen"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan kontur tambahan ke jalur."
 type: docs
 weight: 360
 url: /id/net/system.drawing.drawing2d/graphicspath/widen/
 ---
 ## Widen(Pen) {#widen}
 
-Menambahkan kerangka tambahan ke jalur.
+Menambahkan kontur tambahan ke jalur.
 
 ```csharp
 public void Widen(Pen pen)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pen | Pen | APen yang menentukan lebar antara garis besar asli jalur dan garis besar baru yang dibuat metode ini. |
+| pen | Pen | Sebuah Pen yang menentukan lebar antara kontur asli jalur dan kontur baru yang dibuat oleh metode ini. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| NotImplementedException | Metode tidak diterapkan. |
+| NotImplementedException | Metode tidak diimplementasikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix) {#widen_1}
 
-Menambahkan kerangka tambahan keGraphicsPath .
+Menambahkan kontur tambahan ke GraphicsPath.
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pen | Pen | APen yang menentukan lebar antara garis besar asli jalur dan garis besar baru yang dibuat metode ini. |
-| matrix | Matrix | AMatrix yang menentukan transformasi untuk diterapkan ke jalur sebelum pelebaran. |
+| pen | Pen | Sebuah Pen yang menentukan lebar antara kontur asli jalur dan kontur baru yang dibuat oleh metode ini. |
+| matrix | Matrix | Sebuah Matrix yang menentukan transformasi yang diterapkan pada jalur sebelum diperlebar. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix, float) {#widen_2}
 
-Menggantikan iniGraphicsPath dengan kurva yang melingkupi area yang diisi saat jalur ini digambar dengan pena yang ditentukan.
+Mengganti GraphicsPath ini dengan kurva yang melingkupi area yang diisi ketika jalur ini digambar dengan pen yang ditentukan.
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix, float flatness)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pen | Pen | APen yang menentukan lebar antara garis besar asli jalur dan garis besar baru yang dibuat metode ini. |
-| matrix | Matrix | AMatrix yang menentukan transformasi untuk diterapkan ke jalur sebelum pelebaran. |
-| flatness | Single | Nilai yang menentukan kerataan untuk kurva. |
+| pen | Pen | Sebuah Pen yang menentukan lebar antara kontur asli jalur dan kontur baru yang dibuat oleh metode ini. |
+| matrix | Matrix | Sebuah Matrix yang menentukan transformasi yang diterapkan pada jalur sebelum diperlebar. |
+| flatness | Single | Nilai yang menentukan flatness untuk kurva. |
 
-### Perkataan
+## Catatan
 
-Implementasi MS System.Drawing memanggil Flatten() di dalam Widen() atau menggunakan algoritma yang sama. Implementasi Aspose.Drawing menggunakan algoritma Skia tanpa mengganti kurva ke segmen garis. Ini mengabaikan`kebosanan` parameter.
+Implementasi MS System.Drawing memanggil Flatten() di dalam Widen() atau menggunakan algoritma yang sama. Implementasi Aspose.Drawing menggunakan algoritma Skia tanpa mengganti kurva menjadi segmen garis. Itu mengabaikan parameter `flatness`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

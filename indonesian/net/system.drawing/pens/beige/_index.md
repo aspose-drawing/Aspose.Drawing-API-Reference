@@ -1,28 +1,28 @@
 ---
-title: Pens.Beige
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapatkan warna kremPen .
+title: "Pens.Beige"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna beige"
 type: docs
 weight: 60
 url: /id/net/system.drawing/pens/beige/
 ---
 ## Pens.Beige property
 
-Mendapatkan warna kremPen .
+Mendapatkan Pen beige.
 
 ```csharp
 public static Pen Beige { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Warna kremPen .
+Pen berwarna beige.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

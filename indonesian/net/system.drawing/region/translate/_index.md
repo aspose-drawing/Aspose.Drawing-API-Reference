@@ -1,49 +1,49 @@
 ---
-title: Region.Translate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Mengimbangi koordinat iniRegion dengan jumlah yang ditentukan.
+title: "Region.Translate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Menggeser koordinat Region ini sebesar jumlah yang ditentukan"
 type: docs
 weight: 170
 url: /id/net/system.drawing/region/translate/
 ---
 ## Translate(float, float) {#translate_1}
 
-Mengimbangi koordinat iniRegion dengan jumlah yang ditentukan.
+Mengesampingkan koordinat Region ini sebesar jumlah yang ditentukan.
 
 ```csharp
 public void Translate(float dx, float dy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Single | Jumlah untuk mengimbangi iniRegion secara horizontal. |
-| dy | Single | Jumlah untuk mengimbangi iniRegion Tegak lurus. |
+| dx | Single | Jumlah untuk menggeser Region ini secara horizontal. |
+| dy | Single | Jumlah untuk menggeser Region ini secara vertikal. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Translate(int, int) {#translate}
 
-Mengimbangi koordinat iniRegion dengan jumlah yang ditentukan.
+Mengesampingkan koordinat Region ini sebesar jumlah yang ditentukan.
 
 ```csharp
 public void Translate(int dx, int dy)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| dx | Int32 | Jumlah untuk mengimbangi iniRegion secara horizontal |
-| dy | Int32 | Jumlah untuk mengimbangi iniRegion Tegak lurus. |
+| dx | Int32 | Jumlah untuk menggeser Region ini secara horizontal |
+| dy | Int32 | Jumlah untuk menggeser Region ini secara vertikal. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

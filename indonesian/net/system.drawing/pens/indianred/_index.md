@@ -1,28 +1,28 @@
 ---
-title: Pens.IndianRed
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat warna merah IndiaPen .
+title: "Pens.IndianRed"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen berwarna merah India"
 type: docs
 weight: 560
 url: /id/net/system.drawing/pens/indianred/
 ---
 ## Pens.IndianRed property
 
-Mendapat warna merah IndiaPen .
+Mendapatkan Pen merah India.
 
 ```csharp
 public static Pen IndianRed { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Merah IndiaPen .
+Pen berwarna merah India.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

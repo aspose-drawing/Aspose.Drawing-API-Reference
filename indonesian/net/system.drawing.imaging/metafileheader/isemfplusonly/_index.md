@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmfPlusOnly
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader metode. Mengembalikan nilai yang menunjukkan apakah terkaitMetafile mendukung hanya format metafile plus Windows yang disempurnakan.
+title: "MetafileHeader.IsEmfPlusOnly"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode MetafileHeader. Mengembalikan nilai yang menunjukkan apakah Metafile terkait hanya mendukung format Windows enhanced metafile plus."
 type: docs
 weight: 160
 url: /id/net/system.drawing.imaging/metafileheader/isemfplusonly/
 ---
 ## MetafileHeader.IsEmfPlusOnly method
 
-Mengembalikan nilai yang menunjukkan apakah terkait[`Metafile`](../../metafile/) mendukung hanya format metafile plus Windows yang disempurnakan.
+Mengembalikan nilai yang menunjukkan apakah [`Metafile`](../../metafile/) terkait hanya mendukung format Windows enhanced metafile plus.
 
 ```csharp
 public bool IsEmfPlusOnly()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika dikaitkan[`Metafile`](../../metafile/) hanya mendukung format metafile plus Windows yang disempurnakan; jika tidak, false.
+True jika [`Metafile`](../../metafile/) terkait hanya mendukung format Windows enhanced metafile plus; selainnya, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

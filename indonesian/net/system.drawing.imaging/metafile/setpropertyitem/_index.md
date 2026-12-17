@@ -1,28 +1,28 @@
 ---
-title: Metafile.SetPropertyItem
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metafile metode. Menyimpan item properti bagian dari metadata di siniImage .
+title: "Metafile.SetPropertyItem"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metafile metode. Menyimpan item properti sebagai metadata dalam Gambar ini."
 type: docs
 weight: 150
 url: /id/net/system.drawing.imaging/metafile/setpropertyitem/
 ---
 ## Metafile.SetPropertyItem method
 
-Menyimpan item properti (bagian dari metadata) di siniImage .
+Menyimpan item properti (potongan metadata) dalam Image ini.
 
 ```csharp
 public override void SetPropertyItem(PropertyItem propitem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| propitem | PropertyItem | Itu[`PropertyItem`](../../propertyitem/) untuk disimpan. |
+| propitem | PropertyItem | Item [`PropertyItem`](../../propertyitem/) yang akan disimpan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PropertyItem](../../propertyitem/)
 * class [Metafile](../)
-* ruang nama [System.Drawing.Imaging](../../metafile/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

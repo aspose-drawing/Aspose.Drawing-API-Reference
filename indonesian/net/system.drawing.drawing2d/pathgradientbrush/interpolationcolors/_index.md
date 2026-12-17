@@ -1,24 +1,24 @@
 ---
-title: PathGradientBrush.InterpolationColors
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathGradientBrush Properti. Mendapat atau menyetel aColorBlendyang mendefinisikan gradien linier multiwarna.
+title: "PathGradientBrush.InterpolationColors"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PathGradientBrush. Mendapatkan atau mengatur ColorBlend yang mendefinisikan gradien linear multiwarna"
 type: docs
 weight: 60
 url: /id/net/system.drawing.drawing2d/pathgradientbrush/interpolationcolors/
 ---
 ## PathGradientBrush.InterpolationColors property
 
-Mendapat atau menyetel aColorBlendyang mendefinisikan gradien linier multiwarna.
+Mendapatkan atau mengatur ColorBlend yang mendefinisikan gradien linier multiwarna.
 
 ```csharp
 public ColorBlend InterpolationColors { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorBlend](../../colorblend/)
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

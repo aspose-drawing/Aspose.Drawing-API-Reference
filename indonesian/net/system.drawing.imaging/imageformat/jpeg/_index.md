@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.Jpeg
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat Properti. Mendapatkan format gambar Joint Photographic Experts Group JPEG.
+title: "ImageFormat.Jpeg"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ImageFormat. Mendapatkan format gambar JPEG Joint Photographic Experts Group"
 type: docs
 weight: 70
 url: /id/net/system.drawing.imaging/imageformat/jpeg/
@@ -14,10 +14,10 @@ Mendapatkan format gambar Joint Photographic Experts Group (JPEG).
 public static ImageFormat Jpeg { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

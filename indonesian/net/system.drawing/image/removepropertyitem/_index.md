@@ -1,27 +1,27 @@
 ---
-title: Image.RemovePropertyItem
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Menghapus item properti yang ditentukan dari iniImage .
+title: "Image.RemovePropertyItem"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Image. Menghapus item properti yang ditentukan dari Image ini."
 type: docs
 weight: 240
 url: /id/net/system.drawing/image/removepropertyitem/
 ---
 ## Image.RemovePropertyItem method
 
-Menghapus item properti yang ditentukan dari iniImage .
+Menghapus item properti yang ditentukan dari Image ini.
 
 ```csharp
 public abstract void RemovePropertyItem(int propid)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | propid | Int32 | ID item properti yang akan dihapus. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

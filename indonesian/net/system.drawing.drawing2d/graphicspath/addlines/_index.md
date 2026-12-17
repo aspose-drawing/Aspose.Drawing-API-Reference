@@ -1,49 +1,49 @@
 ---
-title: GraphicsPath.AddLines
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan serangkaian segmen garis yang terhubung ke bagian akhir iniGraphicsPath .
+title: "GraphicsPath.AddLines"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan serangkaian segmen garis yang terhubung ke akhir GraphicsPath ini."
 type: docs
 weight: 140
 url: /id/net/system.drawing.drawing2d/graphicspath/addlines/
 ---
 ## AddLines(PointF[]) {#addlines}
 
-Menambahkan serangkaian segmen garis yang terhubung ke bagian akhir iniGraphicsPath .
+Menambahkan serangkaian segmen garis yang terhubung ke akhir GraphicsPath ini.
 
 ```csharp
 public void AddLines(PointF[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Sebuah array dariPointFstruktur yang mewakili titik yang menentukan segmen garis yang akan ditambahkan. |
+| titik | PointF[] | Sebuah array struktur PointF yang mewakili titik-titik yang mendefinisikan segmen garis yang akan ditambahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddLines(Point[]) {#addlines_1}
 
-Menambahkan serangkaian segmen garis yang terhubung ke bagian akhir iniGraphicsPath .
+Menambahkan serangkaian segmen garis yang terhubung ke akhir GraphicsPath ini.
 
 ```csharp
 public void AddLines(Point[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | Point[] | Sebuah array dariPoint struktur yang mewakili points yang menentukan segmen garis yang akan ditambahkan. |
+| titik | Point[] | Sebuah array struktur Point yang mewakili titik-titik yang mendefinisikan segmen garis yang akan ditambahkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

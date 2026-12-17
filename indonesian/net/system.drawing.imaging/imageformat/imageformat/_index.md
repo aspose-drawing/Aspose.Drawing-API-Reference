@@ -1,27 +1,27 @@
 ---
-title: ImageFormat.ImageFormat
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat konstruktor. Menginisialisasi instance baru dariImageFormat kelas dengan menggunakan yang ditentukanGuid struktur.
+title: "ImageFormat.ImageFormat"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor ImageFormat. Menginisialisasi instance baru dari kelas ImageFormat dengan menggunakan struktur Guid yang ditentukan"
 type: docs
 weight: 10
 url: /id/net/system.drawing.imaging/imageformat/imageformat/
 ---
 ## ImageFormat constructor
 
-Menginisialisasi instance baru dari[`ImageFormat`](../) kelas dengan menggunakan yang ditentukanGuid struktur.
+Menginisialisasi instance baru dari kelas [`ImageFormat`](../) dengan menggunakan struktur Guid yang ditentukan.
 
 ```csharp
 public ImageFormat(Guid guid)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| guid | Guid | ItuGuidstruktur yang menentukan format gambar tertentu. |
+| guid | Guid | Struktur Guid yang menentukan format gambar tertentu. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

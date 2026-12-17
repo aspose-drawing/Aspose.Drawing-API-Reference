@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Stride
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: BitmapData Properti. Mendapat atau mengatur lebar langkah juga disebut lebar pemindaian.Bitmap objek.
+title: "BitmapData.Stride"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti BitmapData. Mendapatkan atau mengatur lebar stride yang juga disebut lebar pemindaian dari objek Bitmap"
 type: docs
 weight: 50
 url: /id/net/system.drawing.imaging/bitmapdata/stride/
 ---
 ## BitmapData.Stride property
 
-Mendapat atau mengatur lebar langkah (juga disebut lebar pemindaian).Bitmap objek.
+Mendapatkan atau mengatur lebar stride (juga disebut lebar pemindaian) dari objek Bitmap.
 
 ```csharp
 public int Stride { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Lebar langkah, dalam byte, dariBitmap obyek.
+Lebar stride, dalam byte, dari objek Bitmap.
 
-### Lihat juga
+### Lihat Juga
 
 * class [BitmapData](../)
-* ruang nama [System.Drawing.Imaging](../../bitmapdata/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

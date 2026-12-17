@@ -1,24 +1,24 @@
 ---
-title: SystemFonts.CaptionFont
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SystemFonts Properti. Mendapat aFont yang digunakan untuk menampilkan teks di bar judul windows.
+title: "SystemFonts.CaptionFont"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SystemFonts. Mendapatkan Font yang digunakan untuk menampilkan teks di bilah judul jendela"
 type: docs
 weight: 10
 url: /id/net/system.drawing/systemfonts/captionfont/
 ---
 ## SystemFonts.CaptionFont property
 
-Mendapat aFont yang digunakan untuk menampilkan teks di bar judul windows.
+Mendapatkan Font yang digunakan untuk menampilkan teks di bilah judul jendela.
 
 ```csharp
 public static Font CaptionFont { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* ruang nama [System.Drawing](../../systemfonts/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

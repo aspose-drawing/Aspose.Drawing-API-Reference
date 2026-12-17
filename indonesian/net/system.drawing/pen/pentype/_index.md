@@ -1,28 +1,28 @@
 ---
-title: Pen.PenType
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen Properti. Mendapat gaya garis yang digambar dengan Pena ini.
+title: "Pen.PenType"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pen. Mendapatkan gaya garis yang digambar dengan Pen ini"
 type: docs
 weight: 150
 url: /id/net/system.drawing/pen/pentype/
 ---
 ## Pen.PenType property
 
-Mendapat gaya garis yang digambar dengan Pena ini.
+Mendapatkan gaya garis yang digambar dengan Pen ini.
 
 ```csharp
 public PenType PenType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-A`PenType` pencacahan yang menentukan gaya garis yang digambar dengan ini[`Pen`](../) .
+Sebuah enumerasi `PenType` yang menentukan gaya garis yang digambar dengan [`Pen`](../) ini.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [PenType](../../../system.drawing.drawing2d/pentype/)
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

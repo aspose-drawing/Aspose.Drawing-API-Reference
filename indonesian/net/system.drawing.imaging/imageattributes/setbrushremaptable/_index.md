@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetBrushRemapTable
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageAttributes metode. Mengatur tabel remap warna untuk kategori kuas.
+title: "ImageAttributes.SetBrushRemapTable"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "metode ImageAttributes. Menetapkan tabel colorremap untuk kategori kuas."
 type: docs
 weight: 140
 url: /id/net/system.drawing.imaging/imageattributes/setbrushremaptable/
@@ -14,15 +14,15 @@ Mengatur tabel remap warna untuk kategori kuas.
 public void SetBrushRemapTable(ColorMap[] map)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| map | ColorMap[] | Sebuah array dariColorMap objek. |
+| peta | ColorMap[] | Array dari objek ColorMap. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorMap](../../colormap/)
 * class [ImageAttributes](../)
-* ruang nama [System.Drawing.Imaging](../../imageattributes/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

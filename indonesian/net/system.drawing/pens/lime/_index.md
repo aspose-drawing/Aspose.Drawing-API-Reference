@@ -1,28 +1,28 @@
 ---
-title: Pens.Lime
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat jeruk nipisPen .
+title: "Pens.Lime"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen lime"
 type: docs
 weight: 770
 url: /id/net/system.drawing/pens/lime/
 ---
 ## Pens.Lime property
 
-Mendapat jeruk nipisPen .
+Mendapatkan Pen lime.
 
 ```csharp
 public static Pen Lime { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-KapurPen .
+Pen lime.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.DpiX
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader Properti. Mendapat resolusi horizontal dalam titik per inci terkaitMetafile .
+title: "MetafileHeader.DpiX"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetafileHeader. Mendapatkan resolusi horizontal dalam dot per inci dari Metafile yang terkait"
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/metafileheader/dpix/
 ---
 ## MetafileHeader.DpiX property
 
-Mendapat resolusi horizontal, dalam titik per inci, terkait[`Metafile`](../../metafile/) .
+Mendapatkan resolusi horizontal, dalam dot per inci, dari [`Metafile`](../../metafile/).
 
 ```csharp
 public float DpiX { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

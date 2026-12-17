@@ -1,7 +1,7 @@
 ---
-title: SizeF.SizeF
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF konstruktor. Menginisialisasi instance baru dari struktur SizeF dari dimensi yang ditentukan.
+title: "SizeF.SizeF"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor SizeF. Menginisialisasi instance baru dari struktur SizeF dari dimensi yang ditentukan"
 type: docs
 weight: 10
 url: /id/net/system.drawing/sizef/sizef/
@@ -14,56 +14,56 @@ Menginisialisasi instance baru dari struktur SizeF dari dimensi yang ditentukan.
 public SizeF(float width, float height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| width | Single | Komponen lebar struktur SizeF baru. |
-| height | Single | Komponen ketinggian dari struktur SizeF baru. |
+| lebar | Single | Komponen lebar dari struktur SizeF baru. |
+| tinggi | Single | Komponen tinggi dari struktur SizeF baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SizeF(PointF) {#constructor_1}
 
-Menginisialisasi instance baru dari[`SizeF`](../) struct.
+Menginisialisasi instance baru dari struct [`SizeF`](../).
 
 ```csharp
 public SizeF(PointF pt)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pt | PointF | ItuPointFstruktur dari mana untuk menginisialisasi iniSizeF struktur. |
+| pt | PointF | Struktur PointF yang digunakan untuk menginisialisasi struktur SizeF ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SizeF(SizeF) {#constructor_2}
 
-Menginisialisasi instance baru dari[`SizeF`](../) struct.
+Menginisialisasi instance baru dari struct [`SizeF`](../).
 
 ```csharp
 public SizeF(SizeF size)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| size | SizeF | ItuSizeF struktur untuk menciptakan yang baruSizeF struktur. |
+| ukuran | SizeF | Struktur SizeF yang digunakan untuk membuat struktur SizeF baru. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

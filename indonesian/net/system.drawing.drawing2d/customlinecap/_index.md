@@ -1,14 +1,14 @@
 ---
-title: Class CustomLineCap
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Drawing2D.CustomLineCap kelas. Merangkum batas garis yang ditentukan pengguna khusus.
+title: "Kelas CustomLineCap"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Drawing2D.CustomLineCap. Mengenkapsulasi penutup garis khusus yang didefinisikan pengguna."
 type: docs
 weight: 200
 url: /id/net/system.drawing.drawing2d/customlinecap/
 ---
 ## CustomLineCap class
 
-Merangkum batas garis yang ditentukan pengguna khusus.
+Mengkapsulkan penutup garis khusus yang didefinisikan pengguna.
 
 ```csharp
 public class CustomLineCap : ICloneable, IDisposable
@@ -16,33 +16,33 @@ public class CustomLineCap : ICloneable, IDisposable
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [CustomLineCap](customlinecap/#constructor)(GraphicsPath, GraphicsPath) | Menginisialisasi instance baru dari`CustomLineCap` kelas dengan kerangka dan isian yang ditentukan. |
-| [CustomLineCap](customlinecap/#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Menginisialisasi instance baru dari`CustomLineCap` kelas dari yang ditentukan yang adaLineCap enumerasi dengan outline dan fill yang ditentukan. |
-| [CustomLineCap](customlinecap/#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Menginisialisasi instance baru dari`CustomLineCap` kelas dari yang ditentukan yang adaLineCap pencacahan dengan kerangka, isian, dan sisipan yang ditentukan. |
+| [CustomLineCap](customlinecap/#constructor)(GraphicsPath, GraphicsPath) | Menginisialisasi sebuah instance baru dari kelas `CustomLineCap` dengan garis luar dan isi yang ditentukan. |
+| [CustomLineCap](customlinecap/#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Menginisialisasi sebuah instance baru dari kelas `CustomLineCap` dari enumerasi LineCap yang ada dengan garis luar dan isi yang ditentukan. |
+| [CustomLineCap](customlinecap/#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Menginisialisasi sebuah instance baru dari kelas `CustomLineCap` dari enumerasi LineCap yang ada dengan garis luar, isi, dan inset yang ditentukan. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Mendapat atau menyetelLineCap pencacahan yang iniCustomLineCap berbasis. |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Mendapat atau mengatur jarak antara tutup dan garis. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Mendapat atau menyetelLineJoin pencacahan yang menentukan bagaimana baris yang compose iniCustomLineCap objek digabungkan. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Mendapat atau menetapkan jumlah yang digunakan untuk menskalakan iniCustomLineCap Class objek sehubungan dengan lebarPen objek. |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Mendapatkan atau mengatur enumerasi LineCap yang menjadi dasar CustomLineCap ini. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Mendapatkan atau mengatur jarak antara tutup dan garis. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Mendapatkan atau mengatur enumerasi LineJoin yang menentukan bagaimana garis-garis yang menyusun objek CustomLineCap ini digabungkan. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Mendapatkan atau mengatur jumlah skala objek CustomLineCap Class ini relatif terhadap lebar objek Pen. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Membuat salinan persis dari iniCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Merilis semua sumber daya yang digunakan oleh iniCustomLineCap objek. |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Mendapatkan batas yang digunakan untuk memulai dan mengakhiri baris yang membentuk batas khusus ini. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Menetapkan batas yang digunakan untuk memulai dan mengakhiri baris yang membentuk batas khusus ini. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Membuat salinan persis dari CustomLineCap ini. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Melepaskan semua sumber daya yang digunakan oleh objek CustomLineCap ini. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Mendapatkan caps yang digunakan untuk memulai dan mengakhiri garis yang membentuk custom cap ini. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Mengatur caps yang digunakan untuk memulai dan mengakhiri garis yang membentuk custom cap ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

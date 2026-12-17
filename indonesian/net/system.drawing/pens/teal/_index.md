@@ -1,28 +1,28 @@
 ---
-title: Pens.Teal
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat tealPen .
+title: "Pens.Teal"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Pens properti. Mendapatkan Pen teal"
 type: docs
 weight: 1310
 url: /id/net/system.drawing/pens/teal/
 ---
 ## Pens.Teal property
 
-Mendapat tealPen .
+Mendapatkan Pen berwarna teal.
 
 ```csharp
 public static Pen Teal { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-TealPen .
+Pen teal.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

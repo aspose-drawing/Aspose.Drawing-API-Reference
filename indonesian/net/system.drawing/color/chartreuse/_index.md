@@ -1,27 +1,27 @@
 ---
-title: Color.Chartreuse
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FF7FFF00.
+title: "Color.Chartreuse"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mengambil warna yang didefinisikan sistem dengan nilai ARGB FF7FFF00"
 type: docs
 weight: 150
 url: /id/net/system.drawing/color/chartreuse/
 ---
 ## Color.Chartreuse property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FF7FFF00.
+Mendapatkan warna yang didefinisikan sistem dengan nilai ARGB #FF7FFF00.
 
 ```csharp
 public static Color Chartreuse { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

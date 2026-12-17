@@ -1,28 +1,28 @@
 ---
-title: Pens.CornflowerBlue
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Membuat bunga jagung berwarna biruPen .
+title: "Pens.CornflowerBlue"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen biru cornflower"
 type: docs
 weight: 180
 url: /id/net/system.drawing/pens/cornflowerblue/
 ---
 ## Pens.CornflowerBlue property
 
-Membuat bunga jagung berwarna biruPen .
+Mendapatkan pena biru cornflower.
 
 ```csharp
 public static Pen CornflowerBlue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Bunga jagung biruPen .
+Pen biru cornflower.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

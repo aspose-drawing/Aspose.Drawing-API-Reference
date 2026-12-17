@@ -1,28 +1,28 @@
 ---
-title: Graphics.Restore
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Mengembalikan keadaan iniGraphics ke negara bagian yang diwakili oleh aGraphicsState .
+title: "Graphics.Restore"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Mengembalikan keadaan Graphics ini ke keadaan yang diwakili oleh GraphicsState"
 type: docs
 weight: 670
 url: /id/net/system.drawing/graphics/restore/
 ---
 ## Graphics.Restore method
 
-Mengembalikan keadaan ini[`Graphics`](../) ke negara bagian yang diwakili oleh a[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+Mengembalikan keadaan [`Graphics`](../) ini ke keadaan yang diwakili oleh [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/).
 
 ```csharp
 public void Restore(GraphicsState gstate)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| gstate | GraphicsState | Negara bagian. |
+| gstate | GraphicsState | gstate. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

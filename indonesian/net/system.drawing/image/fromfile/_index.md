@@ -1,31 +1,31 @@
 ---
-title: Image.FromFile
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Membuat sebuahImage dari file yang ditentukan.
+title: "Image.FromFile"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Image metode. Membuat Image dari file yang ditentukan."
 type: docs
 weight: 20
 url: /id/net/system.drawing/image/fromfile/
 ---
 ## Image.FromFile method
 
-Membuat sebuahImage dari file yang ditentukan.
+Membuat Image dari file yang ditentukan.
 
 ```csharp
 public static Image FromFile(string filename)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| filename | String | String yang berisi nama file untuk membuat the Image. |
+| filename | String | Sebuah string yang berisi nama file yang akan digunakan untuk membuat Image. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuImage metode ini menciptakan.
+Image yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

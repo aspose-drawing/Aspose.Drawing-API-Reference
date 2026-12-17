@@ -1,32 +1,32 @@
 ---
-title: Rectangle.Truncate
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Rectangle metode. Mengonversi yang ditentukanRectangleF ke aRectangle dengan memotongRectangleF nilai.
+title: "Rectangle.Truncate"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Rectangle. Mengonversi RectangleF yang ditentukan menjadi Rectangle dengan memotong nilai-nilai RectangleF."
 type: docs
 weight: 80
 url: /id/net/system.drawing/rectangle/truncate/
 ---
 ## Rectangle.Truncate method
 
-Mengonversi yang ditentukanRectangleF ke aRectangle dengan memotongRectangleF nilai.
+Mengonversi RectangleF yang ditentukan menjadi Rectangle dengan memotong nilai RectangleF.
 
 ```csharp
 public static Rectangle Truncate(RectangleF value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| value | RectangleF | ItuRectangleF untuk dikonversi. |
+| value | RectangleF | RectangleF yang akan dikonversi. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Nilai terpotong dariRectangle .
+Nilai yang dipotong dari Rectangle.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* ruang nama [System.Drawing](../../rectangle/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

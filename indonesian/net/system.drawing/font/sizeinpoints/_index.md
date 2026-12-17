@@ -1,27 +1,27 @@
 ---
-title: Font.SizeInPoints
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font Properti. Mendapat ukuran em dalam poin dari iniFont .
+title: "Font.SizeInPoints"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Font. Mengembalikan ukuran em dalam poin dari Font ini"
 type: docs
 weight: 120
 url: /id/net/system.drawing/font/sizeinpoints/
 ---
 ## Font.SizeInPoints property
 
-Mendapat ukuran em, dalam poin, dari iniFont .
+Mendapatkan ukuran em, dalam poin, dari Font ini.
 
 ```csharp
 public float SizeInPoints { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Ukuran em, dalam poin, dari iniFont.
+Ukuran em, dalam poin, dari Font ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

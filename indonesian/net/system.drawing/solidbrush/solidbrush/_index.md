@@ -1,28 +1,28 @@
 ---
-title: SolidBrush.SolidBrush
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SolidBrush konstruktor. Menginisialisasi instance baru dariSolidBrush kelas.
+title: "SolidBrush.SolidBrush"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor SolidBrush. Menginisialisasi instance baru dari kelas SolidBrush"
 type: docs
 weight: 10
 url: /id/net/system.drawing/solidbrush/solidbrush/
 ---
 ## SolidBrush constructor
 
-Menginisialisasi instance baru dari[`SolidBrush`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SolidBrush`](../).
 
 ```csharp
 public SolidBrush(Color color)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| color | Color | Struktur Warna yang mewakili warna kuas ini. |
+| warna | Color | Sebuah struktur Color yang mewakili warna kuas ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [SolidBrush](../)
-* ruang nama [System.Drawing](../../solidbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

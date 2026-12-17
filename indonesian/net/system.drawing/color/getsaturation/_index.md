@@ -1,27 +1,27 @@
 ---
-title: Color.GetSaturation
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Mendapat nilai saturasi huesaturationbrightness HSB untuk iniColor struktur.
+title: "Color.GetSaturation"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Mendapatkan nilai saturasi hue-saturation-brightness (HSB) untuk struktur Color ini."
 type: docs
 weight: 1590
 url: /id/net/system.drawing/color/getsaturation/
 ---
 ## Color.GetSaturation method
 
-Mendapat nilai saturasi hue-saturation-brightness (HSB) untuk iniColor struktur.
+Mendapatkan nilai saturasi hue-saturation-brightness (HSB) untuk struktur Color ini.
 
 ```csharp
 public float GetSaturation()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Kejenuhan iniColor. Kejenuhan berkisar dari 0,0 hingga 1,0, di mana 0,0 adalah skala abu-abu dan 1,0 adalah yang paling jenuh.
+Saturasi Color ini. Saturasi berkisar dari 0.0 sampai 1.0, di mana 0.0 adalah skala abu-abu dan 1.0 adalah yang paling jenuh.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

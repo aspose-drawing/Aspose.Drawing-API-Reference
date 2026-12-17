@@ -1,28 +1,28 @@
 ---
-title: Pens.Cornsilk
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat sutra jagungPen .
+title: "Pens.Cornsilk"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen cornsilk"
 type: docs
 weight: 190
 url: /id/net/system.drawing/pens/cornsilk/
 ---
 ## Pens.Cornsilk property
 
-Mendapat sutra jagungPen .
+Mendapatkan pena cornsilk.
 
 ```csharp
 public static Pen Cornsilk { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Sutra jagungPen .
+Pen cornsilk.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class PrinterResolution
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Printing.PrinterResolution kelas. Merupakan resolusi yang didukung oleh printer.
+title: "Kelas PrinterResolution"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "System.Drawing.Printing.PrinterResolution class. Mewakili resolusi yang didukung oleh printer"
 type: docs
-weight: 1010
+weight: 970
 url: /id/net/system.drawing.printing/printerresolution/
 ---
 ## PrinterResolution class
 
-Merupakan resolusi yang didukung oleh printer.
+Represents the resolution supported by a printer.
 
 ```csharp
 public class PrinterResolution
@@ -16,20 +16,20 @@ public class PrinterResolution
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
 | [PrinterResolution](printerresolution/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [X](../../system.drawing.printing/printerresolution/x/) { get; set; } | Mendapat atau menyetel resolusi printer horizontal, dalam titik per inci. |
-| [Y](../../system.drawing.printing/printerresolution/y/) { get; set; } | Mendapat atau menyetel resolusi printer vertikal, dalam titik per inci. |
+| [X](../../system.drawing.printing/printerresolution/x/) { get; set; } | Mendapatkan atau mengatur resolusi printer horizontal, dalam dot per inci. |
+| [Y](../../system.drawing.printing/printerresolution/y/) { get; set; } | Mendapatkan atau mengatur resolusi printer vertikal, dalam titik per inci. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Printing](../../system.drawing.printing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

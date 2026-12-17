@@ -1,23 +1,23 @@
 ---
-title: StringFormat.GenericDefault
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat Properti. Mendapat default umumStringFormat objek.
+title: "StringFormat.GenericDefault"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti StringFormat. Mendapatkan objek StringFormat default generik."
 type: docs
 weight: 20
 url: /id/net/system.drawing/stringformat/genericdefault/
 ---
 ## StringFormat.GenericDefault property
 
-Mendapat default umumStringFormat objek.
+Mendapatkan objek StringFormat default generik.
 
 ```csharp
 public static StringFormat GenericDefault { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

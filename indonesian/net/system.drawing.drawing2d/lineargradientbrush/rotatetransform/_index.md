@@ -1,49 +1,49 @@
 ---
-title: LinearGradientBrush.RotateTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush metode. Memutar transformasi geometrik lokal dengan jumlah yang ditentukan. Metode ini menambahkan rotasi ke transformasi.
+title: "LinearGradientBrush.RotateTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode LinearGradientBrush. Memutar transformasi geometris lokal sebesar jumlah yang ditentukan. Metode ini menambahkan rotasi ke depan transformasi."
 type: docs
 weight: 120
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Memutar transformasi geometrik lokal dengan jumlah yang ditentukan. Metode ini menambahkan rotasi ke transformasi.
+Memutar transformasi geometris lokal dengan jumlah yang ditentukan. Metode ini menambahkan rotasi ke depan transformasi.
 
 ```csharp
 public void RotateTransform(float angle)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut rotasi. |
+| sudut | Single | Sudut rotasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-Memutar transformasi geometris lokal dengan jumlah yang ditentukan dalam urutan yang ditentukan.
+Memutar transformasi geometrik lokal dengan jumlah yang ditentukan dalam urutan yang ditentukan.
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| angle | Single | Sudut rotasi. |
-| order | MatrixOrder | AMatrixOrder yang menentukan apakah akan menambahkan atau menambahkan matriks rotasi. |
+| sudut | Single | Sudut rotasi. |
+| urutan | MatrixOrder | Sebuah MatrixOrder yang menentukan apakah akan menambahkan atau menempatkan matriks rotasi. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

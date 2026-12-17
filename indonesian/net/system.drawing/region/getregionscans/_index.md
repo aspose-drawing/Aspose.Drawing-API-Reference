@@ -1,33 +1,33 @@
 ---
-title: Region.GetRegionScans
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Region metode. Mengembalikan arrayRectangleF struktur yang mendekati iniRegion setelah transformasi matriks yang ditentukan diterapkan.
+title: "Region.GetRegionScans"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Region. Mengembalikan array struktur RectangleF yang mendekati Region ini setelah transformasi matriks yang ditentukan diterapkan"
 type: docs
 weight: 90
 url: /id/net/system.drawing/region/getregionscans/
 ---
 ## Region.GetRegionScans method
 
-Mengembalikan arrayRectangleF struktur yang mendekati iniRegion setelah transformasi matriks yang ditentukan diterapkan.
+Mengembalikan array struktur RectangleF yang mendekati Region ini setelah transformasi matriks yang ditentukan diterapkan.
 
 ```csharp
 public RectangleF[] GetRegionScans(Matrix matrix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | AMatrix yang mewakili transformasi geometris untuk diterapkan ke wilayah tersebut. |
+| matrix | Matrix | Sebuah Matrix yang mewakili transformasi geometris untuk diterapkan pada region. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Sebuah array dariRectangleF struktur yang mendekati iniRegion setelah transformasi matriks yang ditentukan diterapkan.
+Array struktur RectangleF yang mendekati Region ini setelah transformasi matriks yang ditentukan diterapkan.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RectangleF](../../rectanglef/)
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* ruang nama [System.Drawing](../../region/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

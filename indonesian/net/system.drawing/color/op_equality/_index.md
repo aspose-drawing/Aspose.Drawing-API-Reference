@@ -1,32 +1,32 @@
 ---
-title: Color.op_Equality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color metode. Menguji apakah dua ditentukanColor strukturnya setara.
+title: "Color.op_Equality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Color. Menguji apakah dua struktur Color yang ditentukan setara"
 type: docs
 weight: 1630
 url: /id/net/system.drawing/color/op_equality/
 ---
 ## Color Equality operator
 
-Menguji apakah dua ditentukanColor strukturnya setara.
+Menguji apakah dua struktur Color yang ditentukan setara.
 
 ```csharp
 public static bool operator ==(Color left, Color right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| left | Color | ItuColoryang ada di sebelah kiri operator kesetaraan. |
-| right | Color | ItuColor itu di sebelah kanan operator kesetaraan. |
+| kiri | Color | Color yang berada di sebelah kiri operator kesetaraan. |
+| kanan | Color | Color yang berada di sebelah kanan operator kesetaraan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` jika duaColor strukturnya sama; jika tidak,`PALSU` .
+`true` jika dua struktur Color sama; selain itu, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FrameDimension.Time
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FrameDimension Properti. Mendapatkan dimensi waktu.
+title: "FrameDimension.Time"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti FrameDimension. Mendapatkan dimensi waktu."
 type: docs
 weight: 40
 url: /id/net/system.drawing.imaging/framedimension/time/
@@ -14,10 +14,10 @@ Mendapatkan dimensi waktu.
 public static FrameDimension Time { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [FrameDimension](../)
-* ruang nama [System.Drawing.Imaging](../../framedimension/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

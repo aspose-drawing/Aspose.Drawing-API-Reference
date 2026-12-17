@@ -1,53 +1,53 @@
 ---
-title: Graphics.DrawPolygon
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menggambar poligon yang ditentukan oleh larikPoint struktur.
+title: "Graphics.DrawPolygon"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menggambar sebuah poligon yang didefinisikan oleh array struktur Point."
 type: docs
 weight: 410
 url: /id/net/system.drawing/graphics/drawpolygon/
 ---
 ## DrawPolygon(Pen, Point[]) {#drawpolygon_1}
 
-Menggambar poligon yang ditentukan oleh larikPoint struktur.
+Menggambar poligon yang didefinisikan oleh array struktur Point.
 
 ```csharp
 public void DrawPolygon(Pen pen, Point[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | pen | Pen | Pen yang menentukan warna, lebar, dan gaya poligon. |
-| points | Point[] | Susunan dariPoint struktur yang mewakili simpul dari poligon. |
+| titik | Point[] | Array struktur Point yang mewakili titik-titik sudut poligon. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawPolygon(Pen, PointF[]) {#drawpolygon}
 
-Menggambar poligon yang ditentukan oleh larik struktur PointF.
+Menggambar poligon yang didefinisikan oleh array struktur PointF.
 
 ```csharp
 public void DrawPolygon(Pen pen, PointF[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pen | Pen | Pena yang menentukan warna, lebar, dan corak poligon. |
-| points | PointF[] | Susunan struktur PointF yang mewakili simpul poligon. |
+| pen | Pen | Pen yang menentukan warna, lebar, dan gaya poligon. |
+| titik | PointF[] | Array struktur PointF yang mewakili titik-titik sudut poligon. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

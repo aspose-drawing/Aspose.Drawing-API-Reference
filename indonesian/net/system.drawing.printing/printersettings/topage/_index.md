@@ -1,20 +1,20 @@
 ---
-title: PrinterSettings.ToPage
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrinterSettings Properti. Mendapat nomor halaman terakhir yang akan dicetak.
+title: "PrinterSettings.ToPage"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PrinterSettings. Mendapatkan nomor halaman terakhir yang akan dicetak"
 type: docs
 weight: 50
 url: /id/net/system.drawing.printing/printersettings/topage/
 ---
 ## PrinterSettings.ToPage property
 
-Mendapat nomor halaman terakhir yang akan dicetak.
+Mendapatkan nomor halaman terakhir yang akan dicetak.
 
 ```csharp
 public static int ToPage { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Nomor halaman terakhir yang akan dicetak.
 
@@ -22,12 +22,12 @@ Nomor halaman terakhir yang akan dicetak.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Nilai dari`ToPage` properti kurang dari nol. |
+| ArgumentException | Nilai properti `ToPage` kurang dari nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrinterSettings](../)
-* ruang nama [System.Drawing.Printing](../../printersettings/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: SolidBrush.Color
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SolidBrush Properti. Mendapat atau mengatur warna objek SolidBrush ini.
+title: "SolidBrush.Color"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti SolidBrush. Mendapatkan atau mengatur warna objek SolidBrush ini"
 type: docs
 weight: 20
 url: /id/net/system.drawing/solidbrush/color/
 ---
 ## SolidBrush.Color property
 
-Mendapat atau mengatur warna objek SolidBrush ini.
+Mendapatkan atau mengatur warna dari objek SolidBrush ini.
 
 ```csharp
 public Color Color { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../../color/)
 * class [SolidBrush](../)
-* ruang nama [System.Drawing](../../solidbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

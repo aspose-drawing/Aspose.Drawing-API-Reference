@@ -1,7 +1,7 @@
 ---
-title: Image.GetPixelFormatSize
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Image metode. Mengembalikan kedalaman warna dalam jumlah bit per piksel dari format piksel yang ditentukan.
+title: "Image.GetPixelFormatSize"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Image. Mengembalikan kedalaman warna dalam jumlah bit per piksel dari format piksel yang ditentukan"
 type: docs
 weight: 310
 url: /id/net/system.drawing/image/getpixelformatsize/
@@ -14,19 +14,19 @@ Mengembalikan kedalaman warna, dalam jumlah bit per piksel, dari format piksel y
 public static int GetPixelFormatSize(PixelFormat pixfmt)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pixfmt | PixelFormat | ItuPixelFormat anggota yang menentukan format untuk menemukan ukuran. |
+| pixfmt | PixelFormat | Anggota PixelFormat yang menentukan format yang akan dicari ukurannya. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Kedalaman warna dari format piksel yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* ruang nama [System.Drawing](../../image/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

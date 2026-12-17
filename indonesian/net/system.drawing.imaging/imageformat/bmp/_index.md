@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.Bmp
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat Properti. Mendapatkan format gambar bitmap BMP.
+title: "ImageFormat.Bmp"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ImageFormat. Mendapatkan format gambar BMP bitmap"
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/imageformat/bmp/
@@ -14,10 +14,10 @@ Mendapatkan format gambar bitmap (BMP).
 public static ImageFormat Bmp { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

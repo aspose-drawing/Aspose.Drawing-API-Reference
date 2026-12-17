@@ -1,7 +1,7 @@
 ---
-title: ColorTranslator.ColorTranslator
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ColorTranslator konstruktor. Konstruktor default.
+title: "ColorTranslator.ColorTranslator"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor ColorTranslator. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing/colortranslator/colortranslator/
@@ -14,10 +14,10 @@ Konstruktor default.
 public ColorTranslator()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ColorTranslator](../)
-* ruang nama [System.Drawing](../../colortranslator/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

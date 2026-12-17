@@ -1,28 +1,28 @@
 ---
-title: Pens.Coral
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat karangPen .
+title: "Pens.Coral"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mengambil Pen koral"
 type: docs
 weight: 170
 url: /id/net/system.drawing/pens/coral/
 ---
 ## Pens.Coral property
 
-Mendapat karangPen .
+Mendapatkan pena karang.
 
 ```csharp
 public static Pen Coral { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-KarangPen .
+Pen koral.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

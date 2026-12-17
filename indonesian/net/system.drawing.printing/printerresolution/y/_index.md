@@ -1,27 +1,27 @@
 ---
-title: PrinterResolution.Y
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrinterResolution Properti. Mendapat atau menyetel resolusi printer vertikal dalam titik per inci.
+title: "PrinterResolution.Y"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti PrinterResolution. Mendapatkan atau mengatur resolusi printer vertikal dalam dot per inci"
 type: docs
 weight: 30
 url: /id/net/system.drawing.printing/printerresolution/y/
 ---
 ## PrinterResolution.Y property
 
-Mendapat atau menyetel resolusi printer vertikal, dalam titik per inci.
+Mendapatkan atau mengatur resolusi printer vertikal, dalam titik per inci.
 
 ```csharp
 public int Y { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Resolusi printer vertikal, dalam titik per inci.
+Resolusi printer vertikal, dalam dot per inci.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrinterResolution](../)
-* ruang nama [System.Drawing.Printing](../../printerresolution/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printerresolution/)
+* assembly [Aspose.Drawing](../../../)
 
 

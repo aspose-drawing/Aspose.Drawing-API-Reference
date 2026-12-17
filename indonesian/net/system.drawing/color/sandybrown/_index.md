@@ -1,27 +1,27 @@
 ---
-title: Color.SandyBrown
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Color Properti. Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB FFF4A460.
+title: "Color.SandyBrown"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Color. Mendapatkan warna yang ditentukan sistem dengan nilai ARGB FFF4A460"
 type: docs
 weight: 1190
 url: /id/net/system.drawing/color/sandybrown/
 ---
 ## Color.SandyBrown property
 
-Mendapatkan warna yang ditentukan sistem yang memiliki nilai ARGB #FFF4A460.
+Mendapatkan warna yang didefinisikan sistem yang memiliki nilai ARGB #FFF4A460.
 
 ```csharp
 public static Color SandyBrown { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-AColor mewakili warna yang ditentukan sistem.
+Sebuah Color yang mewakili warna yang ditentukan sistem.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Color](../)
-* ruang nama [System.Drawing](../../color/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

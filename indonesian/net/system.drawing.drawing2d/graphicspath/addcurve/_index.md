@@ -1,95 +1,95 @@
 ---
-title: GraphicsPath.AddCurve
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: GraphicsPath metode. Menambahkan kurva spline ke gambar saat ini. Kurva kardinal spline digunakan karena kurva melewati setiap titik dalam larik.
+title: "GraphicsPath.AddCurve"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode GraphicsPath. Menambahkan kurva spline ke gambar saat ini. Kurva spline kardinal digunakan karena kurva melewati setiap titik dalam array."
 type: docs
 weight: 110
 url: /id/net/system.drawing.drawing2d/graphicspath/addcurve/
 ---
 ## AddCurve(Point[]) {#addcurve_3}
 
-Menambahkan kurva spline ke gambar saat ini. Kurva kardinal spline digunakan karena kurva melewati setiap titik dalam larik.
+Menambahkan kurva spline ke figure saat ini. Kurva spline kardinal digunakan karena kurva melewati setiap titik dalam array.
 
 ```csharp
 public void AddCurve(Point[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | Point[] | Sebuah array dariPoint struktur yang mewakili titik-titik yang menentukan kurva. |
+| titik | Point[] | Array dari struktur Point yang mewakili titik-titik yang mendefinisikan kurva. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[]) {#addcurve}
 
-Menambahkan kurva spline ke gambar saat ini. Kurva kardinal spline digunakan karena kurva melewati setiap titik dalam larik.
+Menambahkan kurva spline ke figure saat ini. Kurva spline kardinal digunakan karena kurva melewati setiap titik dalam array.
 
 ```csharp
 public void AddCurve(PointF[] points)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Sebuah array dariPointF struktur yang mewakili titik-titik yang menentukan kurva. |
+| titik | PointF[] | Array dari struktur PointF yang mewakili titik-titik yang mendefinisikan kurva. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], float) {#addcurve_2}
 
-Menambahkan kurva spline ke gambar saat ini.
+Menambahkan kurva spline ke figure saat ini.
 
 ```csharp
 public void AddCurve(PointF[] points, float tension)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Array struktur PointF yang mewakili titik-titik yang menentukan kurva. |
-| tension | Single | Nilai yang menentukan jumlah lengkungan kurva di antara titik kontrol. Nilai yang lebih besar dari 1 menghasilkan hasil yang tidak dapat diprediksi. |
+| titik | PointF[] | Array dari struktur PointF yang mewakili titik-titik yang mendefinisikan kurva. |
+| tension | Single | Nilai yang menentukan seberapa banyak kurva melengkung antara titik kontrol. Nilai lebih dari 1 menghasilkan hasil yang tidak dapat diprediksi. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], int, int, float) {#addcurve_1}
 
-Menambahkan kurva spline ke gambar saat ini.
+Menambahkan kurva spline ke figure saat ini.
 
 ```csharp
 public void AddCurve(PointF[] points, int offset, int numberOfSegments, float tension)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| points | PointF[] | Sebuah array dariPointF struktur yang mewakili titik-titik yang menentukan kurva. |
-| offset | Int32 | Indeks elemen dalam*points* array yang digunakan sebagai titik pertama dalam kurva. |
-| numberOfSegments | Int32 | Jumlah segmen yang digunakan untuk menggambar kurva. Segmen dapat dianggap sebagai garis yang menghubungkan dua titik. |
-| tension | Single | Nilai yang menentukan jumlah lengkungan kurva di antara titik kontrol. Nilai yang lebih besar dari 1 menghasilkan hasil yang tidak dapat diprediksi. |
+| titik | PointF[] | Array dari struktur PointF yang mewakili titik-titik yang mendefinisikan kurva. |
+| offset | Int32 | Indeks elemen dalam array *points* yang digunakan sebagai titik pertama dalam kurva. |
+| numberOfSegments | Int32 | Jumlah segmen yang digunakan untuk menggambar kurva. Sebuah segmen dapat dianggap sebagai garis yang menghubungkan dua titik. |
+| tension | Single | Nilai yang menentukan seberapa banyak kurva melengkung antara titik kontrol. Nilai lebih dari 1 menghasilkan hasil yang tidak dapat diprediksi. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* ruang nama [System.Drawing.Drawing2D](../../graphicspath/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: LinearGradientBrush.ResetTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: LinearGradientBrush metode. MeresetTransform properti ke identitas.
+title: "LinearGradientBrush.ResetTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode LinearGradientBrush. Mengatur ulang properti Transform menjadi identitas."
 type: docs
 weight: 110
 url: /id/net/system.drawing.drawing2d/lineargradientbrush/resettransform/
 ---
 ## LinearGradientBrush.ResetTransform method
 
-MeresetTransform properti ke identitas.
+Mengatur ulang properti Transform ke identitas.
 
 ```csharp
 public void ResetTransform()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Graphics.Save
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Graphics metode. Menyimpan status saat iniGraphics dan mengidentifikasi status tersimpan dengan aGraphicsState .
+title: "Graphics.Save"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Graphics. Menyimpan keadaan saat ini dari Graphics ini dan mengidentifikasi keadaan yang disimpan dengan GraphicsState"
 type: docs
 weight: 690
 url: /id/net/system.drawing/graphics/save/
 ---
 ## Graphics.Save method
 
-Menyimpan status saat ini[`Graphics`](../) dan mengidentifikasi status tersimpan dengan a[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+Menyimpan keadaan saat ini dari [`Graphics`](../) ini dan mengidentifikasi keadaan yang disimpan dengan [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/).
 
 ```csharp
 public GraphicsState Save()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-pengembalian a[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) yang mewakili keadaan tersimpan ini[`Graphics`](../).
+Mengembalikan sebuah [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) yang mewakili keadaan yang disimpan dari [`Graphics`](../) ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* ruang nama [System.Drawing](../../graphics/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

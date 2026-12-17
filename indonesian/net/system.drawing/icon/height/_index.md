@@ -1,27 +1,27 @@
 ---
-title: Icon.Height
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Icon Properti. Mendapat ketinggian iniIcon .
+title: "Icon.Height"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Icon. Mendapatkan tinggi Icon ini"
 type: docs
 weight: 50
 url: /id/net/system.drawing/icon/height/
 ---
 ## Icon.Height property
 
-Mendapat ketinggian iniIcon .
+Mendapatkan tinggi Icon ini.
 
 ```csharp
 public int Height { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Ketinggian iniIcon .
+Tinggi Icon ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Icon](../)
-* ruang nama [System.Drawing](../../icon/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

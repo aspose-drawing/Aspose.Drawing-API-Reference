@@ -1,27 +1,27 @@
 ---
-title: SolidBrush.Clone
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SolidBrush metode. Membuat salinan persis dari iniSolidBrush objek.
+title: "SolidBrush.Clone"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SolidBrush. Membuat salinan persis dari objek SolidBrush ini"
 type: docs
 weight: 30
 url: /id/net/system.drawing/solidbrush/clone/
 ---
 ## SolidBrush.Clone method
 
-Membuat salinan persis dari iniSolidBrush objek.
+Membuat salinan persis dari objek SolidBrush ini.
 
 ```csharp
 public override object Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-ItuSolidBrush objek yang dibuat oleh metode ini.
+Objek SolidBrush yang dibuat oleh metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SolidBrush](../)
-* ruang nama [System.Drawing](../../solidbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

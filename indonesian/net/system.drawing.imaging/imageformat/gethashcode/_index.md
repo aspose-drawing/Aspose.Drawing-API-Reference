@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.GetHashCode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat metode. Mengembalikan nilai kode hash yang mewakili objek ini.
+title: "ImageFormat.GetHashCode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageFormat. Mengembalikan nilai kode hash yang mewakili objek ini"
 type: docs
 weight: 140
 url: /id/net/system.drawing.imaging/imageformat/gethashcode/
@@ -14,14 +14,14 @@ Mengembalikan nilai kode hash yang mewakili objek ini.
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Kode hash yang mewakili objek ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

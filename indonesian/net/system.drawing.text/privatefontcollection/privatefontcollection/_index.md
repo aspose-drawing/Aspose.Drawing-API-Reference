@@ -1,23 +1,23 @@
 ---
-title: PrivateFontCollection.PrivateFontCollection
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PrivateFontCollection konstruktor. Menginisialisasi instance baru dariPrivateFontCollection kelas.
+title: "PrivateFontCollection.PrivateFontCollection"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Konstruktor PrivateFontCollection. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/system.drawing.text/privatefontcollection/privatefontcollection/
 ---
 ## PrivateFontCollection constructor
 
-Menginisialisasi instance baru dari[`PrivateFontCollection`](../) kelas.
+Konstruktor default.
 
 ```csharp
 public PrivateFontCollection()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrivateFontCollection](../)
-* ruang nama [System.Drawing.Text](../../privatefontcollection/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

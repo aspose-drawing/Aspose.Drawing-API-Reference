@@ -1,27 +1,27 @@
 ---
-title: DrawingSettings.StrictMode
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: DrawingSettings Properti. Mendapat atau menetapkan nilai yang menunjukkan apakah penangkapan yang lebih ketat dari fitur yang tidak diterapkan diaktifkan.
+title: "DrawingSettings.StrictMode"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti DrawingSettings. Mendapatkan atau mengatur nilai yang menunjukkan apakah penangkapan lebih ketat terhadap fitur yang belum diimplementasikan diaktifkan"
 type: docs
 weight: 10
 url: /id/net/system.drawing/drawingsettings/strictmode/
 ---
 ## DrawingSettings.StrictMode property
 
-Mendapat atau menetapkan nilai yang menunjukkan apakah penangkapan yang lebih ketat dari fitur yang tidak diterapkan diaktifkan.
+Mendapatkan atau mengatur nilai yang menunjukkan apakah penangkapan lebih ketat terhadap fitur yang tidak diimplementasikan diaktifkan.
 
 ```csharp
 public static bool StrictMode { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Jika disetel ke true, jika menggunakan fitur/parameter yang tidak berfungsi dengan benar dalam implementasi saat ini pustaka akan melempar NotImplementedException. Jika disetel ke false, beberapa parameter dapat diabaikan agar program pengguna dapat bekerja. Dalam hal ini hasil gambar mungkin terlihat berbeda dibandingkan dengan GDI+.
+Jika diatur ke true, dalam kasus penggunaan fitur/parameter yang tidak berfungsi dengan benar dalam implementasi saat ini, perpustakaan akan melempar NotImplementedException. Jika diatur ke false, beberapa parameter dapat diabaikan untuk memberi kesempatan program pengguna berjalan. Dalam kasus tersebut, hasil gambar mungkin terlihat berbeda dibandingkan dengan GDI+.
 
-### Lihat juga
+### Lihat Juga
 
 * class [DrawingSettings](../)
-* ruang nama [System.Drawing](../../drawingsettings/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../drawingsettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

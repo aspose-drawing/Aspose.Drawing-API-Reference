@@ -1,31 +1,31 @@
 ---
-title: ImageFormat.Equals
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat metode. Mengembalikan nilai yang menunjukkan apakah objek yang ditentukan adalah sebuahImageFormat objek yang setara dengan iniImageFormat objek.
+title: "ImageFormat.Equals"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode ImageFormat. Mengembalikan nilai yang menunjukkan apakah objek yang ditentukan adalah objek ImageFormat yang setara dengan objek ImageFormat ini"
 type: docs
 weight: 130
 url: /id/net/system.drawing.imaging/imageformat/equals/
 ---
 ## ImageFormat.Equals method
 
-Mengembalikan nilai yang menunjukkan apakah objek yang ditentukan adalah sebuahImageFormat objek yang setara dengan iniImageFormat objek.
+Mengembalikan nilai yang menunjukkan apakah objek yang ditentukan adalah objek ImageFormat yang setara dengan objek ImageFormat ini.
 
 ```csharp
 public override bool Equals(object o)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
 | o | Object | Objek yang akan diuji. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-benar jika*o* adalahImageFormat objek yang setara dengan iniImageFormat obyek; jika tidak, salah.
+true jika *o* adalah objek ImageFormat yang setara dengan objek ImageFormat ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

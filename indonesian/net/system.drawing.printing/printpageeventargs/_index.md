@@ -1,14 +1,14 @@
 ---
-title: Class PrintPageEventArgs
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Printing.PrintPageEventArgs kelas. Menyediakan data untukPrintPage acara.
+title: "Kelas PrintPageEventArgs"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Printing.PrintPageEventArgs. Menyediakan data untuk peristiwa PrintPage."
 type: docs
-weight: 990
+weight: 950
 url: /id/net/system.drawing.printing/printpageeventargs/
 ---
 ## PrintPageEventArgs class
 
-Menyediakan data untukPrintPage acara.
+Menyediakan data untuk peristiwa PrintPage.
 
 ```csharp
 public class PrintPageEventArgs
@@ -16,21 +16,21 @@ public class PrintPageEventArgs
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
 | [PrintPageEventArgs](printpageeventargs/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
-| [Graphics](../../system.drawing.printing/printpageeventargs/graphics/) { get; } | MendapatkanGraphics digunakan untuk melukis halaman. |
-| [HasMorePages](../../system.drawing.printing/printpageeventargs/hasmorepages/) { get; set; } | Mendapat atau menetapkan nilai yang menunjukkan apakah halaman tambahan harus dicetak. |
-| [PageSettings](../../system.drawing.printing/printpageeventargs/pagesettings/) { get; } | Mendapat pengaturan halaman untuk halaman saat ini. |
+| [Graphics](../../system.drawing.printing/printpageeventargs/graphics/) { get; } | Mendapatkan Graphics yang digunakan untuk melukis halaman. |
+| [HasMorePages](../../system.drawing.printing/printpageeventargs/hasmorepages/) { get; set; } | Mendapatkan atau mengatur nilai yang menunjukkan apakah halaman tambahan harus dicetak. |
+| [PageSettings](../../system.drawing.printing/printpageeventargs/pagesettings/) { get; } | Mendapatkan pengaturan halaman untuk halaman saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Printing](../../system.drawing.printing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

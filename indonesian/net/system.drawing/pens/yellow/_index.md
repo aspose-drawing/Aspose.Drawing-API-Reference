@@ -1,28 +1,28 @@
 ---
-title: Pens.Yellow
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat warna kuningPen .
+title: "Pens.Yellow"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen kuning."
 type: docs
 weight: 1400
 url: /id/net/system.drawing/pens/yellow/
 ---
 ## Pens.Yellow property
 
-Mendapat warna kuningPen .
+Mendapatkan Pen kuning.
 
 ```csharp
 public static Pen Yellow { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-KuningPen .
+Pen kuning.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

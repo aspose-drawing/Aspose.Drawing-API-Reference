@@ -1,23 +1,23 @@
 ---
-title: Font.Bold
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Font Properti. Mendapat nilai yang menunjukkan apakah iniFont tebal.
+title: "Font.Bold"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Font. Mendapatkan nilai yang menunjukkan apakah Font ini tebal"
 type: docs
 weight: 20
 url: /id/net/system.drawing/font/bold/
 ---
 ## Font.Bold property
 
-Mendapat nilai yang menunjukkan apakah iniFont tebal.
+Mendapatkan nilai yang menunjukkan apakah Font ini tebal.
 
 ```csharp
 public bool Bold { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Font](../)
-* ruang nama [System.Drawing](../../font/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

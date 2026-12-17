@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.Png
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: ImageFormat Properti. Mendapatkan format gambar W3C Portable Network Graphics PNG.
+title: "ImageFormat.Png"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti ImageFormat. Mendapatkan format gambar PNG Portable Network Graphics W3C"
 type: docs
 weight: 90
 url: /id/net/system.drawing.imaging/imageformat/png/
@@ -14,10 +14,10 @@ Mendapatkan format gambar W3C Portable Network Graphics (PNG).
 public static ImageFormat Png { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ImageFormat](../)
-* ruang nama [System.Drawing.Imaging](../../imageformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

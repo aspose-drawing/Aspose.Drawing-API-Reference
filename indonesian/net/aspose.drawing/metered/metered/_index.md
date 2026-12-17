@@ -1,23 +1,23 @@
 ---
-title: Metered.Metered
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Metered konstruktor. Menginisialisasi instance baru dariMetered kelas.
+title: "Metered.Metered"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metered constructor. Menginisialisasi sebuah instance baru dari kelas Metered"
 type: docs
 weight: 10
 url: /id/net/aspose.drawing/metered/metered/
 ---
 ## Metered constructor
 
-Menginisialisasi instance baru dari[`Metered`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`Metered`](../).
 
 ```csharp
 public Metered()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metered](../)
-* ruang nama [Aspose.Drawing](../../metered/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Bitmap.PropertyIdList
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Bitmap Properti. Mendapat ID dari item properti yang disimpan di siniImage .
+title: "Bitmap.PropertyIdList"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Bitmap. Mendapatkan ID dari item properti yang disimpan dalam Image ini"
 type: docs
 weight: 60
 url: /id/net/system.drawing/bitmap/propertyidlist/
 ---
 ## Bitmap.PropertyIdList property
 
-Mendapat ID dari item properti yang disimpan di siniImage .
+Mendapatkan ID dari item properti yang disimpan dalam Image ini.
 
 ```csharp
 public override int[] PropertyIdList { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Larik ID properti, satu untuk setiap item properti yang disimpan dalam gambar ini.
+Array dari ID properti, satu untuk setiap item properti yang disimpan dalam gambar ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Bitmap](../)
-* ruang nama [System.Drawing](../../bitmap/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

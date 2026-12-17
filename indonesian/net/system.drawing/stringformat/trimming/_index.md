@@ -1,24 +1,24 @@
 ---
-title: StringFormat.Trimming
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: StringFormat Properti. Mendapat atau menyetelStringTrimming pencacahan untuk iniStringFormat objek.
+title: "StringFormat.Trimming"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti StringFormat. Mendapatkan atau mengatur enumerasi StringTrimming untuk objek StringFormat ini"
 type: docs
 weight: 100
 url: /id/net/system.drawing/stringformat/trimming/
 ---
 ## StringFormat.Trimming property
 
-Mendapat atau menyetelStringTrimming pencacahan untuk iniStringFormat objek.
+Mendapatkan atau mengatur enumerasi StringTrimming untuk objek StringFormat ini.
 
 ```csharp
 public StringTrimming Trimming { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [StringTrimming](../../stringtrimming/)
 * class [StringFormat](../)
-* ruang nama [System.Drawing](../../stringformat/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

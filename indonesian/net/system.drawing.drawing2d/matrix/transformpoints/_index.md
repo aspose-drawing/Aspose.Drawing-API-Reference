@@ -1,49 +1,49 @@
 ---
-title: Matrix.TransformPoints
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Matrix metode. Menerapkan transformasi geometris yang diwakili oleh iniMatrix ke array poin tertentu.
+title: "Matrix.TransformPoints"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Matrix. Menerapkan transformasi geometrik yang diwakili oleh Matrix ini ke array titik yang ditentukan."
 type: docs
 weight: 160
 url: /id/net/system.drawing.drawing2d/matrix/transformpoints/
 ---
 ## TransformPoints(PointF[]) {#transformpoints}
 
-Menerapkan transformasi geometris yang diwakili oleh iniMatrix ke array poin tertentu.
+Menerapkan transformasi geometris yang diwakili oleh Matrix ini ke array titik yang ditentukan.
 
 ```csharp
 public void TransformPoints(PointF[] pts)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pts | PointF[] | Sebuah array dariPointF struktur yang mewakili titik untuk mengubah. |
+| pts | PointF[] | Sebuah array struktur PointF yang mewakili titik-titik yang akan diubah. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TransformPoints(Point[]) {#transformpoints_1}
 
-Menerapkan transformasi geometris yang diwakili oleh iniMatrix ke array poin tertentu.
+Menerapkan transformasi geometris yang diwakili oleh Matrix ini ke array titik yang ditentukan.
 
 ```csharp
 public void TransformPoints(Point[] pts)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| pts | Point[] | Sebuah array dariPoint struktur yang mewakili titik untuk mengubah. |
+| pts | Point[] | Sebuah array struktur Point yang mewakili titik-titik yang akan diubah. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../../../system.drawing/point/)
 * class [Matrix](../)
-* ruang nama [System.Drawing.Drawing2D](../../matrix/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

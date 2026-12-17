@@ -1,27 +1,27 @@
 ---
-title: Pen.Dispose
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pen metode. Melepaskan semua sumber daya yang digunakan oleh Pena ini.
+title: "Pen.Dispose"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Pen. Membebaskan semua sumber daya yang digunakan oleh Pen ini"
 type: docs
 weight: 200
 url: /id/net/system.drawing/pen/dispose/
 ---
 ## Pen.Dispose method
 
-Melepaskan semua sumber daya yang digunakan oleh Pena ini.
+Melepaskan semua sumber daya yang digunakan oleh Pen ini.
 
 ```csharp
 public void Dispose()
 ```
 
-### Perkataan
+## Catatan
 
-Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan System.Drawing API.
+Metode ini sebenarnya tidak melakukan apa-apa. Ini hanya untuk kompatibilitas dengan API System.Drawing.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../)
-* ruang nama [System.Drawing](../../pen/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

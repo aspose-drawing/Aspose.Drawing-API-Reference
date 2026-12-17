@@ -1,27 +1,27 @@
 ---
-title: Point.IsEmpty
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point Properti. Mendapat nilai yang menunjukkan apakah iniPoint kosong.
+title: "Point.IsEmpty"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Point. Mendapatkan nilai yang menunjukkan apakah Point ini kosong"
 type: docs
 weight: 80
 url: /id/net/system.drawing/point/isempty/
 ---
 ## Point.IsEmpty property
 
-Mendapat nilai yang menunjukkan apakah iniPoint kosong.
+Mendapatkan nilai yang menunjukkan apakah Point ini kosong.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`BENAR` jika X dan Y keduanya 0; jika tidak,`PALSU` .
+`true` jika X dan Y keduanya 0; selain itu, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

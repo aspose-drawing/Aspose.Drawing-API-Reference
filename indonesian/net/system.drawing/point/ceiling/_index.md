@@ -1,32 +1,32 @@
 ---
-title: Point.Ceiling
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Point metode. Mengonversi aPointF ke aPoint dengan melakukan operasi plafon pada semua koordinat.
+title: "Point.Ceiling"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Point. Mengonversi PointF menjadi Point dengan melakukan operasi ceiling pada semua koordinat."
 type: docs
 weight: 40
 url: /id/net/system.drawing/point/ceiling/
 ---
 ## Point.Ceiling method
 
-Mengonversi a[`PointF`](../../pointf/) ke a[`Point`](../) dengan melakukan operasi plafon pada semua koordinat.
+Mengonversi [`PointF`](../../pointf/) menjadi [`Point`](../) dengan melakukan operasi ceiling pada semua koordinat.
 
 ```csharp
 public static Point Ceiling(PointF value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| value | PointF | Itu[`PointF`](../../pointf/) ke langit-langit. |
+| value | PointF | [`PointF`](../../pointf/) yang akan di-ceiling. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Itu[`Point`](../) itu adalah hasil dari operasi langit-langit.
+[`Point`](../) yang merupakan hasil dari operasi ceiling.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* ruang nama [System.Drawing](../../point/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

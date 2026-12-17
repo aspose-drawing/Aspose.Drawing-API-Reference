@@ -1,14 +1,14 @@
 ---
-title: Class PrintDocument
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: System.Drawing.Printing.PrintDocument kelas. Menentukan objek yang dapat digunakan kembali yang mengirimkan keluaran ke printer saat mencetak dari aplikasi Windows Forms.
+title: "Kelas PrintDocument"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Kelas System.Drawing.Printing.PrintDocument. Mendefinisikan objek yang dapat digunakan kembali yang mengirimkan output ke printer saat mencetak dari aplikasi Windows Forms."
 type: docs
-weight: 970
+weight: 930
 url: /id/net/system.drawing.printing/printdocument/
 ---
 ## PrintDocument class
 
-Menentukan objek yang dapat digunakan kembali yang mengirimkan keluaran ke printer, saat mencetak dari aplikasi Windows Forms.
+Mendefinisikan objek yang dapat digunakan kembali yang mengirim output ke printer, saat mencetak dari aplikasi Windows Forms.
 
 ```csharp
 public class PrintDocument : Component
@@ -16,17 +16,17 @@ public class PrintDocument : Component
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Description |
 | --- | --- |
 | [PrintDocument](printdocument/)() | Konstruktor default. |
 
-### Perkataan
+## Catatan
 
-Belum diterapkan. Setiap panggilan akan menaikkanNotImplementedException.
+Belum diimplementasikan. Setiap pemanggilan akan menghasilkan NotImplementedException.
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [System.Drawing.Printing](../../system.drawing.printing/)
-* perakitan [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

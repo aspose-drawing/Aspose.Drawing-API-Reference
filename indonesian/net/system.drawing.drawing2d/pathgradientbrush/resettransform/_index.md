@@ -1,23 +1,23 @@
 ---
-title: PathGradientBrush.ResetTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: PathGradientBrush metode. MeresetTransform properti ke identitas.
+title: "PathGradientBrush.ResetTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode PathGradientBrush. Mengatur ulang properti Transform menjadi identitas"
 type: docs
 weight: 130
 url: /id/net/system.drawing.drawing2d/pathgradientbrush/resettransform/
 ---
 ## PathGradientBrush.ResetTransform method
 
-MeresetTransform properti ke identitas.
+Mengatur ulang properti Transform ke identitas.
 
 ```csharp
 public void ResetTransform()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PathGradientBrush](../)
-* ruang nama [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

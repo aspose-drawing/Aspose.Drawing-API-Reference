@@ -1,27 +1,27 @@
 ---
-title: SizeF.ToString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: SizeF metode. Mengubah atribut iniSizeF ke string yang dapat dibaca manusia.
+title: "SizeF.ToString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode SizeF. Mengonversi atribut SizeF ini menjadi string yang dapat dibaca manusia"
 type: docs
 weight: 120
 url: /id/net/system.drawing/sizef/tostring/
 ---
 ## SizeF.ToString method
 
-Mengubah atribut ini[`SizeF`](../) ke string yang dapat dibaca manusia.
+Mengonversi atribut [`SizeF`](../) ini menjadi string yang dapat dibaca manusia.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Metode ini mengembalikan presentasi yang dapat dibaca manusia dari objek ini..
 
-### Lihat juga
+### Lihat Juga
 
 * struct [SizeF](../)
-* ruang nama [System.Drawing](../../sizef/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.DpiY
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: MetafileHeader Properti. Mendapat resolusi vertikal dalam titik per inci terkaitMetafile .
+title: "MetafileHeader.DpiY"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti MetafileHeader. Mendapatkan resolusi vertikal dalam dot per inci dari Metafile yang terkait"
 type: docs
 weight: 30
 url: /id/net/system.drawing.imaging/metafileheader/dpiy/
 ---
 ## MetafileHeader.DpiY property
 
-Mendapat resolusi vertikal, dalam titik per inci, terkait[`Metafile`](../../metafile/) .
+Mendapatkan resolusi vertikal, dalam dot per inci, dari [`Metafile`](../../metafile/) yang terkait.
 
 ```csharp
 public float DpiY { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MetafileHeader](../)
-* ruang nama [System.Drawing.Imaging](../../metafileheader/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

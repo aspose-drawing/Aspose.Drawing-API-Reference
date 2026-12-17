@@ -1,51 +1,51 @@
 ---
-title: TextureBrush.MultiplyTransform
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: TextureBrush metode. MengalikanMatrix objek yang mewakili transformasi geometris lokal iniTextureBrush objek dengan yang ditentukanMatrix objek dengan menambahkan yang ditentukanMatrix objek.
+title: "TextureBrush.MultiplyTransform"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode TextureBrush. Mengalikan objek Matrix yang mewakili transformasi geometrik lokal dari objek TextureBrush ini dengan objek Matrix yang ditentukan dengan menambahkan objek Matrix yang ditentukan di awal."
 type: docs
 weight: 60
 url: /id/net/system.drawing/texturebrush/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-MengalikanMatrix objek yang mewakili transformasi geometris lokal iniTextureBrush objek dengan yang ditentukanMatrix objek dengan menambahkan yang ditentukanMatrix objek.
+Mengalikan objek Matrix yang mewakili transformasi geometris lokal dari objek TextureBrush ini dengan objek Matrix yang ditentukan dengan menambahkan objek Matrix yang ditentukan di depan.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | ItuMatrix objek yang digunakan untuk mengalikan transformasi geometris. |
+| matrix | Matrix | Objek Matrix yang digunakan untuk mengalikan transformasi geometrik. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-MengalikanMatrix objek yang mewakili transformasi geometris lokal iniTextureBrush objek dengan yang ditentukanMatrix objek dalam urutan yang ditentukan.
+Mengalikan objek Matrix yang mewakili transformasi geometris lokal dari objek TextureBrush ini dengan objek Matrix yang ditentukan dalam urutan yang ditentukan.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| matrix | Matrix | ItuMatrix objek yang digunakan untuk mengalikan transformasi geometris. |
-| order | MatrixOrder | AMatrixOrder pencacahan yang menentukan urutan untuk mengalikan dua matriks. |
+| matrix | Matrix | Objek Matrix yang digunakan untuk mengalikan transformasi geometrik. |
+| urutan | MatrixOrder | Sebuah enumerasi MatrixOrder yang menentukan urutan pengalian kedua matriks. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* ruang nama [System.Drawing](../../texturebrush/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

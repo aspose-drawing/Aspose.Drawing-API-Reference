@@ -1,28 +1,28 @@
 ---
-title: EncoderParameters.Param
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: EncoderParameters Properti. Mendapat atau menetapkan arrayEncoderParameter objek.
+title: "EncoderParameters.Param"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti EncoderParameters. Mendapatkan atau mengatur sebuah array objek EncoderParameter."
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/encoderparameters/param/
 ---
 ## EncoderParameters.Param property
 
-Mendapat atau menetapkan arrayEncoderParameter objek.
+Mendapatkan atau mengatur sebuah array objek EncoderParameter.
 
 ```csharp
 public EncoderParameter[] Param { get; set; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Array dariEncoderParameter objek.
+Array objek EncoderParameter.
 
-### Lihat juga
+### Lihat Juga
 
 * class [EncoderParameter](../../encoderparameter/)
 * class [EncoderParameters](../)
-* ruang nama [System.Drawing.Imaging](../../encoderparameters/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 

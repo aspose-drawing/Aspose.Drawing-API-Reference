@@ -1,32 +1,32 @@
 ---
-title: CharacterRange.op_Inequality
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: CharacterRange metode. Membandingkan duaCharacterRange objek. Mendapat nilai yang menunjukkan apakah nilai Pertama atau Panjang dari keduanyaCharacterRange objek tidak sama.
+title: "CharacterRange.op_Inequality"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode CharacterRange. Membandingkan dua objek CharacterRange. Mengembalikan nilai yang menunjukkan apakah nilai First atau Length dari kedua objek CharacterRange tidak sama."
 type: docs
 weight: 70
 url: /id/net/system.drawing/characterrange/op_inequality/
 ---
 ## CharacterRange Inequality operator
 
-Membandingkan duaCharacterRange objek. Mendapat nilai yang menunjukkan apakah nilai Pertama atau Panjang dari keduanyaCharacterRange objek tidak sama.
+Membandingkan dua objek CharacterRange. Mengembalikan nilai yang menunjukkan apakah nilai First atau Length dari kedua objek CharacterRange tersebut tidak sama.
 
 ```csharp
 public static bool operator !=(CharacterRange cr1, CharacterRange cr2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Description |
 | --- | --- | --- |
-| cr1 | CharacterRange | ACharacterRange untuk membandingkan ketidaksetaraan. |
-| cr2 | CharacterRange | ACharacterRange untuk membandingkan ketidaksetaraan. |
+| cr1 | CharacterRange | Sebuah CharacterRange untuk dibandingkan ketidaksamaan. |
+| cr2 | CharacterRange | Sebuah CharacterRange untuk dibandingkan ketidaksamaan. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-`BENAR` untuk menunjukkan nilai First atau Length dari dua objek CharacterRange berbeda; jika tidak,`PALSU` .
+`true` untuk menunjukkan bahwa nilai First atau Length dari dua objek CharacterRange berbeda; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [CharacterRange](../)
-* ruang nama [System.Drawing](../../characterrange/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

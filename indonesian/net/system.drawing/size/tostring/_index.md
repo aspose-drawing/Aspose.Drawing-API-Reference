@@ -1,27 +1,27 @@
 ---
-title: Size.ToString
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Size metode. Mengubah atribut iniSize ke string yang dapat dibaca manusia.
+title: "Size.ToString"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Metode Size. Mengonversi atribut Size ini menjadi string yang dapat dibaca manusia"
 type: docs
 weight: 130
 url: /id/net/system.drawing/size/tostring/
 ---
 ## Size.ToString method
 
-Mengubah atribut ini[`Size`](../) ke string yang dapat dibaca manusia.
+Mengonversi atribut [`Size`](../) ini menjadi string yang dapat dibaca manusia.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Metode ini mengembalikan presentasi yang dapat dibaca manusia dari objek ini..
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Size](../)
-* ruang nama [System.Drawing](../../size/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

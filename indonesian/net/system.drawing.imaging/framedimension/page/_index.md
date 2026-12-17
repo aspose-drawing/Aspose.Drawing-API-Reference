@@ -1,7 +1,7 @@
 ---
-title: FrameDimension.Page
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: FrameDimension Properti. Mendapatkan dimensi halaman.
+title: "FrameDimension.Page"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti FrameDimension. Mendapatkan dimensi halaman"
 type: docs
 weight: 20
 url: /id/net/system.drawing.imaging/framedimension/page/
@@ -14,10 +14,10 @@ Mendapatkan dimensi halaman.
 public static FrameDimension Page { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [FrameDimension](../)
-* ruang nama [System.Drawing.Imaging](../../framedimension/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

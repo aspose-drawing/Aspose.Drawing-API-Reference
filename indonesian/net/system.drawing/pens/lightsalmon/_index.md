@@ -1,28 +1,28 @@
 ---
-title: Pens.LightSalmon
-second_title: Aspose.Drawing untuk Referensi .NET API
-description: Pens Properti. Mendapat salmon ringanPen .
+title: "Pens.LightSalmon"
+second_title: "Referensi API Aspose.Drawing untuk .NET"
+description: "Properti Pens. Mendapatkan Pen salmon muda."
 type: docs
 weight: 710
 url: /id/net/system.drawing/pens/lightsalmon/
 ---
 ## Pens.LightSalmon property
 
-Mendapat salmon ringanPen .
+Mendapatkan Pen light salmon.
 
 ```csharp
 public static Pen LightSalmon { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Salmon ringanPen .
+Pen salmon muda.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* ruang nama [System.Drawing](../../pens/)
-* perakitan [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 
