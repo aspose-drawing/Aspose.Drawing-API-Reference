@@ -1,27 +1,27 @@
 ---
-title: SizeF.GetHashCode
-second_title: .NET API 참조용 Aspose.Drawing
-description: SizeF 방법. 이에 대한 해시 코드를 반환합니다.SizeF 구조.
+title: "SizeF.GetHashCode"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SizeF 메서드. 이 SizeF 구조에 대한 해시 코드를 반환합니다."
 type: docs
 weight: 90
 url: /ko/net/system.drawing/sizef/gethashcode/
 ---
 ## SizeF.GetHashCode method
 
-이에 대한 해시 코드를 반환합니다.SizeF 구조.
+이 SizeF 구조체에 대한 해시 코드를 반환합니다.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### 반환 값
+### Return Value
 
-이에 대한 해시 값을 지정하는 정수 값SizeF 구조.
+이 SizeF 구조에 대한 해시 값을 지정하는 정수 값입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../)
-* 네임스페이스 [System.Drawing](../../sizef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

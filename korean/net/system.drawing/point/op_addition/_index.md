@@ -1,33 +1,33 @@
 ---
-title: Point.op_Addition
-second_title: .NET API 참조용 Aspose.Drawing
-description: Point 방법. 번역Point 주어진Size .
+title: "Point.op_Addition"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Point 메서드. 주어진 Size만큼 Point를 이동시킵니다."
 type: docs
 weight: 150
 url: /ko/net/system.drawing/point/op_addition/
 ---
 ## Point Addition operator
 
-번역[`Point`](../) 주어진[`Size`](../../size/) .
+`[`Point`](../)`를 주어진 [`Size`](../../size/)만큼 이동시킵니다.
 
 ```csharp
 public static Point operator +(Point pt, Size sz)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pt | Point | 그만큼[`Point`](../) 추가합니다. |
-| sz | Size | 그만큼[`Size`](../../size/) 추가하다 |
+| pt | Point | 추가할 [`Point`](../). |
+| sz | Size | 추가할 [`Size`](../../size/) |
 
-### 반환 값
+### Return Value
 
-그만큼[`Point`](../) 그것은 더하기 연산의 결과입니다.
+덧셈 연산 결과인 [`Point`](../).
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Navy
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 해군을 얻는다Pen .
+title: "Pens.Navy"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 네이비 Pen을 가져옵니다."
 type: docs
 weight: 960
 url: /ko/net/system.drawing/pens/navy/
 ---
 ## Pens.Navy property
 
-해군을 얻는다Pen .
+네이비 펜을 가져옵니다.
 
 ```csharp
 public static Pen Navy { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-네이비Pen .
+네이비 Pen입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

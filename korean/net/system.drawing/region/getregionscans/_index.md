@@ -1,33 +1,33 @@
 ---
-title: Region.GetRegionScans
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 배열을 반환합니다.RectangleF 이를 근사한 구조Region 지정된 매트릭스 변환이 적용된 후.
+title: "Region.GetRegionScans"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 지정된 매트릭스 변환이 적용된 후 이 Region을 근사하는 RectangleF 구조체 배열을 반환합니다."
 type: docs
 weight: 90
 url: /ko/net/system.drawing/region/getregionscans/
 ---
 ## Region.GetRegionScans method
 
-배열을 반환합니다.RectangleF 이를 근사한 구조Region 지정된 매트릭스 변환이 적용된 후.
+지정된 행렬 변환이 적용된 후 이 Region을 근사하는 RectangleF 구조 배열을 반환합니다.
 
 ```csharp
 public RectangleF[] GetRegionScans(Matrix matrix)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | ㅏMatrix 영역에 적용할 기하학적 변환을 나타냅니다. |
+| matrix | Matrix | Region에 적용할 기하학적 변환을 나타내는 Matrix입니다. |
 
-### 반환 값
+### Return Value
 
-배열RectangleF 이를 근사한 구조Region 지정된 행렬 변환이 적용된 후.
+지정된 매트릭스 변환이 적용된 후 이 Region을 근사하는 RectangleF 구조체 배열입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../rectanglef/)
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

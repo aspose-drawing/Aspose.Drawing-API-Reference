@@ -1,27 +1,27 @@
 ---
-title: FontFamily.Name
-second_title: .NET API 참조용 Aspose.Drawing
-description: FontFamily 재산. 이 이름을 가져옵니다.FontFamily .
+title: "FontFamily.Name"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FontFamily 속성. 이 FontFamily의 이름을 가져옵니다"
 type: docs
 weight: 50
 url: /ko/net/system.drawing/fontfamily/name/
 ---
 ## FontFamily.Name property
 
-이 이름을 가져옵니다.FontFamily .
+이 FontFamily의 이름을 가져옵니다.
 
 ```csharp
 public string Name { get; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏString 이 이름을 나타내는FontFamily.
+이 FontFamily의 이름을 나타내는 문자열입니다.
 
-### 또한보십시오
+### See Also
 
 * class [FontFamily](../)
-* 네임스페이스 [System.Drawing](../../fontfamily/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

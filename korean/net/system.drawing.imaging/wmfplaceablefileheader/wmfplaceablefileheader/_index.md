@@ -1,7 +1,7 @@
 ---
-title: WmfPlaceableFileHeader.WmfPlaceableFileHeader
-second_title: .NET API 참조용 Aspose.Drawing
-description: WmfPlaceableFileHeader 건설자. 기본 생성자입니다.
+title: "WmfPlaceableFileHeader.WmfPlaceableFileHeader"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "WmfPlaceableFileHeader constructor. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.imaging/wmfplaceablefileheader/wmfplaceablefileheader/
@@ -14,10 +14,10 @@ url: /ko/net/system.drawing.imaging/wmfplaceablefileheader/wmfplaceablefileheade
 public WmfPlaceableFileHeader()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [WmfPlaceableFileHeader](../)
-* 네임스페이스 [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

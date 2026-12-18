@@ -1,28 +1,28 @@
 ---
-title: Pens.NavajoWhite
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 나바호 화이트 가져오기Pen .
+title: "Pens.NavajoWhite"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 그 나바호 화이트 Pen을 가져옵니다"
 type: docs
 weight: 950
 url: /ko/net/system.drawing/pens/navajowhite/
 ---
 ## Pens.NavajoWhite property
 
-나바호 화이트 가져오기Pen .
+나바호 화이트 펜을 가져옵니다.
 
 ```csharp
 public static Pen NavajoWhite { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-나바호 화이트Pen .
+그 나바호 화이트 Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

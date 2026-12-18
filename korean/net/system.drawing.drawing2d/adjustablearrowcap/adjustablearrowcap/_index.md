@@ -1,50 +1,50 @@
 ---
-title: AdjustableArrowCap.AdjustableArrowCap
-second_title: .NET API 참조용 Aspose.Drawing
-description: AdjustableArrowCap 건설자. 의 새 인스턴스를 초기화합니다.AdjustableArrowCap 클래스.
+title: "AdjustableArrowCap.AdjustableArrowCap"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "AdjustableArrowCap 생성자. AdjustableArrowCap 클래스의 새 인스턴스를 초기화합니다"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.drawing2d/adjustablearrowcap/adjustablearrowcap/
 ---
 ## AdjustableArrowCap(float, float) {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`AdjustableArrowCap`](../) 클래스.
+`[`AdjustableArrowCap`](../)` 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public AdjustableArrowCap(float width, float height)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| width | Single | 화살표의 너비입니다. |
-| height | Single | 화살표의 높이입니다. |
+| 너비 | Single | 화살표의 너비입니다. |
+| 높이 | Single | 화살표의 높이입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [AdjustableArrowCap](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AdjustableArrowCap(float, float, bool) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`AdjustableArrowCap`](../) 클래스.
+`[`AdjustableArrowCap`](../)` 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public AdjustableArrowCap(float width, float height, bool isFilled)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| width | Single | 화살표의 너비입니다. |
-| height | Single | 화살표의 높이입니다. |
-| isFilled | Boolean | 화살표 캡을 채우려면 true이고, 그렇지 않으면 false입니다. 그렇지 않으면 거짓입니다. |
+| 너비 | Single | 화살표의 너비입니다. |
+| 높이 | Single | 화살표의 높이입니다. |
+| isFilled | Boolean | 화살표 캡을 채우려면 true; 그렇지 않으면 false. |
 
-### 또한보십시오
+### See Also
 
 * class [AdjustableArrowCap](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

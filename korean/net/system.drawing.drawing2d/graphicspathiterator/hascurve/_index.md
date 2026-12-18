@@ -1,27 +1,27 @@
 ---
-title: GraphicsPathIterator.HasCurve
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPathIterator 방법. 이 경로와 관련된 경로가GraphicsPathIterator 곡선을 포함합니다.
+title: "GraphicsPathIterator.HasCurve"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPathIterator 메서드. 이 GraphicsPathIterator와 연결된 경로에 곡선이 포함되어 있는지 여부를 나타냅니다."
 type: docs
 weight: 70
 url: /ko/net/system.drawing.drawing2d/graphicspathiterator/hascurve/
 ---
 ## GraphicsPathIterator.HasCurve method
 
-이 경로와 관련된 경로가[`GraphicsPathIterator`](../) 곡선을 포함합니다.
+이 [`GraphicsPathIterator`](../)와 연결된 경로에 곡선이 포함되어 있는지 여부를 나타냅니다.
 
 ```csharp
 public bool HasCurve()
 ```
 
-### 반환 값
+### Return Value
 
-이 메서드는 현재 하위 경로에 곡선이 포함되어 있으면 true를 반환합니다. 그렇지 않으면 거짓입니다.
+현재 서브패스에 곡선이 포함되어 있으면 이 메서드는 true를 반환하고, 그렇지 않으면 false를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsPathIterator](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

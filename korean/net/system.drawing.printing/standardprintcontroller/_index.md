@@ -1,9 +1,9 @@
 ---
-title: Class StandardPrintController
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.Printing.StandardPrintController 수업. 프린터에 정보를 보내는 인쇄 컨트롤러를 지정합니다.
+title: "클래스 StandardPrintController"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.Printing.StandardPrintController 클래스. 프린터에 정보를 전송하는 인쇄 컨트롤러를 지정합니다."
 type: docs
-weight: 1030
+weight: 990
 url: /ko/net/system.drawing.printing/standardprintcontroller/
 ---
 ## StandardPrintController class
@@ -14,15 +14,15 @@ url: /ko/net/system.drawing.printing/standardprintcontroller/
 public class StandardPrintController
 ```
 
-## 생성자
+## Constructors
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
 | [StandardPrintController](standardprintcontroller/)() | 기본 생성자입니다. |
 
-### 또한보십시오
+### See Also
 
-* 네임스페이스 [System.Drawing.Printing](../../system.drawing.printing/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

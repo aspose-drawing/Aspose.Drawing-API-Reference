@@ -1,27 +1,27 @@
 ---
-title: Region.Clone
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 이것의 정확한 복사본을 만듭니다.Region .
+title: "Region.Clone"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 이 Region의 정확한 복사본을 생성합니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/region/clone/
 ---
 ## Region.Clone method
 
-이것의 정확한 복사본을 만듭니다.Region .
+이 Region의 정확한 복사본을 생성합니다.
 
 ```csharp
 public Region Clone()
 ```
 
-### 반환 값
+### Return Value
 
-그만큼Region 이 메서드가 만드는 것입니다.
+이 메서드가 생성하는 Region입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

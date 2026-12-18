@@ -1,7 +1,7 @@
 ---
-title: PathData.PathData
-second_title: .NET API 참조용 Aspose.Drawing
-description: PathData 건설자. 기본 생성자입니다.
+title: "PathData.PathData"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PathData 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.drawing2d/pathdata/pathdata/
@@ -14,10 +14,10 @@ url: /ko/net/system.drawing.drawing2d/pathdata/pathdata/
 public PathData()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [PathData](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathdata/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

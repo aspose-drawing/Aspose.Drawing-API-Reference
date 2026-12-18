@@ -1,7 +1,7 @@
 ---
-title: AdjustableArrowCap.Width
-second_title: .NET API 참조용 Aspose.Drawing
-description: AdjustableArrowCap 재산. 화살표 캡의 너비를 가져오거나 설정합니다.
+title: "AdjustableArrowCap.Width"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "AdjustableArrowCap 속성. 화살표 캡의 너비를 가져오거나 설정합니다"
 type: docs
 weight: 50
 url: /ko/net/system.drawing.drawing2d/adjustablearrowcap/width/
@@ -14,14 +14,14 @@ url: /ko/net/system.drawing.drawing2d/adjustablearrowcap/width/
 public float Width { get; set; }
 ```
 
-### 자산 가치
+### Property Value
 
-화살표 캡의 너비(단위).
+화살표 캡의 너비(단위)입니다.
 
-### 또한보십시오
+### See Also
 
 * class [AdjustableArrowCap](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

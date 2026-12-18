@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.EmfPlusHeaderSize
-second_title: .NET API 참조용 Aspose.Drawing
-description: MetafileHeader 재산. 향상된 메타파일과 헤더 파일의 크기바이트를 가져옵니다.
+title: "MetafileHeader.EmfPlusHeaderSize"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "MetafileHeader 속성. 향상 메타파일 플러스 헤더 파일의 크기를 바이트 단위로 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing.imaging/metafileheader/emfplusheadersize/
 ---
 ## MetafileHeader.EmfPlusHeaderSize property
 
-향상된 메타파일과 헤더 파일의 크기(바이트)를 가져옵니다.
+향상된 메타파일 플러스 헤더 파일의 크기(바이트)를 가져옵니다.
 
 ```csharp
 public int EmfPlusHeaderSize { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [MetafileHeader](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafileheader/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

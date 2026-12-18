@@ -1,27 +1,27 @@
 ---
-title: ImageFormat.ImageFormat
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageFormat 건설자. 의 새 인스턴스를 초기화합니다.ImageFormat 지정된 클래스를 사용하여Guid 구조.
+title: "ImageFormat.ImageFormat"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageFormat 생성자. 지정된 Guid 구조를 사용하여 ImageFormat 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing.imaging/imageformat/imageformat/
 ---
 ## ImageFormat constructor
 
-의 새 인스턴스를 초기화합니다.[`ImageFormat`](../) 지정된 클래스를 사용하여Guid 구조.
+지정된 Guid 구조를 사용하여 [`ImageFormat`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public ImageFormat(Guid guid)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| guid | Guid | 그만큼Guid특정 이미지 형식을 지정하는 구조입니다. |
+| guid | Guid | 특정 이미지 형식을 지정하는 Guid 구조입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [ImageFormat](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageformat/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

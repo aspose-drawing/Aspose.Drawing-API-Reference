@@ -1,51 +1,51 @@
 ---
-title: Graphics.MultiplyTransform
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 이것의 세계 변환을 곱합니다.Graphics 그리고 지정Matrix .
+title: "Graphics.MultiplyTransform"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 이 Graphics의 월드 변환에 Matrix를 곱합니다."
 type: docs
 weight: 630
 url: /ko/net/system.drawing/graphics/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-이것의 세계 변환을 곱합니다.Graphics 그리고 지정Matrix .
+이 `Graphics`의 세계 변환에 지정된 Matrix를 곱합니다.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | 4x4Matrix 세상의 변화를 배가시키는 것. |
+| matrix | Matrix | 월드 변환에 곱해지는 4x4 Matrix. |
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-이것의 세계 변환을 곱합니다.Graphics 그리고 specified 는Matrix 지정된 order.
+이 `Graphics`의 세계 변환에 지정된 Matrix를 지정된 순서대로 곱합니다.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | 4x4Matrix 세상의 변화를 배가시키는 것. |
-| order | MatrixOrder | 회원MatrixOrder 곱셈의 순서를 결정하는 열거형. |
+| matrix | Matrix | 월드 변환에 곱해지는 4x4 Matrix. |
+| order | MatrixOrder | 곱셈 순서를 결정하는 MatrixOrder 열거형의 멤버. |
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Graphics.ResetTransform
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 이 세계 변환 매트릭스를 재설정합니다.Graphics 항등 행렬로.
+title: "Graphics.ResetTransform"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 이 Graphics의 세계 변환 행렬을 단위 행렬로 재설정합니다."
 type: docs
 weight: 660
 url: /ko/net/system.drawing/graphics/resettransform/
 ---
 ## Graphics.ResetTransform method
 
-이 세계 변환 매트릭스를 재설정합니다.Graphics 항등 행렬로.
+이 `Graphics`의 세계 변환 행렬을 단위 행렬로 재설정합니다.
 
 ```csharp
 public void ResetTransform()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

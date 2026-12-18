@@ -1,43 +1,43 @@
 ---
-title: Class PrivateFontCollection
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.Text.PrivateFontCollection 수업. 클라이언트 응용 프로그램에서 제공하는 글꼴 파일에서 빌드된 글꼴 모음 모음을 제공합니다.
+title: "클래스 PrivateFontCollection"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.Text.PrivateFontCollection 클래스. 클라이언트 애플리케이션에서 제공하는 폰트 파일로 만든 글꼴 패밀리 컬렉션을 제공합니다."
 type: docs
-weight: 1240
+weight: 1190
 url: /ko/net/system.drawing.text/privatefontcollection/
 ---
 ## PrivateFontCollection class
 
-클라이언트 응용 프로그램에서 제공하는 글꼴 파일에서 빌드된 글꼴 모음 모음을 제공합니다.
+클라이언트 애플리케이션에서 제공하는 폰트 파일로 만든 폰트 패밀리 컬렉션을 제공합니다.
 
 ```csharp
 public sealed class PrivateFontCollection : FontCollection
 ```
 
-## 생성자
+## Constructors
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [PrivateFontCollection](privatefontcollection/)() | 의 새 인스턴스를 초기화합니다.`PrivateFontCollection` 클래스. |
+| [PrivateFontCollection](privatefontcollection/)() | 기본 생성자입니다. |
 
-## 속성
+## Properties
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | 배열을 가져옵니다.FontFamily 이것과 관련된 객체FontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | 이 FontCollection과 연결된 FontFamily 객체 배열을 가져옵니다. |
 
-## 행동 양식
+## 메서드
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | 지정된 파일의 글꼴을 여기에 추가합니다.PrivateFontCollection . |
-| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | 시스템 메모리에 포함된 글꼴을 여기에 추가합니다.PrivateFontCollection . |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | 이에서 사용하는 모든 리소스를 해제합니다.FontCollection . |
+| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | 지정된 파일에서 폰트를 가져와 이 PrivateFontCollection에 추가합니다. |
+| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | 시스템 메모리에 포함된 폰트를 이 PrivateFontCollection에 추가합니다. |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | 이 FontCollection이 사용한 모든 리소스를 해제합니다. |
 
-### 또한보십시오
+### See Also
 
 * class [FontCollection](../fontcollection/)
-* 네임스페이스 [System.Drawing.Text](../../system.drawing.text/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

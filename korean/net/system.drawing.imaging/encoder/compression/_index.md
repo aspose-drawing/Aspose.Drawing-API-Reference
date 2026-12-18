@@ -1,23 +1,23 @@
 ---
-title: Encoder.Compression
-second_title: .NET API 참조용 Aspose.Drawing
-description: Encoder 필드. 안Encoder compression 매개변수 category. 에 대한 전역 고유 식별자로 초기화되는 개체
+title: "Encoder.Compression"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Encoder 필드. 전역 고유 식별자로 초기화된 Encoder 객체이며, 압축 매개변수 카테고리를 지정합니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing.imaging/encoder/compression/
 ---
 ## Encoder.Compression field
 
-안Encoder compression 매개변수 category. 에 대한 전역 고유 식별자로 초기화되는 개체
+압축 매개변수 카테고리의 전역 고유 식별자로 초기화된 Encoder 객체입니다.
 
 ```csharp
 public static readonly Encoder Compression;
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Encoder](../)
-* 네임스페이스 [System.Drawing.Imaging](../../encoder/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

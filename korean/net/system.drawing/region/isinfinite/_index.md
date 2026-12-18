@@ -1,32 +1,32 @@
 ---
-title: Region.IsInfinite
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 이 여부를 테스트합니다.Region 지정된 도면 표면에 무한한 내부가 있습니다.
+title: "Region.IsInfinite"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 지정된 그리기 표면에서 이 Region이 무한한 내부를 가지고 있는지 테스트합니다."
 type: docs
 weight: 120
 url: /ko/net/system.drawing/region/isinfinite/
 ---
 ## Region.IsInfinite method
 
-이 여부를 테스트합니다.Region 지정된 도면 표면에 무한한 내부가 있습니다.
+지정된 그리기 표면에서 이 Region이 내부가 무한한지 테스트합니다.
 
 ```csharp
 public bool IsInfinite(Graphics g)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| g | Graphics | ㅏGraphics 그리기 표면을 나타냅니다. |
+| g | Graphics | 그리기 표면을 나타내는 Graphics. |
 
-### 반환 값
+### Return Value
 
-사실이라면 이것의 내부Region 변환 associated 가*g* 은 적용되다; 그렇지 않으면 거짓입니다.
+*g*와 연관된 변환이 적용될 때 이 Region의 내부가 무한하면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

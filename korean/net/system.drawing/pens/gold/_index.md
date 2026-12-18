@@ -1,28 +1,28 @@
 ---
-title: Pens.Gold
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 금을 얻습니다Pen .
+title: "Pens.Gold"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 그 금색 Pen을 가져옵니다"
 type: docs
 weight: 490
 url: /ko/net/system.drawing/pens/gold/
 ---
 ## Pens.Gold property
 
-금을 얻습니다Pen .
+골드 Pen을 가져옵니다.
 
 ```csharp
 public static Pen Gold { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-금Pen .
+그 금색 Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

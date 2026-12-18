@@ -1,51 +1,51 @@
 ---
-title: LinearGradientBrush.MultiplyTransform
-second_title: .NET API 참조용 Aspose.Drawing
-description: LinearGradientBrush 방법. 곱하기Matrix 이것은 이것의 지역 기하학 transform 를 나타냅니다.LinearGradientBrush 지정된Matrix prepending 지정된Matrix .
+title: "LinearGradientBrush.MultiplyTransform"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "LinearGradientBrush 메서드. 지정된 Matrix를 앞에 추가하여 이 LinearGradientBrush의 로컬 기하 변환을 나타내는 Matrix에 지정된 Matrix를 곱합니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing.drawing2d/lineargradientbrush/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-곱하기Matrix 이것은 이것의 지역 기하학 transform 를 나타냅니다.LinearGradientBrush 지정된Matrix prepending 지정된Matrix .
+지정된 Matrix를 앞에 추가하여 이 LinearGradientBrush의 로컬 기하 변환을 나타내는 Matrix에 지정된 Matrix를 곱합니다.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | 그만큼Matrix 기하 변환을 곱합니다. |
+| matrix | Matrix | 기하 변환에 곱할 Matrix. |
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../../matrix/)
 * class [LinearGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-곱하기Matrix 이것은 이것의 지역 기하학 transform 를 나타냅니다.LinearGradientBrush 지정된Matrix 지정된 order.
+지정된 순서대로 지정된 Matrix를 사용하여 이 LinearGradientBrush의 로컬 기하 변환을 나타내는 Matrix에 곱합니다.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | 그만큼Matrix 기하 변환을 곱합니다. |
-| order | MatrixOrder | ㅏMatrixOrder 두 행렬을 곱할 순서를 지정합니다. |
+| matrix | Matrix | 기하 변환에 곱할 Matrix. |
+| order | MatrixOrder | 두 매트릭스를 곱하는 순서를 지정하는 MatrixOrder. |
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../../matrix/)
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

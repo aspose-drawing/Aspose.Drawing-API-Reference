@@ -1,27 +1,27 @@
 ---
-title: RectangleF.ToString
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 방법. 이것의 속성을 변환합니다.Rectangle 사람이 읽을 수 있는 string.
+title: "RectangleF.ToString"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 메서드. 이 Rectangle의 속성을 사람이 읽을 수 있는 문자열로 변환합니다"
 type: docs
 weight: 230
 url: /ko/net/system.drawing/rectanglef/tostring/
 ---
 ## RectangleF.ToString method
 
-이것의 속성을 변환합니다.[`Rectangle`](../../rectangle/) 사람이 읽을 수 있는 string.
+이 [`Rectangle`](../../rectangle/)의 속성을 사람이 읽을 수 있는 문자열로 변환합니다.
 
 ```csharp
 public override string ToString()
 ```
 
-### 반환 값
+### Return Value
 
-이 메서드는 이 개체의 사람이 읽을 수 있는 프레젠테이션을 반환합니다..
+이 메서드는 이 객체의 사람이 읽을 수 있는 표현을 반환합니다..
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Metered.SetMeteredKey
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metered 방법. 측정된 공개 및 개인 키를 설정합니다
+title: "Metered.SetMeteredKey"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metered 메서드. 계량된 공개 키와 개인 키를 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.drawing/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-측정된 공개 및 개인 키를 설정합니다
+메터링 공개 키와 개인 키를 설정합니다
 
 ```csharp
 public void SetMeteredKey(string publicKey, string privateKey)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
 | publicKey | String | 공개 키 |
 | privateKey | String | 개인 키 |
 
-### 또한보십시오
+### See Also
 
 * class [Metered](../)
-* 네임스페이스 [Aspose.Drawing](../../metered/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

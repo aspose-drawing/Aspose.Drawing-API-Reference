@@ -1,31 +1,31 @@
 ---
-title: Graphics.FromHwnd
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 새로 만들기Graphics 지정된 핸들에서 window. 로
+title: "Graphics.FromHwnd"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 지정된 핸들을 사용하여 새 Graphics를 창에 생성합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing/graphics/fromhwnd/
 ---
 ## Graphics.FromHwnd method
 
-새로 만들기Graphics 지정된 핸들에서 window. 로
+지정된 창 핸들에서 새 Graphics를 생성합니다.
 
 ```csharp
 public static Graphics FromHwnd(IntPtr hwnd)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
 | hwnd | IntPtr | 창에 대한 핸들. |
 
-### 반환 값
+### Return Value
 
-이 메소드는 새로운Graphics 지정된 창 핸들에 대해.
+이 메서드는 지정된 창 핸들에 대한 새 Graphics를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

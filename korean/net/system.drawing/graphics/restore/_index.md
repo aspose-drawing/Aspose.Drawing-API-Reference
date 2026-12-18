@@ -1,28 +1,28 @@
 ---
-title: Graphics.Restore
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 이 상태를 복원합니다.Graphics 로 표현되는 상태로GraphicsState .
+title: "Graphics.Restore"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 이 Graphics의 상태를 GraphicsState가 나타내는 상태로 복원합니다."
 type: docs
 weight: 670
 url: /ko/net/system.drawing/graphics/restore/
 ---
 ## Graphics.Restore method
 
-이 상태를 복원합니다.[`Graphics`](../) 로 표현되는 상태로[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+이 [`Graphics`](../)의 상태를 [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/)가 나타내는 상태로 복원합니다.
 
 ```csharp
 public void Restore(GraphicsState gstate)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| gstate | GraphicsState | 지스테이트. |
+| gstate | GraphicsState | 그 gstate. |
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

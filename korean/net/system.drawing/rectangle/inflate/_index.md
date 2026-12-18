@@ -1,75 +1,75 @@
 ---
-title: Rectangle.Inflate
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 방법. 생성Rectangle 지정된 금액만큼 부풀려집니다.
+title: "Rectangle.Inflate"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 메서드. 지정된 양만큼 확장된 Rectangle을 생성합니다"
 type: docs
 weight: 50
 url: /ko/net/system.drawing/rectangle/inflate/
 ---
 ## Inflate(Rectangle, int, int)
 
-생성[`Rectangle`](../) 지정된 금액만큼 부풀려집니다.
+지정된 양만큼 확장된 [`Rectangle`](../)을 생성합니다.
 
 ```csharp
 public static Rectangle Inflate(Rectangle rect, int x, int y)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | Rectangle | 부풀릴 직사각형. |
-| x | Int32 | 다음에 의해 지정된 직사각형을 확장할 양*rect* 수평으로. |
-| y | Int32 | 다음에 의해 지정된 직사각형을 확장할 양*rect* 수직으로. |
+| rect | Rectangle | 확장할 사각형. |
+| x | Int32 | 수평으로 *rect*에 의해 지정된 사각형을 확장하는 양. |
+| y | Int32 | 수직으로 *rect*에 의해 지정된 사각형을 확장하는 양. |
 
-### 반환 값
+### Return Value
 
-반환[`Rectangle`](../) 지정된 금액만큼 부풀려집니다.
+지정된 양만큼 확장된 [`Rectangle`](../)을 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(int, int) {#inflate}
 
-확대Rectangle 지정된 금액만큼.
+이 Rectangle를 지정된 양만큼 확대합니다.
 
 ```csharp
 public void Inflate(int width, int height)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| width | Int32 | 이것을 팽창시키는 양Rectangle 수평으로. |
-| height | Int32 | 이것을 팽창시키는 양Rectangle 수직으로. |
+| 너비 | Int32 | 수평으로 이 Rectangle을 확장하는 양. |
+| 높이 | Int32 | 수직으로 이 Rectangle을 확장하는 양. |
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(Size) {#inflate_1}
 
-확대Rectangle 지정된 금액만큼.
+이 Rectangle를 지정된 양만큼 확대합니다.
 
 ```csharp
 public void Inflate(Size size)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| size | Size | 이쪽을 부풀리는 사이즈Rectangle. |
+| 크기 | Size | 이 Rectangle을 확장할 크기. |
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

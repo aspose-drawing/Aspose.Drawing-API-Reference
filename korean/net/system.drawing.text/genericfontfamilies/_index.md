@@ -1,30 +1,30 @@
 ---
-title: Enum GenericFontFamilies
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.Text.GenericFontFamilies 열거형. 일반을 지정합니다.FontFamily object.
+title: "열거형 GenericFontFamilies"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.Text.GenericFontFamilies enum. 일반 FontFamily 개체를 지정합니다"
 type: docs
-weight: 1200
+weight: 1160
 url: /ko/net/system.drawing.text/genericfontfamilies/
 ---
 ## GenericFontFamilies enumeration
 
-일반을 지정합니다.FontFamily object.
+일반적인 FontFamily 개체를 지정합니다.
 
 ```csharp
 public enum GenericFontFamilies
 ```
 
-### 가치
+### 값
 
-| 이름 | 값 | 설명 |
+| Name | 값 | 설명 |
 | --- | --- | --- |
-| Serif | `0` | 일반적인 세리프FontFamily object. |
-| SansSerif | `1` | 일반적인 산세리프체FontFamily object. |
-| Monospace | `2` | 일반 모노스페이스FontFamily object. |
+| Serif | `0` | 일반 Serif FontFamily 객체. |
+| SansSerif | `1` | 일반 Sans Serif FontFamily 객체. |
+| Monospace | `2` | 일반 Monospace FontFamily 객체. |
 
-### 또한보십시오
+### See Also
 
-* 네임스페이스 [System.Drawing.Text](../../system.drawing.text/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

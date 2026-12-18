@@ -1,59 +1,59 @@
 ---
-title: PointF.Subtract
-second_title: .NET API 참조용 Aspose.Drawing
-description: PointF 방법. 번역PointF 주어진 부정에 의해Size .
+title: "PointF.Subtract"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PointF 메서드. 주어진 Size의 음수값으로 PointF를 변환합니다"
 type: docs
 weight: 40
 url: /ko/net/system.drawing/pointf/subtract/
 ---
 ## Subtract(PointF, Size) {#subtract}
 
-번역[`PointF`](../) 주어진 부정에 의해[`Size`](../../size/) .
+주어진 [`Size`](../../size/)의 음수값으로 [`PointF`](../)를 변환합니다.
 
 ```csharp
 public static PointF Subtract(PointF pt, Size sz)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pt | PointF | 그만큼[`PointF`](../) 번역하다. |
-| sz | Size | 그만큼[`Size`](../../size/) 좌표에서 변환할 숫자를 지정하는*pt*. |
+| pt | PointF | 변환할 [`PointF`](../). |
+| sz | Size | `*pt*`의 좌표에서 변환할 숫자를 지정하는 [`Size`](../../size/)입니다. |
 
-### 반환 값
+### Return Value
 
-번역된[`PointF`](../) .
+변환된 [`PointF`](../).
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* 네임스페이스 [System.Drawing](../../pointf/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Subtract(PointF, SizeF) {#subtract_1}
 
-번역[`PointF`](../) 주어진 부정에 의해[`Size`](../../size/) .
+주어진 [`Size`](../../size/)의 음수값으로 [`PointF`](../)를 변환합니다.
 
 ```csharp
 public static PointF Subtract(PointF pt, SizeF sz)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pt | PointF | 그만큼[`PointF`](../) 번역하다. |
-| sz | SizeF | 그만큼[`SizeF`](../../sizef/) 좌표에서 변환할 숫자를 지정하는*pt*. |
+| pt | PointF | 변환할 [`PointF`](../). |
+| sz | SizeF | `*pt*`의 좌표에서 변환할 숫자를 지정하는 [`SizeF`](../../sizef/)입니다. |
 
-### 반환 값
+### Return Value
 
-번역된[`PointF`](../) .
+변환된 [`PointF`](../).
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* 네임스페이스 [System.Drawing](../../pointf/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

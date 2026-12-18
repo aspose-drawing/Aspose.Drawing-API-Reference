@@ -1,33 +1,33 @@
 ---
-title: Point.Add
-second_title: .NET API 참조용 Aspose.Drawing
-description: Point 방법. 지정된 항목을 추가합니다.Size 지정된Point .
+title: "Point.Add"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Point 메서드. 지정된 Size를 지정된 Point에 추가합니다."
 type: docs
 weight: 30
 url: /ko/net/system.drawing/point/add/
 ---
 ## Point.Add method
 
-지정된 항목을 추가합니다.Size 지정된Point .
+지정된 Size를 지정된 Point에 추가합니다.
 
 ```csharp
 public static Point Add(Point pt, Size sz)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pt | Point | 그만큼Point 추가합니다. |
-| sz | Size | 그만큼Size 추가하다 |
+| pt | Point | 추가할 Point. |
+| sz | Size | 추가할 Size. |
 
-### 반환 값
+### Return Value
 
-그만큼Point 그것은 더하기 연산의 결과입니다.
+덧셈 연산의 결과인 Point.
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: RectangleF.Left
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 재산. 이 RectangleF 구조 왼쪽 가장자리의 x 좌표를 가져옵니다.
+title: "RectangleF.Left"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 속성. 이 RectangleF 구조의 왼쪽 가장자리 x좌표를 가져옵니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing/rectanglef/left/
 ---
 ## RectangleF.Left property
 
-이 RectangleF 구조 왼쪽 가장자리의 x 좌표를 가져옵니다.
+이 RectangleF 구조체의 왼쪽 가장자리 x좌표를 가져옵니다.
 
 ```csharp
 public float Left { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

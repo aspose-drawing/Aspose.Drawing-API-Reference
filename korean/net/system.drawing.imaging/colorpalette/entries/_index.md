@@ -1,28 +1,28 @@
 ---
-title: ColorPalette.Entries
-second_title: .NET API 참조용 Aspose.Drawing
-description: ColorPalette 재산. 배열을 가져옵니다.Color 구조.
+title: "ColorPalette.Entries"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ColorPalette 속성. Color 구조체 배열을 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing.imaging/colorpalette/entries/
 ---
 ## ColorPalette.Entries property
 
-배열을 가져옵니다.Color 구조.
+Color 구조체 배열을 가져옵니다.
 
 ```csharp
 public Color[] Entries { get; }
 ```
 
-### 반환 값
+### Return Value
 
-의 배열Color 이를 구성하는 구조물ColorPalette.
+이 ColorPalette를 구성하는 Color 구조체 배열입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorPalette](../)
-* 네임스페이스 [System.Drawing.Imaging](../../colorpalette/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colorpalette/)
+* assembly [Aspose.Drawing](../../../)
 
 

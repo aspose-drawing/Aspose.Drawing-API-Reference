@@ -1,23 +1,23 @@
 ---
-title: Font.Strikeout
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 재산. 이 여부를 나타내는 값을 가져옵니다.Font font. 를 통해 수평선을 지정합니다.
+title: "Font.Strikeout"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 속성. 이 Font에 가로줄이 지정되어 있는지 여부를 나타내는 값을 가져옵니다."
 type: docs
 weight: 130
 url: /ko/net/system.drawing/font/strikeout/
 ---
 ## Font.Strikeout property
 
-이 여부를 나타내는 값을 가져옵니다.Font font. 를 통해 수평선을 지정합니다.
+이 Font가 글꼴에 가로선을 지정하는지 여부를 나타내는 값을 가져옵니다.
 
 ```csharp
 public bool Strikeout { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

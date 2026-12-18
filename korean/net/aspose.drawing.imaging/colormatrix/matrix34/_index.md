@@ -1,0 +1,23 @@
+---
+title: "ColorMatrix.Matrix34"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ColorMatrix 속성. 이 ColorMatrix의 세 번째 행과 네 번째 열에 있는 요소를 가져오거나 설정합니다."
+type: docs
+weight: 220
+url: /ko/net/aspose.drawing.imaging/colormatrix/matrix34/
+---
+## ColorMatrix.Matrix34 property
+
+이 ColorMatrix의 세 번째 행 및 네 번째 열에 있는 요소를 가져오거나 설정합니다.
+
+```csharp
+public float Matrix34 { get; set; }
+```
+
+### See Also
+
+* class [ColorMatrix](../)
+* namespace [Aspose.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

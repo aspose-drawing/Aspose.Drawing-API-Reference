@@ -1,27 +1,27 @@
 ---
-title: Icon.Clone
-second_title: .NET API 참조용 Aspose.Drawing
-description: Icon 방법. 복제Icon  중복 이미지 생성.
+title: "Icon.Clone"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Icon 메서드. 아이콘을 복제하여 중복 이미지를 생성합니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing/icon/clone/
 ---
 ## Icon.Clone method
 
-복제Icon , 중복 이미지 생성.
+Icon을 복제하여 중복 이미지를 생성합니다.
 
 ```csharp
 public object Clone()
 ```
 
-### 반환 값
+### Return Value
 
-에 캐스팅할 수 있는 개체Icon .
+Icon으로 캐스팅할 수 있는 객체입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

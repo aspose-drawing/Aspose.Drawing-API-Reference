@@ -1,23 +1,23 @@
 ---
-title: ImageCodecInfo.SignaturePatterns
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageCodecInfo 재산. 코덱의 서명을 나타내는 바이트의 2차원 배열을 가져오거나 설정합니다.
+title: "ImageCodecInfo.SignaturePatterns"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageCodecInfo 속성. 코덱의 서명을 나타내는 바이트의 2차원 배열을 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing.imaging/imagecodecinfo/signaturepatterns/
 ---
 ## ImageCodecInfo.SignaturePatterns property
 
-코덱의 서명을 나타내는 바이트의 2차원 배열을 가져오거나 설정합니다.
+코덱의 서명을 나타내는 2차원 바이트 배열을 가져오거나 설정합니다.
 
 ```csharp
 public byte[][] SignaturePatterns { get; set; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ImageCodecInfo](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imagecodecinfo/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumAquamarine
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 중간 아쿠아마린을 얻습니다.Pen .
+title: "Pens.MediumAquamarine"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 중간 아쿠아마린 Pen을 가져옵니다."
 type: docs
 weight: 820
 url: /ko/net/system.drawing/pens/mediumaquamarine/
 ---
 ## Pens.MediumAquamarine property
 
-중간 아쿠아마린을 얻습니다.Pen .
+중간 아쿠아마린 펜을 가져옵니다.
 
 ```csharp
 public static Pen MediumAquamarine { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-미디엄 아쿠아마린Pen .
+중간 아쿠아마린 Pen입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

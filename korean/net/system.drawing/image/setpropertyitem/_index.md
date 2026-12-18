@@ -1,28 +1,28 @@
 ---
-title: Image.SetPropertyItem
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 방법. 여기에 속성 항목메타데이터 조각을 저장합니다.Image .
+title: "Image.SetPropertyItem"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 메서드. 이 Image에 메타데이터 속성 항목을 저장합니다."
 type: docs
 weight: 290
 url: /ko/net/system.drawing/image/setpropertyitem/
 ---
 ## Image.SetPropertyItem method
 
-여기에 속성 항목(메타데이터 조각)을 저장합니다.Image .
+이 Image에 속성 항목(메타데이터 조각)을 저장합니다.
 
 ```csharp
 public abstract void SetPropertyItem(PropertyItem propitem)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| propitem | PropertyItem | 그만큼[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) 저장할 수 있습니다. |
+| propitem | PropertyItem | 저장될 [`PropertyItem`](../../../system.drawing.imaging/propertyitem/)입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

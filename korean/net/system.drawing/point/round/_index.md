@@ -1,32 +1,32 @@
 ---
-title: Point.Round
-second_title: .NET API 참조용 Aspose.Drawing
-description: Point 방법. 지정된PointF 반올림하여 Point 객체로Point 값을 가장 가까운 정수로.
+title: "Point.Round"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Point 메서드. 지정된 PointF를 가장 가까운 정수로 반올림하여 Point 객체로 변환합니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing/point/round/
 ---
 ## Point.Round method
 
-지정된PointF 반올림하여 Point 객체로Point 값을 가장 가까운 정수로.
+지정된 PointF를 가장 가까운 정수로 반올림하여 Point 객체로 변환합니다.
 
 ```csharp
 public static Point Round(PointF value)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| value | PointF | 그만큼PointF 변환하다. |
+| 값 | PointF | 변환할 PointF. |
 
-### 반환 값
+### Return Value
 
-그만큼Point 이 메서드는 로 변환됩니다.
+이 메서드가 변환하는 Point.
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,39 +1,39 @@
 ---
-title: Class ColorTranslator
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.ColorTranslator 수업. 색상을 GDI로 또는 GDI에서 변환합니다.Color 구조. 이 클래스는 상속될 수 없습니다.
+title: "클래스 ColorTranslator"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.ColorTranslator 클래스. 색상을 GDI Color 구조와 상호 변환합니다. 이 클래스는 상속할 수 없습니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing/colortranslator/
 ---
 ## ColorTranslator class
 
-색상을 GDI+로 또는 GDI+에서 변환합니다.Color 구조. 이 클래스는 상속될 수 없습니다.
+색상을 GDI+ Color 구조로 및 구조에서 변환합니다. 이 클래스는 상속할 수 없습니다.
 
 ```csharp
 public sealed class ColorTranslator
 ```
 
-## 생성자
+## Constructors
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
 | [ColorTranslator](colortranslator/)() | 기본 생성자입니다. |
 
-## 행동 양식
+## 메서드
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| static [FromHtml](../../system.drawing/colortranslator/fromhtml/)(string) | HTML 색상 표현을 GDI+로 변환합니다.Color 구조. |
-| static [FromOle](../../system.drawing/colortranslator/fromole/)(int) | OLE 색상 값을 GDI+로 변환합니다.Color 구조. |
-| static [FromWin32](../../system.drawing/colortranslator/fromwin32/)(int) | Windows 색상 값을 GDI+로 변환합니다.Color 구조. |
-| static [ToHtml](../../system.drawing/colortranslator/tohtml/)(Color) | 지정된Color 구조를 HTML 문자열 색상 표현으로. |
-| static [ToOle](../../system.drawing/colortranslator/toole/)(Color) | 변환[`Color`](../color/) color. 의 OLE 프리젠테이션 구조 |
-| static [ToWin32](../../system.drawing/colortranslator/towin32/)(Color) | 변환[`Color`](../color/) color. 의 Win32 프리젠테이션 구조 |
+| static [FromHtml](../../system.drawing/colortranslator/fromhtml/)(string) | HTML 색상 표현을 GDI+ Color 구조로 변환합니다. |
+| static [FromOle](../../system.drawing/colortranslator/fromole/)(int) | OLE 색상 값을 GDI+ Color 구조체로 변환합니다. |
+| static [FromWin32](../../system.drawing/colortranslator/fromwin32/)(int) | Windows 색상 값을 GDI+ Color 구조체로 변환합니다. |
+| static [ToHtml](../../system.drawing/colortranslator/tohtml/)(Color) | 지정된 Color 구조체를 HTML 문자열 색상 표현으로 변환합니다. |
+| static [ToOle](../../system.drawing/colortranslator/toole/)(Color) | [`Color`](../color/) 구조체를 OLE 색상 표현으로 변환합니다. |
+| static [ToWin32](../../system.drawing/colortranslator/towin32/)(Color) | [`Color`](../color/) 구조체를 Win32 색상 표현으로 변환합니다. |
 
-### 또한보십시오
+### See Also
 
-* 네임스페이스 [System.Drawing](../../system.drawing/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

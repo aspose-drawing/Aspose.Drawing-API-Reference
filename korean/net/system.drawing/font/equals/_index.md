@@ -1,31 +1,31 @@
 ---
-title: Font.Equals
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 방법. 지정된 개체가Font 그리고 같은FontFamily  GdiVerticalFont GdiCharSet Style Size  및Unit 이와 같은 속성 값Font .
+title: "Font.Equals"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 메서드. 지정된 객체가 Font인지 그리고 FontFamily, GdiVerticalFont, GdiCharSet, Style, Size 및 Unit 속성 값이 이 Font과 동일한지 여부를 나타냅니다."
 type: docs
 weight: 200
 url: /ko/net/system.drawing/font/equals/
 ---
 ## Font.Equals method
 
-지정된 개체가Font 그리고 같은FontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , 및Unit 이와 같은 속성 값Font .
+지정된 객체가 Font이며 이 Font과 동일한 FontFamily, GdiVerticalFont, GdiCharSet, Style, Size 및 Unit 속성 값을 가지고 있는지 여부를 나타냅니다.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| obj | Object | 테스트할 개체입니다. |
+| obj | Object | 테스트할 객체. |
 
-### 반환 값
+### Return Value
 
-`진실` obj 매개변수가Font 그리고 같은FontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , 및Unit 이와 같은 속성 값Font ; 그렇지 않으면,`거짓` .
+`true` obj 매개변수가 Font이고 FontFamily, GdiVerticalFont, GdiCharSet, Style, Size 및 Unit 속성 값이 이 Font과 동일한 경우; 그렇지 않으면 `false`.
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

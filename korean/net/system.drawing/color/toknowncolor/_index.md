@@ -1,28 +1,28 @@
 ---
-title: Color.ToKnownColor
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 방법. 가져오기KnownColor 이것의 가치Color 구조.
+title: "Color.ToKnownColor"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 메서드. 이 Color 구조체의 KnownColor 값을 가져옵니다"
 type: docs
 weight: 1610
 url: /ko/net/system.drawing/color/toknowncolor/
 ---
 ## Color.ToKnownColor method
 
-가져오기[`KnownColor`](../../knowncolor/) 이것의 가치Color 구조.
+이 Color 구조체의 [`KnownColor`](../../knowncolor/) 값을 가져옵니다.
 
 ```csharp
 public KnownColor ToKnownColor()
 ```
 
-### 반환 값
+### Return Value
 
-의 요소[`KnownColor`](../../knowncolor/) 열거형인 경우Color 를 사용하여 미리 정의된 색상에서 생성됩니다.String) 방법 또는FromKnownColor 방법; 그렇지 않으면 0.
+[`KnownColor`](../../knowncolor/) 열거형의 요소이며, Color가 사전 정의된 색을 String) 메서드 또는 FromKnownColor 메서드를 사용하여 생성된 경우; 그렇지 않으면 0.
 
-### 또한보십시오
+### See Also
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

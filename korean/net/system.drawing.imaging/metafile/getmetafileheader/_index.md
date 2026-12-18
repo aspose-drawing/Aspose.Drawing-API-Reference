@@ -1,78 +1,78 @@
 ---
-title: Metafile.GetMetafileHeader
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metafile 방법. 반환MetafileHeader 지정된Metafile .
+title: "Metafile.GetMetafileHeader"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metafile 메서드. 지정된 Metafile과 연결된 MetafileHeader를 반환합니다."
 type: docs
 weight: 160
 url: /ko/net/system.drawing.imaging/metafile/getmetafileheader/
 ---
 ## GetMetafileHeader(Stream) {#getmetafileheader}
 
-반환MetafileHeader 지정된Metafile .
+지정된 Metafile과 연결된 MetafileHeader를 반환합니다.
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(Stream stream)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| stream | Stream | ㅏStream 포함하는Metafile 헤더가 검색됩니다. |
+| stream | Stream | 헤더를 검색할 Metafile을 포함하는 스트림입니다. |
 
-### 반환 값
+### Return Value
 
-MetafileHeader 지정된Metafile .
+지정된 Metafile과 연결된 MetafileHeader입니다.
 
-### 또한보십시오
+### See Also
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader(string) {#getmetafileheader_1}
 
-반환MetafileHeader 지정된Metafile .
+지정된 Metafile과 연결된 MetafileHeader를 반환합니다.
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(string fileName)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| fileName | String | ㅏString 의 이름을 포함하는Metafile 헤더가 검색됩니다. |
+| fileName | String | 헤더를 검색할 Metafile의 이름을 포함하는 문자열입니다. |
 
-### 반환 값
+### Return Value
 
-MetafileHeader 지정된Metafile .
+지정된 Metafile과 연결된 MetafileHeader입니다.
 
-### 또한보십시오
+### See Also
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader()
 
-반환MetafileHeader 이와 관련된Metafile .
+이 Metafile과 연결된 MetafileHeader를 반환합니다.
 
 ```csharp
 public MetafileHeader GetMetafileHeader()
 ```
 
-### 반환 값
+### Return Value
 
-그만큼MetafileHeader 이와 관련된Metafile.
+이 Metafile과 연결된 MetafileHeader입니다.
 
-### 또한보십시오
+### See Also
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

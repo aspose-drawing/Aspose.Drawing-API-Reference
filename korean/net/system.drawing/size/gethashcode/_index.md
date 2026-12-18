@@ -1,27 +1,27 @@
 ---
-title: Size.GetHashCode
-second_title: .NET API 참조용 Aspose.Drawing
-description: Size 방법. 이에 대한 해시 코드를 반환합니다.Size 구조.
+title: "Size.GetHashCode"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Size 메서드. 이 Size 구조에 대한 해시 코드를 반환합니다."
 type: docs
 weight: 120
 url: /ko/net/system.drawing/size/gethashcode/
 ---
 ## Size.GetHashCode method
 
-이에 대한 해시 코드를 반환합니다.Size 구조.
+이 Size 구조체에 대한 해시 코드를 반환합니다.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### 반환 값
+### Return Value
 
-이에 대한 해시 값을 지정하는 정수 값Size 구조.
+이 Size 구조에 대한 해시 값을 지정하는 정수 값입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../)
-* 네임스페이스 [System.Drawing](../../size/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

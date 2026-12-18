@@ -1,23 +1,23 @@
 ---
-title: SizeF.Empty
-second_title: .NET API 참조용 Aspose.Drawing
-description: SizeF 필드. 가져오기SizeF 를 가지고 있는 구조Height 및Width 0. 의 값
+title: "SizeF.Empty"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SizeF 필드. 높이와 너비 값이 0인 SizeF 구조체를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/sizef/empty/
 ---
 ## SizeF.Empty field
 
-가져오기SizeF 를 가지고 있는 구조Height 및Width 0. 의 값
+높이와 너비 값이 0인 SizeF 구조체를 가져옵니다.
 
 ```csharp
 public static readonly SizeF Empty;
 ```
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../)
-* 네임스페이스 [System.Drawing](../../sizef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.Length
-second_title: .NET API 참조용 Aspose.Drawing
-description: CharacterRange 재산. 이 위치의 수를 가져오거나 설정합니다.CharacterRange .
+title: "CharacterRange.Length"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "CharacterRange 속성. 이 CharacterRange의 위치 수를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/system.drawing/characterrange/length/
 ---
 ## CharacterRange.Length property
 
-이 위치의 수를 가져오거나 설정합니다.CharacterRange .
+이 CharacterRange에서 위치 수를 가져오거나 설정합니다.
 
 ```csharp
 public int Length { get; set; }
 ```
 
-### 자산 가치
+### Property Value
 
-이 위치의 수CharacterRange .
+이 CharacterRange의 위치 수입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [CharacterRange](../)
-* 네임스페이스 [System.Drawing](../../characterrange/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

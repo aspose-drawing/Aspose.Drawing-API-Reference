@@ -1,23 +1,23 @@
 ---
-title: TextureBrush.ResetTransform
-second_title: .NET API 참조용 Aspose.Drawing
-description: TextureBrush 방법. 이 변환 속성을 재설정합니다.TextureBrush 신원에 대한 객체.
+title: "TextureBrush.ResetTransform"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "TextureBrush 메서드. 이 TextureBrush 객체의 Transform 속성을 항등 변환으로 재설정합니다."
 type: docs
 weight: 70
 url: /ko/net/system.drawing/texturebrush/resettransform/
 ---
 ## TextureBrush.ResetTransform method
 
-이 변환 속성을 재설정합니다.TextureBrush 신원에 대한 객체.
+이 `TextureBrush` 객체의 Transform 속성을 단위 행렬로 재설정합니다.
 
 ```csharp
 public void ResetTransform()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [TextureBrush](../)
-* 네임스페이스 [System.Drawing](../../texturebrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

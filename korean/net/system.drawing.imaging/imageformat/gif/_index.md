@@ -1,23 +1,23 @@
 ---
-title: ImageFormat.Gif
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageFormat 재산. GIFGraphics Interchange Format 이미지 형식을 가져옵니다.
+title: "ImageFormat.Gif"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageFormat 속성. Graphics Interchange Format GIF 이미지 형식을 가져옵니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing.imaging/imageformat/gif/
 ---
 ## ImageFormat.Gif property
 
-GIF(Graphics Interchange Format) 이미지 형식을 가져옵니다.
+그래픽 교환 형식(GIF) 이미지 형식을 가져옵니다.
 
 ```csharp
 public static ImageFormat Gif { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ImageFormat](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageformat/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

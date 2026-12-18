@@ -1,86 +1,86 @@
 ---
-title: Graphics.BeginContainer
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 현재 상태로 그래픽 컨테이너를 저장합니다.Graphics 새 그래픽 컨테이너를 열고 사용합니다.
+title: "Graphics.BeginContainer"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 현재 Graphics의 상태를 포함한 그래픽 컨테이너를 저장하고 새 그래픽 컨테이너를 열어 사용합니다."
 type: docs
 weight: 220
 url: /ko/net/system.drawing/graphics/begincontainer/
 ---
 ## BeginContainer() {#begincontainer}
 
-현재 상태로 그래픽 컨테이너를 저장합니다.Graphics 새 그래픽 컨테이너를 열고 사용합니다.
+이 Graphics의 현재 상태를 포함한 그래픽 컨테이너를 저장하고 새 그래픽 컨테이너를 열어 사용합니다.
 
 ```csharp
 public GraphicsContainer BeginContainer()
 ```
 
-### 반환 값
+### Return Value
 
-이 메소드는GraphicsContainer 이 상태를 나타내는Graphics 메서드 호출 시.
+이 메서드는 호출 시점의 Graphics 상태를 나타내는 GraphicsContainer를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(Rectangle, Rectangle, GraphicsUnit) {#begincontainer_1}
 
-현재 상태로 그래픽 컨테이너를 저장합니다.Graphics 지정된 축척 변환으로 새 그래픽 컨테이너를 열고 사용합니다.
+이 Graphics의 현재 상태를 포함한 그래픽 컨테이너를 저장하고 지정된 스케일 변환이 적용된 새 그래픽 컨테이너를 열어 사용합니다.
 
 ```csharp
 public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, GraphicsUnit unit)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| dstrect | Rectangle | Rectangle srcrect 매개변수와 함께 컨테이너의 스케일 변환을 지정하는 구조입니다. |
-| srcrect | Rectangle | Rectangle dstrect 매개변수와 함께 컨테이너의 배율 변환을 지정하는 구조입니다. |
-| unit | GraphicsUnit | 회원GraphicsUnit 컨테이너의 측정 단위를 지정하는 열거형입니다. |
+| dstrect | Rectangle | srcrect 매개변수와 함께 컨테이너에 대한 스케일 변환을 지정하는 Rectangle 구조체. |
+| srcrect | Rectangle | dstrect 매개변수와 함께 컨테이너에 대한 스케일 변환을 지정하는 Rectangle 구조체. |
+| unit | GraphicsUnit | 컨테이너의 측정 단위를 지정하는 GraphicsUnit 열거형의 멤버. |
 
-### 반환 값
+### Return Value
 
-이 메소드는GraphicsContainer 이 상태를 나타내는Graphics 메서드 호출 시.
+이 메서드는 호출 시점의 Graphics 상태를 나타내는 GraphicsContainer를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(RectangleF, RectangleF, GraphicsUnit) {#begincontainer_2}
 
-현재 상태로 그래픽 컨테이너를 저장합니다.Graphics 지정된 축척 변환으로 새 그래픽 컨테이너를 열고 사용합니다.
+이 Graphics의 현재 상태를 포함한 그래픽 컨테이너를 저장하고 지정된 스케일 변환이 적용된 새 그래픽 컨테이너를 열어 사용합니다.
 
 ```csharp
 public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, GraphicsUnit unit)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| dstrect | RectangleF | RectangleF srcrect 매개변수와 함께 컨테이너의 스케일 변환을 지정하는 구조입니다. |
-| srcrect | RectangleF | RectangleF dstrect 매개변수와 함께 컨테이너의 배율 변환을 지정하는 구조입니다. |
-| unit | GraphicsUnit | 회원GraphicsUnit 컨테이너의 측정 단위를 지정하는 열거형입니다. |
+| dstrect | RectangleF | srcrect 매개변수와 함께 컨테이너에 대한 스케일 변환을 지정하는 RectangleF 구조체. |
+| srcrect | RectangleF | dstrect 매개변수와 함께 컨테이너에 대한 스케일 변환을 지정하는 RectangleF 구조체. |
+| unit | GraphicsUnit | 컨테이너의 측정 단위를 지정하는 GraphicsUnit 열거형의 멤버. |
 
-### 반환 값
+### Return Value
 
-이 메소드는GraphicsContainer 이 상태를 나타내는Graphics 메서드 호출 시.
+이 메서드는 호출 시점의 Graphics 상태를 나타내는 GraphicsContainer를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

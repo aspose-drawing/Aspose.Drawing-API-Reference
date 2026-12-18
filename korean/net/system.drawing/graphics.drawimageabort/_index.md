@@ -1,31 +1,31 @@
 ---
-title: Delegate Graphics.DrawImageAbort
-second_title: .NET API 참조용 Aspose.Drawing
-description: 언제 결정하기 위한 콜백 메서드를 제공합니다.DrawImage 메서드는 실행을 조기에 취소하고 이미지 그리기를 중지해야 합니다.
+title: "Delegate Graphics.DrawImageAbort"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "DrawImage 메서드가 실행을 조기에 취소하고 이미지를 그리는 것을 중단해야 하는 시점을 결정하는 콜백 메서드를 제공합니다."
 type: docs
-weight: 540
+weight: 530
 url: /ko/net/system.drawing/graphics.drawimageabort/
 ---
 ## Graphics.DrawImageAbort delegate
 
-언제 결정하기 위한 콜백 메서드를 제공합니다.[`DrawImage`](../graphics/drawimage/) 메서드는 실행을 조기에 취소하고 이미지 그리기를 중지해야 합니다.
+[`DrawImage`](../graphics/drawimage/) 메서드가 실행을 조기에 취소하고 이미지를 그리는 것을 중단해야 하는 시점을 결정하는 콜백 메서드를 제공합니다.
 
 ```csharp
 public delegate bool DrawImageAbort(IntPtr callbackdata);
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| callbackdata | IntPtr | 콜백 메서드에 대한 데이터를 지정하는 내부 포인터입니다. 이 매개변수는 모두 전달되지 않습니다.[`DrawImage`](../graphics/drawimage/) 과부하. 값을 확인하여 부재 여부를 테스트할 수 있습니다.Zero . |
+| callbackdata | IntPtr | 콜백 메서드에 대한 데이터를 지정하는 내부 포인터입니다. 이 매개변수는 모든 [`DrawImage`](../graphics/drawimage/) 오버로드에서 전달되지 않을 수 있습니다. 값이 Zero인지 확인하여 존재 여부를 테스트할 수 있습니다. |
 
-### 반환 값
+### Return Value
 
-이 메서드는 다음과 같이 결정되면 true를 반환합니다.[`DrawImage`](../graphics/drawimage/) 메서드는 조기에 실행을 중지해야 합니다. 그렇지 않으면 false를 반환하여[`DrawImage`](../graphics/drawimage/) 메서드는 실행을 계속해야 합니다.
+이 메서드는 [`DrawImage`](../graphics/drawimage/) 메서드가 실행을 조기에 중단해야 한다고 판단하면 true를 반환합니다. 그렇지 않으면 [`DrawImage`](../graphics/drawimage/) 메서드가 계속 실행되어야 함을 나타내는 false를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../graphics/)
-* 네임스페이스 [System.Drawing](../../system.drawing/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

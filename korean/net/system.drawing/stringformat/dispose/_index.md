@@ -1,23 +1,23 @@
 ---
-title: StringFormat.Dispose
-second_title: .NET API 참조용 Aspose.Drawing
-description: StringFormat 방법. 이에서 사용하는 모든 리소스를 해제합니다.StringFormat object.
+title: "StringFormat.Dispose"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "StringFormat 메서드. 이 StringFormat 객체가 사용한 모든 리소스를 해제합니다."
 type: docs
 weight: 120
 url: /ko/net/system.drawing/stringformat/dispose/
 ---
 ## StringFormat.Dispose method
 
-이에서 사용하는 모든 리소스를 해제합니다.StringFormat object.
+이 StringFormat 객체가 사용한 모든 리소스를 해제합니다.
 
 ```csharp
 public void Dispose()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [StringFormat](../)
-* 네임스페이스 [System.Drawing](../../stringformat/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

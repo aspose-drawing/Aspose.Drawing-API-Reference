@@ -1,28 +1,28 @@
 ---
-title: Region.GetRegionData
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 반환RegionData 이를 설명하는 정보를 나타내는Region .
+title: "Region.GetRegionData"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 이 영역을 설명하는 정보를 나타내는 RegionData를 반환합니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing/region/getregiondata/
 ---
 ## Region.GetRegionData method
 
-반환RegionData 이를 설명하는 정보를 나타내는Region .
+이 Region을 설명하는 정보를 나타내는 RegionData를 반환합니다.
 
 ```csharp
 public RegionData GetRegionData()
 ```
 
-### 반환 값
+### Return Value
 
-ARegionData 이를 설명하는 정보를 나타내는Region .
+이 영역을 설명하는 정보를 나타내는 RegionData.
 
-### 또한보십시오
+### See Also
 
 * class [RegionData](../../../system.drawing.drawing2d/regiondata/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

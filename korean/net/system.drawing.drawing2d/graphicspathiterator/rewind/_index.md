@@ -1,23 +1,23 @@
 ---
-title: GraphicsPathIterator.Rewind
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPathIterator 방법. 되감기GraphicsPathIterator 연결된 경로의 시작 부분으로.
+title: "GraphicsPathIterator.Rewind"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPathIterator 메서드. 이 GraphicsPathIterator를 연결된 경로의 시작으로 되감습니다."
 type: docs
 weight: 110
 url: /ko/net/system.drawing.drawing2d/graphicspathiterator/rewind/
 ---
 ## GraphicsPathIterator.Rewind method
 
-되감기[`GraphicsPathIterator`](../) 연결된 경로의 시작 부분으로.
+이 [`GraphicsPathIterator`](../)를 연결된 경로의 시작으로 되감습니다.
 
 ```csharp
 public void Rewind()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsPathIterator](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

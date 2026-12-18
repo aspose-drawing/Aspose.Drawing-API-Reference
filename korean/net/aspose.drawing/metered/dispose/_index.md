@@ -1,23 +1,23 @@
 ---
-title: Metered.Dispose
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metered 방법. 관리되지 않는 리소스 해제 해제 또는 재설정과 관련된 응용 프로그램 정의 작업을 수행합니다.
+title: "Metered.Dispose"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metered 메서드. 관리되지 않는 리소스를 해제, 릴리스 또는 재설정과 관련된 애플리케이션 정의 작업을 수행합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.drawing/metered/dispose/
 ---
 ## Metered.Dispose method
 
-관리되지 않는 리소스 해제, 해제 또는 재설정과 관련된 응용 프로그램 정의 작업을 수행합니다.
+비관리 리소스를 해제, 릴리스 또는 재설정과 관련된 애플리케이션 정의 작업을 수행합니다.
 
 ```csharp
 public void Dispose()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Metered](../)
-* 네임스페이스 [Aspose.Drawing](../../metered/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

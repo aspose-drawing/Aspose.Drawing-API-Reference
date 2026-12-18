@@ -1,32 +1,32 @@
 ---
-title: FontFamily.GetLineSpacing
-second_title: .NET API 참조용 Aspose.Drawing
-description: FontFamily 방법. 디자인 단위의 줄 간격을 반환합니다.FontFamily 지정된 스타일의. 줄 간격은 텍스트의 두 연속 줄 기준선 사이의 수직 거리입니다.
+title: "FontFamily.GetLineSpacing"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FontFamily 메서드. 지정된 스타일의 FontFamily에 대한 줄 간격을 디자인 단위로 반환합니다. 줄 간격은 연속된 두 텍스트 줄의 기준선 사이의 수직 거리입니다"
 type: docs
 weight: 120
 url: /ko/net/system.drawing/fontfamily/getlinespacing/
 ---
 ## FontFamily.GetLineSpacing method
 
-디자인 단위의 줄 간격을 반환합니다.FontFamily 지정된 스타일의. 줄 간격은 텍스트의 두 연속 줄 기준선 사이의 수직 거리입니다.
+지정된 스타일의 FontFamily에 대한 줄 간격을 디자인 단위로 반환합니다. 줄 간격은 연속된 두 텍스트 줄의 기준선 사이의 수직 거리입니다.
 
 ```csharp
 public int GetLineSpacing(FontStyle style)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| style | FontStyle | 그만큼FontStyle 적용합니다. |
+| style | FontStyle | 적용할 FontStyle입니다. |
 
-### 반환 값
+### Return Value
 
-두 개의 연속된 텍스트 줄 사이의 거리입니다.
+연속된 두 텍스트 줄 사이의 거리입니다.
 
-### 또한보십시오
+### See Also
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* 네임스페이스 [System.Drawing](../../fontfamily/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

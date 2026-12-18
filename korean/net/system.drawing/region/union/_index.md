@@ -1,106 +1,106 @@
 ---
-title: Region.Union
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 업데이트Region 자신과 지정된RectangleF 구조.
+title: "Region.Union"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 이 Region을 자체와 지정된 RectangleF 구조의 합집합으로 업데이트합니다."
 type: docs
 weight: 180
 url: /ko/net/system.drawing/region/union/
 ---
 ## Union(RectangleF) {#union_2}
 
-업데이트Region 자신과 지정된RectangleF 구조.
+이 Region을 자체와 지정된 RectangleF 구조의 합집합으로 업데이트합니다.
 
 ```csharp
 public void Union(RectangleF rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | RectangleF | 그만큼RectangleF 이것과 결합하는 구조Region. |
+| rect | RectangleF | 이 Region과 결합할 RectangleF 구조. |
 
-### 비고
+## 비고
 
-합집합은 무한 영역을 무한으로 남깁니다.
+Union은 무한 영역을 무한하게 유지합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Rectangle) {#union_1}
 
-업데이트Region 자신과 지정된Rectangle 구조.
+이 Region을 자체와 지정된 Rectangle 구조의 합집합으로 업데이트합니다.
 
 ```csharp
 public void Union(Rectangle rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | Rectangle | 그만큼Rectangle 이것과 결합하는 구조Region. |
+| rect | Rectangle | 이 Region과 결합할 Rectangle 구조. |
 
-### 비고
+## 비고
 
-합집합은 무한 영역을 무한으로 남깁니다.
+Union은 무한 영역을 무한하게 유지합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(GraphicsPath) {#union}
 
-업데이트Region 자신과 지정된GraphicsPath .
+이 Region을 자체와 지정된 GraphicsPath의 합집합으로 업데이트합니다.
 
 ```csharp
 public void Union(GraphicsPath path)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| path | GraphicsPath | 그만큼GraphicsPath 이것과 연합하기 위해Region. |
+| path | GraphicsPath | 이 Region과 결합할 GraphicsPath. |
 
-### 비고
+## 비고
 
-합집합은 무한 영역을 무한으로 남깁니다.
+Union은 무한 영역을 무한하게 유지합니다.
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Region) {#union_3}
 
-업데이트Region 자신과 지정된Region .
+이 Region을 자체와 지정된 Region의 합집합으로 업데이트합니다.
 
 ```csharp
 public void Union(Region region)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| region | Region | 그만큼Region 이것과 연합하기 위해Region. |
+| 지역 | 지역 | 이 Region과 결합할 Region. |
 
-### 비고
+## 비고
 
-합집합은 무한 영역을 무한으로 남깁니다.
+Union은 무한 영역을 무한하게 유지합니다.
 
-### 또한보십시오
+### See Also
 
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Region.MakeEmpty
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 초기화Region 텅 빈 실내로.
+title: "Region.MakeEmpty"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 이 Region을 빈 내부로 초기화합니다."
 type: docs
 weight: 140
 url: /ko/net/system.drawing/region/makeempty/
 ---
 ## Region.MakeEmpty method
 
-초기화Region 텅 빈 실내로.
+이 Region을 빈 내부로 초기화합니다.
 
 ```csharp
 public void MakeEmpty()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

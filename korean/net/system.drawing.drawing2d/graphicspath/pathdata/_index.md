@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.PathData
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPath 재산. 가져오기PathData 이에 대한 포인트 및 유형의 배열을 캡슐화합니다.GraphicsPath
+title: "GraphicsPath.PathData"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPath 속성. 이 GraphicsPath에 대한 점과 유형 배열을 캡슐화하는 PathData를 가져옵니다"
 type: docs
 weight: 30
 url: /ko/net/system.drawing.drawing2d/graphicspath/pathdata/
 ---
 ## GraphicsPath.PathData property
 
-가져오기PathData 이에 대한 포인트 및 유형의 배열을 캡슐화합니다.GraphicsPath
+이 GraphicsPath에 대한 점 및 유형 배열을 캡슐화하는 PathData를 가져옵니다.
 
 ```csharp
 public PathData PathData { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-APathData이것에 대한 포인트와 유형 모두에 대한 배열을 캡슐화합니다.GraphicsPath .
+이 GraphicsPath의 점과 유형 배열을 모두 캡슐화하는 PathData.
 
-### 또한보십시오
+### See Also
 
 * class [PathData](../../pathdata/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

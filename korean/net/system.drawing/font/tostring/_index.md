@@ -1,27 +1,27 @@
 ---
-title: Font.ToString
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 방법. 사람이 읽을 수 있는 문자열 표현을 반환합니다.Font .
+title: "Font.ToString"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 메서드. 이 Font의 사람이 읽을 수 있는 문자열 표현을 반환합니다."
 type: docs
 weight: 230
 url: /ko/net/system.drawing/font/tostring/
 ---
 ## Font.ToString method
 
-사람이 읽을 수 있는 문자열 표현을 반환합니다.Font .
+이 Font의 사람이 읽을 수 있는 문자열 표현을 반환합니다.
 
 ```csharp
 public override string ToString()
 ```
 
-### 반환 값
+### Return Value
 
-이것을 나타내는 문자열Font .
+이 Font를 나타내는 문자열입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

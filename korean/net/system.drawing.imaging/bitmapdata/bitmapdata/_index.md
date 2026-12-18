@@ -1,7 +1,7 @@
 ---
-title: BitmapData.BitmapData
-second_title: .NET API 참조용 Aspose.Drawing
-description: BitmapData 건설자. 기본 생성자입니다.
+title: "BitmapData.BitmapData"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "BitmapData 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.imaging/bitmapdata/bitmapdata/
@@ -14,10 +14,10 @@ url: /ko/net/system.drawing.imaging/bitmapdata/bitmapdata/
 public BitmapData()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [BitmapData](../)
-* 네임스페이스 [System.Drawing.Imaging](../../bitmapdata/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

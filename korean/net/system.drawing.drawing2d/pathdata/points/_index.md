@@ -1,28 +1,28 @@
 ---
-title: PathData.Points
-second_title: .NET API 참조용 Aspose.Drawing
-description: PathData 재산. 배열을 가져오거나 설정합니다.PointF 경로가 구성되는 지점을 나타내는 구조.
+title: "PathData.Points"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PathData 속성. 경로가 구성되는 점들을 나타내는 PointF 구조체 배열을 가져오거나 설정합니다"
 type: docs
 weight: 20
 url: /ko/net/system.drawing.drawing2d/pathdata/points/
 ---
 ## PathData.Points property
 
-배열을 가져오거나 설정합니다.PointF 경로가 구성되는 지점을 나타내는 구조.
+경로가 구성되는 점들을 나타내는 PointF 구조체 배열을 가져오거나 설정합니다.
 
 ```csharp
 public PointF[] Points { get; set; }
 ```
 
-### 자산 가치
+### Property Value
 
-TAn 배열PointF 경로가 구성되는 지점을 나타내는 개체입니다.
+T경로가 구성되는 점들을 나타내는 PointF 객체 배열입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathData](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathdata/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: TextureBrush.Image
-second_title: .NET API 참조용 Aspose.Drawing
-description: TextureBrush 재산. 이 TextureBrush 개체와 연결된 Image 개체를 가져옵니다.
+title: "TextureBrush.Image"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "TextureBrush 속성. 이 TextureBrush 객체와 연결된 Image 객체를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/texturebrush/image/
 ---
 ## TextureBrush.Image property
 
-이 TextureBrush 개체와 연결된 Image 개체를 가져옵니다.
+이 `TextureBrush` 객체와 연결된 Image 개체를 가져옵니다.
 
 ```csharp
 public Image Image { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Image](../../image/)
 * class [TextureBrush](../)
-* 네임스페이스 [System.Drawing](../../texturebrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

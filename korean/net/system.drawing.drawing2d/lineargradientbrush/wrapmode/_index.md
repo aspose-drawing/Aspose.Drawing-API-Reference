@@ -1,24 +1,24 @@
 ---
-title: LinearGradientBrush.WrapMode
-second_title: .NET API 참조용 Aspose.Drawing
-description: LinearGradientBrush 재산. 가져오거나 설정합니다.WrapMode 이것에 대한 랩 mode 를 나타내는 열거LinearGradientBrush .
+title: "LinearGradientBrush.WrapMode"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "LinearGradientBrush 속성. 이 LinearGradientBrush의 랩 모드를 나타내는 WrapMode 열거형을 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing.drawing2d/lineargradientbrush/wrapmode/
 ---
 ## LinearGradientBrush.WrapMode property
 
-가져오거나 설정합니다.WrapMode 이것에 대한 랩 mode 를 나타내는 열거LinearGradientBrush .
+이 LinearGradientBrush의 랩 모드를 나타내는 WrapMode 열거형을 가져오거나 설정합니다.
 
 ```csharp
 public WrapMode WrapMode { get; set; }
 ```
 
-### 또한보십시오
+### See Also
 
 * enum [WrapMode](../../wrapmode/)
 * class [LinearGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

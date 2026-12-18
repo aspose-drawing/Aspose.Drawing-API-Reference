@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Addition
-second_title: .NET API 참조용 Aspose.Drawing
-description: SizeF 방법. 너비와 높이를 하나 더합니다.SizeF 구조를 다른 너비와 높이로SizeF 구조.
+title: "SizeF.op_Addition"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SizeF 메서드. 하나의 SizeF 구조의 너비와 높이를 다른 SizeF 구조의 너비와 높이에 더합니다."
 type: docs
 weight: 130
 url: /ko/net/system.drawing/sizef/op_addition/
 ---
 ## SizeF Addition operator
 
-너비와 높이를 하나 더합니다.SizeF 구조를 다른 너비와 높이로SizeF 구조.
+한 SizeF 구조체의 너비와 높이를 다른 SizeF 구조체의 너비와 높이에 추가합니다.
 
 ```csharp
 public static SizeF operator +(SizeF sz1, SizeF sz2)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| sz1 | SizeF | 첫번째SizeF 추가할 구조입니다. |
-| sz2 | SizeF | 두번째SizeF 추가할 구조입니다. |
+| sz1 | SizeF | 첫 번째로 더할 SizeF 구조입니다. |
+| sz2 | SizeF | 두 번째로 더할 SizeF 구조입니다. |
 
-### 반환 값
+### Return Value
 
-ASize 더하기 연산의 결과인 구조체.
+덧셈 연산의 결과인 Size 구조체입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../)
-* 네임스페이스 [System.Drawing](../../sizef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

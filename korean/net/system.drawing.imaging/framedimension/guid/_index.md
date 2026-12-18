@@ -1,23 +1,23 @@
 ---
-title: FrameDimension.Guid
-second_title: .NET API 참조용 Aspose.Drawing
-description: FrameDimension 재산. 이것을 나타내는 GUIDGlobally Unique Identifier를 가져옵니다.FrameDimension object.
+title: "FrameDimension.Guid"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FrameDimension 속성. 이 FrameDimension 객체를 나타내는 전역 고유 식별자 GUID를 가져옵니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing.imaging/framedimension/guid/
 ---
 ## FrameDimension.Guid property
 
-이것을 나타내는 GUID(Globally Unique Identifier)를 가져옵니다.FrameDimension object.
+이 FrameDimension 객체를 나타내는 전역 고유 식별자(GUID)를 가져옵니다.
 
 ```csharp
 public Guid Guid { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [FrameDimension](../)
-* 네임스페이스 [System.Drawing.Imaging](../../framedimension/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Point.op_Explicit
-second_title: .NET API 참조용 Aspose.Drawing
-description: Point 방법. 생성Size지정된 좌표로Point .
+title: "Point.op_Explicit"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Point 메서드. 지정된 Point의 좌표로 Size를 생성합니다."
 type: docs
 weight: 170
 url: /ko/net/system.drawing/point/op_explicit/
 ---
 ## Point Explicit operator
 
-생성[`Size`](../../size/)지정된 좌표로[`Point`](../) .
+지정된 [`Point`](../)의 좌표로 [`Size`](../../size/)을 생성합니다.
 
 ```csharp
 public static explicit operator Size(Point p)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| p | Point | 그만큼[`Point`](../) 전환할 수 있습니다. |
+| p | Point | 변환할 [`Point`](../). |
 
-### 반환 값
+### Return Value
 
-그만큼[`Size`](../../size/) 변환의 결과입니다.
+변환 결과로 얻어지는 [`Size`](../../size/).
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Font.Height
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 재산. 이 글꼴의 줄 간격을 가져옵니다.
+title: "Font.Height"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 속성. 이 폰트의 줄 간격을 가져옵니다."
 type: docs
 weight: 60
 url: /ko/net/system.drawing/font/height/
@@ -14,14 +14,14 @@ url: /ko/net/system.drawing/font/height/
 public int Height { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-이 글꼴의 줄 간격(픽셀)입니다.
+이 폰트의 픽셀 단위 줄 간격.
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

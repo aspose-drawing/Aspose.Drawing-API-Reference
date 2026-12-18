@@ -1,59 +1,59 @@
 ---
-title: PointF.Add
-second_title: .NET API 참조용 Aspose.Drawing
-description: PointF 방법. 주어진 번역PointF 지정된SizeF .
+title: "PointF.Add"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PointF 메서드. 지정된 SizeF만큼 주어진 PointF를 변환합니다"
 type: docs
 weight: 30
 url: /ko/net/system.drawing/pointf/add/
 ---
 ## Add(PointF, Size) {#add}
 
-주어진 번역PointF 지정된SizeF .
+주어진 PointF를 지정된 SizeF만큼 이동시킵니다.
 
 ```csharp
 public static PointF Add(PointF orig, Size size)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| orig | PointF | 그만큼PointF 번역하다. |
-| size | Size | 그만큼Size 좌표에 추가할 숫자를 지정하는*orig*. |
+| orig | PointF | 번역할 PointF. |
+| 크기 | Size | 원본 *orig*의 좌표에 더할 숫자를 지정하는 Size. |
 
-### 반환 값
+### Return Value
 
-번역된PointF .
+번역된 PointF.
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* 네임스페이스 [System.Drawing](../../pointf/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Add(PointF, SizeF) {#add_1}
 
-주어진 번역PointF 지정된SizeF .
+주어진 PointF를 지정된 SizeF만큼 이동시킵니다.
 
 ```csharp
 public static PointF Add(PointF orig, SizeF sizeF)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| orig | PointF | 그만큼PointF 번역하다. |
-| sizeF | SizeF | 그만큼SizeF 좌표에 추가할 숫자를 지정하는*orig*. |
+| orig | PointF | 번역할 PointF. |
+| sizeF | SizeF | 원본 *orig*의 좌표에 더할 숫자를 지정하는 SizeF. |
 
-### 반환 값
+### Return Value
 
-번역된PointF .
+번역된 PointF.
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* 네임스페이스 [System.Drawing](../../pointf/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

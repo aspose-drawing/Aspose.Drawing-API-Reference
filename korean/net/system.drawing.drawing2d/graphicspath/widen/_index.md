@@ -1,85 +1,85 @@
 ---
-title: GraphicsPath.Widen
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPath 방법. 경로에 윤곽선을 추가합니다.
+title: "GraphicsPath.Widen"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPath 메서드. 경로에 추가 외곽선을 추가합니다."
 type: docs
 weight: 360
 url: /ko/net/system.drawing.drawing2d/graphicspath/widen/
 ---
 ## Widen(Pen) {#widen}
 
-경로에 윤곽선을 추가합니다.
+경로에 추가 외곽선을 추가합니다.
 
 ```csharp
 public void Widen(Pen pen)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pen | Pen | ㅏPen 경로의 원래 윤곽선과 이 메서드가 만드는 새 윤곽선 사이의 너비를 지정합니다. |
+| pen | Pen | 이 메서드가 생성하는 새 외곽선과 경로의 원래 외곽선 사이의 너비를 지정하는 Pen입니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| NotImplementedException | 방법이 구현되지 않았습니다. |
+| NotImplementedException | 메서드가 구현되지 않았습니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix) {#widen_1}
 
-에 윤곽을 추가합니다.GraphicsPath .
+GraphicsPath에 추가 외곽선을 추가합니다.
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pen | Pen | ㅏPen 경로의 원래 윤곽선과 이 메서드가 만드는 새 윤곽선 사이의 너비를 지정합니다. |
-| matrix | Matrix | ㅏMatrix 확장하기 전에 경로에 적용할 변환을 지정합니다. |
+| pen | Pen | 이 메서드가 생성하는 새 외곽선과 경로의 원래 외곽선 사이의 너비를 지정하는 Pen입니다. |
+| matrix | Matrix | 확장하기 전에 경로에 적용할 변환을 지정하는 Matrix입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix, float) {#widen_2}
 
-이것을 대체합니다.GraphicsPath 지정된 펜으로 이 경로를 그릴 때 채워지는 영역을 둘러싸는 곡선으로.
+이 GraphicsPath를 지정된 펜으로 그릴 때 채워지는 영역을 둘러싸는 곡선으로 교체합니다.
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix, float flatness)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pen | Pen | ㅏPen 경로의 원래 윤곽선과 이 메서드가 만드는 새 윤곽선 사이의 너비를 지정합니다. |
-| matrix | Matrix | ㅏMatrix 확장하기 전에 경로에 적용할 변환을 지정합니다. |
-| flatness | Single | 곡선의 평탄도를 지정하는 값입니다. |
+| pen | Pen | 이 메서드가 생성하는 새 외곽선과 경로의 원래 외곽선 사이의 너비를 지정하는 Pen입니다. |
+| matrix | Matrix | 확장하기 전에 경로에 적용할 변환을 지정하는 Matrix입니다. |
+| flatness | Single | 곡선의 flatness를 지정하는 값입니다. |
 
-### 비고
+## 비고
 
-MS System.Drawing 구현은 Widen() 내에서 Flatten()을 호출하거나 동일한 알고리즘을 사용합니다. Aspose.Drawing 구현은 곡선을 선분으로 대체하지 않고 Skia 알고리즘을 사용합니다. 그것은 무시`평탄` 매개변수.
+MS System.Drawing 구현은 Widen() 내부에서 Flatten()을 호출하거나 동일한 알고리즘을 사용합니다. Aspose.Drawing 구현은 곡선을 선분으로 변환하지 않고 Skia 알고리즘을 사용합니다. `flatness` 매개변수를 무시합니다.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

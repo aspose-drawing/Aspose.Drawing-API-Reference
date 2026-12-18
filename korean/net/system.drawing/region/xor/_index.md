@@ -1,90 +1,90 @@
 ---
-title: Region.Xor
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 업데이트Region 합집합에서 자체 with 의 교차점을 뺀 지정된RectangleF 구조.
+title: "Region.Xor"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 지정된 RectangleF 구조와 자체의 교차를 제외한 합집합으로 이 Region을 업데이트합니다"
 type: docs
 weight: 190
 url: /ko/net/system.drawing/region/xor/
 ---
 ## Xor(RectangleF) {#xor_2}
 
-업데이트Region 합집합에서 자체 with 의 교차점을 뺀 지정된RectangleF 구조.
+이 Region을 자체와 지정된 RectangleF 구조의 교차를 제외한 합집합으로 업데이트합니다.
 
 ```csharp
 public void Xor(RectangleF rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | RectangleF | 그만큼RectangleF structure ~로GraphicsPath) 이것으로Region. |
+| rect | RectangleF | 이 Region과 함께 사용할 RectangleF 구조. |
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Rectangle) {#xor_1}
 
-업데이트Region 지정된 the 와 자체의 교집합을 뺀 합집합으로Rectangle 구조.
+이 Region을 자체와 지정된 Rectangle 구조의 교차를 제외한 합집합으로 업데이트합니다.
 
 ```csharp
 public void Xor(Rectangle rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | Rectangle | 그만큼Rectangle 구조Xor with 이Region. |
+| rect | Rectangle | 이 Region과 XOR할 Rectangle 구조. |
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(GraphicsPath) {#xor}
 
-업데이트Region 지정된 the 와 자체의 교집합을 뺀 합집합으로GraphicsPath .
+이 Region을 자체와 지정된 GraphicsPath의 교차를 제외한 합집합으로 업데이트합니다.
 
 ```csharp
 public void Xor(GraphicsPath path)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| path | GraphicsPath | 그만큼GraphicsPath 에게Xor with 이Region. |
+| path | GraphicsPath | 이 Region과 XOR할 GraphicsPath. |
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Region) {#xor_3}
 
-업데이트Region 지정된 the 와 자체의 교집합을 뺀 합집합으로Region .
+이 Region을 자체와 지정된 Region의 교차를 제외한 합집합으로 업데이트합니다.
 
 ```csharp
 public void Xor(Region region)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| region | Region | 그만큼Region 에게Xor with 이Region. |
+| 지역 | 지역 | 이 Region과 XOR 할 Region. |
 
-### 또한보십시오
+### See Also
 
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

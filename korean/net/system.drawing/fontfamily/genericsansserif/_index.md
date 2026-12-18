@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GenericSansSerif
-second_title: .NET API 참조용 Aspose.Drawing
-description: FontFamily 재산. 일반 산세리프체 가져오기FontFamily object.
+title: "FontFamily.GenericSansSerif"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FontFamily 속성. 일반 산세리프 FontFamily 객체를 가져옵니다"
 type: docs
 weight: 30
 url: /ko/net/system.drawing/fontfamily/genericsansserif/
 ---
 ## FontFamily.GenericSansSerif property
 
-일반 산세리프체 가져오기FontFamily object.
+일반적인 산세리프 FontFamily 객체를 가져옵니다.
 
 ```csharp
 public static FontFamily GenericSansSerif { get; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏFontFamily 일반 산세리프 글꼴을 나타내는 개체입니다.
+일반 산세리프 글꼴을 나타내는 FontFamily 객체입니다.
 
-### 또한보십시오
+### See Also
 
 * class [FontFamily](../)
-* 네임스페이스 [System.Drawing](../../fontfamily/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GenericSerif
-second_title: .NET API 참조용 Aspose.Drawing
-description: FontFamily 재산. 일반 세리프 가져오기FontFamily .
+title: "FontFamily.GenericSerif"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FontFamily 속성. 일반 세리프 FontFamily를 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing/fontfamily/genericserif/
 ---
 ## FontFamily.GenericSerif property
 
-일반 세리프 가져오기FontFamily .
+일반적인 세리프 FontFamily를 가져옵니다.
 
 ```csharp
 public static FontFamily GenericSerif { get; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏFontFamily 일반적인 serif 글꼴을 나타냅니다.
+일반 세리프 글꼴을 나타내는 FontFamily.
 
-### 또한보십시오
+### See Also
 
 * class [FontFamily](../)
-* 네임스페이스 [System.Drawing](../../fontfamily/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

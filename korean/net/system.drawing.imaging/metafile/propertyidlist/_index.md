@@ -1,27 +1,27 @@
 ---
-title: Metafile.PropertyIdList
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metafile 재산. 여기에 저장된 속성 항목의 ID를 가져옵니다.Image .
+title: "Metafile.PropertyIdList"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metafile 속성. 이 Image에 저장된 속성 항목의 ID를 가져옵니다."
 type: docs
 weight: 60
 url: /ko/net/system.drawing.imaging/metafile/propertyidlist/
 ---
 ## Metafile.PropertyIdList property
 
-여기에 저장된 속성 항목의 ID를 가져옵니다.Image .
+이 Image에 저장된 속성 항목의 ID를 가져옵니다.
 
 ```csharp
 public override int[] PropertyIdList { get; }
 ```
 
-### 반환 값
+### Return Value
 
-이 이미지에 저장된 각 속성 항목에 대해 하나씩 속성 ID의 배열입니다.
+각 속성 항목에 대해 하나씩 저장된 속성 ID들의 배열입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

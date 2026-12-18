@@ -1,28 +1,28 @@
 ---
-title: Brushes.Azure
-second_title: .NET API 참조용 Aspose.Drawing
-description: Brushes 재산. 시스템 정의 가져오기Brush 물체.
+title: "Brushes.아주르"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Brushes 속성. 시스템 정의된 Brush 객체를 가져옵니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing/brushes/azure/
 ---
 ## Brushes.Azure property
 
-시스템 정의 가져오기[`Brush`](../../brush/) 물체.
+시스템 정의된 [`Brush`](../../brush/) 객체를 가져옵니다.
 
 ```csharp
 public static Brush Azure { get; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏ[`Brush`](../../brush/) 시스템 정의 색상으로 설정된 객체.
+시스템 정의된 색상으로 설정된 [`Brush`](../../brush/) 객체.
 
-### 또한보십시오
+### See Also
 
 * class [Brush](../../brush/)
 * class [Brushes](../)
-* 네임스페이스 [System.Drawing](../../brushes/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brushes/)
+* assembly [Aspose.Drawing](../../../)
 
 

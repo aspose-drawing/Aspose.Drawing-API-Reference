@@ -1,23 +1,23 @@
 ---
-title: Pen.ResetTransform
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pen 방법. 이에 대한 기하 변환 행렬을 재설정합니다.Pen 정체성에.
+title: "Pen.ResetTransform"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pen 메서드. 이 Pen에 대한 기하 변환 행렬을 단위 행렬로 재설정합니다."
 type: docs
 weight: 220
 url: /ko/net/system.drawing/pen/resettransform/
 ---
 ## Pen.ResetTransform method
 
-이에 대한 기하 변환 행렬을 재설정합니다.Pen 정체성에.
+이 펜의 기하학적 변환 매트릭스를 단위 행렬로 재설정합니다.
 
 ```csharp
 public void ResetTransform()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../)
-* 네임스페이스 [System.Drawing](../../pen/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

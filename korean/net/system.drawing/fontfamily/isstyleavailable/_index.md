@@ -1,32 +1,32 @@
 ---
-title: FontFamily.IsStyleAvailable
-second_title: .NET API 참조용 Aspose.Drawing
-description: FontFamily 방법. 지정된FontStyle 열거형을 사용할 수 있습니다.
+title: "FontFamily.IsStyleAvailable"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FontFamily 메서드. 지정된 FontStyle 열거형이 사용 가능한지 여부를 나타냅니다"
 type: docs
 weight: 140
 url: /ko/net/system.drawing/fontfamily/isstyleavailable/
 ---
 ## FontFamily.IsStyleAvailable method
 
-지정된FontStyle 열거형을 사용할 수 있습니다.
+지정된 FontStyle 열거형이 사용 가능한지 여부를 나타냅니다.
 
 ```csharp
 public bool IsStyleAvailable(FontStyle style)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| style | FontStyle | 그만큼FontStyle 테스트합니다. |
+| style | FontStyle | 테스트할 FontStyle입니다. |
 
-### 반환 값
+### Return Value
 
-지정된 경우 trueFontStyle 사용할 수 있습니다; 그렇지 않으면 거짓입니다.
+지정된 FontStyle이 사용 가능하면 true, 그렇지 않으면 false.
 
-### 또한보십시오
+### See Also
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* 네임스페이스 [System.Drawing](../../fontfamily/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

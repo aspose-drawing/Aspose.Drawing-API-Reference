@@ -1,7 +1,7 @@
 ---
-title: Color.Empty
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 필드. null인 색상을 나타냅니다.
+title: "Color.Empty"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 필드. null인 색상을 나타냅니다."
 type: docs
 weight: 1420
 url: /ko/net/system.drawing/color/empty/
@@ -14,10 +14,10 @@ null인 색상을 나타냅니다.
 public static readonly Color Empty;
 ```
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

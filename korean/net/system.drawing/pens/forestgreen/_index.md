@@ -1,28 +1,28 @@
 ---
-title: Pens.ForestGreen
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 숲을 녹색으로 가져옵니다.Pen .
+title: "Pens.ForestGreen"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 숲 녹색 Pen을 가져옵니다"
 type: docs
 weight: 450
 url: /ko/net/system.drawing/pens/forestgreen/
 ---
 ## Pens.ForestGreen property
 
-숲을 녹색으로 가져옵니다.Pen .
+포레스트 그린 Pen을 가져옵니다.
 
 ```csharp
 public static Pen ForestGreen { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-포레스트 그린Pen .
+숲 녹색 Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

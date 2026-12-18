@@ -1,28 +1,28 @@
 ---
-title: Metafile.Palette
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metafile 재산. 이것에 사용되는 색상표를 가져오거나 설정합니다.Image .
+title: "Metafile.Palette"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metafile 속성. 이 이미지에 사용되는 색상 팔레트를 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing.imaging/metafile/palette/
 ---
 ## Metafile.Palette property
 
-이것에 사용되는 색상표를 가져오거나 설정합니다.Image .
+이 Image에 사용되는 색상 팔레트를 가져오거나 설정합니다.
 
 ```csharp
 public override ColorPalette Palette { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏColorPalette 이 작업에 사용되는 색상 팔레트를 나타냅니다.Image.
+이 Image에 사용되는 색 팔레트를 나타내는 ColorPalette입니다.
 
-### 또한보십시오
+### See Also
 
 * class [ColorPalette](../../colorpalette/)
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

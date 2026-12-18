@@ -1,27 +1,27 @@
 ---
-title: Brush.Clone
-second_title: .NET API 참조용 Aspose.Drawing
-description: Brush 방법. 파생 클래스에서 재정의되면 이것의 정확한 복사본을 만듭니다.Brush .
+title: "Brush.Clone"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Brush 메서드. 파생 클래스에서 재정의될 경우 이 Brush의 정확한 복사본을 생성합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing/brush/clone/
 ---
 ## Brush.Clone method
 
-파생 클래스에서 재정의되면 이것의 정확한 복사본을 만듭니다.Brush .
+파생 클래스에서 재정의될 경우, 이 Brush의 정확한 복사본을 생성합니다.
 
 ```csharp
 public abstract object Clone()
 ```
 
-### 반환 값
+### Return Value
 
-새로운Brush 이 메서드가 만드는 것입니다.
+이 메서드가 생성하는 새로운 Brush.
 
-### 또한보십시오
+### See Also
 
 * class [Brush](../)
-* 네임스페이스 [System.Drawing](../../brush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brush/)
+* assembly [Aspose.Drawing](../../../)
 
 

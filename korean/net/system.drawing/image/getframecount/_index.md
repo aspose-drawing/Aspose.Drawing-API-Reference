@@ -1,7 +1,7 @@
 ---
-title: Image.GetFrameCount
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 방법. 지정된 차원의 프레임 수를 반환합니다.
+title: "Image.GetFrameCount"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 메서드. 지정된 차원의 프레임 수를 반환합니다."
 type: docs
 weight: 210
 url: /ko/net/system.drawing/image/getframecount/
@@ -14,19 +14,19 @@ url: /ko/net/system.drawing/image/getframecount/
 public int GetFrameCount(FrameDimension dimension)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| dimension | FrameDimension | ㅏFrameDimension 차원 유형의 ID를 지정합니다. |
+| 차원 | FrameDimension | 차원 유형의 식별자를 지정하는 FrameDimension. |
 
-### 반환 값
+### Return Value
 
 지정된 차원의 프레임 수입니다.
 
-### 또한보십시오
+### See Also
 
 * class [FrameDimension](../../../system.drawing.imaging/framedimension/)
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

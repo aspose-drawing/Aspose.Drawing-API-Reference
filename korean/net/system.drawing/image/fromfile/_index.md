@@ -1,31 +1,31 @@
 ---
-title: Image.FromFile
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 방법. 생성Image 지정된 파일에서.
+title: "Image.FromFile"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 메서드. 지정된 파일에서 Image를 생성합니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/image/fromfile/
 ---
 ## Image.FromFile method
 
-생성Image 지정된 파일에서.
+지정된 파일에서 Image를 생성합니다.
 
 ```csharp
 public static Image FromFile(string filename)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| filename | String | the 를 생성할 파일의 이름이 포함된 문자열Image. |
+| filename | String | Image를 생성할 파일 이름을 포함하는 문자열입니다. |
 
-### 반환 값
+### Return Value
 
-그만큼Image 이 방법은 생성합니다.
+이 메서드가 생성하는 Image입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

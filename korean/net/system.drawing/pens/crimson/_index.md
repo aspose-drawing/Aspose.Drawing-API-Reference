@@ -1,28 +1,28 @@
 ---
-title: Pens.Crimson
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 진홍색을 얻습니다.Pen .
+title: "Pens.Crimson"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens property. crimson Pen을 가져옵니다"
 type: docs
 weight: 200
 url: /ko/net/system.drawing/pens/crimson/
 ---
 ## Pens.Crimson property
 
-진홍색을 얻습니다.Pen .
+진홍색 펜을 가져옵니다.
 
 ```csharp
 public static Pen Crimson { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-크림슨Pen .
+그 crimson Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

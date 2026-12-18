@@ -1,32 +1,32 @@
 ---
-title: Size.op_Implicit
-second_title: .NET API 참조용 Aspose.Drawing
-description: Size 방법. 지정된Size 에게SizeF .
+title: "Size.op_Implicit"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Size 메서드. 지정된 Size를 SizeF로 변환합니다."
 type: docs
 weight: 180
 url: /ko/net/system.drawing/size/op_implicit/
 ---
 ## Size Implicit operator
 
-지정된Size ~에게SizeF .
+지정된 Size를 SizeF로 변환합니다.
 
 ```csharp
 public static implicit operator SizeF(Size p)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| p | Size | 그만큼Size 변환하다. |
+| p | Size | 변환할 Size입니다. |
 
-### 반환 값
+### Return Value
 
-그만큼SizeF 이 연산자가 변환하는 구조체입니다.
+이 연산자가 변환하는 대상인 SizeF 구조체입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* 네임스페이스 [System.Drawing](../../size/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

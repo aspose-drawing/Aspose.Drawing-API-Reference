@@ -1,33 +1,33 @@
 ---
-title: Region.Equals
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 지정된Region 이것과 동일하다Region 지정된 도면 표면의 .
+title: "Region.Equals"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 지정된 그리기 표면에서 지정된 Region이 이 Region과 동일한지 테스트합니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing/region/equals/
 ---
 ## Region.Equals method
 
-지정된Region 이것과 동일하다Region 지정된 도면 표면의 .
+지정된 그리기 표면에서 지정된 Region이 이 Region과 동일한지 테스트합니다.
 
 ```csharp
 public bool Equals(Region region, Graphics g)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| region | Region | 그만큼Region 테스트합니다. |
-| g | Graphics | ㅏGraphics 그리기 표면을 나타냅니다. |
+| 지역 | 지역 | 테스트할 Region입니다. |
+| g | Graphics | 그리기 표면을 나타내는 Graphics. |
 
-### 반환 값
+### Return Value
 
-영역의 내부가 이 영역의 내부와 동일한 경우 참이면 when *g* 매개변수가 적용됩니다. 그렇지 않으면 거짓입니다.
+*g* 매개변수와 연관된 변환이 적용될 때 region의 내부가 이 region의 내부와 동일하면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.AliceBlue
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 앨리스 블루 가져오기Pen .
+title: "Pens.AliceBlue"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. alice blue Pen을 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing/pens/aliceblue/
 ---
 ## Pens.AliceBlue property
 
-앨리스 블루 가져오기Pen .
+alice blue Pen을 가져옵니다.
 
 ```csharp
 public static Pen AliceBlue { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-앨리스 블루Pen .
+alice blue Pen입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

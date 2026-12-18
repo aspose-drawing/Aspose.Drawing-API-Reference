@@ -1,32 +1,32 @@
 ---
-title: PointF.op_Equality
-second_title: .NET API 참조용 Aspose.Drawing
-description: PointF 방법. 두 개를 비교합니다.PointFstructure. 결과는X 그리고Y 두 가지 중 properties PointF 구조가 동일합니다.
+title: "PointF.op_Equality"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PointF 메서드. 두 PointF 구조체를 비교합니다. 결과는 두 PointF 구조체의 X 및 Y 속성 값이 동일한지 여부를 지정합니다"
 type: docs
 weight: 120
 url: /ko/net/system.drawing/pointf/op_equality/
 ---
 ## PointF Equality operator
 
-두 개를 비교합니다.PointFstructure. 결과는X 그리고Y 두 가지 중 properties PointF 구조가 동일합니다.
+두 PointF 구조체를 비교합니다. 결과는 두 PointF 구조체의 X 및 Y 속성 값이 동일한지 여부를 지정합니다.
 
 ```csharp
 public static bool operator ==(PointF left, PointF right)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| left | PointF | 첫 번째PointF 비교하기 위해서. |
-| right | PointF | 두번째PointF 비교하기 위해서. |
+| 왼쪽 | PointF | 비교할 첫 번째 PointF. |
+| 오른쪽 | PointF | 비교할 두 번째 PointF. |
 
-### 반환 값
+### Return Value
 
-참인 경우X 그리고Y left 및 right 의 값PointF 구조는 동일합니다. 그렇지 않으면 거짓입니다.
+좌우 PointF 구조체의 X 및 Y 값이 동일하면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../)
-* 네임스페이스 [System.Drawing](../../pointf/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

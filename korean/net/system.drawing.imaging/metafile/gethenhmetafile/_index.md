@@ -1,27 +1,27 @@
 ---
-title: Metafile.GetHenhmetafile
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metafile 방법. Windows 핸들을 향상된Metafile .
+title: "Metafile.GetHenhmetafile"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metafile 메서드. 향상된 Metafile에 대한 Windows 핸들을 반환합니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing.imaging/metafile/gethenhmetafile/
 ---
 ## Metafile.GetHenhmetafile method
 
-Windows 핸들을 향상된Metafile .
+향상된 Metafile에 대한 Windows 핸들을 반환합니다.
 
 ```csharp
 public IntPtr GetHenhmetafile()
 ```
 
-### 반환 값
+### Return Value
 
-이 향상된 Windows 핸들Metafile.
+이 향상된 Metafile에 대한 Windows 핸들입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

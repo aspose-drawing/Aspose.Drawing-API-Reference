@@ -1,27 +1,27 @@
 ---
-title: Image.Dispose
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 방법. 이 이미지에서 사용하는 모든 리소스를 해제합니다.
+title: "Image.Dispose"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 메서드. 이 Image가 사용한 모든 리소스를 해제합니다."
 type: docs
 weight: 190
 url: /ko/net/system.drawing/image/dispose/
 ---
 ## Image.Dispose method
 
-이 이미지에서 사용하는 모든 리소스를 해제합니다.
+이 Image가 사용한 모든 리소스를 해제합니다.
 
 ```csharp
 public virtual void Dispose()
 ```
 
-### 비고
+## 비고
 
-이 메서드는 실제로 아무 작업도 수행하지 않습니다. System.Drawing API와의 호환성을 위한 것입니다.
+이 메서드는 실제로 아무 작업도 수행하지 않습니다. System.Drawing API와의 호환성을 위해 존재합니다.
 
-### 또한보십시오
+### See Also
 
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,45 +1,45 @@
 ---
-title: Class FrameDimension
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.Imaging.FrameDimension 수업. 이미지의 프레임 크기를 가져오는 속성을 제공합니다. 상속불가.
+title: "클래스 FrameDimension"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.Imaging.FrameDimension 클래스. 이미지의 프레임 차원을 가져오는 속성을 제공합니다. 상속할 수 없습니다."
 type: docs
-weight: 730
+weight: 720
 url: /ko/net/system.drawing.imaging/framedimension/
 ---
 ## FrameDimension class
 
-이미지의 프레임 크기를 가져오는 속성을 제공합니다. 상속불가.
+이미지의 프레임 차원을 가져오는 속성을 제공합니다. 상속할 수 없습니다.
 
 ```csharp
 public sealed class FrameDimension
 ```
 
-## 생성자
+## Constructors
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [FrameDimension](framedimension/)(Guid) | 의 새 인스턴스를 초기화합니다.`FrameDimension` 지정된 GUID 구조를 사용하는 클래스. |
+| [FrameDimension](framedimension/)(Guid) | 지정된 GUID 구조를 사용하여 `FrameDimension` 클래스의 새 인스턴스를 초기화합니다. |
 
-## 속성
+## Properties
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
 | static [Page](../../system.drawing.imaging/framedimension/page/) { get; } | 페이지 차원을 가져옵니다. |
 | static [Resolution](../../system.drawing.imaging/framedimension/resolution/) { get; } | 해상도 차원을 가져옵니다. |
 | static [Time](../../system.drawing.imaging/framedimension/time/) { get; } | 시간 차원을 가져옵니다. |
-| [Guid](../../system.drawing.imaging/framedimension/guid/) { get; } | 이것을 나타내는 GUID(Globally Unique Identifier)를 가져옵니다.FrameDimension object. |
+| [Guid](../../system.drawing.imaging/framedimension/guid/) { get; } | 이 FrameDimension 객체를 나타내는 전역 고유 식별자(GUID)를 가져옵니다. |
 
-## 행동 양식
+## 메서드
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| override [Equals](../../system.drawing.imaging/framedimension/equals/)(object) | 지정된 객체가 객체인지 여부를 나타내는 값을 반환합니다.FrameDimension 와 동일FrameDimension object. |
-| override [GetHashCode](../../system.drawing.imaging/framedimension/gethashcode/)() | 이에 대한 해시 코드를 반환합니다.FrameDimension object. |
-| override [ToString](../../system.drawing.imaging/framedimension/tostring/)() | 이것을 변환FrameDimension 사람이 읽을 수 있는 문자열에 대한 개체입니다. |
+| override [Equals](../../system.drawing.imaging/framedimension/equals/)(object) | 지정된 객체가 이 FrameDimension 객체와 동등한 FrameDimension인지 여부를 나타내는 값을 반환합니다. |
+| override [GetHashCode](../../system.drawing.imaging/framedimension/gethashcode/)() | 이 FrameDimension 객체에 대한 해시 코드를 반환합니다. |
+| override [ToString](../../system.drawing.imaging/framedimension/tostring/)() | 이 FrameDimension 객체를 사람이 읽을 수 있는 문자열로 변환합니다. |
 
-### 또한보십시오
+### See Also
 
-* 네임스페이스 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

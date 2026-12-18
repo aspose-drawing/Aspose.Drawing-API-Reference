@@ -1,51 +1,51 @@
 ---
-title: Graphics.TranslateTransform
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 지정된 translation 를 이 변환 매트릭스 앞에 추가하여 좌표계의 원점을 변경합니다.Graphics .
+title: "Graphics.TranslateTransform"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 지정된 변환을 이 Graphics의 변환 행렬에 앞에 추가하여 좌표계의 원점을 변경합니다."
 type: docs
 weight: 740
 url: /ko/net/system.drawing/graphics/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-지정된 translation 를 이 변환 매트릭스 앞에 추가하여 좌표계의 원점을 변경합니다.Graphics .
+이 Graphics의 변환 행렬 앞에 지정된 변환을 추가하여 좌표계의 원점을 변경합니다.
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| dx | Single | 변환의 x 좌표입니다. |
-| dy | Single | 변환의 y 좌표입니다. |
+| dx | Single | 변환의 x 좌표. |
+| dy | Single | 변환의 y 좌표. |
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-이 변환 행렬 에 지정된 변환을 적용하여 좌표계의 원점을 변경합니다.Graphics 지정된 order.
+이 Graphics의 변환 행렬에 지정된 순서대로 지정된 변환을 적용하여 좌표계의 원점을 변경합니다.
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| dx | Single | 변환의 x 좌표입니다. |
-| dy | Single | 변환의 y 좌표입니다. |
-| order | MatrixOrder | 회원MatrixOrdertranslation 가 변환 행렬 앞에 추가되는지 아니면 추가되는지를 지정하는 열거형입니다. |
+| dx | Single | 변환의 x 좌표. |
+| dy | Single | 변환의 y 좌표. |
+| order | MatrixOrder | 변환이 변환 행렬에 앞에 추가되는지 뒤에 추가되는지를 지정하는 MatrixOrder 열거형의 멤버. |
 
-### 또한보십시오
+### See Also
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

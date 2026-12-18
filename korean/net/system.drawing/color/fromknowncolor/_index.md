@@ -1,32 +1,32 @@
 ---
-title: Color.FromKnownColor
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 방법. 생성Color 지정된 미리 정의된 color. 의 구조
+title: "Color.FromKnownColor"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 메서드. 지정된 사전 정의 색에서 Color 구조체를 생성합니다"
 type: docs
 weight: 1440
 url: /ko/net/system.drawing/color/fromknowncolor/
 ---
 ## Color.FromKnownColor method
 
-생성Color 지정된 미리 정의된 color. 의 구조
+지정된 미리 정의된 색상으로부터 Color 구조체를 생성합니다.
 
 ```csharp
 public static Color FromKnownColor(KnownColor color)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| color | KnownColor | 의 요소KnownColor 열거. |
+| 색 | KnownColor | KnownColor 열거형의 요소입니다. |
 
-### 반환 값
+### Return Value
 
-그만큼Color 이 메서드가 만드는 것입니다.
+이 메서드가 생성하는 Color입니다.
 
-### 또한보십시오
+### See Also
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

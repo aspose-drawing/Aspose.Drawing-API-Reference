@@ -1,28 +1,28 @@
 ---
-title: Graphics.RenderingOrigin
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 재산. 이의 렌더링 원점을 가져오거나 설정합니다.Graphics 디더링 및 해치 브러시용.
+title: "Graphics.RenderingOrigin"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 속성. 이 Graphics의 디더링 및 해치 브러시용 렌더링 원점을 가져오거나 설정합니다."
 type: docs
 weight: 150
 url: /ko/net/system.drawing/graphics/renderingorigin/
 ---
 ## Graphics.RenderingOrigin property
 
-이의 렌더링 원점을 가져오거나 설정합니다.Graphics 디더링 및 해치 브러시용.
+이 Graphics의 디더링 및 해치 브러시용 렌더링 원점을 가져오거나 설정합니다.
 
 ```csharp
 public Point RenderingOrigin { get; set; }
 ```
 
-### 자산 가치
+### Property Value
 
-APoint 픽셀당 8비트 및 픽셀당 16비트 디더링 의 디더 원점을 나타내고 해치 브러시의 원점을 설정하는 데에도 사용되는 구조입니다.
+8비트-픽셀 및 16비트-픽셀 디더링을 위한 디더 원점을 나타내는 Point 구조체이며, 해치 브러시의 원점 설정에도 사용됩니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../../point/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

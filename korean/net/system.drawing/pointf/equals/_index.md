@@ -1,55 +1,55 @@
 ---
-title: PointF.Equals
-second_title: .NET API 참조용 Aspose.Drawing
-description: PointF 방법. 이 여부를 지정합니다.PointF 지정된 것과 동일한 좌표를 포함합니다.Object .
+title: "PointF.Equals"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PointF 메서드. 이 PointF가 지정된 객체와 동일한 좌표를 포함하는지 여부를 지정합니다"
 type: docs
 weight: 80
 url: /ko/net/system.drawing/pointf/equals/
 ---
 ## Equals(object) {#equals_1}
 
-이 여부를 지정합니다.PointF 지정된 것과 동일한 좌표를 포함합니다.Object .
+이 PointF가 지정된 Object와 동일한 좌표를 포함하는지 여부를 지정합니다.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| obj | Object | 그만큼Object 테스트합니다. |
+| obj | Object | 테스트할 객체. |
 
-### 반환 값
+### Return Value
 
-이 메서드는 다음과 같은 경우 true를 반환합니다.*obj* 이다PointF 이것과 같은 좌표를 가집니다Point .
+이 메서드는 *obj*가 PointF이며 이 점과 동일한 좌표를 가지고 있으면 true를 반환합니다
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../)
-* 네임스페이스 [System.Drawing](../../pointf/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(PointF) {#equals}
 
-다른 여부를 테스트합니다.[`PointF`](../) 구조체는 이것과 같은 위치에 있습니다.[`PointF`](../) 구조.
+다른 [`PointF`](../) 구조체가 이 [`PointF`](../) 구조체와 동일한 위치에 있는지 테스트합니다.
 
 ```csharp
 public bool Equals(PointF other)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| other | PointF | 기타 테스트 포인트 |
+| other | PointF | 테스트할 다른 점 |
 
-### 반환 값
+### Return Value
 
-이 메서드는 다음을 반환합니다.`진실` 다른 경우[`PointF`](../) 구조와 해당 X 및 Y 속성은 이것의 해당 속성과 동일합니다.[`PointF`](../) 구조; 그렇지 않으면,`거짓` .
+다른 [`PointF`](../) 구조체와 그 X 및 Y 속성이 이 [`PointF`](../) 구조체의 해당 속성과 동일하면 이 메서드는 `true`를 반환하고, 그렇지 않으면 `false`를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../)
-* 네임스페이스 [System.Drawing](../../pointf/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Image.Palette
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 재산. 이것에 사용되는 색상표를 가져오거나 설정합니다.Image .
+title: "Image.Palette"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 속성. 이 Image에 사용되는 색 팔레트를 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing/image/palette/
 ---
 ## Image.Palette property
 
-이것에 사용되는 색상표를 가져오거나 설정합니다.Image .
+이 Image에 사용되는 색상 팔레트를 가져오거나 설정합니다.
 
 ```csharp
 public abstract ColorPalette Palette { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏColorPalette 이 작업에 사용되는 색상 팔레트를 나타냅니다.Image.
+이 Image에 사용되는 색 팔레트를 나타내는 ColorPalette입니다.
 
-### 또한보십시오
+### See Also
 
 * class [ColorPalette](../../../system.drawing.imaging/colorpalette/)
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

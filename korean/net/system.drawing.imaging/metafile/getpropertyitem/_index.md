@@ -1,32 +1,32 @@
 ---
-title: Metafile.GetPropertyItem
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metafile 방법. 이 항목에서 지정된 속성 항목을 가져옵니다.Image .
+title: "Metafile.GetPropertyItem"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metafile 메서드. 이 이미지에서 지정된 속성 항목을 가져옵니다."
 type: docs
 weight: 110
 url: /ko/net/system.drawing.imaging/metafile/getpropertyitem/
 ---
 ## Metafile.GetPropertyItem method
 
-이 항목에서 지정된 속성 항목을 가져옵니다.Image .
+이 Image에서 지정된 속성 항목을 가져옵니다.
 
 ```csharp
 public override PropertyItem GetPropertyItem(int propid)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
 | propid | Int32 | 가져올 속성 항목의 ID입니다. |
 
-### 반환 값
+### Return Value
 
-그만큼[`PropertyItem`](../../propertyitem/) 이 방법은 얻습니다.
+이 메서드가 가져오는 [`PropertyItem`](../../propertyitem/)입니다.
 
-### 또한보십시오
+### See Also
 
 * class [PropertyItem](../../propertyitem/)
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,49 +1,49 @@
 ---
-title: GraphicsPath.AddRectangles
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPath 방법. 이 경로에 일련의 직사각형을 추가합니다.
+title: "GraphicsPath.AddRectangles"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPath 메서드. 이 경로에 일련의 사각형을 추가합니다."
 type: docs
 weight: 190
 url: /ko/net/system.drawing.drawing2d/graphicspath/addrectangles/
 ---
 ## AddRectangles(RectangleF[]) {#addrectangles}
 
-이 경로에 일련의 직사각형을 추가합니다.
+이 경로에 사각형들의 시리즈를 추가합니다.
 
 ```csharp
 public void AddRectangles(RectangleF[] rects)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rects | RectangleF[] | 배열RectangleF 추가할 사각형을 나타내는 구조체입니다. |
+| rects | RectangleF[] | 추가할 사각형을 나타내는 RectangleF 구조체 배열입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddRectangles(Rectangle[]) {#addrectangles_1}
 
-이 경로에 일련의 직사각형을 추가합니다.
+이 경로에 사각형들의 시리즈를 추가합니다.
 
 ```csharp
 public void AddRectangles(Rectangle[] rects)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rects | Rectangle[] | 배열Rectangle 추가할 사각형을 나타내는 구조체입니다. |
+| rects | Rectangle[] | 추가할 사각형을 나타내는 Rectangle 구조체 배열입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

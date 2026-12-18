@@ -1,28 +1,28 @@
 ---
-title: Metafile.PropertyItems
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metafile 재산. 여기에 저장된 모든 속성 항목메타데이터 조각을 가져옵니다.Image .
+title: "Metafile.PropertyItems"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metafile 속성. 이 Image에 저장된 모든 속성 항목 메타데이터를 가져옵니다."
 type: docs
 weight: 70
 url: /ko/net/system.drawing.imaging/metafile/propertyitems/
 ---
 ## Metafile.PropertyItems property
 
-여기에 저장된 모든 속성 항목(메타데이터 조각)을 가져옵니다.Image .
+이 Image에 저장된 모든 속성 항목(메타데이터 조각)을 가져옵니다.
 
 ```csharp
 public override PropertyItem[] PropertyItems { get; }
 ```
 
-### 반환 값
+### Return Value
 
-배열[`PropertyItem`](../../propertyitem/) 객체, image. 에 저장된 각 속성 항목에 대해 하나씩
+이미지에 저장된 각 속성 항목마다 하나씩 있는 [`PropertyItem`](../../propertyitem/) 객체 배열.
 
-### 또한보십시오
+### See Also
 
 * class [PropertyItem](../../propertyitem/)
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Asterisk
-second_title: .NET API 참조용 Aspose.Drawing
-description: SystemIcons 재산. 가져오기Icon 시스템 별표 아이콘이 포함된 개체WIN32 IDI_ASTERISK.
+title: "SystemIcons.Asterisk"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SystemIcons 속성. 시스템 별표 아이콘 WIN32 IDI_ASTERISK를 포함하는 Icon 객체를 가져옵니다"
 type: docs
 weight: 30
 url: /ko/net/system.drawing/systemicons/asterisk/
 ---
 ## SystemIcons.Asterisk property
 
-가져오기Icon 시스템 별표 아이콘이 포함된 개체(WIN32: IDI_ASTERISK).
+시스템 별표 아이콘을 포함하는 Icon 객체를 가져옵니다 (WIN32: IDI_ASTERISK).
 
 ```csharp
 public static Icon Asterisk { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-안Icon 시스템 별표 아이콘을 포함하는 개체.
+시스템 별표 아이콘을 포함하는 Icon 객체입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 네임스페이스 [System.Drawing](../../systemicons/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

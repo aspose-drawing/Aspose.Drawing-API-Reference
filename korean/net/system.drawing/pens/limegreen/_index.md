@@ -1,28 +1,28 @@
 ---
-title: Pens.LimeGreen
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 라임 그린을 얻습니다.Pen .
+title: "Pens.LimeGreen"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens property. lime green Pen을 가져옵니다"
 type: docs
 weight: 780
 url: /ko/net/system.drawing/pens/limegreen/
 ---
 ## Pens.LimeGreen property
 
-라임 그린을 얻습니다.Pen .
+라임 초록 펜을 가져옵니다.
 
 ```csharp
 public static Pen LimeGreen { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-라임 그린Pen .
+그 lime green Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

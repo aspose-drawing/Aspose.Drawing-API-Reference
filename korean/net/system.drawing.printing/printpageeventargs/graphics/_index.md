@@ -1,28 +1,28 @@
 ---
-title: PrintPageEventArgs.Graphics
-second_title: .NET API 참조용 Aspose.Drawing
-description: PrintPageEventArgs 재산. 가져오기Graphics 페이지를 그리는 데 사용됩니다.
+title: "PrintPageEventArgs.Graphics"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PrintPageEventArgs 속성. 페이지를 그리는 데 사용되는 Graphics를 가져옵니다"
 type: docs
 weight: 20
 url: /ko/net/system.drawing.printing/printpageeventargs/graphics/
 ---
 ## PrintPageEventArgs.Graphics property
 
-가져오기Graphics 페이지를 그리는 데 사용됩니다.
+페이지를 그리는 데 사용되는 Graphics를 가져옵니다.
 
 ```csharp
 public Graphics Graphics { get; }
 ```
 
-### 반환 값
+### Return Value
 
-Graphics 페이지를 그리는 데 사용됩니다.
+페이지를 그리는 데 사용되는 Graphics.
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../../../system.drawing/graphics/)
 * class [PrintPageEventArgs](../)
-* 네임스페이스 [System.Drawing.Printing](../../printpageeventargs/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.BurlyWood
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 튼튼한 나무를 얻습니다.Pen .
+title: "Pens.BurlyWood"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 버리우드 Pen을 가져옵니다"
 type: docs
 weight: 130
 url: /ko/net/system.drawing/pens/burlywood/
 ---
 ## Pens.BurlyWood property
 
-튼튼한 나무를 얻습니다.Pen .
+버리우드색 펜을 가져옵니다.
 
 ```csharp
 public static Pen BurlyWood { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-튼튼한 나무Pen .
+버리우드 Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

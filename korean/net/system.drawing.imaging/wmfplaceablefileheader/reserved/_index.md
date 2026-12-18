@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Reserved
-second_title: .NET API 참조용 Aspose.Drawing
-description: WmfPlaceableFileHeader 재산. 예약됨. 사용하지 마세요.
+title: "WmfPlaceableFileHeader.Reserved"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "WmfPlaceableFileHeader property. 예약됨. 사용하지 마십시오"
 type: docs
 weight: 100
 url: /ko/net/system.drawing.imaging/wmfplaceablefileheader/reserved/
 ---
 ## WmfPlaceableFileHeader.Reserved property
 
-예약됨. 사용하지 마세요.
+예약됨. 사용하지 마십시오.
 
 ```csharp
 public int Reserved { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-예약됨. 사용하지 마십시오 .
+예약됨. 사용하지 마십시오.
 
-### 또한보십시오
+### See Also
 
 * class [WmfPlaceableFileHeader](../)
-* 네임스페이스 [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Region.Transform
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 이것을 변환Region 지정된Matrix .
+title: "Region.Transform"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 지정된 Matrix에 따라 이 Region을 변환합니다."
 type: docs
 weight: 160
 url: /ko/net/system.drawing/region/transform/
 ---
 ## Region.Transform method
 
-이것을 변환Region 지정된Matrix .
+지정된 매트릭스로 이 Region을 변환합니다.
 
 ```csharp
 public void Transform(Matrix matrix)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | 그만큼Matrix 이것을 변형시키는 것으로Region. |
+| matrix | Matrix | 이 영역을 변환하는 매트릭스. |
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

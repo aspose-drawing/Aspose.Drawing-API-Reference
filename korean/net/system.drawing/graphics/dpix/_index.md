@@ -1,27 +1,27 @@
 ---
-title: Graphics.DpiX
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 재산. 이것의 수평 해상도를 얻습니다.Graphics .
+title: "Graphics.DpiX"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 속성. 이 Graphics의 수평 해상도를 가져옵니다."
 type: docs
 weight: 70
 url: /ko/net/system.drawing/graphics/dpix/
 ---
 ## Graphics.DpiX property
 
-이것의 수평 해상도를 얻습니다.Graphics .
+이 Graphics의 수평 해상도를 가져옵니다.
 
 ```csharp
 public float DpiX { get; }
 ```
 
-### 반환 값
+### Return Value
 
-이것에 의해 지원되는 수평 해상도 의 값(인치당 도트 수)Graphics.
+이 Graphics가 지원하는 수평 해상도의 DPI(인치당 점) 값입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

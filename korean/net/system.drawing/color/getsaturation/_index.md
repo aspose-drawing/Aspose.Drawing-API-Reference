@@ -1,27 +1,27 @@
 ---
-title: Color.GetSaturation
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 방법. 이에 대한 HSBhuesaturationbrightness 채도 값을 가져옵니다.Color 구조.
+title: "Color.GetSaturation"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 메서드. 이 Color 구조체에 대한 색조-채도-밝기(HSB) 포화도 값을 가져옵니다."
 type: docs
 weight: 1590
 url: /ko/net/system.drawing/color/getsaturation/
 ---
 ## Color.GetSaturation method
 
-이에 대한 HSB(hue-saturation-brightness) 채도 값을 가져옵니다.Color 구조.
+이 Color 구조체에 대한 색조-채도-명도(HSB) 채도 값을 가져옵니다.
 
 ```csharp
 public float GetSaturation()
 ```
 
-### 반환 값
+### Return Value
 
-이것의 채도Color. 채도의 범위는 0.0에서 1.0까지이며, 여기서 0.0은 그레이스케일이고 1.0은 가장 채도가 높습니다.
+이 Color의 포화도. 포화도는 0.0에서 1.0 사이이며, 0.0은 회색조, 1.0은 가장 포화된 상태입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

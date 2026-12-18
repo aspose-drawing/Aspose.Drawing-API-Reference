@@ -1,24 +1,24 @@
 ---
-title: Rectangle.Location
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 재산. 왼쪽 위 모서리의 좌표를 가져오거나 설정합니다.Rectangle 구조.
+title: "Rectangle.Location"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 속성. 이 Rectangle 구조의 왼쪽 위 모서리 좌표를 가져오거나 설정합니다"
 type: docs
 weight: 140
 url: /ko/net/system.drawing/rectangle/location/
 ---
 ## Rectangle.Location property
 
-왼쪽 위 모서리의 좌표를 가져오거나 설정합니다.Rectangle 구조.
+이 Rectangle 구조체의 왼쪽 위 모서리 좌표를 가져오거나 설정합니다.
 
 ```csharp
 public Point Location { get; set; }
 ```
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../../point/)
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

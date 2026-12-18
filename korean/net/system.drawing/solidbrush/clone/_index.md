@@ -1,27 +1,27 @@
 ---
-title: SolidBrush.Clone
-second_title: .NET API 참조용 Aspose.Drawing
-description: SolidBrush 방법. 이것의 정확한 복사본을 만듭니다.SolidBrush object.
+title: "SolidBrush.Clone"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SolidBrush 메서드. 이 SolidBrush 객체의 정확한 복사본을 생성합니다."
 type: docs
 weight: 30
 url: /ko/net/system.drawing/solidbrush/clone/
 ---
 ## SolidBrush.Clone method
 
-이것의 정확한 복사본을 만듭니다.SolidBrush object.
+이 SolidBrush 객체의 정확한 복사본을 생성합니다.
 
 ```csharp
 public override object Clone()
 ```
 
-### 반환 값
+### Return Value
 
-그만큼SolidBrush 이 메소드가 생성하는 객체.
+이 메서드가 생성하는 SolidBrush 객체입니다.
 
-### 또한보십시오
+### See Also
 
 * class [SolidBrush](../)
-* 네임스페이스 [System.Drawing](../../solidbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

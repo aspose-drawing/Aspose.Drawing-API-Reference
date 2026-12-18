@@ -1,23 +1,23 @@
 ---
-title: Region.MakeInfinite
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 초기화Region 무한한 내부에 객체.
+title: "Region.MakeInfinite"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 이 Region 객체를 무한한 내부로 초기화합니다."
 type: docs
 weight: 150
 url: /ko/net/system.drawing/region/makeinfinite/
 ---
 ## Region.MakeInfinite method
 
-초기화Region 무한한 내부에 객체.
+이 Region 객체를 무한한 내부로 초기화합니다.
 
 ```csharp
 public void MakeInfinite()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

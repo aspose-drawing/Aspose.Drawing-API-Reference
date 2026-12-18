@@ -1,27 +1,27 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metered 방법. 사용 파일 크기를 가져옵니다.
+title: "Metered.GetConsumptionQuantity"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metered 메서드. 소비 파일 크기를 가져옵니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.drawing/metered/getconsumptionquantity/
 ---
 ## Metered.GetConsumptionQuantity method
 
-사용 파일 크기를 가져옵니다.
+소비 파일 크기를 가져옵니다.
 
 ```csharp
 public static decimal GetConsumptionQuantity()
 ```
 
-### 반환 값
+### Return Value
 
-반품 소비 수량
+소비량을 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * class [Metered](../)
-* 네임스페이스 [Aspose.Drawing](../../metered/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

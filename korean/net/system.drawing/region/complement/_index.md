@@ -1,90 +1,90 @@
 ---
-title: Region.Complement
-second_title: .NET API 참조용 Aspose.Drawing
-description: Region 방법. 업데이트Region 지정된 부분을 포함하려면RectangleF 이것과 교차하지 않는 structure Region .
+title: "Region.Complement"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Region 메서드. 지정된 RectangleF 구조 중 이 Region과 교차하지 않는 부분을 포함하도록 이 Region을 업데이트합니다."
 type: docs
 weight: 30
 url: /ko/net/system.drawing/region/complement/
 ---
 ## Complement(RectangleF) {#complement_2}
 
-업데이트Region 지정된 부분을 포함하려면RectangleF 이것과 교차하지 않는 structure Region .
+이 Region을 업데이트하여 지정된 RectangleF 구조 중 이 Region과 교차하지 않는 부분을 포함하도록 합니다.
 
 ```csharp
 public void Complement(RectangleF rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | RectangleF | 그만큼RectangleF 이를 보완하는 구조Region. |
+| rect | RectangleF | 이 Region을 보완할 RectangleF 구조. |
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Rectangle) {#complement_1}
 
-업데이트Region 지정된 부분을 포함하려면Rectangle 이것과 교차하지 않는 structure Region .
+이 Region을 업데이트하여 지정된 Rectangle 구조 중 이 Region과 교차하지 않는 부분을 포함하도록 합니다.
 
 ```csharp
 public void Complement(Rectangle rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | Rectangle | 그만큼Rectangle 이를 보완하는 구조Region. |
+| rect | Rectangle | 이 Region을 보완할 Rectangle 구조. |
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(GraphicsPath) {#complement}
 
-업데이트Region 지정된 부분을 포함하려면GraphicsPath that does 는 이것과 교차하지 않습니다Region .
+이 Region을 업데이트하여 지정된 GraphicsPath 중 이 Region과 교차하지 않는 부분을 포함하도록 합니다.
 
 ```csharp
 public void Complement(GraphicsPath path)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| path | GraphicsPath | 그만큼GraphicsPath 이를 보완하기 위해Region. |
+| path | GraphicsPath | 이 Region을 보완할 GraphicsPath. |
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Region) {#complement_3}
 
-업데이트Region 지정된 부분을 포함하려면Regionnot 이것과 교차하지 않는Region .
+이 Region을 업데이트하여 지정된 Region 중 이 Region과 교차하지 않는 부분을 포함하도록 합니다.
 
 ```csharp
 public void Complement(Region region)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| region | Region | 그만큼Region 이를 보완하기 위한 반대Region 물체. |
+| 지역 | 지역 | 이 Region 객체를 보완할 Region 객체. |
 
-### 또한보십시오
+### See Also
 
 * class [Region](../)
-* 네임스페이스 [System.Drawing](../../region/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

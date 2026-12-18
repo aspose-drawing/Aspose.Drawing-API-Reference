@@ -1,23 +1,23 @@
 ---
-title: ImageFormat.Png
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageFormat 재산. W3C PNGPortable Network Graphics 이미지 형식을 가져옵니다.
+title: "ImageFormat.Png"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageFormat 속성. W3C Portable Network Graphics PNG 이미지 형식을 가져옵니다."
 type: docs
 weight: 90
 url: /ko/net/system.drawing.imaging/imageformat/png/
 ---
 ## ImageFormat.Png property
 
-W3C PNG(Portable Network Graphics) 이미지 형식을 가져옵니다.
+W3C 포터블 네트워크 그래픽스(PNG) 이미지 형식을 가져옵니다.
 
 ```csharp
 public static ImageFormat Png { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ImageFormat](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageformat/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

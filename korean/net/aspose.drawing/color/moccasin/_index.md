@@ -1,0 +1,27 @@
+---
+title: "Color.Moccasin"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 속성. 시스템 정의 색상을 가져오며, ARGB 값은 FFFFE4B5입니다."
+type: docs
+weight: 940
+url: /ko/net/aspose.drawing/color/moccasin/
+---
+## Color.Moccasin property
+
+ARGB 값이 #FFFFE4B5인 시스템 정의 색상을 가져옵니다.
+
+```csharp
+public static Color Moccasin { get; }
+```
+
+### Return Value
+
+시스템 정의 색상을 나타내는 Color입니다.
+
+### See Also
+
+* struct [Color](../)
+* namespace [Aspose.Drawing](../../color/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

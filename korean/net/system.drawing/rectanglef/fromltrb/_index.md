@@ -1,34 +1,34 @@
 ---
-title: RectangleF.FromLTRB
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 방법. 지정된 위치에 왼쪽 위 모서리와 오른쪽 아래 모서리가 있는 RectangleF 구조를 만듭니다.
+title: "RectangleF.FromLTRB"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 메서드. 지정된 위치에 좌상단 모서리와 우하단 모서리를 갖는 RectangleF 구조를 생성합니다."
 type: docs
 weight: 30
 url: /ko/net/system.drawing/rectanglef/fromltrb/
 ---
 ## RectangleF.FromLTRB method
 
-지정된 위치에 왼쪽 위 모서리와 오른쪽 아래 모서리가 있는 RectangleF 구조를 만듭니다.
+지정된 위치에 좌상단 모서리와 우하단 모서리를 갖는 RectangleF 구조체를 생성합니다.
 
 ```csharp
 public static RectangleF FromLTRB(float left, float top, float right, float bottom)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| left | Single | 직사각형 영역의 왼쪽 위 모퉁이의 x좌표입니다. |
-| top | Single | 사각형 영역의 왼쪽 위 모서리에 대한 y좌표입니다. |
-| right | Single | 직사각형 영역의 오른쪽 아래 모퉁이의 x 좌표입니다. |
-| bottom | Single | 직사각형 영역의 오른쪽 아래 모서리에 대한 y좌표입니다. |
+| 왼쪽 | Single | 직사각형 영역의 좌상단 모서리의 x좌표. |
+| 위쪽 | Single | 직사각형 영역의 좌상단 모서리의 y좌표. |
+| 오른쪽 | Single | 직사각형 영역의 우하단 모서리의 x좌표. |
+| 아래쪽 | Single | 직사각형 영역의 우하단 모서리의 y좌표. |
 
-### 반환 값
+### Return Value
 
-이 메서드가 만드는 새 RectangleF입니다.
+이 메서드가 생성하는 새로운 RectangleF.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

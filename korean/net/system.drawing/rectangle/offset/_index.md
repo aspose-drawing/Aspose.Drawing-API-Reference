@@ -1,7 +1,7 @@
 ---
-title: Rectangle.Offset
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 방법. 지정된 양만큼 이 사각형의 위치를 조정합니다.
+title: "Rectangle.Offset"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 메서드. 지정된 양만큼 이 사각형의 위치를 조정합니다."
 type: docs
 weight: 250
 url: /ko/net/system.drawing/rectangle/offset/
@@ -14,16 +14,16 @@ url: /ko/net/system.drawing/rectangle/offset/
 public void Offset(int x, int y)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| x | Int32 | 가로 오프셋입니다. |
-| y | Int32 | 세로 오프셋입니다. |
+| x | Int32 | 수평 오프셋. |
+| y | Int32 | 수직 오프셋. |
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -35,15 +35,15 @@ public void Offset(int x, int y)
 public void Offset(Point pos)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pos | Point | 오프셋. |
+| 위치 | Point | 오프셋. |
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../../point/)
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

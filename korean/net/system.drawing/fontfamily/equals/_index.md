@@ -1,31 +1,31 @@
 ---
-title: FontFamily.Equals
-second_title: .NET API 참조용 Aspose.Drawing
-description: FontFamily 방법. 지정된 개체가FontFamily 그리고 이것과 동일하다FontFamily .
+title: "FontFamily.Equals"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FontFamily 메서드. 지정된 객체가 FontFamily이며 이 FontFamily와 동일한지 여부를 나타냅니다"
 type: docs
 weight: 70
 url: /ko/net/system.drawing/fontfamily/equals/
 ---
 ## FontFamily.Equals method
 
-지정된 개체가FontFamily 그리고 이것과 동일하다FontFamily .
+지정된 객체가 FontFamily이며 이 FontFamily와 동일한지 여부를 나타냅니다.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| obj | Object | 테스트할 개체입니다. |
+| obj | Object | 테스트할 객체. |
 
-### 반환 값
+### Return Value
 
-`진실` 만약에*obj* 이다FontFamily 그리고 이것과 동일하다FontFamily ; 그렇지 않으면,`거짓` .
+`true` if *obj* is a FontFamily and is identical to this FontFamily; otherwise, `false`.
 
-### 또한보십시오
+### See Also
 
 * class [FontFamily](../)
-* 네임스페이스 [System.Drawing](../../fontfamily/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkSlateBlue
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 다크 슬레이트 블루를 얻습니다.Pen .
+title: "Pens.DarkSlateBlue"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 그 다크 슬레이트 블루 Pen을 가져옵니다"
 type: docs
 weight: 350
 url: /ko/net/system.drawing/pens/darkslateblue/
 ---
 ## Pens.DarkSlateBlue property
 
-다크 슬레이트 블루를 얻습니다.Pen .
+다크 슬레이트 블루 Pen을 가져옵니다.
 
 ```csharp
 public static Pen DarkSlateBlue { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-다크 슬레이트 블루Pen .
+그 다크 슬레이트 블루 Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

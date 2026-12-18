@@ -1,24 +1,24 @@
 ---
-title: SystemColors.HotTrack
-second_title: .NET API 참조용 Aspose.Drawing
-description: SystemColors 재산. 가져옵니다Color 핫 트랙 항목을 지정하는 데 사용되는 색상인 구조입니다.
+title: "SystemColors.HotTrack"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SystemColors 속성. 핫트랙된 항목을 지정하는 데 사용되는 색상인 Color 구조체를 가져옵니다."
 type: docs
 weight: 200
 url: /ko/net/system.drawing/systemcolors/hottrack/
 ---
 ## SystemColors.HotTrack property
 
-가져옵니다Color 핫 트랙 항목을 지정하는 데 사용되는 색상인 구조입니다.
+핫 트랙된 항목을 표시하는 데 사용되는 색인 Color 구조체를 가져옵니다.
 
 ```csharp
 public static Color HotTrack { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* 네임스페이스 [System.Drawing](../../systemcolors/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,48 +1,48 @@
 ---
-title: PathGradientBrush.SetBlendTriangularShape
-second_title: .NET API 참조용 Aspose.Drawing
-description: PathGradientBrush 방법. 중앙 색상과 하나의 주변 색상에 대한 선형 감쇠로 그라데이션을 만듭니다.
+title: "PathGradientBrush.SetBlendTriangularShape"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PathGradientBrush 메서드. 중심 색상과 주변 색상 하나로 선형 감소하는 그라디언트를 생성합니다."
 type: docs
 weight: 160
 url: /ko/net/system.drawing.drawing2d/pathgradientbrush/setblendtriangularshape/
 ---
 ## SetBlendTriangularShape(float) {#setblendtriangularshape}
 
-중앙 색상과 하나의 주변 색상에 대한 선형 감쇠로 그라데이션을 만듭니다.
+중심 색상과 하나의 주변 색상으로 선형 감소하는 그라디언트를 생성합니다.
 
 ```csharp
 public void SetBlendTriangularShape(float focus)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| focus | Single | path 의 중심에서 경로 경계까지의 방사형을 따라 중심 색상이 가장 높은 강도가 되는 위치를 지정하는 0에서 1 사이의 값입니다. 1(기본값) 값은 가장 높은 강도를 중심에 배치합니다. 경로의. |
+| 초점 | Single | 0부터 1까지의 값으로, 경로의 중심에서 경계까지의 방사선 상에서 중심 색상의 최대 강도가 위치하는 지점을 지정합니다. 값이 1(기본값)인 경우 최대 강도가 경로의 중심에 배치됩니다. |
 
-### 또한보십시오
+### See Also
 
 * class [PathGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetBlendTriangularShape(float, float) {#setblendtriangularshape_1}
 
-중앙 색상과 각 주변 색상에 대한 선형 감쇠로 그라데이션을 만듭니다.
+중심 색상과 각 주변 색상으로 선형 감소하는 그라디언트를 생성합니다.
 
 ```csharp
 public void SetBlendTriangularShape(float focus, float scale)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| focus | Single | path 의 중심에서 경로 경계까지의 방사형을 따라 중심 색상이 가장 높은 강도가 되는 위치를 지정하는 0에서 1 사이의 값입니다. 1(기본값) 값은 가장 높은 강도를 중심에 배치합니다. 경로의. |
-| scale | Single | 경계 색상과 혼합되는 gets 중심 색상의 최대 강도를 지정하는 0에서 1 사이의 값입니다. 값 1은 중심 색상의 가능한 가장 높은 강도( )를 유발하며 이것이 기본값입니다. |
+| 초점 | Single | 0부터 1까지의 값으로, 경로의 중심에서 경계까지의 방사선 상에서 중심 색상의 최대 강도가 위치하는 지점을 지정합니다. 값이 1(기본값)인 경우 최대 강도가 경로의 중심에 배치됩니다. |
+| 스케일 | Single | 0부터 1까지의 값으로, 경계 색상과 혼합되는 중심 색상의 최대 강도를 지정합니다. 값이 1이면 중심 색상의 가능한 최고 강도가 적용되며, 이는 기본값입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [PathGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

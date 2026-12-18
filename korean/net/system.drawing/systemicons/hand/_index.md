@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Hand
-second_title: .NET API 참조용 Aspose.Drawing
-description: SystemIcons 재산. 가져오기Icon 시스템 손 아이콘을 포함하는 개체WIN32 IDI_HAND.
+title: "SystemIcons.Hand"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SystemIcons 속성. 시스템 손 아이콘 WIN32 IDI_HAND를 포함하는 Icon 객체를 가져옵니다"
 type: docs
 weight: 60
 url: /ko/net/system.drawing/systemicons/hand/
 ---
 ## SystemIcons.Hand property
 
-가져오기Icon 시스템 손 아이콘을 포함하는 개체(WIN32: IDI_HAND).
+시스템 손 아이콘을 포함하는 Icon 객체를 가져옵니다 (WIN32: IDI_HAND).
 
 ```csharp
 public static Icon Hand { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-안Icon 시스템 손 아이콘을 포함하는 개체입니다.
+시스템 손 아이콘을 포함하는 Icon 객체입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 네임스페이스 [System.Drawing](../../systemicons/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

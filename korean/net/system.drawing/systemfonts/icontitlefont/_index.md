@@ -1,24 +1,24 @@
 ---
-title: SystemFonts.IconTitleFont
-second_title: .NET API 참조용 Aspose.Drawing
-description: SystemFonts 재산. 가져오기Font 아이콘 제목에 사용됩니다.
+title: "SystemFonts.IconTitleFont"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SystemFonts 속성. 아이콘 제목에 사용되는 Font을 가져옵니다"
 type: docs
 weight: 40
 url: /ko/net/system.drawing/systemfonts/icontitlefont/
 ---
 ## SystemFonts.IconTitleFont property
 
-가져오기Font 아이콘 제목에 사용됩니다.
+아이콘 제목에 사용되는 Font를 가져옵니다.
 
 ```csharp
 public static Font IconTitleFont { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* 네임스페이스 [System.Drawing](../../systemfonts/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

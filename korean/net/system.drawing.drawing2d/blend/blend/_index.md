@@ -1,43 +1,43 @@
 ---
-title: Blend.Blend
-second_title: .NET API 참조용 Aspose.Drawing
-description: Blend 건설자. 의 새 인스턴스를 초기화합니다.Blend 클래스.
+title: "Blend.Blend"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Blend 생성자. Blend 클래스의 새 인스턴스를 초기화합니다"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.drawing2d/blend/blend/
 ---
 ## Blend() {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`Blend`](../) 클래스.
+`[`Blend`](../)` 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Blend()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Blend](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../blend/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Blend(int) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`Blend`](../) class 지정된 수의 요소 및 위치.
+`[`Blend`](../)` 클래스의 새 인스턴스를 지정된 요인 및 위치 수와 함께 초기화합니다.
 
 ```csharp
 public Blend(int count)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| count | Int32 | 의 요소 수Factors 및Positions 배열. |
+| count | Int32 | Factors 및 Positions 배열의 요소 수입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Blend](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../blend/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 

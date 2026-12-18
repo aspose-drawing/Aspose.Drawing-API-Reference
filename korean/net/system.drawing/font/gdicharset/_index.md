@@ -1,27 +1,27 @@
 ---
-title: Font.GdiCharSet
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 재산. GDI 문자 집합을 지정하는 바이트 값을 가져옵니다.Font 사용합니다.
+title: "Font.GdiCharSet"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 속성. 이 Font이 사용하는 GDI 문자 집합을 지정하는 바이트 값을 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing/font/gdicharset/
 ---
 ## Font.GdiCharSet property
 
-GDI 문자 집합을 지정하는 바이트 값을 가져옵니다.Font 사용합니다.
+이 Font가 사용하는 GDI 문자 집합을 지정하는 바이트 값을 가져옵니다.
 
 ```csharp
 public byte GdiCharSet { get; }
 ```
 
-### 반환 값
+### Return Value
 
-이 GDI 문자 집합을 지정하는 바이트 값Font 사용합니다.
+이 Font이 사용하는 GDI 문자 집합을 지정하는 바이트 값입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

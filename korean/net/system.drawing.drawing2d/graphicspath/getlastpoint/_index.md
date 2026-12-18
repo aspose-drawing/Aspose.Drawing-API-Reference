@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.GetLastPoint
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPath 방법. 이 PathPoints 배열의 마지막 지점을 가져옵니다.GraphicsPath .
+title: "GraphicsPath.GetLastPoint"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPath 메서드. 이 GraphicsPath의 PathPoints 배열에서 마지막 점을 가져옵니다"
 type: docs
 weight: 270
 url: /ko/net/system.drawing.drawing2d/graphicspath/getlastpoint/
 ---
 ## GraphicsPath.GetLastPoint method
 
-이 PathPoints 배열의 마지막 지점을 가져옵니다.[`GraphicsPath`](../) .
+이 [`GraphicsPath`](../)의 PathPoints 배열에서 마지막 점을 가져옵니다.
 
 ```csharp
 public PointF GetLastPoint()
 ```
 
-### 반환 값
+### Return Value
 
-이 PathPoints 배열의 마지막 지점[`GraphicsPath`](../).
+이 [`GraphicsPath`](../)의 PathPoints 배열에 있는 마지막 점.
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

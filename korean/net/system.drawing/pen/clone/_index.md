@@ -1,33 +1,33 @@
 ---
-title: Pen.Clone
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pen 방법. 이것의 정확한 복사본을 만듭니다.Pen .
+title: "Pen.Clone"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pen 메서드. 이 Pen의 정확한 복사본을 생성합니다."
 type: docs
 weight: 190
 url: /ko/net/system.drawing/pen/clone/
 ---
 ## Pen.Clone method
 
-이것의 정확한 복사본을 만듭니다.Pen .
+이 펜의 정확한 복사본을 생성합니다.
 
 ```csharp
 public object Clone()
 ```
 
-### 반환 값
+### Return Value
 
-안Object 에 캐스팅할 수 있는Pen.
+Pen으로 캐스팅할 수 있는 객체입니다.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| NotImplementedException | 방법이 구현되지 않았습니다. |
+| NotImplementedException | 메서드가 구현되지 않았습니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../)
-* 네임스페이스 [System.Drawing](../../pen/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GetHashCode
-second_title: .NET API 참조용 Aspose.Drawing
-description: FontFamily 방법. 이에 대한 해시 코드를 가져옵니다.FontFamily .
+title: "FontFamily.GetHashCode"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FontFamily 메서드. 이 FontFamily에 대한 해시 코드를 가져옵니다"
 type: docs
 weight: 110
 url: /ko/net/system.drawing/fontfamily/gethashcode/
 ---
 ## FontFamily.GetHashCode method
 
-이에 대한 해시 코드를 가져옵니다.FontFamily .
+이 FontFamily의 해시 코드를 가져옵니다.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### 반환 값
+### Return Value
 
-이에 대한 해시 코드FontFamily .
+이 FontFamily의 해시 코드입니다.
 
-### 또한보십시오
+### See Also
 
 * class [FontFamily](../)
-* 네임스페이스 [System.Drawing](../../fontfamily/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

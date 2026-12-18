@@ -1,7 +1,7 @@
 ---
-title: WmfPlaceableFileHeader.Key
-second_title: .NET API 참조용 Aspose.Drawing
-description: WmfPlaceableFileHeader 재산. 배치 가능한 메타파일 헤더의 존재를 나타내는 값을 가져오거나 설정합니다.
+title: "WmfPlaceableFileHeader.Key"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "WmfPlaceableFileHeader property. 값을 가져오거나 설정합니다. 이 값은 배치 가능한 메타파일 헤더의 존재를 나타냅니다."
 type: docs
 weight: 90
 url: /ko/net/system.drawing.imaging/wmfplaceablefileheader/key/
@@ -14,14 +14,14 @@ url: /ko/net/system.drawing.imaging/wmfplaceablefileheader/key/
 public int Key { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
 배치 가능한 메타파일 헤더의 존재를 나타내는 값입니다.
 
-### 또한보십시오
+### See Also
 
 * class [WmfPlaceableFileHeader](../)
-* 네임스페이스 [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

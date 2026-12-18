@@ -1,27 +1,27 @@
 ---
-title: Rectangle.GetHashCode
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 방법. 이에 대한 해시 코드를 반환합니다.Rectangle 구조. 해시 코드 사용에 대한 자세한 내용은 GetHashCode . 를 참조하세요.
+title: "Rectangle.GetHashCode"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 메서드. 이 Rectangle 구조의 해시 코드를 반환합니다. 해시 코드 사용에 대한 정보는 GetHashCode를 참조하십시오."
 type: docs
 weight: 230
 url: /ko/net/system.drawing/rectangle/gethashcode/
 ---
 ## Rectangle.GetHashCode method
 
-이에 대한 해시 코드를 반환합니다.Rectangle 구조. 해시 코드 사용에 대한 자세한 내용은 GetHashCode . 를 참조하세요.
+이 Rectangle 구조의 해시 코드를 반환합니다. 해시 코드 사용에 대한 정보는 GetHashCode를 참조하십시오.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### 반환 값
+### Return Value
 
 이 사각형의 해시 코드를 나타내는 정수입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Pen.DashPattern
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pen 재산. 사용자 지정 대시 및 공백의 배열을 가져오거나 설정합니다.
+title: "Pen.DashPattern"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pen 속성. 사용자 정의 대시와 공백 배열을 가져오거나 설정합니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing/pen/dashpattern/
 ---
 ## Pen.DashPattern property
 
-사용자 지정 대시 및 공백의 배열을 가져오거나 설정합니다.
+사용자 지정 대시 및 공백 배열을 가져오거나 설정합니다.
 
 ```csharp
 public float[] DashPattern { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-점선에서 교대로 대시와 공백의 길이를 지정하는 실수 배열입니다.
+대시선에서 교대로 나타나는 대시와 공백의 길이를 지정하는 실수 배열입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../)
-* 네임스페이스 [System.Drawing](../../pen/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

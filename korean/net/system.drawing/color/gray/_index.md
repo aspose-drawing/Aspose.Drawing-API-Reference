@@ -1,27 +1,27 @@
 ---
-title: Color.Gray
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 재산. ARGB 값이 FF808080인 시스템 정의 색상을 가져옵니다.
+title: "Color.Gray"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 속성. ARGB 값이 FF808080인 시스템 정의 색상을 가져옵니다."
 type: docs
 weight: 510
 url: /ko/net/system.drawing/color/gray/
 ---
 ## Color.Gray property
 
-ARGB 값이 #FF808080인 시스템 정의 색상을 가져옵니다.
+시스템 정의 색상을 가져오며 ARGB 값은 #FF808080입니다.
 
 ```csharp
 public static Color Gray { get; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏColor시스템 정의 색상을 나타내는 구조입니다.
+시스템 정의 색상을 나타내는 Color 구조체.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

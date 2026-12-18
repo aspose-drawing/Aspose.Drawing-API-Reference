@@ -1,27 +1,27 @@
 ---
-title: Color.ToString
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 방법. 반환String이 instance. 를 나타냅니다.
+title: "Color.ToString"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 메서드. 이 인스턴스를 나타내는 문자열을 반환합니다"
 type: docs
 weight: 1620
 url: /ko/net/system.drawing/color/tostring/
 ---
 ## Color.ToString method
 
-반환String이 instance. 를 나타냅니다.
+이 인스턴스를 나타내는 문자열을 반환합니다.
 
 ```csharp
 public override string ToString()
 ```
 
-### 반환 값
+### Return Value
 
-AString이 instance. 를 나타냅니다.
+이 인스턴스를 나타내는 문자열.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

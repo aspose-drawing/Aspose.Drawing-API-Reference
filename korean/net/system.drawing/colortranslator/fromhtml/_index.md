@@ -1,32 +1,32 @@
 ---
-title: ColorTranslator.FromHtml
-second_title: .NET API 참조용 Aspose.Drawing
-description: ColorTranslator 방법. HTML 색상 표현을 GDI로 변환합니다.Color 구조.
+title: "ColorTranslator.FromHtml"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ColorTranslator 메서드. HTML 색상 표현을 GDI Color 구조체로 변환합니다"
 type: docs
 weight: 20
 url: /ko/net/system.drawing/colortranslator/fromhtml/
 ---
 ## ColorTranslator.FromHtml method
 
-HTML 색상 표현을 GDI+로 변환합니다.Color 구조.
+HTML 색상 표현을 GDI+ Color 구조로 변환합니다.
 
 ```csharp
 public static Color FromHtml(string htmlColor)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| htmlColor | String | 번역할 Html 색상의 문자열 표현입니다. |
+| htmlColor | String | 변환할 Html 색상의 문자열 표현입니다. |
 
-### 반환 값
+### Return Value
 
-그만큼Color 번역된 HTML 색상을 나타내는 구조 또는Empty htmlColor가 null인 경우.
+변환된 HTML 색상을 나타내는 Color 구조체이며, htmlColor가 null인 경우 Empty입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* 네임스페이스 [System.Drawing](../../colortranslator/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

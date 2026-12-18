@@ -1,7 +1,7 @@
 ---
-title: PrinterSettings.ToPage
-second_title: .NET API 참조용 Aspose.Drawing
-description: PrinterSettings 재산. 인쇄할 마지막 페이지 번호를 가져옵니다.
+title: "PrinterSettings.ToPage"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PrinterSettings 속성. 인쇄할 마지막 페이지 번호를 가져옵니다"
 type: docs
 weight: 50
 url: /ko/net/system.drawing.printing/printersettings/topage/
@@ -14,20 +14,20 @@ url: /ko/net/system.drawing.printing/printersettings/topage/
 public static int ToPage { get; }
 ```
 
-### 반환 값
+### Return Value
 
-인쇄할 마지막 페이지 번호입니다.
+인쇄할 마지막 페이지 번호.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | 값은`ToPage` 속성이 0보다 작습니다. |
+| ArgumentException | `ToPage` 속성의 값이 0보다 작습니다. |
 
-### 또한보십시오
+### See Also
 
 * class [PrinterSettings](../)
-* 네임스페이스 [System.Drawing.Printing](../../printersettings/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

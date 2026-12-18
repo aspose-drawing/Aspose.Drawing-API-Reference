@@ -1,28 +1,28 @@
 ---
-title: Pens.DimGray
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 희미한 회색을 얻습니다.Pen .
+title: "Pens.DimGray"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 짙은 회색 펜을 가져옵니다"
 type: docs
 weight: 410
 url: /ko/net/system.drawing/pens/dimgray/
 ---
 ## Pens.DimGray property
 
-희미한 회색을 얻습니다.Pen .
+딤 그레이 Pen을 가져옵니다.
 
 ```csharp
 public static Pen DimGray { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-희미한 회색Pen .
+짙은 회색 펜.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

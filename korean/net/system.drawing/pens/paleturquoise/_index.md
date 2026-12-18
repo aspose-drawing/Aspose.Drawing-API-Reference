@@ -1,28 +1,28 @@
 ---
-title: Pens.PaleTurquoise
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 옅은 청록색을 얻습니다.Pen .
+title: "Pens.PaleTurquoise"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 연한 청록색 펜을 가져옵니다"
 type: docs
 weight: 1050
 url: /ko/net/system.drawing/pens/paleturquoise/
 ---
 ## Pens.PaleTurquoise property
 
-옅은 청록색을 얻습니다.Pen .
+연한 청록색 펜을 가져옵니다.
 
 ```csharp
 public static Pen PaleTurquoise { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-옅은 청록색Pen .
+연한 청록색 펜.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,48 +1,48 @@
 ---
-title: LinearGradientBrush.SetBlendTriangularShape
-second_title: .NET API 참조용 Aspose.Drawing
-description: LinearGradientBrush 방법. 중앙 색상을 사용하여 선형 그래디언트를 만들고 양쪽 끝에서 단일 색상으로 선형 감쇠를 만듭니다.
+title: "LinearGradientBrush.SetBlendTriangularShape"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "LinearGradientBrush 메서드. 중앙 색상과 양쪽 끝으로 단일 색상으로 선형 감소하는 선형 그라디언트를 생성합니다."
 type: docs
 weight: 140
 url: /ko/net/system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/
 ---
 ## SetBlendTriangularShape(float) {#setblendtriangularshape}
 
-중앙 색상을 사용하여 선형 그래디언트를 만들고 양쪽 끝에서 단일 색상으로 선형 감쇠를 만듭니다.
+중심 색상과 양쪽 끝에 단일 색상으로 선형 감쇠되는 선형 그라디언트를 생성합니다.
 
 ```csharp
 public void SetBlendTriangularShape(float focus)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| focus | Single | gradient 의 중심을 지정하는 0에서 1 사이의 값(그라데이션이 끝 색상으로만 구성되는 지점). |
+| 초점 | Single | 0부터 1까지의 값으로, 그라디언트의 중심을 지정합니다 (그라디언트가 오직 끝 색상만으로 구성되는 지점). |
 
-### 또한보십시오
+### See Also
 
 * class [LinearGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetBlendTriangularShape(float, float) {#setblendtriangularshape_1}
 
-중앙 색상을 사용하여 선형 그래디언트를 만들고 양쪽 끝에서 단일 색상으로 선형 감쇠를 만듭니다.
+중심 색상과 양쪽 끝에 단일 색상으로 선형 감쇠되는 선형 그라디언트를 생성합니다.
 
 ```csharp
 public void SetBlendTriangularShape(float focus, float scale)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| focus | Single | gradient 의 중심을 지정하는 0에서 1 사이의 값(그라데이션이 끝 색상으로만 구성되는 지점). |
-| scale | Single | 시작 color 에서 색상 감소 속도를 지정하는 0에서 1 사이의 값*focus* (엔딩 컬러) |
+| 초점 | Single | 0부터 1까지의 값으로, 그라디언트의 중심을 지정합니다 (그라디언트가 오직 끝 색상만으로 구성되는 지점). |
+| 스케일 | Single | 0부터 1까지의 값으로, 색상이 시작 색상에서 *focus* (끝 색상)까지 얼마나 빠르게 감소하는지를 지정합니다. |
 
-### 또한보십시오
+### See Also
 
 * class [LinearGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Encoder.Encoder
-second_title: .NET API 참조용 Aspose.Drawing
-description: Encoder 건설자. 의 새 인스턴스를 초기화합니다.Encoder 지정된 GUIDGlobally Unique Identifier의 클래스입니다. GUID는 이미지 인코더 매개변수 범주를 지정합니다.
+title: "Encoder.Encoder"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Encoder 생성자. 지정된 전역 고유 식별자 GUID를 사용하여 Encoder 클래스의 새 인스턴스를 초기화합니다. GUID는 이미지 인코더 매개변수 카테고리를 지정합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing.imaging/encoder/encoder/
 ---
 ## Encoder constructor
 
-의 새 인스턴스를 초기화합니다.[`Encoder`](../) 지정된 GUID(Globally Unique Identifier)의 클래스입니다. GUID는 이미지 인코더 매개변수 범주를 지정합니다.
+지정된 전역 고유 식별자(GUID)를 사용하여 [`Encoder`](../) 클래스의 새 인스턴스를 초기화합니다. GUID는 이미지 인코더 매개변수 카테고리를 지정합니다.
 
 ```csharp
 public Encoder(Guid guid)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| guid | Guid | 이미지 인코더 매개변수 범주를 식별하는 전역적으로 고유한 식별자입니다. |
+| guid | Guid | 이미지 인코더 매개변수 카테고리를 식별하는 전역 고유 식별자입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Encoder](../)
-* 네임스페이스 [System.Drawing.Imaging](../../encoder/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 
