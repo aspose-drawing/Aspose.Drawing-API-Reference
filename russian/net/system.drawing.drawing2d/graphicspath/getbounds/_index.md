@@ -1,14 +1,14 @@
 ---
-title: GetBounds
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Возвращает прямоугольник который ограничивает этоGraphicsPath .
+title: "GraphicsPath.GetBounds"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод GraphicsPath. Возвращает прямоугольник, ограничивающий этот GraphicsPath."
 type: docs
 weight: 260
 url: /ru/net/system.drawing.drawing2d/graphicspath/getbounds/
 ---
 ## GetBounds() {#getbounds}
 
-Возвращает прямоугольник, который ограничивает этоGraphicsPath .
+Возвращает прямоугольник, ограничивающий этот GraphicsPath.
 
 ```csharp
 public RectangleF GetBounds()
@@ -16,20 +16,20 @@ public RectangleF GetBounds()
 
 ### Возвращаемое значение
 
-АRectangleF который представляет собой прямоугольник, который ограничивает этоGraphicsPath.
+Прямоугольник RectangleF, представляющий прямоугольник, ограничивающий этот GraphicsPath.
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetBounds(Matrix) {#getbounds_1}
 
-Возвращает прямоугольник, который ограничивает этоGraphicsPath когда этот путь is преобразован указаннымMatrix .
+Возвращает прямоугольник, ограничивающий этот GraphicsPath, когда этот путь трансформируется указанной матрицей.
 
 ```csharp
 public RectangleF GetBounds(Matrix matrix)
@@ -37,25 +37,25 @@ public RectangleF GetBounds(Matrix matrix)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | Matrix | Matrix который указывает преобразование , которое должно быть применено к этому пути перед вычислением ограничивающего прямоугольника. Этот путь не преобразуется постоянно; преобразование используется только во время процесса вычисления ограничивающего прямоугольника. |
+| матрица | Matrix | Матрица Matrix, определяющая преобразование, применяемое к этому пути перед вычислением ограничивающего прямоугольника. Этот путь не преобразуется постоянно; преобразование используется только в процессе вычисления ограничивающего прямоугольника. |
 
 ### Возвращаемое значение
 
-АRectangleF который представляет собой прямоугольник, который ограничивает этоGraphicsPath.
+Прямоугольник RectangleF, представляющий прямоугольник, ограничивающий этот GraphicsPath.
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetBounds(Matrix, Pen) {#getbounds_2}
 
-Возвращает прямоугольник, который ограничивает этоGraphicsPath когда текущий путь is преобразован указаннымMatrix и нарисовано с указаннымPen .
+Возвращает прямоугольник, ограничивающий этот GraphicsPath, когда текущий путь трансформируется указанной матрицей и рисуется указанным Pen.
 
 ```csharp
 public RectangleF GetBounds(Matrix matrix, Pen pen)
@@ -63,20 +63,20 @@ public RectangleF GetBounds(Matrix matrix, Pen pen)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | Matrix | Matrix который указывает преобразование, которое должно быть применено к этому path перед вычислением ограничивающего прямоугольника. Этот путь не трансформируется постоянно; трансформация используется только в процессе вычисления ограничивающего прямоугольника. |
-| pen | Pen | Pen с помощью которого можно нарисоватьGraphicsPath. |
+| матрица | Matrix | Матрица Matrix, определяющая преобразование, применяемое к этому пути перед вычислением ограничивающего прямоугольника. Этот путь не преобразуется постоянно; преобразование используется только в процессе вычисления ограничивающего прямоугольника. |
+| pen | Pen | Карандаш Pen, которым рисуется GraphicsPath. |
 
 ### Возвращаемое значение
 
-АRectangleF который представляет собой прямоугольник, ограничивающий this GraphicsPath.
+Прямоугольник RectangleF, представляющий прямоугольник, ограничивающий этот GraphicsPath.
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* class [Pen](../../../system.drawing/pen)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* class [Pen](../../../system.drawing/pen/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

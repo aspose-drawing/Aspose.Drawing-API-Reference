@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Инкапсулирует определяемый пользователем заголовок строки.
+title: "Класс CustomLineCap"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Класс System.Drawing.Drawing2D.CustomLineCap. Инкапсулирует пользовательскую определяемую заглушку линии."
 type: docs
 weight: 200
 url: /ru/net/system.drawing.drawing2d/customlinecap/
 ---
 ## CustomLineCap class
 
-Инкапсулирует определяемый пользователем заголовок строки.
+Инкапсулирует пользовательскую определённую концовку линии.
 
 ```csharp
 public class CustomLineCap : ICloneable, IDisposable
@@ -18,31 +18,31 @@ public class CustomLineCap : ICloneable, IDisposable
 
 | Имя | Описание |
 | --- | --- |
-| [CustomLineCap](customlinecap#constructor)(GraphicsPath, GraphicsPath) | Инициализирует новый экземпляр[`CustomLineCap`](../customlinecap) класс с указанным контуром и заливкой. |
-| [CustomLineCap](customlinecap#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Инициализирует новый экземпляр[`CustomLineCap`](../customlinecap) класс из указанного существующегоLineCap перечисление с заданным контуром и заливкой. |
-| [CustomLineCap](customlinecap#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Инициализирует новый экземпляр[`CustomLineCap`](../customlinecap) класс из указанного существующегоLineCap перечисление с указанным контуром, заливкой и вставкой. |
+| [CustomLineCap](customlinecap/#constructor)(GraphicsPath, GraphicsPath) | Инициализирует новый экземпляр класса `CustomLineCap` с указанными контурами и заливкой. |
+| [CustomLineCap](customlinecap/#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Инициализирует новый экземпляр класса `CustomLineCap` из указанного существующего перечисления LineCap с указанными контуром и заливкой. |
+| [CustomLineCap](customlinecap/#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Инициализирует новый экземпляр класса `CustomLineCap` из указанного существующего перечисления LineCap с указанными контуром, заливкой и отступом. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap) { get; set; } | Получает или задаетLineCap перечисление, по которому этоCustomLineCap основано . |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset) { get; set; } | Получает или задает расстояние между крышкой и линией. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin) { get; set; } | Получает или задаетLineJoin перечисление, определяющее, как строки, составляющие этоCustomLineCap объекты объединены. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale) { get; set; } | Получает или задает величину масштабирования этогоCustomLineCap Class объекта относительно шириныPen объект. |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Получает или задает перечисление LineCap, на основе которого построен этот CustomLineCap. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Получает или задает расстояние между заглушкой и линией. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Получает или задает перечисление LineJoin, определяющее, как соединяются линии, составляющие объект CustomLineCap. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Получает или задает величину масштабирования объекта CustomLineCap Class относительно ширины объекта Pen. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone)() | Создает точную копию этогоCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose)() | Освобождает все ресурсы, используемые этимCustomLineCap объект. |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps)(out LineCap, out LineCap) | Получает заглавные буквы, используемые для начальной и конечной строк, составляющих этот пользовательский заглавный элемент. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps)(LineCap, LineCap) | Устанавливает заглавные буквы, используемые для начальной и конечной строк, составляющих этот пользовательский заглавный элемент. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Создаёт точную копию этого CustomLineCap. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Освобождает все ресурсы, используемые объектом CustomLineCap. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Получает заглушки, используемые для начала и завершения линий, составляющих эту пользовательскую заглушку. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Задаёт заглушки, используемые для начала и завершения линий, составляющих эту пользовательскую заглушку. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* сборка [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

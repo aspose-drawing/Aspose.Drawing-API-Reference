@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Инициализирует новый экземпляр класса GraphicsPath со значением FillMode равным Alternate.
+title: "GraphicsPath.GraphicsPath"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Конструктор GraphicsPath. Инициализирует новый экземпляр класса GraphicsPath со значением FillMode, равным Alternate."
 type: docs
 weight: 10
 url: /ru/net/system.drawing.drawing2d/graphicspath/graphicspath/
@@ -14,17 +14,17 @@ url: /ru/net/system.drawing.drawing2d/graphicspath/graphicspath/
 public GraphicsPath()
 ```
 
-### Смотрите также
+### См. также
 
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(FillMode) {#constructor_1}
 
-Инициализирует новый экземпляр[`GraphicsPath`](../../graphicspath)класс с указанным FillMode перечисление.
+Инициализирует новый экземпляр класса [`GraphicsPath`](../) с указанным перечислением FillMode.
 
 ```csharp
 public GraphicsPath(FillMode fillMode)
@@ -32,20 +32,20 @@ public GraphicsPath(FillMode fillMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fillMode | FillMode | FillMode перечисление, которое определяет, как interior этогоGraphicsPath Заполнен. |
+| fillMode | FillMode | Перечисление FillMode, определяющее, как заполняется внутренность этого GraphicsPath. |
 
-### Смотрите также
+### См. также
 
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[]) {#constructor_2}
 
-Инициализирует новый экземпляр[`GraphicsPath`](../../graphicspath) класс с указанным[`PathPointType`](../../pathpointtype) а такжеPointF массивы.
+Инициализирует новый экземпляр класса [`GraphicsPath`](../) с указанными массивами [`PathPointType`](../../pathpointtype/) и PointF.
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types)
@@ -53,25 +53,25 @@ public GraphicsPath(PointF[] pts, byte[] types)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pts | PointF[] | МассивPointF структуры, которая определяет координаты точек, составляющих это[`GraphicsPath`](../../graphicspath). |
-| types | Byte[] | Массив[`PathPointType`](../../pathpointtype) элементы перечисления, определяющие тип каждой соответствующей точки в*pts* множество. |
+| pts | PointF[] | Массив структур PointF, определяющий координаты точек, составляющих этот [`GraphicsPath`](../). |
+| types | Byte[] | Массив элементов перечисления [`PathPointType`](../../pathpointtype/), указывающий тип каждой соответствующей точки в массиве *pts*. |
 
-### Примечания
+## Примечания
 
-Этот метод фактически ничего не делает. Это просто для совместимости с System.Drawing API.
+Этот метод на самом деле ничего не делает. Он нужен только для совместимости с API System.Drawing.
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[]) {#constructor_4}
 
-Инициализирует новый экземпляр[`GraphicsPath`](../../graphicspath) класс с указанным[`PathPointType`](../../pathpointtype) а такжеPoint массивы.
+Инициализирует новый экземпляр класса [`GraphicsPath`](../) с указанными массивами [`PathPointType`](../../pathpointtype/) и Point.
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types)
@@ -79,25 +79,25 @@ public GraphicsPath(Point[] pts, byte[] types)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pts | Point[] | МассивPoint структуры, которая определяет координаты точек, составляющих это[`GraphicsPath`](../../graphicspath). |
-| types | Byte[] | Массив[`PathPointType`](../../pathpointtype) элементы перечисления, определяющие тип каждой соответствующей точки в*pts* множество. |
+| pts | Point[] | Массив структур Point, определяющий координаты точек, составляющих этот [`GraphicsPath`](../). |
+| types | Byte[] | Массив элементов перечисления [`PathPointType`](../../pathpointtype/), указывающий тип каждой соответствующей точки в массиве *pts*. |
 
-### Примечания
+## Примечания
 
-Этот метод фактически ничего не делает. Это просто для совместимости с System.Drawing API.
+Этот метод на самом деле ничего не делает. Он нужен только для совместимости с API System.Drawing.
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../../system.drawing/point)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[], FillMode) {#constructor_3}
 
-Инициализирует новый экземпляр[`GraphicsPath`](../../graphicspath) класс с указаннымPathPointType а такжеPointF массивы и с указаннымFillMode элемент перечисления..
+Инициализирует новый экземпляр класса [`GraphicsPath`](../) с указанными массивами PathPointType и PointF и с указанным элементом перечисления FillMode..
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
@@ -105,23 +105,23 @@ public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pts | PointF[] | МассивPointF структуры, которая определяет координаты точек, составляющих этоGraphicsPath. |
-| types | Byte[] | МассивPathPointType элементы перечисления, которые определяют тип каждой соответствующей точки в массиве точек. |
-| fillMode | FillMode | АFillMode перечисление, указывающее, как внутренности фигур в этомGraphicsPath заполнены. |
+| pts | PointF[] | Массив структур PointF, определяющих координаты точек, составляющих этот GraphicsPath. |
+| типы | Byte[] | Массив элементов перечисления PathPointType, указывающих тип каждой соответствующей точки в массиве pts. |
+| fillMode | FillMode | Перечисление FillMode, определяющее, как заполняются внутренние области фигур в этом GraphicsPath. |
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../../system.drawing/pointf)
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[], FillMode) {#constructor_5}
 
-Инициализирует новый экземпляр[`GraphicsPath`](../../graphicspath) класс с указаннымPathPointType а такжеPoint массивы и с указаннымFillMode элемент перечисления..
+Инициализирует новый экземпляр класса [`GraphicsPath`](../) с указанными массивами PathPointType и Point и с указанным элементом перечисления FillMode..
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
@@ -129,16 +129,16 @@ public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pts | Point[] | МассивPoint структуры, которая определяет координаты точек, составляющих этоGraphicsPath. |
-| types | Byte[] | МассивPathPointType элементы перечисления, которые определяют тип каждой соответствующей точки в массиве точек. |
-| fillMode | FillMode | АFillMode перечисление, указывающее, как внутренности фигур в этомGraphicsPath заполнены. |
+| pts | Point[] | Массив структур Point, определяющих координаты точек, составляющих этот GraphicsPath. |
+| типы | Byte[] | Массив элементов перечисления PathPointType, указывающих тип каждой соответствующей точки в массиве pts. |
+| fillMode | FillMode | Перечисление FillMode, определяющее, как заполняются внутренние области фигур в этом GraphicsPath. |
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../../system.drawing/point)
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

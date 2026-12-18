@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Инициализирует новый экземплярCustomLineCapsystem.drawing.drawing2d/customlinecap класс с указанным контуром и заливкой.
+title: "CustomLineCap.CustomLineCap"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Конструктор CustomLineCap. Инициализирует новый экземпляр класса CustomLineCap с указанными контуром и заливкой."
 type: docs
 weight: 10
 url: /ru/net/system.drawing.drawing2d/customlinecap/customlinecap/
 ---
 ## CustomLineCap(GraphicsPath, GraphicsPath) {#constructor}
 
-Инициализирует новый экземпляр[`CustomLineCap`](../../customlinecap) класс с указанным контуром и заливкой.
+Инициализирует новый экземпляр класса [`CustomLineCap`](../) с указанными контуром и заливкой.
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath)
@@ -16,21 +16,21 @@ public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fillPath | GraphicsPath | АGraphicsPath объект, который определяет заливку пользовательского колпачка. |
-| strokePath | GraphicsPath | АGraphicsPath объект, определяющий контур пользовательской кепки. |
+| fillPath | GraphicsPath | Объект GraphicsPath, определяющий заливку для пользовательского кончика. |
+| strokePath | GraphicsPath | Объект GraphicsPath, определяющий контур пользовательского кончика. |
 
-### Смотрите также
+### См. также
 
-* class [GraphicsPath](../../graphicspath)
-* class [CustomLineCap](../../customlinecap)
-* пространство имен [System.Drawing.Drawing2D](../../customlinecap)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* class [CustomLineCap](../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CustomLineCap(GraphicsPath, GraphicsPath, LineCap) {#constructor_1}
 
-Инициализирует новый экземпляр[`CustomLineCap`](../../customlinecap) класс из указанного существующегоLineCap перечисление с заданным контуром и заливкой.
+Инициализирует новый экземпляр класса [`CustomLineCap`](../) из указанного существующего перечисления LineCap с заданными контуром и заливкой.
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap baseCap)
@@ -38,23 +38,23 @@ public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap bas
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fillPath | GraphicsPath | АGraphicsPath объект, который определяет заливку пользовательского колпачка. |
-| strokePath | GraphicsPath | АGraphicsPath объект, определяющий контур пользовательской кепки. |
-| baseCap | LineCap | Ограничение строки, из которого создается пользовательское ограничение. |
+| fillPath | GraphicsPath | Объект GraphicsPath, определяющий заливку для пользовательского кончика. |
+| strokePath | GraphicsPath | Объект GraphicsPath, определяющий контур пользовательского кончика. |
+| baseCap | LineCap | Кончик линии, из которого создаётся пользовательский кончик. |
 
-### Смотрите также
+### См. также
 
-* class [GraphicsPath](../../graphicspath)
-* enum [LineCap](../../linecap)
-* class [CustomLineCap](../../customlinecap)
-* пространство имен [System.Drawing.Drawing2D](../../customlinecap)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* enum [LineCap](../../linecap/)
+* class [CustomLineCap](../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CustomLineCap(GraphicsPath, GraphicsPath, LineCap, float) {#constructor_2}
 
-Инициализирует новый экземпляр[`CustomLineCap`](../../customlinecap) класс из указанного существующегоLineCap перечисление с указанным контуром, заливкой и вставкой.
+Инициализирует новый экземпляр класса [`CustomLineCap`](../) из указанного существующего перечисления LineCap с заданными контуром, заливкой и отступом.
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap baseCap, 
@@ -63,17 +63,17 @@ public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap bas
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fillPath | GraphicsPath | АGraphicsPath объект, который определяет заливку пользовательского колпачка. |
-| strokePath | GraphicsPath | АGraphicsPath объект, определяющий контур пользовательской кепки. |
-| baseCap | LineCap | Ограничение строки, из которого создается пользовательское ограничение. |
-| baseInset | Single | Расстояние между кепкой и линией. |
+| fillPath | GraphicsPath | Объект GraphicsPath, определяющий заливку для пользовательского кончика. |
+| strokePath | GraphicsPath | Объект GraphicsPath, определяющий контур пользовательского кончика. |
+| baseCap | LineCap | Кончик линии, из которого создаётся пользовательский кончик. |
+| baseInset | Single | Расстояние между кончиком и линией. |
 
-### Смотрите также
+### См. также
 
-* class [GraphicsPath](../../graphicspath)
-* enum [LineCap](../../linecap)
-* class [CustomLineCap](../../customlinecap)
-* пространство имен [System.Drawing.Drawing2D](../../customlinecap)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* enum [LineCap](../../linecap/)
+* class [CustomLineCap](../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

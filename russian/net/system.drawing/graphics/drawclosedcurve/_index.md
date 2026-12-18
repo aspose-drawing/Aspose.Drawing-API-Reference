@@ -1,14 +1,14 @@
 ---
-title: DrawClosedCurve
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Рисует замкнутый кардинальный сплайн определяемый массивом структур PointF используя указанное натяжение.
+title: "Graphics.DrawClosedCurve"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод Graphics. Рисует замкнутую кардинальную сплайн, определённую массивом структур PointF, с использованием указанного натяжения."
 type: docs
 weight: 290
 url: /ru/net/system.drawing/graphics/drawclosedcurve/
 ---
 ## DrawClosedCurve(Pen, PointF[], float, FillMode) {#drawclosedcurve_1}
 
-Рисует замкнутый кардинальный сплайн, определяемый массивом структур PointF, используя указанное натяжение.
+Рисует замкнутый кардинальный сплайн, определённый массивом структур PointF, используя указанное натяжение.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fillmode)
@@ -16,25 +16,25 @@ public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pen | Pen | Pen который определяет цвет, ширину и высоту кривой. |
-| points | PointF[] | МассивPointF структуры, определяющие сплайн. |
-| tension | Single | Значение больше или равно 0,0F, которое определяет натяжение кривой. |
-| fillmode | FillMode | Элемент перечисления FillMode, определяющий способ заполнения кривой. Этот параметр является обязательным, но игнорируется. |
+| pen | Pen | Pen, определяющий цвет, ширину и высоту кривой. |
+| точки | PointF[] | Массив структур PointF, определяющих сплайн. |
+| натяжение | Single | Значение, большее или равное 0.0F, которое задаёт натяжение кривой. |
+| режимЗаполнения | FillMode | Элемент перечисления FillMode, определяющий способ заполнения кривой. Этот параметр обязателен, но игнорируется. |
 
-### Смотрите также
+### См. также
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, PointF[]) {#drawclosedcurve}
 
-Рисует замкнутый кардинальный сплайн, определяемый массивомPointF структуры.
+Рисует замкнутый кардинальный сплайн, определённый массивом структур PointF.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points)
@@ -42,22 +42,22 @@ public void DrawClosedCurve(Pen pen, PointF[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen) который определяет цвет, ширину и высоту кривой. |
-| points | PointF[] | МассивPointF структуры, определяющие сплайн. |
+| pen | Pen | [`Pen`](../../pen/) определяющий цвет, ширину и высоту кривой. |
+| точки | PointF[] | Массив структур PointF, определяющих сплайн. |
 
-### Смотрите также
+### См. также
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[], float, FillMode) {#drawclosedcurve_3}
 
-Рисует замкнутый кардинальный сплайн, определяемый массивомPoint конструкции с заданным натяжением.
+Рисует замкнутый кардинальный сплайн, определённый массивом структур Point, используя указанное натяжение.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fillmode)
@@ -65,25 +65,25 @@ public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fil
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pen | Pen | Pen который определяет цвет, ширину и высоту кривой. |
-| points | Point[] | МассивPoint структуры, определяющие сплайн. |
-| tension | Single | Значение больше или равно 0,0F, которое определяет натяжение кривой. |
-| fillmode | FillMode | Элемент перечисления FillMode, определяющий способ заполнения кривой. Этот параметр является обязательным, но игнорируется. |
+| pen | Pen | Pen, определяющий цвет, ширину и высоту кривой. |
+| точки | Point[] | Массив структур Point, определяющих сплайн. |
+| натяжение | Single | Значение, большее или равное 0.0F, которое задаёт натяжение кривой. |
+| режимЗаполнения | FillMode | Элемент перечисления FillMode, определяющий способ заполнения кривой. Этот параметр обязателен, но игнорируется. |
 
-### Смотрите также
+### См. также
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[]) {#drawclosedcurve_2}
 
-Рисует замкнутый кардинальный сплайн, определяемый массивомPoint структуры.
+Рисует замкнутый кардинальный сплайн, определённый массивом структур Point.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points)
@@ -91,15 +91,15 @@ public void DrawClosedCurve(Pen pen, Point[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen) который определяет цвет, ширину и высоту кривой. |
-| points | Point[] | МассивPoint структуры, определяющие сплайн. |
+| pen | Pen | [`Pen`](../../pen/) определяющий цвет, ширину и высоту кривой. |
+| точки | Point[] | Массив структур Point, определяющих сплайн. |
 
-### Смотрите также
+### См. также
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

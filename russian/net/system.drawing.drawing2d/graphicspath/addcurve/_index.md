@@ -1,14 +1,14 @@
 ---
-title: AddCurve
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Добавляет сплайновую кривую к текущей фигуре. Кардинальная кривая сплайна используется потому что кривая проходит через каждую из точек в массиве.
+title: "GraphicsPath.AddCurve"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод GraphicsPath. Добавляет сплайн‑кривую к текущей фигуре. Используется кардинальная сплайн‑кривая, потому что кривая проходит через каждую точку в массиве."
 type: docs
 weight: 110
 url: /ru/net/system.drawing.drawing2d/graphicspath/addcurve/
 ---
 ## AddCurve(Point[]) {#addcurve_3}
 
-Добавляет сплайновую кривую к текущей фигуре. Кардинальная кривая сплайна используется, потому что кривая проходит через каждую из точек в массиве.
+Добавляет сплайн‑кривую к текущей фигуре. Используется кардинальная сплайн‑кривая, потому что кривая проходит через каждую точку в массиве.
 
 ```csharp
 public void AddCurve(Point[] points)
@@ -16,20 +16,20 @@ public void AddCurve(Point[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| points | Point[] | МассивPoint структуры, представляющие точки, определяющие кривую. |
+| точки | Point[] | Массив структур Point, представляющих точки, определяющие кривую. |
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../../system.drawing/point)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[]) {#addcurve}
 
-Добавляет сплайновую кривую к текущей фигуре. Кардинальная кривая сплайна используется, потому что кривая проходит через каждую из точек в массиве.
+Добавляет сплайн‑кривую к текущей фигуре. Используется кардинальная сплайн‑кривая, потому что кривая проходит через каждую точку в массиве.
 
 ```csharp
 public void AddCurve(PointF[] points)
@@ -37,20 +37,20 @@ public void AddCurve(PointF[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| points | PointF[] | МассивPointF структуры, представляющие точки, определяющие кривую. |
+| точки | PointF[] | Массив структур PointF, представляющих точки, определяющие кривую. |
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], float) {#addcurve_2}
 
-Добавляет сплайновую кривую к текущей фигуре.
+Добавляет сплайн‑кривую к текущей фигуре.
 
 ```csharp
 public void AddCurve(PointF[] points, float tension)
@@ -58,21 +58,21 @@ public void AddCurve(PointF[] points, float tension)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| points | PointF[] | Массив структур PointF, представляющий точки, определяющие кривую. |
-| tension | Single | Значение, указывающее величину изгиба кривой между контрольными точками. Значения больше 1 приводят к непредсказуемым результатам. |
+| точки | PointF[] | Массив структур PointF, представляющих точки, определяющие кривую. |
+| натяжение | Single | Значение, определяющее степень изгиба кривой между управляющими точками. Значения больше 1 дают непредсказуемые результаты. |
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], int, int, float) {#addcurve_1}
 
-Добавляет сплайновую кривую к текущей фигуре.
+Добавляет сплайн‑кривую к текущей фигуре.
 
 ```csharp
 public void AddCurve(PointF[] points, int offset, int numberOfSegments, float tension)
@@ -80,16 +80,16 @@ public void AddCurve(PointF[] points, int offset, int numberOfSegments, float te
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| points | PointF[] | МассивPointF структуры, представляющие точки, определяющие кривую. |
-| offset | Int32 | Индекс элемента в*points* массив, который используется в качестве первой точки кривой. |
-| numberOfSegments | Int32 | Количество сегментов, используемых для рисования кривой. Отрезок можно рассматривать как линию, соединяющую две точки. |
-| tension | Single | Значение, указывающее величину изгиба кривой между контрольными точками. Значения больше 1 приводят к непредсказуемым результатам. |
+| точки | PointF[] | Массив структур PointF, представляющих точки, определяющие кривую. |
+| смещение | Int32 | Индекс элемента в массиве *points*, используемого в качестве первой точки кривой. |
+| числоСегментов | Int32 | Количество сегментов, используемых для рисования кривой. Сегмент можно рассматривать как линию, соединяющую две точки. |
+| натяжение | Single | Значение, определяющее степень изгиба кривой между управляющими точками. Значения больше 1 дают непредсказуемые результаты. |
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

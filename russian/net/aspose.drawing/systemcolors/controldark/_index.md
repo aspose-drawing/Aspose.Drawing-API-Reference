@@ -1,0 +1,24 @@
+---
+title: "SystemColors.ControlDark"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "SystemColors свойство. Возвращает структуру Color, которая представляет цвет тени 3D элемента"
+type: docs
+weight: 90
+url: /ru/net/aspose.drawing/systemcolors/controldark/
+---
+## SystemColors.ControlDark property
+
+Получает структуру Color, которая определяет цвет тени 3‑D элемента.
+
+```csharp
+public static Color ControlDark { get; }
+```
+
+### См. также
+
+* struct [Color](../../color/)
+* class [SystemColors](../)
+* namespace [Aspose.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

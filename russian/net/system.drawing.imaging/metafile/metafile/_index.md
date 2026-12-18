@@ -1,14 +1,14 @@
 ---
-title: Metafile
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Инициализирует новый экземплярMetafilesystem.drawing.imaging/metafile класс из указанного дескриптора.
+title: "Metafile.Metafile"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Конструктор Metafile. Инициализирует новый экземпляр класса Metafile из указанного дескриптора."
 type: docs
 weight: 10
 url: /ru/net/system.drawing.imaging/metafile/metafile/
 ---
 ## Metafile(IntPtr, bool) {#constructor}
 
-Инициализирует новый экземпляр[`Metafile`](../../metafile) класс из указанного дескриптора.
+Инициализирует новый экземпляр класса [`Metafile`](../) из указанного дескриптора.
 
 ```csharp
 public Metafile(IntPtr henhmetafile, bool deleteEmf)
@@ -17,19 +17,19 @@ public Metafile(IntPtr henhmetafile, bool deleteEmf)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | henhmetafile | IntPtr | Дескриптор расширенного метафайла. |
-| deleteEmf | Boolean | Значение true, чтобы удалить дескриптор расширенного метафайла, когда Metafile удаляется; в противном случае ложно. |
+| deleteEmf | Boolean | true, чтобы удалить дескриптор расширенного метафайла при удалении Metafile; иначе false. |
 
-### Смотрите также
+### См. также
 
-* class [Metafile](../../metafile)
-* пространство имен [System.Drawing.Imaging](../../metafile)
-* сборка [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(IntPtr, EmfType) {#constructor_1}
 
-Инициализирует новый экземпляр[`Metafile`](../../metafile) класс из указанного дескриптора в контекст устройства иEmfTypeперечисление, определяющее форматMetafile .
+Инициализирует новый экземпляр класса [`Metafile`](../) из указанного дескриптора контекста устройства и перечисления EmfType, которое определяет формат Metafile.
 
 ```csharp
 public Metafile(IntPtr referenceHdc, EmfType emfType)
@@ -38,20 +38,20 @@ public Metafile(IntPtr referenceHdc, EmfType emfType)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | referenceHdc | IntPtr | Дескриптор контекста устройства. |
-| emfType | EmfType | АнEmfType который определяет форматMetafile. |
+| emfType | EmfType | EmfType, определяющий формат Metafile. |
 
-### Смотрите также
+### См. также
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* пространство имен [System.Drawing.Imaging](../../metafile)
-* сборка [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string) {#constructor_6}
 
-Инициализирует новый экземпляр[`Metafile`](../../metafile) класс из указанного имени файла.
+Инициализирует новый экземпляр класса [`Metafile`](../) из указанного имени файла.
 
 ```csharp
 public Metafile(string filename)
@@ -59,19 +59,19 @@ public Metafile(string filename)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | String | АString который представляет файл name , из которого создается новыйMetafile. |
+| filename | String | Строка, представляющая имя файла, из которого будет создан новый Metafile. |
 
-### Смотрите также
+### См. также
 
-* class [Metafile](../../metafile)
-* пространство имен [System.Drawing.Imaging](../../metafile)
-* сборка [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string, IntPtr) {#constructor_7}
 
-Инициализирует новый экземпляр[`Metafile`](../../metafile) класс из указанного имени файла.
+Инициализирует новый экземпляр класса [`Metafile`](../) из указанного имени файла.
 
 ```csharp
 public Metafile(string filename, IntPtr referenceHdc)
@@ -79,20 +79,20 @@ public Metafile(string filename, IntPtr referenceHdc)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | String | АString который представляет файл name , из которого создается новыйMetafile. |
-| referenceHdc | IntPtr | Дескриптор Windows для контекста устройства. |
+| filename | String | Строка, представляющая имя файла, из которого будет создан новый Metafile. |
+| referenceHdc | IntPtr | Дескриптор Windows контекста устройства. |
 
-### Смотрите также
+### См. также
 
-* class [Metafile](../../metafile)
-* пространство имен [System.Drawing.Imaging](../../metafile)
-* сборка [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream) {#constructor_2}
 
-Инициализирует новый экземпляр[`Metafile`](../../metafile) класс из указанного потока данных.
+Инициализирует новый экземпляр класса [`Metafile`](../) из указанного потока данных.
 
 ```csharp
 public Metafile(Stream stream)
@@ -100,19 +100,19 @@ public Metafile(Stream stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Stream из которого создать новыйMetafile. |
+| stream | Stream | Поток, из которого будет создан новый Metafile. |
 
-### Смотрите также
+### См. также
 
-* class [Metafile](../../metafile)
-* пространство имен [System.Drawing.Imaging](../../metafile)
-* сборка [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr) {#constructor_3}
 
-Инициализирует новый экземпляр[`Metafile`](../../metafile) class из потока данных selected и дескриптор Windows в контекст устройства. /&gt;.
+Инициализирует новый экземпляр класса [`Metafile`](../) из указанного потока данных и дескриптора Windows к контексту устройства. /&gt;.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc)
@@ -120,20 +120,20 @@ public Metafile(Stream stream, IntPtr referenceHdc)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | АStream который содержит данные for thisMetafile. |
-| referenceHdc | IntPtr | Дескриптор Windows для контекста устройстваMetafile объект. |
+| stream | Stream | Поток, содержащий данные для этого Metafile. |
+| referenceHdc | IntPtr | Дескриптор Windows к контексту устройства объекта Metafile. |
 
-### Смотрите также
+### См. также
 
-* class [Metafile](../../metafile)
-* пространство имен [System.Drawing.Imaging](../../metafile)
-* сборка [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, EmfType) {#constructor_4}
 
-Инициализирует новый экземпляр[`Metafile`](../../metafile) класс из потока данных selected , дескриптор Windows для контекста устройства иEmfType enumeration , указывающий форматMetafile .
+Инициализирует новый экземпляр класса [`Metafile`](../) из указанного потока данных, дескриптора Windows к контексту устройства и перечисления EmfType, которое указывает формат Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
@@ -141,22 +141,22 @@ public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | АStream который содержит данные for thisMetafile. |
-| referenceHdc | IntPtr | Дескриптор Windows для контекста устройства. |
-| type | EmfType | АнEmfType который указывает формат дляMetafile. |
+| stream | Stream | Поток, содержащий данные для этого Metafile. |
+| referenceHdc | IntPtr | Дескриптор Windows контекста устройства. |
+| тип | EmfType | EmfType, определяющий формат Metafile. |
 
-### Смотрите также
+### См. также
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* пространство имен [System.Drawing.Imaging](../../metafile)
-* сборка [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) {#constructor_5}
 
-Инициализирует новый экземпляр[`Metafile`](../../metafile) класс из потока данных selected , дескриптор Windows для контекста устройства иEmfType enumeration , указывающий форматMetafile .
+Инициализирует новый экземпляр класса [`Metafile`](../) из указанного потока данных, дескриптора Windows к контексту устройства и перечисления EmfType, которое указывает формат Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect, 
@@ -165,19 +165,19 @@ public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | АStream который содержит данные for thisMetafile. |
-| referenceHdc | IntPtr | Дескриптор Windows для контекста устройства. |
-| frameRect | RectangleF | АRectangle который представляет собой прямоугольник, ограничивающий новыйMetafile . |
-| frameUnit | MetafileFrameUnit | АMetafileFrameUnit который указывает единицу измерения для frameRect. |
-| type | EmfType | АнEmfType который указывает формат дляMetafile. |
+| stream | Stream | Поток, содержащий данные для этого Metafile. |
+| referenceHdc | IntPtr | Дескриптор Windows контекста устройства. |
+| frameRect | RectangleF | Rectangle, представляющий прямоугольник, ограничивающий новый Metafile. |
+| frameUnit | MetafileFrameUnit | MetafileFrameUnit, указывающий единицу измерения для frameRect. |
+| тип | EmfType | EmfType, определяющий формат Metafile. |
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* enum [MetafileFrameUnit](../../metafileframeunit)
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* пространство имен [System.Drawing.Imaging](../../metafile)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* enum [MetafileFrameUnit](../../metafileframeunit/)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

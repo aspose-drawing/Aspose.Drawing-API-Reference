@@ -1,14 +1,14 @@
 ---
-title: Bitmap
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Инкапсулирует растровое изображение состоящее из данных пикселей для графического изображения и его атрибутов. ABitmap./bitmap объект используемый для работы с изображениями определенными пиксельными данными.
+title: "Класс Bitmap"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Класс System.Drawing.Bitmap. Инкапсулирует растровое изображение, состоящее из пиксельных данных графического изображения и его атрибутов. Bitmap — объект, используемый для работы с изображениями, определёнными пиксельными данными."
 type: docs
 weight: 40
 url: /ru/net/system.drawing/bitmap/
 ---
 ## Bitmap class
 
-Инкапсулирует растровое изображение, состоящее из данных пикселей для графического изображения и его атрибутов. A[`Bitmap`](../bitmap) объект, используемый для работы с изображениями, определенными пиксельными данными.
+Инкапсулирует растровое изображение, которое состоит из пиксельных данных графического изображения и его атрибутов. `Bitmap` — объект, используемый для работы с изображениями, определёнными пиксельными данными.
 
 ```csharp
 public class Bitmap : Image
@@ -18,73 +18,73 @@ public class Bitmap : Image
 
 | Имя | Описание |
 | --- | --- |
-| [Bitmap](bitmap#constructor_3)(Image) | Инициализирует новый экземпляр[`Bitmap`](../bitmap) класс из указанного существующего образа. |
-| [Bitmap](bitmap#constructor_6)(Stream) | Инициализирует новый экземпляр[`Bitmap`](../bitmap) класс из указанного потока данных. |
-| [Bitmap](bitmap#constructor_8)(string) | Инициализирует новый экземпляр[`Bitmap`](../bitmap) класс из указанного файла. |
-| [Bitmap](bitmap#constructor_5)(Image, Size) | Инициализирует новый экземпляр[`Bitmap`](../bitmap)класс из указанного существующего изображения, масштабированного до указанного размера. |
-| [Bitmap](bitmap#constructor)(int, int) | Инициализирует новый экземпляр[`Bitmap`](../bitmap) класс с указанным размером. |
-| [Bitmap](bitmap#constructor_7)(Stream, bool) | Инициализирует новый экземпляр[`Bitmap`](../bitmap) класс из указанного потока данных. |
-| [Bitmap](bitmap#constructor_9)(string, bool) | Инициализирует новый экземпляр[`Bitmap`](../bitmap) класс из указанного файла. |
-| [Bitmap](bitmap#constructor_4)(Image, int, int) | Инициализирует новый экземпляр[`Bitmap`](../bitmap) класс из указанного существующего изображения, масштабируется до указанного размера. |
-| [Bitmap](bitmap#constructor_2)(int, int, PixelFormat) | Инициализирует новый экземпляр[`Bitmap`](../bitmap) класс с указанным размером и форматом. |
-| [Bitmap](bitmap#constructor_1)(int, int, int, PixelFormat, int[]) | Инициализирует новый экземпляр[`Bitmap`](../bitmap) класс с указанным размером и данными в пикселях. |
+| [Bitmap](bitmap/#constructor_3)(Image) | Инициализирует новый экземпляр класса `Bitmap` из указанного существующего изображения. |
+| [Bitmap](bitmap/#constructor_6)(Stream) | Инициализирует новый экземпляр класса `Bitmap` из указанного потока данных. |
+| [Bitmap](bitmap/#constructor_8)(string) | Инициализирует новый экземпляр класса `Bitmap` из указанного файла. |
+| [Bitmap](bitmap/#constructor_5)(Image, Size) | Инициализирует новый экземпляр класса `Bitmap` из указанного существующего изображения, масштабированного до указанного размера. |
+| [Bitmap](bitmap/#constructor)(int, int) | Инициализирует новый экземпляр класса `Bitmap` с указанным размером. |
+| [Bitmap](bitmap/#constructor_7)(Stream, bool) | Инициализирует новый экземпляр класса `Bitmap` из указанного потока данных. |
+| [Bitmap](bitmap/#constructor_9)(string, bool) | Инициализирует новый экземпляр класса `Bitmap` из указанного файла. |
+| [Bitmap](bitmap/#constructor_4)(Image, int, int) | Инициализирует новый экземпляр класса `Bitmap` из указанного существующего изображения, масштабированного до указанного размера. |
+| [Bitmap](bitmap/#constructor_2)(int, int, PixelFormat) | Инициализирует новый экземпляр класса `Bitmap` с указанным размером и форматом. |
+| [Bitmap](bitmap/#constructor_1)(int, int, int, PixelFormat, int[]) | Инициализирует новый экземпляр класса `Bitmap` с указанным размером и пиксельными данными. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Flags](../../system.drawing/image/flags) { get; } | Получает целое число, представляющее побитовую комбинацию[`ImageFlags`](../../system.drawing.imaging/imageflags) для этого изображения. |
-| override [FrameDimensionsList](../../system.drawing/bitmap/framedimensionslist) { get; } | Получает массив идентификаторов GUID, представляющих размеры кадров в этомImage . |
-| override [Height](../../system.drawing/bitmap/height) { get; } | Получает высоту в пикселях этого растрового изображения. |
-| [HorizontalResolution](../../system.drawing/image/horizontalresolution) { get; } | Получает горизонтальное разрешение в пикселях на дюйм этогоImage . |
-| override [Palette](../../system.drawing/bitmap/palette) { get; set; } | Получает или задает цветовую палитру, используемую для этогоImage . |
-| [PhysicalDimension](../../system.drawing/image/physicaldimension) { get; } | Получает ширину и высоту этого изображения. |
-| override [PixelFormat](../../system.drawing/bitmap/pixelformat) { get; } | Получает формат пикселей для этогоImage . |
-| override [PropertyIdList](../../system.drawing/bitmap/propertyidlist) { get; } | Получает идентификаторы элементов свойств, хранящихся в этомImage . |
-| override [PropertyItems](../../system.drawing/bitmap/propertyitems) { get; } | Получает все элементы свойств (фрагменты метаданных), хранящиеся в этомImage . |
-| override [RawFormat](../../system.drawing/bitmap/rawformat) { get; } | Получает формат файла этогоImage . |
-| [Size](../../system.drawing/image/size) { get; } | Получает ширину и высоту этого изображения в пикселях. |
-| [Tag](../../system.drawing/image/tag) { get; set; } | Получает или задает объект, предоставляющий дополнительные данные об изображении. |
-| [VerticalResolution](../../system.drawing/image/verticalresolution) { get; } | Получает разрешение по вертикали в пикселях на дюйм этогоImage . |
-| override [Width](../../system.drawing/bitmap/width) { get; } | Получает ширину в пикселях этого растрового изображения. |
+| [Flags](../../system.drawing/image/flags/) { get; } | Возвращает целое число, представляющее побитовое сочетание [`ImageFlags`](../../system.drawing.imaging/imageflags/) для этого Image. |
+| override [FrameDimensionsList](../../system.drawing/bitmap/framedimensionslist/) { get; } | Возвращает массив GUID, представляющих размеры кадров в этом Image. |
+| override [Height](../../system.drawing/bitmap/height/) { get; } | Возвращает высоту этого Bitmap в пикселях. |
+| [HorizontalResolution](../../system.drawing/image/horizontalresolution/) { get; } | Возвращает горизонтальное разрешение этого Image в пикселях на дюйм. |
+| override [Palette](../../system.drawing/bitmap/palette/) { get; set; } | Получает или задает цветовую палитру, используемую для этого Image. |
+| [PhysicalDimension](../../system.drawing/image/physicaldimension/) { get; } | Возвращает ширину и высоту этого изображения. |
+| override [PixelFormat](../../system.drawing/bitmap/pixelformat/) { get; } | Возвращает формат пикселей для этого Image. |
+| override [PropertyIdList](../../system.drawing/bitmap/propertyidlist/) { get; } | Возвращает идентификаторы элементов свойств, хранящихся в этом Image. |
+| override [PropertyItems](../../system.drawing/bitmap/propertyitems/) { get; } | Возвращает все элементы свойств (части метаданных), хранящиеся в этом Image. |
+| override [RawFormat](../../system.drawing/bitmap/rawformat/) { get; } | Возвращает формат файла этого Image. |
+| [Size](../../system.drawing/image/size/) { get; } | Возвращает ширину и высоту этого изображения в пикселях. |
+| [Tag](../../system.drawing/image/tag/) { get; set; } | Получает или задает объект, предоставляющий дополнительные данные об изображении. |
+| [VerticalResolution](../../system.drawing/image/verticalresolution/) { get; } | Возвращает вертикальное разрешение этого Image в пикселях на дюйм. |
+| override [Width](../../system.drawing/bitmap/width/) { get; } | Возвращает ширину этого Bitmap в пикселях. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../system.drawing/image/clone)() | Создает точную копию этогоImage . |
-| [Clone](../../system.drawing/bitmap/clone#clone)(Rectangle, PixelFormat) | Создает копию раздела этогоBitmap определяетсяRectangle Structure и с указаннымPixelFormat перечисление. |
-| [Clone](../../system.drawing/bitmap/clone#clone_1)(RectangleF, PixelFormat) | Создает копию раздела этогоBitmap определяется с указаннымPixelFormat перечисление. |
-| virtual [Dispose](../../system.drawing/image/dispose)() | Освобождает все ресурсы, используемые этим образом. |
-| [GetBounds](../../system.drawing/image/getbounds)(ref GraphicsUnit) | Получает границы изображения в указанных единицах измерения. |
-| [GetFrameCount](../../system.drawing/image/getframecount)(FrameDimension) | Возвращает количество кадров указанного измерения. |
-| [GetPixel](../../system.drawing/bitmap/getpixel)(int, int) | Получает цвет указанного пикселя в этомBitmap . |
-| override [GetPropertyItem](../../system.drawing/bitmap/getpropertyitem)(int) | Получает указанный элемент свойства из этогоImage . |
-| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage)(int, int, GetThumbnailImageAbort, IntPtr) | Возвращает миниатюру для этогоImage . |
-| [LockBits](../../system.drawing/bitmap/lockbits)(Rectangle, ImageLockMode, PixelFormat) | БлокируетBitmap в системную память. |
-| [MakeTransparent](../../system.drawing/bitmap/maketransparent#maketransparent)() | Делает указанный цвет прозрачным для этогоBitmap . |
-| [MakeTransparent](../../system.drawing/bitmap/maketransparent#maketransparent_1)(Color) | Делает указанный цвет прозрачным для этогоBitmap . |
-| [ReadArgb32Pixels](../../system.drawing/bitmap/readargb32pixels)(int[]) | Считывает пиксели растрового изображения в формате ARGB32 в заданный массив. |
-| override [RemovePropertyItem](../../system.drawing/bitmap/removepropertyitem)(int) | Удаляет указанный элемент свойства из этогоImage . |
-| override [RotateFlip](../../system.drawing/bitmap/rotateflip)(RotateFlipType) | Этот метод вращает, переворачивает или вращает и переворачиваетImage . |
-| [Save](../../system.drawing/image/save)(string) | Сохраняет этоImageв указанный файл или поток. |
-| [Save](../../system.drawing/image/save)(Stream, ImageFormat) | Сохраняет это изображение в указанный поток в указанном формате. |
-| [Save](../../system.drawing/image/save)(string, ImageFormat) | Сохраняет этоImage в указанный файл в указанном формате. |
-| [Save](../../system.drawing/image/save)(Stream, ImageCodecInfo, EncoderParameters) | Сохраняет это изображение в указанный поток с указанными параметрами кодировщика и кодировщика изображения. |
-| [Save](../../system.drawing/image/save)(string, ImageCodecInfo, EncoderParameters) | Сохраняет этоImage в указанный файл с указанными параметрами кодировщика и кодировщика изображений. |
-| [SaveAdd](../../system.drawing/image/saveadd)(EncoderParameters) | Добавляет кадр в файл или поток, указанные в предыдущем вызове одного из методов Image.Save(...). Используйте этот метод для сохранения выбранных кадров из многокадрового изображения в другое многокадровое изображение. |
-| [SaveAdd](../../system.drawing/image/saveadd)(Image, EncoderParameters) | Добавляет кадр в файл или поток, указанный в предыдущем вызове одного из методов Image.Save(...). |
-| [SelectActiveFrame](../../system.drawing/image/selectactiveframe)(FrameDimension, int) | Выбирает кадр, заданный размером и индексом. |
-| [SetPixel](../../system.drawing/bitmap/setpixel)(int, int, Color) | Устанавливает цвет указанного пикселя в этомBitmap . |
-| override [SetPropertyItem](../../system.drawing/bitmap/setpropertyitem)(PropertyItem) | Сохраняет элемент свойства (часть метаданных) в этомImage . |
-| [SetResolution](../../system.drawing/bitmap/setresolution)(float, float) | Устанавливает разрешение для этогоBitmap . |
-| [UnlockBits](../../system.drawing/bitmap/unlockbits)(BitmapData) | Разблокирует этоBitmap из системной памяти. |
-| [WriteArgb32Pixels](../../system.drawing/bitmap/writeargb32pixels)(int[]) | Записывает пиксели в растровое изображение. |
+| [Clone](../../system.drawing/image/clone/)() | Создаёт точную копию этого Image. |
+| [Clone](../../system.drawing/bitmap/clone/#clone)(Rectangle, PixelFormat) | Создаёт копию части этого Bitmap, определённой структурой Rectangle, и с указанным перечислением PixelFormat. |
+| [Clone](../../system.drawing/bitmap/clone/#clone_1)(RectangleF, PixelFormat) | Создаёт копию части этого Bitmap, определённой с помощью указанного перечисления PixelFormat. |
+| virtual [Dispose](../../system.drawing/image/dispose/)() | Освобождает все ресурсы, используемые этим Image. |
+| [GetBounds](../../system.drawing/image/getbounds/)(ref GraphicsUnit) | Получает границы изображения в указанной единице измерения. |
+| [GetFrameCount](../../system.drawing/image/getframecount/)(FrameDimension) | Возвращает количество кадров указанного измерения. |
+| [GetPixel](../../system.drawing/bitmap/getpixel/)(int, int) | Возвращает цвет указанного пикселя в этом Bitmap. |
+| override [GetPropertyItem](../../system.drawing/bitmap/getpropertyitem/)(int) | Получает указанный элемент свойства из этого Image. |
+| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage/)(int, int, GetThumbnailImageAbort, IntPtr) | Возвращает миниатюру для этого Image. |
+| [LockBits](../../system.drawing/bitmap/lockbits/)(Rectangle, ImageLockMode, PixelFormat) | Блокирует Bitmap в системной памяти. |
+| [MakeTransparent](../../system.drawing/bitmap/maketransparent/#maketransparent)() | Делает указанный цвет прозрачным для этого Bitmap. |
+| [MakeTransparent](../../system.drawing/bitmap/maketransparent/#maketransparent_1)(Color) | Делает указанный цвет прозрачным для этого Bitmap. |
+| [ReadArgb32Pixels](../../system.drawing/bitmap/readargb32pixels/)(int[]) | Считывает пиксели bitmap в формате ARGB32 в заданный массив. |
+| override [RemovePropertyItem](../../system.drawing/bitmap/removepropertyitem/)(int) | Удаляет указанный элемент свойства из этого Image. |
+| override [RotateFlip](../../system.drawing/bitmap/rotateflip/)(RotateFlipType) | Этот метод вращает, отражает или вращает и отражает Image. |
+| [Save](../../system.drawing/image/save/)(string) | Сохраняет этот Image в указанный файл или поток. |
+| [Save](../../system.drawing/image/save/)(Stream, ImageFormat) | Сохраняет это изображение в указанный поток в указанном формате. |
+| [Save](../../system.drawing/image/save/)(string, ImageFormat) | Сохраняет этот Image в указанный файл в указанном формате. |
+| [Save](../../system.drawing/image/save/)(Stream, ImageCodecInfo, EncoderParameters) | Сохраняет это изображение в указанный поток с указанным кодировщиком и параметрами кодировщика изображения. |
+| [Save](../../system.drawing/image/save/)(string, ImageCodecInfo, EncoderParameters) | Сохраняет этот Image в указанный файл с указанным кодировщиком и параметрами кодировщика изображения. |
+| [SaveAdd](../../system.drawing/image/saveadd/)(EncoderParameters) | Добавляет кадр в файл или поток, указанные в предыдущем вызове одного из методов Image.Save(...). Используйте этот метод для сохранения выбранных кадров из многокадрового изображения в другое многокадровое изображение. |
+| [SaveAdd](../../system.drawing/image/saveadd/)(Image, EncoderParameters) | Добавляет кадр в файл или поток, указанные в предыдущем вызове одного из методов Image.Save(...). |
+| [SelectActiveFrame](../../system.drawing/image/selectactiveframe/)(FrameDimension, int) | Выбирает кадр, указанный по измерению и индексу. |
+| [SetPixel](../../system.drawing/bitmap/setpixel/)(int, int, Color) | Устанавливает цвет указанного пикселя в этом Bitmap. |
+| override [SetPropertyItem](../../system.drawing/bitmap/setpropertyitem/)(PropertyItem) | Сохраняет элемент свойства (часть метаданных) в этом Image. |
+| [SetResolution](../../system.drawing/bitmap/setresolution/)(float, float) | Устанавливает разрешение для этого Bitmap. |
+| [UnlockBits](../../system.drawing/bitmap/unlockbits/)(BitmapData) | Разблокирует этот Bitmap из системной памяти. |
+| [WriteArgb32Pixels](../../system.drawing/bitmap/writeargb32pixels/)(int[]) | Записывает пиксели в bitmap. |
 
-### Смотрите также
+### См. также
 
-* class [Image](../image)
-* пространство имен [System.Drawing](../../system.drawing)
-* сборка [Aspose.Drawing](../../)
+* class [Image](../image/)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

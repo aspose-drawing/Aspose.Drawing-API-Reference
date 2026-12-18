@@ -1,14 +1,14 @@
 ---
-title: IsVisible
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Указывает является ли указанныйPointF структура содержится в видимой области клипа этогоGraphics .
+title: "Graphics.IsVisible"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод Graphics. Указывает, содержится ли указанная структура PointF в видимом клип‑регионе этого Graphics"
 type: docs
 weight: 600
 url: /ru/net/system.drawing/graphics/isvisible/
 ---
 ## IsVisible(PointF) {#isvisible_5}
 
-Указывает, является ли указанныйPointF структура содержится в видимой области клипа этогоGraphics .
+Указывает, содержится ли указанная структура PointF в видимой области отсечения этого `Graphics`.
 
 ```csharp
 public bool IsVisible(PointF point)
@@ -16,24 +16,24 @@ public bool IsVisible(PointF point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | PointF | PointF Структура для проверки видимости. |
+| точка | PointF | Структура PointF для проверки видимости. |
 
 ### Возвращаемое значение
 
-`истинный` если точка, определяемая*point* параметр содержится в пределах видимого клипа region этогоGraphics ; в противном случае,`ЛОЖЬ` .
+`true`, если точка, определённая параметром *point*, содержится в видимом клип‑регионе этого Graphics; иначе `false`.
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible_1}
 
-Указывает, содержится ли прямоугольник, заданный парой координат, шириной и высотой, в пределах видимой области отсечения этогоGraphics .
+Указывает, содержится ли прямоугольник, заданный парой координат, шириной и высотой, в видимой области отсечения этого `Graphics`.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
@@ -41,26 +41,26 @@ public bool IsVisible(int x, int y, int width, int height)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Int32 | Координата x верхнего левого угла прямоугольника для проверки видимости. |
-| y | Int32 | Координата Y верхнего левого угла прямоугольника для проверки видимости. |
-| width | Int32 | Ширина прямоугольника для проверки видимости. |
-| height | Int32 | Высота прямоугольника для проверки видимости. |
+| x | Int32 | X‑координата верхнего левого угла прямоугольника для проверки видимости. |
+| y | Int32 | Y‑координата верхнего левого угла прямоугольника для проверки видимости. |
+| ширина | Int32 | Ширина прямоугольника для проверки видимости. |
+| высота | Int32 | Высота прямоугольника для проверки видимости. |
 
 ### Возвращаемое значение
 
-`истинный` если прямоугольник, заданный*x* ,*y* ,*width* , и*height*параметры содержатся в пределах видимой области клипа этогоGraphics ; в противном случае,`ЛОЖЬ` .
+`true` если прямоугольник, определённый параметрами *x*, *y*, *width* и *height*, содержится в видимом клип‑регионе этого Graphics; иначе `false`.
 
-### Смотрите также
+### См. также
 
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_6}
 
-Указывает, является ли прямоугольник, заданныйRectangle структура содержится в видимой области клипа этогоGraphics .
+Указывает, содержится ли прямоугольник, заданный структурой Rectangle, в видимой области отсечения этого `Graphics`.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
@@ -68,24 +68,24 @@ public bool IsVisible(Rectangle rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle Структура для проверки видимости. |
+| rect | Rectangle | Структура Rectangle для проверки видимости. |
 
 ### Возвращаемое значение
 
-`истинный` если прямоугольник, заданный*rect* параметр содержится в видимой области клипа этогоGraphics ; в противном случае,`ЛОЖЬ` .
+`true`, если прямоугольник, указанный параметром *rect*, содержится в видимом клип‑регионе этого Graphics; иначе `false`.
 
-### Смотрите также
+### См. также
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_3}
 
-Указывает, содержится ли прямоугольник, заданный парой координат, шириной и высотой, в пределах видимой области отсечения этогоGraphics .
+Указывает, содержится ли прямоугольник, заданный парой координат, шириной и высотой, в видимой области отсечения этого `Graphics`.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
@@ -93,26 +93,26 @@ public bool IsVisible(float x, float y, float width, float height)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Single | Координата x верхнего левого угла прямоугольника для проверки видимости. |
-| y | Single | Координата Y верхнего левого угла прямоугольника для проверки видимости. |
-| width | Single | Ширина прямоугольника для проверки видимости. |
-| height | Single | Высота прямоугольника для проверки видимости. |
+| x | Single | X‑координата верхнего левого угла прямоугольника для проверки видимости. |
+| y | Single | Y‑координата верхнего левого угла прямоугольника для проверки видимости. |
+| ширина | Single | Ширина прямоугольника для проверки видимости. |
+| высота | Single | Высота прямоугольника для проверки видимости. |
 
 ### Возвращаемое значение
 
-`истинный` если прямоугольник, заданный*x* ,*y* ,*width* , и*height*параметры содержатся в пределах видимой области клипа этогоGraphics ; в противном случае,`ЛОЖЬ` .
+`true` если прямоугольник, определённый параметрами *x*, *y*, *width* и *height*, содержится в видимом клип‑регионе этого Graphics; иначе `false`.
 
-### Смотрите также
+### См. также
 
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_7}
 
-Указывает, является ли прямоугольник, заданныйRectangleF структура содержится в видимой области клипа этогоGraphics .
+Указывает, содержится ли прямоугольник, заданный структурой RectangleF, в видимой области отсечения этого `Graphics`.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
@@ -120,24 +120,24 @@ public bool IsVisible(RectangleF rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF Структура для проверки видимости. |
+| rect | RectangleF | Структура RectangleF для проверки видимости. |
 
 ### Возвращаемое значение
 
-`истинный` если прямоугольник, заданный*rect* параметр содержится в видимой области клипа этогоGraphics ; в противном случае,`ЛОЖЬ` .
+`true`, если прямоугольник, указанный параметром *rect*, содержится в видимом клип‑регионе этого Graphics; иначе `false`.
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int) {#isvisible}
 
-Указывает, содержится ли точка, заданная парой координат, в пределах видимой области отсечения этогоGraphics .
+Указывает, содержится ли точка, заданная парой координат, в видимой области отсечения этого `Graphics`.
 
 ```csharp
 public bool IsVisible(int x, int y)
@@ -145,24 +145,24 @@ public bool IsVisible(int x, int y)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Int32 | Координата x точки для проверки видимости. |
-| y | Int32 | Y-координата точки для проверки видимости. |
+| x | Int32 | X‑координата точки для проверки видимости. |
+| y | Int32 | Y‑координата точки для проверки видимости. |
 
 ### Возвращаемое значение
 
-`истинный` если точка, определяемая*x* а также*y* параметры содержатся в пределах видимого клипа region этогоGraphics ; в противном случае,`ЛОЖЬ` .
+`true`, если точка, определённая параметрами *x* и *y*, содержится в видимом клип‑регионе этого Graphics; иначе `false`.
 
-### Смотрите также
+### См. также
 
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_4}
 
-Указывает, является ли указанныйPoint структура содержится в видимой области клипа этогоGraphics .
+Указывает, содержится ли указанная структура Point в видимой области отсечения этого `Graphics`.
 
 ```csharp
 public bool IsVisible(Point point)
@@ -170,24 +170,24 @@ public bool IsVisible(Point point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | Point | Point Структура для проверки видимости. |
+| точка | Point | Структура Point для проверки видимости. |
 
 ### Возвращаемое значение
 
-`истинный` если точка содержится в пределах видимой области отсечения этогоGraphics ; в противном случае,`ЛОЖЬ` .
+`true`, если точка находится в видимом области отсечения этого Graphics; иначе `false`.
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float) {#isvisible_2}
 
-Указывает, содержится ли точка, заданная парой координат, в пределах видимой области отсечения этогоGraphics .
+Указывает, содержится ли точка, заданная парой координат, в видимой области отсечения этого `Graphics`.
 
 ```csharp
 public bool IsVisible(float x, float y)
@@ -195,17 +195,17 @@ public bool IsVisible(float x, float y)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Single | Координата x точки для проверки видимости. |
-| y | Single | Y-координата точки для проверки видимости. |
+| x | Single | X‑координата точки для проверки видимости. |
+| y | Single | Y‑координата точки для проверки видимости. |
 
 ### Возвращаемое значение
 
-`истинный` если точка, определяемая*x* а также*y* параметры содержатся в пределах видимого клипа region этогоGraphics ; в противном случае,`ЛОЖЬ` .
+`true`, если точка, определённая параметрами *x* и *y*, содержится в видимом клип‑регионе этого Graphics; иначе `false`.
 
-### Смотрите также
+### См. также
 
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

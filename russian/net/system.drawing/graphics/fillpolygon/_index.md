@@ -1,14 +1,14 @@
 ---
-title: FillPolygon
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Заполняет внутреннюю часть многоугольника определенного массивом точек заданных структурами PointF используя указанный режим заполнения.
+title: "Graphics.FillPolygon"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод Graphics. Заполняет внутреннюю часть многоугольника, определённого массивом точек, заданных структурами PointF, используя указанный режим заливки."
 type: docs
 weight: 520
 url: /ru/net/system.drawing/graphics/fillpolygon/
 ---
 ## FillPolygon(Brush, PointF[], FillMode) {#fillpolygon_1}
 
-Заполняет внутреннюю часть многоугольника, определенного массивом точек, заданных структурами PointF, используя указанный режим заполнения.
+Заполняет внутреннюю часть многоугольника, определённого массивом точек, заданных структурами PointF, используя указанный режим заполнения.
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
@@ -16,24 +16,24 @@ public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Кисть, определяющая характеристики заливки. |
-| points | PointF[] | Массив структур PointF, представляющих вершины многоугольника для заполнения. |
-| fillMode | FillMode | Член перечисления FillMode, определяющий стиль заливки. |
+| brush | Brush | Brush, определяющая характеристики заливки. |
+| точки | PointF[] | Массив структур PointF, представляющих вершины многоугольника для заполнения. |
+| fillMode | FillMode | Элемент перечисления FillMode, определяющий стиль заливки. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, PointF[]) {#fillpolygon}
 
-Заполняет внутреннюю часть многоугольника, определяемого массивом точек, заданным параметромPointF структуры.
+Заполняет внутреннюю часть многоугольника, определённого массивом точек, заданных структурами PointF.
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points)
@@ -41,22 +41,22 @@ public void FillPolygon(Brush brush, PointF[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Brush что определяет характеристики заливки. |
-| points | PointF[] | МассивPointF структуры, представляющие вершины многоугольника для заполнения. |
+| brush | Brush | Brush, определяющая характеристики заливки. |
+| точки | PointF[] | Массив структур PointF, представляющих вершины многоугольника для заполнения. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[]) {#fillpolygon_2}
 
-Заполняет внутреннюю часть многоугольника, определяемого массивом точек, заданным параметромPoint структуры.
+Заполняет внутреннюю часть многоугольника, определённого массивом точек, заданных структурами Point.
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points)
@@ -64,22 +64,22 @@ public void FillPolygon(Brush brush, Point[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Brush что определяет характеристики заливки. |
-| points | Point[] | МассивPoint структуры, представляющие вершины многоугольника для заполнения. |
+| brush | Brush | Brush, определяющая характеристики заливки. |
+| точки | Point[] | Массив структур Point, представляющих вершины многоугольника для заполнения. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[], FillMode) {#fillpolygon_3}
 
-Заполняет внутреннюю часть многоугольника, определяемого массивом точек, заданным параметромPoint структуры, использующие указанный режим заливки.
+Заполняет внутреннюю часть многоугольника, определённого массивом точек, заданных структурами Point, используя указанный режим заполнения.
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
@@ -87,17 +87,17 @@ public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Brush что определяет характеристики заливки. |
-| points | Point[] | МассивPointструктуры, представляющие вершины многоугольника для заполнения. |
-| fillMode | FillMode | Член перечисления FillMode, определяющий стиль заливки. |
+| brush | Brush | Brush, определяющая характеристики заливки. |
+| точки | Point[] | Массив структур Point, представляющих вершины многоугольника для заполнения. |
+| fillMode | FillMode | Элемент перечисления FillMode, определяющий стиль заливки. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

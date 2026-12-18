@@ -1,14 +1,14 @@
 ---
-title: PointF
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Представляет упорядоченную пару координат x и y с плавающей запятой которая определяет точку на двумерной плоскости.
+title: "Структура PointF"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Структура System.Drawing.PointF. Представляет упорядоченную пару чисел с плавающей запятой x и y, определяющих точку в двумерной плоскости"
 type: docs
-weight: 940
+weight: 910
 url: /ru/net/system.drawing/pointf/
 ---
 ## PointF structure
 
-Представляет упорядоченную пару координат x и y с плавающей запятой, которая определяет точку на двумерной плоскости.
+Представляет упорядоченную пару координат x и y с плавающей точкой, определяющих точку в двумерной плоскости.
 
 ```csharp
 public struct PointF : IEquatable<PointF>
@@ -18,42 +18,42 @@ public struct PointF : IEquatable<PointF>
 
 | Имя | Описание |
 | --- | --- |
-| [PointF](pointf)(float, float) | Инициализирует новый экземпляр структуры PointF с указанными координатами. |
+| [PointF](pointf/)(float, float) | Инициализирует новый экземпляр структуры PointF с указанными координатами. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [IsEmpty](../../system.drawing/pointf/isempty) { get; } | Получает значение, указывающее, является ли этоPointF пуст. |
-| [X](../../system.drawing/pointf/x) { get; set; } | Получает или устанавливает x-координату этой PointF. |
-| [Y](../../system.drawing/pointf/y) { get; set; } | Получает или задает координату Y этой PointF. |
+| [IsEmpty](../../system.drawing/pointf/isempty/) { get; } | Возвращает значение, указывающее, пустой ли этот PointF. |
+| [X](../../system.drawing/pointf/x/) { get; set; } | Получает или задает координату x этого PointF. |
+| [Y](../../system.drawing/pointf/y/) { get; set; } | Получает или задает координату y этого PointF. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| static [Add](../../system.drawing/pointf/add#add)(PointF, Size) | Переводит данноеPointF по указанномуSizeF . |
-| static [Add](../../system.drawing/pointf/add#add_1)(PointF, SizeF) | Переводит данноеPointF по указанномуSizeF . |
-| static [Subtract](../../system.drawing/pointf/subtract#subtract)(PointF, Size) | Переводит[`PointF`](../pointf) отрицанием данного[`Size`](../size) . |
-| static [Subtract](../../system.drawing/pointf/subtract#subtract_1)(PointF, SizeF) | Переводит[`PointF`](../pointf) отрицанием данного[`Size`](../size) . |
-| override [Equals](../../system.drawing/pointf/equals#equals_1)(object) | Указывает, является ли этоPointF содержит те же координаты, что и указанныйObject . |
-| [Equals](../../system.drawing/pointf/equals#equals)(PointF) | Проверяет,[`PointF`](../pointf) структура имеет то же расположение, что и этот[`PointF`](../pointf) структура. |
-| override [GetHashCode](../../system.drawing/pointf/gethashcode)() | Возвращает хэш-код для этого экземпляра. |
-| override [ToString](../../system.drawing/pointf/tostring)() | Преобразует атрибуты этого[`PointF`](../pointf) в удобочитаемую строку. |
-| [operator +](../../system.drawing/pointf/op_addition#op_addition) | Переводит[`PointF`](../pointf) заданным[`Size`](../size) . (2 operators) |
-| [operator ==](../../system.drawing/pointf/op_equality) | Сравнивает дваPointF Structures. Результат указывает, будут ли значенияX а такжеY properties из двухPointF структуры равны. |
-| [operator !=](../../system.drawing/pointf/op_inequality) | Определяет, не равны ли координаты указанных точек. |
-| [operator -](../../system.drawing/pointf/op_subtraction#op_subtraction) | Переводит[`PointF`](../pointf) отрицанием данного[`Size`](../size) . (2 operators) |
+| static [Add](../../system.drawing/pointf/add/#add)(PointF, Size) | Перемещает заданный PointF на указанный SizeF. |
+| static [Add](../../system.drawing/pointf/add/#add_1)(PointF, SizeF) | Перемещает заданный PointF на указанный SizeF. |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract)(PointF, Size) | Перемещает `PointF` на отрицательное значение заданного [`Size`](../size/) . |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract_1)(PointF, SizeF) | Перемещает `PointF` на отрицательное значение заданного [`Size`](../size/) . |
+| override [Equals](../../system.drawing/pointf/equals/#equals_1)(object) | Указывает, содержит ли этот PointF те же координаты, что и указанный объект. |
+| [Equals](../../system.drawing/pointf/equals/#equals)(PointF) | Проверяет, имеет ли другая структура `PointF` то же расположение, что и эта структура `PointF`. |
+| override [GetHashCode](../../system.drawing/pointf/gethashcode/)() | Возвращает хеш‑код для этого экземпляра. |
+| override [ToString](../../system.drawing/pointf/tostring/)() | Преобразует атрибуты этого `PointF` в читаемую человеком строку. |
+| [operator +](../../system.drawing/pointf/op_addition/#op_addition) | Перемещает `PointF` на заданный [`Size`](../size/) . (2 оператора) |
+| [operator ==](../../system.drawing/pointf/op_equality/) | Сравнивает две структуры PointF. Результат указывает, равны ли значения свойств X и Y у обеих структур PointF. |
+| [operator !=](../../system.drawing/pointf/op_inequality/) | Определяет, не равны ли координаты указанных точек. |
+| [operator -](../../system.drawing/pointf/op_subtraction/#op_subtraction) | Перемещает `PointF` на отрицательное значение заданного [`Size`](../size/) . (2 оператора) |
 
 ## Поля
 
 | Имя | Описание |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/pointf/empty) | Представляет новый экземплярPointF класс с данными членов, оставленными неинициализированными. |
+| static readonly [Empty](../../system.drawing/pointf/empty/) | Представляет новый экземпляр класса PointF с неинициализированными данными членов. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [System.Drawing](../../system.drawing)
-* сборка [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: SetColorMatrices
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Задает матрицу настройки цвета и матрицу настройки оттенков серого для категории по умолчанию.
+title: "ImageAttributes.SetColorMatrices"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод ImageAttributes. Устанавливает матрицу коррекции цвета и матрицу коррекции оттенков серого для категории по умолчанию."
 type: docs
 weight: 160
 url: /ru/net/system.drawing.imaging/imageattributes/setcolormatrices/
 ---
 ## SetColorMatrices(ColorMatrix, ColorMatrix) {#setcolormatrices}
 
-Задает матрицу настройки цвета и матрицу настройки оттенков серого для категории по умолчанию.
+Устанавливает матрицу цветовой корректировки и матрицу корректировки градаций серого для категории по умолчанию.
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix)
@@ -16,21 +16,21 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | Матрица настройки цвета. |
-| grayMatrix | ColorMatrix | Матрица настройки оттенков серого. |
+| newColorMatrix | ColorMatrix | Матрица коррекции цвета. |
+| grayMatrix | ColorMatrix | Матрица корректировки оттенков серого. |
 
-### Смотрите также
+### См. также
 
-* class [ColorMatrix](../../colormatrix)
-* class [ImageAttributes](../../imageattributes)
-* пространство имен [System.Drawing.Imaging](../../imageattributes)
-* сборка [Aspose.Drawing](../../../)
+* class [ColorMatrix](../../colormatrix/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetColorMatrices(ColorMatrix, ColorMatrix, ColorMatrixFlag) {#setcolormatrices_1}
 
-Задает матрицу настройки цвета и матрицу настройки оттенков серого для категории по умолчанию.
+Устанавливает матрицу цветовой корректировки и матрицу корректировки градаций серого для категории по умолчанию.
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix, 
@@ -39,23 +39,23 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | Матрица настройки цвета. |
-| grayMatrix | ColorMatrix | Матрица настройки оттенков серого. |
-| flags | ColorMatrixFlag | ЭлементColorMatrixFlag который указывает тип image и цвет, на который будут влиять матрицы настройки цвета и шкалы серого. |
+| newColorMatrix | ColorMatrix | Матрица коррекции цвета. |
+| grayMatrix | ColorMatrix | Матрица корректировки оттенков серого. |
+| флаги | ColorMatrixFlag | Элемент ColorMatrixFlag, который указывает тип изображения и цвета, которые будут затронуты матрицами корректировки цвета и корректировки оттенков серого. |
 
-### Смотрите также
+### См. также
 
-* class [ColorMatrix](../../colormatrix)
-* enum [ColorMatrixFlag](../../colormatrixflag)
-* class [ImageAttributes](../../imageattributes)
-* пространство имен [System.Drawing.Imaging](../../imageattributes)
-* сборка [Aspose.Drawing](../../../)
+* class [ColorMatrix](../../colormatrix/)
+* enum [ColorMatrixFlag](../../colormatrixflag/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetColorMatrices(ColorMatrix, ColorMatrix, ColorMatrixFlag, ColorAdjustType) {#setcolormatrices_2}
 
-Задает матрицу настройки цвета и матрицу настройки оттенков серого для указанной категории.
+Устанавливает матрицу цветовой корректировки и матрицу корректировки градаций серого для указанной категории.
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix, 
@@ -64,18 +64,18 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | Матрица настройки цвета. |
-| grayMatrix | ColorMatrix | Матрица настройки оттенков серого. |
-| mode | ColorMatrixFlag | ЭлементColorMatrixFlag который определяет тип изображения и color , на которые будут влиять матрицы настройки цвета и шкалы серого. |
-| type | ColorAdjustType | ЭлементColorAdjustType который определяет категорию , для которой установлены матрицы настройки цвета и шкалы серого. |
+| newColorMatrix | ColorMatrix | Матрица коррекции цвета. |
+| grayMatrix | ColorMatrix | Матрица корректировки оттенков серого. |
+| режим | ColorMatrixFlag | Элемент ColorMatrixFlag, который указывает тип изображения и цвета, которые будут затронуты матрицами корректировки цвета и корректировки оттенков серого. |
+| тип | ColorAdjustType | Элемент ColorAdjustType, который указывает категорию, для которой задаются матрицы корректировки цвета и корректировки оттенков серого. |
 
-### Смотрите также
+### См. также
 
-* class [ColorMatrix](../../colormatrix)
-* enum [ColorMatrixFlag](../../colormatrixflag)
-* enum [ColorAdjustType](../../coloradjusttype)
-* class [ImageAttributes](../../imageattributes)
-* пространство имен [System.Drawing.Imaging](../../imageattributes)
-* сборка [Aspose.Drawing](../../../)
+* class [ColorMatrix](../../colormatrix/)
+* enum [ColorMatrixFlag](../../colormatrixflag/)
+* enum [ColorAdjustType](../../coloradjusttype/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: TextureBrush
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Инициализирует новый экземплярTextureBrushsystem.drawing/texturebrush класс использующий указанное изображение.
+title: "TextureBrush.TextureBrush"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Конструктор TextureBrush. Инициализирует новый экземпляр класса TextureBrush, использующий указанное изображение."
 type: docs
 weight: 10
 url: /ru/net/system.drawing/texturebrush/texturebrush/
 ---
 ## TextureBrush(Image) {#constructor}
 
-Инициализирует новый экземпляр[`TextureBrush`](../../texturebrush) класс, использующий указанное изображение.
+Инициализирует новый экземпляр класса [`TextureBrush`](../), который использует указанное изображение.
 
 ```csharp
 public TextureBrush(Image bitmap)
@@ -16,26 +16,26 @@ public TextureBrush(Image bitmap)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| bitmap | Image | Image предмет, с которым этоTextureBrush объект заполняет интерьеры. |
+| bitmap | Image | Объект Image, с помощью которого этот объект TextureBrush заполняет внутренние области. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *bitmap* нулевой. |
+| ArgumentNullException | Объект *bitmap* равен null. |
 
-### Смотрите также
+### См. также
 
-* class [Image](../../image)
-* class [TextureBrush](../../texturebrush)
-* пространство имен [System.Drawing](../../texturebrush)
-* сборка [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode) {#constructor_1}
 
-Инициализирует новый экземпляр[`TextureBrush`](../../texturebrush) класс, который использует указанное изображение и режим переноса.
+Инициализирует новый экземпляр класса [`TextureBrush`](../), который использует указанное изображение и режим обтекания.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode)
@@ -43,28 +43,28 @@ public TextureBrush(Image image, WrapMode wrapMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | Image | Изображение. |
-| wrapMode | WrapMode | АWrapMode перечисление, которое указывает, как этоTextureBrush объект мозаичный. |
+| изображение | Image | Изображение. |
+| wrapMode | WrapMode | Перечисление WrapMode, определяющее, как будет заполняться объект TextureBrush. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *image* нулевой. |
+| ArgumentNullException | Объект *image* равен null. |
 
-### Смотрите также
+### См. также
 
-* class [Image](../../image)
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* class [TextureBrush](../../texturebrush)
-* пространство имен [System.Drawing](../../texturebrush)
-* сборка [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode, RectangleF) {#constructor_2}
 
-Инициализирует новый экземпляр[`TextureBrush`](../../texturebrush) класс, который использует указанное изображение, режим переноса и ограничивающий прямоугольник.
+Инициализирует новый экземпляр класса [`TextureBrush`](../), который использует указанное изображение, режим обтекания и ограничивающий прямоугольник.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
@@ -72,30 +72,30 @@ public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | Image | Изображение. |
-| wrapMode | WrapMode | АWrapMode перечисление, которое указывает, как этоTextureBrush объект мозаичный. |
-| dstRect | RectangleF | АRectangleF структура, представляющая ограничивающий прямоугольник для этогоTextureBrush объект. |
+| изображение | Image | Изображение. |
+| wrapMode | WrapMode | Перечисление WrapMode, определяющее, как будет заполняться объект TextureBrush. |
+| dstRect | RectangleF | Структура RectangleF, представляющая ограничивающий прямоугольник для этого объекта TextureBrush. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *image* нулевой. |
+| ArgumentNullException | Объект *image* равен null. |
 
-### Смотрите также
+### См. также
 
-* class [Image](../../image)
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [RectangleF](../../rectanglef)
-* class [TextureBrush](../../texturebrush)
-* пространство имен [System.Drawing](../../texturebrush)
-* сборка [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [RectangleF](../../rectanglef/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF) {#constructor_3}
 
-Инициализирует новый экземпляр[`TextureBrush`](../../texturebrush) класс, который использует указанное изображение и ограничивающий прямоугольник.
+Инициализирует новый экземпляр класса [`TextureBrush`](../), который использует указанное изображение и ограничивающий прямоугольник.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect)
@@ -103,28 +103,28 @@ public TextureBrush(Image image, RectangleF dstRect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | Image | Image предмет, с которым этоTextureBrush объект заполняет интерьеры. |
-| dstRect | RectangleF | АRectangleF структура, представляющая ограничивающий прямоугольник для этогоTextureBrush объект. |
+| изображение | Image | Объект Image, с помощью которого этот объект TextureBrush заполняет внутренние области. |
+| dstRect | RectangleF | Структура RectangleF, представляющая ограничивающий прямоугольник для этого объекта TextureBrush. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *image* нулевой. |
+| ArgumentNullException | Объект *image* равен null. |
 
-### Смотрите также
+### См. также
 
-* class [Image](../../image)
-* struct [RectangleF](../../rectanglef)
-* class [TextureBrush](../../texturebrush)
-* пространство имен [System.Drawing](../../texturebrush)
-* сборка [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [RectangleF](../../rectanglef/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF, ImageAttributes) {#constructor_4}
 
-Инициализирует новый экземпляр[`TextureBrush`](../../texturebrush) класс, который использует указанное изображение, ограничивающий прямоугольник и атрибуты изображения.
+Инициализирует новый экземпляр класса [`TextureBrush`](../), который использует указанное изображение, ограничивающий прямоугольник и атрибуты изображения.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
@@ -132,23 +132,23 @@ public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | Image | Объект Image, которым этот объект TextureBrush заполняет внутреннюю часть. |
+| изображение | Image | Объект Image, с помощью которого этот объект TextureBrush заполняет внутренние области. |
 | dstRect | RectangleF | Структура RectangleF, представляющая ограничивающий прямоугольник для этого объекта TextureBrush. |
-| imageAttr | ImageAttributes | Объект ImageAttributes, который содержит дополнительную информацию об image , используемом этим объектом TextureBrush. |
+| imageAttr | ImageAttributes | Объект ImageAttributes, содержащий дополнительную информацию об изображении, используемом этим объектом TextureBrush. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *image* нулевой. |
+| ArgumentNullException | Объект *image* равен null. |
 
-### Смотрите также
+### См. также
 
-* class [Image](../../image)
-* struct [RectangleF](../../rectanglef)
-* class [ImageAttributes](../../../system.drawing.imaging/imageattributes)
-* class [TextureBrush](../../texturebrush)
-* пространство имен [System.Drawing](../../texturebrush)
-* сборка [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [RectangleF](../../rectanglef/)
+* class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

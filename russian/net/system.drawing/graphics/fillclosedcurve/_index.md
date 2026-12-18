@@ -1,14 +1,14 @@
 ---
-title: FillClosedCurve
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Заполняет внутреннюю часть замкнутой кардинальной сплайновой кривой заданной массивом структур PointF  используя указанный режим заполнения и натяжение.
+title: "Graphics.FillClosedCurve"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод Graphics. Заполняет внутреннюю часть закрытой кривой кардинального сплайна, определённой массивом структур PointF, используя указанный режим заполнения и натяжение."
 type: docs
 weight: 480
 url: /ru/net/system.drawing/graphics/fillclosedcurve/
 ---
 ## FillClosedCurve(Brush, PointF[], FillMode, float) {#fillclosedcurve_2}
 
-Заполняет внутреннюю часть замкнутой кардинальной сплайновой кривой, заданной массивом структур PointF , используя указанный режим заполнения и натяжение.
+Заполняет внутреннюю часть замкнутой кардинальной сплайн-кривой, определённой массивом структур PointF, используя указанный режим заполнения и натяжение.
 
 ```csharp
 public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode, float tension)
@@ -16,25 +16,25 @@ public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode, flo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Кисть, определяющая характеристики заливки. |
-| points | PointF[] | Массив структур PointF, определяющих сплайн. |
-| fillmode | FillMode | Элемент перечисления FillMode, определяющий способ заполнения кривой. |
-| tension | Single | Значение больше или равно 0,0F, которое определяет натяжение кривой. |
+| brush | Brush | Кисть, определяющая характеристики заполнения. |
+| точки | PointF[] | Массив структур PointF, определяющих сплайн. |
+| режимЗаполнения | FillMode | Элемент перечисления FillMode, определяющий способ заполнения кривой. |
+| натяжение | Single | Значение, большее или равное 0.0F, которое задаёт натяжение кривой. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, PointF[]) {#fillclosedcurve}
 
-Заполняет внутреннюю часть замкнутой кардинальной сплайновой кривой, определяемой массивомPointF структуры.
+Заполняет внутреннюю часть замкнутой кардинальной сплайн-кривой, определённой массивом структур PointF.
 
 ```csharp
 public void FillClosedCurve(Brush brush, PointF[] points)
@@ -42,22 +42,22 @@ public void FillClosedCurve(Brush brush, PointF[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Brush что определяет характеристики заливки. |
-| points | PointF[] | МассивPointF структуры, определяющие сплайн. |
+| brush | Brush | Brush, определяющая характеристики заливки. |
+| точки | PointF[] | Массив структур PointF, определяющих сплайн. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, PointF[], FillMode) {#fillclosedcurve_1}
 
-Заполняет внутреннюю часть замкнутой кардинальной сплайновой кривой, определяемой массивомPointF структуры, использующие указанный режим заливки.
+Заполняет внутреннюю часть замкнутой кардинальной сплайн-кривой, определённой массивом структур PointF, используя указанный режим заполнения.
 
 ```csharp
 public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode)
@@ -65,24 +65,24 @@ public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Brush что определяет характеристики заливки. |
-| points | PointF[] | МассивPointF структуры, определяющие сплайн. |
-| fillmode | FillMode | Член[`FillMode`](../../../system.drawing.drawing2d/fillmode) перечисление, определяющее способ заполнения кривой. |
+| brush | Brush | Brush, определяющая характеристики заливки. |
+| точки | PointF[] | Массив структур PointF, определяющих сплайн. |
+| fillmode | FillMode | Элемент перечисления [`FillMode`](../../../system.drawing.drawing2d/fillmode/), определяющий способ заполнения кривой. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, Point[]) {#fillclosedcurve_3}
 
-Заполняет внутреннюю часть замкнутой кардинальной сплайновой кривой, определяемой массивомPoint структуры.
+Заполняет внутреннюю часть замкнутой кардинальной сплайн-кривой, определённой массивом структур Point.
 
 ```csharp
 public void FillClosedCurve(Brush brush, Point[] points)
@@ -90,22 +90,22 @@ public void FillClosedCurve(Brush brush, Point[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Brush что определяет характеристики заливки. |
-| points | Point[] | МассивPoint структуры, определяющие сплайн. |
+| brush | Brush | Brush, определяющая характеристики заливки. |
+| точки | Point[] | Массив структур Point, определяющих сплайн. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, Point[], FillMode) {#fillclosedcurve_4}
 
-Заполняет внутреннюю часть замкнутой кардинальной сплайновой кривой, определяемой массивомPoint структуры, использующие указанный режим заливки.
+Заполняет внутреннюю часть замкнутой кардинальной сплайн-кривой, определённой массивом структур Point, используя указанный режим заполнения.
 
 ```csharp
 public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode)
@@ -113,24 +113,24 @@ public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Brush что определяет характеристики заливки. |
-| points | Point[] | МассивPoint структуры, определяющие сплайн. |
-| fillmode | FillMode | Член[`FillMode`](../../../system.drawing.drawing2d/fillmode) перечисление, определяющее способ заполнения кривой. |
+| brush | Brush | Brush, определяющая характеристики заливки. |
+| точки | Point[] | Массив структур Point, определяющих сплайн. |
+| fillmode | FillMode | Элемент перечисления [`FillMode`](../../../system.drawing.drawing2d/fillmode/), определяющий способ заполнения кривой. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, Point[], FillMode, float) {#fillclosedcurve_5}
 
-Заполняет внутреннюю часть замкнутой кардинальной сплайновой кривой, определяемой массивомPoint структуры, использующие указанный режим заливки.
+Заполняет внутреннюю часть замкнутой кардинальной сплайн-кривой, определённой массивом структур Point, используя указанный режим заполнения.
 
 ```csharp
 public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode, float tension)
@@ -138,18 +138,18 @@ public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode, floa
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | Brush | Brush что определяет характеристики заливки. |
-| points | Point[] | МассивPoint структуры, определяющие сплайн. |
-| fillmode | FillMode | Член[`FillMode`](../../../system.drawing.drawing2d/fillmode) перечисление, определяющее способ заполнения кривой. |
-| tension | Single | Значение больше или равно 0,0F, которое определяет натяжение кривой. |
+| brush | Brush | Brush, определяющая характеристики заливки. |
+| точки | Point[] | Массив структур Point, определяющих сплайн. |
+| fillmode | FillMode | Элемент перечисления [`FillMode`](../../../system.drawing.drawing2d/fillmode/), определяющий способ заполнения кривой. |
+| натяжение | Single | Значение, большее или равное 0.0F, которое задаёт натяжение кривой. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

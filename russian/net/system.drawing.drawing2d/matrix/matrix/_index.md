@@ -1,7 +1,7 @@
 ---
-title: Matrix
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Инициализирует новый экземпляр класса Matrix как единичную матрицу.
+title: "Matrix.Matrix"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Конструктор Matrix. Инициализирует новый экземпляр класса Matrix как единичную матрицу"
 type: docs
 weight: 10
 url: /ru/net/system.drawing.drawing2d/matrix/matrix/
@@ -14,11 +14,11 @@ url: /ru/net/system.drawing.drawing2d/matrix/matrix/
 public Matrix()
 ```
 
-### Смотрите также
+### См. также
 
-* class [Matrix](../../matrix)
-* пространство имен [System.Drawing.Drawing2D](../../matrix)
-* сборка [Aspose.Drawing](../../../)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -32,24 +32,24 @@ public Matrix(float m11, float m12, float m21, float m22, float dx, float dy)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| m11 | Single | Значение в первой строке и первом столбце новой матрицы. |
-| m12 | Single | Значение в первой строке и втором столбце новой матрицы. |
-| m21 | Single | Значение во второй строке и первом столбце новой матрицы. |
-| m22 | Single | Значение во второй строке и втором столбце новой матрицы. |
-| dx | Single | Значение в третьей строке и первом столбце новой матрицы. |
-| dy | Single | Значение в третьей строке и втором столбце новой матрицы. |
+| m11 | Single | Значение в первой строке и первом столбце новой Matrix. |
+| m12 | Single | Значение в первой строке и втором столбце новой Matrix. |
+| m21 | Single | Значение во второй строке и первом столбце новой Matrix. |
+| m22 | Single | Значение во второй строке и втором столбце новой Matrix. |
+| dx | Single | Значение в третьей строке и первом столбце новой Matrix. |
+| dy | Single | Значение в третьей строке и втором столбце новой Matrix. |
 
-### Смотрите также
+### См. также
 
-* class [Matrix](../../matrix)
-* пространство имен [System.Drawing.Drawing2D](../../matrix)
-* сборка [Aspose.Drawing](../../../)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(Rectangle, Point[]) {#constructor_2}
 
-Инициализирует новый экземпляр[`Matrix`](../../matrix) class к геометрическому преобразованию, определенному указанным прямоугольником и массивом точек.
+Инициализирует новый экземпляр класса [`Matrix`](../) геометрическим преобразованием, определяемым указанным прямоугольником и массивом точек.
 
 ```csharp
 public Matrix(Rectangle rect, Point[] plgpts)
@@ -57,22 +57,22 @@ public Matrix(Rectangle rect, Point[] plgpts)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | Rectangle | АRectangle структура, представляющая прямоугольник, подлежащий преобразованию. |
-| plgpts | Point[] | Массив из трехPoint структуры, представляющие точки параллелограмма, в которые должны быть преобразованы верхний левый, верхний правый и нижний левый углы прямоугольника. Нижний правый угол параллелограмма подразумевается первыми тремя углами. |
+| rect | Rectangle | Структура Rectangle, представляющая прямоугольник, подлежащий преобразованию. |
+| plgpts | Point[] | Массив из трёх структур Point, представляющих точки параллелограмма, в который будут преобразованы верхний‑левый, верхний‑правый и нижний‑левый углы прямоугольника. Нижний‑правый угол параллелограмма подразумевается первыми тремя углами. |
 
-### Смотрите также
+### См. также
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Point](../../../system.drawing/point)
-* class [Matrix](../../matrix)
-* пространство имен [System.Drawing.Drawing2D](../../matrix)
-* сборка [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Point](../../../system.drawing/point/)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(RectangleF, PointF[]) {#constructor_3}
 
-Инициализирует новый экземпляр[`Matrix`](../../matrix) class к геометрическому преобразованию, определенному указанным прямоугольником и массивом точек.
+Инициализирует новый экземпляр класса [`Matrix`](../) геометрическим преобразованием, определяемым указанным прямоугольником и массивом точек.
 
 ```csharp
 public Matrix(RectangleF rect, PointF[] plgpts)
@@ -80,15 +80,15 @@ public Matrix(RectangleF rect, PointF[] plgpts)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | RectangleF | АRectangleF структура, представляющая прямоугольник, подлежащий преобразованию. |
-| plgpts | PointF[] | Массив из трехPointF структуры, представляющие точки параллелограмма, в которые должны быть преобразованы верхний левый, верхний правый и нижний левый углы прямоугольника. Нижний правый угол параллелограмма подразумевается первыми тремя углами. |
+| rect | RectangleF | Структура RectangleF, представляющая прямоугольник, подлежащий преобразованию. |
+| plgpts | PointF[] | Массив из трёх структур PointF, представляющих точки параллелограмма, в который будут преобразованы верхний‑левый, верхний‑правый и нижний‑левый углы прямоугольника. Нижний‑правый угол параллелограмма подразумевается первыми тремя углами. |
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [PointF](../../../system.drawing/pointf)
-* class [Matrix](../../matrix)
-* пространство имен [System.Drawing.Drawing2D](../../matrix)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

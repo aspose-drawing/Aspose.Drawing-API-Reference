@@ -1,14 +1,14 @@
 ---
-title: DrawString
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Рисует указанную текстовую строку в указанном прямоугольнике с указаннымBrush иFont объекты использующие атрибуты форматирования указанныхStringFormat .
+title: "Graphics.DrawString"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод Graphics. Рисует указанный строковый текст в указанном прямоугольнике с использованием указанных объектов Brush и Font, применяя атрибуты форматирования указанного StringFormat"
 type: docs
 weight: 440
 url: /ru/net/system.drawing/graphics/drawstring/
 ---
 ## DrawString(string, Font, Brush, RectangleF) {#drawstring_4}
 
-Рисует указанную текстовую строку в указанном прямоугольнике с указаннымBrush иFont объекты, использующие атрибуты форматирования указанныхStringFormat .
+Рисует указанный текст в указанном прямоугольнике с использованием указанных объектов Brush и Font, применяя атрибуты форматирования указанного StringFormat.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle)
@@ -16,25 +16,25 @@ public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectan
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Нить для рисования. |
-| font | Font | Font который определяет текстовый формат строки. |
-| brush | Brush | Brush который определяет цвет и текстуру нарисованного текста. |
-| layoutRectangle | RectangleF | RectangleF структура, указывающая расположение нарисованного text , которые применяются к нарисованному тексту. |
+| s | String | Строка для рисования. |
+| font | Font | Font, определяющий формат текста строки. |
+| brush | Brush | Brush, определяющий цвет и текстуру рисуемого текста. |
+| layoutRectangle | RectangleF | Структура RectangleF, определяющая расположение рисуемого текста, которое применяется к рисуемому тексту. |
 
-### Смотрите также
+### См. также
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF) {#drawstring_2}
 
-Рисует указанную текстовую строку в указанном месте с указаннымBrush иFont объекты.
+Рисует указанный текст в указанном месте с использованием указанных объектов Brush и Font.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point)
@@ -42,25 +42,25 @@ public void DrawString(string s, Font font, Brush brush, PointF point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Нить для рисования. |
-| font | Font | Font который определяет текстовый формат строки. |
-| brush | Brush | Brush который определяет цвет и текстуру нарисованного текста. |
-| point | PointF | PointF структура, определяющая левый верхний угол нарисованного текста. |
+| s | String | Строка для рисования. |
+| font | Font | Font, определяющий формат текста строки. |
+| brush | Brush | Brush, определяющий цвет и текстуру рисуемого текста. |
+| точка | PointF | Структура PointF, определяющая верхний левый угол рисуемого текста. |
 
-### Смотрите также
+### См. также
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF, StringFormat) {#drawstring_3}
 
-Рисует указанную текстовую строку в указанном месте с указаннымBrush и Font объекты, использующие атрибуты форматирования указанныхStringFormat .
+Рисует указанный текст в указанном месте с использованием указанных объектов Brush и Font, применяя атрибуты форматирования указанного StringFormat.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point, StringFormat format)
@@ -68,27 +68,27 @@ public void DrawString(string s, Font font, Brush brush, PointF point, StringFor
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Нить для рисования. |
-| font | Font | Font который определяет текстовый формат строки. |
-| brush | Brush | Brush который определяет цвет и текстуру нарисованного текста. |
-| point | PointF | PointF структура, определяющая левый верхний угол нарисованного текста. |
-| format | StringFormat | StringFormat который определяет атрибуты форматирования, , такие как межстрочный интервал и выравнивание, которые применяются к нарисованному тексту. |
+| s | String | Строка для рисования. |
+| font | Font | Font, определяющий формат текста строки. |
+| brush | Brush | Brush, определяющий цвет и текстуру рисуемого текста. |
+| точка | PointF | Структура PointF, определяющая верхний левый угол рисуемого текста. |
+| format | StringFormat | StringFormat, определяющий атрибуты форматирования, такие как межстрочный интервал и выравнивание, которые применяются к рисуемому тексту. |
 
-### Смотрите также
+### См. также
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float, StringFormat) {#drawstring_1}
 
-Рисует указанную текстовую строку в указанном месте с указаннымBrush и Font объекты, использующие атрибуты форматирования указанныхStringFormat .
+Рисует указанный текст в указанном месте с использованием указанных объектов Brush и Font, применяя атрибуты форматирования указанного StringFormat.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y, StringFormat format)
@@ -96,27 +96,27 @@ public void DrawString(string s, Font font, Brush brush, float x, float y, Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Нить для рисования. |
-| font | Font | Font который определяет текстовый формат строки. |
-| brush | Brush | Brush который определяет цвет и текстуру нарисованного текста. |
-| x | Single | Координата x левого верхнего угла нарисованного текста. |
-| y | Single | Y-координата левого верхнего угла нарисованного текста. |
-| format | StringFormat | StringFormat который определяет атрибуты форматирования, , такие как межстрочный интервал и выравнивание, которые применяются к нарисованному тексту. |
+| s | String | Строка для рисования. |
+| font | Font | Font, определяющий формат текста строки. |
+| brush | Brush | Brush, определяющий цвет и текстуру рисуемого текста. |
+| x | Single | Координата x верхнего левого угла рисуемого текста. |
+| y | Single | Координата y верхнего левого угла рисуемого текста. |
+| format | StringFormat | StringFormat, определяющий атрибуты форматирования, такие как межстрочный интервал и выравнивание, которые применяются к рисуемому тексту. |
 
-### Смотрите также
+### См. также
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float) {#drawstring}
 
-Рисует указанную текстовую строку в указанном месте с указаннымBrush а такжеFont объекты.
+Рисует указанный текст в указанном месте с использованием указанных объектов Brush и Font.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y)
@@ -124,25 +124,25 @@ public void DrawString(string s, Font font, Brush brush, float x, float y)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Нить для рисования. |
-| font | Font | Font который определяет текстовый формат строки. |
-| brush | Brush | Brush который определяет цвет и текстуру нарисованного текста. |
-| x | Single | Координата x левого верхнего угла нарисованного текста. |
-| y | Single | Y-координата левого верхнего угла нарисованного текста. |
+| s | String | Строка для рисования. |
+| font | Font | Font, определяющий формат текста строки. |
+| brush | Brush | Brush, определяющий цвет и текстуру рисуемого текста. |
+| x | Single | Координата x верхнего левого угла рисуемого текста. |
+| y | Single | Координата y верхнего левого угла рисуемого текста. |
 
-### Смотрите также
+### См. также
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, RectangleF, StringFormat) {#drawstring_5}
 
-Рисует указанную текстовую строку в указанном прямоугольнике с указаннымBrush иFont объекты, использующие атрибуты форматирования указанныхStringFormat .
+Рисует указанный текст в указанном прямоугольнике с использованием указанных объектов Brush и Font, применяя атрибуты форматирования указанного StringFormat.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle, 
@@ -151,20 +151,20 @@ public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectan
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Нить для рисования. |
-| font | Font | Font который определяет текстовый формат строки. |
-| brush | Brush | Brush который определяет цвет и текстуру нарисованного текста. |
-| layoutRectangle | RectangleF | RectangleF структура, указывающая расположение нарисованного текста. |
-| format | StringFormat | StringFormat который указывает атрибуты форматирования, такие как межстрочный интервал и выравнивание, , которые применяются к нарисованному тексту. |
+| s | String | Строка для рисования. |
+| font | Font | Font, определяющий формат текста строки. |
+| brush | Brush | Brush, определяющий цвет и текстуру рисуемого текста. |
+| layoutRectangle | RectangleF | Структура RectangleF, определяющая расположение рисуемого текста. |
+| format | StringFormat | StringFormat, определяющий атрибуты форматирования, такие как межстрочный интервал и выравнивание, которые применяются к рисуемому тексту. |
 
-### Смотрите также
+### См. также
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [RectangleF](../../rectanglef)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [RectangleF](../../rectanglef/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
