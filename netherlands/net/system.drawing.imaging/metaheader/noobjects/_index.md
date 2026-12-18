@@ -1,14 +1,14 @@
 ---
-title: MetaHeader.NoObjects
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetaHeader eigendom. Haalt of stelt het maximum aantal objecten in dat bestaat in hetMetafile object tegelijkertijd.
+title: "MetaHeader.NoObjects"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetaHeader property. Haalt op of stelt het maximale aantal objecten in dat tegelijkertijd bestaan in het Metafile-object"
 type: docs
 weight: 40
 url: /nl/net/system.drawing.imaging/metaheader/noobjects/
 ---
 ## MetaHeader.NoObjects property
 
-Haalt of stelt het maximum aantal objecten in dat bestaat in het[`Metafile`](../../metafile/) object tegelijkertijd.
+Haalt op of stelt het maximale aantal objecten in dat tegelijkertijd bestaan in het [`Metafile`](../../metafile/) object.
 
 ```csharp
 public short NoObjects { get; set; }
@@ -17,7 +17,7 @@ public short NoObjects { get; set; }
 ### Zie ook
 
 * class [MetaHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metaheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

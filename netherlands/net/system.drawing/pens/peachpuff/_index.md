@@ -1,28 +1,28 @@
 ---
-title: Pens.PeachPuff
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de perzikbladerdeegPen .
+title: "Pens.PeachPuff"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de perzikpuff pen op"
 type: docs
 weight: 1080
 url: /nl/net/system.drawing/pens/peachpuff/
 ---
 ## Pens.PeachPuff property
 
-Krijgt de perzikbladerdeegPen .
+Haalt de perzik pluis Pen.
 
 ```csharp
 public static Pen PeachPuff { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De perzikbladerdeegPen .
+De perzikpuff pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

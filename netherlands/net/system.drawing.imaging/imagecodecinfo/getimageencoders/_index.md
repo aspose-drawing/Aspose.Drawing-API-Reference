@@ -1,27 +1,27 @@
 ---
-title: ImageCodecInfo.GetImageEncoders
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageCodecInfo methode. Retourneert een matrix vanImageCodecInfoobjecten die informatie bevatten over de afbeeldingsencoders die zijn ingebouwd in GDI.
+title: "ImageCodecInfo.GetImageEncoders"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageCodecInfo method. Retourneert een array van ImageCodecInfo-objecten die informatie bevatten over de afbeeldingencoders die in GDI zijn ingebouwd"
 type: docs
 weight: 110
 url: /nl/net/system.drawing.imaging/imagecodecinfo/getimageencoders/
 ---
 ## ImageCodecInfo.GetImageEncoders method
 
-Retourneert een matrix vanImageCodecInfoobjecten die informatie bevatten over de afbeeldingsencoders die zijn ingebouwd in GDI+.
+Retourneert een array van ImageCodecInfo‑objecten die informatie bevatten over de in GDI+ ingebouwde beeld‑encoders.
 
 ```csharp
 public static ImageCodecInfo[] GetImageEncoders()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een reeks vanImageCodecInfo objecten. ElkImageCodecInfo object in de array bevat informatie over een van de ingebouwde afbeeldingsencoders.
+Een array van ImageCodecInfo-objecten. Elk ImageCodecInfo-object in de array bevat informatie over een van de ingebouwde afbeeldingencoders.
 
 ### Zie ook
 
 * class [ImageCodecInfo](../)
-* naamruimte [System.Drawing.Imaging](../../imagecodecinfo/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

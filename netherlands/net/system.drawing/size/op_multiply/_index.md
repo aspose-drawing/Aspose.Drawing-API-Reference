@@ -1,14 +1,14 @@
 ---
-title: Size.op_Multiply
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size methode. Vermenigvuldigt aSize bij eenInt32 producerenSize .
+title: "Size.op_Multiply"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-methode. Vermenigvuldigt een Size met een Int32 en levert een Size op"
 type: docs
 weight: 200
 url: /nl/net/system.drawing/size/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-Vermenigvuldigt a[`Size`](../) bij eenInt32 produceren[`Size`](../) .
+Vermenigvuldigt een [`Size`](../) met een Int32 en levert een [`Size`](../) op
 
 ```csharp
 public static Size operator *(int left, Size right)
@@ -16,24 +16,24 @@ public static Size operator *(int left, Size right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Int32 | Vermenigvuldiger van het typeInt32. |
-| right | Size | Veelvoud van type[`Size`](../). |
+| links | Int32 | Vermenigvuldiger van type Int32. |
+| right | Size | Vermenigvuldigde van type [`Size`](../). |
 
-### Winstwaarde
+### Retourwaarde
 
-Soort product[`Size`](../).
+Product van type [`Size`](../).
 
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-Vermenigvuldigt[`Size`](../) bij eenInt32 produceren[`Size`](../) .
+Vermenigvuldigt [`Size`](../) met een Int32 en levert een [`Size`](../) op.
 
 ```csharp
 public static Size operator *(Size left, int right)
@@ -41,24 +41,24 @@ public static Size operator *(Size left, int right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Size | Veelvoud van type[`Size`](../). |
-| right | Int32 | Vermenigvuldiger van het typeInt32. |
+| left | Size | Vermenigvuldigde van type [`Size`](../). |
+| rechts | Int32 | Vermenigvuldiger van type Int32. |
 
-### Winstwaarde
+### Retourwaarde
 
-Soort product[`Size`](../).
+Product van type [`Size`](../).
 
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_2}
 
-Vermenigvuldigt[`Size`](../) door eenSingle produceren[`SizeF`](../../sizef/) .
+Vermenigvuldigt [`Size`](../) met een Single en levert een [`SizeF`](../../sizef/) op.
 
 ```csharp
 public static SizeF operator *(float left, Size right)
@@ -66,25 +66,25 @@ public static SizeF operator *(float left, Size right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Single | Vermenigvuldiger van het typeSingle. |
-| right | Size | Veelvoud van type[`Size`](../). |
+| links | Single | Vermenigvuldiger van type Single. |
+| right | Size | Vermenigvuldigde van type [`Size`](../). |
 
-### Winstwaarde
+### Retourwaarde
 
-Soort product[`SizeF`](../../sizef/).
+Product van type [`SizeF`](../../sizef/).
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_3}
 
-Vermenigvuldigt[`Size`](../) door eenSingle produceren[`SizeF`](../../sizef/) .
+Vermenigvuldigt [`Size`](../) met een Single en levert een [`SizeF`](../../sizef/) op.
 
 ```csharp
 public static SizeF operator *(Size left, float right)
@@ -92,18 +92,18 @@ public static SizeF operator *(Size left, float right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Size | Veelvoud van type[`Size`](../). |
-| right | Single | Vermenigvuldiger van het typeSingle. |
+| left | Size | Vermenigvuldigde van type [`Size`](../). |
+| rechts | Single | Vermenigvuldiger van type Single. |
 
-### Winstwaarde
+### Retourwaarde
 
-Soort product[`SizeF`](../../sizef/).
+Product van type [`SizeF`](../../sizef/).
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

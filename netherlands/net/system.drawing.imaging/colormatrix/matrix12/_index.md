@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Matrix12
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorMatrix eigendom. Haalt of plaatst het element op de eerste rij en tweede kolom hiervanColorMatrix .
+title: "ColorMatrix.Matrix12"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorMatrix eigenschap. Haalt of stelt het element op de eerste rij en tweede kolom van deze ColorMatrix"
 type: docs
 weight: 100
 url: /nl/net/system.drawing.imaging/colormatrix/matrix12/
 ---
 ## ColorMatrix.Matrix12 property
 
-Haalt of plaatst het element op de eerste rij en tweede kolom hiervanColorMatrix .
+Haalt op of stelt het element in op de eerste rij en tweede kolom van deze ColorMatrix.
 
 ```csharp
 public float Matrix12 { get; set; }
@@ -17,7 +17,7 @@ public float Matrix12 { get; set; }
 ### Zie ook
 
 * class [ColorMatrix](../)
-* naamruimte [System.Drawing.Imaging](../../colormatrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.Length
-second_title: Aspose.Drawing voor .NET API-referentie
-description: CharacterRange eigendom. Haalt of stelt het aantal posities hierin inCharacterRange .
+title: "CharacterRange.Length"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "CharacterRange property. Haalt het aantal posities in deze CharacterRange op of stelt het in"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/characterrange/length/
 ---
 ## CharacterRange.Length property
 
-Haalt of stelt het aantal posities hierin inCharacterRange .
+Haalt het aantal posities op of stelt dit in voor deze CharacterRange.
 
 ```csharp
 public int Length { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het aantal posities hierinCharacterRange .
+Het aantal posities in deze CharacterRange.
 
 ### Zie ook
 
 * struct [CharacterRange](../)
-* naamruimte [System.Drawing](../../characterrange/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

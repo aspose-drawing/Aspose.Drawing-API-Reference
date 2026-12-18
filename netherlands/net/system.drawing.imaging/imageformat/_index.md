@@ -1,52 +1,52 @@
 ---
-title: Class ImageFormat
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Imaging.ImageFormat klas. Specificeert de bestandsindeling van de afbeelding. Niet overerfbaar.
+title: "Klasse ImageFormat"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Imaging.ImageFormat klasse. Specificeert het bestandsformaat van de afbeelding. Niet overerfbaar"
 type: docs
-weight: 770
+weight: 760
 url: /nl/net/system.drawing.imaging/imageformat/
 ---
 ## ImageFormat class
 
-Specificeert de bestandsindeling van de afbeelding. Niet overerfbaar.
+Specificeert het bestandsformaat van de afbeelding. Niet overerfbaar.
 
 ```csharp
 public sealed class ImageFormat
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ImageFormat](imageformat/)(Guid) | Initialiseert een nieuw exemplaar van het`ImageFormat` klasse met behulp van de opgegevenGuid structuur. |
+| [ImageFormat](imageformat/)(Guid) | Initialiseert een nieuw exemplaar van de `ImageFormat` klasse met behulp van de opgegeven Guid-structuur. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Bmp](../../system.drawing.imaging/imageformat/bmp/) { get; } | Haalt het bitmap (BMP) afbeeldingsformaat op. |
-| static [Emf](../../system.drawing.imaging/imageformat/emf/) { get; } | Krijgt het verbeterde metabestand (EMF) afbeeldingsformaat. |
-| static [Exif](../../system.drawing.imaging/imageformat/exif/) { get; } | Krijgt het Exchangeable Image File (EXIF) formaat. |
-| static [Gif](../../system.drawing.imaging/imageformat/gif/) { get; } | Haalt de afbeeldingsindeling Graphics Interchange Format (GIF) op. |
-| static [Icon](../../system.drawing.imaging/imageformat/icon/) { get; } | Hiermee krijgt u de Windows-pictogramafbeeldingsindeling. |
-| static [Jpeg](../../system.drawing.imaging/imageformat/jpeg/) { get; } | Krijgt het JPEG-beeldformaat (Joint Photographic Experts Group). |
-| static [MemoryBmp](../../system.drawing.imaging/imageformat/memorybmp/) { get; } | Krijgt een geheugen bitmap afbeeldingsformaat. |
-| static [Png](../../system.drawing.imaging/imageformat/png/) { get; } | Krijgt het W3C Portable Network Graphics (PNG) beeldformaat. |
-| static [Tiff](../../system.drawing.imaging/imageformat/tiff/) { get; } | Hiermee krijgt u het afbeeldingsformaat Tagged Image File Format (TIFF). |
-| static [Wmf](../../system.drawing.imaging/imageformat/wmf/) { get; } | Haalt het Windows-metabestand (WMF) afbeeldingsformaat op. |
-| [Guid](../../system.drawing.imaging/imageformat/guid/) { get; } | Krijgt eenGuidstructuur die dit vertegenwoordigtImageFormat object. |
+| static [Bmp](../../system.drawing.imaging/imageformat/bmp/) { get; } | Haalt het bitmap (BMP)-afbeeldingsformaat op. |
+| static [Emf](../../system.drawing.imaging/imageformat/emf/) { get; } | Haalt het enhanced metafile (EMF)-afbeeldingsformaat op. |
+| static [Exif](../../system.drawing.imaging/imageformat/exif/) { get; } | Haalt het Exchangeable Image File (EXIF) formaat op. |
+| static [Gif](../../system.drawing.imaging/imageformat/gif/) { get; } | Haalt het Graphics Interchange Format (GIF)-afbeeldingsformaat op. |
+| static [Icon](../../system.drawing.imaging/imageformat/icon/) { get; } | Haalt het Windows icon afbeeldingsformaat op. |
+| static [Jpeg](../../system.drawing.imaging/imageformat/jpeg/) { get; } | Haalt het Joint Photographic Experts Group (JPEG)-afbeeldingsformaat op. |
+| static [MemoryBmp](../../system.drawing.imaging/imageformat/memorybmp/) { get; } | Haalt een geheugen‑bitmap‑afbeeldingsformaat op. |
+| static [Png](../../system.drawing.imaging/imageformat/png/) { get; } | Haalt het W3C Portable Network Graphics (PNG)-afbeeldingsformaat op. |
+| static [Tiff](../../system.drawing.imaging/imageformat/tiff/) { get; } | Haalt het Tagged Image File Format (TIFF) afbeeldingsformaat op. |
+| static [Wmf](../../system.drawing.imaging/imageformat/wmf/) { get; } | Haalt het Windows metafile (WMF)-afbeeldingsformaat op. |
+| [Guid](../../system.drawing.imaging/imageformat/guid/) { get; } | Haalt een Guid-structuur op die dit ImageFormat-object vertegenwoordigt. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| override [Equals](../../system.drawing.imaging/imageformat/equals/)(object) | Retourneert een waarde die aangeeft of het opgegeven object eenImageFormat object dat hieraan equivalent isImageFormat object. |
-| override [GetHashCode](../../system.drawing.imaging/imageformat/gethashcode/)() | Retourneert een hash-codewaarde die dit object vertegenwoordigt. |
-| override [ToString](../../system.drawing.imaging/imageformat/tostring/)() | Converteert ditImageFormat bezwaar maken tegen een door mensen leesbare string. |
+| override [Equals](../../system.drawing.imaging/imageformat/equals/)(object) | Retourneert een waarde die aangeeft of het opgegeven object een ImageFormat-object is dat gelijkwaardig is aan dit ImageFormat-object. |
+| override [GetHashCode](../../system.drawing.imaging/imageformat/gethashcode/)() | Retourneert een hashcode-waarde die dit object vertegenwoordigt. |
+| override [ToString](../../system.drawing.imaging/imageformat/tostring/)() | Converteert dit ImageFormat-object naar een menselijk leesbare tekenreeks. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

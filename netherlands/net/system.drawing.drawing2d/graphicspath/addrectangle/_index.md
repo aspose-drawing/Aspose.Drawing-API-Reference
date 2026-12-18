@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddRectangle
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath methode. Voegt een rechthoek toe aan dit pad.
+title: "GraphicsPath.AddRectangle"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-methode. Voegt een rechthoek toe aan dit pad"
 type: docs
 weight: 180
 url: /nl/net/system.drawing.drawing2d/graphicspath/addrectangle/
@@ -16,14 +16,14 @@ public void AddRectangle(Rectangle rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle dat staat voor de rechthoek die moet worden toegevoegd. |
+| rect | Rectangle | Een Rectangle die de toe te voegen rechthoek vertegenwoordigt. |
 
 ### Zie ook
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,13 +37,13 @@ public void AddRectangle(RectangleF rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF dat staat voor de rechthoek die moet worden toegevoegd. |
+| rect | RectangleF | Een RectangleF die de toe te voegen rechthoek vertegenwoordigt. |
 
 ### Zie ook
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

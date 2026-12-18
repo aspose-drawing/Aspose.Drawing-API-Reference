@@ -1,14 +1,14 @@
 ---
-title: Size.Round
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size methode. Converteert het gespecificeerdeSizeF structuur aan eenSizestructure door de waarden van de af te rondenSizeF structuur naar de dichtstbijzijnde gehele waarden.
+title: "Size.Round"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-methode. Converteert de opgegeven SizeF-structuur naar een Size-structuur door de waarden van de SizeF-structuur af te ronden op de dichtstbijzijnde gehele getallen."
 type: docs
 weight: 50
 url: /nl/net/system.drawing/size/round/
 ---
 ## Size.Round method
 
-Converteert het gespecificeerdeSizeF structuur aan eenSizestructure door de waarden van de af te rondenSizeF structuur naar de dichtstbijzijnde gehele waarden.
+Converteert de opgegeven SizeF‑structuur naar een Size‑structuur door de waarden van de SizeF‑structuur af te ronden op de dichtstbijzijnde gehele getallen.
 
 ```csharp
 public static Size Round(SizeF value)
@@ -16,17 +16,17 @@ public static Size Round(SizeF value)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| value | SizeF | DeSizeF structuur om te zetten. |
+| value | SizeF | De SizeF-structuur om te converteren. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeSize structuur waarnaar deze methode converteert.
+De Size-structuur waarnaar deze methode converteert.
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: SizeF.ToPointF
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SizeF methode. Converteert eenSizeF structuur aan eenPointF structuur.
+title: "SizeF.ToPointF"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SizeF-methode. Converteert een SizeF-structuur naar een PointF-structuur."
 type: docs
 weight: 100
 url: /nl/net/system.drawing/sizef/topointf/
 ---
 ## SizeF.ToPointF method
 
-Converteert eenSizeF structuur aan eenPointF structuur.
+Converteert een SizeF-structuur naar een PointF-structuur.
 
 ```csharp
 public PointF ToPointF()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Retourneert eenPointF structuur.
+Retourneert een PointF-structuur.
 
 ### Zie ook
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

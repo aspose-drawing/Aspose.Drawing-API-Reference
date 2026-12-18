@@ -1,27 +1,27 @@
 ---
-title: Rectangle.ToString
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Converteert de attributen hiervanRectangle naar een voor mensen leesbare string.
+title: "Rectangle.ToString"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle-methode. Converteert de attributen van deze Rectangle naar een leesbare tekenreeks."
 type: docs
 weight: 260
 url: /nl/net/system.drawing/rectangle/tostring/
 ---
 ## Rectangle.ToString method
 
-Converteert de attributen hiervan[`Rectangle`](../) naar een voor mensen leesbare string.
+Converteert de attributen van deze [`Rectangle`](../) naar een leesbare tekenreeks.
 
 ```csharp
 public override string ToString()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert een voor mensen leesbare presentatie van dit object..
+Deze methode retourneert een leesbare weergave van dit object.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

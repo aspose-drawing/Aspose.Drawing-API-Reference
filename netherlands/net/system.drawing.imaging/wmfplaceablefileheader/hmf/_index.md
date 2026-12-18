@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Hmf
-second_title: Aspose.Drawing voor .NET API-referentie
-description: WmfPlaceableFileHeader eigendom. Haalt of stelt de ingang van het metabestand in het geheugen in.
+title: "WmfPlaceableFileHeader.Hmf"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "WmfPlaceableFileHeader-eigenschap. Haalt de handle van de metafile in het geheugen op of stelt deze in."
 type: docs
 weight: 70
 url: /nl/net/system.drawing.imaging/wmfplaceablefileheader/hmf/
 ---
 ## WmfPlaceableFileHeader.Hmf property
 
-Haalt of stelt de ingang van het metabestand in het geheugen in.
+Haalt op of stelt de handle van de metafile in het geheugen in.
 
 ```csharp
 public short Hmf { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De ingang van het metabestand in het geheugen.
+De handle van de metafile in het geheugen.
 
 ### Zie ook
 
 * class [WmfPlaceableFileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: InstalledFontCollection.RemoveFamilies
-second_title: Aspose.Drawing voor .NET API-referentie
-description: InstalledFontCollection methode. Verwijdert families uit de verzameling algemene systeemlettertypen.
+title: "InstalledFontCollection.RemoveFamilies"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "InstalledFontCollection-methode. Verwijdert families uit de globale systeemlettertypecollectie"
 type: docs
 weight: 30
 url: /nl/net/system.drawing.text/installedfontcollection/removefamilies/
 ---
 ## InstalledFontCollection.RemoveFamilies method
 
-Verwijdert families uit de verzameling algemene systeemlettertypen.
+Verwijdert families uit de globale systeemlettertypecollectie.
 
 ```csharp
 public void RemoveFamilies(FontFamily[] families)
@@ -16,13 +16,13 @@ public void RemoveFamilies(FontFamily[] families)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| families | FontFamily[] | De gezinnen om te verwijderen. |
+| families | FontFamily[] | De families die verwijderd moeten worden. |
 
 ### Zie ook
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * class [InstalledFontCollection](../)
-* naamruimte [System.Drawing.Text](../../installedfontcollection/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../installedfontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

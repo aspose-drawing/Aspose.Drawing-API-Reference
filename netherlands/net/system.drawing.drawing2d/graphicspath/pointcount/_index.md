@@ -1,27 +1,27 @@
 ---
-title: GraphicsPath.PointCount
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath eigendom. Krijgt het aantal elementen in dePathPoints of dePathTypes matrix.
+title: "GraphicsPath.PointCount"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-eigenschap. Haalt het aantal elementen op in de PathPoints- of de PathTypes-array."
 type: docs
 weight: 60
 url: /nl/net/system.drawing.drawing2d/graphicspath/pointcount/
 ---
 ## GraphicsPath.PointCount property
 
-Krijgt het aantal elementen in dePathPoints of dePathTypes matrix.
+Haalt het aantal elementen in de PathPoints‑ of de PathTypes‑array op.
 
 ```csharp
 public int PointCount { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een geheel getal dat het aantal elementen in het bestand specificeertPathPoints of dePathTypes reeks.
+Een geheel getal dat het aantal elementen in de PathPoints- of de PathTypes-array specificeert.
 
 ### Zie ook
 
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

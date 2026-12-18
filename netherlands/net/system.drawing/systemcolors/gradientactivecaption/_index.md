@@ -1,14 +1,14 @@
 ---
-title: SystemColors.GradientActiveCaption
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de lichtste kleur is in het kleurverloop van de titelbalk van een actief venster.
+title: "SystemColors.GradientActiveCaption"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de lichtste kleur is in de kleurverloop van een actieve Windows-titelbalk"
 type: docs
 weight: 150
 url: /nl/net/system.drawing/systemcolors/gradientactivecaption/
 ---
 ## SystemColors.GradientActiveCaption property
 
-Krijgt eenColor structuur die de lichtste kleur is in het kleurverloop van de titelbalk van een actief venster.
+Haalt een Color-structuur op die de lichtste kleur in de kleurverloop van de titelbalk van een actief venster is.
 
 ```csharp
 public static Color GradientActiveCaption { get; }
@@ -18,7 +18,7 @@ public static Color GradientActiveCaption { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Metafile.RemovePropertyItem
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Metafile methode. Hiermee verwijdert u het opgegeven eigenschapsitemImage .
+title: "Metafile.RemovePropertyItem"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Metafile‑methode. Verwijdert het opgegeven eigenschapselement uit deze Image."
 type: docs
 weight: 130
 url: /nl/net/system.drawing.imaging/metafile/removepropertyitem/
 ---
 ## Metafile.RemovePropertyItem method
 
-Hiermee verwijdert u het opgegeven eigenschapsitemImage .
+Verwijdert het opgegeven eigenschapitem uit deze Image.
 
 ```csharp
 public override void RemovePropertyItem(int propid)
@@ -16,12 +16,12 @@ public override void RemovePropertyItem(int propid)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| propid | Int32 | De ID van het eigenschapsitem dat moet worden verwijderd. |
+| propid | Int32 | De ID van het eigenschap-item om te verwijderen. |
 
 ### Zie ook
 
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

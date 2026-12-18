@@ -1,35 +1,35 @@
 ---
-title: Class License
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Aspose.Drawing.License klas. Biedt methoden om de component te licentiëren.
+title: "Klasse License"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Aspose.Drawing.License class. Biedt methoden om het component te licentiëren"
 type: docs
-weight: 10
+weight: 860
 url: /nl/net/aspose.drawing/license/
 ---
 ## License class
 
-Biedt methoden om de component te licentiëren.
+Biedt methoden om het component te licentiëren.
 
 ```csharp
 public class License
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [License](license/)() | Initialiseert een nieuwe instantie van deze klasse. |
+| [License](license/)() | Initialiseert een nieuw exemplaar van deze class. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense)(Stream) | Licentie voor de component. |
-| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense_1)(string) | Licentie voor de component. |
+| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense)(Stream) | Licentieert het component. |
+| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense_1)(string) | Licentieert het component. |
 
-### Voorbeelden
+## Voorbeelden
 
-In dit voorbeeld wordt geprobeerd een licentiebestand met de naam MyLicense.lic te vinden in de map die bevat de component, in de map die de aanroepende assembly bevat, in de map van de entry-assembly en vervolgens in de ingebedde bronnen van de aanroepende assembly.
+In dit voorbeeld wordt geprobeerd een licentiebestand met de naam MyLicense.lic te vinden in de map die de component bevat, in de map die de aanroepende assembly bevat, in de map van de entry-assembly en vervolgens in de ingebedde resources van de aanroepende assembly.
 
 ```csharp
 [C#]
@@ -41,7 +41,7 @@ license.SetLicense("MyLicense.lic");
 
 ### Zie ook
 
-* naamruimte [Aspose.Drawing](../../aspose.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
 
 

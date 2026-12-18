@@ -1,14 +1,14 @@
 ---
-title: FontFamily.Equals
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily methode. Geeft aan of het opgegeven object eenFontFamily en is identiek hieraanFontFamily .
+title: "FontFamily.Equals"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-methode. Geeft aan of het opgegeven object een FontFamily is en identiek is aan deze FontFamily"
 type: docs
 weight: 70
 url: /nl/net/system.drawing/fontfamily/equals/
 ---
 ## FontFamily.Equals method
 
-Geeft aan of het opgegeven object eenFontFamily en is identiek hieraanFontFamily .
+Geeft aan of het opgegeven object een FontFamily is en identiek is aan deze FontFamily.
 
 ```csharp
 public override bool Equals(object obj)
@@ -18,14 +18,14 @@ public override bool Equals(object obj)
 | --- | --- | --- |
 | obj | Object | Het object om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-`WAAR` als*obj* is eenFontFamily en is identiek hieraanFontFamily ; anders,`vals` .
+`true` als *obj* een FontFamily is en identiek is aan deze FontFamily; anders `false`.
 
 ### Zie ook
 
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

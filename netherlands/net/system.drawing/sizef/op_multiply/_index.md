@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Multiply
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SizeF methode. VermenigvuldigtSizeF door eenSingle producerenSizeF .
+title: "SizeF.op_Multiply"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SizeF-methode. Vermenigvuldigt SizeF met een Single en levert een SizeF op."
 type: docs
 weight: 180
 url: /nl/net/system.drawing/sizef/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-Vermenigvuldigt[`SizeF`](../) door eenSingle produceren[`SizeF`](../) .
+Vermenigvuldigt [`SizeF`](../) met een Single en levert [`SizeF`](../) op.
 
 ```csharp
 public static SizeF operator *(float left, SizeF right)
@@ -16,24 +16,24 @@ public static SizeF operator *(float left, SizeF right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Single | Vermenigvuldiger van het typeSingle. |
-| right | SizeF | Veelvoud van type[`SizeF`](../). |
+| links | Single | Vermenigvuldiger van type Single. |
+| right | SizeF | Vermenigvuldiger van het type [`SizeF`](../). |
 
-### Winstwaarde
+### Retourwaarde
 
-Soort product[`SizeF`](../).
+Product van het type [`SizeF`](../).
 
 ### Zie ook
 
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-Vermenigvuldigt[`SizeF`](../) door eenSingle produceren[`SizeF`](../) .
+Vermenigvuldigt [`SizeF`](../) met een Single en levert [`SizeF`](../) op.
 
 ```csharp
 public static SizeF operator *(SizeF left, float right)
@@ -41,17 +41,17 @@ public static SizeF operator *(SizeF left, float right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | SizeF | Veelvoud van type[`SizeF`](../). |
-| right | Single | Vermenigvuldiger van het typeSingle. |
+| left | SizeF | Vermenigvuldiger van het type [`SizeF`](../). |
+| rechts | Single | Vermenigvuldiger van type Single. |
 
-### Winstwaarde
+### Retourwaarde
 
-Soort product[`SizeF`](../).
+Product van het type [`SizeF`](../).
 
 ### Zie ook
 
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

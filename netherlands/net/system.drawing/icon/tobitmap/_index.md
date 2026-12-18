@@ -1,28 +1,28 @@
 ---
-title: Icon.ToBitmap
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Icon methode. Converteert ditIcon naar een GDIBitmap .
+title: "Icon.ToBitmap"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Icon-methode. Converteert dit Icon naar een GDI Bitmap"
 type: docs
 weight: 110
 url: /nl/net/system.drawing/icon/tobitmap/
 ---
 ## Icon.ToBitmap method
 
-Converteert ditIcon naar een GDI+Bitmap .
+Converteert dit Icon naar een GDI+ Bitmap.
 
 ```csharp
 public Bitmap ToBitmap()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-ABitmap dat vertegenwoordigt de bekeerdeIcon.
+Een Bitmap die het geconverteerde Icon weergeeft.
 
 ### Zie ook
 
 * class [Bitmap](../../bitmap/)
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

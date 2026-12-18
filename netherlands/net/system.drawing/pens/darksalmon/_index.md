@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkSalmon
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de donkere zalmPen .
+title: "Pens.DarkSalmon"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Verkrijgt de donkerzalmkleurige pen"
 type: docs
 weight: 330
 url: /nl/net/system.drawing/pens/darksalmon/
 ---
 ## Pens.DarkSalmon property
 
-Krijgt de donkere zalmPen .
+Haalt de donkerzalm Pen.
 
 ```csharp
 public static Pen DarkSalmon { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De donkere zalmPen .
+De donkerzalmkleurige pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SystemFonts.SmallCaptionFont
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemFonts eigendom. Krijgt eenFont dat wordt gebruikt om tekst weer te geven in de titelbalken van kleine vensters zoals toolvensters.
+title: "SystemFonts.SmallCaptionFont"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemFonts-eigenschap. Haalt een lettertype op dat wordt gebruikt om tekst weer te geven in de titelbalken van kleine vensters, zoals hulpmiddelvensters"
 type: docs
 weight: 70
 url: /nl/net/system.drawing/systemfonts/smallcaptionfont/
 ---
 ## SystemFonts.SmallCaptionFont property
 
-Krijgt eenFont dat wordt gebruikt om tekst weer te geven in de titelbalken van kleine vensters, zoals toolvensters.
+Haalt een Font op die wordt gebruikt om tekst weer te geven in de titelbalken van kleine vensters, zoals tool‑vensters.
 
 ```csharp
 public static Font SmallCaptionFont { get; }
@@ -18,7 +18,7 @@ public static Font SmallCaptionFont { get; }
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* naamruimte [System.Drawing](../../systemfonts/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

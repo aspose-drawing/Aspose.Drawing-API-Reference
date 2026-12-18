@@ -1,7 +1,7 @@
 ---
-title: WmfPlaceableFileHeader.Reserved
-second_title: Aspose.Drawing voor .NET API-referentie
-description: WmfPlaceableFileHeader eigendom. Gereserveerd. Niet gebruiken.
+title: "WmfPlaceableFileHeader.Reserved"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "WmfPlaceableFileHeader-eigenschap. Gereserveerd. Niet gebruiken."
 type: docs
 weight: 100
 url: /nl/net/system.drawing.imaging/wmfplaceablefileheader/reserved/
@@ -14,14 +14,14 @@ Gereserveerd. Niet gebruiken.
 public int Reserved { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Gereserveerd. Gebruik niet.
+Gereserveerd. Niet gebruiken.
 
 ### Zie ook
 
 * class [WmfPlaceableFileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

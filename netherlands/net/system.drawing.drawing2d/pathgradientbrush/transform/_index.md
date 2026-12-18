@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.Transform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush eigendom. Haalt of stelt een kopie in van hetMatrix die hiervoor een lokale geometrische transform definieertPathGradientBrush .
+title: "PathGradientBrush.Transform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush-eigenschap. Haalt een kopie van de Matrix op of stelt deze in die een lokale geometrische transformatie voor deze PathGradientBrush definieert."
 type: docs
 weight: 90
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/transform/
 ---
 ## PathGradientBrush.Transform property
 
-Haalt of stelt een kopie in van hetMatrix die hiervoor een lokale geometrische transform definieertPathGradientBrush .
+Haalt op of stelt een kopie van de Matrix in die een lokale geometrische transformatie definieert voor deze PathGradientBrush.
 
 ```csharp
 public Matrix Transform { get; set; }
@@ -18,7 +18,7 @@ public Matrix Transform { get; set; }
 
 * class [Matrix](../../matrix/)
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

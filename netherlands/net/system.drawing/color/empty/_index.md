@@ -1,14 +1,14 @@
 ---
-title: Color.Empty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color veld. Vertegenwoordigt een kleur die nul is.
+title: "Color.Empty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color veld. Vertegenwoordigt een kleur die null is"
 type: docs
 weight: 1420
 url: /nl/net/system.drawing/color/empty/
 ---
 ## Color.Empty field
 
-Vertegenwoordigt een kleur die nul is.
+Stelt een kleur voor die null is.
 
 ```csharp
 public static readonly Color Empty;
@@ -17,7 +17,7 @@ public static readonly Color Empty;
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

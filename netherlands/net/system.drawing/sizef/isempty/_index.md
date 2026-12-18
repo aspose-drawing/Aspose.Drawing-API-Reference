@@ -1,14 +1,14 @@
 ---
-title: SizeF.IsEmpty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SizeF eigendom. Krijgt een waarde die aangeeft of ditSizeF structuur heeft geen breedte en hoogte.
+title: "SizeF.IsEmpty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SizeF-eigenschap. Haalt een waarde op die aangeeft of deze SizeF-structuur een breedte en hoogte van nul heeft."
 type: docs
 weight: 60
 url: /nl/net/system.drawing/sizef/isempty/
 ---
 ## SizeF.IsEmpty property
 
-Krijgt een waarde die aangeeft of ditSizeF structuur heeft geen breedte en hoogte.
+Haalt een waarde op die aangeeft of deze SizeF-structuur een breedte en hoogte van nul heeft.
 
 ```csharp
 public bool IsEmpty { get; }
@@ -17,7 +17,7 @@ public bool IsEmpty { get; }
 ### Zie ook
 
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

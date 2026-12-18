@@ -1,28 +1,28 @@
 ---
-title: RectangleF.Location
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF eigendom. Haalt of stelt de coördinaten van de linkerbovenhoek hiervan inRectangleF structuur.
+title: "RectangleF.Location"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-eigenschap. Haalt de coördinaten op of stelt ze in van de linkerbovenhoek van deze RectangleF-structuur"
 type: docs
 weight: 110
 url: /nl/net/system.drawing/rectanglef/location/
 ---
 ## RectangleF.Location property
 
-Haalt of stelt de coördinaten van de linkerbovenhoek hiervan inRectangleF structuur.
+Haalt de coördinaten op of stelt ze in van de linkerbovenhoek van deze RectangleF‑structuur.
 
 ```csharp
 public PointF Location { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-APointF dat vertegenwoordigt de linkerbovenhoek hiervanRectangleF structuur.
+Een PointF die de linkerbovenhoek van deze RectangleF-structuur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

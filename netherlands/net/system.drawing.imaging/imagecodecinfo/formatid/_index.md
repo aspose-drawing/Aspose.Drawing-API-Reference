@@ -1,14 +1,14 @@
 ---
-title: ImageCodecInfo.FormatID
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageCodecInfo eigendom. Haalt of zet aGuid structuur die een GUID bevat die het formaat van de codec identificeert.
+title: "ImageCodecInfo.FormatID"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageCodecInfo property. Haalt een Guid-structuur op of stelt deze in die een GUID bevat die het formaat van de codec identificeert"
 type: docs
 weight: 50
 url: /nl/net/system.drawing.imaging/imagecodecinfo/formatid/
 ---
 ## ImageCodecInfo.FormatID property
 
-Haalt of zet aGuid structuur die een GUID bevat die het formaat van de codec identificeert.
+Haalt een Guid‑structuur op of stelt deze in die een GUID bevat die het formaat van de codec identificeert.
 
 ```csharp
 public Guid FormatID { get; set; }
@@ -17,7 +17,7 @@ public Guid FormatID { get; set; }
 ### Zie ook
 
 * class [ImageCodecInfo](../)
-* naamruimte [System.Drawing.Imaging](../../imagecodecinfo/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

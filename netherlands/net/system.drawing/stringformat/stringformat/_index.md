@@ -1,14 +1,14 @@
 ---
-title: StringFormat.StringFormat
-second_title: Aspose.Drawing voor .NET API-referentie
-description: StringFormat constructeur. Initialiseert een nieuw exemplaar van hetStringFormat klasse.
+title: "StringFormat.StringFormat"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "StringFormat‑constructor. Initialiseert een nieuwe instantie van de StringFormat‑klasse"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/stringformat/stringformat/
 ---
 ## StringFormat() {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`StringFormat`](../) klasse.
+Initialiseert een nieuwe instantie van de [`StringFormat`](../) klasse.
 
 ```csharp
 public StringFormat()
@@ -17,14 +17,14 @@ public StringFormat()
 ### Zie ook
 
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormat) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`StringFormat`](../) class van de opgegeven bestaandeStringFormat object.
+Initialiseert een nieuwe instantie van de [`StringFormat`](../) klasse vanuit het opgegeven bestaande StringFormat‑object.
 
 ```csharp
 public StringFormat(StringFormat format)
@@ -32,19 +32,19 @@ public StringFormat(StringFormat format)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| format | StringFormat | DeStringFormat object van waaruit het nieuwe moet worden geïnitialiseerdStringFormat voorwerp. |
+| format | StringFormat | Het StringFormat‑object waaruit het nieuwe StringFormat‑object moet worden geïnitialiseerd. |
 
 ### Zie ook
 
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormatFlags, int) {#constructor_3}
 
-Initialiseert een nieuw exemplaar van het[`StringFormat`](../) klasse met de gespecificeerde[`StringFormatFlags`](../../stringformatflags/) opsomming en taal.
+Initialiseert een nieuwe instantie van de [`StringFormat`](../) klasse met de opgegeven [`StringFormatFlags`](../../stringformatflags/) enumeratie en taal.
 
 ```csharp
 public StringFormat(StringFormatFlags options, int language)
@@ -52,21 +52,21 @@ public StringFormat(StringFormatFlags options, int language)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| options | StringFormatFlags | De[`StringFormatFlags`](../../stringformatflags/) opsomming voor het nieuwe[`StringFormat`](../) voorwerp. |
+| options | StringFormatFlags | De [`StringFormatFlags`](../../stringformatflags/) enumeratie voor het nieuwe [`StringFormat`](../) object. |
 | language | Int32 | Een waarde die de taal van de tekst aangeeft. |
 
 ### Zie ook
 
 * enum [StringFormatFlags](../../stringformatflags/)
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormatFlags) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`StringFormat`](../)klasse met de opgegeven StringFormatFlags opsomming.
+Initialiseert een nieuwe instantie van de [`StringFormat`](../) klasse met de opgegeven StringFormatFlags‑enumeratie.
 
 ```csharp
 public StringFormat(StringFormatFlags options)
@@ -74,13 +74,13 @@ public StringFormat(StringFormatFlags options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| options | StringFormatFlags | DeStringFormatFlags opsomming voor de new StringFormat voorwerp. |
+| options | StringFormatFlags | De StringFormatFlags‑enumeratie voor het nieuwe StringFormat‑object. |
 
 ### Zie ook
 
 * enum [StringFormatFlags](../../stringformatflags/)
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

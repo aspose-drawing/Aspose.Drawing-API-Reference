@@ -1,27 +1,27 @@
 ---
-title: Color.IsSystemColor
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een waarde die aangeeft of ditColor structuur is een systeemkleur. Een systeemkleur is een kleur die wordt gebruikt in een Windowsweergaveelement. Systeemkleuren worden vertegenwoordigd door elementen van deKnownColor opsomming.
+title: "Color.IsSystemColor"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een waarde op die aangeeft of deze Kleur-structuur een systeemkleur is. Een systeemkleur is een kleur die wordt gebruikt in een Windows-weergave‑element. Systeemkleuren worden weergegeven door elementen van de KnownColor‑enumeratie"
 type: docs
 weight: 1520
 url: /nl/net/system.drawing/color/issystemcolor/
 ---
 ## Color.IsSystemColor property
 
-Krijgt een waarde die aangeeft of ditColor structuur is een systeemkleur. Een systeemkleur is een kleur die wordt gebruikt in een Windows-weergave-element. Systeemkleuren worden vertegenwoordigd door elementen van de[`KnownColor`](../../knowncolor/) opsomming.
+Haalt een waarde op die aangeeft of deze Kleur-structuur een systeemkleur is. Een systeemkleur is een kleur die wordt gebruikt in een Windows‑weergave‑element. Systeemkleuren worden weergegeven door elementen van de [`KnownColor`](../../knowncolor/) enumeratie.
 
 ```csharp
 public bool IsSystemColor { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`WAAR` als ditColor is gemaakt op basis van een systeemkleur met behulp van deString) methode of deKnownColor) methode; anders,`vals` .
+`true` als deze Kleur is gemaakt vanuit een systeemkleur door gebruik te maken van de String‑) methode of de KnownColor‑) methode; anders `false`.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

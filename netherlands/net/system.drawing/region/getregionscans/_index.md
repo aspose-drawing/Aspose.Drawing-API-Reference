@@ -1,14 +1,14 @@
 ---
-title: Region.GetRegionScans
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Retourneert een matrix vanRectangleF structuren die dit benaderenRegion nadat de opgegeven matrixtransformatie is toegepast.
+title: "Region.GetRegionScans"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Retourneert een array van RectangleF-structuren die deze Region benaderen nadat de opgegeven matrixtransformatie is toegepast"
 type: docs
 weight: 90
 url: /nl/net/system.drawing/region/getregionscans/
 ---
 ## Region.GetRegionScans method
 
-Retourneert een matrix vanRectangleF structuren die dit benaderenRegion nadat de opgegeven matrixtransformatie is toegepast.
+Retourneert een array van RectangleF-structuren die deze Region benaderen nadat de opgegeven matrixtransformatie is toegepast.
 
 ```csharp
 public RectangleF[] GetRegionScans(Matrix matrix)
@@ -16,18 +16,18 @@ public RectangleF[] GetRegionScans(Matrix matrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | AMatrix dat vertegenwoordigt een geometrische transformatie die op de regio moet worden toegepast. |
+| matrix | Matrix | Een Matrix die een geometrische transformatie vertegenwoordigt die op de region moet worden toegepast. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een reeks vanRectangleF structuren die dit benaderenRegion nadat de opgegeven matrixtransformatie is toegepast.
+Een array van RectangleF-structuren die deze Region benaderen nadat de opgegeven matrixtransformatie is toegepast.
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

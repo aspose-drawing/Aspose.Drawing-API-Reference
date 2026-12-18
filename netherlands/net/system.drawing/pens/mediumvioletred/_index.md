@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumVioletRed
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het medium violetroodPen .
+title: "Pens.MediumVioletRed"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de medium violetrood Pen op"
 type: docs
 weight: 900
 url: /nl/net/system.drawing/pens/mediumvioletred/
 ---
 ## Pens.MediumVioletRed property
 
-Krijgt het medium violetroodPen .
+Haalt de middelvioletrood Pen op.
 
 ```csharp
 public static Pen MediumVioletRed { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het medium violetroodPen .
+De medium violetrood Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

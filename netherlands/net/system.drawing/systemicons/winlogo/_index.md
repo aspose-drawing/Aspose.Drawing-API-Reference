@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.WinLogo
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemIcons eigendom. Krijgt eenIcon object dat het pictogram van het Windowslogo bevat WIN32 IDI_WINLOGO.
+title: "SystemIcons.WinLogo"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemIcons eigenschap. Haalt een Icon-object op dat het Windows-logo‑pictogram bevat WIN32 IDI_WINLOGO"
 type: docs
 weight: 110
 url: /nl/net/system.drawing/systemicons/winlogo/
 ---
 ## SystemIcons.WinLogo property
 
-Krijgt eenIcon object dat het pictogram van het Windows-logo bevat (WIN32: IDI_WINLOGO).
+Haalt een Icon-object op dat het Windows-logo-pictogram bevat (WIN32: IDI_WINLOGO).
 
 ```csharp
 public static Icon WinLogo { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EenIcon object dat het winlogo-pictogram bevat.
+Een Icon-object dat het winlogo‑pictogram bevat.
 
 ### Zie ook
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* naamruimte [System.Drawing](../../systemicons/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

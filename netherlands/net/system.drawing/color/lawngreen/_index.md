@@ -1,27 +1,27 @@
 ---
-title: Color.LawnGreen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF7CFC00.
+title: "Color.LawnGreen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Geeft een systeemgedefinieerde kleur met een ARGB-waarde van FF7CFC00"
 type: docs
 weight: 620
 url: /nl/net/system.drawing/color/lawngreen/
 ---
 ## Color.LawnGreen property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF7CFC00.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF7CFC00.
 
 ```csharp
 public static Color LawnGreen { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Region.Exclude
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Werkt dit bijRegion om alleen het gedeelte van het interieur te bevatten dat de gespecificeerde niet kruistRectangleF structuur.
+title: "Region.Exclude"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Werkt deze Region bij zodat deze alleen het gedeelte van het binnenste bevat dat niet snijdt met de opgegeven RectangleF-structuur"
 type: docs
 weight: 60
 url: /nl/net/system.drawing/region/exclude/
 ---
 ## Exclude(RectangleF) {#exclude_2}
 
-Werkt dit bijRegion om alleen het gedeelte van het interieur te bevatten dat de gespecificeerde niet kruistRectangleF structuur.
+Werk deze Region bij zodat deze alleen het gedeelte van zijn interieur bevat dat niet overlapt met de opgegeven RectangleF-structuur.
 
 ```csharp
 public void Exclude(RectangleF rect)
@@ -16,20 +16,20 @@ public void Exclude(RectangleF rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | RectangleF | DeRectangleF structuur hiervan uit te sluitenRegion. |
+| rect | RectangleF | De RectangleF-structuur om uit deze Region uit te sluiten. |
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Rectangle) {#exclude_1}
 
-Werkt dit bijRegion om alleen het gedeelte van het interieur te bevatten dat niet kruist met het opgegevenRectangle structuur.
+Werk deze Region bij zodat deze alleen het gedeelte van zijn interieur bevat dat niet overlapt met de opgegeven Rectangle-structuur.
 
 ```csharp
 public void Exclude(Rectangle rect)
@@ -37,20 +37,20 @@ public void Exclude(Rectangle rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Rectangle | DeRectangle structuur hiervan uit te sluitenRegion. |
+| rect | Rectangle | De Rectangle-structuur om uit deze Region uit te sluiten. |
 
 ### Zie ook
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(GraphicsPath) {#exclude}
 
-Werkt dit bijRegion om alleen het gedeelte van het interieur te bevatten dat de gespecificeerde niet kruistGraphicsPath .
+Werk deze Region bij zodat deze alleen het gedeelte van zijn interieur bevat dat niet overlapt met de opgegeven GraphicsPath.
 
 ```csharp
 public void Exclude(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Exclude(GraphicsPath path)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | GraphicsPath | DeGraphicsPath hiervan uit te sluitenRegion. |
+| pad | GraphicsPath | Het GraphicsPath om uit deze Region uit te sluiten. |
 
 ### Zie ook
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Region) {#exclude_3}
 
-Werkt dit bijRegion om alleen het gedeelte van het interieur te bevatten dat niet kruist met het opgegevenRegion .
+Werk deze Region bij zodat deze alleen het gedeelte van zijn interieur bevat dat niet overlapt met de opgegeven Region.
 
 ```csharp
 public void Exclude(Region region)
@@ -79,12 +79,12 @@ public void Exclude(Region region)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| region | Region | DeRegion hiervan uit te sluitenRegion. |
+| regio | Region | De Region om uit deze Region uit te sluiten. |
 
 ### Zie ook
 
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

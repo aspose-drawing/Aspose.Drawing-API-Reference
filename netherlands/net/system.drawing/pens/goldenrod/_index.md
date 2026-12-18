@@ -1,28 +1,28 @@
 ---
-title: Pens.Goldenrod
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de guldenroedePen .
+title: "Pens.Goldenrod"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Verkrijgt de goudrode pen"
 type: docs
 weight: 500
 url: /nl/net/system.drawing/pens/goldenrod/
 ---
 ## Pens.Goldenrod property
 
-Krijgt de guldenroedePen .
+Haalt de goudsbloem Pen op.
 
 ```csharp
 public static Pen Goldenrod { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De guldenroedePen .
+De goudrode pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.Green
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF008000.
+title: "Color.Green"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF008000"
 type: docs
 weight: 520
 url: /nl/net/system.drawing/color/green/
 ---
 ## Color.Green property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF008000.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF008000.
 
 ```csharp
 public static Color Green { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

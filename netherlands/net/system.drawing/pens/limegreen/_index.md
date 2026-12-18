@@ -1,28 +1,28 @@
 ---
-title: Pens.LimeGreen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Wordt limoengroenPen .
+title: "Pens.LimeGreen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de limoengroen Pen terug"
 type: docs
 weight: 780
 url: /nl/net/system.drawing/pens/limegreen/
 ---
 ## Pens.LimeGreen property
 
-Wordt limoengroenPen .
+Haalt de limoengroene Pen op.
 
 ```csharp
 public static Pen LimeGreen { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het limoengroenPen .
+De limoengroen Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Struct Size
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Size structuur. Slaat een geordend paar gehele getallen op meestal de breedte en hoogte van een rechthoek.
+title: "Struct Size"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Size struct. Slaat een geordend paar gehele getallen op, meestal de breedte en hoogte van een rechthoek."
 type: docs
-weight: 1080
+weight: 1040
 url: /nl/net/system.drawing/size/
 ---
 ## Size structure
@@ -14,52 +14,52 @@ Slaat een geordend paar gehele getallen op, meestal de breedte en hoogte van een
 public struct Size : IEquatable<Size>
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Size](size/#constructor_1)(Point) | Initialiseert een nieuw exemplaar van het`Size` struct van de gespecificeerdePoint . |
-| [Size](size/#constructor)(int, int) | Initialiseert een nieuw exemplaar van het`Size` struct vanuit de opgegeven afmetingen. |
+| [Size](size/#constructor_1)(Point) | Initialiseert een nieuwe instantie van de `Size`‑struct vanuit het opgegeven Point. |
+| [Size](size/#constructor)(int, int) | Initialiseert een nieuwe instantie van de `Size`‑struct vanuit de opgegeven afmetingen. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Height](../../system.drawing/size/height/) { get; set; } | Haalt of stelt de verticale component hiervan inSize . |
-| [IsEmpty](../../system.drawing/size/isempty/) { get; } | Krijgt een waarde die aangeeft of ditSize heeft breedte en hoogte van 0. |
-| [Width](../../system.drawing/size/width/) { get; set; } | Haalt of stelt de horizontale component hiervan inSize . |
+| [Height](../../system.drawing/size/height/) { get; set; } | Haalt of stelt de verticale component van deze Size in. |
+| [IsEmpty](../../system.drawing/size/isempty/) { get; } | Haalt een waarde op die aangeeft of deze Size een breedte en hoogte van 0 heeft. |
+| [Width](../../system.drawing/size/width/) { get; set; } | Haalt of stelt de horizontale component van deze Size in. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Add](../../system.drawing/size/add/)(Size, Size) | Voegt de breedte en hoogte van één toeSize structuur tot de breedte en hoogte van nog eenSize structuur. |
-| static [Ceiling](../../system.drawing/size/ceiling/)(SizeF) | Converteert het gespecificeerdeSizeF structuur aan eenSize structuur door de waarden van deSize structuur naar de volgende hogere gehele waarden. |
-| static [Round](../../system.drawing/size/round/)(SizeF) | Converteert het gespecificeerdeSizeF structuur aan eenSizestructure door de waarden van de af te rondenSizeF structuur naar de dichtstbijzijnde gehele waarden. |
-| static [Subtract](../../system.drawing/size/subtract/)(Size, Size) | Trekt de breedte en hoogte van één afSize structuur van de breedte en hoogte van een anderSize structuur. |
-| static [Truncate](../../system.drawing/size/truncate/)(SizeF) | Converteert het gespecificeerdeSizeF structuur aan eenSize structure door de waarden van deSizeF structuur naar de volgende lagere gehele waarden. |
-| override [Equals](../../system.drawing/size/equals/#equals_1)(object) | Test om te zien of het gespecificeerde object eenSize met dezelfde afmetingen als dezeSize . |
-| [Equals](../../system.drawing/size/equals/#equals)(Size) | Test of andere`Size` structuur heeft dezelfde grootte hiervan`Size` structuur. |
-| override [GetHashCode](../../system.drawing/size/gethashcode/)() | Retourneert hiervoor een hash-codeSize structuur. |
-| override [ToString](../../system.drawing/size/tostring/)() | Converteert de attributen hiervan`Size` naar een voor mensen leesbare string. |
-| [operator +](../../system.drawing/size/op_addition/) | Voegt de breedte en hoogte van één toeSize structuur tot de breedte en hoogte van nog eenSize structuur. |
-| [operator /](../../system.drawing/size/op_division/#op_division) | Deelt`Size` bij eenInt32 produceren`Size` . (2 operators) |
-| [operator ==](../../system.drawing/size/op_equality/) | Test of tweeSize structuren zijn gelijk. |
-| [explicit operator](../../system.drawing/size/op_explicit/) | Converteert het gespecificeerdeSize naar eenPoint . |
-| [implicit operator](../../system.drawing/size/op_implicit/) | Converteert het gespecificeerdeSize naar eenSizeF . |
-| [operator !=](../../system.drawing/size/op_inequality/) | Test of tweeSize structuren zijn anders. |
-| [operator *](../../system.drawing/size/op_multiply/#op_multiply) | Vermenigvuldigt a`Size` bij eenInt32 produceren`Size` . (4 operators) |
-| [operator -](../../system.drawing/size/op_subtraction/) | Trekt de breedte en hoogte van één afSize structuur van de breedte en hoogte van een anderSize structuur. |
+| static [Add](../../system.drawing/size/add/)(Size, Size) | Voegt de breedte en hoogte van één Size‑structuur toe aan de breedte en hoogte van een andere Size‑structuur. |
+| static [Ceiling](../../system.drawing/size/ceiling/)(SizeF) | Converteert de opgegeven SizeF‑structuur naar een Size‑structuur door de waarden van de Size‑structuur af te ronden naar het volgende hogere gehele getal. |
+| static [Round](../../system.drawing/size/round/)(SizeF) | Converteert de opgegeven SizeF‑structuur naar een Size‑structuur door de waarden van de SizeF‑structuur af te ronden op de dichtstbijzijnde gehele getallen. |
+| static [Subtract](../../system.drawing/size/subtract/)(Size, Size) | Trek de breedte en hoogte van één Size‑structuur af van de breedte en hoogte van een andere Size‑structuur. |
+| static [Truncate](../../system.drawing/size/truncate/)(SizeF) | Converteert de opgegeven SizeF‑structuur naar een Size‑structuur door de waarden van de SizeF‑structuur af te kappen op het eerstvolgende lagere gehele getal. |
+| override [Equals](../../system.drawing/size/equals/#equals_1)(object) | Test of het opgegeven object een Size is met dezelfde afmetingen als deze Size. |
+| [Equals](../../system.drawing/size/equals/#equals)(Size) | Test of een andere `Size`‑structuur dezelfde grootte heeft als deze `Size`‑structuur. |
+| override [GetHashCode](../../system.drawing/size/gethashcode/)() | Retourneert een hash‑code voor deze Size‑structuur. |
+| override [ToString](../../system.drawing/size/tostring/)() | Converteert de attributen van deze `Size` naar een door mensen leesbare tekenreeks. |
+| [operator +](../../system.drawing/size/op_addition/) | Voegt de breedte en hoogte van één Size‑structuur toe aan de breedte en hoogte van een andere Size‑structuur. |
+| [operator /](../../system.drawing/size/op_division/#op_division) | Deelt `Size` door een Int32 en produceert `Size`. (2 operatoren) |
+| [operator ==](../../system.drawing/size/op_equality/) | Test of twee Size‑structuren gelijk zijn. |
+| [explicit operator](../../system.drawing/size/op_explicit/) | Converteert de opgegeven Size naar een Point. |
+| [implicit operator](../../system.drawing/size/op_implicit/) | Converteert de opgegeven Size naar een SizeF. |
+| [operator !=](../../system.drawing/size/op_inequality/) | Test of twee Size‑structuren verschillend zijn. |
+| [operator *](../../system.drawing/size/op_multiply/#op_multiply) | Vermenigvuldigt een `Size` met een Int32 en produceert `Size`. (4 operatoren) |
+| [operator -](../../system.drawing/size/op_subtraction/) | Trek de breedte en hoogte van één Size‑structuur af van de breedte en hoogte van een andere Size‑structuur. |
 
 ## Velden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/size/empty/) | Krijgt eenSize structuur die eenHeight EnWidth waarde van 0. |
+| static readonly [Empty](../../system.drawing/size/empty/) | Haalt een Size‑structuur op die een Height‑ en Width‑waarde van 0 heeft. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

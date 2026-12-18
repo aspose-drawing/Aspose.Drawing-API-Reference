@@ -1,14 +1,14 @@
 ---
-title: Image.IsAlphaPixelFormat
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Retourneert een waarde die aangeeft of het pixelformaat hiervoor isImage bevat alfainformatie.
+title: "Image.IsAlphaPixelFormat"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-methode. Retourneert een waarde die aangeeft of het pixelformaat voor deze Image alfa-informatie bevat"
 type: docs
 weight: 320
 url: /nl/net/system.drawing/image/isalphapixelformat/
 ---
 ## Image.IsAlphaPixelFormat method
 
-Retourneert een waarde die aangeeft of het pixelformaat hiervoor isImage bevat alfa-informatie.
+Retourneert een waarde die aangeeft of het pixelformaat voor deze Image alfa‑informatie bevat.
 
 ```csharp
 public static bool IsAlphaPixelFormat(PixelFormat pixfmt)
@@ -16,17 +16,17 @@ public static bool IsAlphaPixelFormat(PixelFormat pixfmt)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pixfmt | PixelFormat | DePixelFormat testen. |
+| pixfmt | PixelFormat | Het PixelFormat om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als*pixfmt* bevat alfa-informatie; anders, vals.
+true als *pixfmt* alfa-informatie bevat; anders false.
 
 ### Zie ook
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

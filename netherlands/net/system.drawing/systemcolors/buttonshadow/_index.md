@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ButtonShadow
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de schaduwkleur is van een 3Delement.
+title: "SystemColors.ButtonShadow"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de schaduwkleur van een 3D-element is."
 type: docs
 weight: 70
 url: /nl/net/system.drawing/systemcolors/buttonshadow/
 ---
 ## SystemColors.ButtonShadow property
 
-Krijgt eenColor structuur die de schaduwkleur is van een 3D-element.
+Haalt een Color-structuur op die de schaduwkleur van een 3‑D‑element is.
 
 ```csharp
 public static Color ButtonShadow { get; }
@@ -18,7 +18,7 @@ public static Color ButtonShadow { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

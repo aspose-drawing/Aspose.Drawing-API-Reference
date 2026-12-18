@@ -1,27 +1,27 @@
 ---
-title: Font.SizeInPoints
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt de emgrootte in punten hiervanFont .
+title: "Font.SizeInPoints"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font-eigenschap. Haalt de em-grootte in punten van dit lettertype op."
 type: docs
 weight: 120
 url: /nl/net/system.drawing/font/sizeinpoints/
 ---
 ## Font.SizeInPoints property
 
-Krijgt de em-grootte, in punten, hiervanFont .
+Geeft de em-grootte, in punten, van dit Font terug.
 
 ```csharp
 public float SizeInPoints { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De em-maat, in punten, hiervanFont.
+De em-grootte, in punten, van dit lettertype.
 
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

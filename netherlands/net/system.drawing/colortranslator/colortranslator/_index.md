@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.ColorTranslator
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorTranslator constructeur. De standaard constructeur.
+title: "ColorTranslator.ColorTranslator"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorTranslator-constructeur. De standaardconstructor"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/colortranslator/colortranslator/
 ---
 ## ColorTranslator constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public ColorTranslator()
@@ -17,7 +17,7 @@ public ColorTranslator()
 ### Zie ook
 
 * class [ColorTranslator](../)
-* naamruimte [System.Drawing](../../colortranslator/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

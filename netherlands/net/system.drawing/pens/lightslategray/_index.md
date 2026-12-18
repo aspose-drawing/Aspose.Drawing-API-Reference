@@ -1,28 +1,28 @@
 ---
-title: Pens.LightSlateGray
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het lichte leigrijsPen .
+title: "Pens.LightSlateGray"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de licht leigrij Pen op"
 type: docs
 weight: 740
 url: /nl/net/system.drawing/pens/lightslategray/
 ---
 ## Pens.LightSlateGray property
 
-Krijgt het lichte leigrijsPen .
+Haalt de lichtleisteengrijze Pen op.
 
 ```csharp
 public static Pen LightSlateGray { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het lichte leigrijsPen .
+De licht leigrij Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

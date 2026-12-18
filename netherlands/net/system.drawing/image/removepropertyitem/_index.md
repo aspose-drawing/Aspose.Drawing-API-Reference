@@ -1,14 +1,14 @@
 ---
-title: Image.RemovePropertyItem
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Hiermee verwijdert u het opgegeven eigenschapsitemImage .
+title: "Image.RemovePropertyItem"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-methode. Verwijdert het opgegeven property-item van deze Image"
 type: docs
 weight: 240
 url: /nl/net/system.drawing/image/removepropertyitem/
 ---
 ## Image.RemovePropertyItem method
 
-Hiermee verwijdert u het opgegeven eigenschapsitemImage .
+Verwijdert het opgegeven eigenschapitem uit deze Image.
 
 ```csharp
 public abstract void RemovePropertyItem(int propid)
@@ -16,12 +16,12 @@ public abstract void RemovePropertyItem(int propid)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| propid | Int32 | De ID van het eigenschapsitem dat moet worden verwijderd. |
+| propid | Int32 | De ID van het eigenschap-item om te verwijderen. |
 
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

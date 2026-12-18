@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Ceiling
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Converteert het gespecificeerdeRectangleF structuur aan eenRectangle structuur door afronding van deRectangleF waarden naar de volgende hogere gehele waarden.
+title: "Rectangle.Ceiling"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle-methode. Converteert de opgegeven RectangleF-structuur naar een Rectangle-structuur door de RectangleF-waarden af te ronden naar de volgende hogere gehele getallen."
 type: docs
 weight: 30
 url: /nl/net/system.drawing/rectangle/ceiling/
 ---
 ## Rectangle.Ceiling method
 
-Converteert het gespecificeerdeRectangleF structuur aan eenRectangle structuur door afronding van deRectangleF waarden naar de volgende hogere gehele waarden.
+Converteert de opgegeven RectangleF-structuur naar een Rectangle-structuur door de RectangleF-waarden af te ronden naar de eerstvolgende hogere gehele getallen.
 
 ```csharp
 public static Rectangle Ceiling(RectangleF value)
@@ -16,17 +16,17 @@ public static Rectangle Ceiling(RectangleF value)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| value | RectangleF | DeRectangleF structuur om te zetten. |
+| value | RectangleF | De te converteren RectangleF-structuur. |
 
-### Winstwaarde
+### Retourwaarde
 
-Retourneert eenRectangle.
+Retourneert een Rectangle.
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

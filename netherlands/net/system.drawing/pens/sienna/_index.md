@@ -1,28 +1,28 @@
 ---
-title: Pens.Sienna
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de siennaPen .
+title: "Pens.Sienna"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de sienna Pen op"
 type: docs
 weight: 1220
 url: /nl/net/system.drawing/pens/sienna/
 ---
 ## Pens.Sienna property
 
-Krijgt de siennaPen .
+Haalt de sienna Pen.
 
 ```csharp
 public static Pen Sienna { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De siennaPen .
+De sienna Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

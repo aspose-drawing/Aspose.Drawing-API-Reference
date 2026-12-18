@@ -1,14 +1,14 @@
 ---
-title: Size.Add
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size methode. Voegt de breedte en hoogte van één toeSize structuur tot de breedte en hoogte van nog eenSize structuur.
+title: "Size.Add"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-methode. Voegt de breedte en hoogte van één Size-structuur toe aan de breedte en hoogte van een andere Size-structuur"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/size/add/
 ---
 ## Size.Add method
 
-Voegt de breedte en hoogte van één toeSize structuur tot de breedte en hoogte van nog eenSize structuur.
+Voegt de breedte en hoogte van één Size‑structuur toe aan de breedte en hoogte van een andere Size‑structuur.
 
 ```csharp
 public static Size Add(Size sz1, Size sz2)
@@ -16,17 +16,17 @@ public static Size Add(Size sz1, Size sz2)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sz1 | Size | De eersteSize toevoegen. |
-| sz2 | Size | De secondeSize toevoegen. |
+| sz1 | Size | De eerste Size om toe te voegen. |
+| sz2 | Size | De tweede Size om toe te voegen. |
 
-### Winstwaarde
+### Retourwaarde
 
-ASize structuur die het resultaat is van de optelbewerking.
+Een Size-structuur die het resultaat is van de optelling.
 
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

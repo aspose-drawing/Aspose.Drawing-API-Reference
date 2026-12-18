@@ -1,14 +1,14 @@
 ---
-title: Pen.ScaleTransform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen methode. Schaalt de lokale geometrische transformatie met de gespecificeerde factoren. Deze methode voegt de schaalmatrix toe aan de transformatie.
+title: "Pen.ScaleTransform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-methode. Schaal de lokale geometrische transformatie met de opgegeven factoren. Deze methode plaatst de schaalmatrix vóór de transformatie."
 type: docs
 weight: 240
 url: /nl/net/system.drawing/pen/scaletransform/
 ---
 ## ScaleTransform(float, float) {#scaletransform}
 
-Schaalt de lokale geometrische transformatie met de gespecificeerde factoren. Deze methode voegt de schaalmatrix toe aan de transformatie.
+Schaalt de lokale geometrische transformatie met de opgegeven factoren. Deze methode plaatst de schaalmatrix vóór de transformatie.
 
 ```csharp
 public void ScaleTransform(float sx, float sy)
@@ -16,14 +16,14 @@ public void ScaleTransform(float sx, float sy)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sx | Single | De factor waarmee de transformatie in de richting van de x-as wordt geschaald. |
-| sy | Single | De factor waarmee de transformatie in de richting van de y-as wordt geschaald. |
+| sx | Single | De factor waarmee de transformatie in de x-richting wordt geschaald. |
+| sy | Single | De factor waarmee de transformatie in de y-richting wordt geschaald. |
 
 ### Zie ook
 
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,15 +37,15 @@ public void ScaleTransform(float sx, float sy, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sx | Single | De factor waarmee de transformatie in de richting van de x-as wordt geschaald. |
-| sy | Single | De factor waarmee de transformatie in de richting van de y-as wordt geschaald. |
-| order | MatrixOrder | AMatrixOrder die aangeeft of de schaalmatrix moet worden toegevoegd of toegevoegd. |
+| sx | Single | De factor waarmee de transformatie in de x-richting wordt geschaald. |
+| sy | Single | De factor waarmee de transformatie in de y-richting wordt geschaald. |
+| volgorde | MatrixOrder | Een MatrixOrder die aangeeft of de schaalmatrix moet worden toegevoegd of vóór de bestaande matrix moet worden geplaatst. |
 
 ### Zie ook
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

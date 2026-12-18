@@ -1,43 +1,43 @@
 ---
-title: Class InstalledFontCollection
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Text.InstalledFontCollection klas. Vertegenwoordigt de lettertypen die op het systeem zijn geïnstalleerd. Deze klasse kan niet worden geërfd.
+title: "Klasse InstalledFontCollection"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Text.InstalledFontCollection class. Vertegenwoordigt de lettertypen die op het systeem zijn geïnstalleerd. Deze klasse kan niet worden geërfd."
 type: docs
-weight: 1220
+weight: 1180
 url: /nl/net/system.drawing.text/installedfontcollection/
 ---
 ## InstalledFontCollection class
 
-Vertegenwoordigt de lettertypen die op het systeem zijn geïnstalleerd. Deze klasse kan niet worden geërfd.
+Stelt de op het systeem geïnstalleerde lettertypen voor. Deze class kan niet worden geërfd.
 
 ```csharp
 public sealed class InstalledFontCollection : FontCollection
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InstalledFontCollection](installedfontcollection/)() | Initialiseert een nieuw exemplaar van hetInstalledFontCollection klasse. |
+| [InstalledFontCollection](installedfontcollection/)() | Initialiseert een nieuw exemplaar van de InstalledFontCollection klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Krijgt de matrix vanFontFamily objecten die hiermee verband houdenFontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | Krijgt de array van FontFamily‑objecten die aan deze FontCollection zijn gekoppeld. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AddFamilies](../../system.drawing.text/installedfontcollection/addfamilies/)(FontFamily[]) | Voegt families toe aan de globale verzameling systeemlettertypen. |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Geeft alle bronnen vrij die hierdoor worden gebruiktFontCollection . |
-| [RemoveFamilies](../../system.drawing.text/installedfontcollection/removefamilies/)(FontFamily[]) | Verwijdert families uit de verzameling algemene systeemlettertypen. |
+| [AddFamilies](../../system.drawing.text/installedfontcollection/addfamilies/)(FontFamily[]) | Voegt families toe aan de globale systeemlettertypecollectie. |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | Vrijgeeft alle bronnen die door deze FontCollection worden gebruikt. |
+| [RemoveFamilies](../../system.drawing.text/installedfontcollection/removefamilies/)(FontFamily[]) | Verwijdert families uit de globale systeemlettertypecollectie. |
 
 ### Zie ook
 
 * class [FontCollection](../fontcollection/)
-* naamruimte [System.Drawing.Text](../../system.drawing.text/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

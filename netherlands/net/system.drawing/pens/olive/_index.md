@@ -1,28 +1,28 @@
 ---
-title: Pens.Olive
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de olijfPen .
+title: "Pens.Olive"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de olijfgroene Pen op"
 type: docs
 weight: 980
 url: /nl/net/system.drawing/pens/olive/
 ---
 ## Pens.Olive property
 
-Krijgt de olijfPen .
+Haalt de olijfgroen Pen.
 
 ```csharp
 public static Pen Olive { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De olijfPen .
+De olijfgroene Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

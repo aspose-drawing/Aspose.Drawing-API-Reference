@@ -1,14 +1,14 @@
 ---
-title: Point.Equals
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Point methode. Specificeert of ditPoint bevat dezelfde coördinaten als de opgegevenObject .
+title: "Point.Equals"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Point-methode. Bepaalt of dit Point dezelfde coördinaten bevat als het opgegeven Object"
 type: docs
 weight: 110
 url: /nl/net/system.drawing/point/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Specificeert of ditPoint bevat dezelfde coördinaten als de opgegevenObject .
+Geeft aan of dit Point dezelfde coördinaten bevat als het opgegeven Object.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | DeObject testen. |
+| obj | Object | Het Object om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-`WAAR` als obj een punt is en dezelfde coördinaten heeft als ditPoint .
+`true` als obj een Point is en dezelfde coördinaten heeft als dit Point.
 
 ### Zie ook
 
 * struct [Point](../)
-* naamruimte [System.Drawing](../../point/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Point) {#equals}
 
-Test of andere[`Point`](../) structuur heeft dezelfde locatie hiervan[`Point`](../) structuur.
+Test of de andere [`Point`](../) structuur dezelfde locatie heeft als deze [`Point`](../) structuur.
 
 ```csharp
 public bool Equals(Point other)
@@ -40,16 +40,16 @@ public bool Equals(Point other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | Point | Ander punt om te testen |
+| other | Point | Andere punt om te testen |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als anders[`Point`](../) structuur en zijn X- en Y-eigenschappen gelijk zijn aan de overeenkomstige eigenschappen hiervan[`Point`](../) structuur; anders,`vals` .
+Deze methode retourneert `true` als de andere [`Point`](../) structuur en zijn X- en Y-eigenschappen gelijk zijn aan de overeenkomstige eigenschappen van deze [`Point`](../) structuur; anders `false`.
 
 ### Zie ook
 
 * struct [Point](../)
-* naamruimte [System.Drawing](../../point/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

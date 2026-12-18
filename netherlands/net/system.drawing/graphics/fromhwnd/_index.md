@@ -1,14 +1,14 @@
 ---
-title: Graphics.FromHwnd
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Maakt een nieuwGraphics van de opgegeven ingang naar een venster.
+title: "Graphics.FromHwnd"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Maakt een nieuwe Graphics aan vanuit de opgegeven handle naar een venster."
 type: docs
 weight: 10
 url: /nl/net/system.drawing/graphics/fromhwnd/
 ---
 ## Graphics.FromHwnd method
 
-Maakt een nieuwGraphics van de opgegeven ingang naar een venster.
+Maakt een nieuwe Graphics aan vanuit de opgegeven handle naar een venster.
 
 ```csharp
 public static Graphics FromHwnd(IntPtr hwnd)
@@ -16,16 +16,16 @@ public static Graphics FromHwnd(IntPtr hwnd)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| hwnd | IntPtr | Greep naar een raam. |
+| hwnd | IntPtr | Handle naar een venster. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert een nieuwGraphics voor de opgegeven raamgreep.
+Deze methode retourneert een nieuwe Graphics voor de opgegeven vensterhandle.
 
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

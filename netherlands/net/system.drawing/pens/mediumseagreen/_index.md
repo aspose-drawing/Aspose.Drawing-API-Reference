@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumSeaGreen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het medium zeegroenPen .
+title: "Pens.MediumSeaGreen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de medium zeegroen Pen terug"
 type: docs
 weight: 860
 url: /nl/net/system.drawing/pens/mediumseagreen/
 ---
 ## Pens.MediumSeaGreen property
 
-Krijgt het medium zeegroenPen .
+Haalt de middelzeegroene Pen op.
 
 ```csharp
 public static Pen MediumSeaGreen { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het medium zeegroenPen .
+De medium zeegroen Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

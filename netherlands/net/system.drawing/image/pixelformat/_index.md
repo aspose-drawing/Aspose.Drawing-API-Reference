@@ -1,28 +1,28 @@
 ---
-title: Image.PixelFormat
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image eigendom. Krijgt het pixelformaat hiervoorImage .
+title: "Image.PixelFormat"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image eigenschap. Haalt de pixelindeling op voor deze Image."
 type: docs
 weight: 100
 url: /nl/net/system.drawing/image/pixelformat/
 ---
 ## Image.PixelFormat property
 
-Krijgt het pixelformaat hiervoorImage .
+Haalt het pixelformaat voor deze Image op.
 
 ```csharp
 public abstract PixelFormat PixelFormat { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-APixelFormat dat vertegenwoordigt het pixelformaat hiervoorImage.
+Een PixelFormat die de pixelindeling voor deze Image vertegenwoordigt.
 
 ### Zie ook
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

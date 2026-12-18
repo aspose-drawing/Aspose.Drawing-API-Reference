@@ -1,14 +1,14 @@
 ---
-title: Icon.Icon
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Icon constructeur. Initialiseert een nieuw exemplaar van hetIcon klasse van de opgegeven bestandsnaam.
+title: "Icon.Icon"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Icon-constructor. Initialiseert een nieuwe instantie van de Icon-klasse vanaf de opgegeven bestandsnaam."
 type: docs
 weight: 10
 url: /nl/net/system.drawing/icon/icon/
 ---
 ## Icon(string) {#constructor_5}
 
-Initialiseert een nieuw exemplaar van het[`Icon`](../) klasse van de opgegeven bestandsnaam.
+Initialiseert een nieuw exemplaar van de [`Icon`](../) klasse vanuit de opgegeven bestandsnaam.
 
 ```csharp
 public Icon(string fileName)
@@ -16,19 +16,19 @@ public Icon(string fileName)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| fileName | String | Het bestand om het te ladenIcon van. |
+| fileName | String | Het bestand waaruit de Icon moet worden geladen. |
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`Icon`](../) klasse uit de opgegeven gegevensstroom.
+Initialiseert een nieuw exemplaar van de [`Icon`](../) klasse vanuit de opgegeven gegevensstroom.
 
 ```csharp
 public Icon(Stream stream)
@@ -36,19 +36,19 @@ public Icon(Stream stream)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | De gegevensstroom waaruit het bestand moet worden geladenIcon. |
+| stream | Stream | De gegevensstroom waaruit de Icon moet worden geladen. |
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, Size) {#constructor_7}
 
-Initialiseert een nieuw exemplaar van het[`Icon`](../) klasse van de opgegeven grootte uit het opgegeven bestand.
+Initialiseert een nieuw exemplaar van de [`Icon`](../) klasse met de opgegeven grootte vanuit het opgegeven bestand.
 
 ```csharp
 public Icon(string fileName, Size size)
@@ -63,14 +63,14 @@ public Icon(string fileName, Size size)
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, Size) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`Icon`](../) klasse en probeert een versie van het pictogram te vinden die overeenkomt met de gevraagde grootte.
+Initialiseert een nieuw exemplaar van de [`Icon`](../) klasse en probeert een versie van het pictogram te vinden die overeenkomt met de gevraagde grootte.
 
 ```csharp
 public Icon(Icon original, Size size)
@@ -78,21 +78,21 @@ public Icon(Icon original, Size size)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| original | Icon | DeIcon van waaruit het pictogram met de nieuwe grootte moet worden geladen. |
-| size | Size | ASizestructuur die de hoogte en breedte van het nieuwe specificeertIcon. |
+| origineel | Icon | De Icon waaruit het nieuw formaat pictogram moet worden geladen. |
+| size | Size | Een Size-structuur die de hoogte en breedte van de nieuwe Icon specificeert. |
 
 ### Zie ook
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Type, string) {#constructor_8}
 
-Initialiseert een nieuw exemplaar van het[`Icon`](../) klasse van een bron in de opgegeven assembly.
+Initialiseert een nieuw exemplaar van de [`Icon`](../) klasse vanuit een resource in de opgegeven assembly.
 
 ```csharp
 public Icon(Type type, string resource)
@@ -100,20 +100,20 @@ public Icon(Type type, string resource)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| type | Type | AType dat specificeert de assembly waarin naar de resource moet worden gezocht. |
-| resource | String | De naam van de resource die moet worden geladen. |
+| type | Type | Een Type dat de assembly specificeert waarin naar de resource moet worden gezocht. |
+| resource | String | De naam van de te laden resource. |
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, Size) {#constructor_4}
 
-Initialiseert een nieuw exemplaar van het[`Icon`](../) klasse van de opgegeven grootte van de opgegeven stream.
+Initialiseert een nieuw exemplaar van de [`Icon`](../) klasse met de opgegeven grootte vanuit de opgegeven stroom.
 
 ```csharp
 public Icon(Stream stream, Size size)
@@ -121,21 +121,21 @@ public Icon(Stream stream, Size size)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | De stream die de pictogramgegevens bevat. |
+| stream | Stream | De stroom die de pictogramgegevens bevat. |
 | size | Size | De gewenste grootte van het pictogram. |
 
 ### Zie ook
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, int, int) {#constructor_6}
 
-Initialiseert een nieuw exemplaar van het[`Icon`](../) klasse met de opgegeven breedte en hoogte van het opgegeven bestand.
+Initialiseert een nieuw exemplaar van de [`Icon`](../) klasse met de opgegeven breedte en hoogte vanuit het opgegeven bestand.
 
 ```csharp
 public Icon(string fileName, int width, int height)
@@ -143,21 +143,21 @@ public Icon(string fileName, int width, int height)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| fileName | String | De naam en het pad naar het bestand dat hetIcon gegevens. |
-| width | Int32 | De gewenste breedte van deIcon. |
-| height | Int32 | De gewenste hoogte van deIcon. |
+| fileName | String | De naam en het pad naar het bestand dat de Icon-gegevens bevat. |
+| breedte | Int32 | De gewenste breedte van de Icon. |
+| hoogte | Int32 | De gewenste hoogte van de Icon. |
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, int, int) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`Icon`](../) klasse en probeert een versie van het pictogram te vinden die overeenkomt met de gevraagde grootte..
+Initialiseert een nieuw exemplaar van de [`Icon`](../) klasse en probeert een versie van het pictogram te vinden die overeenkomt met de gevraagde grootte..
 
 ```csharp
 public Icon(Icon original, int width, int height)
@@ -165,21 +165,21 @@ public Icon(Icon original, int width, int height)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| original | Icon | Het pictogram om de verschillende maten van te laden. |
-| width | Int32 | De breedte van het nieuwe pictogram. |
-| height | Int32 | De hoogte van het nieuwe pictogram. |
+| origineel | Icon | Het pictogram waaruit de andere grootte moet worden geladen. |
+| breedte | Int32 | De breedte van het nieuwe pictogram. |
+| hoogte | Int32 | De hoogte van het nieuwe pictogram. |
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, int, int) {#constructor_3}
 
-Initialiseert een nieuw exemplaar van het[`Icon`](../) klasse uit de opgegeven gegevensstroom en met de opgegeven breedte en hoogte.
+Initialiseert een nieuw exemplaar van de [`Icon`](../) klasse vanuit de opgegeven gegevensstroom en met de opgegeven breedte en hoogte.
 
 ```csharp
 public Icon(Stream stream, int width, int height)
@@ -188,13 +188,13 @@ public Icon(Stream stream, int width, int height)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | stream | Stream | De gegevensstroom waaruit het pictogram moet worden geladen. |
-| width | Int32 | De breedte, in pixels, van het pictogram. |
-| height | Int32 | De hoogte, in pixels, van het pictogram. |
+| breedte | Int32 | De breedte, in pixels, van het pictogram. |
+| hoogte | Int32 | De hoogte, in pixels, van het pictogram. |
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

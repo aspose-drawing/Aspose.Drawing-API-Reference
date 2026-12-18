@@ -1,14 +1,14 @@
 ---
-title: Enum GraphicsUnit
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.GraphicsUnit opsomming. Specificeert de maateenheid voor de gegeven gegevens.
+title: "Enum GraphicsUnit"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.GraphicsUnit enum. Specificeert de meeteenheid voor de gegeven gegevens."
 type: docs
-weight: 560
+weight: 550
 url: /nl/net/system.drawing/graphicsunit/
 ---
 ## GraphicsUnit enumeration
 
-Specificeert de maateenheid voor de gegeven gegevens.
+Specificeert de meeteenheid voor de gegeven gegevens.
 
 ```csharp
 public enum GraphicsUnit
@@ -18,17 +18,17 @@ public enum GraphicsUnit
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| World | `0` | Specificeert de eenheid van het wereldcoördinatensysteem als maateenheid. |
-| Display | `1` | Specificeert de maateenheid van het weergaveapparaat. Meestal pixels voor videoschermen en 1/100 inch voor printers. |
-| Pixel | `2` | Specificeert een apparaatpixel als maateenheid. |
-| Point | `3` | Specificeert een printerpunt (1/72 inch) als maateenheid. |
-| Inch | `4` | Specificeert de inch als maateenheid. |
-| Document | `5` | Specificeert de documenteenheid (1/300 inch) als maateenheid. |
-| Millimeter | `6` | Specificeert de millimeter als maateenheid. |
+| World | `0` | Specificeert de eenheid van het wereldcoördinatensysteem als de meeteenheid. |
+| Display | `1` | Specificeert de meeteenheid van het beeldschermapparaat. Meestal pixels voor videodisplays en 1/100 inch voor printers. |
+| Pixel | `2` | Specificeert een apparaatpixel als de meeteenheid. |
+| Point | `3` | Specificeert een printerpunt (1/72 inch) als de meeteenheid. |
+| Inch | `4` | Specificeert de inch als de meeteenheid. |
+| Document | `5` | Specificeert de documenteenheid (1/300 inch) als de meeteenheid. |
+| Millimeter | `6` | Specificeert de millimeter als de meeteenheid. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

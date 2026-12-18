@@ -1,14 +1,14 @@
 ---
-title: SystemColors.InactiveCaption
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de kleur is van de achtergrond van de titelbalk van een inactief venster.
+title: "SystemColors.InactiveCaption"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors-eigenschap. Haalt een Color-structuur op die de kleur van de achtergrond van een inactieve venstertitelbalk is."
 type: docs
 weight: 220
 url: /nl/net/system.drawing/systemcolors/inactivecaption/
 ---
 ## SystemColors.InactiveCaption property
 
-Krijgt eenColor structuur die de kleur is van de achtergrond van de titelbalk van een inactief venster.
+Haalt een Color-structuur op die de kleur van de achtergrond van de titelbalk van een inactief venster is.
 
 ```csharp
 public static Color InactiveCaption { get; }
@@ -18,7 +18,7 @@ public static Color InactiveCaption { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

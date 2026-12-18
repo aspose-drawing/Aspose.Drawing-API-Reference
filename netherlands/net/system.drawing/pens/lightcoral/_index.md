@@ -1,28 +1,28 @@
 ---
-title: Pens.LightCoral
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het lichte koraalPen .
+title: "Pens.LightCoral"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de light coral Pen op"
 type: docs
 weight: 650
 url: /nl/net/system.drawing/pens/lightcoral/
 ---
 ## Pens.LightCoral property
 
-Krijgt het lichte koraalPen .
+Haalt de lichtkoraal Pen op.
 
 ```csharp
 public static Pen LightCoral { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het lichte koraalPen .
+De light coral Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

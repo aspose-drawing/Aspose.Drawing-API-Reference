@@ -1,28 +1,28 @@
 ---
-title: Pens.Yellow
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het geelPen .
+title: "Pens.Yellow"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de gele Pen terug"
 type: docs
 weight: 1400
 url: /nl/net/system.drawing/pens/yellow/
 ---
 ## Pens.Yellow property
 
-Krijgt het geelPen .
+Haalt de geel Pen.
 
 ```csharp
 public static Pen Yellow { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het geelPen .
+De gele Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

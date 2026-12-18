@@ -1,27 +1,27 @@
 ---
-title: Color.DarkRed
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF8B0000.
+title: "Color.DarkRed"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color property. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF8B0000"
 type: docs
 weight: 320
 url: /nl/net/system.drawing/color/darkred/
 ---
 ## Color.DarkRed property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF8B0000.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF8B0000.
 
 ```csharp
 public static Color DarkRed { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

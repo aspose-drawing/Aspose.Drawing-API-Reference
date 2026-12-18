@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumPurple
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het medium paarsPen .
+title: "Pens.MediumPurple"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Verkrijgt de middelpaarse pen"
 type: docs
 weight: 850
 url: /nl/net/system.drawing/pens/mediumpurple/
 ---
 ## Pens.MediumPurple property
 
-Krijgt het medium paarsPen .
+Haalt de middelpaarse Pen op.
 
 ```csharp
 public static Pen MediumPurple { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het medium paarsPen .
+De middelpaarse pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

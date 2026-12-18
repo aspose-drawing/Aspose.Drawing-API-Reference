@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.Type
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetafileHeader eigendom. Haalt het type van de geassocieerdeMetafile
+title: "MetafileHeader.Type"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetafileHeader-eigenschap. Haalt het type op van de bijbehorende Metafile"
 type: docs
 weight: 80
 url: /nl/net/system.drawing.imaging/metafileheader/type/
 ---
 ## MetafileHeader.Type property
 
-Haalt het type van de geassocieerde[`Metafile`](../../metafile/)
+Haalt het type op van de bijbehorende [`Metafile`](../../metafile/)
 
 ```csharp
 public MetafileType Type { get; }
@@ -18,7 +18,7 @@ public MetafileType Type { get; }
 
 * enum [MetafileType](../../metafiletype/)
 * class [MetafileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metafileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkTurquoise
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de donkere turkooisPen .
+title: "Pens.DarkTurquoise"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens property. Haalt de donker turkooise Pen op"
 type: docs
 weight: 370
 url: /nl/net/system.drawing/pens/darkturquoise/
 ---
 ## Pens.DarkTurquoise property
 
-Krijgt de donkere turkooisPen .
+Haalt de donker turkooise Pen.
 
 ```csharp
 public static Pen DarkTurquoise { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het donkere turkooisPen .
+De donker turkooise Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

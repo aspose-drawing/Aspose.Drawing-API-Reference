@@ -1,7 +1,7 @@
 ---
-title: StringFormat.DigitSubstitutionMethod
-second_title: Aspose.Drawing voor .NET API-referentie
-description: StringFormat eigendom. Haalt de methode op die moet worden gebruikt voor cijfervervanging.
+title: "StringFormat.DigitSubstitutionMethod"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "StringFormat eigenschap. Haalt de methode op die gebruikt wordt voor cijfervervanging"
 type: docs
 weight: 60
 url: /nl/net/system.drawing/stringformat/digitsubstitutionmethod/
@@ -14,15 +14,15 @@ Haalt de methode op die moet worden gebruikt voor cijfervervanging.
 public StringDigitSubstitute DigitSubstitutionMethod { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-EEN[`StringDigitSubstitute`](../../stringdigitsubstitute/)opsommingswaarde die aangeeft hoe tekens moeten worden vervangen in een tekenreeks die niet kan worden weergegeven omdat ze niet worden ondersteund door het huidige lettertype.
+Een [`StringDigitSubstitute`](../../stringdigitsubstitute/) enumeratiewaarde die aangeeft hoe tekens in een tekenreeks moeten worden vervangen die niet kunnen worden weergegeven omdat ze niet worden ondersteund door het huidige lettertype.
 
 ### Zie ook
 
 * enum [StringDigitSubstitute](../../stringdigitsubstitute/)
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

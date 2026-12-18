@@ -1,14 +1,14 @@
 ---
-title: Image.FromStream
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Creëert eenImageuit de opgegeven gegevensstroom.
+title: "Image.FromStream"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-methode. Maakt een Image aan vanuit de opgegeven gegevensstroom"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/image/fromstream/
 ---
 ## FromStream(Stream) {#fromstream}
 
-Creëert eenImageuit de opgegeven gegevensstroom.
+Maakt een Image aan vanuit de opgegeven datastroom.
 
 ```csharp
 public static Image FromStream(Stream stream)
@@ -16,23 +16,23 @@ public static Image FromStream(Stream stream)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | AStream die de gegevens hiervoor bevatImage. |
+| stream | Stream | Een Stream die de gegevens voor deze Image bevat. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeImage deze methode creëert.
+De Image die deze methode maakt.
 
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromStream(Stream, bool) {#fromstream_1}
 
-Creëert eenImage uit de gespecificeerde gegevensstroom, optioneel met behulp van ingesloten kleurbeheerinformatie in die stroom.
+Maakt een Image aan vanuit de opgegeven datastroom, eventueel met gebruik van ingebedde kleurbeheerinformatie in die stroom.
 
 ```csharp
 public static Image FromStream(Stream stream, bool useEmbeddedColorManagement)
@@ -40,17 +40,17 @@ public static Image FromStream(Stream stream, bool useEmbeddedColorManagement)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | AStream die de gegevens hiervoor bevatImage. |
-| useEmbeddedColorManagement | Boolean | true om kleurbeheerinformatie te gebruiken die is ingesloten in de gegevensstroom; anders, false. |
+| stream | Stream | Een Stream die de gegevens voor deze Image bevat. |
+| useEmbeddedColorManagement | Boolean | true om kleurbeheerinformatie die in de gegevensstroom is ingebed te gebruiken; anders false. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeImage deze methode creëert.
+De Image die deze methode maakt.
 
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

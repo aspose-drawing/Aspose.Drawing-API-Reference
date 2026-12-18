@@ -1,14 +1,14 @@
 ---
-title: ImageAttributes.ClearRemapTable
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageAttributes methode. Wist de tabel met opnieuw toewijzen van kleuren voor de standaardcategorie.
+title: "ImageAttributes.ClearRemapTable"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageAttributes-methode. Wis de kleurherkaartabel voor de standaardcategorie."
 type: docs
 weight: 90
 url: /nl/net/system.drawing.imaging/imageattributes/clearremaptable/
 ---
 ## ClearRemapTable() {#clearremaptable}
 
-Wist de tabel met opnieuw toewijzen van kleuren voor de standaardcategorie.
+Verwijdert de kleur-herkaarttabel voor de standaardcategorie.
 
 ```csharp
 public void ClearRemapTable()
@@ -17,14 +17,14 @@ public void ClearRemapTable()
 ### Zie ook
 
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearRemapTable(ColorAdjustType) {#clearremaptable_1}
 
-Wist de kleur-hertoewijzingstabel voor een gespecificeerde categorie.
+Verwijdert de kleur-herkaarttabel voor een opgegeven categorie.
 
 ```csharp
 public void ClearRemapTable(ColorAdjustType type)
@@ -32,13 +32,13 @@ public void ClearRemapTable(ColorAdjustType type)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| type | ColorAdjustType | Een onderdeel vanColorAdjustType dat specificeert de categorie waarvoor de tabel remap wordt gewist. |
+| type | ColorAdjustType | Een element van ColorAdjustType dat de categorie specificeert waarvoor de kleurherkaartabel wordt gewist. |
 
 ### Zie ook
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

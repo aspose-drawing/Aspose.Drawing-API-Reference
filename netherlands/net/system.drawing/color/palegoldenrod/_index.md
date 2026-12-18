@@ -1,27 +1,27 @@
 ---
-title: Color.PaleGoldenrod
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFEEE8AA.
+title: "Color.PaleGoldenrod"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFEEE8AA"
 type: docs
 weight: 1030
 url: /nl/net/system.drawing/color/palegoldenrod/
 ---
 ## Color.PaleGoldenrod property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFEEE8AA.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFEEE8AA.
 
 ```csharp
 public static Color PaleGoldenrod { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ActiveBorder
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de kleur heeft van de rand van het actieve venster.
+title: "SystemColors.ActiveBorder"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de kleur van de actieve vensterrand is."
 type: docs
 weight: 10
 url: /nl/net/system.drawing/systemcolors/activeborder/
 ---
 ## SystemColors.ActiveBorder property
 
-Krijgt eenColor structuur die de kleur heeft van de rand van het actieve venster.
+Haalt een Color-structuur op die de kleur van de rand van het actieve venster is.
 
 ```csharp
 public static Color ActiveBorder { get; }
@@ -18,7 +18,7 @@ public static Color ActiveBorder { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

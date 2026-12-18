@@ -1,14 +1,14 @@
 ---
-title: Region.Complement
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Werkt dit bijRegion om het gedeelte van het gespecificeerde te bevattenRectangleF structure die dit niet kruistRegion .
+title: "Region.Complement"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Werkt deze Region bij zodat deze het gedeelte van de opgegeven RectangleF-structuur bevat dat niet snijdt met deze Region"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/region/complement/
 ---
 ## Complement(RectangleF) {#complement_2}
 
-Werkt dit bijRegion om het gedeelte van het gespecificeerde te bevattenRectangleF structure die dit niet kruistRegion .
+Werk deze Region bij zodat deze het gedeelte van de opgegeven RectangleF-structuur bevat dat niet overlapt met deze Region.
 
 ```csharp
 public void Complement(RectangleF rect)
@@ -16,20 +16,20 @@ public void Complement(RectangleF rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | RectangleF | DeRectangleF structuur om dit aan te vullenRegion. |
+| rect | RectangleF | De RectangleF-structuur om deze Region aan te vullen. |
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Rectangle) {#complement_1}
 
-Werkt dit bijRegion om het gedeelte van het gespecificeerde te bevattenRectangle structure die dit niet kruistRegion .
+Werk deze Region bij zodat deze het gedeelte van de opgegeven Rectangle-structuur bevat dat niet overlapt met deze Region.
 
 ```csharp
 public void Complement(Rectangle rect)
@@ -37,20 +37,20 @@ public void Complement(Rectangle rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Rectangle | DeRectangle structuur om dit aan te vullenRegion. |
+| rect | Rectangle | De Rectangle-structuur om deze Region aan te vullen. |
 
 ### Zie ook
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(GraphicsPath) {#complement}
 
-Werkt dit bijRegion om het gedeelte van het gespecificeerde te bevattenGraphicsPath dat kruist hier niet meeRegion .
+Werk deze Region bij zodat deze het gedeelte van de opgegeven GraphicsPath bevat dat niet overlapt met deze Region.
 
 ```csharp
 public void Complement(GraphicsPath path)
@@ -58,20 +58,20 @@ public void Complement(GraphicsPath path)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | GraphicsPath | DeGraphicsPath om dit aan te vullenRegion. |
+| pad | GraphicsPath | De GraphicsPath om deze Region aan te vullen. |
 
 ### Zie ook
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Region) {#complement_3}
 
-Werkt dit bijRegion om het gedeelte van het gespecificeerde te bevattenRegiondat snijdt hier niet meeRegion .
+Werk deze Region bij zodat deze het gedeelte van de opgegeven Region bevat dat niet overlapt met deze Region.
 
 ```csharp
 public void Complement(Region region)
@@ -79,12 +79,12 @@ public void Complement(Region region)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| region | Region | DeRegion bezwaar om dit aan te vullenRegion voorwerp. |
+| regio | Region | Het Region-object om dit Region-object aan te vullen. |
 
 ### Zie ook
 
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class MetafileHeader
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Imaging.MetafileHeader klas. Bevat attributen van een geassocieerdMetafile . Niet overerfbaar.
+title: "Klasse MetafileHeader"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Imaging.MetafileHeader klasse. Bevat attributen van een gekoppelde Metafile. Niet overerfbaar"
 type: docs
-weight: 820
+weight: 810
 url: /nl/net/system.drawing.imaging/metafileheader/
 ---
 ## MetafileHeader class
 
-Bevat attributen van een geassocieerdMetafile . Niet overerfbaar.
+Bevat attributen van een gekoppeld Metafile. Niet erfbaar.
 
 ```csharp
 public sealed class MetafileHeader
@@ -18,33 +18,33 @@ public sealed class MetafileHeader
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Bounds](../../system.drawing.imaging/metafileheader/bounds/) { get; } | Krijgt een[`Rectangle`](../../system.drawing/rectangle/) die het geassocieerde begrenst[`Metafile`](../metafile/) . |
-| [DpiX](../../system.drawing.imaging/metafileheader/dpix/) { get; } | Krijgt de horizontale resolutie, in dots per inch, van de bijbehorende[`Metafile`](../metafile/) . |
-| [DpiY](../../system.drawing.imaging/metafileheader/dpiy/) { get; } | Krijgt de verticale resolutie, in dots per inch, van de bijbehorende[`Metafile`](../metafile/) . |
-| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize/) { get; } | Krijgt de grootte, in bytes, van het verbeterde metabestand plus headerbestand. |
-| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix/) { get; } | Krijgt de logische horizontale resolutie, in dots per inch, van de bijbehorende[`Metafile`](../metafile/) . |
-| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy/) { get; } | Krijgt de logische verticale resolutie, in dots per inch, van de bijbehorende[`Metafile`](../metafile/) . |
-| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize/) { get; } | Krijgt de grootte, in bytes, van de bijbehorende[`Metafile`](../metafile/) . |
-| [Type](../../system.drawing.imaging/metafileheader/type/) { get; } | Haalt het type van de geassocieerde[`Metafile`](../metafile/) |
-| [Version](../../system.drawing.imaging/metafileheader/version/) { get; } | Haalt het versienummer op van de bijbehorende[`Metafile`](../metafile/) . |
-| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader/) { get; } | Haalt het Windows-metabestand (WMF)-headerbestand op voor het bijbehorende[`Metafile`](../metafile/) . |
+| [Bounds](../../system.drawing.imaging/metafileheader/bounds/) { get; } | Haalt een [`Rectangle`](../../system.drawing/rectangle/) op die de gekoppelde [`Metafile`](../metafile/) begrenst. |
+| [DpiX](../../system.drawing.imaging/metafileheader/dpix/) { get; } | Haalt de horizontale resolutie, in punten per inch, van de gekoppelde [`Metafile`](../metafile/) op. |
+| [DpiY](../../system.drawing.imaging/metafileheader/dpiy/) { get; } | Haalt de verticale resolutie, in punten per inch, van de gekoppelde [`Metafile`](../metafile/) op. |
+| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize/) { get; } | Haalt de grootte, in bytes, op van de enhanced metafile plus header‑bestand. |
+| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix/) { get; } | Haalt de logische horizontale resolutie, in punten per inch, van de gekoppelde [`Metafile`](../metafile/) op. |
+| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy/) { get; } | Haalt de logische verticale resolutie, in punten per inch, van de gekoppelde [`Metafile`](../metafile/) op. |
+| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize/) { get; } | Haalt de grootte, in bytes, van de gekoppelde [`Metafile`](../metafile/) op. |
+| [Type](../../system.drawing.imaging/metafileheader/type/) { get; } | Haalt het type van de gekoppelde [`Metafile`](../metafile/) op |
+| [Version](../../system.drawing.imaging/metafileheader/version/) { get; } | Haalt het versienummer van de gekoppelde [`Metafile`](../metafile/) op. |
+| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader/) { get; } | Haalt het Windows‑metabestand (WMF) headerbestand op voor de gekoppelde [`Metafile`](../metafile/). |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay/)() | Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../metafile/) is apparaatafhankelijk. |
-| [IsEmf](../../system.drawing.imaging/metafileheader/isemf/)() | Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../metafile/) is in de Windows verbeterde metafile-indeling. |
-| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus/)() | Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../metafile/) heeft de Windows Enhanced Metafile-indeling of de Windows Enhanced Metafile Plus-indeling. |
-| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus/)() | Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../metafile/) is in de verbeterde metafile plus-indeling van Windows. |
-| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual/)() | Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../metafile/) is in de Dual verbeterde metafile-indeling. Dit formaat ondersteunt zowel het verbeterde als het verbeterde plus-formaat. |
-| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly/)() | Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../metafile/) ondersteunt alleen de verbeterde metafile plus-indeling van Windows. |
-| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf/)() | Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../metafile/) is in de Windows-metabestandsindeling. |
-| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable/)() | Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../metafile/)is in het door Windows plaatsbare metabestandsformaat. |
+| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay/)() | Retourneert een waarde die aangeeft of de gekoppelde [`Metafile`](../metafile/) apparaatafhankelijk is. |
+| [IsEmf](../../system.drawing.imaging/metafileheader/isemf/)() | Retourneert een waarde die aangeeft of de gekoppelde [`Metafile`](../metafile/) zich in het Windows Enhanced Metafile-formaat bevindt. |
+| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus/)() | Retourneert een waarde die aangeeft of de gekoppelde [`Metafile`](../metafile/) zich in het Windows Enhanced Metafile-formaat of het Windows Enhanced Metafile Plus-formaat bevindt. |
+| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus/)() | Retourneert een waarde die aangeeft of de gekoppelde [`Metafile`](../metafile/) zich in het Windows Enhanced Metafile Plus-formaat bevindt. |
+| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual/)() | Retourneert een waarde die aangeeft of de gekoppelde [`Metafile`](../metafile/) zich in het Dual Enhanced Metafile-formaat bevindt. Dit formaat ondersteunt zowel het enhanced als het enhanced plus-formaat. |
+| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly/)() | Retourneert een waarde die aangeeft of de gekoppelde [`Metafile`](../metafile/) alleen het Windows Enhanced Metafile Plus-formaat ondersteunt. |
+| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf/)() | Retourneert een waarde die aangeeft of de gekoppelde [`Metafile`](../metafile/) zich in het Windows Metabestand-formaat bevindt. |
+| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable/)() | Retourneert een waarde die aangeeft of de gekoppelde [`Metafile`](../metafile/) zich in het Windows Placeable Metafile-formaat bevindt. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

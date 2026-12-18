@@ -1,27 +1,27 @@
 ---
-title: StringFormat.GenericTypographic
-second_title: Aspose.Drawing voor .NET API-referentie
-description: StringFormat eigendom. Krijgt een algemene typografieStringFormat object.
+title: "StringFormat.GenericTypographic"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "StringFormat-eigenschap. Haalt een generiek typografisch StringFormat-object op."
 type: docs
 weight: 30
 url: /nl/net/system.drawing/stringformat/generictypographic/
 ---
 ## StringFormat.GenericTypographic property
 
-Krijgt een algemene typografieStringFormat object.
+Haalt een generiek typografisch StringFormat-object op.
 
 ```csharp
 public static StringFormat GenericTypographic { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een generieke typografieStringFormat voorwerp.
+Een generiek typografisch StringFormat-object.
 
 ### Zie ook
 
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

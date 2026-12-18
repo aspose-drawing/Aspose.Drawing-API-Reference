@@ -1,35 +1,35 @@
 ---
-title: Class PrinterResolution
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Printing.PrinterResolution klas. Vertegenwoordigt de resolutie die wordt ondersteund door een printer.
+title: "Klasse PrinterResolution"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Printing.PrinterResolution klasse. Vertegenwoordigt de resolutie die door een printer wordt ondersteund."
 type: docs
-weight: 1010
+weight: 970
 url: /nl/net/system.drawing.printing/printerresolution/
 ---
 ## PrinterResolution class
 
-Vertegenwoordigt de resolutie die wordt ondersteund door een printer.
+Stelt de door een printer ondersteunde resolutie voor.
 
 ```csharp
 public class PrinterResolution
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PrinterResolution](printerresolution/)() | De standaard constructeur. |
+| [PrinterResolution](printerresolution/)() | De standaardconstructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [X](../../system.drawing.printing/printerresolution/x/) { get; set; } | Hiermee wordt de horizontale printerresolutie opgehaald of ingesteld, in dots per inch. |
-| [Y](../../system.drawing.printing/printerresolution/y/) { get; set; } | Hiermee wordt de verticale printerresolutie opgehaald of ingesteld, in dots per inch. |
+| [X](../../system.drawing.printing/printerresolution/x/) { get; set; } | Haalt de horizontale printerresolutie op of stelt deze in, in dots per inch. |
+| [Y](../../system.drawing.printing/printerresolution/y/) { get; set; } | Haalt de verticale printerresolutie op of stelt deze in, in dots per inch. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Printing](../../system.drawing.printing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

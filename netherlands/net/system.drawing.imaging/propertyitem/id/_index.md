@@ -1,7 +1,7 @@
 ---
-title: PropertyItem.Id
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PropertyItem eigendom. Haalt de ID van de eigenschap op of stelt deze in.
+title: "PropertyItem.Id"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PropertyItem-eigenschap. Haalt de ID van het property-item op of stelt deze in."
 type: docs
 weight: 10
 url: /nl/net/system.drawing.imaging/propertyitem/id/
@@ -14,14 +14,14 @@ Haalt de ID van de eigenschap op of stelt deze in.
 public int Id { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Het gehele getal dat de ID van de eigenschap vertegenwoordigt.
+Het gehele getal dat de ID van het property-item vertegenwoordigt.
 
 ### Zie ook
 
 * class [PropertyItem](../)
-* naamruimte [System.Drawing.Imaging](../../propertyitem/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

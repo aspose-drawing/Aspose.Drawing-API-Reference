@@ -1,14 +1,14 @@
 ---
-title: Size.op_Implicit
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size methode. Converteert het gespecificeerdeSize naar eenSizeF .
+title: "Size.op_Implicit"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-methode. Converteert de opgegeven Size naar een SizeF"
 type: docs
 weight: 180
 url: /nl/net/system.drawing/size/op_implicit/
 ---
 ## Size Implicit operator
 
-Converteert het gespecificeerdeSize naar eenSizeF .
+Converteert de opgegeven Size naar een SizeF.
 
 ```csharp
 public static implicit operator SizeF(Size p)
@@ -16,17 +16,17 @@ public static implicit operator SizeF(Size p)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| p | Size | DeSize bekeren. |
+| p | Size | De Size om te converteren. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeSizeF structuur waarnaar deze operator converteert.
+De SizeF-structuur waarnaar deze operator converteert.
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: SizeF.ToString
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SizeF methode. Converteert de attributen hiervanSizeF naar een voor mensen leesbare string.
+title: "SizeF.ToString"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SizeF-methode. Converteert de attributen van deze SizeF naar een menselijk leesbare tekenreeks."
 type: docs
 weight: 120
 url: /nl/net/system.drawing/sizef/tostring/
 ---
 ## SizeF.ToString method
 
-Converteert de attributen hiervan[`SizeF`](../) naar een voor mensen leesbare string.
+Converteert de attributen van deze [`SizeF`](../) naar een menselijk leesbare tekenreeks.
 
 ```csharp
 public override string ToString()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert een voor mensen leesbare presentatie van dit object..
+Deze methode retourneert een leesbare weergave van dit object.
 
 ### Zie ook
 
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

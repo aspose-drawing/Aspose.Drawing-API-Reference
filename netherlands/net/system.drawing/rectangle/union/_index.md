@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Union
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Krijgt eenRectangle structuur die de vereniging van twee bevatRectangle structuren.
+title: "Rectangle.Union"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle methode. Haalt een Rectangle-structuur op die de unie van twee Rectangle-structuren bevat"
 type: docs
 weight: 90
 url: /nl/net/system.drawing/rectangle/union/
 ---
 ## Rectangle.Union method
 
-Krijgt eenRectangle structuur die de vereniging van twee bevatRectangle structuren.
+Haalt een Rectangle-structuur op die de unie van twee Rectangle-structuren bevat.
 
 ```csharp
 public static Rectangle Union(Rectangle a, Rectangle b)
@@ -16,17 +16,17 @@ public static Rectangle Union(Rectangle a, Rectangle b)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| a | Rectangle | Een eerste rechthoek naar unie. |
-| b | Rectangle | Een tweede rechthoek naar unie. |
+| a | Rectangle | Een eerste Rectangle om te uniëren. |
+| b | Rectangle | Een tweede Rectangle om te uniëren. |
 
-### Winstwaarde
+### Retourwaarde
 
-EENRectangle structuur die de vereniging van de twee begrenst[`Rectangle`](../) structuren.
+Een Rectangle-structuur die de unie van de twee [`Rectangle`](../)-structuren begrenst.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

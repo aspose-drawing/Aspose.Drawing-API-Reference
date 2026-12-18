@@ -1,28 +1,28 @@
 ---
-title: Pens.Aquamarine
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de aquamarijnPen .
+title: "Pens.Aquamarine"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de aquamarijn Pen op"
 type: docs
 weight: 40
 url: /nl/net/system.drawing/pens/aquamarine/
 ---
 ## Pens.Aquamarine property
 
-Krijgt de aquamarijnPen .
+Haalt de aquamarine Pen op.
 
 ```csharp
 public static Pen Aquamarine { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De aquamarijnPen .
+De aquamarijn Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

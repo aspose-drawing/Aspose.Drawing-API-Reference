@@ -1,27 +1,27 @@
 ---
-title: Image.PropertyIdList
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image eigendom. Haalt IDs op van de eigendomsitems die hierin zijn opgeslagenImage .
+title: "Image.PropertyIdList"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image eigenschap. Haalt ID's op van de eigenschapselementen die in deze Image zijn opgeslagen."
 type: docs
 weight: 110
 url: /nl/net/system.drawing/image/propertyidlist/
 ---
 ## Image.PropertyIdList property
 
-Haalt ID's op van de eigendomsitems die hierin zijn opgeslagenImage .
+Haalt de ID's op van de eigenschapselementen die in deze Image zijn opgeslagen.
 
 ```csharp
 public abstract int[] PropertyIdList { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een array van eigenschaps-ID's, één voor elk eigenschapsitem dat in deze afbeelding is opgeslagen.
+Een array van de eigenschap-ID's, één voor elk eigenschapselement dat in deze afbeelding is opgeslagen.
 
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.LightSkyBlue
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de lichte lucht blauwPen .
+title: "Pens.LightSkyBlue"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de licht hemelsblauwe Pen terug"
 type: docs
 weight: 730
 url: /nl/net/system.drawing/pens/lightskyblue/
 ---
 ## Pens.LightSkyBlue property
 
-Krijgt de lichte lucht blauwPen .
+Haalt de lichthemelblauwe Pen op.
 
 ```csharp
 public static Pen LightSkyBlue { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het lichte hemelsblauwPen .
+De licht hemelsblauwe Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

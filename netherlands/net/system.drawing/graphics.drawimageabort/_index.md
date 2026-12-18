@@ -1,14 +1,14 @@
 ---
-title: Delegate Graphics.DrawImageAbort
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Biedt een callbackmethode om te beslissen wanneer deDrawImage methode zou de uitvoering voortijdig moeten annuleren en stoppen met het tekenen van een afbeelding.
+title: "Delegate Graphics.DrawImageAbort"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Biedt een callback‑methode om te bepalen wanneer de DrawImage‑methode de uitvoering voortijdig moet annuleren en stoppen met het tekenen van een afbeelding."
 type: docs
-weight: 540
+weight: 530
 url: /nl/net/system.drawing/graphics.drawimageabort/
 ---
 ## Graphics.DrawImageAbort delegate
 
-Biedt een callback-methode om te beslissen wanneer de[`DrawImage`](../graphics/drawimage/) methode zou de uitvoering voortijdig moeten annuleren en stoppen met het tekenen van een afbeelding.
+Biedt een callback‑methode om te bepalen wanneer de methode [`DrawImage`](../graphics/drawimage/) de uitvoering voortijdig moet annuleren en stoppen met het tekenen van een afbeelding.
 
 ```csharp
 public delegate bool DrawImageAbort(IntPtr callbackdata);
@@ -16,16 +16,16 @@ public delegate bool DrawImageAbort(IntPtr callbackdata);
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| callbackdata | IntPtr | Interne aanwijzer die gegevens specificeert voor de callback-methode. Deze parameter wordt niet door iedereen doorgegeven[`DrawImage`](../graphics/drawimage/) overbelastingen. U kunt testen op afwezigheid door te controleren op de waardeZero . |
+| callbackdata | IntPtr | Interne pointer die gegevens specificeert voor de callback‑methode. Deze parameter wordt niet door alle overloads van [`DrawImage`](../graphics/drawimage/) doorgegeven. U kunt de afwezigheid testen door te controleren op de waarde Zero. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert true als het besluit dat de[`DrawImage`](../graphics/drawimage/) methode zou de uitvoering voortijdig moeten stoppen. Anders retourneert het false om aan te geven dat de[`DrawImage`](../graphics/drawimage/) methode moet doorgaan met uitvoeren.
+Deze methode retourneert true als wordt besloten dat de methode [`DrawImage`](../graphics/drawimage/) de uitvoering voortijdig moet stoppen. Anders retourneert het false om aan te geven dat de methode [`DrawImage`](../graphics/drawimage/) de uitvoering moet voortzetten.
 
 ### Zie ook
 
 * class [Graphics](../graphics/)
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

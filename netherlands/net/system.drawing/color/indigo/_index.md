@@ -1,27 +1,27 @@
 ---
-title: Color.Indigo
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF4B0082.
+title: "Color.Indigo"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF4B0082"
 type: docs
 weight: 570
 url: /nl/net/system.drawing/color/indigo/
 ---
 ## Color.Indigo property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF4B0082.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF4B0082.
 
 ```csharp
 public static Color Indigo { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

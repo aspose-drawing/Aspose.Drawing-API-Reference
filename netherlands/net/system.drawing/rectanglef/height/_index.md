@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Height
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF eigendom. Hiermee wordt de hoogte van deze RectangleFstructuur opgehaald of ingesteld.
+title: "RectangleF.Height"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-eigenschap. Haalt de hoogte op of stelt de hoogte in van deze RectangleF-structuur"
 type: docs
 weight: 80
 url: /nl/net/system.drawing/rectanglef/height/
 ---
 ## RectangleF.Height property
 
-Hiermee wordt de hoogte van deze RectangleF-structuur opgehaald of ingesteld.
+Haalt de hoogte op of stelt deze in voor deze RectangleF‑structuur.
 
 ```csharp
 public float Height { get; set; }
@@ -17,7 +17,7 @@ public float Height { get; set; }
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Size.Size
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size constructeur. Initialiseert een nieuw exemplaar van hetSize struct van de gespecificeerdePoint .
+title: "Size.Size"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-constructeur. Initialiseert een nieuw exemplaar van de Size-structuur vanuit het opgegeven Point."
 type: docs
 weight: 10
 url: /nl/net/system.drawing/size/size/
 ---
 ## Size(Point) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`Size`](../) struct van de gespecificeerdePoint .
+Initialiseert een nieuw exemplaar van de [`Size`](../)-structuur vanuit het opgegeven Point.
 
 ```csharp
 public Size(Point pt)
@@ -16,20 +16,20 @@ public Size(Point pt)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pt | Point | DePoint van waaruit dit moet worden geïnitialiseerdSize. |
+| pt | Point | Het Point waarvan deze Size moet worden geïnitialiseerd. |
 
 ### Zie ook
 
 * struct [Point](../../point/)
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Size(int, int) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`Size`](../) struct vanuit de opgegeven afmetingen.
+Initialiseert een nieuw exemplaar van de [`Size`](../)-structuur vanuit de opgegeven afmetingen.
 
 ```csharp
 public Size(int width, int height)
@@ -37,13 +37,13 @@ public Size(int width, int height)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| width | Int32 | De breedtecomponent van het nieuweSize. |
-| height | Int32 | De hoogtecomponent van het nieuweSize. |
+| breedte | Int32 | Het breedtecomponent van de nieuwe Size. |
+| hoogte | Int32 | Het hoogtecomponent van de nieuwe Size. |
 
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

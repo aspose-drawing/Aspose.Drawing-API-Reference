@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetEmHeight
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily methode. Krijgt de hoogte in lettertypeontwerpeenheden van het EMvierkant voor de opgegeven stijl.
+title: "FontFamily.GetEmHeight"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-methode. Haalt de hoogte op in lettertype-ontwerp eenheden van het EM-kwadraat voor de opgegeven stijl"
 type: docs
 weight: 100
 url: /nl/net/system.drawing/fontfamily/getemheight/
 ---
 ## FontFamily.GetEmHeight method
 
-Krijgt de hoogte, in lettertype-ontwerpeenheden, van het EM-vierkant voor de opgegeven stijl.
+Haalt de hoogte, in lettertype-ontwerpeenheden, van het EM-kwadraat op voor de opgegeven stijl.
 
 ```csharp
 public int GetEmHeight(FontStyle style)
@@ -16,17 +16,17 @@ public int GetEmHeight(FontStyle style)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| style | FontStyle | DeFontStyle waarvoor de EM-hoogte moet worden verkregen. |
+| stijl | FontStyle | De FontStyle waarvoor de EM-hoogte moet worden opgehaald. |
 
-### Winstwaarde
+### Retourwaarde
 
-De hoogte van het EM-vierkant.
+De hoogte van het EM-kwadraat.
 
 ### Zie ook
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

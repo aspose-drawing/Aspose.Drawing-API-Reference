@@ -1,28 +1,28 @@
 ---
-title: Pens.Silver
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het zilverPen .
+title: "Pens.Silver"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de zilveren Pen terug"
 type: docs
 weight: 1230
 url: /nl/net/system.drawing/pens/silver/
 ---
 ## Pens.Silver property
 
-Krijgt het zilverPen .
+Haalt de zilver Pen.
 
 ```csharp
 public static Pen Silver { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het zilverPen .
+De zilveren Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

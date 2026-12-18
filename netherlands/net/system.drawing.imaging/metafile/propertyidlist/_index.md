@@ -1,27 +1,27 @@
 ---
-title: Metafile.PropertyIdList
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Metafile eigendom. Haalt IDs op van de eigendomsitems die hierin zijn opgeslagenImage .
+title: "Metafile.PropertyIdList"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Metafile‑eigenschap. Haalt de ID's op van de eigenschapselementen die in deze Image zijn opgeslagen."
 type: docs
 weight: 60
 url: /nl/net/system.drawing.imaging/metafile/propertyidlist/
 ---
 ## Metafile.PropertyIdList property
 
-Haalt ID's op van de eigendomsitems die hierin zijn opgeslagenImage .
+Haalt de ID's op van de eigenschapselementen die in deze Image zijn opgeslagen.
 
 ```csharp
 public override int[] PropertyIdList { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een array van eigenschaps-ID's, één voor elk eigenschapsitem dat in deze afbeelding is opgeslagen.
+Een array van de eigenschap-ID's, één voor elk eigenschapselement dat in deze afbeelding is opgeslagen.
 
 ### Zie ook
 
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

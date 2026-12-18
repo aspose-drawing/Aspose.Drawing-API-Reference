@@ -1,14 +1,14 @@
 ---
-title: Enum LinearGradientMode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.LinearGradientMode opsomming. Specificeert de richting van een lineair verloop.
+title: "Enum LinearGradientMode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.LinearGradientMode enum. Specificeert de richting van een lineaire gradiënt"
 type: docs
 weight: 350
 url: /nl/net/system.drawing.drawing2d/lineargradientmode/
 ---
 ## LinearGradientMode enumeration
 
-Specificeert de richting van een lineair verloop.
+Specificeert de richting van een lineaire gradiënt.
 
 ```csharp
 public enum LinearGradientMode
@@ -25,7 +25,7 @@ public enum LinearGradientMode
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

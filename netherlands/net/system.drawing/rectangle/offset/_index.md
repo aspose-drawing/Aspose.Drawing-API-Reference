@@ -1,7 +1,7 @@
 ---
-title: Rectangle.Offset
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Past de locatie van deze rechthoek aan met de opgegeven hoeveelheid.
+title: "Rectangle.Offset"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle-methode. Past de locatie van deze rechthoek aan met de opgegeven hoeveelheid"
 type: docs
 weight: 250
 url: /nl/net/system.drawing/rectangle/offset/
@@ -22,8 +22,8 @@ public void Offset(int x, int y)
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -43,7 +43,7 @@ public void Offset(Point pos)
 
 * struct [Point](../../point/)
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

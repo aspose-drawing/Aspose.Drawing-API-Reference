@@ -1,37 +1,37 @@
 ---
-title: Class Metered
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Aspose.Drawing.Metered klas. Biedt methoden om gemeten sleutel in te stellen.
+title: "Klasse Metered"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Aspose.Drawing.Metered class. Biedt methoden om een metered‑sleutel in te stellen"
 type: docs
-weight: 20
+weight: 870
 url: /nl/net/aspose.drawing/metered/
 ---
 ## Metered class
 
-Biedt methoden om gemeten sleutel in te stellen.
+Biedt methoden om een meter‑sleutel in te stellen.
 
 ```csharp
 public sealed class Metered : IDisposable
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Metered](metered/)() | Initialiseert een nieuw exemplaar van het`Metered` klasse. |
+| [Metered](metered/)() | Initialiseert een nieuw exemplaar van de `Metered`‑klasse. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Dispose](../../aspose.drawing/metered/dispose/)() | Voert door de toepassing gedefinieerde taken uit die verband houden met het vrijmaken, vrijgeven of resetten van onbeheerde bronnen. |
-| [SetMeteredKey](../../aspose.drawing/metered/setmeteredkey/)(string, string) | Stelt gemeten publieke en private sleutel in |
-| static [GetConsumptionCredit](../../aspose.drawing/metered/getconsumptioncredit/)() | Krijgt consumptietegoed. |
-| static [GetConsumptionQuantity](../../aspose.drawing/metered/getconsumptionquantity/)() | Krijgt de bestandsgrootte van het verbruik. |
+| [Dispose](../../aspose.drawing/metered/dispose/)() | Voert door de toepassing gedefinieerde taken uit die verband houden met het vrijgeven, loslaten of resetten van niet-beheerde bronnen. |
+| [SetMeteredKey](../../aspose.drawing/metered/setmeteredkey/)(string, string) | Stelt de openbare en privé‑metered‑sleutel in |
+| static [GetConsumptionCredit](../../aspose.drawing/metered/getconsumptioncredit/)() | Haalt verbruikskrediet op. |
+| static [GetConsumptionQuantity](../../aspose.drawing/metered/getconsumptionquantity/)() | Haalt de bestandsgrootte van het verbruik op. |
 
-### Voorbeelden
+## Voorbeelden
 
-In dit voorbeeld wordt geprobeerd een gemeten openbare en privésleutel in te stellen
+In dit voorbeeld wordt geprobeerd de openbare en privé‑metered‑sleutel in te stellen
 
 ```csharp
 [C#]
@@ -46,7 +46,7 @@ Dim matered As Metered = New Metered
 matered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
-het component jar-bestand:
+het component‑jar‑bestand:
 
 ```csharp
 Metered matered = new Metered();
@@ -55,7 +55,7 @@ matered.setMeteredKey("PublicKey", "PrivateKey");
 
 ### Zie ook
 
-* naamruimte [Aspose.Drawing](../../aspose.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
 
 

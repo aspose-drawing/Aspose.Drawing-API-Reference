@@ -1,14 +1,14 @@
 ---
-title: Graphics.FillPie
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Vult het inwendige van een cirkelsectie gedefinieerd door een ellips gespecificeerd door een rechthoekstructuur en twee radiale lijnen.
+title: "Graphics.FillPie"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Vult de binnenkant van een taartsegment dat wordt gedefinieerd door een ellips gespecificeerd door een Rectangle-structuur en twee radiale lijnen."
 type: docs
 weight: 510
 url: /nl/net/system.drawing/graphics/fillpie/
 ---
 ## FillPie(Brush, Rectangle, float, float) {#fillpie_2}
 
-Vult het inwendige van een cirkelsectie gedefinieerd door een ellips gespecificeerd door een rechthoekstructuur en twee radiale lijnen.
+Vult het binnenste van een taartsegment gedefinieerd door een ellips opgegeven door een Rectangle‑structuur en twee radiale lijnen.
 
 ```csharp
 public void FillPie(Brush brush, Rectangle rect, float startAngle, float sweepAngle)
@@ -16,24 +16,24 @@ public void FillPie(Brush brush, Rectangle rect, float startAngle, float sweepAn
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| brush | Brush | Penseel dat de kenmerken van de vulling bepaalt. |
-| rect | Rectangle | Rechthoekstructuur die de begrenzende rechthoek vertegenwoordigt die de ellips definieert waaruit de taartsectie komt. |
-| startAngle | Single | Hoek in graden gemeten met de klok mee vanaf de x-as naar de eerste zijde van het taartgedeelte. |
-| sweepAngle | Single | Hoek in graden gemeten met de klok mee vanaf de parameter startAngle tot de tweede zijde van de taartsectie. |
+| kwast | Kwast | Kwast die de kenmerken van de vulling bepaalt. |
+| rect | Rectangle | Rectangle-structuur die de begrenzende rechthoek weergeeft die de ellips definieert waaruit het taartsegment voortkomt. |
+| startAngle | Single | Hoek in graden gemeten met de klok mee vanaf de x-as tot de eerste zijde van het taartsegment. |
+| sweepAngle | Single | Hoek in graden gemeten met de klok mee vanaf de startAngle-parameter tot de tweede zijde van het taartsegment. |
 
 ### Zie ook
 
 * class [Brush](../../brush/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPie(Brush, float, float, float, float, float, float) {#fillpie_1}
 
-Vult het inwendige van een cirkelsectie gedefinieerd door een ellips gespecificeerd door een paar coördinaten, een breedte, een hoogte en twee radiale lijnen.
+Vult het binnenste van een taartsegment gedefinieerd door een ellips opgegeven door een paar coördinaten, een breedte, een hoogte en twee radiale lijnen.
 
 ```csharp
 public void FillPie(Brush brush, float x, float y, float width, float height, float startAngle, 
@@ -42,26 +42,26 @@ public void FillPie(Brush brush, float x, float y, float width, float height, fl
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| brush | Brush | Brush dat bepaalt de eigenschappen van de vulling. |
-| x | Single | De x-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert waaruit de taartsectie komt. |
-| y | Single | De y-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert waaruit de taartsectie komt. |
-| width | Single | Breedte van de begrenzende rechthoek die de ellips definieert waaruit de taartsectie komt. |
-| height | Single | Hoogte van de begrenzende rechthoek die de ellips definieert waaruit de taartsectie komt. |
-| startAngle | Single | Hoek in graden gemeten met de klok mee vanaf de x-as naar de eerste zijde van het taartgedeelte. |
-| sweepAngle | Single | Hoek in graden gemeten met de klok mee vanaf de parameter startAngle tot de tweede zijde van de taartsectie. |
+| kwast | Kwast | Kwast die de kenmerken van de vulling bepaalt. |
+| x | Single | De x-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert waaruit het taartsegment voortkomt. |
+| y | Single | De y-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert waaruit het taartsegment voortkomt. |
+| breedte | Single | Breedte van de begrenzende rechthoek die de ellips definieert waaruit het taartsegment voortkomt. |
+| hoogte | Single | Hoogte van de begrenzende rechthoek die de ellips definieert waaruit het taartsegment voortkomt. |
+| startAngle | Single | Hoek in graden gemeten met de klok mee vanaf de x-as tot de eerste zijde van het taartsegment. |
+| sweepAngle | Single | Hoek in graden gemeten met de klok mee vanaf de startAngle-parameter tot de tweede zijde van het taartsegment. |
 
 ### Zie ook
 
 * class [Brush](../../brush/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPie(Brush, int, int, int, int, int, int) {#fillpie}
 
-Vult het inwendige van een cirkelsectie gedefinieerd door een ellips gespecificeerd door een paar coördinaten, een breedte, een hoogte en twee radiale lijnen.
+Vult het binnenste van een taartsegment gedefinieerd door een ellips opgegeven door een paar coördinaten, een breedte, een hoogte en twee radiale lijnen.
 
 ```csharp
 public void FillPie(Brush brush, int x, int y, int width, int height, int startAngle, 
@@ -70,19 +70,19 @@ public void FillPie(Brush brush, int x, int y, int width, int height, int startA
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| brush | Brush | Brush dat bepaalt de eigenschappen van de vulling. |
-| x | Int32 | De x-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert waaruit de taartsectie komt. |
-| y | Int32 | De y-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert waaruit de taartsectie komt. |
-| width | Int32 | Breedte van de begrenzende rechthoek die de ellips definieert waaruit de taartsectie komt. |
-| height | Int32 | Hoogte van de begrenzende rechthoek die de ellips definieert waaruit de taartsectie komt. |
-| startAngle | Int32 | Hoek in graden gemeten met de klok mee vanaf de x-as naar de eerste zijde van het taartgedeelte. |
-| sweepAngle | Int32 | Hoek in graden gemeten met de klok mee vanaf de parameter startAngle tot de tweede zijde van de taartsectie. |
+| kwast | Kwast | Kwast die de kenmerken van de vulling bepaalt. |
+| x | Int32 | De x-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert waaruit het taartsegment voortkomt. |
+| y | Int32 | De y-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert waaruit het taartsegment voortkomt. |
+| breedte | Int32 | Breedte van de begrenzende rechthoek die de ellips definieert waaruit het taartsegment voortkomt. |
+| hoogte | Int32 | Hoogte van de begrenzende rechthoek die de ellips definieert waaruit het taartsegment voortkomt. |
+| startAngle | Int32 | Hoek in graden gemeten met de klok mee vanaf de x-as tot de eerste zijde van het taartsegment. |
+| sweepAngle | Int32 | Hoek in graden gemeten met de klok mee vanaf de startAngle-parameter tot de tweede zijde van het taartsegment. |
 
 ### Zie ook
 
 * class [Brush](../../brush/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

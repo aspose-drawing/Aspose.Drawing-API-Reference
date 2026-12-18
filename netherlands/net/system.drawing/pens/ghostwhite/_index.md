@@ -1,28 +1,28 @@
 ---
-title: Pens.GhostWhite
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de geest witPen .
+title: "Pens.GhostWhite"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de ghost white Pen op"
 type: docs
 weight: 480
 url: /nl/net/system.drawing/pens/ghostwhite/
 ---
 ## Pens.GhostWhite property
 
-Krijgt de geest witPen .
+Haalt de spookwit Pen op.
 
 ```csharp
 public static Pen GhostWhite { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het spookwitPen .
+De ghost white Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

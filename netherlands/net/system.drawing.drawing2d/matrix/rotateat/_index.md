@@ -1,14 +1,14 @@
 ---
-title: Matrix.RotateAt
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Matrix methode. Past een rotatie met de klok mee toe op deze Matrix rond het punt gespecificeerd in de puntparameter en door de rotatie vooraf te laten gaan.
+title: "Matrix.RotateAt"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Matrix-methode. Past een klokwijzerrotatie toe op deze Matrix rond het punt dat is opgegeven in de puntparameter en door de rotatie voor te voegen"
 type: docs
 weight: 130
 url: /nl/net/system.drawing.drawing2d/matrix/rotateat/
 ---
 ## RotateAt(float, PointF) {#rotateat}
 
-Past een rotatie met de klok mee toe op deze Matrix rond het punt gespecificeerd in de puntparameter, en door de rotatie vooraf te laten gaan.
+Past een klokwijzerrotatie toe op deze Matrix rond het punt dat is opgegeven in de point parameter, en door de rotatie voor te voegen.
 
 ```csharp
 public void RotateAt(float angle, PointF point)
@@ -16,21 +16,21 @@ public void RotateAt(float angle, PointF point)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| angle | Single | De hoek (mate) van de rotatie, in graden. |
-| point | PointF | Een PointF dat het middelpunt van de rotatie vertegenwoordigt. |
+| hoek | Single | De hoek (uitloop) van de rotatie, in graden. |
+| punt | PointF | Een PointF die het centrum van de rotatie weergeeft. |
 
 ### Zie ook
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* naamruimte [System.Drawing.Drawing2D](../../matrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateAt(float, PointF, MatrixOrder) {#rotateat_1}
 
-Past een rotatie met de klok mee rond het gespecificeerde punt toe op deze Matrix in de gespecificeerde volgorde.
+Past een klokwijzerrotatie rond het opgegeven punt toe op deze Matrix in de opgegeven volgorde.
 
 ```csharp
 public void RotateAt(float angle, PointF point, MatrixOrder order)
@@ -38,16 +38,16 @@ public void RotateAt(float angle, PointF point, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| angle | Single | De hoek van de rotatie, in graden. |
-| point | PointF | Een PointF dat het middelpunt van de rotatie vertegenwoordigt. |
-| order | MatrixOrder | Een MatrixOrder die de volgorde specificeert (append of prepend) waarin de rotatie wordt toegepast. |
+| hoek | Single | De hoek van de rotatie, in graden. |
+| punt | PointF | Een PointF die het centrum van de rotatie weergeeft. |
+| volgorde | MatrixOrder | Een MatrixOrder die de volgorde (toevoegen of voorvoegen) specificeert waarin de rotatie wordt toegepast. |
 
 ### Zie ook
 
 * struct [PointF](../../../system.drawing/pointf/)
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* naamruimte [System.Drawing.Drawing2D](../../matrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

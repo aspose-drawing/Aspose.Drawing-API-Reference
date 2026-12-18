@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.MultiplyTransform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: LinearGradientBrush methode. Vermenigvuldigt deMatrix dat vertegenwoordigt de lokale geometrische transform hiervanLinearGradientBrush door de opgegevenMatrix door prepending de gespecificeerdeMatrix .
+title: "LinearGradientBrush.MultiplyTransform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "LinearGradientBrush methode. Vermenigvuldigt de Matrix die de lokale geometrische transformatie van deze LinearGradientBrush weergeeft met de opgegeven Matrix door de opgegeven Matrix vóór te plaatsen."
 type: docs
 weight: 100
 url: /nl/net/system.drawing.drawing2d/lineargradientbrush/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-Vermenigvuldigt deMatrix dat vertegenwoordigt de lokale geometrische transform hiervanLinearGradientBrush door de opgegevenMatrix door prepending de gespecificeerdeMatrix .
+Vermenigvuldigt de Matrix die de lokale geometrische transformatie van deze LinearGradientBrush vertegenwoordigt met de opgegeven Matrix door de opgegeven Matrix voor te voegen.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
@@ -16,20 +16,20 @@ public void MultiplyTransform(Matrix matrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | DeMatrix waarmee de geometrische transformatie moet worden vermenigvuldigd. |
+| matrix | Matrix | De Matrix waarmee de geometrische transformatie moet worden vermenigvuldigd. |
 
 ### Zie ook
 
 * class [Matrix](../../matrix/)
 * class [LinearGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-Vermenigvuldigt deMatrix dat vertegenwoordigt de lokale geometrische transform hiervanLinearGradientBrush door de opgegevenMatrix in de opgegeven volgorde.
+Vermenigvuldigt de Matrix die de lokale geometrische transformatie van deze LinearGradientBrush vertegenwoordigt met de opgegeven Matrix in de opgegeven volgorde.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
@@ -37,15 +37,15 @@ public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | DeMatrix waarmee de geometrische transformatie moet worden vermenigvuldigd. |
-| order | MatrixOrder | AMatrixOrder dat specificeert in welke volgorde de twee matrices moeten worden vermenigvuldigd. |
+| matrix | Matrix | De Matrix waarmee de geometrische transformatie moet worden vermenigvuldigd. |
+| volgorde | MatrixOrder | Een MatrixOrder die aangeeft in welke volgorde de twee matrices moeten worden vermenigvuldigd. |
 
 ### Zie ook
 
 * class [Matrix](../../matrix/)
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Matrix.TransformPoints
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Matrix methode. Past de geometrische transformatie toe die hierdoor wordt weergegevenMatrix naar een gespecificeerde reeks punten.
+title: "Matrix.TransformPoints"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Matrix-methode. Past de geometrische transformatie die door deze Matrix wordt vertegenwoordigd toe op een opgegeven array van punten."
 type: docs
 weight: 160
 url: /nl/net/system.drawing.drawing2d/matrix/transformpoints/
 ---
 ## TransformPoints(PointF[]) {#transformpoints}
 
-Past de geometrische transformatie toe die hierdoor wordt weergegevenMatrix naar een gespecificeerde reeks punten.
+Past de geometrische transformatie die door deze Matrix wordt vertegenwoordigd toe op een opgegeven reeks punten.
 
 ```csharp
 public void TransformPoints(PointF[] pts)
@@ -16,20 +16,20 @@ public void TransformPoints(PointF[] pts)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pts | PointF[] | Een reeks vanPointF structuren die de te transformeren punten vertegenwoordigen. |
+| pts | PointF[] | Een array van PointF-structuren die de te transformeren punten vertegenwoordigt. |
 
 ### Zie ook
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* naamruimte [System.Drawing.Drawing2D](../../matrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TransformPoints(Point[]) {#transformpoints_1}
 
-Past de geometrische transformatie toe die hierdoor wordt weergegevenMatrix naar een gespecificeerde reeks punten.
+Past de geometrische transformatie die door deze Matrix wordt vertegenwoordigd toe op een opgegeven reeks punten.
 
 ```csharp
 public void TransformPoints(Point[] pts)
@@ -37,13 +37,13 @@ public void TransformPoints(Point[] pts)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pts | Point[] | Een reeks vanPoint structuren die de te transformeren punten vertegenwoordigen. |
+| pts | Point[] | Een array van Point-structuren die de te transformeren punten vertegenwoordigt. |
 
 ### Zie ook
 
 * struct [Point](../../../system.drawing/point/)
 * class [Matrix](../)
-* naamruimte [System.Drawing.Drawing2D](../../matrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

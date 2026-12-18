@@ -1,34 +1,34 @@
 ---
-title: Font.GetHeight
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font methode. Geeft als resultaat de regelafstand in pixels van dit lettertype.
+title: "Font.GetHeight"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font-methode. Retourneert de regelafstand in pixels van dit lettertype."
 type: docs
 weight: 220
 url: /nl/net/system.drawing/font/getheight/
 ---
 ## GetHeight() {#getheight}
 
-Geeft als resultaat de regelafstand, in pixels, van dit lettertype.
+Retourneert de regelafstand, in pixels, van dit font.
 
 ```csharp
 public float GetHeight()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 De regelafstand, in pixels, van dit lettertype.
 
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetHeight(Graphics) {#getheight_2}
 
-Retourneert de regelafstand, in de huidige eenheid van een opgegevenGraphics , van dit lettertype.
+Geeft de regelafstand, in de huidige eenheid van een opgegeven Graphics, van dit lettertype terug.
 
 ```csharp
 public float GetHeight(Graphics graphics)
@@ -36,9 +36,9 @@ public float GetHeight(Graphics graphics)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| graphics | Graphics | AGraphics die de verticale resolutie, in dots per inch, van het weergaveapparaat bevat, evenals instellingen voor pagina-eenheid en paginaschaal. |
+| graphics | Graphics | Een Graphics-object dat de verticale resolutie, in dots per inch, van het weergaveapparaat bevat, evenals instellingen voor paginabron en paginaverschaling. |
 
-### Winstwaarde
+### Retourwaarde
 
 De regelafstand, in pixels, van dit lettertype.
 
@@ -46,14 +46,14 @@ De regelafstand, in pixels, van dit lettertype.
 
 * class [Graphics](../../graphics/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetHeight(float) {#getheight_1}
 
-Geeft de hoogte in pixels hiervan terugFontwanneer getekend naar een apparaat met de opgegeven verticale resolutie.
+Geeft de hoogte, in pixels, van dit Lettertype terug wanneer het wordt getekend op een apparaat met de opgegeven verticale resolutie.
 
 ```csharp
 public float GetHeight(float dpi)
@@ -61,16 +61,16 @@ public float GetHeight(float dpi)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dpi | Single | De verticale resolutie, in dots per inch, gebruikt om de hoogte van het lettertype te berekenen. |
+| dpi | Single | De verticale resolutie, in dots per inch, die wordt gebruikt om de hoogte van het lettertype te berekenen. |
 
-### Winstwaarde
+### Retourwaarde
 
-De hoogte, in pixels, hiervanFont.
+De hoogte, in pixels, van dit lettertype.
 
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

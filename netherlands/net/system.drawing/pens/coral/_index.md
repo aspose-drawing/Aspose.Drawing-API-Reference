@@ -1,28 +1,28 @@
 ---
-title: Pens.Coral
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het koraalPen .
+title: "Pens.Coral"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens property. Haalt de koraalrode Pen op"
 type: docs
 weight: 170
 url: /nl/net/system.drawing/pens/coral/
 ---
 ## Pens.Coral property
 
-Krijgt het koraalPen .
+Haalt de coral Pen op.
 
 ```csharp
 public static Pen Coral { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het koraalPen .
+De koraalrode Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

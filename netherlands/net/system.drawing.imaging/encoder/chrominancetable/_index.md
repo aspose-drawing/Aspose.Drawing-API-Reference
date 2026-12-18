@@ -1,14 +1,14 @@
 ---
-title: Encoder.ChrominanceTable
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Encoder veld. EenEncoder object dat is geïnitialiseerd met de wereldwijd unieke identifier voor de chrominantietabelparametercategorie.
+title: "Encoder.ChrominanceTable"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Encoder-veld. Een Encoder-object dat wordt geïnitialiseerd met de wereldwijd unieke identifier voor de chrominantietabel-parametercategorie."
 type: docs
 weight: 20
 url: /nl/net/system.drawing.imaging/encoder/chrominancetable/
 ---
 ## Encoder.ChrominanceTable field
 
-EenEncoder object dat is geïnitialiseerd met de wereldwijd unieke identifier voor de chrominantietabelparametercategorie.
+Een Encoder-object dat wordt geïnitialiseerd met de wereldwijd unieke identifier voor de chrominantietabel-parametercategorie.
 
 ```csharp
 public static readonly Encoder ChrominanceTable;
@@ -17,7 +17,7 @@ public static readonly Encoder ChrominanceTable;
 ### Zie ook
 
 * class [Encoder](../)
-* naamruimte [System.Drawing.Imaging](../../encoder/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.FocusScales
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush eigendom. Haalt of stelt het focuspunt in voor de gradiëntdaling.
+title: "PathGradientBrush.FocusScales"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush eigenschap. Haalt het focuspunt op of stelt dit in voor de afname van de gradiënt"
 type: docs
 weight: 50
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/focusscales/
 ---
 ## PathGradientBrush.FocusScales property
 
-Haalt of stelt het focuspunt in voor de gradiëntdaling.
+Haalt of stelt het focuspunt voor de verloopafname in.
 
 ```csharp
 public PointF FocusScales { get; set; }
@@ -18,7 +18,7 @@ public PointF FocusScales { get; set; }
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

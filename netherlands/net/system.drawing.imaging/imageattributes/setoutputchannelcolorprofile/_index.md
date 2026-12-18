@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetOutputChannelColorProfile
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageAttributes methode. Stelt het kleurprofielbestand van het uitvoerkanaal in voor de standaardcategorie.
+title: "ImageAttributes.SetOutputChannelColorProfile"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageAttributes method. Stelt het kleurprofielbestand voor het uitgangskanaal in voor de standaardcategorie"
 type: docs
 weight: 210
 url: /nl/net/system.drawing.imaging/imageattributes/setoutputchannelcolorprofile/
@@ -16,13 +16,13 @@ public void SetOutputChannelColorProfile(string colorProfileFilename)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| colorProfileFilename | String | De padnaam van een kleurprofielbestand. Als het kleurprofielbestand zich in de map %SystemRoot%\System32\Spool\Drivers\Color bevindt, kan deze parameter de bestandsnaam zijn. Anders moet deze parameter de volledig gekwalificeerde padnaam zijn. |
+| colorProfileFilename | String | De padnaam van een kleurprofielbestand. Als het kleurprofielbestand zich bevindt in de %SystemRoot%\\System32\\Spool\\Drivers\\Color map, kan deze parameter de bestandsnaam zijn. Anders moet deze parameter de volledig gekwalificeerde padnaam zijn. |
 
 ### Zie ook
 
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -36,14 +36,14 @@ public void SetOutputChannelColorProfile(string colorProfileFilename, ColorAdjus
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| colorProfileFilename | String | De padnaam van een kleurprofielbestand. Als het kleurprofielbestand zich in de map %SystemRoot%\System32\Spool\Drivers\Color bevindt, kan deze parameter de bestandsnaam zijn. Anders moet deze parameter de volledig gekwalificeerde padnaam zijn. |
-| type | ColorAdjustType | Een onderdeel vanColorAdjustType dat specificeert de categorie waarvoor het kleurprofielbestand van het uitvoerkanaal is ingesteld. |
+| colorProfileFilename | String | De padnaam van een kleurprofielbestand. Als het kleurprofielbestand zich bevindt in de %SystemRoot%\\System32\\Spool\\Drivers\\Color map, kan deze parameter de bestandsnaam zijn. Anders moet deze parameter de volledig gekwalificeerde padnaam zijn. |
+| type | ColorAdjustType | Een element van ColorAdjustType dat de categorie specificeert waarvoor het kleurprofielbestand voor het uitgangskanaal is ingesteld. |
 
 ### Zie ook
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pen.Alignment
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Haalt of stelt de uitlijning hiervoor inPen .
+title: "Pen.Alignment"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt de uitlijning op of stelt deze in voor deze Pen."
 type: docs
 weight: 20
 url: /nl/net/system.drawing/pen/alignment/
 ---
 ## Pen.Alignment property
 
-Haalt of stelt de uitlijning hiervoor inPen .
+Haalt op of stelt de uitlijning in voor deze Pen.
 
 ```csharp
 public PenAlignment Alignment { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-APenAlignment dat vertegenwoordigt de uitlijning hiervoorPen.
+Een PenAlignment die de uitlijning voor deze Pen vertegenwoordigt.
 
 ### Zie ook
 
 * enum [PenAlignment](../../../system.drawing.drawing2d/penalignment/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

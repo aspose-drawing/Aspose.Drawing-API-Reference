@@ -1,28 +1,28 @@
 ---
-title: Pens.Navy
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de marinePen .
+title: "Pens.Navy"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de marine Pen op"
 type: docs
 weight: 960
 url: /nl/net/system.drawing/pens/navy/
 ---
 ## Pens.Navy property
 
-Krijgt de marinePen .
+Haalt de marineblauw Pen.
 
 ```csharp
 public static Pen Navy { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De marinePen .
+De marine Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

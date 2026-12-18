@@ -1,14 +1,14 @@
 ---
-title: Size.op_Division
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size methode. DeeltSize bij eenInt32 producerenSize .
+title: "Size.op_Division"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-methode. Deelt Size door een Int32 en produceert Size"
 type: docs
 weight: 150
 url: /nl/net/system.drawing/size/op_division/
 ---
 ## operator / {#op_division}
 
-Deelt[`Size`](../) bij eenInt32 produceren[`Size`](../) .
+Deelt [`Size`](../) door een Int32 en produceert [`Size`](../).
 
 ```csharp
 public static Size operator /(Size left, int right)
@@ -16,24 +16,24 @@ public static Size operator /(Size left, int right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Size | Soort dividend[`Size`](../). |
-| right | Int32 | Deler van typeInt32. |
+| left | Size | Dividend van type [`Size`](../). |
+| rechts | Int32 | Divisor van type Int32. |
 
-### Winstwaarde
+### Retourwaarde
 
-Resultaat van type[`Size`](../).
+Resultaat van type [`Size`](../).
 
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator / {#op_division_1}
 
-Deelt[`Size`](../) door eenSingle produceren[`SizeF`](../../sizef/) .
+Deelt [`Size`](../) door een Single en produceert [`SizeF`](../../sizef/).
 
 ```csharp
 public static SizeF operator /(Size left, float right)
@@ -41,18 +41,18 @@ public static SizeF operator /(Size left, float right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Size | Soort dividend[`Size`](../). |
-| right | Single | Deler van typeInt32. |
+| left | Size | Dividend van type [`Size`](../). |
+| rechts | Single | Divisor van type Int32. |
 
-### Winstwaarde
+### Retourwaarde
 
-Resultaat van type[`SizeF`](../../sizef/).
+Resultaat van type [`SizeF`](../../sizef/).
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

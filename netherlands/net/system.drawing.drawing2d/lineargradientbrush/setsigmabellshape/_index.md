@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.SetSigmaBellShape
-second_title: Aspose.Drawing voor .NET API-referentie
-description: LinearGradientBrush methode. Creëert een gradiëntdaling op basis van een klokvormige curve.
+title: "LinearGradientBrush.SetSigmaBellShape"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "LinearGradientBrush methode. Creëert een gradiëntafname gebaseerd op een klokvormige curve."
 type: docs
 weight: 150
 url: /nl/net/system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/
 ---
 ## SetSigmaBellShape(float) {#setsigmabellshape}
 
-Creëert een gradiëntdaling op basis van een klokvormige curve.
+Creëert een gradientafname op basis van een klokvormige curve.
 
 ```csharp
 public void SetSigmaBellShape(float focus)
@@ -16,19 +16,19 @@ public void SetSigmaBellShape(float focus)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| focus | Single | Een waarde van 0 tot en met 1 die het midden van de gradient specificeert (het punt waar de beginkleur en de eindkleur gelijkmatig overvloeien). |
+| focus | Single | Een waarde van 0 tot 1 die het midden van de gradiënt specificeert (het punt waar de startkleur en eindkleur gelijkmatig worden gemengd). |
 
 ### Zie ook
 
 * class [LinearGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetSigmaBellShape(float, float) {#setsigmabellshape_1}
 
-Creëert een gradiëntdaling op basis van een klokvormige curve.
+Creëert een gradientafname op basis van een klokvormige curve.
 
 ```csharp
 public void SetSigmaBellShape(float focus, float scale)
@@ -36,13 +36,13 @@ public void SetSigmaBellShape(float focus, float scale)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| focus | Single | Een waarde van 0 tot en met 1 die het midden van het verloop specificeert (het punt waar het verloop alleen uit de eindkleur bestaat). |
-| scale | Single | Een waarde van 0 tot en met 1 die aangeeft hoe snel de kleuren vallen van de*focus*. |
+| focus | Single | Een waarde van 0 tot 1 die het midden van de gradiënt specificeert (het punt waarop de gradiënt alleen uit de eindkleur bestaat). |
+| schaal | Single | Een waarde van 0 tot 1 die aangeeft hoe snel de kleuren afnemen vanaf de *focus*. |
 
 ### Zie ook
 
 * class [LinearGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Class PrintDocument
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Printing.PrintDocument klas. Definieert een herbruikbaar object dat uitvoer naar een printer stuurt bij het afdrukken vanuit een Windows Formstoepassing.
+title: "Klasse PrintDocument"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Printing.PrintDocument klasse. Definieert een herbruikbaar object dat uitvoer naar een printer stuurt bij het afdrukken vanuit een Windows Forms‑toepassing."
 type: docs
-weight: 970
+weight: 930
 url: /nl/net/system.drawing.printing/printdocument/
 ---
 ## PrintDocument class
 
-Definieert een herbruikbaar object dat uitvoer naar een printer stuurt bij het afdrukken vanuit een Windows Forms-toepassing.
+Definieert een herbruikbaar object dat output naar een printer stuurt bij het afdrukken vanuit een Windows Forms‑applicatie.
 
 ```csharp
 public class PrintDocument : Component
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PrintDocument](printdocument/)() | De standaard constructeur. |
+| [PrintDocument](printdocument/)() | De standaardconstructor. |
 
-### Opmerkingen
+## Opmerkingen
 
-Nog niet geimplementeerd. Elke oproep zal een verhogenNotImplementedException.
+Nog niet geïmplementeerd. Elke oproep zal een NotImplementedException veroorzaken.
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Printing](../../system.drawing.printing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RectangleF.op_Inequality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF methode. Test of tweeRectangleF structuren verschillen in locatie of grootte.
+title: "RectangleF.op_Inequality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-methode. Test of twee RectangleF-structuren verschillen in locatie of grootte."
 type: docs
 weight: 260
 url: /nl/net/system.drawing/rectanglef/op_inequality/
 ---
 ## RectangleF Inequality operator
 
-Test of tweeRectangleF structuren verschillen in locatie of grootte.
+Test of twee RectangleF-structuren verschillen in locatie of grootte.
 
 ```csharp
 public static bool operator !=(RectangleF left, RectangleF right)
@@ -16,17 +16,17 @@ public static bool operator !=(RectangleF left, RectangleF right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | RectangleF | DeRectangleFstructuur die zich links van de ongelijkheidsoperator bevindt. |
-| right | RectangleF | DeRectangleF structuur die zich rechts van de ongelijkheidsoperator bevindt. |
+| links | RectangleF | De RectangleF-structuur die zich links van de ongelijkheidsoperator bevindt. |
+| rechts | RectangleF | De RectangleF-structuur die zich rechts van de ongelijkheidsoperator bevindt. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze operator retourneert true als een van deX ,Y , Width , ofHeighteigenschappen van de tweeRectangle structuren zijn ongelijk; anders vals.
+Deze operator geeft true terug als een van de X-, Y-, Width- of Height-eigenschappen van de twee Rectangle-structuren ongelijk zijn; anders false.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

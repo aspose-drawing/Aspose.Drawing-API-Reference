@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Inflate
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF methode. Creëert en retourneert een opgeblazen kopie van het gespecificeerdeRectangleF structure. De kopie wordt opgeblazen met de opgegeven hoeveelheid. De oorspronkelijke rechthoek blijft ongewijzigd.
+title: "RectangleF.Inflate"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-methode. Maakt en retourneert een opgeblazen kopie van de opgegeven RectangleF-structuur. De kopie wordt opgeblazen met de opgegeven hoeveelheid. De oorspronkelijke rechthoek blijft ongewijzigd."
 type: docs
 weight: 40
 url: /nl/net/system.drawing/rectanglef/inflate/
 ---
 ## Inflate(RectangleF, float, float)
 
-Creëert en retourneert een opgeblazen kopie van het gespecificeerdeRectangleF structure. De kopie wordt opgeblazen met de opgegeven hoeveelheid. De oorspronkelijke rechthoek blijft ongewijzigd.
+Maakt en retourneert een opgeblazen kopie van de opgegeven RectangleF‑structuur. De kopie wordt opgeblazen met de opgegeven hoeveelheid. De oorspronkelijke rechthoek blijft ongewijzigd.
 
 ```csharp
 public static RectangleF Inflate(RectangleF rect, float x, float y)
@@ -16,25 +16,25 @@ public static RectangleF Inflate(RectangleF rect, float x, float y)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | RectangleF | DeRectangleF te kopiëren. Deze rechthoek wordt niet gewijzigd. |
-| x | Single | De hoeveelheid waarmee de kopie van de rechthoek horizontaal wordt opgeblazen. |
+| rect | RectangleF | De te kopiëren RectangleF. Deze rechthoek wordt niet gewijzigd. |
+| x | Single | De hoeveelheid om de kopie van de rechthoek horizontaal op te blazen. |
 | y | Single | De hoeveelheid om de kopie van de rechthoek verticaal op te blazen. |
 
-### Winstwaarde
+### Retourwaarde
 
-De opgeblazenRectangleF.
+De opgeblazen RectangleF.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(float, float) {#inflate}
 
-Blaast dit opRectangleF structuur met het opgegeven bedrag.
+Blazen deze RectangleF‑structuur op met de opgegeven hoeveelheid.
 
 ```csharp
 public void Inflate(float x, float y)
@@ -42,20 +42,20 @@ public void Inflate(float x, float y)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| x | Single | Het bedrag om dit op te blazenRectangleF horizontaal structureren. |
-| y | Single | Het bedrag om dit op te blazenRectangleF verticaal structureren. |
+| x | Single | De hoeveelheid om deze RectangleF-structuur horizontaal op te blazen. |
+| y | Single | De hoeveelheid om deze RectangleF-structuur verticaal op te blazen. |
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(SizeF) {#inflate_1}
 
-Blaast dit opRectangleF met het opgegeven bedrag.
+Blazen deze RectangleF op met de opgegeven hoeveelheid.
 
 ```csharp
 public void Inflate(SizeF size)
@@ -63,13 +63,13 @@ public void Inflate(SizeF size)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| size | SizeF | Het bedrag om deze rechthoek op te blazen. |
+| size | SizeF | De hoeveelheid om deze rechthoek op te blazen. |
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

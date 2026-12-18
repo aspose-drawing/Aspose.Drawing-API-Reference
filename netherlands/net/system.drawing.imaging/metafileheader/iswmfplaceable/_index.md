@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsWmfPlaceable
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetafileHeader methode. Retourneert een waarde die aangeeft of de gekoppeldeMetafileis in het door Windows plaatsbare metabestandsformaat.
+title: "MetafileHeader.IsWmfPlaceable"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetafileHeader-methode. Retourneert een waarde die aangeeft of de bijbehorende Metafile zich in het Windows-plaatsbare metafile-formaat bevindt"
 type: docs
 weight: 180
 url: /nl/net/system.drawing.imaging/metafileheader/iswmfplaceable/
 ---
 ## MetafileHeader.IsWmfPlaceable method
 
-Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../../metafile/)is in het door Windows plaatsbare metabestandsformaat.
+Retourneert een waarde die aangeeft of de bijbehorende [`Metafile`](../../metafile/) zich in het Windows-plaatsbare metafile-formaat bevindt.
 
 ```csharp
 public bool IsWmfPlaceable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-True als de geassocieerde[`Metafile`](../../metafile/) is in het door Windows plaatsbare metabestandsformaat; anders, vals.
+True als de bijbehorende [`Metafile`](../../metafile/) zich in het Windows-plaatsbare metafile-formaat bevindt; anders false.
 
 ### Zie ook
 
 * class [MetafileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metafileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

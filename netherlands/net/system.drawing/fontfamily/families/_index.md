@@ -1,27 +1,27 @@
 ---
-title: FontFamily.Families
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily eigendom. Haalt een array op die alleFontFamily objecten die zijn gekoppeld aan de huidige grafische context.
+title: "`FontFamily.Families`"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-eigenschap. Haalt een array op die alle FontFamily-objecten bevat die zijn gekoppeld aan de huidige grafische context."
 type: docs
 weight: 150
 url: /nl/net/system.drawing/fontfamily/families/
 ---
 ## FontFamily.Families property
 
-Haalt een array op die alleFontFamily objecten die zijn gekoppeld aan de huidige grafische context.
+Haalt een array op die alle FontFamily-objecten bevat die zijn gekoppeld aan de huidige grafische context.
 
 ```csharp
 public static FontFamily[] Families { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een reeks vanFontFamily objecten die zijn gekoppeld aan de huidige grafische context.
+Een array van FontFamily-objecten die zijn gekoppeld aan de huidige grafische context.
 
 ### Zie ook
 
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

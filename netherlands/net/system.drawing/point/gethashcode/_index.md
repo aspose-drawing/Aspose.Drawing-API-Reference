@@ -1,27 +1,27 @@
 ---
-title: Point.GetHashCode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Point methode. Retourneert hiervoor een hashcodePoint .
+title: "Point.GetHashCode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Point-methode. Retourneert een hashcode voor dit Point"
 type: docs
 weight: 120
 url: /nl/net/system.drawing/point/gethashcode/
 ---
 ## Point.GetHashCode method
 
-Retourneert hiervoor een hash-codePoint .
+Retourneert een hashcode voor dit Point.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een geheel getal dat hiervoor een hash-waarde specificeertPoint .
+Een geheel getal dat een hashwaarde voor dit Point specificeert.
 
 ### Zie ook
 
 * struct [Point](../)
-* naamruimte [System.Drawing](../../point/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

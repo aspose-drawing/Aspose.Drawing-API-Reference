@@ -1,14 +1,14 @@
 ---
-title: Point.op_Equality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Point methode. Vergelijkt er tweePoint objects. Het resultaat geeft aan of de waarden van deX EnY properties van de tweePoint objecten zijn gelijk.
+title: "Point.op_Equality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Point-methode. Vergelijkt twee Point-objecten. Het resultaat geeft aan of de waarden van de X- en Y-eigenschappen van de twee Point-objecten gelijk zijn"
 type: docs
 weight: 160
 url: /nl/net/system.drawing/point/op_equality/
 ---
 ## Point Equality operator
 
-Vergelijkt er tweePoint objects. Het resultaat geeft aan of de waarden van deX EnY properties van de tweePoint objecten zijn gelijk.
+Vergelijkt twee Point-objecten. Het resultaat geeft aan of de waarden van de X- en Y-eigenschappen van de twee Point-objecten gelijk zijn.
 
 ```csharp
 public static bool operator ==(Point left, Point right)
@@ -16,17 +16,17 @@ public static bool operator ==(Point left, Point right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Point | EerstPoint te vergelijken. |
-| right | Point | SecondePoint te vergelijken. |
+| links | Point | Eerste Point om te vergelijken. |
+| rechts | Point | Tweede Point om te vergelijken. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als deX EnY waarden van*left* En*right* zijn gelijk; anders, vals.
+waar als de X- en Y-waarden van *left* en *right* gelijk zijn; anders onwaar.
 
 ### Zie ook
 
 * struct [Point](../)
-* naamruimte [System.Drawing](../../point/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

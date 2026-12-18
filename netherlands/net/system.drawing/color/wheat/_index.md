@@ -1,27 +1,27 @@
 ---
-title: Color.Wheat
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFF5DEB3.
+title: "Color.Wheat"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFF5DEB3"
 type: docs
 weight: 1370
 url: /nl/net/system.drawing/color/wheat/
 ---
 ## Color.Wheat property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFF5DEB3.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFF5DEB3.
 
 ```csharp
 public static Color Wheat { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

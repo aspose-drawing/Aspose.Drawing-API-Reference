@@ -1,28 +1,28 @@
 ---
-title: Pen.PenType
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Krijgt de stijl van lijnen getekend met deze Pen.
+title: "Pen.PenType"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt de stijl van lijnen op die met deze Pen worden getekend"
 type: docs
 weight: 150
 url: /nl/net/system.drawing/pen/pentype/
 ---
 ## Pen.PenType property
 
-Krijgt de stijl van lijnen getekend met deze Pen.
+Haalt de stijl op van lijnen die met deze Pen worden getekend.
 
 ```csharp
 public PenType PenType { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EEN`PenType` opsomming die de stijl specificeert van lijnen die hiermee worden getekend[`Pen`](../) .
+Een `PenType`-enumeratie die de stijl van lijnen specificeert die met deze [`Pen`](../) worden getekend.
 
 ### Zie ook
 
 * enum [PenType](../../../system.drawing.drawing2d/pentype/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

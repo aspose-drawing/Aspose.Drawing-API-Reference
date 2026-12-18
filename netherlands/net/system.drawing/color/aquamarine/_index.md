@@ -1,27 +1,27 @@
 ---
-title: Color.Aquamarine
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF7FFFD4.
+title: "Color.Aquamarine"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF7FFFD4"
 type: docs
 weight: 40
 url: /nl/net/system.drawing/color/aquamarine/
 ---
 ## Color.Aquamarine property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF7FFFD4.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF7FFFD4.
 
 ```csharp
 public static Color Aquamarine { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

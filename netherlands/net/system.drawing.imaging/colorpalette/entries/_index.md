@@ -1,28 +1,28 @@
 ---
-title: ColorPalette.Entries
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorPalette eigendom. Krijgt een array vanColor structuren.
+title: "ColorPalette.Entries"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorPalette-eigenschap. Haalt een array op van Color-structuren"
 type: docs
 weight: 10
 url: /nl/net/system.drawing.imaging/colorpalette/entries/
 ---
 ## ColorPalette.Entries property
 
-Krijgt een array vanColor structuren.
+Haalt een array van Color-structuren op.
 
 ```csharp
 public Color[] Entries { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De reeks vanColor structuren waaruit dit bestaatColorPalette.
+De array van Color-structuren die deze ColorPalette vormen.
 
 ### Zie ook
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorPalette](../)
-* naamruimte [System.Drawing.Imaging](../../colorpalette/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colorpalette/)
+* assembly [Aspose.Drawing](../../../)
 
 

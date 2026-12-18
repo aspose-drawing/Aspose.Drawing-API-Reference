@@ -1,27 +1,27 @@
 ---
-title: RectangleF.GetHashCode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF methode. Retourneert een hashcode voor deze instantie.
+title: "RectangleF.GetHashCode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF‑methode. Retourneert een hashcode voor deze instantie"
 type: docs
 weight: 200
 url: /nl/net/system.drawing/rectanglef/gethashcode/
 ---
 ## RectangleF.GetHashCode method
 
-Retourneert een hash-code voor deze instantie.
+Retourneert een hash‑code voor deze instantie.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een hash-code voor deze instantie, geschikt voor gebruik in hash-algoritmen en datastructuren zoals een hash-tabel.
+Een hashcode voor deze instantie, geschikt voor gebruik in hash‑algoritmen en datastructuren zoals een hashtabel.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

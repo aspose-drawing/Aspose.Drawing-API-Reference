@@ -1,14 +1,14 @@
 ---
-title: PrinterSettings.PrinterSettings
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PrinterSettings constructeur. De standaard constructeur.
+title: "PrinterSettings.PrinterSettings"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PrinterSettings-constructor. De standaardconstructor"
 type: docs
 weight: 10
 url: /nl/net/system.drawing.printing/printersettings/printersettings/
 ---
 ## PrinterSettings constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public PrinterSettings()
@@ -17,7 +17,7 @@ public PrinterSettings()
 ### Zie ook
 
 * class [PrinterSettings](../)
-* naamruimte [System.Drawing.Printing](../../printersettings/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

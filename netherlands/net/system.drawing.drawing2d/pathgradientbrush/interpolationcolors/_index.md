@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.InterpolationColors
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush eigendom. Haalt of zet aColorBlenddat definieert een veelkleurig lineair verloop.
+title: "PathGradientBrush.InterpolationColors"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush-eigenschap. Haalt een ColorBlend op of stelt deze in die een meerkleurige lineaire verloop definieert."
 type: docs
 weight: 60
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/interpolationcolors/
 ---
 ## PathGradientBrush.InterpolationColors property
 
-Haalt of zet aColorBlenddat definieert een veelkleurig lineair verloop.
+Haalt een ColorBlend op of stelt deze in die een meerkleurige lineaire gradiënt definieert.
 
 ```csharp
 public ColorBlend InterpolationColors { get; set; }
@@ -18,7 +18,7 @@ public ColorBlend InterpolationColors { get; set; }
 
 * class [ColorBlend](../../colorblend/)
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

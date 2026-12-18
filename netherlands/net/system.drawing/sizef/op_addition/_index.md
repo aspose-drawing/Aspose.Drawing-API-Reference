@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Addition
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SizeF methode. Voegt de breedte en hoogte van één toeSizeF structuur aan de breedte en hoogte van een anderSizeF structuur.
+title: "SizeF.op_Addition"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SizeF-methode. Voegt de breedte en hoogte van één SizeF-structuur toe aan de breedte en hoogte van een andere SizeF-structuur"
 type: docs
 weight: 130
 url: /nl/net/system.drawing/sizef/op_addition/
 ---
 ## SizeF Addition operator
 
-Voegt de breedte en hoogte van één toeSizeF structuur aan de breedte en hoogte van een anderSizeF structuur.
+Voegt de breedte en hoogte van één SizeF-structuur toe aan de breedte en hoogte van een andere SizeF-structuur.
 
 ```csharp
 public static SizeF operator +(SizeF sz1, SizeF sz2)
@@ -16,17 +16,17 @@ public static SizeF operator +(SizeF sz1, SizeF sz2)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sz1 | SizeF | De eersteSizeF structuur toe te voegen. |
-| sz2 | SizeF | De secondeSizeF structuur toe te voegen. |
+| sz1 | SizeF | De eerste SizeF-structuur om toe te voegen. |
+| sz2 | SizeF | De tweede SizeF-structuur om toe te voegen. |
 
-### Winstwaarde
+### Retourwaarde
 
-EENSize structuur die het resultaat is van de optelbewerking.
+Een Size-structuur die het resultaat is van de optelling.
 
 ### Zie ook
 
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

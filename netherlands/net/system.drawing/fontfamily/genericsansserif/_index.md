@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GenericSansSerif
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily eigendom. Krijgt een generieke sans serifFontFamily object.
+title: "FontFamily.GenericSansSerif"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-eigenschap. Haalt een generiek sans-serif FontFamily-object op"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/fontfamily/genericsansserif/
 ---
 ## FontFamily.GenericSansSerif property
 
-Krijgt een generieke sans serifFontFamily object.
+Haalt een generiek sans serif FontFamily-object op.
 
 ```csharp
 public static FontFamily GenericSansSerif { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AFontFamily object dat een generiek schreefloos lettertype vertegenwoordigt.
+Een FontFamily-object dat een generiek sans-serif lettertype vertegenwoordigt.
 
 ### Zie ook
 
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

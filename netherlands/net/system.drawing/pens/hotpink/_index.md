@@ -1,28 +1,28 @@
 ---
-title: Pens.HotPink
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het hete rozePen .
+title: "Pens.HotPink"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de felroze Pen op"
 type: docs
 weight: 550
 url: /nl/net/system.drawing/pens/hotpink/
 ---
 ## Pens.HotPink property
 
-Krijgt het hete rozePen .
+Haalt de felroze Pen op.
 
 ```csharp
 public static Pen HotPink { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het hete rozePen .
+De felroze Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

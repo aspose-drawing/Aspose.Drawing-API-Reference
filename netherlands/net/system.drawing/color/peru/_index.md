@@ -1,27 +1,27 @@
 ---
-title: Color.Peru
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFCD853F.
+title: "Color.Peru"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFCD853F"
 type: docs
 weight: 1090
 url: /nl/net/system.drawing/color/peru/
 ---
 ## Color.Peru property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFCD853F.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFCD853F.
 
 ```csharp
 public static Color Peru { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

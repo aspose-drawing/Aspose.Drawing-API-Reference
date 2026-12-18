@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Type
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PropertyItem eigendom. Haalt of stelt een geheel getal in dat het type gegevens in deValue eigendom.
+title: "PropertyItem.Type"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PropertyItem-eigenschap. Haalt een geheel getal op dat het type gegevens definieert dat in de Value-eigenschap zit of stelt dit in."
 type: docs
 weight: 30
 url: /nl/net/system.drawing.imaging/propertyitem/type/
 ---
 ## PropertyItem.Type property
 
-Haalt of stelt een geheel getal in dat het type gegevens in de[`Value`](../value/) eigendom.
+Haalt een geheel getal op dat het type gegevens definieert dat in de [`Value`](../value/) eigenschap zit of stelt dit in.
 
 ```csharp
 public short Type { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een geheel getal dat het type gegevens definieert dat is opgenomen in[`Value`](../value/) .
+Een geheel getal dat het type gegevens definieert dat in [`Value`](../value/) zit.
 
 ### Zie ook
 
 * class [PropertyItem](../)
-* naamruimte [System.Drawing.Imaging](../../propertyitem/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

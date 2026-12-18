@@ -1,28 +1,28 @@
 ---
-title: Pens.Violet
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het viooltjePen .
+title: "Pens.Violet"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de violetkleurige Pen op"
 type: docs
 weight: 1360
 url: /nl/net/system.drawing/pens/violet/
 ---
 ## Pens.Violet property
 
-Krijgt het viooltjePen .
+Haalt de violet Pen.
 
 ```csharp
 public static Pen Violet { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het viooltjePen .
+De violetkleurige Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Left
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF eigendom. Haalt de xcoördinaat op van de linkerrand van deze RectangleFstructuur.
+title: "RectangleF.Left"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-eigenschap. Haalt de x-coördinaat op van de linkerrand van deze RectangleF-structuur."
 type: docs
 weight: 100
 url: /nl/net/system.drawing/rectanglef/left/
 ---
 ## RectangleF.Left property
 
-Haalt de x-coördinaat op van de linkerrand van deze RectangleF-structuur.
+Haalt de x‑coördinaat op van de linkerrand van deze RectangleF‑structuur.
 
 ```csharp
 public float Left { get; }
@@ -17,7 +17,7 @@ public float Left { get; }
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

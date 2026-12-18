@@ -1,28 +1,28 @@
 ---
-title: Class StandardPrintController
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Printing.StandardPrintController klas. Specificeert een printcontroller die informatie naar een printer stuurt.
+title: "Klasse StandardPrintController"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Printing.StandardPrintController klasse. Specificeert een printcontroller die informatie naar een printer verzendt."
 type: docs
-weight: 1030
+weight: 990
 url: /nl/net/system.drawing.printing/standardprintcontroller/
 ---
 ## StandardPrintController class
 
-Specificeert een printcontroller die informatie naar een printer stuurt.
+Duidt een printcontroller aan die informatie naar een printer verzendt.
 
 ```csharp
 public class StandardPrintController
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [StandardPrintController](standardprintcontroller/)() | De standaard constructeur. |
+| [StandardPrintController](standardprintcontroller/)() | De standaardconstructor. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Printing](../../system.drawing.printing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

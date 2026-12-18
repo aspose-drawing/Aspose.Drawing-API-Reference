@@ -1,14 +1,14 @@
 ---
-title: Rectangle.FromLTRB
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Creëert eenRectangle structuur met de gespecificeerde randlocaties.
+title: "Rectangle.FromLTRB"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle-methode. Maakt een Rectangle-structuur met de opgegeven randlocaties."
 type: docs
 weight: 40
 url: /nl/net/system.drawing/rectangle/fromltrb/
 ---
 ## Rectangle.FromLTRB method
 
-Creëert eenRectangle structuur met de gespecificeerde randlocaties.
+Maakt een Rectangle-structuur met de opgegeven randlocaties.
 
 ```csharp
 public static Rectangle FromLTRB(int left, int top, int right, int bottom)
@@ -16,19 +16,19 @@ public static Rectangle FromLTRB(int left, int top, int right, int bottom)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Int32 | De x-coördinaat van de linkerbovenhoek hiervanRectangle structuur. |
-| top | Int32 | De y-coördinaat van de linkerbovenhoek hiervanRectangle structuur. |
-| right | Int32 | De x-coördinaat van de rechter benedenhoek hiervanRectangle structuur. |
-| bottom | Int32 | De y-coördinaat van de rechter benedenhoek hiervanRectangle structuur. |
+| links | Int32 | De x-coördinaat van de linkerbovenhoek van deze Rectangle-structuur. |
+| boven | Int32 | De y-coördinaat van de linkerbovenhoek van deze Rectangle-structuur. |
+| rechts | Int32 | De x-coördinaat van de rechteronderhoek van deze Rectangle-structuur. |
+| onder | Int32 | De y-coördinaat van de rechteronderhoek van deze Rectangle-structuur. |
 
-### Winstwaarde
+### Retourwaarde
 
-De nieuweRectangle die deze methode creëert.
+De nieuwe Rectangle die deze methode maakt.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Bitmap.RemovePropertyItem
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap methode. Hiermee verwijdert u het opgegeven eigenschapsitemImage .
+title: "Bitmap.RemovePropertyItem"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap-methode. Verwijdert het opgegeven eigenschapselement uit deze afbeelding"
 type: docs
 weight: 160
 url: /nl/net/system.drawing/bitmap/removepropertyitem/
 ---
 ## Bitmap.RemovePropertyItem method
 
-Hiermee verwijdert u het opgegeven eigenschapsitemImage .
+Verwijdert het opgegeven eigenschapitem uit deze Image.
 
 ```csharp
 public override void RemovePropertyItem(int propid)
@@ -16,12 +16,12 @@ public override void RemovePropertyItem(int propid)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| propid | Int32 | De ID van het eigenschapsitem dat moet worden verwijderd. |
+| propid | Int32 | De ID van het eigenschap-item om te verwijderen. |
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

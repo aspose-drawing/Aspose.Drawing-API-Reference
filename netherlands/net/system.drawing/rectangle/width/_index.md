@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Width
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle eigendom. Hiermee wordt de breedte van deze rechthoekstructuur opgehaald of ingesteld.
+title: "Rectangle.Width"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle eigenschap. Haalt de breedte op of stelt de breedte in van deze Rectangle-structuur"
 type: docs
 weight: 180
 url: /nl/net/system.drawing/rectangle/width/
 ---
 ## Rectangle.Width property
 
-Hiermee wordt de breedte van deze rechthoekstructuur opgehaald of ingesteld.
+Haalt de breedte van deze Rectangle-structuur op of stelt deze in.
 
 ```csharp
 public int Width { get; set; }
@@ -17,7 +17,7 @@ public int Width { get; set; }
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Transparent
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de transparantPen .
+title: "Pens.Transparent"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de transparante Pen op"
 type: docs
 weight: 1340
 url: /nl/net/system.drawing/pens/transparent/
 ---
 ## Pens.Transparent property
 
-Krijgt de transparantPen .
+Haalt de transparant Pen.
 
 ```csharp
 public static Pen Transparent { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De transparantePen .
+De transparante Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

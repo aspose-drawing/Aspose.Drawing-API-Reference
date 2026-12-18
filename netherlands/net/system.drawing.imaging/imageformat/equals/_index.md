@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Equals
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageFormat methode. Retourneert een waarde die aangeeft of het opgegeven object eenImageFormat object dat hieraan equivalent isImageFormat object.
+title: "ImageFormat.Equals"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageFormat methode. Retourneert een waarde die aangeeft of het opgegeven object een ImageFormat-object is dat gelijk is aan dit ImageFormat-object"
 type: docs
 weight: 130
 url: /nl/net/system.drawing.imaging/imageformat/equals/
 ---
 ## ImageFormat.Equals method
 
-Retourneert een waarde die aangeeft of het opgegeven object eenImageFormat object dat hieraan equivalent isImageFormat object.
+Retourneert een waarde die aangeeft of het opgegeven object een ImageFormat-object is dat gelijkwaardig is aan dit ImageFormat-object.
 
 ```csharp
 public override bool Equals(object o)
@@ -18,14 +18,14 @@ public override bool Equals(object o)
 | --- | --- | --- |
 | o | Object | Het object om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als*o* is eenImageFormat object dat hieraan equivalent isImageFormat voorwerp; anders, vals.
+true als *o* een ImageFormat-object is dat gelijk is aan dit ImageFormat-object; anders false.
 
 ### Zie ook
 
 * class [ImageFormat](../)
-* naamruimte [System.Drawing.Imaging](../../imageformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

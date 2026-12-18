@@ -1,7 +1,7 @@
 ---
-title: PrintPageEventArgs.PageSettings
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PrintPageEventArgs eigendom. Haalt de paginainstellingen op voor de huidige pagina.
+title: "PrintPageEventArgs.PageSettings"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PrintPageEventArgs-eigenschap. Haalt de pagina-instellingen voor de huidige pagina op"
 type: docs
 weight: 40
 url: /nl/net/system.drawing.printing/printpageeventargs/pagesettings/
@@ -14,7 +14,7 @@ Haalt de pagina-instellingen op voor de huidige pagina.
 public PageSettings PageSettings { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 De pagina-instellingen voor de huidige pagina.
 
@@ -22,7 +22,7 @@ De pagina-instellingen voor de huidige pagina.
 
 * class [PageSettings](../../pagesettings/)
 * class [PrintPageEventArgs](../)
-* naamruimte [System.Drawing.Printing](../../printpageeventargs/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

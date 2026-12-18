@@ -1,27 +1,27 @@
 ---
-title: Icon.Width
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Icon eigendom. Krijgt de breedte hiervanIcon .
+title: "Icon.Width"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Icon-eigenschap. Haalt de breedte van dit Icon op"
 type: docs
 weight: 70
 url: /nl/net/system.drawing/icon/width/
 ---
 ## Icon.Width property
 
-Krijgt de breedte hiervanIcon .
+Haalt de breedte op van dit Icon.
 
 ```csharp
 public int Width { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De breedte hiervanIcon .
+De breedte van dit Icon.
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

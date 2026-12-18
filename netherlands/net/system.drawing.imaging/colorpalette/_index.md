@@ -1,14 +1,14 @@
 ---
-title: Class ColorPalette
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Imaging.ColorPalette klas. Definieert een reeks kleuren waaruit een kleurenpalet bestaat. De kleuren zijn 32bits ARGBkleuren. Niet overerfbaar.
+title: "Klasse ColorPalette"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Imaging.ColorPalette klasse. Definieert een array van kleuren die een kleurenpalet vormen. De kleuren zijn 32bit ARGB-kleuren. Niet erfbaar"
 type: docs
-weight: 660
+weight: 650
 url: /nl/net/system.drawing.imaging/colorpalette/
 ---
 ## ColorPalette class
 
-Definieert een reeks kleuren waaruit een kleurenpalet bestaat. De kleuren zijn 32-bits ARGB-kleuren. Niet overerfbaar.
+Definieert een array van kleuren die een kleurenpalet vormen. De kleuren zijn 32‑bit ARGB-kleuren. Niet erfbaar.
 
 ```csharp
 public sealed class ColorPalette
@@ -18,12 +18,12 @@ public sealed class ColorPalette
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Entries](../../system.drawing.imaging/colorpalette/entries/) { get; } | Krijgt een array vanColor structuren. |
-| [Flags](../../system.drawing.imaging/colorpalette/flags/) { get; } | Krijgt een waarde die aangeeft hoe de kleurinformatie in de reeks kleuren moet worden geïnterpreteerd. |
+| [Entries](../../system.drawing.imaging/colorpalette/entries/) { get; } | Haalt een array van Color-structuren op. |
+| [Flags](../../system.drawing.imaging/colorpalette/flags/) { get; } | Haalt een waarde op die aangeeft hoe de kleurinformatie in de array van kleuren moet worden geïnterpreteerd. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: PathData.Points
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathData eigendom. Haalt of stelt een array vanPointF structuren die de punten vertegenwoordigen waardoor het pad is geconstrueerd.
+title: "PathData.Points"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathData-eigenschap. Haalt op of stelt een array van PointF-structuren in die de punten vertegenwoordigen waarlangs het pad wordt opgebouwd."
 type: docs
 weight: 20
 url: /nl/net/system.drawing.drawing2d/pathdata/points/
 ---
 ## PathData.Points property
 
-Haalt of stelt een array vanPointF structuren die de punten vertegenwoordigen waardoor het pad is geconstrueerd.
+Geeft of stelt een array van PointF-structuren in die de punten vertegenwoordigt waarlangs het pad wordt opgebouwd.
 
 ```csharp
 public PointF[] Points { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-TEen array vanPointF objecten die de punten vertegenwoordigen waardoor het pad is geconstrueerd.
+TEen array van PointF-objecten die de punten vertegenwoordigen waarlangs het pad wordt opgebouwd.
 
 ### Zie ook
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathData](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathdata/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

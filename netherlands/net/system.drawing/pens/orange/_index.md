@@ -1,28 +1,28 @@
 ---
-title: Pens.Orange
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de sinaasappelPen .
+title: "Pens.Orange"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de orange Pen op"
 type: docs
 weight: 1000
 url: /nl/net/system.drawing/pens/orange/
 ---
 ## Pens.Orange property
 
-Krijgt de sinaasappelPen .
+Haalt de oranje Pen.
 
 ```csharp
 public static Pen Orange { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De sinaasappelPen .
+De orange Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

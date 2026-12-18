@@ -1,14 +1,14 @@
 ---
-title: Matrix.Translate
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Matrix methode. Past de gespecificeerde translatievector offsetX en offsetY toe op deze matrix door de translatievector vooraf te laten gaan.
+title: "Matrix.Translate"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Matrix-methode. Past de opgegeven translatievector offsetX en offsetY toe op deze Matrix door de translatievector voor te voegen."
 type: docs
 weight: 180
 url: /nl/net/system.drawing.drawing2d/matrix/translate/
 ---
 ## Translate(float, float) {#translate}
 
-Past de gespecificeerde translatievector (offsetX en offsetY) toe op deze matrix door de translatievector vooraf te laten gaan.
+Past de opgegeven translatievector (offsetX en offsetY) toe op deze Matrix door de translatievector voor te voegen.
 
 ```csharp
 public void Translate(float offsetX, float offsetY)
@@ -16,20 +16,20 @@ public void Translate(float offsetX, float offsetY)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| offsetX | Single | De x-waarde waarmee deze matrix moet worden vertaald. |
-| offsetY | Single | De y-waarde waarmee deze matrix moet worden vertaald. |
+| offsetX | Single | De x-waarde waarmee deze Matrix wordt getransleerd. |
+| offsetY | Single | De y-waarde waarmee deze Matrix wordt getransleerd. |
 
 ### Zie ook
 
 * class [Matrix](../)
-* naamruimte [System.Drawing.Drawing2D](../../matrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Translate(float, float, MatrixOrder) {#translate_1}
 
-Past de opgegeven translatievector toe op deze matrix in de opgegeven volgorde.
+Past de opgegeven translatievector toe op deze Matrix in de opgegeven volgorde.
 
 ```csharp
 public void Translate(float offsetX, float offsetY, MatrixOrder order)
@@ -37,15 +37,15 @@ public void Translate(float offsetX, float offsetY, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| offsetX | Single | De x-waarde waarmee deze matrix moet worden vertaald. |
-| offsetY | Single | De y-waarde waarmee deze matrix moet worden vertaald. |
-| order | MatrixOrder | Een MatrixOrder die de volgorde specificeert (toevoegen of toevoegen) waarin de vertaling wordt toegepast op deze Matrix. |
+| offsetX | Single | De x-waarde waarmee deze Matrix wordt getransleerd. |
+| offsetY | Single | De y-waarde waarmee deze Matrix wordt getransleerd. |
+| volgorde | MatrixOrder | Een MatrixOrder die de volgorde (append of prepend) specificeert waarin de translatie op deze Matrix wordt toegepast. |
 
 ### Zie ook
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* naamruimte [System.Drawing.Drawing2D](../../matrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

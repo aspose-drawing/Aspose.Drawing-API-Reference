@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.CenterColor
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush eigendom. Hiermee wordt de kleur in het midden van het padverloop opgehaald of ingesteld.
+title: "PathGradientBrush.CenterColor"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush-eigenschap. Haalt de kleur op of stelt deze in die zich in het midden van de padverloop bevindt."
 type: docs
 weight: 30
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/centercolor/
 ---
 ## PathGradientBrush.CenterColor property
 
-Hiermee wordt de kleur in het midden van het padverloop opgehaald of ingesteld.
+Haalt of stelt de kleur in het midden van de padverloop in.
 
 ```csharp
 public Color CenterColor { get; set; }
@@ -18,7 +18,7 @@ public Color CenterColor { get; set; }
 
 * struct [Color](../../../system.drawing/color/)
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

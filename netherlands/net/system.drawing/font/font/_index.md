@@ -1,14 +1,14 @@
 ---
-title: Font.Font
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font constructeur. Initialiseert een nieuw exemplaar van hetFont klasse gebruikt het opgegeven bestaandeFont EnFontStyle opsomming..
+title: "Font.Font"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font-constructor. Initialiseert een nieuw exemplaar van de Font-klasse die de opgegeven bestaande Font en FontStyle-enumeratie gebruikt"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/font/font/
 ---
 ## Font(Font, FontStyle) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse gebruikt het opgegeven bestaandeFont EnFontStyle opsomming..
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse die de opgegeven bestaande Font en FontStyle-enumeratie gebruikt..
 
 ```csharp
 public Font(Font prototype, FontStyle newStyle)
@@ -16,21 +16,21 @@ public Font(Font prototype, FontStyle newStyle)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| prototype | Font | Het bestaanFont waaruit het nieuwe ontstaatFont. |
-| newStyle | FontStyle | DeFontStyletoe te passen op het nieuweFont . Meerdere waarden van deFontStyle opsomming kan worden gecombineerd met de OR-operator. |
+| prototype | Lettertype | De bestaande Font waaruit de nieuwe Font moet worden gemaakt. |
+| newStyle | FontStyle | De FontStyle die op de nieuwe Font moet worden toegepast. Meerdere waarden van de FontStyle-enumeratie kunnen worden gecombineerd met de OR-operator. |
 
 ### Zie ook
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse.
 
 ```csharp
 public Font(FontFamily family, float emSize)
@@ -38,21 +38,21 @@ public Font(FontFamily family, float emSize)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| family | FontFamily | DeFontFamily van het nieuweFont. |
-| emSize | Single | De em-grootte, in punten, van het nieuwe lettertype. |
+| family | FontFamily | De FontFamily van de nieuwe Font. |
+| emSize | Single | De em-grootte, in punten, van het nieuwe font. |
 
 ### Zie ook
 
 * class [FontFamily](../../fontfamily/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met een opgegeven grootte en stijl..
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte en stijl..
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style)
@@ -60,23 +60,23 @@ public Font(FontFamily family, float emSize, FontStyle style)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| family | FontFamily | DeFontFamily van het nieuweFont. |
-| emSize | Single | De em-grootte, in punten, van het nieuwe lettertype. |
-| style | FontStyle | DeFontStyle van het nieuwe lettertype. |
+| family | FontFamily | De FontFamily van de nieuwe Font. |
+| emSize | Single | De em-grootte, in punten, van het nieuwe font. |
+| stijl | FontStyle | De FontStyle van het nieuwe font. |
 
 ### Zie ook
 
 * class [FontFamily](../../fontfamily/)
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit) {#constructor_3}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met een opgegeven grootte, stijl en eenheid.
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte, stijl en eenheid.
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit)
@@ -84,10 +84,10 @@ public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| family | FontFamily | DeFontFamily van het nieuweFont. |
-| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden gespecificeerd door de*unit* parameter. |
-| style | FontStyle | DeFontStyle van het nieuwe lettertype. |
-| unit | GraphicsUnit | DeGraphicsUnit van het nieuwe lettertype. |
+| family | FontFamily | De FontFamily van de nieuwe Font. |
+| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden die zijn opgegeven door de *unit* parameter. |
+| stijl | FontStyle | De FontStyle van het nieuwe font. |
+| unit | GraphicsUnit | De GraphicsUnit van het nieuwe lettertype. |
 
 ### Zie ook
 
@@ -95,14 +95,14 @@ public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit)
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte) {#constructor_4}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met een gespecificeerde grootte, stijl, eenheid en tekenset..
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte, stijl, eenheid en tekenset..
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
@@ -110,11 +110,11 @@ public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| family | FontFamily | DeFontFamily van het nieuweFont. |
-| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden gespecificeerd door de*unit* parameter. |
-| style | FontStyle | DeFontStyle van het nieuwe lettertype. |
-| unit | GraphicsUnit | DeGraphicsUnit van het nieuwe lettertype. |
-| gdiCharSet | Byte | GDI-tekenset om te gebruiken voor het nieuwe lettertype. |
+| family | FontFamily | De FontFamily van de nieuwe Font. |
+| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden die zijn opgegeven door de *unit* parameter. |
+| stijl | FontStyle | De FontStyle van het nieuwe font. |
+| unit | GraphicsUnit | De GraphicsUnit van het nieuwe lettertype. |
+| gdiCharSet | Byte | GDI-tekenset die moet worden gebruikt voor het nieuwe lettertype. |
 
 ### Zie ook
 
@@ -122,14 +122,14 @@ public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit,
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_5}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met een gespecificeerde grootte, stijl, eenheid en tekenset..
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte, stijl, eenheid en tekenset..
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
@@ -138,12 +138,12 @@ public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| family | FontFamily | DeFontFamily van het nieuweFont. |
-| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden gespecificeerd door de*unit* parameter. |
-| style | FontStyle | DeFontStyle van het nieuwe lettertype. |
-| unit | GraphicsUnit | DeGraphicsUnit van het nieuwe lettertype. |
-| gdiCharSet | Byte | GDI-tekenset om te gebruiken voor het nieuwe lettertype. |
-| gdiVerticalFont | Boolean | Een Booleaanse waarde die aangeeft of het nieuwe lettertype is afgeleid van een verticaal GDI-lettertype. |
+| family | FontFamily | De FontFamily van de nieuwe Font. |
+| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden die zijn opgegeven door de *unit* parameter. |
+| stijl | FontStyle | De FontStyle van het nieuwe font. |
+| unit | GraphicsUnit | De GraphicsUnit van het nieuwe lettertype. |
+| gdiCharSet | Byte | GDI-tekenset die moet worden gebruikt voor het nieuwe lettertype. |
+| gdiVerticalFont | Boolean | Een Booleaanse waarde die aangeeft of het nieuwe lettertype is afgeleid van een GDI-verticaal lettertype. |
 
 ### Zie ook
 
@@ -151,14 +151,14 @@ public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit,
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, GraphicsUnit) {#constructor_6}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met een opgegeven grootte en eenheid. Stelt de stijl in opRegular .
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte en eenheid. Stelt de stijl in op Regular.
 
 ```csharp
 public Font(FontFamily family, float emSize, GraphicsUnit unit)
@@ -166,23 +166,23 @@ public Font(FontFamily family, float emSize, GraphicsUnit unit)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| family | FontFamily | DeFontFamily van het nieuweFont. |
-| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden gespecificeerd door de*unit* parameter. |
-| unit | GraphicsUnit | DeGraphicsUnit van het nieuwe lettertype. |
+| family | FontFamily | De FontFamily van de nieuwe Font. |
+| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden die zijn opgegeven door de *unit* parameter. |
+| unit | GraphicsUnit | De GraphicsUnit van het nieuwe lettertype. |
 
 ### Zie ook
 
 * class [FontFamily](../../fontfamily/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float) {#constructor_7}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met een opgegeven grootte.
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte.
 
 ```csharp
 public Font(string familyName, float emSize)
@@ -190,20 +190,20 @@ public Font(string familyName, float emSize)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor de nieuweFont. |
-| emSize | Single | De em-grootte, in punten, van het nieuwe lettertype. |
+| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor het nieuwe Font. |
+| emSize | Single | De em-grootte, in punten, van het nieuwe font. |
 
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle) {#constructor_8}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met een opgegeven grootte en stijl.
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte en stijl.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style)
@@ -211,22 +211,22 @@ public Font(string familyName, float emSize, FontStyle style)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor de nieuweFont. |
-| emSize | Single | De em-grootte, in punten, van het nieuwe lettertype. |
-| style | FontStyle | DeFontStyle van het nieuwe lettertype. |
+| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor het nieuwe Font. |
+| emSize | Single | De em-grootte, in punten, van het nieuwe font. |
+| stijl | FontStyle | De FontStyle van het nieuwe font. |
 
 ### Zie ook
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit) {#constructor_9}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met een opgegeven grootte, stijl en eenheid.
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte, stijl en eenheid.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit)
@@ -234,24 +234,24 @@ public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| familyName | String | Een tekenreeksrepresentatie van deFontFamily voor het nieuweFont. |
-| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden gespecificeerd door de*unit* parameter. |
-| style | FontStyle | DeFontStyle van het nieuwe lettertype. |
-| unit | GraphicsUnit | DeGraphicsUnit van het nieuwe lettertype. |
+| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor het nieuwe Font. |
+| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden die zijn opgegeven door de *unit* parameter. |
+| stijl | FontStyle | De FontStyle van het nieuwe font. |
+| unit | GraphicsUnit | De GraphicsUnit van het nieuwe lettertype. |
 
 ### Zie ook
 
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte) {#constructor_10}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../)klasse met een gespecificeerde grootte, stijl, eenheid en tekenset.
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte, stijl, eenheid en tekenset.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
@@ -259,25 +259,25 @@ public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor de nieuweFont. |
-| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden gespecificeerd door de*unit* parameter. |
-| style | FontStyle | DeFontStyle van het nieuwe lettertype. |
-| unit | GraphicsUnit | DeGraphicsUnit van het nieuwe lettertype. |
-| gdiCharSet | Byte | AByte die een GDI-tekenset specificeert die voor dit lettertype moet worden gebruikt. |
+| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor het nieuwe Font. |
+| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden die zijn opgegeven door de *unit* parameter. |
+| stijl | FontStyle | De FontStyle van het nieuwe font. |
+| unit | GraphicsUnit | De GraphicsUnit van het nieuwe lettertype. |
+| gdiCharSet | Byte | Een Byte die een GDI-tekenset specificeert die voor dit lettertype moet worden gebruikt. |
 
 ### Zie ook
 
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_11}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met de opgegeven grootte, stijl, eenheid en tekenset.
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met de opgegeven grootte, stijl, eenheid en tekenset.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
@@ -286,26 +286,26 @@ public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor de nieuweFont. |
-| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden gespecificeerd door de*unit* parameter. |
-| style | FontStyle | DeFontStyle van het nieuwe lettertype. |
-| unit | GraphicsUnit | DeGraphicsUnit van het nieuwe lettertype. |
-| gdiCharSet | Byte | AByte die een GDI-tekenset specificeert die voor dit lettertype moet worden gebruikt. |
-| gdiVerticalFont | Boolean | Een Booleaanse waarde die aangeeft of de nieuweFont is afgeleid van een GDI verticaal lettertype. |
+| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor het nieuwe Font. |
+| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden die zijn opgegeven door de *unit* parameter. |
+| stijl | FontStyle | De FontStyle van het nieuwe font. |
+| unit | GraphicsUnit | De GraphicsUnit van het nieuwe lettertype. |
+| gdiCharSet | Byte | Een Byte die een GDI-tekenset specificeert die voor dit lettertype moet worden gebruikt. |
+| gdiVerticalFont | Boolean | Een Booleaanse waarde die aangeeft of het nieuwe Font is afgeleid van een GDI-verticaal lettertype. |
 
 ### Zie ook
 
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, GraphicsUnit) {#constructor_12}
 
-Initialiseert een nieuw exemplaar van het[`Font`](../) klasse met een opgegeven grootte en eenheid. De stijl is ingesteld opRegular .
+Initialiseert een nieuw exemplaar van de [`Font`](../) klasse met een opgegeven grootte en eenheid. De stijl wordt ingesteld op Regular.
 
 ```csharp
 public Font(string familyName, float emSize, GraphicsUnit unit)
@@ -313,15 +313,15 @@ public Font(string familyName, float emSize, GraphicsUnit unit)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor de nieuweFont. |
-| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden gespecificeerd door de*unit* parameter. |
-| unit | GraphicsUnit | DeGraphicsUnit van het nieuwe lettertype. |
+| familyName | String | Een tekenreeksrepresentatie van de FontFamily voor het nieuwe Font. |
+| emSize | Single | De em-grootte van het nieuwe lettertype in de eenheden die zijn opgegeven door de *unit* parameter. |
+| unit | GraphicsUnit | De GraphicsUnit van het nieuwe lettertype. |
 
 ### Zie ook
 
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

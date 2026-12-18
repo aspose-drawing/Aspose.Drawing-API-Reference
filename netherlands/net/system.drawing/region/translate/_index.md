@@ -1,14 +1,14 @@
 ---
-title: Region.Translate
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Verplaatst de coördinaten hiervanRegion met het opgegeven bedrag.
+title: "Region.Translate"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Verschuift de coördinaten van deze Region met de opgegeven hoeveelheid"
 type: docs
 weight: 170
 url: /nl/net/system.drawing/region/translate/
 ---
 ## Translate(float, float) {#translate_1}
 
-Verplaatst de coördinaten hiervanRegion met het opgegeven bedrag.
+Verschuift de coördinaten van dit Region met de opgegeven hoeveelheid.
 
 ```csharp
 public void Translate(float dx, float dy)
@@ -16,20 +16,20 @@ public void Translate(float dx, float dy)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dx | Single | Het bedrag om dit te compenserenRegion horizontaal. |
-| dy | Single | Het bedrag om dit te compenserenRegion verticaal. |
+| dx | Single | De hoeveelheid om deze Region horizontaal te verschuiven. |
+| dy | Single | De hoeveelheid om deze Region verticaal te verschuiven. |
 
 ### Zie ook
 
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Translate(int, int) {#translate}
 
-Verplaatst de coördinaten hiervanRegion met het opgegeven bedrag.
+Verschuift de coördinaten van dit Region met de opgegeven hoeveelheid.
 
 ```csharp
 public void Translate(int dx, int dy)
@@ -37,13 +37,13 @@ public void Translate(int dx, int dy)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dx | Int32 | Het bedrag om dit te compenserenRegion horizontaal |
-| dy | Int32 | Het bedrag om dit te compenserenRegion verticaal. |
+| dx | Int32 | De hoeveelheid om deze Region horizontaal te verschuiven |
+| dy | Int32 | De hoeveelheid om deze Region verticaal te verschuiven. |
 
 ### Zie ook
 
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

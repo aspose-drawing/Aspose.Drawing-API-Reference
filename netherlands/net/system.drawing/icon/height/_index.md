@@ -1,27 +1,27 @@
 ---
-title: Icon.Height
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Icon eigendom. Krijgt de hoogte hiervanIcon .
+title: "Icon.Height"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Icon-eigenschap. Haalt de hoogte van dit Icon op"
 type: docs
 weight: 50
 url: /nl/net/system.drawing/icon/height/
 ---
 ## Icon.Height property
 
-Krijgt de hoogte hiervanIcon .
+Haalt de hoogte op van dit Icon.
 
 ```csharp
 public int Height { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De hoogte hiervanIcon .
+De hoogte van dit Icon.
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

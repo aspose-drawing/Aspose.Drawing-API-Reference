@@ -1,28 +1,28 @@
 ---
-title: Pens.Gray
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de grijzePen .
+title: "Pens.Gray"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de grijze Pen op"
 type: docs
 weight: 510
 url: /nl/net/system.drawing/pens/gray/
 ---
 ## Pens.Gray property
 
-Krijgt de grijzePen .
+Haalt de grijs Pen op.
 
 ```csharp
 public static Pen Gray { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De grijzePen .
+De grijze Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

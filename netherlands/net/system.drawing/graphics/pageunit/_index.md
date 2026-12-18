@@ -1,28 +1,28 @@
 ---
-title: Graphics.PageUnit
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Hiermee wordt de maateenheid opgehaald of ingesteld die wordt gebruikt voor paginacoördinatenGraphics .
+title: "Graphics.PageUnit"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Haalt op of stelt de meeteenheid in die wordt gebruikt voor paginacoördinaten in deze Graphics."
 type: docs
 weight: 130
 url: /nl/net/system.drawing/graphics/pageunit/
 ---
 ## Graphics.PageUnit property
 
-Hiermee wordt de maateenheid opgehaald of ingesteld die wordt gebruikt voor paginacoördinatenGraphics .
+Haalt op of stelt de meeteenheid in die wordt gebruikt voor paginacoördinaten in deze Graphics.
 
 ```csharp
 public GraphicsUnit PageUnit { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een van deGraphicsUnit andere waarden danWorld.
+Een van de GraphicsUnit-waarden, anders dan World.
 
 ### Zie ook
 
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

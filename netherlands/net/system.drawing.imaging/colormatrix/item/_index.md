@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Item
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorMatrix eigendom. Haalt of plaatst het element op de gespecificeerde rij en kolom in deColorMatrix .
+title: "ColorMatrix.Item"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorMatrix eigenschap. Haalt of stelt het element op de opgegeven rij en kolom in de ColorMatrix"
 type: docs
 weight: 20
 url: /nl/net/system.drawing.imaging/colormatrix/item/
 ---
 ## ColorMatrix indexer
 
-Haalt of plaatst het element op de gespecificeerde rij en kolom in deColorMatrix .
+Haalt op of stelt het element in op de opgegeven rij en kolom in de ColorMatrix.
 
 ```csharp
 public float this[int row, int column] { get; set; }
@@ -16,17 +16,17 @@ public float this[int row, int column] { get; set; }
 
 | Parameter | Beschrijving |
 | --- | --- |
-| row | De rij van het element. |
-| column | De kolom van het element. |
+| rij | De rij van het element. |
+| kolom | De kolom van het element. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het element in de opgegeven rij en kolom.
+Het element op de opgegeven rij en kolom.
 
 ### Zie ook
 
 * class [ColorMatrix](../)
-* naamruimte [System.Drawing.Imaging](../../colormatrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

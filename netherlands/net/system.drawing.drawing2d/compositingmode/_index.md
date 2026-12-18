@@ -1,14 +1,14 @@
 ---
-title: Enum CompositingMode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.CompositingMode opsomming. Geeft aan hoe de bronkleuren worden gecombineerd met de achtergrondkleuren.
+title: "Enum CompositingMode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.CompositingMode enum. Specificeert hoe de bronkleuren worden gecombineerd met de achtergrondkleuren."
 type: docs
 weight: 170
 url: /nl/net/system.drawing.drawing2d/compositingmode/
 ---
 ## CompositingMode enumeration
 
-Geeft aan hoe de bronkleuren worden gecombineerd met de achtergrondkleuren.
+Specificeert hoe de bronkleuren worden gecombineerd met de achtergrondkleuren.
 
 ```csharp
 public enum CompositingMode
@@ -18,12 +18,12 @@ public enum CompositingMode
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| SourceOver | `0` | Geeft aan dat wanneer een kleur wordt weergegeven, deze wordt gemengd met de achtergrondkleur. De overvloeiing wordt bepaald door de alfacomponent van de kleur die wordt weergegeven. |
+| SourceOver | `0` | Specificeert dat wanneer een kleur wordt gerenderd, deze wordt gemengd met de achtergrondkleur. De menging wordt bepaald door het alfacomponent van de gerenderde kleur. |
 | SourceCopy | `1` | Specificeert dat wanneer een kleur wordt gerenderd, deze de achtergrondkleur overschrijft. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class PropertyItem
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Imaging.PropertyItem klas. Bevat een metadataeigenschap die moet worden opgenomen in een afbeeldingsbestand. Niet overerfbaar.
+title: "Klasse PropertyItem"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Imaging.PropertyItem class. Omvat een metagegevens‑eigenschap die moet worden opgenomen in een afbeeldingsbestand. Niet erfbaar"
 type: docs
-weight: 870
+weight: 850
 url: /nl/net/system.drawing.imaging/propertyitem/
 ---
 ## PropertyItem class
 
-Bevat een metadata-eigenschap die moet worden opgenomen in een afbeeldingsbestand. Niet overerfbaar.
+Omvat een metagegevens‑eigenschap die moet worden opgenomen in een afbeeldingsbestand. Niet erfbaar.
 
 ```csharp
 public sealed class PropertyItem
@@ -19,13 +19,13 @@ public sealed class PropertyItem
 | Naam | Beschrijving |
 | --- | --- |
 | [Id](../../system.drawing.imaging/propertyitem/id/) { get; set; } | Haalt de ID van de eigenschap op of stelt deze in. |
-| [Len](../../system.drawing.imaging/propertyitem/len/) { get; set; } | Haalt of stelt de lengte (in bytes) van de[`Value`](./value/) eigendom. |
-| [Type](../../system.drawing.imaging/propertyitem/type/) { get; set; } | Haalt of stelt een geheel getal in dat het type gegevens in de[`Value`](./value/) eigendom. |
-| [Value](../../system.drawing.imaging/propertyitem/value/) { get; set; } | Haalt de waarde van het eigenschapsitem op of stelt deze in. |
+| [Len](../../system.drawing.imaging/propertyitem/len/) { get; set; } | Haalt de lengte (in bytes) van de [`Value`](./value/) eigenschap op of stelt deze in. |
+| [Type](../../system.drawing.imaging/propertyitem/type/) { get; set; } | Haalt een geheel getal op of stelt dit in dat het type gegevens definieert dat in de [`Value`](./value/) eigenschap zit. |
+| [Value](../../system.drawing.imaging/propertyitem/value/) { get; set; } | Haalt de waarde van het eigenschap‑item op of stelt deze in. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

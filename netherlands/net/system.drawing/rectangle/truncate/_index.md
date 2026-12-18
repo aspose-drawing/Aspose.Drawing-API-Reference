@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Truncate
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Converteert het gespecificeerdeRectangleF naar eenRectangle door het inkorten van deRectangleF waarden.
+title: "Rectangle.Truncate"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle methode. Converteert de opgegeven RectangleF naar een Rectangle door de RectangleF-waarden af te kappen."
 type: docs
 weight: 80
 url: /nl/net/system.drawing/rectangle/truncate/
 ---
 ## Rectangle.Truncate method
 
-Converteert het gespecificeerdeRectangleF naar eenRectangle door het inkorten van deRectangleF waarden.
+Converteert de opgegeven RectangleF naar een Rectangle door de RectangleF-waarden af te kappen.
 
 ```csharp
 public static Rectangle Truncate(RectangleF value)
@@ -16,17 +16,17 @@ public static Rectangle Truncate(RectangleF value)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| value | RectangleF | DeRectangleF omgebouwd worden. |
+| value | RectangleF | De te converteren RectangleF. |
 
-### Winstwaarde
+### Retourwaarde
 
-De afgekapte waarde van deRectangle .
+De afgekorte waarde van de Rectangle.
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

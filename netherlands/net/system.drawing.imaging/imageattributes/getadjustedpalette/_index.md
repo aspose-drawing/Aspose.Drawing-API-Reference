@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.GetAdjustedPalette
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageAttributes methode. Past de kleuren in een palet aan volgens de aanpassingsinstellingen van een opgegeven categorie.
+title: "ImageAttributes.GetAdjustedPalette"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageAttributes method. Past de kleuren in een palet aan volgens de aanpassingsinstellingen van een opgegeven categorie"
 type: docs
 weight: 130
 url: /nl/net/system.drawing.imaging/imageattributes/getadjustedpalette/
@@ -16,15 +16,15 @@ public void GetAdjustedPalette(ColorPalette palette, ColorAdjustType type)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| palette | ColorPalette | AColorPalettedat bij invoer het aan te passen palet bevat, en bij uitvoer het aangepaste palet bevat. |
-| type | ColorAdjustType | Een onderdeel vanColorAdjustType dat specificeert de categorie waarvan de instellingen adjust zullen worden toegepast op het palet. |
+| palet | ColorPalette | Een ColorPalette die bij invoer het aan te passen palet bevat, en bij uitvoer het aangepaste palet bevat. |
+| type | ColorAdjustType | Een element van ColorAdjustType dat de categorie specificeert waarvan de aanpassingsinstellingen op het palet worden toegepast. |
 
 ### Zie ook
 
 * class [ColorPalette](../../colorpalette/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

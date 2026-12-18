@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.TextureBrush
-second_title: Aspose.Drawing voor .NET API-referentie
-description: TextureBrush constructeur. Initialiseert een nieuw exemplaar van hetTextureBrush klasse die de opgegeven afbeelding gebruikt.
+title: "TextureBrush.TextureBrush"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "TextureBrush constructor. Initialiseert een nieuw exemplaar van de TextureBrush-klasse die de opgegeven afbeelding gebruikt."
 type: docs
 weight: 10
 url: /nl/net/system.drawing/texturebrush/texturebrush/
 ---
 ## TextureBrush(Image) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`TextureBrush`](../) klasse die de opgegeven afbeelding gebruikt.
+Initialiseert een nieuw exemplaar van de [`TextureBrush`](../) klasse die de opgegeven afbeelding gebruikt.
 
 ```csharp
 public TextureBrush(Image bitmap)
@@ -16,26 +16,26 @@ public TextureBrush(Image bitmap)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| bitmap | Image | DeImage voorwerp waarmee ditTextureBrush object vult interieurs. |
+| bitmap | Image | Het Image-object waarmee dit TextureBrush-object interieurs vult. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
-| ArgumentNullException | De*bitmap* is niets. |
+| ArgumentNullException | De *bitmap* is null. |
 
 ### Zie ook
 
 * class [Image](../../image/)
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`TextureBrush`](../) klasse die de opgegeven afbeelding en wrap-modus gebruikt.
+Initialiseert een nieuw exemplaar van de [`TextureBrush`](../) klasse die de opgegeven afbeelding en wrap mode gebruikt.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode)
@@ -43,28 +43,28 @@ public TextureBrush(Image image, WrapMode wrapMode)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| image | Image | De afbeelding. |
-| wrapMode | WrapMode | AWrapMode opsomming die specificeert hoe ditTextureBrush voorwerp is betegeld. |
+| afbeelding | Image | De afbeelding. |
+| wrapMode | WrapMode | Een WrapMode-enumeratie die specificeert hoe dit TextureBrush-object wordt getegeld. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
-| ArgumentNullException | De*image* is niets. |
+| ArgumentNullException | De *image* is null. |
 
 ### Zie ook
 
 * class [Image](../../image/)
 * enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode, RectangleF) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`TextureBrush`](../) klasse die de opgegeven afbeelding, omloopmodus en omsluitende rechthoek gebruikt.
+Initialiseert een nieuw exemplaar van de [`TextureBrush`](../) klasse die de opgegeven afbeelding, wrap mode en begrenzende rechthoek gebruikt.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
@@ -72,15 +72,15 @@ public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| image | Image | De afbeelding. |
-| wrapMode | WrapMode | AWrapMode opsomming die specificeert hoe ditTextureBrush voorwerp is betegeld. |
-| dstRect | RectangleF | ARectangleF structuur die hiervoor de begrenzende rechthoek vertegenwoordigtTextureBrush voorwerp. |
+| afbeelding | Image | De afbeelding. |
+| wrapMode | WrapMode | Een WrapMode-enumeratie die specificeert hoe dit TextureBrush-object wordt getegeld. |
+| dstRect | RectangleF | Een RectangleF-structuur die de begrenzende rechthoek voor dit TextureBrush-object vertegenwoordigt. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
-| ArgumentNullException | De*image* is niets. |
+| ArgumentNullException | De *image* is null. |
 
 ### Zie ook
 
@@ -88,14 +88,14 @@ public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
 * enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
 * struct [RectangleF](../../rectanglef/)
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF) {#constructor_3}
 
-Initialiseert een nieuw exemplaar van het[`TextureBrush`](../) klasse die de opgegeven afbeelding en begrenzende rechthoek gebruikt.
+Initialiseert een nieuw exemplaar van de [`TextureBrush`](../) klasse die de opgegeven afbeelding en begrenzende rechthoek gebruikt.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect)
@@ -103,28 +103,28 @@ public TextureBrush(Image image, RectangleF dstRect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| image | Image | DeImage voorwerp waarmee ditTextureBrush object vult interieurs. |
-| dstRect | RectangleF | ARectangleF structuur die hiervoor de begrenzende rechthoek vertegenwoordigtTextureBrush voorwerp. |
+| afbeelding | Image | Het Image-object waarmee dit TextureBrush-object interieurs vult. |
+| dstRect | RectangleF | Een RectangleF-structuur die de begrenzende rechthoek voor dit TextureBrush-object vertegenwoordigt. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
-| ArgumentNullException | De*image* is niets. |
+| ArgumentNullException | De *image* is null. |
 
 ### Zie ook
 
 * class [Image](../../image/)
 * struct [RectangleF](../../rectanglef/)
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF, ImageAttributes) {#constructor_4}
 
-Initialiseert een nieuw exemplaar van het[`TextureBrush`](../) klasse die de opgegeven afbeelding, begrenzende rechthoek en afbeeldingsattributen gebruikt.
+Initialiseert een nieuw exemplaar van de [`TextureBrush`](../) klasse die de opgegeven afbeelding, begrenzende rechthoek en image-attributen gebruikt.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
@@ -132,15 +132,15 @@ public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| image | Image | Het Image-object waarmee dit TextureBrush-object interieurs vult. |
+| afbeelding | Image | Het Image-object waarmee dit TextureBrush-object interieurs vult. |
 | dstRect | RectangleF | Een RectangleF-structuur die de begrenzende rechthoek voor dit TextureBrush-object vertegenwoordigt. |
-| imageAttr | ImageAttributes | Een ImageAttributes-object dat aanvullende informatie bevat over de image die door dit TextureBrush-object wordt gebruikt. |
+| imageAttr | ImageAttributes | Een ImageAttributes-object dat extra informatie bevat over de afbeelding die door dit TextureBrush-object wordt gebruikt. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
-| ArgumentNullException | De*image* is niets. |
+| ArgumentNullException | De *image* is null. |
 
 ### Zie ook
 
@@ -148,7 +148,7 @@ public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
 * struct [RectangleF](../../rectanglef/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

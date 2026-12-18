@@ -1,28 +1,28 @@
 ---
-title: Pens.Teal
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de wintertalingPen .
+title: "Pens.Teal"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de blauwgroen Pen terug"
 type: docs
 weight: 1310
 url: /nl/net/system.drawing/pens/teal/
 ---
 ## Pens.Teal property
 
-Krijgt de wintertalingPen .
+Haalt de blauwgroen Pen.
 
 ```csharp
 public static Pen Teal { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De wintertalingPen .
+De blauwgroen Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

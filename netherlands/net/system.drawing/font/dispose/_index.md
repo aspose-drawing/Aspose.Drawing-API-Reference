@@ -1,14 +1,14 @@
 ---
-title: Font.Dispose
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font methode. Geeft alle bronnen vrij die hierdoor worden gebruiktFont .
+title: "Font.Dispose"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font method. Vrijgeeft alle resources die door deze Font worden gebruikt"
 type: docs
 weight: 190
 url: /nl/net/system.drawing/font/dispose/
 ---
 ## Font.Dispose method
 
-Geeft alle bronnen vrij die hierdoor worden gebruiktFont .
+Geeft alle resources vrij die door dit Font worden gebruikt.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

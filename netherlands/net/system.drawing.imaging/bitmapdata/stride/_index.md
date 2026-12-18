@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Stride
-second_title: Aspose.Drawing voor .NET API-referentie
-description: BitmapData eigendom. Haalt of stelt de pasbreedte ook wel scanbreedte genoemd van deBitmap object.
+title: "BitmapData.Stride"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "BitmapData property. Haalt op of stelt de stride-breedte, ook wel scanbreedte genoemd, van het Bitmap-object in"
 type: docs
 weight: 50
 url: /nl/net/system.drawing.imaging/bitmapdata/stride/
 ---
 ## BitmapData.Stride property
 
-Haalt of stelt de pasbreedte (ook wel scanbreedte genoemd) van deBitmap object.
+Haalt of stelt de stride‑breedte (ook wel scanbreedte genoemd) van het Bitmap‑object in
 
 ```csharp
 public int Stride { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De pasbreedte, in bytes, van deBitmap voorwerp.
+De stride-breedte, in bytes, van het Bitmap-object.
 
 ### Zie ook
 
 * class [BitmapData](../)
-* naamruimte [System.Drawing.Imaging](../../bitmapdata/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

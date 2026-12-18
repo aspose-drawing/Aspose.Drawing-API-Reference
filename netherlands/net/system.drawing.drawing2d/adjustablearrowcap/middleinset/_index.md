@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.MiddleInset
-second_title: Aspose.Drawing voor .NET API-referentie
-description: AdjustableArrowCap eigendom. Hiermee wordt het aantal eenheden tussen de omtrek van de pijlkap en de vulling opgehaald of ingesteld.
+title: "AdjustableArrowCap.MiddleInset"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "AdjustableArrowCap-eigenschap. Haalt op of stelt het aantal eenheden tussen de omtrek van de pijlcap en de vulling in."
 type: docs
 weight: 40
 url: /nl/net/system.drawing.drawing2d/adjustablearrowcap/middleinset/
 ---
 ## AdjustableArrowCap.MiddleInset property
 
-Hiermee wordt het aantal eenheden tussen de omtrek van de pijlkap en de vulling opgehaald of ingesteld.
+Geeft of stelt het aantal eenheden tussen de omtrek van de pijlkap en de vulling in.
 
 ```csharp
 public float MiddleInset { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het aantal eenheden tussen de omtrek van de pijlkap en de vulling van de pijlkap.
+Het aantal eenheden tussen de omtrek van de pijlcap en de vulling van de pijlcap.
 
 ### Zie ook
 
 * class [AdjustableArrowCap](../)
-* naamruimte [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

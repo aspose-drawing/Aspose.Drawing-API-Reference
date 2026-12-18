@@ -1,7 +1,7 @@
 ---
-title: SystemFonts.DefaultFont
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemFonts eigendom. Haalt het standaardlettertype op dat toepassingen kunnen gebruiken voor dialoogvensters en formulieren.
+title: "SystemFonts.DefaultFont"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemFonts-eigenschap. Haalt het standaardlettertype op dat toepassingen kunnen gebruiken voor dialoogvensters en formulieren"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/systemfonts/defaultfont/
@@ -14,15 +14,15 @@ Haalt het standaardlettertype op dat toepassingen kunnen gebruiken voor dialoogv
 public static Font DefaultFont { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De standaardFont van het systeem. De geretourneerde waarde is afhankelijk van het besturingssysteem van de gebruiker en de lokale cultuurinstelling van zijn systeem.
+Het standaardlettertype van het systeem. De geretourneerde waarde varieert afhankelijk van het besturingssysteem van de gebruiker en de lokale cultuursinstelling van hun systeem.
 
 ### Zie ook
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* naamruimte [System.Drawing](../../systemfonts/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

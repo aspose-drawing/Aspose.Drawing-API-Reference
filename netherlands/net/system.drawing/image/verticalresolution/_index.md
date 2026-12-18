@@ -1,14 +1,14 @@
 ---
-title: Image.VerticalResolution
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image eigendom. Krijgt de verticale resolutie in pixels per inch hiervanImage .
+title: "Image.VerticalResolution"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image eigenschap. Haalt de verticale resolutie in pixels per inch van deze Image op."
 type: docs
 weight: 160
 url: /nl/net/system.drawing/image/verticalresolution/
 ---
 ## Image.VerticalResolution property
 
-Krijgt de verticale resolutie, in pixels per inch, hiervanImage .
+Haalt de verticale resolutie, in pixels per inch, van deze Image op.
 
 ```csharp
 public float VerticalResolution { get; }
@@ -17,7 +17,7 @@ public float VerticalResolution { get; }
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

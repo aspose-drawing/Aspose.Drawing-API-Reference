@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.SurroundColors
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush eigendom. Haalt of stelt een reeks kleuren in die overeenkomen met de punten in het pad ditPathGradientBrush vullingen.
+title: "PathGradientBrush.SurroundColors"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush eigenschap. Haalt een array van kleuren op of stelt deze in die overeenkomen met de punten in het pad dat deze PathGradientBrush vult"
 type: docs
 weight: 80
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/surroundcolors/
 ---
 ## PathGradientBrush.SurroundColors property
 
-Haalt of stelt een reeks kleuren in die overeenkomen met de punten in het pad ditPathGradientBrush vullingen.
+Haalt op of stelt een array van kleuren in die overeenkomen met de punten in het pad dat deze PathGradientBrush vult.
 
 ```csharp
 public Color[] SurroundColors { get; set; }
@@ -18,7 +18,7 @@ public Color[] SurroundColors { get; set; }
 
 * struct [Color](../../../system.drawing/color/)
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

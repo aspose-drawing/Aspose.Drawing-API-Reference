@@ -1,38 +1,38 @@
 ---
-title: Class ColorConverter
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.ColorConverter klas. Converteert kleuren van het ene gegevenstype naar het andere.
+title: "Klasse ColorConverter"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.ColorConverter-klasse. Converteert kleuren van het ene gegevenstype naar het andere."
 type: docs
 weight: 90
 url: /nl/net/system.drawing/colorconverter/
 ---
 ## ColorConverter class
 
-Converteert kleuren van het ene gegevenstype naar het andere.
+Converteert kleuren van het ene datatype naar het andere.
 
 ```csharp
 public class ColorConverter
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ColorConverter](colorconverter/)() | De standaard constructeur. |
+| [ColorConverter](colorconverter/)() | De standaardconstructor. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
 | static [ConvertFrom](../../system.drawing/colorconverter/convertfrom/)(CultureInfo, object) | Converteert van. |
 
-### Opmerkingen
+## Opmerkingen
 
-Aspose.Drawing geeft rechtstreeks toegang tot deze klasse voor vereenvoudiging.
+Aspose.Drawing heeft directe toegang tot deze klasse voor vereenvoudiging.
 
 ### Zie ook
 
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SystemColors.GrayText
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de kleur heeft van gedimde tekst.
+title: "SystemColors.GrayText"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de kleur is van gedempte tekst"
 type: docs
 weight: 170
 url: /nl/net/system.drawing/systemcolors/graytext/
 ---
 ## SystemColors.GrayText property
 
-Krijgt eenColor structuur die de kleur heeft van gedimde tekst.
+Haalt een Color-structuur op die de kleur van gedempte tekst is.
 
 ```csharp
 public static Color GrayText { get; }
@@ -18,7 +18,7 @@ public static Color GrayText { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

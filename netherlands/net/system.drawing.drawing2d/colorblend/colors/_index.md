@@ -1,14 +1,14 @@
 ---
-title: ColorBlend.Colors
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorBlend eigendom. Hiermee wordt een reeks kleuren opgehaald of ingesteld die de kleuren vertegenwoordigt die moeten worden gebruikt op overeenkomstige posities langs een verloop.
+title: "ColorBlend.Colors"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorBlend eigenschap. Haalt een array op of stelt deze in van kleuren die de te gebruiken kleuren op de overeenkomstige posities langs een kleurverloop vertegenwoordigen."
 type: docs
 weight: 20
 url: /nl/net/system.drawing.drawing2d/colorblend/colors/
 ---
 ## ColorBlend.Colors property
 
-Hiermee wordt een reeks kleuren opgehaald of ingesteld die de kleuren vertegenwoordigt die moeten worden gebruikt op overeenkomstige posities langs een verloop.
+Haalt een array met kleuren op of stelt deze in die de kleuren vertegenwoordigt die op overeenkomstige posities langs een gradient moeten worden gebruikt.
 
 ```csharp
 public Color[] Colors { get; set; }
@@ -18,7 +18,7 @@ public Color[] Colors { get; set; }
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorBlend](../)
-* naamruimte [System.Drawing.Drawing2D](../../colorblend/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

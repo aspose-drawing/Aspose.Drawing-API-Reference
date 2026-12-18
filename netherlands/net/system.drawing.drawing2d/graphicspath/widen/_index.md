@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.Widen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath methode. Voegt een extra omtrek toe aan het pad.
+title: "GraphicsPath.Widen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-methode. Voegt een extra omtrek toe aan het pad."
 type: docs
 weight: 360
 url: /nl/net/system.drawing.drawing2d/graphicspath/widen/
@@ -16,11 +16,11 @@ public void Widen(Pen pen)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pen | Pen | APen die de breedte specificeert tussen de oorspronkelijke omtrek van het pad en de nieuwe omtrek die deze methode maakt. |
+| pen | Pen | Een Pen die de breedte specificeert tussen de oorspronkelijke omtrek van het pad en de nieuwe omtrek die deze methode creëert. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
 | NotImplementedException | Methode niet geïmplementeerd. |
 
@@ -28,14 +28,14 @@ public void Widen(Pen pen)
 
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix) {#widen_1}
 
-Voegt een extra omtrek toe aan hetGraphicsPath .
+Voegt een extra omtrek toe aan het `GraphicsPath`.
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix)
@@ -43,22 +43,22 @@ public void Widen(Pen pen, Matrix matrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pen | Pen | APen die de breedte specificeert tussen de oorspronkelijke omtrek van het pad en de nieuwe omtrek die deze methode maakt. |
-| matrix | Matrix | AMatrix dat specificeert een transformatie die moet worden toegepast op het pad voordat het wordt verbreed. |
+| pen | Pen | Een Pen die de breedte specificeert tussen de oorspronkelijke omtrek van het pad en de nieuwe omtrek die deze methode creëert. |
+| matrix | Matrix | Een Matrix die een transformatie specificeert die op het pad moet worden toegepast vóór het verbreden. |
 
 ### Zie ook
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix, float) {#widen_2}
 
-Vervangt ditGraphicsPath met curven die het gebied omsluiten dat wordt gevuld wanneer dit pad wordt getekend met de opgegeven pen.
+Vervangt dit `GraphicsPath` door krommen die het gebied omsluiten dat wordt gevuld wanneer dit pad wordt getekend met de opgegeven pen.
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix, float flatness)
@@ -66,20 +66,20 @@ public void Widen(Pen pen, Matrix matrix, float flatness)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pen | Pen | APen die de breedte specificeert tussen de oorspronkelijke omtrek van het pad en de nieuwe omtrek die deze methode maakt. |
-| matrix | Matrix | AMatrix dat specificeert een transformatie die moet worden toegepast op het pad voordat het wordt verbreed. |
+| pen | Pen | Een Pen die de breedte specificeert tussen de oorspronkelijke omtrek van het pad en de nieuwe omtrek die deze methode creëert. |
+| matrix | Matrix | Een Matrix die een transformatie specificeert die op het pad moet worden toegepast vóór het verbreden. |
 | flatness | Single | Een waarde die de vlakheid voor krommen specificeert. |
 
-### Opmerkingen
+## Opmerkingen
 
-MS System.Drawing-implementatie roept Flatten() binnen Widen() aan of gebruikt hetzelfde algoritme. Aspose.Drawing-implementatie gebruikt het Skia-algoritme zonder de curven te vervangen door lijnsegmenten. Het negeert de`vlakheid` parameter.
+De MS System.Drawing-implementatie roept Flatten() aan binnen Widen() of gebruikt hetzelfde algoritme. De Aspose.Drawing-implementatie gebruikt het Skia-algoritme zonder de krommen te vervangen door lijnsegmenten. Het negeert de `flatness`-parameter.
 
 ### Zie ook
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

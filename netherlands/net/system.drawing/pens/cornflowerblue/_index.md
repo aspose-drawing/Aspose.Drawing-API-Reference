@@ -1,28 +1,28 @@
 ---
-title: Pens.CornflowerBlue
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het korenbloemblauwPen .
+title: "Pens.CornflowerBlue"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de korenbloemblauwe Pen op"
 type: docs
 weight: 180
 url: /nl/net/system.drawing/pens/cornflowerblue/
 ---
 ## Pens.CornflowerBlue property
 
-Krijgt het korenbloemblauwPen .
+Haalt de korenbloemblauwe Pen.
 
 ```csharp
 public static Pen CornflowerBlue { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het korenbloemblauwPen .
+De korenbloemblauwe Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

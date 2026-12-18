@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetLineSpacing
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily methode. Geeft als resultaat de regelafstand in ontwerpeenheden van deFontFamily van de opgegeven stijl. De regelafstand is de verticale afstand tussen de basisregels van twee opeenvolgende regels tekst.
+title: "FontFamily.GetLineSpacing"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-methode. Retourneert de regelafstand in ontwerpeenheden van de FontFamily van de opgegeven stijl. De regelafstand is de verticale afstand tussen de basislijnen van twee opeenvolgende tekstregels."
 type: docs
 weight: 120
 url: /nl/net/system.drawing/fontfamily/getlinespacing/
 ---
 ## FontFamily.GetLineSpacing method
 
-Geeft als resultaat de regelafstand, in ontwerpeenheden, van deFontFamily van de opgegeven stijl. De regelafstand is de verticale afstand tussen de basisregels van twee opeenvolgende regels tekst.
+Retourneert de regelafstand, in ontwerpeenheden, van de FontFamily van de opgegeven stijl. De regelafstand is de verticale afstand tussen de basislijnen van twee opeenvolgende tekstregels.
 
 ```csharp
 public int GetLineSpacing(FontStyle style)
@@ -16,17 +16,17 @@ public int GetLineSpacing(FontStyle style)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| style | FontStyle | DeFontStyle toepassen. |
+| stijl | FontStyle | De FontStyle om toe te passen. |
 
-### Winstwaarde
+### Retourwaarde
 
-De afstand tussen twee opeenvolgende regels tekst.
+De afstand tussen twee opeenvolgende tekstregels.
 
 ### Zie ook
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

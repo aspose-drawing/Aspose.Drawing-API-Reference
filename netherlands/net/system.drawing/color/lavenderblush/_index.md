@@ -1,27 +1,27 @@
 ---
-title: Color.LavenderBlush
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFFFF0F5.
+title: "Color.LavenderBlush"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFFFF0F5"
 type: docs
 weight: 610
 url: /nl/net/system.drawing/color/lavenderblush/
 ---
 ## Color.LavenderBlush property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFFFF0F5.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFFFF0F5.
 
 ```csharp
 public static Color LavenderBlush { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PointF.PointF
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PointF constructeur. Initialiseert een nieuwe instantie van de PointFstructuur met de opgegeven coördinaten.
+title: "PointF.PointF"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PointF constructor. Initialiseert een nieuw exemplaar van de PointF-structuur met de opgegeven coördinaten"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/pointf/pointf/
 ---
 ## PointF constructor
 
-Initialiseert een nieuwe instantie van de PointF-structuur met de opgegeven coördinaten.
+Initialiseert een nieuw exemplaar van de PointF-structuur met de opgegeven coördinaten.
 
 ```csharp
 public PointF(float x, float y)
@@ -22,7 +22,7 @@ public PointF(float x, float y)
 ### Zie ook
 
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

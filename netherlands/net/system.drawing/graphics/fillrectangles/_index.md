@@ -1,14 +1,14 @@
 ---
-title: Graphics.FillRectangles
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Vult de binnenkant van een reeks rechthoeken gespecificeerd doorRectangle structuren.
+title: "Graphics.FillRectangles"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Vult de binnenkanten van een reeks rechthoeken die zijn gespecificeerd door Rectangle-structuren."
 type: docs
 weight: 540
 url: /nl/net/system.drawing/graphics/fillrectangles/
 ---
 ## FillRectangles(Brush, Rectangle[]) {#fillrectangles_1}
 
-Vult de binnenkant van een reeks rechthoeken gespecificeerd doorRectangle structuren.
+Vult de binnenkanten van een reeks rechthoeken opgegeven door Rectangle‑structuren.
 
 ```csharp
 public void FillRectangles(Brush brush, Rectangle[] rects)
@@ -16,22 +16,22 @@ public void FillRectangles(Brush brush, Rectangle[] rects)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| brush | Brush | Brush dat bepaalt de eigenschappen van de vulling. |
-| rects | Rectangle[] | Reeks vanRectangle structuren die de te vullen rechthoeken vertegenwoordigen. |
+| kwast | Kwast | Kwast die de kenmerken van de vulling bepaalt. |
+| rects | Rectangle[] | Array van Rectangle-structuren die de te vullen rechthoeken vertegenwoordigen. |
 
 ### Zie ook
 
 * class [Brush](../../brush/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillRectangles(Brush, RectangleF[]) {#fillrectangles}
 
-Vult de binnenkant van een reeks rechthoeken gespecificeerd doorRectangleF structuren.
+Vult de binnenkanten van een reeks rechthoeken opgegeven door RectangleF‑structuren.
 
 ```csharp
 public void FillRectangles(Brush brush, RectangleF[] rects)
@@ -39,15 +39,15 @@ public void FillRectangles(Brush brush, RectangleF[] rects)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| brush | Brush | Brush dat bepaalt de eigenschappen van de vulling. |
-| rects | RectangleF[] | Reeks vanRectangleF structuren die de te vullen rechthoeken vertegenwoordigen. |
+| kwast | Kwast | Kwast die de kenmerken van de vulling bepaalt. |
+| rects | RectangleF[] | Array van RectangleF-structuren die de te vullen rechthoeken vertegenwoordigen. |
 
 ### Zie ook
 
 * class [Brush](../../brush/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

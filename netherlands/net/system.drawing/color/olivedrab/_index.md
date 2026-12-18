@@ -1,27 +1,27 @@
 ---
-title: Color.OliveDrab
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF6B8E23.
+title: "Color.OliveDrab"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleureigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF6B8E23"
 type: docs
 weight: 990
 url: /nl/net/system.drawing/color/olivedrab/
 ---
 ## Color.OliveDrab property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF6B8E23.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF6B8E23.
 
 ```csharp
 public static Color OliveDrab { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

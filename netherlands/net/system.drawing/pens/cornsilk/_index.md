@@ -1,28 +1,28 @@
 ---
-title: Pens.Cornsilk
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de cornsilkPen .
+title: "Pens.Cornsilk"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de cornsilk Pen op"
 type: docs
 weight: 190
 url: /nl/net/system.drawing/pens/cornsilk/
 ---
 ## Pens.Cornsilk property
 
-Krijgt de cornsilkPen .
+Haalt de maïszijde Pen.
 
 ```csharp
 public static Pen Cornsilk { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De maïszijdePen .
+De cornsilk Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

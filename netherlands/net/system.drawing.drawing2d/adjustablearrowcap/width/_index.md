@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.Width
-second_title: Aspose.Drawing voor .NET API-referentie
-description: AdjustableArrowCap eigendom. Hiermee wordt de breedte van de pijldop opgehaald of ingesteld.
+title: "AdjustableArrowCap.Width"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "AdjustableArrowCap eigenschap. Haalt of stelt de breedte van de pijlpunt in"
 type: docs
 weight: 50
 url: /nl/net/system.drawing.drawing2d/adjustablearrowcap/width/
 ---
 ## AdjustableArrowCap.Width property
 
-Hiermee wordt de breedte van de pijldop opgehaald of ingesteld.
+Geeft of stelt de breedte van de pijlkap in.
 
 ```csharp
 public float Width { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De breedte, in eenheden, van de pijlkap.
+De breedte, in eenheden, van de pijlpunt.
 
 ### Zie ook
 
 * class [AdjustableArrowCap](../)
-* naamruimte [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

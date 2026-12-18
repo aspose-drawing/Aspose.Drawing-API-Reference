@@ -1,28 +1,28 @@
 ---
-title: Region.GetRegionData
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Geeft als resultaat eenRegionData die de informatie vertegenwoordigt die dit beschrijftRegion .
+title: "Region.GetRegionData"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Retourneert een RegionData die de informatie bevat die deze Region beschrijft."
 type: docs
 weight: 80
 url: /nl/net/system.drawing/region/getregiondata/
 ---
 ## Region.GetRegionData method
 
-Geeft als resultaat eenRegionData die de informatie vertegenwoordigt die dit beschrijftRegion .
+Retourneert een RegionData die de informatie bevat die deze Region beschrijft.
 
 ```csharp
 public RegionData GetRegionData()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-EENRegionData die de informatie vertegenwoordigt die dit beschrijftRegion .
+Een RegionData die de informatie bevat die deze Region beschrijft.
 
 ### Zie ook
 
 * class [RegionData](../../../system.drawing.drawing2d/regiondata/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

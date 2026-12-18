@@ -1,28 +1,28 @@
 ---
-title: Pens.PowderBlue
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het poederblauwPen .
+title: "Pens.PowderBlue"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de poederblauwe Pen op."
 type: docs
 weight: 1120
 url: /nl/net/system.drawing/pens/powderblue/
 ---
 ## Pens.PowderBlue property
 
-Krijgt het poederblauwPen .
+Haalt de poederblauw Pen.
 
 ```csharp
 public static Pen PowderBlue { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het poederblauwPen .
+De poederblauwe Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.Enumerate
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPathIterator methode. Kopieert de eigenschap GraphicsPath.PathPoints en de eigenschap arrays GraphicsPath.PathTypes van de bijbehorendeGraphicsPath in de twee gespecificeerde arrays.
+title: "GraphicsPathIterator.Enumerate"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPathIterator-methode. Kopieert de GraphicsPath.PathPoints-eigenschap en GraphicsPath.PathTypes-eigenschap arrays van de bijbehorende GraphicsPath naar de twee opgegeven arrays"
 type: docs
 weight: 60
 url: /nl/net/system.drawing.drawing2d/graphicspathiterator/enumerate/
 ---
 ## GraphicsPathIterator.Enumerate method
 
-Kopieert de eigenschap GraphicsPath.PathPoints en de eigenschap arrays GraphicsPath.PathTypes van de bijbehorende[`GraphicsPath`](../../graphicspath/) in de twee gespecificeerde arrays.
+Kopieert de GraphicsPath.PathPoints-eigenschap en GraphicsPath.PathTypes-eigenschap arrays van de bijbehorende [`GraphicsPath`](../../graphicspath/) naar de twee opgegeven arrays.
 
 ```csharp
 public int Enumerate(ref PointF[] points, ref byte[] types)
@@ -16,10 +16,10 @@ public int Enumerate(ref PointF[] points, ref byte[] types)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| points | PointF[]& | Bevat bij terugkeer een reeks System.Drawing.PointF-structuren die de punten in het pad vertegenwoordigen. |
-| types | Byte[]& | Bevat bij terugkeer een reeks bytes die de soorten punten in het pad vertegenwoordigen. |
+| punten | PointF[]& | Bij terugkeer bevat het een array van System.Drawing.PointF-structuren die de punten in het pad vertegenwoordigen. |
+| typen | Byte[]& | Bij terugkeer bevat het een array van bytes die de typen van punten in het pad vertegenwoordigen. |
 
-### Winstwaarde
+### Retourwaarde
 
 Het aantal gekopieerde punten.
 
@@ -27,7 +27,7 @@ Het aantal gekopieerde punten.
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPathIterator](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

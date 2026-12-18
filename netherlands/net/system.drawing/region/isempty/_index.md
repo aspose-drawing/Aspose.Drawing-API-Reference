@@ -1,14 +1,14 @@
 ---
-title: Region.IsEmpty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Test of ditRegion heeft een leeg interieur op het opgegeven tekenoppervlak.
+title: "Region.IsEmpty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region methode. Test of deze Region een lege binnenkant heeft op het opgegeven tekenoppervlak"
 type: docs
 weight: 110
 url: /nl/net/system.drawing/region/isempty/
 ---
 ## Region.IsEmpty method
 
-Test of ditRegion heeft een leeg interieur op het opgegeven tekenoppervlak.
+Test of dit Region een lege binnenkant heeft op het opgegeven tekenoppervlak.
 
 ```csharp
 public bool IsEmpty(Graphics g)
@@ -16,17 +16,17 @@ public bool IsEmpty(Graphics g)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| g | Graphics | AGraphics dat stelt een tekenoppervlak voor. |
+| g | Graphics | Een Graphics die een tekenoppervlak vertegenwoordigt. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het interieur van dezeRegionis leeg wanneer de transformatie geassocieerd met*g* is toegepast; anders, vals.
+true als de binnenkant van deze Region leeg is wanneer de transformatie die aan *g* is gekoppeld wordt toegepast; anders false.
 
 ### Zie ook
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

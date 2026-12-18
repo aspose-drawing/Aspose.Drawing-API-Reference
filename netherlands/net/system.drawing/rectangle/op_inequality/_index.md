@@ -1,14 +1,14 @@
 ---
-title: Rectangle.op_Inequality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Test of tweeRectangle structuren verschillen in locatie of grootte.
+title: "Rectangle.op_Inequality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle-methode. Test of twee Rectangle-structuren verschillen in locatie of grootte"
 type: docs
 weight: 280
 url: /nl/net/system.drawing/rectangle/op_inequality/
 ---
 ## Rectangle Inequality operator
 
-Test of tweeRectangle structuren verschillen in locatie of grootte.
+Test of twee Rectangle-structuren verschillen in locatie of grootte.
 
 ```csharp
 public static bool operator !=(Rectangle left, Rectangle right)
@@ -16,17 +16,17 @@ public static bool operator !=(Rectangle left, Rectangle right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Rectangle | DeRectanglestructuur die zich links van de ongelijkheidsoperator bevindt. |
-| right | Rectangle | DeRectangle structuur die zich rechts van de ongelijkheidsoperator bevindt. |
+| links | Rectangle | De Rectangle-structuur die zich links van de ongelijkheidsoperator bevindt. |
+| rechts | Rectangle | De Rectangle-structuur die zich rechts van de ongelijkheidsoperator bevindt. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze operator komt terug`WAAR` als een van de eigenschappen X, Y, Breedte of Hoogte van de tweeRectangle structuren zijn ongelijk; anders`vals` .
+Deze operator retourneert `true` als een van de X-, Y-, Width- of Height-eigenschappen van de twee Rectangle-structuren ongelijk zijn; anders `false`.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

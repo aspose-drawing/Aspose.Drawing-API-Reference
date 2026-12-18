@@ -1,14 +1,14 @@
 ---
-title: ImageAttributes.ClearBrushRemapTable
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageAttributes methode. Hiermee wist u de tabel voor opnieuw toewijzen van penseelkleurenImageAttributes object.
+title: "ImageAttributes.ClearBrushRemapTable"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageAttributes-methode. Verwijdert de penseel-colorremap-tabel van dit ImageAttributes-object."
 type: docs
 weight: 20
 url: /nl/net/system.drawing.imaging/imageattributes/clearbrushremaptable/
 ---
 ## ImageAttributes.ClearBrushRemapTable method
 
-Hiermee wist u de tabel voor opnieuw toewijzen van penseelkleurenImageAttributes object.
+Leegt de kleur-herkaarttabel van de penseel van dit ImageAttributes-object.
 
 ```csharp
 public void ClearBrushRemapTable()
@@ -17,7 +17,7 @@ public void ClearBrushRemapTable()
 ### Zie ook
 
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

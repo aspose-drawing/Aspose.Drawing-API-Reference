@@ -1,27 +1,27 @@
 ---
-title: Color.R
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt de rode componentwaarde hiervanColor structuur.
+title: "Color.R"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Geeft de rode componentwaarde van deze Kleur-structuur"
 type: docs
 weight: 1540
 url: /nl/net/system.drawing/color/r/
 ---
 ## Color.R property
 
-Krijgt de rode componentwaarde hiervanColor structuur.
+Haalt de rode componentwaarde van deze Color‑structuur op.
 
 ```csharp
 public byte R { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De rode componentwaarde hiervanColor.
+De rode componentwaarde van deze Kleur.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

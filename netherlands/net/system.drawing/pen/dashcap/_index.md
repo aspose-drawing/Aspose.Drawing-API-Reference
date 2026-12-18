@@ -1,28 +1,28 @@
 ---
-title: Pen.DashCap
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Hiermee wordt de hoofdletterstijl opgehaald of ingesteld die wordt gebruikt aan het einde van de streepjes waaruit de stippellijnen zijn getekend met this Pen .
+title: "Pen.DashCap"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt op of stelt de capstijl in die wordt gebruikt aan het einde van de streepjes die de gestippelde lijnen vormen die met deze Pen zijn getekend"
 type: docs
 weight: 80
 url: /nl/net/system.drawing/pen/dashcap/
 ---
 ## Pen.DashCap property
 
-Hiermee wordt de hoofdletterstijl opgehaald of ingesteld die wordt gebruikt aan het einde van de streepjes waaruit de stippellijnen zijn getekend met this Pen .
+Haalt op of stelt de cap‑stijl in die wordt gebruikt aan het einde van de streepjes die de gestreepte lijnen vormen die met deze Pen zijn getekend.
 
 ```csharp
 public DashCap DashCap { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een van deDashCap waarden die de dopstijl vertegenwoordigen die wordt gebruikt aan het begin en het einde van de streepjes die hiermee de stippellijnen vormenPen.
+Een van de DashCap-waarden die de capstijl vertegenwoordigt die wordt gebruikt aan het begin en einde van de streepjes die de gestippelde lijnen vormen die met deze Pen zijn getekend.
 
 ### Zie ook
 
 * enum [DashCap](../../../system.drawing.drawing2d/dashcap/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Size
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle eigendom. Haalt of stelt de grootte hiervan inRectangle .
+title: "Rectangle.Size"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle-eigenschap. Haalt de grootte van deze Rectangle op of stelt deze in"
 type: docs
 weight: 160
 url: /nl/net/system.drawing/rectangle/size/
 ---
 ## Rectangle.Size property
 
-Haalt of stelt de grootte hiervan inRectangle .
+Haalt de grootte van deze Rectangle op of stelt deze in.
 
 ```csharp
 public Size Size { get; set; }
@@ -18,7 +18,7 @@ public Size Size { get; set; }
 
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

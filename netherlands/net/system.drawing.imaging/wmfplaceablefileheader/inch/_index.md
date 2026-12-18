@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Inch
-second_title: Aspose.Drawing voor .NET API-referentie
-description: WmfPlaceableFileHeader eigendom. Haalt het aantal twips per inch op of stelt het in.
+title: "WmfPlaceableFileHeader.Inch"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "WmfPlaceableFileHeader-eigenschap. Haalt het aantal twips per inch op of stelt het in."
 type: docs
 weight: 80
 url: /nl/net/system.drawing.imaging/wmfplaceablefileheader/inch/
 ---
 ## WmfPlaceableFileHeader.Inch property
 
-Haalt het aantal twips per inch op of stelt het in.
+Haalt op of stelt het aantal twips per inch in.
 
 ```csharp
 public short Inch { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Het aantal twips per inch.
 
 ### Zie ook
 
 * class [WmfPlaceableFileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

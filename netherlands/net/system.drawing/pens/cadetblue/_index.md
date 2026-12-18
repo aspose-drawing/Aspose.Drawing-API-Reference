@@ -1,28 +1,28 @@
 ---
-title: Pens.CadetBlue
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de cadet blauwPen .
+title: "Pens.CadetBlue"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de cadetblauwe Pen terug"
 type: docs
 weight: 140
 url: /nl/net/system.drawing/pens/cadetblue/
 ---
 ## Pens.CadetBlue property
 
-Krijgt de cadet blauwPen .
+Haalt de cadet blue Pen op.
 
 ```csharp
 public static Pen CadetBlue { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De cadet blauwPen .
+De cadetblauwe Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

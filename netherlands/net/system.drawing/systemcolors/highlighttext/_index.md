@@ -1,14 +1,14 @@
 ---
-title: SystemColors.HighlightText
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de kleur is van de tekst van geselecteerde items.
+title: "SystemColors.HighlightText"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de kleur van de tekst van geselecteerde items is."
 type: docs
 weight: 190
 url: /nl/net/system.drawing/systemcolors/highlighttext/
 ---
 ## SystemColors.HighlightText property
 
-Krijgt eenColor structuur die de kleur is van de tekst van geselecteerde items.
+Haalt een Color-structuur op die de kleur van de tekst van geselecteerde items is.
 
 ```csharp
 public static Color HighlightText { get; }
@@ -18,7 +18,7 @@ public static Color HighlightText { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

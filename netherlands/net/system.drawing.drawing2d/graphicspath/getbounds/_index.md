@@ -1,35 +1,35 @@
 ---
-title: GraphicsPath.GetBounds
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath methode. Geeft een rechthoek terug die dit begrenstGraphicsPath .
+title: "GraphicsPath.GetBounds"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-methode. Retourneert een rechthoek die deze GraphicsPath omsluit."
 type: docs
 weight: 260
 url: /nl/net/system.drawing.drawing2d/graphicspath/getbounds/
 ---
 ## GetBounds() {#getbounds}
 
-Geeft een rechthoek terug die dit begrenstGraphicsPath .
+Retourneert een rechthoek die dit `GraphicsPath` omsluit.
 
 ```csharp
 public RectangleF GetBounds()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-ARectangleF dat vertegenwoordigt een rechthoek die dit begrenst GraphicsPath.
+Een RectangleF die een rechthoek vertegenwoordigt die deze GraphicsPath omsluit.
 
 ### Zie ook
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetBounds(Matrix) {#getbounds_1}
 
-Geeft een rechthoek terug die dit begrenstGraphicsPath wanneer dit pad is getransformeerd door het opgegevenMatrix .
+Retourneert een rechthoek die dit `GraphicsPath` omsluit wanneer dit pad wordt getransformeerd door de opgegeven Matrix.
 
 ```csharp
 public RectangleF GetBounds(Matrix matrix)
@@ -37,25 +37,25 @@ public RectangleF GetBounds(Matrix matrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | DeMatrix dat specificeert een transformatie die op dit pad moet worden toegepast voordat de begrenzende rechthoek wordt berekend. Dit pad wordt niet permanent getransformeerd; de transformatie wordt alleen gebruikt tijdens het proces van het berekenen van de begrenzende rechthoek. |
+| matrix | Matrix | De Matrix die een transformatie specificeert die op dit pad moet worden toegepast voordat de omvattende rechthoek wordt berekend. Dit pad wordt niet permanent getransformeerd; de transformatie wordt alleen gebruikt tijdens het proces van het berekenen van de omvattende rechthoek. |
 
-### Winstwaarde
+### Retourwaarde
 
-ARectangleF dat vertegenwoordigt een rechthoek die dit begrenst GraphicsPath.
+Een RectangleF die een rechthoek vertegenwoordigt die deze GraphicsPath omsluit.
 
 ### Zie ook
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetBounds(Matrix, Pen) {#getbounds_2}
 
-Geeft een rechthoek terug die dit begrenstGraphicsPath wanneer het huidige pad is getransformeerd door het opgegevenMatrix en getekend met de opgegevenPen .
+Retourneert een rechthoek die dit `GraphicsPath` omsluit wanneer het huidige pad wordt getransformeerd door de opgegeven Matrix en getekend met de opgegeven Pen.
 
 ```csharp
 public RectangleF GetBounds(Matrix matrix, Pen pen)
@@ -63,12 +63,12 @@ public RectangleF GetBounds(Matrix matrix, Pen pen)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | DeMatrix dat een transformatie specificeert die moet worden toegepast op dit pad voordat de begrenzende rechthoek wordt berekend. Dit pad wordt niet permanent getransformeerd; de transformatie wordt alleen gebruikt tijdens het proces van het berekenen van de begrenzende rechthoek. |
-| pen | Pen | DePen waarmee je de tekentGraphicsPath. |
+| matrix | Matrix | De Matrix die een transformatie specificeert die op dit pad moet worden toegepast voordat de omvattende rechthoek wordt berekend. Dit pad wordt niet permanent getransformeerd; de transformatie wordt alleen gebruikt tijdens het proces van het berekenen van de omvattende rechthoek. |
+| pen | Pen | De Pen waarmee de GraphicsPath wordt getekend. |
 
-### Winstwaarde
+### Retourwaarde
 
-ARectangleF dat vertegenwoordigt een rechthoek die deze begrenstGraphicsPath.
+Een RectangleF die een rechthoek vertegenwoordigt die deze GraphicsPath omsluit.
 
 ### Zie ook
 
@@ -76,7 +76,7 @@ ARectangleF dat vertegenwoordigt een rechthoek die deze begrenstGraphicsPath.
 * class [Matrix](../../matrix/)
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

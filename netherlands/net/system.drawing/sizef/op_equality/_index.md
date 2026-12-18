@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Equality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SizeF methode. Test of tweeSizeF structuren zijn gelijk.
+title: "SizeF.op_Equality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SizeF-methode. Test of twee SizeF-structuren gelijk zijn."
 type: docs
 weight: 150
 url: /nl/net/system.drawing/sizef/op_equality/
 ---
 ## SizeF Equality operator
 
-Test of tweeSizeF structuren zijn gelijk.
+Test of twee SizeF-structuren gelijk zijn.
 
 ```csharp
 public static bool operator ==(SizeF sz1, SizeF sz2)
@@ -16,17 +16,17 @@ public static bool operator ==(SizeF sz1, SizeF sz2)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sz1 | SizeF | DeSizeF structuur aan de linkerkant van de gelijkheidsoperator. |
-| sz2 | SizeF | DeSizeF structuur aan de rechterkant van de gelijkheidsoperator. |
+| sz1 | SizeF | De SizeF-structuur aan de linkerkant van de gelijkheidsoperator. |
+| sz2 | SizeF | De SizeF-structuur aan de rechterkant van de gelijkheidsoperator. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze operator retourneert waar als*sz1* En*sz2* gelijke breedte en hoogte hebben; anders, false.
+Deze operator geeft true terug als *sz1* en *sz2* gelijke breedte en hoogte hebben; anders false.
 
 ### Zie ook
 
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

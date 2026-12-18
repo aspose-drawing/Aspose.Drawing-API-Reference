@@ -1,28 +1,28 @@
 ---
-title: Graphics.VisibleClipBounds
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Krijgt de begrenzende rechthoek van het zichtbare clippinggebied hiervanGraphics .
+title: "Graphics.VisibleClipBounds"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Geeft het begrenzende rechthoek van het zichtbare knipgebied van deze Graphics."
 type: docs
 weight: 200
 url: /nl/net/system.drawing/graphics/visibleclipbounds/
 ---
 ## Graphics.VisibleClipBounds property
 
-Krijgt de begrenzende rechthoek van het zichtbare clipping-gebied hiervanGraphics .
+Haalt de begrenzende rechthoek van het zichtbare knipgebied van deze Graphics op.
 
 ```csharp
 public RectangleF VisibleClipBounds { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EENRectangleF structuur die een begrenzende rechthoek vertegenwoordigt voor het zichtbare uitknipgebied hiervanGraphics .
+Een RectangleF-structuur die een begrenzende rechthoek voor het zichtbare knipgebied van deze Graphics vertegenwoordigt.
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

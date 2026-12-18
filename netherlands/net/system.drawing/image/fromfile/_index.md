@@ -1,14 +1,14 @@
 ---
-title: Image.FromFile
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Creëert eenImage uit het opgegeven bestand.
+title: "Image.FromFile"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-methode. Maakt een Image aan vanuit het opgegeven bestand"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/image/fromfile/
 ---
 ## Image.FromFile method
 
-Creëert eenImage uit het opgegeven bestand.
+Maakt een Image aan vanuit het opgegeven bestand.
 
 ```csharp
 public static Image FromFile(string filename)
@@ -16,16 +16,16 @@ public static Image FromFile(string filename)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| filename | String | Een tekenreeks die de naam bevat van het bestand waaruit the moet worden gemaaktImage. |
+| bestandsnaam | String | Een string die de naam van het bestand bevat waaruit de Image moet worden gemaakt. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeImage deze methode creëert.
+De Image die deze methode maakt.
 
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

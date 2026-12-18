@@ -1,14 +1,14 @@
 ---
-title: Color.op_Equality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color methode. Test of er twee zijn opgegevenColor structuren zijn equivalent.
+title: "Color.op_Equality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color methode. Testt of twee opgegeven Color-structuren gelijk zijn"
 type: docs
 weight: 1630
 url: /nl/net/system.drawing/color/op_equality/
 ---
 ## Color Equality operator
 
-Test of er twee zijn opgegevenColor structuren zijn equivalent.
+Test of twee opgegeven Color-structuren gelijk zijn.
 
 ```csharp
 public static bool operator ==(Color left, Color right)
@@ -16,17 +16,17 @@ public static bool operator ==(Color left, Color right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Color | DeColordat is links van de gelijkheidsoperator. |
-| right | Color | DeColor dat is rechts van de gelijkheidsoperator. |
+| links | Color | De Color die zich links van de gelijkheidsoperator bevindt. |
+| rechts | Color | De Color die zich rechts van de gelijkheidsoperator bevindt. |
 
-### Winstwaarde
+### Retourwaarde
 
-`WAAR` als de tweeColor structuren zijn gelijk; anders,`vals` .
+`true` als de twee Color-structuren gelijk zijn; anders `false`.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

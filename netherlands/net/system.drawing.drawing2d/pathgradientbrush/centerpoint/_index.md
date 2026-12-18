@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.CenterPoint
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush eigendom. Haalt of stelt het middelpunt van de padgradiënt in.
+title: "PathGradientBrush.CenterPoint"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush-eigenschap. Haalt het middelpunt van de padverloop op of stelt het in."
 type: docs
 weight: 40
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/centerpoint/
 ---
 ## PathGradientBrush.CenterPoint property
 
-Haalt of stelt het middelpunt van de padgradiënt in.
+Haalt of stelt het middelpunt van de padverloop in.
 
 ```csharp
 public PointF CenterPoint { get; set; }
@@ -18,7 +18,7 @@ public PointF CenterPoint { get; set; }
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

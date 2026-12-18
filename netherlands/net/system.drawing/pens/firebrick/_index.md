@@ -1,28 +1,28 @@
 ---
-title: Pens.Firebrick
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de vuurvaste steenPen .
+title: "Pens.Firebrick"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de vuursteenkleurige Pen op"
 type: docs
 weight: 430
 url: /nl/net/system.drawing/pens/firebrick/
 ---
 ## Pens.Firebrick property
 
-Krijgt de vuurvaste steenPen .
+Haalt de baksteenrood Pen op.
 
 ```csharp
 public static Pen Firebrick { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De vuursteenPen .
+De vuursteenkleurige Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

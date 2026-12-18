@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Contains
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF methode. Bepaalt of het gespecificeerde punt hierin is opgenomenRectangleF structuur.
+title: "RectangleF.Contains"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-methode. Bepaalt of het opgegeven punt binnen deze RectangleF-structuur ligt."
 type: docs
 weight: 180
 url: /nl/net/system.drawing/rectanglef/contains/
 ---
 ## Contains(float, float) {#contains}
 
-Bepaalt of het gespecificeerde punt hierin is opgenomenRectangleF structuur.
+Bepaalt of het opgegeven punt zich binnen deze RectangleF‑structuur bevindt.
 
 ```csharp
 public bool Contains(float x, float y)
@@ -19,21 +19,21 @@ public bool Contains(float x, float y)
 | x | Single | de x-coördinaat van het te testen punt. |
 | y | Single | De y-coördinaat van het te testen punt. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als het door x en y gedefinieerde punt hierin is opgenomenRectangleF structuur; anders`vals` .
+Deze methode retourneert `true` als het door x en y gedefinieerde punt binnen deze RectangleF-structuur ligt; anders `false`.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(PointF) {#contains_1}
 
-Bepaalt of het gespecificeerde punt hierin is opgenomenRectangleF structuur.
+Bepaalt of het opgegeven punt zich binnen deze RectangleF‑structuur bevindt.
 
 ```csharp
 public bool Contains(PointF pt)
@@ -41,24 +41,24 @@ public bool Contains(PointF pt)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pt | PointF | DePointF testen. |
+| pt | PointF | De PointF om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als het punt dat wordt vertegenwoordigd door de pt-parameter hierin is opgenomenRectangleF structuur; anders`vals` .
+Deze methode retourneert `true` als het door de pt-parameter gerepresenteerde punt binnen deze RectangleF-structuur ligt; anders `false`.
 
 ### Zie ook
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(RectangleF) {#contains_2}
 
-Bepaalt of het rechthoekige gebied vertegenwoordigd door*rect* zit hier helemaal inRectangleF structuur.
+Bepaalt of de rechthoekige regio die wordt weergegeven door *rect* volledig binnen deze RectangleF‑structuur is opgenomen.
 
 ```csharp
 public bool Contains(RectangleF rect)
@@ -66,16 +66,16 @@ public bool Contains(RectangleF rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | RectangleF | DeRectangleF testen. |
+| rect | RectangleF | De RectangleF om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als het rechthoekige gebied vertegenwoordigd door*rect* is volledig vervat in het rechthoekige gebied dat hierdoor wordt weergegevenRectangleF ; anders`vals` .
+Deze methode retourneert `true` als het door *rect* gerepresenteerde rechthoekige gebied volledig binnen het door deze RectangleF gerepresenteerde rechthoekige gebied ligt; anders `false`.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

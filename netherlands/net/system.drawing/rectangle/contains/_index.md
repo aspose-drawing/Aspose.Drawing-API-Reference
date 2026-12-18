@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Contains
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Bepaalt of het gespecificeerde punt hierin is opgenomenRectangle structuur.
+title: "Rectangle.Contains"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle methode. Bepaalt of het opgegeven punt zich binnen deze Rectangle-structuur bevindt."
 type: docs
 weight: 210
 url: /nl/net/system.drawing/rectangle/contains/
 ---
 ## Contains(int, int) {#contains}
 
-Bepaalt of het gespecificeerde punt hierin is opgenomenRectangle structuur.
+Bepaalt of het opgegeven punt zich binnen deze Rectangle-structuur bevindt.
 
 ```csharp
 public bool Contains(int x, int y)
@@ -19,21 +19,21 @@ public bool Contains(int x, int y)
 | x | Int32 | De x-coördinaat van het te testen punt. |
 | y | Int32 | De y-coördinaat van het te testen punt. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als het punt gedefinieerd door*x* En*y* zit hierinRectangle structuur; anders`vals` .
+Deze methode retourneert `true` als het door *x* en *y* gedefinieerde punt zich binnen deze Rectangle-structuur bevindt; anders `false`.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(Point) {#contains_1}
 
-Bepaalt of het gespecificeerde punt hierin is opgenomenRectangle structuur.
+Bepaalt of het opgegeven punt zich binnen deze Rectangle-structuur bevindt.
 
 ```csharp
 public bool Contains(Point pt)
@@ -41,24 +41,24 @@ public bool Contains(Point pt)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pt | Point | DePoint testen. |
+| pt | Point | Het punt om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als het punt vertegenwoordigd door*pt* zit hierinRectangle structuur; anders`vals` .
+Deze methode retourneert `true` als het punt dat wordt weergegeven door *pt* zich binnen deze Rectangle-structuur bevindt; anders `false`.
 
 ### Zie ook
 
 * struct [Point](../../point/)
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(Rectangle) {#contains_2}
 
-Bepaalt of het rechthoekige gebied vertegenwoordigd door*rect* is volledig vervat in het rechthoekige gebied dat hierdoor wordt weergegeven[`Rectangle`](../) .
+Bepaalt of de rechthoekige regio die wordt weergegeven door *rect* volledig binnen de rechthoekige regio die door deze [`Rectangle`](../) wordt weergegeven, zit.
 
 ```csharp
 public bool Contains(Rectangle rect)
@@ -66,16 +66,16 @@ public bool Contains(Rectangle rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Rectangle | De[`Rectangle`](../) testen. |
+| rect | Rectangle | De te testen [`Rectangle`](../). |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode keert terug`WAAR` als de rechthoek vertegenwoordigd door*rect* is volledig vervat in het rechthoekige gebied dat hierdoor wordt weergegeven[`Rectangle`](../) ; anders`vals`.
+Deze methode retourneert `true` als de rechthoek die wordt weergegeven door *rect* volledig binnen de rechthoekige regio die door deze [`Rectangle`](../) wordt weergegeven, zit; anders `false`.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

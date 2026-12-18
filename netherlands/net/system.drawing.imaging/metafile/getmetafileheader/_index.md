@@ -1,14 +1,14 @@
 ---
-title: Metafile.GetMetafileHeader
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Metafile methode. Retourneert deMetafileHeader gekoppeld aan het gespecificeerdeMetafile .
+title: "Metafile.GetMetafileHeader"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Metafile-methode. Retourneert de MetafileHeader die is gekoppeld aan de opgegeven Metafile"
 type: docs
 weight: 160
 url: /nl/net/system.drawing.imaging/metafile/getmetafileheader/
 ---
 ## GetMetafileHeader(Stream) {#getmetafileheader}
 
-Retourneert deMetafileHeader gekoppeld aan het gespecificeerdeMetafile .
+Retourneert de MetafileHeader die bij de opgegeven Metafile hoort.
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(Stream stream)
@@ -16,24 +16,24 @@ public static MetafileHeader GetMetafileHeader(Stream stream)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | AStream bevattende deMetafile waarvoor een header wordt opgehaald. |
+| stream | Stream | Een Stream die de Metafile bevat waarvoor een header wordt opgehaald. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeMetafileHeader gekoppeld aan het gespecificeerdeMetafile .
+De MetafileHeader die is gekoppeld aan de opgegeven Metafile.
 
 ### Zie ook
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader(string) {#getmetafileheader_1}
 
-Retourneert deMetafileHeader gekoppeld aan het gespecificeerdeMetafile .
+Retourneert de MetafileHeader die bij de opgegeven Metafile hoort.
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(string fileName)
@@ -41,38 +41,38 @@ public static MetafileHeader GetMetafileHeader(string fileName)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| fileName | String | AString met de naam van deMetafile waarvoor een header wordt opgehaald. |
+| fileName | String | Een String die de naam van de Metafile bevat waarvoor een header wordt opgehaald. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeMetafileHeader gekoppeld aan het gespecificeerdeMetafile .
+De MetafileHeader die is gekoppeld aan de opgegeven Metafile.
 
 ### Zie ook
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader()
 
-Retourneert deMetafileHeader hiermee in verband gebrachtMetafile .
+Retourneert de MetafileHeader die bij deze Metafile hoort.
 
 ```csharp
 public MetafileHeader GetMetafileHeader()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-DeMetafileHeader hiermee in verband gebrachtMetafile.
+De MetafileHeader die is gekoppeld aan deze Metafile.
 
 ### Zie ook
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

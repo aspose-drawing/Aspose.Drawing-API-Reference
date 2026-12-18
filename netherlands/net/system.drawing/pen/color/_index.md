@@ -1,28 +1,28 @@
 ---
-title: Pen.Color
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Haalt of stelt de kleur hiervan inPen .
+title: "Pen.Color"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt op of stelt de kleur van deze Pen in"
 type: docs
 weight: 40
 url: /nl/net/system.drawing/pen/color/
 ---
 ## Pen.Color property
 
-Haalt of stelt de kleur hiervan inPen .
+Haalt op of stelt de kleur van deze Pen in.
 
 ```csharp
 public Color Color { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EEN`Color` structuur die de kleur hiervan vertegenwoordigtPen .
+Een `Color`-structuur die de kleur van deze Pen vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

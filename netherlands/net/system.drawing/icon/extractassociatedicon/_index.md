@@ -1,14 +1,14 @@
 ---
-title: Icon.ExtractAssociatedIcon
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Icon methode. Retourneert een pictogramrepresentatie van een afbeelding die zich in het opgegeven bestand bevindt.
+title: "Icon.ExtractAssociatedIcon"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Icon-methode. Retourneert een pictogramrepresentatie van een afbeelding die in het opgegeven bestand zit."
 type: docs
 weight: 20
 url: /nl/net/system.drawing/icon/extractassociatedicon/
 ---
 ## Icon.ExtractAssociatedIcon method
 
-Retourneert een pictogramrepresentatie van een afbeelding die zich in het opgegeven bestand bevindt.
+Retourneert een pictogramrepresentatie van een afbeelding die zich bevindt in het opgegeven bestand.
 
 ```csharp
 public static Icon ExtractAssociatedIcon(string filePath)
@@ -18,14 +18,14 @@ public static Icon ExtractAssociatedIcon(string filePath)
 | --- | --- | --- |
 | filePath | String | Het pad naar het bestand dat een afbeelding bevat. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeIcon weergave van de afbeelding die zich in het opgegeven bestand bevindt.
+De Icon-representatie van de afbeelding die in het opgegeven bestand zit.
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

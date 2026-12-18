@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Width
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF eigendom. Hiermee wordt de breedte van deze RectangleFstructuur opgehaald of ingesteld.
+title: "RectangleF.Width"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-eigenschap. Haalt de breedte op of stelt deze in voor deze RectangleF-structuur."
 type: docs
 weight: 150
 url: /nl/net/system.drawing/rectanglef/width/
 ---
 ## RectangleF.Width property
 
-Hiermee wordt de breedte van deze RectangleF-structuur opgehaald of ingesteld.
+Haalt de breedte op of stelt deze in voor deze RectangleF‑structuur.
 
 ```csharp
 public float Width { get; set; }
@@ -17,7 +17,7 @@ public float Width { get; set; }
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

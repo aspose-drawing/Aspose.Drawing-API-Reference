@@ -1,28 +1,28 @@
 ---
-title: Graphics.ClipBounds
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Krijgt eenRectangleF structuur die het clippinggebied hiervan begrenstGraphics .
+title: "Graphics.ClipBounds"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics‑eigenschap. Haalt een RectangleF‑structuur op die de clip‑regio van dit Graphics‑object begrenst."
 type: docs
 weight: 40
 url: /nl/net/system.drawing/graphics/clipbounds/
 ---
 ## Graphics.ClipBounds property
 
-Krijgt een[`RectangleF`](../../rectanglef/) structuur die het clipping-gebied hiervan begrenst[`Graphics`](../) .
+Haalt een [`RectangleF`](../../rectanglef/) structuur op die de clip‑regio van deze [`Graphics`](../) begrenst.
 
 ```csharp
 public RectangleF ClipBounds { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De[`RectangleF`](../../rectanglef/) structuur die het clipping-gebied hiervan begrenst[`Graphics`](../) .
+De [`RectangleF`](../../rectanglef/) structuur die de clip‑regio van deze [`Graphics`](../) begrenst.
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

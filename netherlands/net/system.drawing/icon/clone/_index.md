@@ -1,27 +1,27 @@
 ---
-title: Icon.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Icon methode. Kloont deIcon  een dubbele afbeelding maken.
+title: "Icon.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Icon-methode. Kloont het Icon en maakt een duplicaat van de afbeelding."
 type: docs
 weight: 80
 url: /nl/net/system.drawing/icon/clone/
 ---
 ## Icon.Clone method
 
-Kloont deIcon , een dubbele afbeelding maken.
+Kloont het Icon en maakt een duplicaatafbeelding.
 
 ```csharp
 public object Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een object dat naar eenIcon .
+Een object dat kan worden gecast naar een Icon.
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

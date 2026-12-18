@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.ToWin32
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorTranslator methode. converteertColor structuur naar Win32 presentatie van kleur.
+title: "ColorTranslator.ToWin32"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorTranslator-methode. Converteert de Color‑structuur naar de Win32‑presentatie van een kleur"
 type: docs
 weight: 70
 url: /nl/net/system.drawing/colortranslator/towin32/
 ---
 ## ColorTranslator.ToWin32 method
 
-converteert[`Color`](../../color/) structuur naar Win32 presentatie van kleur.
+Converteert de [`Color`](../../color/)‑structuur naar de Win32‑presentatie van een kleur.
 
 ```csharp
 public static int ToWin32(Color c)
@@ -16,17 +16,17 @@ public static int ToWin32(Color c)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| c | Color | [`Color`](../../color/) structuur om te zetten. |
+| c | Color | [`Color`](../../color/) structuur om te converteren. |
 
-### Winstwaarde
+### Retourwaarde
 
-Waarde die de Win32-kleurindeling vertegenwoordigt.
+Waarde die het Win32-formaat van kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* naamruimte [System.Drawing](../../colortranslator/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

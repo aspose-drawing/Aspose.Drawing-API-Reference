@@ -1,14 +1,14 @@
 ---
-title: SolidBrush.Color
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SolidBrush eigendom. Haalt de kleur van dit SolidBrushobject op of stelt deze in.
+title: "SolidBrush.Color"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SolidBrush-eigenschap. Haalt de kleur op van dit SolidBrush-object of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/system.drawing/solidbrush/color/
 ---
 ## SolidBrush.Color property
 
-Haalt de kleur van dit SolidBrush-object op of stelt deze in.
+Haalt op of stelt de kleur van dit SolidBrush-object in.
 
 ```csharp
 public Color Color { get; set; }
@@ -18,7 +18,7 @@ public Color Color { get; set; }
 
 * struct [Color](../../color/)
 * class [SolidBrush](../)
-* naamruimte [System.Drawing](../../solidbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

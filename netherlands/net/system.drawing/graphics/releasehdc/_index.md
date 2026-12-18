@@ -1,14 +1,14 @@
 ---
-title: Graphics.ReleaseHdc
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Geeft een apparaatcontexthandle vrij die is verkregen door een eerdere aanroep naar deGetHdc method hiervanGraphics .
+title: "Graphics.ReleaseHdc"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Vrijgeeft een apparaatcontexthandvat verkregen door een eerdere aanroep van de GetHdc-methode van deze Graphics."
 type: docs
 weight: 640
 url: /nl/net/system.drawing/graphics/releasehdc/
 ---
 ## ReleaseHdc(IntPtr) {#releasehdc_1}
 
-Geeft een apparaatcontexthandle vrij die is verkregen door een eerdere aanroep naar deGetHdc method hiervanGraphics .
+Geeft een device context-handle vrij die verkregen is via een eerdere aanroep van de GetHdc-methode van deze Graphics.
 
 ```csharp
 public void ReleaseHdc(IntPtr hdc)
@@ -16,19 +16,19 @@ public void ReleaseHdc(IntPtr hdc)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| hdc | IntPtr | Omgaan met een apparaatcontext verkregen door een eerdere aanroep naar deGetHdc methode hiervanGraphics. |
+| hdc | IntPtr | Handvat naar een apparaatcontext verkregen door een eerdere aanroep van de GetHdc-methode van deze Graphics. |
 
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ReleaseHdc() {#releasehdc}
 
-Geeft een apparaatcontexthandle vrij die is verkregen door een eerdere aanroep naar deGetHdc methode hiervanGraphics .
+Geeft een device context-handle vrij die verkregen is via een eerdere aanroep van de GetHdc-methode van deze Graphics.
 
 ```csharp
 public void ReleaseHdc()
@@ -37,7 +37,7 @@ public void ReleaseHdc()
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

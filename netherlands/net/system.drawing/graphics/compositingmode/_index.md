@@ -1,28 +1,28 @@
 ---
-title: Graphics.CompositingMode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Hiermee wordt een waarde opgehaald of ingesteld die aangeeft hoe samengestelde afbeeldingen hierop worden getekendGraphics .
+title: "Graphics.CompositingMode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Haalt een waarde op of stelt een waarde in die aangeeft hoe samengestelde afbeeldingen worden getekend op deze Graphics."
 type: docs
 weight: 50
 url: /nl/net/system.drawing/graphics/compositingmode/
 ---
 ## Graphics.CompositingMode property
 
-Hiermee wordt een waarde opgehaald of ingesteld die aangeeft hoe samengestelde afbeeldingen hierop worden getekendGraphics .
+Haalt op of stelt een waarde in die aangeeft hoe samengestelde afbeeldingen naar deze Graphics worden getekend.
 
 ```csharp
 public CompositingMode CompositingMode { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Deze eigenschap specificeert een lid van deCompositingMode opsomming. De standaardwaarde isSourceOver .
+Deze eigenschap specificeert een lid van de CompositingMode-enumeratie. Standaard is SourceOver.
 
 ### Zie ook
 
 * enum [CompositingMode](../../../system.drawing.drawing2d/compositingmode/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.ColorMatrix
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorMatrix constructeur. Initialiseert een nieuw exemplaar van hetColorMatrix klasse.
+title: "ColorMatrix.ColorMatrix"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorMatrix constructor. Initialiseert een nieuw exemplaar van de ColorMatrix-klasse"
 type: docs
 weight: 10
 url: /nl/net/system.drawing.imaging/colormatrix/colormatrix/
 ---
 ## ColorMatrix() {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`ColorMatrix`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`ColorMatrix`](../) klasse.
 
 ```csharp
 public ColorMatrix()
@@ -17,14 +17,14 @@ public ColorMatrix()
 ### Zie ook
 
 * class [ColorMatrix](../)
-* naamruimte [System.Drawing.Imaging](../../colormatrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorMatrix(float[][]) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`ColorMatrix`](../) klasse met behulp van de elementen in de specific matrix*newColorMatrix* .
+Initialiseert een nieuw exemplaar van de [`ColorMatrix`](../) klasse met behulp van de elementen in de opgegeven matrix *newColorMatrix*.
 
 ```csharp
 public ColorMatrix(float[][] newColorMatrix)
@@ -32,12 +32,12 @@ public ColorMatrix(float[][] newColorMatrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| newColorMatrix | Single[][] | De waarden van de elementen voor het nieuweColorMatrix. |
+| newColorMatrix | Single[][] | De waarden van de elementen voor de nieuwe ColorMatrix. |
 
 ### Zie ook
 
 * class [ColorMatrix](../)
-* naamruimte [System.Drawing.Imaging](../../colormatrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

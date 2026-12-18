@@ -1,28 +1,28 @@
 ---
-title: EncoderParameters.Param
-second_title: Aspose.Drawing voor .NET API-referentie
-description: EncoderParameters eigendom. Haalt of stelt een array vanEncoderParameter objecten.
+title: "EncoderParameters.Param"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "EncoderParameters eigenschap. Haalt op of stelt een array van EncoderParameter-objecten in."
 type: docs
 weight: 20
 url: /nl/net/system.drawing.imaging/encoderparameters/param/
 ---
 ## EncoderParameters.Param property
 
-Haalt of stelt een array vanEncoderParameter objecten.
+Haalt op of stelt een array van EncoderParameter-objecten in.
 
 ```csharp
 public EncoderParameter[] Param { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De reeks vanEncoderParameter voorwerpen.
+De array van EncoderParameter-objecten.
 
 ### Zie ook
 
 * class [EncoderParameter](../../encoderparameter/)
 * class [EncoderParameters](../)
-* naamruimte [System.Drawing.Imaging](../../encoderparameters/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 

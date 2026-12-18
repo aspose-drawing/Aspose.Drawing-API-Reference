@@ -1,27 +1,27 @@
 ---
-title: FontFamily.Name
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily eigendom. Krijgt de naam hiervanFontFamily .
+title: "FontFamily.Name"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-eigenschap. Haalt de naam van deze FontFamily op."
 type: docs
 weight: 50
 url: /nl/net/system.drawing/fontfamily/name/
 ---
 ## FontFamily.Name property
 
-Krijgt de naam hiervanFontFamily .
+Haalt de naam van deze FontFamily op.
 
 ```csharp
 public string Name { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AString dat staat voor de naam hiervanFontFamily.
+Een String die de naam van deze FontFamily vertegenwoordigt.
 
 ### Zie ook
 
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

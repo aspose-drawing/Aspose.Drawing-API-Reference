@@ -1,33 +1,33 @@
 ---
-title: GraphicsPath.PathTypes
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath eigendom. Haalt de typen van de corresponderende punten op in dePathPoints matrix.
+title: "GraphicsPath.PathTypes"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-eigenschap. Haalt de typen op van de overeenkomstige punten in de PathPoints-array."
 type: docs
 weight: 50
 url: /nl/net/system.drawing.drawing2d/graphicspath/pathtypes/
 ---
 ## GraphicsPath.PathTypes property
 
-Haalt de typen van de corresponderende punten op in dePathPoints matrix.
+Haalt de types van de overeenkomstige punten in de PathPoints‑array op.
 
 ```csharp
 public byte[] PathTypes { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Een reeks bytes die de typen van de overeenkomstige punten in het pad specificeert.
+Een array van bytes die de typen van de overeenkomstige punten in het pad specificeert.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
-| ArgumentException | Er zijn geen punten op het pad. |
+| ArgumentException | Er zijn geen punten in het pad. |
 
 ### Zie ook
 
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

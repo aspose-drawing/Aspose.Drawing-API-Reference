@@ -1,14 +1,14 @@
 ---
-title: Enum WarpMode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.WarpMode opsomming. Specificeert het type warptransformatie toegepast in aWarp methode.
+title: "Enum WarpMode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.WarpMode enum. Specificeert het type warp-transformatie dat wordt toegepast in een Warp-methode."
 type: docs
-weight: 470
+weight: 460
 url: /nl/net/system.drawing.drawing2d/warpmode/
 ---
 ## WarpMode enumeration
 
-Specificeert het type warp-transformatie toegepast in aWarp methode.
+Specificeert het type warp-transformatie dat wordt toegepast in een Warp-methode.
 
 ```csharp
 public enum WarpMode
@@ -18,12 +18,12 @@ public enum WarpMode
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Perspective | `0` | Specificeert een perspectief verdraaiing. |
+| Perspective | `0` | Specificeert een perspectiefwarp. |
 | Bilinear | `1` | Specificeert een bilineaire warp. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.PaleGreen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het lichtgroenePen .
+title: "Pens.PaleGreen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de bleekgroene Pen op"
 type: docs
 weight: 1040
 url: /nl/net/system.drawing/pens/palegreen/
 ---
 ## Pens.PaleGreen property
 
-Krijgt het lichtgroenePen .
+Haalt de bleek groen Pen.
 
 ```csharp
 public static Pen PaleGreen { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het lichtgroenePen .
+De bleekgroene Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

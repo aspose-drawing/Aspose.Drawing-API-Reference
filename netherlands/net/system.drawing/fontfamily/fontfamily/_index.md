@@ -1,14 +1,14 @@
 ---
-title: FontFamily.FontFamily
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily constructeur. Initialiseert een nieuw exemplaar van hetFontFamily klasse met de opgegeven naam.
+title: "`FontFamily.FontFamily`"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-constructor. Initialiseert een nieuw exemplaar van de FontFamily-klasse met de opgegeven naam."
 type: docs
 weight: 10
 url: /nl/net/system.drawing/fontfamily/fontfamily/
 ---
 ## FontFamily(string) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`FontFamily`](../) klasse met de opgegeven naam.
+Initialiseert een nieuw exemplaar van de [`FontFamily`](../) klasse met de opgegeven naam.
 
 ```csharp
 public FontFamily(string name)
@@ -16,19 +16,19 @@ public FontFamily(string name)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | De naam van het nieuwe[`FontFamily`](../). |
+| name | String | De naam van de nieuwe [`FontFamily`](../). |
 
 ### Zie ook
 
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FontFamily(string, FontCollection) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`FontFamily`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`FontFamily`](../) klasse.
 
 ```csharp
 public FontFamily(string name, FontCollection fontCollection)
@@ -36,14 +36,14 @@ public FontFamily(string name, FontCollection fontCollection)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | De naam van de lettertypefamilie. |
-| fontCollection | FontCollection | De fontcollectie. |
+| naam | String | De naam van de lettertypefamilie. |
+| fontCollection | FontCollection | De lettertypecollectie. |
 
 ### Zie ook
 
 * class [FontCollection](../../../system.drawing.text/fontcollection/)
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

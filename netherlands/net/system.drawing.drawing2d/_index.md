@@ -1,56 +1,55 @@
 ---
-title: System.Drawing.Drawing2D
-second_title: Aspose.Drawing voor .NET API-referentie
-description: DeDrawing2D naamruimte biedt geavanceerde tweedimensionale en vector grafische functionaliteit.
+title: "System.Drawing.Drawing2D"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "De Drawing2D-namespace biedt geavanceerde tweedimensionale en vectorgrafische functionaliteit."
 type: docs
 weight: 30
 url: /nl/net/system.drawing.drawing2d/
 ---
-DeDrawing2D naamruimte biedt geavanceerde tweedimensionale en vector grafische functionaliteit.
+De Drawing2D-naamruimte biedt geavanceerde tweedimensionale en vectorgrafische functionaliteit.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [AdjustableArrowCap](./adjustablearrowcap/) | Vertegenwoordigt een verstelbare pijlvormige lijndop. Deze klasse kan niet worden geërfd. |
-| [Blend](./blend/) | Definieert een overvloeipatroon voor eenLinearGradientBrush object. Deze klasse kan niet worden geërfd. |
-| [ColorBlend](./colorblend/) | Definieert arrays van kleuren en posities die worden gebruikt voor het interpoleren van kleurovervloeiing in een veelkleurig verloop. Deze klasse kan niet worden geërfd. |
-| [CustomLineCap](./customlinecap/) | Bevat een aangepaste, door de gebruiker gedefinieerde regellimiet. |
-| [GraphicsContainer](./graphicscontainer/) | Vertegenwoordigt de interne gegevens van een grafische container. Deze klasse wordt gebruikt bij het opslaan van de status van eenGraphics object met behulp van deBeginContainer EnEndContainer methodes. Deze klasse kan niet worden geërfd. |
-| [GraphicsPath](./graphicspath/) | Vertegenwoordigt een reeks verbonden lijnen en krommen. |
-| [GraphicsPathIterator](./graphicspathiterator/) | Biedt de mogelijkheid om door subpaden in eenGraphicsPath en test de soorten vormen in elk subpad. Deze klasse kan niet worden geërfd. |
-| [GraphicsState](./graphicsstate/) | Vertegenwoordigt de toestand van een[`Graphics`](../system.drawing/graphics/) voorwerp. Dit object wordt geretourneerd door een aanroep naar de Save-methoden. Deze klasse kan niet worden geërfd. |
-| [HatchBrush](./hatchbrush/) | Definieert een rechthoekig penseel met een arceerstijl, een voorgrondkleur en een achtergrondkleur. Deze klasse kan niet worden overgenomen. |
-| [LinearGradientBrush](./lineargradientbrush/) | Kapselt eenBrush met een lineair verloop. Deze klasse kan niet worden geërfd. |
-| [Matrix](./matrix/) | Bevat een affiene matrix van 3 bij 3 die een geometrische transformatie vertegenwoordigt. Deze klasse kan niet worden geërfd. |
-| [NamespaceDoc](./namespacedoc/) | DeDrawing2D naamruimte biedt geavanceerde tweedimensionale en vector grafische functionaliteit. |
-| [PathData](./pathdata/) | Bevat de grafische gegevens waaruit eenGraphicsPath voorwerp. Deze klasse kan niet worden geërfd. |
-| [PathGradientBrush](./pathgradientbrush/) | Kapselt eenBrush object dat het interieur van een vultGraphicsPath object met een verloop. Deze klasse kan niet worden geërfd. |
-| [RegionData](./regiondata/) | Bevat de gegevens waaruit a bestaatRegion voorwerp. Deze klasse kan niet worden geërfd. |
-## Opsomming
+| [AdjustableArrowCap](./adjustablearrowcap/) | Stelt een verstelbare pijlvormige lijncap voor. Deze klasse kan niet worden geërfd. |
+| [Blend](./blend/) | Definieert een mengpatroon voor een LinearGradientBrush‑object. Deze klasse kan niet worden geërfd. |
+| [ColorBlend](./colorblend/) | Definieert arrays van kleuren en posities die worden gebruikt voor het interpoleren van kleurmenging in een meerkleurige gradient. Deze klasse kan niet worden geërfd. |
+| [CustomLineCap](./customlinecap/) | Omvat een aangepaste door de gebruiker gedefinieerde lijnkap. |
+| [GraphicsContainer](./graphicscontainer/) | Stelt de interne gegevens van een graphics‑container voor. Deze klasse wordt gebruikt bij het opslaan van de status van een Graphics‑object met behulp van de BeginContainer‑ en EndContainer‑methoden. Deze klasse kan niet worden geërfd. |
+| [GraphicsPath](./graphicspath/) | Stelt een reeks verbonden lijnen en krommen voor. |
+| [GraphicsPathIterator](./graphicspathiterator/) | Biedt de mogelijkheid om door subpaden in een GraphicsPath te itereren en de typen vormen die in elk subpad zijn opgenomen te testen. Deze klasse kan niet worden geërfd. |
+| [GraphicsState](./graphicsstate/) | Stelt de status van een [`Graphics`](../system.drawing/graphics/)‑object voor. Dit object wordt geretourneerd door een aanroep van de Save‑methoden. Deze klasse kan niet worden geërfd. |
+| [HatchBrush](./hatchbrush/) | Definieert een rechthoekige kwast met een hatchstijl, een voorgrondkleur en een achtergrondkleur. Deze klasse kan niet worden geërfd. |
+| [LinearGradientBrush](./lineargradientbrush/) | Omvat een Brush met een lineaire gradient. Deze klasse kan niet worden geërfd. |
+| [Matrix](./matrix/) | Omvat een 3x3 affine matrix die een geometrische transformatie vertegenwoordigt. Deze klasse kan niet worden geërfd. |
+| [PathData](./pathdata/) | Bevat de grafische gegevens waaruit een GraphicsPath‑object bestaat. Deze klasse kan niet worden geërfd. |
+| [PathGradientBrush](./pathgradientbrush/) | Omvat een Brush‑object dat het interieur van een GraphicsPath‑object vult met een gradient. Deze klasse kan niet worden geërfd. |
+| [RegionData](./regiondata/) | Omvat de gegevens waaruit een Region‑object bestaat. Deze klasse kan niet worden geërfd. |
+## Enumeratie
 
-| Opsomming | Beschrijving |
+| Enumeratie | Beschrijving |
 | --- | --- |
-| [CombineMode](./combinemode/) | Specificeert hoe verschillende uitknipgebieden kunnen worden gecombineerd. |
-| [CompositingMode](./compositingmode/) | Geeft aan hoe de bronkleuren worden gecombineerd met de achtergrondkleuren. |
-| [CompositingQuality](./compositingquality/) | Specificeert het kwaliteitsniveau dat moet worden gebruikt tijdens het samenstellen. |
+| [CombineMode](./combinemode/) | Specificeert hoe verschillende knipregio's kunnen worden gecombineerd. |
+| [CompositingMode](./compositingmode/) | Specificeert hoe de bronkleuren worden gecombineerd met de achtergrondkleuren. |
+| [CompositingQuality](./compositingquality/) | Specificeert het kwaliteitsniveau dat tijdens compositing moet worden gebruikt. |
 | [CoordinateSpace](./coordinatespace/) | Specificeert het systeem dat moet worden gebruikt bij het evalueren van coördinaten. |
-| [DashCap](./dashcap/) | Specificeert het type grafische vorm dat moet worden gebruikt aan beide uiteinden van elk streepje in een stippellijn. |
-| [DashStyle](./dashstyle/) | Specificeert de stijl van stippellijnen getekend met eenPen object. |
+| [DashCap](./dashcap/) | Specificeert het type grafische vorm dat aan beide uiteinden van elke streep in een gestippelde lijn moet worden gebruikt. |
+| [DashStyle](./dashstyle/) | Specificeert de stijl van gestreepte lijnen die met een Pen‑object worden getekend. |
 | [FillMode](./fillmode/) | Specificeert hoe het interieur van een gesloten pad wordt gevuld. |
-| [FlushIntention](./flushintention/) | Geeft aan of opdrachten in de grafische stapel onmiddellijk worden beëindigd (geflusht) of zo snel mogelijk worden uitgevoerd. |
-| [HatchStyle](./hatchstyle/) | Specificeert de verschillende beschikbare patronen voorHatchBrush objecten. |
-| [InterpolationMode](./interpolationmode/) | De InterpolationMode-opsomming specificeert het algoritme dat wordt gebruikt wanneer afbeeldingen worden geschaald of geroteerd. |
-| [LinearGradientMode](./lineargradientmode/) | Specificeert de richting van een lineair verloop. |
-| [LineCap](./linecap/) | Specificeert de beschikbare kapstijlen waarmee een Pen-object een lijn kan beëindigen. |
-| [LineJoin](./linejoin/) | Geeft aan hoe opeenvolgende lijn- of curvesegmenten moeten worden samengevoegd in een figuur (subpad) in een GraphicsPath-object. |
-| [MatrixOrder](./matrixorder/) | Specificeert de volgorde voor matrixtransformatiebewerkingen. |
-| [PathPointType](./pathpointtype/) | Specificeert het type punt in aGraphicsPath object. |
-| [PenAlignment](./penalignment/) | Specificeert de uitlijning van eenPen object ten opzichte van de theoretische lijn met nulbreedte. |
+| [FlushIntention](./flushintention/) | Specificeert of opdrachten in de grafische stack onmiddellijk worden beëindigd (geflushd) of zo snel mogelijk worden uitgevoerd. |
+| [HatchStyle](./hatchstyle/) | Specificeert de verschillende patronen die beschikbaar zijn voor HatchBrush‑objecten. |
+| [InterpolationMode](./interpolationmode/) | De InterpolationMode-enumeratie specificeert het algoritme dat wordt gebruikt wanneer afbeeldingen worden geschaald of geroteerd. |
+| [LinearGradientMode](./lineargradientmode/) | Specificeert de richting van een lineaire gradiënt. |
+| [LineCap](./linecap/) | Specificeert de beschikbare capstijlen waarmee een Pen-object een lijn kan beëindigen. |
+| [LineJoin](./linejoin/) | Specificeert hoe opeenvolgende lijn- of krommesegmenten in een figuur (subpad) die zich bevindt in een GraphicsPath-object worden samengevoegd. |
+| [MatrixOrder](./matrixorder/) | Specificeert de volgorde voor matrix-transformatie‑operaties. |
+| [PathPointType](./pathpointtype/) | Specificeert het type punt in een GraphicsPath‑object. |
+| [PenAlignment](./penalignment/) | Specificeert de uitlijning van een Pen‑object ten opzichte van de theoretische, nulbreedtelijn. |
 | [PenType](./pentype/) | Specificeert het type vulling dat een Pen-object gebruikt om lijnen te vullen. |
 | [PixelOffsetMode](./pixeloffsetmode/) | Specificeert hoe pixels worden verschoven tijdens het renderen. |
-| [SmoothingMode](./smoothingmode/) | Specificeert of vloeiend maken (antialiasing) wordt toegepast op lijnen en curven en de randen van gevulde gebieden. |
-| [WarpMode](./warpmode/) | Specificeert het type warp-transformatie toegepast in aWarp methode. |
-| [WrapMode](./wrapmode/) | Specificeert hoe een structuur of verloop wordt betegeld wanneer deze kleiner is dan het gebied dat wordt gevuld. |
+| [SmoothingMode](./smoothingmode/) | Specificeert of smoothing (antialiasing) wordt toegepast op lijnen en krommen en op de randen van gevulde gebieden. |
+| [WarpMode](./warpmode/) | Specificeert het type warp-transformatie dat wordt toegepast in een Warp-methode. |
+| [WrapMode](./wrapmode/) | Specificeert hoe een textuur of gradiënt wordt getegeld wanneer deze kleiner is dan het gebied dat wordt gevuld. |
 
 

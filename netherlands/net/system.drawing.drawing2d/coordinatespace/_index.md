@@ -1,7 +1,7 @@
 ---
-title: Enum CoordinateSpace
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.CoordinateSpace opsomming. Specificeert het systeem dat moet worden gebruikt bij het evalueren van coördinaten.
+title: "Enum CoordinateSpace"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.CoordinateSpace enum. Specificeert het systeem dat moet worden gebruikt bij het evalueren van coördinaten"
 type: docs
 weight: 190
 url: /nl/net/system.drawing.drawing2d/coordinatespace/
@@ -18,13 +18,13 @@ public enum CoordinateSpace
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| World | `0` | Specificeert dat coördinaten zich in de wereldcoördinatencontext bevinden. Wereldcoördinaten worden gebruikt in een niet-fysieke omgeving, zoals een modelleeromgeving. |
-| Page | `1` | Specificeert dat coördinaten zich in de paginacoördinatencontext bevinden. Hun eenheden zijn gedefinieerd door de eigenschap Graphics.PageUnit en moeten een van de elementen zijn van de GraphicsUnit-opsomming. |
-| Device | `2` | Geeft aan dat coördinaten zich in de apparaatcoördinatencontext bevinden. Op een computerscherm worden de coördinaten van het apparaat meestal gemeten in pixels. |
+| World | `0` | Specificeert dat coördinaten zich in de wereldcoördinaatcontext bevinden. Wereldcoördinaten worden gebruikt in een niet-fysieke omgeving, zoals een modelleringsomgeving. |
+| Page | `1` | Specificeert dat coördinaten zich in de paginacoördinaatcontext bevinden. Hun eenheden worden gedefinieerd door de eigenschap Graphics.PageUnit en moeten een van de elementen van de enumeratie GraphicsUnit zijn. |
+| Device | `2` | Specificeert dat coördinaten zich in de apparaatcoördinaatcontext bevinden. Op een computerscherm worden de apparaatcoördinaten meestal gemeten in pixels. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

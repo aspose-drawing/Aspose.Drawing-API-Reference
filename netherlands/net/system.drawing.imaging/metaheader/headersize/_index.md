@@ -1,14 +1,14 @@
 ---
-title: MetaHeader.HeaderSize
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetaHeader eigendom. Hiermee wordt de grootte in bytes van het headerbestand opgehaald of ingesteld.
+title: "MetaHeader.HeaderSize"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetaHeader property. Haalt op of stelt de grootte in bytes van het headerbestand in"
 type: docs
 weight: 20
 url: /nl/net/system.drawing.imaging/metaheader/headersize/
 ---
 ## MetaHeader.HeaderSize property
 
-Hiermee wordt de grootte in bytes van het headerbestand opgehaald of ingesteld.
+Haalt op of stelt de grootte, in bytes, van het headerbestand in.
 
 ```csharp
 public short HeaderSize { get; set; }
@@ -17,7 +17,7 @@ public short HeaderSize { get; set; }
 ### Zie ook
 
 * class [MetaHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metaheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

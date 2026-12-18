@@ -1,33 +1,33 @@
 ---
-title: Pen.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen methode. Maakt hiervan een exacte kopiePen .
+title: "Pen.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-methode. Maakt een exacte kopie van deze Pen"
 type: docs
 weight: 190
 url: /nl/net/system.drawing/pen/clone/
 ---
 ## Pen.Clone method
 
-Maakt hiervan een exacte kopiePen .
+Maakt een exacte kopie van deze Pen.
 
 ```csharp
 public object Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-EenObject die kan worden gegoten op eenPen.
+Een Object dat kan worden gecast naar een Pen.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
 | NotImplementedException | Methode niet geïmplementeerd. |
 
 ### Zie ook
 
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

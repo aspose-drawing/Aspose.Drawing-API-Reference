@@ -1,14 +1,14 @@
 ---
-title: SystemFonts.StatusFont
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemFonts eigendom. Krijgt eenFont die wordt gebruikt om tekst in de statusbalk weer te geven.
+title: "SystemFonts.StatusFont"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemFonts-eigenschap. Haalt een lettertype op dat wordt gebruikt om tekst weer te geven in de statusbalk"
 type: docs
 weight: 80
 url: /nl/net/system.drawing/systemfonts/statusfont/
 ---
 ## SystemFonts.StatusFont property
 
-Krijgt eenFont die wordt gebruikt om tekst in de statusbalk weer te geven.
+Haalt een Font op die wordt gebruikt om tekst weer te geven in de statusbalk.
 
 ```csharp
 public static Font StatusFont { get; }
@@ -18,7 +18,7 @@ public static Font StatusFont { get; }
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* naamruimte [System.Drawing](../../systemfonts/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

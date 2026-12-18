@@ -1,14 +1,14 @@
 ---
-title: Class RegionData
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.RegionData klas. Bevat de gegevens waaruit a bestaatRegion voorwerp. Deze klasse kan niet worden geërfd.
+title: "Klasse RegionData"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.RegionData klasse. Omvat de gegevens die een Region-object vormen. Deze klasse kan niet worden geërfd."
 type: docs
-weight: 450
+weight: 440
 url: /nl/net/system.drawing.drawing2d/regiondata/
 ---
 ## RegionData class
 
-Bevat de gegevens waaruit a bestaatRegion voorwerp. Deze klasse kan niet worden geërfd.
+Omvat de gegevens waaruit een Region‑object bestaat. Deze klasse kan niet worden geërfd.
 
 ```csharp
 public sealed class RegionData
@@ -18,11 +18,11 @@ public sealed class RegionData
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Data](../../system.drawing.drawing2d/regiondata/data/) { get; set; } | Haalt of stelt een reeks bytes in die deRegion object. |
+| [Data](../../system.drawing.drawing2d/regiondata/data/) { get; set; } | Haalt een array van bytes op of stelt deze in die het Region-object specificeren. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

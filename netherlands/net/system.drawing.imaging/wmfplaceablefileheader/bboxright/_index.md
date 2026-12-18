@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.BboxRight
-second_title: Aspose.Drawing voor .NET API-referentie
-description: WmfPlaceableFileHeader eigendom. Haalt of stelt de xcoördinaat in van de rechter benedenhoek van de begrenzende rechthoek van de metabestandsafbeelding op het uitvoerapparaat.
+title: "WmfPlaceableFileHeader.BboxRight"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "WmfPlaceableFileHeader-eigenschap. Haalt de x-coördinaat van de rechteronderhoek van de begrenzende rechthoek van de metafile-afbeelding op het uitvoerapparaat op of stelt deze in."
 type: docs
 weight: 40
 url: /nl/net/system.drawing.imaging/wmfplaceablefileheader/bboxright/
 ---
 ## WmfPlaceableFileHeader.BboxRight property
 
-Haalt of stelt de x-coördinaat in van de rechter benedenhoek van de begrenzende rechthoek van de metabestandsafbeelding op het uitvoerapparaat.
+Haalt op of stelt de x-coördinaat in van de rechteronderhoek van de begrenzende rechthoek van de metafile-afbeelding op het uitvoerapparaat.
 
 ```csharp
 public short BboxRight { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De x-coördinaat van de rechterbenedenhoek van de omsluitende rechthoek van de metabestandsafbeelding op het uitvoerapparaat.
+De x-coördinaat van de rechteronderhoek van de begrenzende rechthoek van de metafile-afbeelding op het uitvoerapparaat.
 
 ### Zie ook
 
 * class [WmfPlaceableFileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

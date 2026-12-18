@@ -1,27 +1,27 @@
 ---
-title: AdjustableArrowCap.Filled
-second_title: Aspose.Drawing voor .NET API-referentie
-description: AdjustableArrowCap eigendom. Haalt of stelt een waarde in die aangeeft of de pijldop gevuld is.
+title: "AdjustableArrowCap.Filled"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "AdjustableArrowCap eigenschap. Haalt een waarde op of stelt een waarde in die aangeeft of de pijlpunt is gevuld"
 type: docs
 weight: 20
 url: /nl/net/system.drawing.drawing2d/adjustablearrowcap/filled/
 ---
 ## AdjustableArrowCap.Filled property
 
-Haalt of stelt een waarde in die aangeeft of de pijldop gevuld is.
+Geeft of stelt een waarde in die aangeeft of de pijlkap is gevuld.
 
 ```csharp
 public bool Filled { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Deze eigenschap is waar als de pijldop gevuld is; anders, false.
+Deze eigenschap is true als de pijlpunt is gevuld; anders false.
 
 ### Zie ook
 
 * class [AdjustableArrowCap](../)
-* naamruimte [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

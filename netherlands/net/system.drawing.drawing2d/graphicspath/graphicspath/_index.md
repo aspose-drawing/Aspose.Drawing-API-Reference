@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.GraphicsPath
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath constructeur. Initialiseert een nieuwe instantie van de klasse GraphicsPath met de FillModewaarde Alternate.
+title: "GraphicsPath.GraphicsPath"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-constructor. Initialiseert een nieuw exemplaar van de GraphicsPath-klasse met een FillMode-waarde van Alternate."
 type: docs
 weight: 10
 url: /nl/net/system.drawing.drawing2d/graphicspath/graphicspath/
 ---
 ## GraphicsPath() {#constructor}
 
-Initialiseert een nieuwe instantie van de klasse GraphicsPath met de FillMode-waarde Alternate.
+Initialiseert een nieuw exemplaar van de GraphicsPath‑klasse met een FillMode‑waarde van Alternate.
 
 ```csharp
 public GraphicsPath()
@@ -17,14 +17,14 @@ public GraphicsPath()
 ### Zie ook
 
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(FillMode) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`GraphicsPath`](../)klasse met de opgegeven FillMode opsomming.
+Initialiseert een nieuw exemplaar van de [`GraphicsPath`](../) klasse met de opgegeven FillMode-enumeratie.
 
 ```csharp
 public GraphicsPath(FillMode fillMode)
@@ -32,20 +32,20 @@ public GraphicsPath(FillMode fillMode)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| fillMode | FillMode | DeFillMode opsomming die bepaalt hoe de interior hiervanGraphicsPath is gevuld. |
+| fillMode | FillMode | De FillMode-enumeratie die bepaalt hoe het interieur van deze GraphicsPath wordt gevuld. |
 
 ### Zie ook
 
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[]) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`GraphicsPath`](../) klasse met de gespecificeerde[`PathPointType`](../../pathpointtype/) EnPointF matrices.
+Initialiseert een nieuw exemplaar van de [`GraphicsPath`](../) klasse met de opgegeven [`PathPointType`](../../pathpointtype/) en PointF-arrays.
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types)
@@ -53,25 +53,25 @@ public GraphicsPath(PointF[] pts, byte[] types)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pts | PointF[] | Een reeks vanPointF structuren die de coördinaten definiëren van de punten waaruit dit bestaat[`GraphicsPath`](../). |
-| types | Byte[] | Een reeks van[`PathPointType`](../../pathpointtype/) opsommingselementen die het type specificeren van elk corresponderend punt in de*pts* reeks. |
+| pts | PointF[] | Een array van PointF-structuren die de coördinaten definieert van de punten waaruit deze [`GraphicsPath`](../) bestaat. |
+| types | Byte[] | Een array van [`PathPointType`](../../pathpointtype/) enumeratie‑elementen die het type specificeert van elk overeenkomstig punt in de *pts*-array. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode doet eigenlijk niets. Het is alleen voor compatibiliteit met System.Drawing API.
+Deze methode doet eigenlijk niets. Hij is alleen voor compatibiliteit met de System.Drawing API.
 
 ### Zie ook
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[]) {#constructor_4}
 
-Initialiseert een nieuw exemplaar van het[`GraphicsPath`](../) klasse met de gespecificeerde[`PathPointType`](../../pathpointtype/) EnPoint matrices.
+Initialiseert een nieuw exemplaar van de [`GraphicsPath`](../) klasse met de opgegeven [`PathPointType`](../../pathpointtype/) en Point-arrays.
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types)
@@ -79,25 +79,25 @@ public GraphicsPath(Point[] pts, byte[] types)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pts | Point[] | Een reeks vanPoint structuren die de coördinaten definiëren van de punten waaruit dit bestaat[`GraphicsPath`](../). |
-| types | Byte[] | Een reeks van[`PathPointType`](../../pathpointtype/) opsommingselementen die het type specificeren van elk corresponderend punt in de*pts* reeks. |
+| pts | Point[] | Een array van Point-structuren die de coördinaten definieert van de punten waaruit deze [`GraphicsPath`](../) bestaat. |
+| types | Byte[] | Een array van [`PathPointType`](../../pathpointtype/) enumeratie‑elementen die het type specificeert van elk overeenkomstig punt in de *pts*-array. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode doet eigenlijk niets. Het is alleen voor compatibiliteit met System.Drawing API.
+Deze methode doet eigenlijk niets. Hij is alleen voor compatibiliteit met de System.Drawing API.
 
 ### Zie ook
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[], FillMode) {#constructor_3}
 
-Initialiseert een nieuw exemplaar van het[`GraphicsPath`](../) klasse met de gespecificeerdePathPointType EnPointF arrays en met de opgegevenFillMode opsommingselement..
+Initialiseert een nieuw exemplaar van de [`GraphicsPath`](../) klasse met de opgegeven PathPointType en PointF-arrays en met het opgegeven FillMode-enumeratie‑element..
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
@@ -105,23 +105,23 @@ public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pts | PointF[] | Een reeks vanPointF structuren die de coördinaten definiëren van de punten waaruit dit bestaatGraphicsPath. |
-| types | Byte[] | Een reeks vanPathPointType opsommingselementen die het type specificeren van elk corresponderend punt in de pts-array. |
-| fillMode | FillMode | AFillMode opsomming die specificeert hoe de interieurs van vormen hierinGraphicsPath zijn gevuld. |
+| pts | PointF[] | Een array van PointF-structuren die de coördinaten definieert van de punten waaruit deze GraphicsPath bestaat. |
+| typen | Byte[] | Een array van PathPointType-enumeratie‑elementen die het type specificeert van elk overeenkomstig punt in de pts-array. |
+| fillMode | FillMode | Een FillMode-enumeratie die specificeert hoe de interieurs van vormen in deze GraphicsPath worden gevuld. |
 
 ### Zie ook
 
 * struct [PointF](../../../system.drawing/pointf/)
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[], FillMode) {#constructor_5}
 
-Initialiseert een nieuw exemplaar van het[`GraphicsPath`](../) klasse met de gespecificeerdePathPointType EnPoint arrays en met de opgegevenFillMode opsommingselement..
+Initialiseert een nieuw exemplaar van de [`GraphicsPath`](../) klasse met de opgegeven PathPointType en Point-arrays en met het opgegeven FillMode-enumeratie‑element..
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
@@ -129,16 +129,16 @@ public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pts | Point[] | Een reeks vanPoint structuren die de coördinaten definiëren van de punten waaruit dit bestaatGraphicsPath. |
-| types | Byte[] | Een reeks vanPathPointType opsommingselementen die het type specificeren van elk corresponderend punt in de pts-array. |
-| fillMode | FillMode | AFillMode opsomming die specificeert hoe de interieurs van vormen hierinGraphicsPath zijn gevuld. |
+| pts | Point[] | Een array van Point-structuren die de coördinaten definieert van de punten waaruit deze GraphicsPath bestaat. |
+| typen | Byte[] | Een array van PathPointType-enumeratie‑elementen die het type specificeert van elk overeenkomstig punt in de pts-array. |
+| fillMode | FillMode | Een FillMode-enumeratie die specificeert hoe de interieurs van vormen in deze GraphicsPath worden gevuld. |
 
 ### Zie ook
 
 * struct [Point](../../../system.drawing/point/)
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

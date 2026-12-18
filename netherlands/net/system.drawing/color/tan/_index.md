@@ -1,27 +1,27 @@
 ---
-title: Color.Tan
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFD2B48C.
+title: "Color.Tan"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt een systeem‑gedefinieerde kleur op die een ARGB‑waarde van FFD2B48C heeft."
 type: docs
 weight: 1300
 url: /nl/net/system.drawing/color/tan/
 ---
 ## Color.Tan property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFD2B48C.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFD2B48C.
 
 ```csharp
 public static Color Tan { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkSeaGreen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het donkere zeegroenPen .
+title: "Pens.DarkSeaGreen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de donker zeegroene Pen op"
 type: docs
 weight: 340
 url: /nl/net/system.drawing/pens/darkseagreen/
 ---
 ## Pens.DarkSeaGreen property
 
-Krijgt het donkere zeegroenPen .
+Haalt de donkerzeegroene Pen.
 
 ```csharp
 public static Pen DarkSeaGreen { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het donkere zeegroenPen .
+De donker zeegroene Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

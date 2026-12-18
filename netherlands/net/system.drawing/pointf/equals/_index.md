@@ -1,14 +1,14 @@
 ---
-title: PointF.Equals
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PointF methode. Specificeert of ditPointF bevat dezelfde coördinaten als de opgegevenObject .
+title: "PointF.Equals"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PointF methode. Specificeert of deze PointF dezelfde coördinaten bevat als het opgegeven Object"
 type: docs
 weight: 80
 url: /nl/net/system.drawing/pointf/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Specificeert of ditPointF bevat dezelfde coördinaten als de opgegevenObject .
+Specificeert of dit PointF dezelfde coördinaten bevat als het opgegeven Object.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | DeObject testen. |
+| obj | Object | Het Object om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert true if*obj* is eenPointF en heeft dezelfde coördinaten als dezePoint .
+Deze methode retourneert true als *obj* een PointF is en dezelfde coördinaten heeft als dit Point.
 
 ### Zie ook
 
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(PointF) {#equals}
 
-Test of andere[`PointF`](../) structuur heeft dezelfde locatie hiervan[`PointF`](../) structuur.
+Test of de andere [`PointF`](../)-structuur dezelfde locatie heeft als deze [`PointF`](../)-structuur.
 
 ```csharp
 public bool Equals(PointF other)
@@ -40,16 +40,16 @@ public bool Equals(PointF other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | PointF | Ander punt om te testen |
+| other | PointF | Andere punt om te testen |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als anders[`PointF`](../) structuur en zijn X- en Y-eigenschappen gelijk zijn aan de overeenkomstige eigenschappen hiervan[`PointF`](../) structuur; anders,`vals` .
+Deze methode retourneert `true` als de andere [`PointF`](../)-structuur en zijn X- en Y-eigenschappen gelijk zijn aan de overeenkomstige eigenschappen van deze [`PointF`](../)-structuur; anders `false`.
 
 ### Zie ook
 
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.IsNamedColor
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een waarde die aangeeft of ditColor structuur is een benoemde kleur of een lid van deKnownColor opsomming.
+title: "Color.IsNamedColor"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color eigenschap. Haalt een waarde op die aangeeft of deze Color-structuur een benoemde kleur is of een lid van de KnownColor-enumeratie"
 type: docs
 weight: 1510
 url: /nl/net/system.drawing/color/isnamedcolor/
 ---
 ## Color.IsNamedColor property
 
-Krijgt een waarde die aangeeft of ditColor structuur is een benoemde kleur of een lid van de[`KnownColor`](../../knowncolor/) opsomming.
+Haalt een waarde op die aangeeft of deze Color-structuur een benoemde kleur is of een lid van de [`KnownColor`](../../knowncolor/) enumeratie.
 
 ```csharp
 public bool IsNamedColor { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`WAAR` als ditColor is gemaakt met behulp van deString) methode of deKnownColor) methode; anders,`vals` .
+`true` als deze Color is gemaakt met behulp van de String-methode of de KnownColor-methode; anders `false`.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

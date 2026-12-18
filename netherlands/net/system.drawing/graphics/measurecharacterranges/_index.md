@@ -1,14 +1,14 @@
 ---
-title: Graphics.MeasureCharacterRanges
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Krijgt een array vanRegion objecten die elk een reeks tekenposities begrenzen binnen de opgegeven tekenreeks.
+title: "Graphics.MeasureCharacterRanges"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Geeft een array van Region-objecten die elk een bereik van tekenposities binnen de opgegeven string begrenzen."
 type: docs
 weight: 610
 url: /nl/net/system.drawing/graphics/measurecharacterranges/
 ---
 ## Graphics.MeasureCharacterRanges method
 
-Krijgt een array vanRegion objecten, die elk een reeks tekenposities begrenzen binnen de opgegeven tekenreeks.
+Haalt een array op van Region-objecten, waarvan elk een bereik van tekenposities binnen de opgegeven string begrenst.
 
 ```csharp
 public Region[] MeasureCharacterRanges(string text, Font font, RectangleF layoutRect, 
@@ -17,14 +17,14 @@ public Region[] MeasureCharacterRanges(string text, Font font, RectangleF layout
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| text | String | String om te meten. |
-| font | Font | Font die de tekstopmaak van de tekenreeks definieert. |
-| layoutRect | RectangleF | RectangleF structuur die de lay-outrechthoek voor de tekenreeks specificeert. |
-| stringFormat | StringFormat | StringFormat dat staat voor opmaakinformatie, zoals regelafstand, voor de tekenreeks. |
+| tekst | String | String om te meten. |
+| lettertype | Lettertype | Lettertype dat het tekstformaat van de string definieert. |
+| layoutRect | RectangleF | RectangleF-structuur die het lay-outrechthoek voor de string specificeert. |
+| stringFormat | StringFormat | StringFormat die opmaakinformatie, zoals regelafstand, voor de string weergeeft. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert een array vanRegion objecten, die elk een reeks tekenposities binnen de opgegeven tekenreeks begrenzen.
+Deze methode retourneert een array van Region-objecten, waarbij elk een bereik van tekenposities binnen de opgegeven string begrenst.
 
 ### Zie ook
 
@@ -33,7 +33,7 @@ Deze methode retourneert een array vanRegion objecten, die elk een reeks tekenpo
 * struct [RectangleF](../../rectanglef/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

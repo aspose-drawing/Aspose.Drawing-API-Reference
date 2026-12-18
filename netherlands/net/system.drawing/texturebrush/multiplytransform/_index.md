@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.MultiplyTransform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: TextureBrush methode. Vermenigvuldigt deMatrix object dat de lokale geometrische transformatie hiervan vertegenwoordigtTextureBrush object door de opgegevenMatrix object door prepending het gespecificeerdeMatrix object.
+title: "TextureBrush.MultiplyTransform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "TextureBrush-methode. Vermenigvuldigt het Matrix-object dat de lokale geometrische transformatie van dit TextureBrush-object vertegenwoordigt met het opgegeven Matrix-object door het opgegeven Matrix-object vóór te plaatsen."
 type: docs
 weight: 60
 url: /nl/net/system.drawing/texturebrush/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-Vermenigvuldigt deMatrix object dat de lokale geometrische transformatie hiervan vertegenwoordigtTextureBrush object door de opgegevenMatrix object door prepending het gespecificeerdeMatrix object.
+Vermenigvuldigt het Matrix-object dat de lokale geometrische transformatie van dit TextureBrush-object vertegenwoordigt met het opgegeven Matrix-object door het opgegeven Matrix-object voor te voegen.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
@@ -16,20 +16,20 @@ public void MultiplyTransform(Matrix matrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | DeMatrix object waarmee de geometrische transformatie moet worden vermenigvuldigd. |
+| matrix | Matrix | Het Matrix-object waarmee de geometrische transformatie wordt vermenigvuldigd. |
 
 ### Zie ook
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-Vermenigvuldigt deMatrix object dat de lokale geometrische transformatie hiervan vertegenwoordigtTextureBrush object door de opgegevenMatrix object in de opgegeven volgorde.
+Vermenigvuldigt het Matrix-object dat de lokale geometrische transformatie van dit TextureBrush-object vertegenwoordigt met het opgegeven Matrix-object in de opgegeven volgorde.
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
@@ -37,15 +37,15 @@ public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | DeMatrix object waarmee de geometrische transformatie moet worden vermenigvuldigd. |
-| order | MatrixOrder | AMatrixOrder opsomming die de volgorde aangeeft waarin de twee matrices moeten worden vermenigvuldigd. |
+| matrix | Matrix | Het Matrix-object waarmee de geometrische transformatie wordt vermenigvuldigd. |
+| volgorde | MatrixOrder | Een MatrixOrder-enumeratie die de volgorde specificeert waarin de twee matrices worden vermenigvuldigd. |
 
 ### Zie ook
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

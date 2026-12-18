@@ -1,14 +1,14 @@
 ---
-title: PointF.IsEmpty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PointF eigendom. Krijgt een waarde die aangeeft of ditPointF is leeg.
+title: "PointF.IsEmpty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PointF-eigenschap. Haalt een waarde op die aangeeft of deze PointF leeg is"
 type: docs
 weight: 50
 url: /nl/net/system.drawing/pointf/isempty/
 ---
 ## PointF.IsEmpty property
 
-Krijgt een waarde die aangeeft of ditPointF is leeg.
+Haalt een waarde op die aangeeft of dit PointF leeg is.
 
 ```csharp
 public bool IsEmpty { get; }
@@ -17,7 +17,7 @@ public bool IsEmpty { get; }
 ### Zie ook
 
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

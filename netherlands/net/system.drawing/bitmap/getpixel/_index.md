@@ -1,14 +1,14 @@
 ---
-title: Bitmap.GetPixel
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap methode. Krijgt hierin de kleur van de gespecificeerde pixelBitmap .
+title: "Bitmap.GetPixel"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap-methode. Haalt de kleur op van de opgegeven pixel in deze Bitmap"
 type: docs
 weight: 110
 url: /nl/net/system.drawing/bitmap/getpixel/
 ---
 ## Bitmap.GetPixel method
 
-Krijgt hierin de kleur van de gespecificeerde pixelBitmap .
+Haalt de kleur van de opgegeven pixel in deze Bitmap op.
 
 ```csharp
 public Color GetPixel(int x, int y)
@@ -19,15 +19,15 @@ public Color GetPixel(int x, int y)
 | x | Int32 | De x-coördinaat van de op te halen pixel. |
 | y | Int32 | De y-coördinaat van de op te halen pixel. |
 
-### Winstwaarde
+### Retourwaarde
 
-AColor structuur die de kleur van de opgegeven pixel vertegenwoordigt.
+Een Color-structuur die de kleur van de opgegeven pixel weergeeft.
 
 ### Zie ook
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

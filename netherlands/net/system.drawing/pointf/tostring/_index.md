@@ -1,27 +1,27 @@
 ---
-title: PointF.ToString
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PointF methode. Converteert de attributen hiervanPointF naar een voor mensen leesbare string.
+title: "PointF.ToString"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PointF-methode. Converteert de attributen van deze PointF naar een leesbare tekenreeks"
 type: docs
 weight: 100
 url: /nl/net/system.drawing/pointf/tostring/
 ---
 ## PointF.ToString method
 
-Converteert de attributen hiervan[`PointF`](../) naar een voor mensen leesbare string.
+Converteert de attributen van deze [`PointF`](../) naar een leesbare tekenreeks.
 
 ```csharp
 public override string ToString()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert een voor mensen leesbare presentatie van dit object..
+Deze methode retourneert een leesbare weergave van dit object.
 
 ### Zie ook
 
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Matrix.Invert
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Matrix methode. Inverteert deze matrix als deze inverteerbaar is.
+title: "Matrix.Invert"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Matrix-methode. Keert deze Matrix om als deze omkeerbaar is."
 type: docs
 weight: 90
 url: /nl/net/system.drawing.drawing2d/matrix/invert/
 ---
 ## Matrix.Invert method
 
-Inverteert deze matrix, als deze inverteerbaar is.
+Keert deze Matrix om, indien deze omkeerbaar is.
 
 ```csharp
 public void Invert()
@@ -17,7 +17,7 @@ public void Invert()
 ### Zie ook
 
 * class [Matrix](../)
-* naamruimte [System.Drawing.Drawing2D](../../matrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

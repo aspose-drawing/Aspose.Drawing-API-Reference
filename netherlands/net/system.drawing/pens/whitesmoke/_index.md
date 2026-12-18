@@ -1,28 +1,28 @@
 ---
-title: Pens.WhiteSmoke
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de witte rookPen .
+title: "Pens.WhiteSmoke"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de white smoke Pen op"
 type: docs
 weight: 1390
 url: /nl/net/system.drawing/pens/whitesmoke/
 ---
 ## Pens.WhiteSmoke property
 
-Krijgt de witte rookPen .
+Haalt de witte rook Pen.
 
 ```csharp
 public static Pen WhiteSmoke { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De witte rookPen .
+De white smoke Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

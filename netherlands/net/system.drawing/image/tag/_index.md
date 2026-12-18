@@ -1,14 +1,14 @@
 ---
-title: Image.Tag
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image eigendom. Haalt of stelt een object in dat aanvullende gegevens over de afbeelding levert.
+title: "Image.Tag"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-eigenschap. Haalt een object op of stelt het in dat extra gegevens over de afbeelding levert"
 type: docs
 weight: 150
 url: /nl/net/system.drawing/image/tag/
 ---
 ## Image.Tag property
 
-Haalt of stelt een object in dat aanvullende gegevens over de afbeelding levert.
+Haalt op of stelt een object in dat extra gegevens over de afbeelding levert.
 
 ```csharp
 public object Tag { get; set; }
@@ -17,7 +17,7 @@ public object Tag { get; set; }
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

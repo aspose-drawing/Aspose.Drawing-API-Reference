@@ -1,7 +1,7 @@
 ---
-title: ColorConverter.ConvertFrom
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorConverter methode. Converteert van.
+title: "ColorConverter.ConvertFrom"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorConverter methode. Converteert van"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/colorconverter/convertfrom/
@@ -16,21 +16,21 @@ public static object ConvertFrom(CultureInfo culture, object value)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| culture | CultureInfo | De cultuur. |
+| cultuur | CultureInfo | De cultuur. |
 | value | Object | De waarde. |
 
-### Winstwaarde
+### Retourwaarde
 
 Retourneert geconverteerde kleur.
 
-### Opmerkingen
+## Opmerkingen
 
 Methode is vereenvoudigd..
 
 ### Zie ook
 
 * class [ColorConverter](../)
-* naamruimte [System.Drawing](../../colorconverter/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colorconverter/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Graphics.InterpolationMode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Haalt of stelt de interpolatiemodus in die aan deze grafische kaart is gekoppeld.
+title: "Graphics.InterpolationMode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Haalt de interpolatiemodus op of stelt deze in die aan deze Graphics is gekoppeld."
 type: docs
 weight: 90
 url: /nl/net/system.drawing/graphics/interpolationmode/
 ---
 ## Graphics.InterpolationMode property
 
-Haalt of stelt de interpolatiemodus in die aan deze grafische kaart is gekoppeld.
+Haalt op of stelt de interpolatiemodus in die aan deze Graphics is gekoppeld.
 
 ```csharp
 public InterpolationMode InterpolationMode { get; set; }
@@ -18,7 +18,7 @@ public InterpolationMode InterpolationMode { get; set; }
 
 * enum [InterpolationMode](../../../system.drawing.drawing2d/interpolationmode/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

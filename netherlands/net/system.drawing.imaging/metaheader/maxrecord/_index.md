@@ -1,14 +1,14 @@
 ---
-title: MetaHeader.MaxRecord
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetaHeader eigendom. Hiermee wordt de grootte in bytes opgehaald of ingesteld van het grootste record in het bijbehorendeMetafile object.
+title: "MetaHeader.MaxRecord"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetaHeader eigenschap. Haalt op of stelt de grootte in bytes in van het grootste record in het gekoppelde Metafile-object."
 type: docs
 weight: 30
 url: /nl/net/system.drawing.imaging/metaheader/maxrecord/
 ---
 ## MetaHeader.MaxRecord property
 
-Hiermee wordt de grootte in bytes opgehaald of ingesteld van het grootste record in het bijbehorende[`Metafile`](../../metafile/) object.
+Haalt op of stelt de grootte, in bytes, van het grootste record in het gekoppelde [`Metafile`](../../metafile/) object in.
 
 ```csharp
 public int MaxRecord { get; set; }
@@ -17,7 +17,7 @@ public int MaxRecord { get; set; }
 ### Zie ook
 
 * class [MetaHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metaheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

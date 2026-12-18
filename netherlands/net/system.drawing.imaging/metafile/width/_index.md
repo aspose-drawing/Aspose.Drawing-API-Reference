@@ -1,14 +1,14 @@
 ---
-title: Metafile.Width
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Metafile eigendom. Krijgt de breedte in pixels hiervanMetafile .
+title: "Metafile.Width"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Metafile‑eigenschap. Haalt de breedte in pixels van deze Metafile op."
 type: docs
 weight: 90
 url: /nl/net/system.drawing.imaging/metafile/width/
 ---
 ## Metafile.Width property
 
-Krijgt de breedte, in pixels, hiervanMetafile .
+Haalt de breedte, in pixels, van deze Metafile op.
 
 ```csharp
 public override int Width { get; }
@@ -17,7 +17,7 @@ public override int Width { get; }
 ### Zie ook
 
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

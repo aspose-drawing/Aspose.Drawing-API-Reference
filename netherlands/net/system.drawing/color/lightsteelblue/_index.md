@@ -1,27 +1,27 @@
 ---
-title: Color.LightSteelBlue
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFB0C4DE.
+title: "Color.LightSteelBlue"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFB0C4DE"
 type: docs
 weight: 750
 url: /nl/net/system.drawing/color/lightsteelblue/
 ---
 ## Color.LightSteelBlue property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFB0C4DE.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFB0C4DE.
 
 ```csharp
 public static Color LightSteelBlue { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Graphics.TextContrast
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Haalt de gammacorrectiewaarde op of stelt deze in voor het weergeven van tekst.
+title: "Graphics.TextContrast"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Haalt of stelt de gammacorrectiewaarde in voor het renderen van tekst."
 type: docs
 weight: 170
 url: /nl/net/system.drawing/graphics/textcontrast/
 ---
 ## Graphics.TextContrast property
 
-Haalt de gammacorrectiewaarde op of stelt deze in voor het weergeven van tekst.
+Haalt op of stelt de gamma-correctiewaarde in voor het renderen van tekst.
 
 ```csharp
 public int TextContrast { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De gammacorrectiewaarde die wordt gebruikt voor het weergeven van anti-aliased en ClearType-tekst.
+De gammacorrectiewaarde die wordt gebruikt voor het renderen van anti-aliased en ClearType-tekst.
 
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

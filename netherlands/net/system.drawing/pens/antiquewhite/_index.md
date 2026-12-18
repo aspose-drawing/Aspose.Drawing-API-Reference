@@ -1,28 +1,28 @@
 ---
-title: Pens.AntiqueWhite
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het antiek witPen .
+title: "Pens.AntiqueWhite"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de antique white Pen op"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/pens/antiquewhite/
 ---
 ## Pens.AntiqueWhite property
 
-Krijgt het antiek witPen .
+Haalt de antique white Pen op.
 
 ```csharp
 public static Pen AntiqueWhite { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het antiek witPen .
+De antique white Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

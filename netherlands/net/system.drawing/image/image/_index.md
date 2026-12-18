@@ -1,14 +1,14 @@
 ---
-title: Image.Image
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image constructeur. Initialiseert een nieuw exemplaar van hetImage klasse.
+title: "Image.Image"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-constructeur. Initialiseert een nieuw exemplaar van de Image-klasse"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/image/image/
 ---
 ## Image constructor
 
-Initialiseert een nieuw exemplaar van het[`Image`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`Image`](../) klasse.
 
 ```csharp
 public Image()
@@ -17,7 +17,7 @@ public Image()
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

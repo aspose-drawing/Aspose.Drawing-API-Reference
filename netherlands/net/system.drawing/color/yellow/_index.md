@@ -1,27 +1,27 @@
 ---
-title: Color.Yellow
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFFFFF00.
+title: "Color.Yellow"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFFFFF00"
 type: docs
 weight: 1400
 url: /nl/net/system.drawing/color/yellow/
 ---
 ## Color.Yellow property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFFFFF00.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFFFFF00.
 
 ```csharp
 public static Color Yellow { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

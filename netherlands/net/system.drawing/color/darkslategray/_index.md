@@ -1,27 +1,27 @@
 ---
-title: Color.DarkSlateGray
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF2F4F4F.
+title: "Color.DarkSlateGray"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF2F4F4F"
 type: docs
 weight: 360
 url: /nl/net/system.drawing/color/darkslategray/
 ---
 ## Color.DarkSlateGray property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF2F4F4F.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF2F4F4F.
 
 ```csharp
 public static Color DarkSlateGray { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

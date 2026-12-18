@@ -1,14 +1,14 @@
 ---
-title: SystemColors.InactiveBorder
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de kleur heeft van de rand van een inactief venster.
+title: "SystemColors.InactiveBorder"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de kleur is van een inactieve Windows-rand"
 type: docs
 weight: 210
 url: /nl/net/system.drawing/systemcolors/inactiveborder/
 ---
 ## SystemColors.InactiveBorder property
 
-Krijgt eenColor structuur die de kleur heeft van de rand van een inactief venster.
+Haalt een Color-structuur op die de kleur van de rand van een inactief venster is.
 
 ```csharp
 public static Color InactiveBorder { get; }
@@ -18,7 +18,7 @@ public static Color InactiveBorder { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Bitmap.FrameDimensionsList
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap eigendom. Haalt een reeks GUIDs op die de afmetingen van frames hierin vertegenwoordigenImage .
+title: "Bitmap.FrameDimensionsList"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap‑eigenschap. Haalt een array van GUID’s op die de afmetingen van frames binnen deze Image vertegenwoordigen."
 type: docs
 weight: 20
 url: /nl/net/system.drawing/bitmap/framedimensionslist/
 ---
 ## Bitmap.FrameDimensionsList property
 
-Haalt een reeks GUID's op die de afmetingen van frames hierin vertegenwoordigenImage .
+Haalt een array van GUID's op die de afmetingen van frames binnen deze Image vertegenwoordigen.
 
 ```csharp
 public override Guid[] FrameDimensionsList { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een reeks GUID's die de afmetingen van frames hierin specificerenImage van meest significant naar minst significant.
+Een array van GUID's die de afmetingen van frames binnen deze Image specificeren, van meest significant tot minst significant.
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

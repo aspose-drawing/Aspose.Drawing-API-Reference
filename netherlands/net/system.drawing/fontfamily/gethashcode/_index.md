@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GetHashCode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily methode. Krijgt hiervoor een hashcodeFontFamily .
+title: "FontFamily.GetHashCode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-methode. Haalt een hashcode op voor deze FontFamily"
 type: docs
 weight: 110
 url: /nl/net/system.drawing/fontfamily/gethashcode/
 ---
 ## FontFamily.GetHashCode method
 
-Krijgt hiervoor een hashcodeFontFamily .
+Haalt een hashcode op voor deze FontFamily.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De hashcode hiervoorFontFamily .
+De hashcode voor deze FontFamily.
 
 ### Zie ook
 
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

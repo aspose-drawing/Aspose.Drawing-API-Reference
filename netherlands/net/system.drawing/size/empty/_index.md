@@ -1,14 +1,14 @@
 ---
-title: Size.Empty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size veld. Krijgt eenSize structuur die eenHeight EnWidth waarde van 0.
+title: "Size.Empty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-veld. Haalt een Size-structuur op die een Height- en Width-waarde van 0 heeft."
 type: docs
 weight: 20
 url: /nl/net/system.drawing/size/empty/
 ---
 ## Size.Empty field
 
-Krijgt eenSize structuur die eenHeight EnWidth waarde van 0.
+Haalt een Size‑structuur op die een Height‑ en Width‑waarde van 0 heeft.
 
 ```csharp
 public static readonly Size Empty;
@@ -17,7 +17,7 @@ public static readonly Size Empty;
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.EmfPlusHeaderSize
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetafileHeader eigendom. Krijgt de grootte in bytes van het verbeterde metabestand plus headerbestand.
+title: "MetafileHeader.EmfPlusHeaderSize"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetafileHeader-eigenschap. Haalt de grootte in bytes op van het uitgebreide metafile plus headerbestand"
 type: docs
 weight: 40
 url: /nl/net/system.drawing.imaging/metafileheader/emfplusheadersize/
 ---
 ## MetafileHeader.EmfPlusHeaderSize property
 
-Krijgt de grootte, in bytes, van het verbeterde metabestand plus headerbestand.
+Haalt de grootte, in bytes, op van de enhanced metafile plus header‑bestand.
 
 ```csharp
 public int EmfPlusHeaderSize { get; }
@@ -17,7 +17,7 @@ public int EmfPlusHeaderSize { get; }
 ### Zie ook
 
 * class [MetafileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metafileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

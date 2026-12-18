@@ -1,14 +1,14 @@
 ---
-title: Rectangle.X
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle eigendom. Hiermee wordt de xcoördinaat van de linkerbovenhoek van deze rechthoekstructuur opgehaald of ingesteld.
+title: "Rectangle.X"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle eigenschap. Haalt de x-coördinaat op of stelt deze in van de linkerbovenhoek van deze Rectangle-structuur"
 type: docs
 weight: 190
 url: /nl/net/system.drawing/rectangle/x/
 ---
 ## Rectangle.X property
 
-Hiermee wordt de x-coördinaat van de linkerbovenhoek van deze rechthoekstructuur opgehaald of ingesteld.
+Haalt de x-coördinaat van de linkerbovenhoek van deze Rectangle-structuur op of stelt deze in.
 
 ```csharp
 public int X { get; set; }
@@ -17,7 +17,7 @@ public int X { get; set; }
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

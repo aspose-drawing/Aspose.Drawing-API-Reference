@@ -1,14 +1,14 @@
 ---
-title: Size.Equals
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size methode. Test om te zien of het gespecificeerde object eenSize met dezelfde afmetingen als dezeSize .
+title: "Size.Equals"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-methode. Test of het opgegeven object een Size is met dezelfde afmetingen als deze Size."
 type: docs
 weight: 110
 url: /nl/net/system.drawing/size/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Test om te zien of het gespecificeerde object eenSize met dezelfde afmetingen als dezeSize .
+Test of het opgegeven object een Size is met dezelfde afmetingen als deze Size.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | DeObject testen. |
+| obj | Object | Het Object om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als*obj* is eenSize en heeft dezelfde breedte en hoogte als dezeSize; anders, vals.
+true als *obj* een Size is en dezelfde breedte en hoogte heeft als deze Size; anders false.
 
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Size) {#equals}
 
-Test of andere[`Size`](../) structuur heeft dezelfde grootte hiervan[`Size`](../) structuur.
+Test of de andere [`Size`](../)-structuur dezelfde grootte heeft als deze [`Size`](../)-structuur.
 
 ```csharp
 public bool Equals(Size other)
@@ -40,16 +40,16 @@ public bool Equals(Size other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | Size | Andere maat om te testen |
+| other | Size | Andere grootte om te testen |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als anders[`Size`](../) structuur en de eigenschappen Breedte en Hoogte zijn gelijk aan de overeenkomstige eigenschappen hiervan[`Size`](../) structuur; anders,`vals` .
+Deze methode retourneert `true` als de andere [`Size`](../)-structuur en zijn Width- en Height-eigenschappen gelijk zijn aan de overeenkomstige eigenschappen van deze [`Size`](../)-structuur; anders `false`.
 
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

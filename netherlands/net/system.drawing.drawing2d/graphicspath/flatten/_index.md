@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.Flatten
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath methode. Converteert elke curve in dit pad naar een reeks verbonden lijnsegmenten.
+title: "GraphicsPath.Flatten"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-methode. Converteert elke curve in dit pad naar een reeks verbonden lijnsegmenten"
 type: docs
 weight: 250
 url: /nl/net/system.drawing.drawing2d/graphicspath/flatten/
 ---
 ## Flatten() {#flatten}
 
-Converteert elke curve in dit pad naar een reeks verbonden lijnsegmenten.
+Converteert elke kromme in dit pad naar een reeks verbonden lijnsegmenten.
 
 ```csharp
 public void Flatten()
@@ -17,14 +17,14 @@ public void Flatten()
 ### Zie ook
 
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Flatten(Matrix) {#flatten_1}
 
-Past de opgegeven transformatie toe en converteert vervolgens elke curve hierinGraphicsPath .
+Past de opgegeven transformatie toe en converteert vervolgens elke kromme in deze `GraphicsPath`.
 
 ```csharp
 public void Flatten(Matrix matrix)
@@ -32,20 +32,20 @@ public void Flatten(Matrix matrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | AMatrix om dit te transformerenGraphicsPath voor het afvlakken. |
+| matrix | Matrix | Een Matrix waarmee deze GraphicsPath wordt getransformeerd vóór het afvlakken. |
 
 ### Zie ook
 
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Flatten(Matrix, float) {#flatten_2}
 
-Converteert hierin elke krommeGraphicsPath in een reeks verbonden lijnsegmenten.
+Converteert elke kromme in deze `GraphicsPath` naar een reeks verbonden lijnsegmenten.
 
 ```csharp
 public void Flatten(Matrix matrix, float flatness)
@@ -53,14 +53,14 @@ public void Flatten(Matrix matrix, float flatness)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | AMatrix om dit te transformerenGraphicsPath voor het afvlakken. |
-| flatness | Single | Specificeert de maximaal toegestane fout tussen de kromme en zijn afgeplatte benadering. Een waarde van 0,25 is de standaardwaarde. Als u de vlakheidswaarde verlaagt, neemt het aantal lijnsegmenten in de benadering toe. |
+| matrix | Matrix | Een Matrix waarmee deze GraphicsPath wordt getransformeerd vóór het afvlakken. |
+| flatness | Single | Specificeert de maximaal toegestane fout tussen de curve en de afgevlakte benadering. Een waarde van 0,25 is de standaard. Het verlagen van de vlakheidswaarde zal het aantal lijnsegmenten in de benadering verhogen. |
 
 ### Zie ook
 
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

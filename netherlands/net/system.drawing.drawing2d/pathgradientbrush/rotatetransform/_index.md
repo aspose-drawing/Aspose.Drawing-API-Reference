@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.RotateTransform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush methode. Roteert de lokale geometrische transformatie met de gespecificeerde hoeveelheid. Deze methode voegt de rotatie toe aan de transformatie.
+title: "PathGradientBrush.RotateTransform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush methode. Roteert de lokale geometrische transformatie met de opgegeven hoeveelheid. Deze methode plaatst de rotatie vóór de transformatie"
 type: docs
 weight: 140
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Roteert de lokale geometrische transformatie met de gespecificeerde hoeveelheid. Deze methode voegt de rotatie toe aan de transformatie.
+Roteert de lokale geometrische transformatie met de opgegeven hoeveelheid. Deze methode plaatst de rotatiematrix vóór de transformatie.
 
 ```csharp
 public void RotateTransform(float angle)
@@ -16,13 +16,13 @@ public void RotateTransform(float angle)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| angle | Single | De hoek (mate) van rotatie. |
+| hoek | Single | De hoek (uitloop) van de rotatie. |
 
 ### Zie ook
 
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -36,14 +36,14 @@ public void RotateTransform(float angle, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| angle | Single | De hoek (mate) van rotatie. |
-| order | MatrixOrder | AMatrixOrder dat specificeert of de rotatiematrix moet worden toegevoegd of voorafgegaan. |
+| hoek | Single | De hoek (uitloop) van de rotatie. |
+| volgorde | MatrixOrder | Een MatrixOrder die aangeeft of de rotatiematrix moet worden toegevoegd of vóór de transformatie moet worden geplaatst. |
 
 ### Zie ook
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

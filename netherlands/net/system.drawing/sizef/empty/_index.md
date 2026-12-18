@@ -1,14 +1,14 @@
 ---
-title: SizeF.Empty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SizeF veld. Krijgt eenSizeF structuur die eenHeight enWidth waarde van 0.
+title: "SizeF.Empty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SizeF-veld. Haalt een SizeF-structuur op die een hoogte- en breedtewaarde van 0 heeft."
 type: docs
 weight: 20
 url: /nl/net/system.drawing/sizef/empty/
 ---
 ## SizeF.Empty field
 
-Krijgt eenSizeF structuur die eenHeight enWidth waarde van 0.
+Haalt een SizeF-structuur op die een Hoogte- en Breedtewaarde van 0 heeft.
 
 ```csharp
 public static readonly SizeF Empty;
@@ -17,7 +17,7 @@ public static readonly SizeF Empty;
 ### Zie ook
 
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

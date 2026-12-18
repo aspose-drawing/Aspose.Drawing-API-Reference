@@ -1,44 +1,44 @@
 ---
-title: Struct CharacterRange
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.CharacterRange structuur. Specificeert een reeks tekenposities binnen een tekenreeks.
+title: "Struct CharacterRange"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.CharacterRange struct. Specificeert een bereik van tekenposities binnen een string."
 type: docs
 weight: 70
 url: /nl/net/system.drawing/characterrange/
 ---
 ## CharacterRange structure
 
-Specificeert een reeks tekenposities binnen een tekenreeks.
+Specificeert een bereik van tekenposities binnen een tekenreeks.
 
 ```csharp
 public struct CharacterRange
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CharacterRange](characterrange/)(int, int) | Initialiseert een nieuw exemplaar van het`CharacterRange` struct, specificeert een bereik van tekenposities binnen een string. |
+| [CharacterRange](characterrange/)(int, int) | Initialiseert een nieuw exemplaar van de `CharacterRange` struct, waarbij een bereik van tekenposities binnen een string wordt gespecificeerd. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [First](../../system.drawing/characterrange/first/) { get; set; } | Haalt of stelt de positie in de tekenreeks van het eerste teken hiervan inCharacterRange . |
-| [Length](../../system.drawing/characterrange/length/) { get; set; } | Haalt of stelt het aantal posities hierin inCharacterRange . |
+| [First](../../system.drawing/characterrange/first/) { get; set; } | Haalt de positie op of stelt deze in de string van het eerste teken van deze CharacterRange. |
+| [Length](../../system.drawing/characterrange/length/) { get; set; } | Haalt het aantal posities op of stelt dit in voor deze CharacterRange. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| override [Equals](../../system.drawing/characterrange/equals/)(object) | Krijgt een waarde die aangeeft of dit object equivalent is aan het opgegeven object. |
-| override [GetHashCode](../../system.drawing/characterrange/gethashcode/)() | Retourneert de hash-code voor deze instantie. |
-| [operator ==](../../system.drawing/characterrange/op_equality/) | Vergelijkt er tweeCharacterRange voorwerpen. Krijgt een waarde die aangeeft of de eerste en lengte waarden van de twee zijnCharacterRange objecten zijn gelijk. |
-| [operator !=](../../system.drawing/characterrange/op_inequality/) | Vergelijkt er tweeCharacterRange voorwerpen. Krijgt een waarde die aangeeft of de First- of Length-waarden van de twee zijnCharacterRange objecten zijn niet gelijk. |
+| override [Equals](../../system.drawing/characterrange/equals/)(object) | Haalt een waarde op die aangeeft of dit object gelijk is aan het opgegeven object. |
+| override [GetHashCode](../../system.drawing/characterrange/gethashcode/)() | Retourneert de hashcode voor deze instantie. |
+| [operator ==](../../system.drawing/characterrange/op_equality/) | Vergelijkt twee CharacterRange-objecten. Geeft een waarde terug die aangeeft of de First- en Length-waarden van de twee CharacterRange-objecten gelijk zijn. |
+| [operator !=](../../system.drawing/characterrange/op_inequality/) | Vergelijkt twee CharacterRange-objecten. Geeft een waarde terug die aangeeft of de First- of Length-waarden van de twee CharacterRange-objecten niet gelijk zijn. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

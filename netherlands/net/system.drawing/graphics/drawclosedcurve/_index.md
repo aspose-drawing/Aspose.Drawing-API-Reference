@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawClosedCurve
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Tekent een gesloten kardinale spline gedefinieerd door een reeks PointFstructuren met een gespecificeerde spanning.
+title: "Graphics.DrawClosedCurve"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Tekent een gesloten kardinale spline gedefinieerd door een array van PointF-structuren met een opgegeven spanning."
 type: docs
 weight: 290
 url: /nl/net/system.drawing/graphics/drawclosedcurve/
 ---
 ## DrawClosedCurve(Pen, PointF[], float, FillMode) {#drawclosedcurve_1}
 
-Tekent een gesloten kardinale spline gedefinieerd door een reeks PointF-structuren met een gespecificeerde spanning.
+Tekent een gesloten cardinal‑spline gedefinieerd door een array van PointF‑structuren met een opgegeven spanning.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fillmode)
@@ -17,9 +17,9 @@ public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fi
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | pen | Pen | Pen die de kleur, breedte en hoogte van de curve bepaalt. |
-| points | PointF[] | Reeks vanPointF structuren die de spline definiëren. |
-| tension | Single | Waarde groter dan of gelijk aan 0,0F die de spanning van de curve specificeert. |
-| fillmode | FillMode | Lid van de FillMode-opsomming die bepaalt hoe de curve wordt gevuld. Deze parameter is vereist, maar wordt genegeerd. |
+| punten | PointF[] | Array van PointF-structuren die de spline definiëren. |
+| spanning | Single | Waarde groter dan of gelijk aan 0,0F die de spanning van de curve specificeert. |
+| fillmode | FillMode | Lid van de FillMode-enumeratie die bepaalt hoe de curve wordt gevuld. Deze parameter is vereist maar wordt genegeerd. |
 
 ### Zie ook
 
@@ -27,14 +27,14 @@ public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fi
 * struct [PointF](../../pointf/)
 * enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, PointF[]) {#drawclosedcurve}
 
-Tekent een gesloten kardinale spline gedefinieerd door een array vanPointF structuren.
+Tekent een gesloten cardinal‑spline gedefinieerd door een array van PointF‑structuren.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points)
@@ -43,21 +43,21 @@ public void DrawClosedCurve(Pen pen, PointF[] points)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | pen | Pen | [`Pen`](../../pen/) die de kleur, breedte en hoogte van de curve bepaalt. |
-| points | PointF[] | Reeks vanPointF structuren die de spline definiëren. |
+| punten | PointF[] | Array van PointF-structuren die de spline definiëren. |
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[], float, FillMode) {#drawclosedcurve_3}
 
-Tekent een gesloten kardinale spline gedefinieerd door een array vanPoint constructies met een gespecificeerde spanning.
+Tekent een gesloten cardinal‑spline gedefinieerd door een array van Point‑structuren met een opgegeven spanning.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fillmode)
@@ -66,9 +66,9 @@ public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fil
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | pen | Pen | Pen die de kleur, breedte en hoogte van de curve bepaalt. |
-| points | Point[] | Reeks vanPoint structuren die de spline definiëren. |
-| tension | Single | Waarde groter dan of gelijk aan 0,0F die de spanning van de curve specificeert. |
-| fillmode | FillMode | Lid van de FillMode-opsomming die bepaalt hoe de curve wordt gevuld. Deze parameter is vereist, maar wordt genegeerd. |
+| punten | Point[] | Array van Point-structuren die de spline definiëren. |
+| spanning | Single | Waarde groter dan of gelijk aan 0,0F die de spanning van de curve specificeert. |
+| fillmode | FillMode | Lid van de FillMode-enumeratie die bepaalt hoe de curve wordt gevuld. Deze parameter is vereist maar wordt genegeerd. |
 
 ### Zie ook
 
@@ -76,14 +76,14 @@ public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fil
 * struct [Point](../../point/)
 * enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[]) {#drawclosedcurve_2}
 
-Tekent een gesloten kardinale spline gedefinieerd door een array vanPoint structuren.
+Tekent een gesloten cardinal‑spline gedefinieerd door een array van Point‑structuren.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points)
@@ -92,14 +92,14 @@ public void DrawClosedCurve(Pen pen, Point[] points)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | pen | Pen | [`Pen`](../../pen/) die de kleur, breedte en hoogte van de curve bepaalt. |
-| points | Point[] | Reeks vanPoint structuren die de spline definiëren. |
+| punten | Point[] | Array van Point-structuren die de spline definiëren. |
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

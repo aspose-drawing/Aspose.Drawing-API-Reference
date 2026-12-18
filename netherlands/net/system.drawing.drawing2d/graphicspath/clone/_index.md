@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath methode. Maak een kopie van het huidige padobject.
+title: "GraphicsPath.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-methode. Maak een kopie van het huidige padobject"
 type: docs
 weight: 210
 url: /nl/net/system.drawing.drawing2d/graphicspath/clone/
@@ -14,20 +14,20 @@ Maak een kopie van het huidige padobject.
 public object Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Maakt hiervan een exacte kopie[`GraphicsPath`](../).
+Maakt een exacte kopie van deze [`GraphicsPath`](../).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
 | NotImplementedException | Niet geïmplementeerd. |
 
 ### Zie ook
 
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

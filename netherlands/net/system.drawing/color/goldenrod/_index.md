@@ -1,27 +1,27 @@
 ---
-title: Color.Goldenrod
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFDAA520.
+title: "Color.Goldenrod"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleureigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFDAA520"
 type: docs
 weight: 500
 url: /nl/net/system.drawing/color/goldenrod/
 ---
 ## Color.Goldenrod property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFDAA520.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFDAA520.
 
 ```csharp
 public static Color Goldenrod { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,41 +1,41 @@
 ---
-title: Class EncoderParameters
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Imaging.EncoderParameters klas. Bevat een array vanEncoderParameter objecten.
+title: "Klasse EncoderParameters"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Imaging.EncoderParameters klasse. Omvat een array van EncoderParameter-objecten"
 type: docs
-weight: 710
+weight: 700
 url: /nl/net/system.drawing.imaging/encoderparameters/
 ---
 ## EncoderParameters class
 
-Bevat een array vanEncoderParameter objecten.
+Omvat een array van EncoderParameter-objecten.
 
 ```csharp
 public sealed class EncoderParameters : IDisposable
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [EncoderParameters](encoderparameters/#constructor)() | Initialiseert een nieuw exemplaar van het`EncoderParameters` klasse die één kan bevattenEncoderParameter object. |
-| [EncoderParameters](encoderparameters/#constructor_1)(int) | Initialiseert een nieuw exemplaar van het`EncoderParameters` klasse die het opgegeven aantal van kan bevattenEncoderParameter objecten. |
+| [EncoderParameters](encoderparameters/#constructor)() | Initialiseert een nieuw exemplaar van de `EncoderParameters` klasse dat één EncoderParameter-object kan bevatten. |
+| [EncoderParameters](encoderparameters/#constructor_1)(int) | Initialiseert een nieuw exemplaar van de `EncoderParameters` klasse dat het opgegeven aantal EncoderParameter-objecten kan bevatten. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | Haalt of stelt een array vanEncoderParameter objecten. |
+| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | Haalt op of stelt een array van EncoderParameter-objecten in. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | Geeft alle bronnen vrij die hierdoor worden gebruiktEncoderParameters object. |
+| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | Geeft alle bronnen vrij die door dit EncoderParameters-object worden gebruikt. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

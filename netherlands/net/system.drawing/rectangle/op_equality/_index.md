@@ -1,14 +1,14 @@
 ---
-title: Rectangle.op_Equality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Test of tweeRectangle structuren hebben dezelfde locatie en grootte.
+title: "Rectangle.op_Equality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle methode. Test of twee Rectangle-structuren dezelfde locatie en grootte hebben."
 type: docs
 weight: 270
 url: /nl/net/system.drawing/rectangle/op_equality/
 ---
 ## Rectangle Equality operator
 
-Test of tweeRectangle structuren hebben dezelfde locatie en grootte.
+Test of twee Rectangle-structuren dezelfde locatie en grootte hebben.
 
 ```csharp
 public static bool operator ==(Rectangle left, Rectangle right)
@@ -16,17 +16,17 @@ public static bool operator ==(Rectangle left, Rectangle right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Rectangle | DeRectangle structuur die zich links van de gelijkheidsoperator bevindt. |
-| right | Rectangle | DeRectangle structuur die zich rechts van de gelijkheidsoperator bevindt. |
+| links | Rectangle | De Rectangle-structuur die links van de gelijkheidsoperator staat. |
+| rechts | Rectangle | De Rectangle-structuur die rechts van de gelijkheidsoperator staat. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze operator komt terug`WAAR` als de tweeRectangle structuren hebben dezelfde X-, Y-, Breedte- en Hoogte-eigenschappen.
+Deze operator retourneert `true` als de twee Rectangle-structuren gelijke X-, Y-, Width- en Height-eigenschappen hebben.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

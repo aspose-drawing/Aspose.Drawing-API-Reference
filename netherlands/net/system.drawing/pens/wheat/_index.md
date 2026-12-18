@@ -1,28 +1,28 @@
 ---
-title: Pens.Wheat
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de tarwePen .
+title: "Pens.Wheat"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens property. Haalt de tarwekleurige Pen op"
 type: docs
 weight: 1370
 url: /nl/net/system.drawing/pens/wheat/
 ---
 ## Pens.Wheat property
 
-Krijgt de tarwePen .
+Haalt de tarwe Pen.
 
 ```csharp
 public static Pen Wheat { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De tarwePen .
+De tarwekleurige Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

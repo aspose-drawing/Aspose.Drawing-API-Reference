@@ -1,14 +1,14 @@
 ---
-title: SystemIcons.SystemIcons
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemIcons constructeur. De standaard constructeur.
+title: "SystemIcons.SystemIcons"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemIcons-constructor. De standaardconstructor"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/systemicons/systemicons/
 ---
 ## SystemIcons constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public SystemIcons()
@@ -17,7 +17,7 @@ public SystemIcons()
 ### Zie ook
 
 * class [SystemIcons](../)
-* naamruimte [System.Drawing](../../systemicons/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

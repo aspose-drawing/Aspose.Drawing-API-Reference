@@ -1,14 +1,14 @@
 ---
-title: Encoder.Transformation
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Encoder veld. Vertegenwoordigt eenEncoder object dat is geïnitialiseerd met de wereldwijd unieke identifier voor de transformatieparameter categorie.
+title: "Encoder.Transformation"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Encoder-veld. Vertegenwoordigt een Encoder-object dat wordt geïnitialiseerd met de wereldwijd unieke identifier voor de transformatie-parametercategorie"
 type: docs
 weight: 100
 url: /nl/net/system.drawing.imaging/encoder/transformation/
 ---
 ## Encoder.Transformation field
 
-Vertegenwoordigt eenEncoder object dat is geïnitialiseerd met de wereldwijd unieke identifier voor de transformatieparameter categorie.
+Stelt een Encoder-object voor dat wordt geïnitialiseerd met de wereldwijd unieke identifier voor de transformatie-parametercategorie.
 
 ```csharp
 public static readonly Encoder Transformation;
@@ -17,7 +17,7 @@ public static readonly Encoder Transformation;
 ### Zie ook
 
 * class [Encoder](../)
-* naamruimte [System.Drawing.Imaging](../../encoder/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

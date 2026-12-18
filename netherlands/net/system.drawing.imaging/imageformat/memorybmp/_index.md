@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.MemoryBmp
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageFormat eigendom. Krijgt een geheugen bitmap afbeeldingsformaat.
+title: "ImageFormat.MemoryBmp"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageFormat-eigenschap. Haalt een geheugen-bitmap-afbeeldingsformaat op"
 type: docs
 weight: 80
 url: /nl/net/system.drawing.imaging/imageformat/memorybmp/
 ---
 ## ImageFormat.MemoryBmp property
 
-Krijgt een geheugen bitmap afbeeldingsformaat.
+Haalt een geheugen‑bitmap‑afbeeldingsformaat op.
 
 ```csharp
 public static ImageFormat MemoryBmp { get; }
@@ -17,7 +17,7 @@ public static ImageFormat MemoryBmp { get; }
 ### Zie ook
 
 * class [ImageFormat](../)
-* naamruimte [System.Drawing.Imaging](../../imageformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

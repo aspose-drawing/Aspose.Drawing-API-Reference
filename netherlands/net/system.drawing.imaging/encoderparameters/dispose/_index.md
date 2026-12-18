@@ -1,14 +1,14 @@
 ---
-title: EncoderParameters.Dispose
-second_title: Aspose.Drawing voor .NET API-referentie
-description: EncoderParameters methode. Geeft alle bronnen vrij die hierdoor worden gebruiktEncoderParameters object.
+title: "EncoderParameters.Dispose"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "EncoderParameters methode. Vrijgeeft alle bronnen die door dit EncoderParameters-object worden gebruikt."
 type: docs
 weight: 30
 url: /nl/net/system.drawing.imaging/encoderparameters/dispose/
 ---
 ## EncoderParameters.Dispose method
 
-Geeft alle bronnen vrij die hierdoor worden gebruiktEncoderParameters object.
+Geeft alle bronnen vrij die door dit EncoderParameters-object worden gebruikt.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Zie ook
 
 * class [EncoderParameters](../)
-* naamruimte [System.Drawing.Imaging](../../encoderparameters/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 

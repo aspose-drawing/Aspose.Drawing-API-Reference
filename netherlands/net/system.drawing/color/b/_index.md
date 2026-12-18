@@ -1,27 +1,27 @@
 ---
-title: Color.B
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt de blauwe componentwaarde hiervanColor structuur.
+title: "Color.B"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt de blauwe componentwaarde van deze Color-structuur op"
 type: docs
 weight: 1470
 url: /nl/net/system.drawing/color/b/
 ---
 ## Color.B property
 
-Krijgt de blauwe componentwaarde hiervanColor structuur.
+Haalt de blauwe componentwaarde van deze Color‑structuur op.
 
 ```csharp
 public byte B { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De blauwe componentwaarde hiervanColor.
+De blauwe componentwaarde van deze Color.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

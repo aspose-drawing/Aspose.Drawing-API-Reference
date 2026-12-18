@@ -1,28 +1,28 @@
 ---
-title: Pens.Maroon
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de kastanjebruinPen .
+title: "Pens.Maroon"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de kastanjebruine Pen op."
 type: docs
 weight: 810
 url: /nl/net/system.drawing/pens/maroon/
 ---
 ## Pens.Maroon property
 
-Krijgt de kastanjebruinPen .
+Haalt de kastanjebruine Pen op.
 
 ```csharp
 public static Pen Maroon { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De kastanjebruinPen .
+De kastanjebruine Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

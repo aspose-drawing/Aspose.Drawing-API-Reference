@@ -1,28 +1,28 @@
 ---
-title: Pens.OrangeRed
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het oranjeroodPen .
+title: "Pens.OrangeRed"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de oranje rood Pen op"
 type: docs
 weight: 1010
 url: /nl/net/system.drawing/pens/orangered/
 ---
 ## Pens.OrangeRed property
 
-Krijgt het oranjeroodPen .
+Haalt de oranje rood Pen.
 
 ```csharp
 public static Pen OrangeRed { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het oranjeroodPen .
+De oranje rood Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

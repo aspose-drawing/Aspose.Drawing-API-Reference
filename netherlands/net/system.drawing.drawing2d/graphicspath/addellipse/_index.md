@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddEllipse
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath methode. Voegt een ellips toe aan het huidige pad.
+title: "GraphicsPath.AddEllipse"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-methode. Voegt een ellips toe aan het huidige pad."
 type: docs
 weight: 120
 url: /nl/net/system.drawing.drawing2d/graphicspath/addellipse/
@@ -22,8 +22,8 @@ public void AddEllipse(RectangleF rect)
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -39,13 +39,13 @@ public void AddEllipse(float x, float y, float width, float height)
 | --- | --- | --- |
 | x | Single | De x-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert. |
 | y | Single | De y-coördinaat van de linkerbovenhoek van de begrenzende rechthoek die de ellips definieert. |
-| width | Single | De breedte van de begrenzende rechthoek die de ellips definieert. |
-| height | Single | De hoogte van de begrenzende rechthoek die de ellips definieert. |
+| breedte | Single | De breedte van de begrenzende rechthoek die de ellips definieert. |
+| hoogte | Single | De hoogte van de begrenzende rechthoek die de ellips definieert. |
 
 ### Zie ook
 
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

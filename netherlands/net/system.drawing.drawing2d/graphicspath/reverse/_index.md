@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.Reverse
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath methode. Keert de volgorde van de punten in dePathPointsreeks hiervanGraphicsPath .
+title: "GraphicsPath.Reverse"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-methode. Keert de volgorde van punten in de PathPoints-array van deze GraphicsPath om."
 type: docs
 weight: 310
 url: /nl/net/system.drawing.drawing2d/graphicspath/reverse/
 ---
 ## GraphicsPath.Reverse method
 
-Keert de volgorde van de punten in de[`PathPoints`](../pathpoints/)reeks hiervan[`GraphicsPath`](../) .
+Keert de volgorde van punten in de [`PathPoints`](../pathpoints/) array van deze [`GraphicsPath`](../) om.
 
 ```csharp
 public void Reverse()
@@ -17,7 +17,7 @@ public void Reverse()
 ### Zie ook
 
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

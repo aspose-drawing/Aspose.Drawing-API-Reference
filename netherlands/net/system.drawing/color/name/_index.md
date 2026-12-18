@@ -1,14 +1,14 @@
 ---
-title: Color.Name
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt de naam hiervanColor .
+title: "Color.Name"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt de naam van deze Color op"
 type: docs
 weight: 1530
 url: /nl/net/system.drawing/color/name/
 ---
 ## Color.Name property
 
-Krijgt de naam hiervanColor .
+Haalt de naam van deze Color op.
 
 ```csharp
 public string Name { get; }
@@ -17,7 +17,7 @@ public string Name { get; }
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

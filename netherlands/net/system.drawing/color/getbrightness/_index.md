@@ -1,27 +1,27 @@
 ---
-title: Color.GetBrightness
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color methode. Krijgt de tintverzadiginghelderheid HSB helderheidswaarde voor ditColor structuur.
+title: "Color.GetBrightness"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-methode. Haalt de hue-saturation-brightness (HSB) helderheidswaarde op voor deze Color-structuur"
 type: docs
 weight: 1560
 url: /nl/net/system.drawing/color/getbrightness/
 ---
 ## Color.GetBrightness method
 
-Krijgt de tint-verzadiging-helderheid (HSB) helderheidswaarde voor ditColor structuur.
+Haalt de helderheidswaarde van hue-saturation-brightness (HSB) op voor deze Color-structuur.
 
 ```csharp
 public float GetBrightness()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De helderheid hiervanColor . De helderheid varieert van 0,0 tot 1,0, waarbij 0,0 staat voor zwart en 1,0 staat voor wit.
+De helderheid van deze Color. De helderheid varieert van 0,0 tot 1,0, waarbij 0,0 zwart vertegenwoordigt en 1,0 wit.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

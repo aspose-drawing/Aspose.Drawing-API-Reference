@@ -1,28 +1,28 @@
 ---
-title: Pens.Bisque
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de bisquePen .
+title: "Pens.Bisque"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de bisque Pen op"
 type: docs
 weight: 70
 url: /nl/net/system.drawing/pens/bisque/
 ---
 ## Pens.Bisque property
 
-Krijgt de bisquePen .
+Haalt de bisque Pen op.
 
 ```csharp
 public static Pen Bisque { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De bisquePen .
+De bisque Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

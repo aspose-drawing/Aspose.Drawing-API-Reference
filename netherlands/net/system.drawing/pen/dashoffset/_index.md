@@ -1,27 +1,27 @@
 ---
-title: Pen.DashOffset
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Hiermee wordt de afstand vanaf het begin van een lijn tot het begin van een streeppatroon opgehaald of ingesteld.
+title: "Pen.DashOffset"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt of stelt de afstand vanaf het begin van een lijn tot het begin van een streeppatroon in."
 type: docs
 weight: 90
 url: /nl/net/system.drawing/pen/dashoffset/
 ---
 ## Pen.DashOffset property
 
-Hiermee wordt de afstand vanaf het begin van een lijn tot het begin van een streeppatroon opgehaald of ingesteld.
+Haalt op of stelt de afstand in van het begin van een lijn tot het begin van een streepjespatroon.
 
 ```csharp
 public float DashOffset { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De afstand van het begin van een lijn tot het begin van een streepjespatroon.
+De afstand vanaf het begin van een lijn tot het begin van een streeppatroon.
 
 ### Zie ook
 
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

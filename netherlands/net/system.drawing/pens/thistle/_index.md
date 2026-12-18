@@ -1,28 +1,28 @@
 ---
-title: Pens.Thistle
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de distelPen .
+title: "Pens.Thistle"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de distel Pen op"
 type: docs
 weight: 1320
 url: /nl/net/system.drawing/pens/thistle/
 ---
 ## Pens.Thistle property
 
-Krijgt de distelPen .
+Haalt de distel Pen.
 
 ```csharp
 public static Pen Thistle { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De distelPen .
+De distel Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

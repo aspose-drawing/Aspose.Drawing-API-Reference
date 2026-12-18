@@ -1,14 +1,14 @@
 ---
-title: GraphicsPath.Warp
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath methode. Past hierop een vervormingstransformatie toe gedefinieerd door een rechthoek en een parallellogramGraphicsPath .
+title: "GraphicsPath.Warp"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-methode. Past een warp-transformatie toe die gedefinieerd is door een rechthoek en een parallellogram op deze GraphicsPath"
 type: docs
 weight: 350
 url: /nl/net/system.drawing.drawing2d/graphicspath/warp/
 ---
 ## Warp(PointF[], RectangleF) {#warp}
 
-Past hierop een vervormingstransformatie toe, gedefinieerd door een rechthoek en een parallellogram[`GraphicsPath`](../) .
+Past een warp-transformatie, gedefinieerd door een rechthoek en een parallellogram, toe op deze [`GraphicsPath`](../).
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect)
@@ -16,22 +16,22 @@ public void Warp(PointF[] destPoints, RectangleF srcRect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| destPoints | PointF[] | Een reeks vanPointF structuren die een parallellogram definiëren waaraan de rechthoek wordt gedefinieerd door*srcRect* wordt getransformeerd. De array kan drie of vier elementen bevatten. Als de array drie elementen bevat, wordt de rechterbenedenhoek van het parallellogram geïmpliceerd door de eerste drie punten. |
-| srcRect | RectangleF | ARectangleF dat vertegenwoordigt de rechthoek die wordt getransformeerd naar het parallellogram gedefinieerd door*destPoints* . |
+| destPoints | PointF[] | Een array van PointF-structuren die een parallellogram definiëren waartoe de door *srcRect* gedefinieerde rechthoek wordt getransformeerd. De array kan drie of vier elementen bevatten. Als de array drie elementen bevat, wordt de rechteronderhoek van het parallellogram geïmpliceerd door de eerste drie punten. |
+| srcRect | RectangleF | Een RectangleF die de rechthoek vertegenwoordigt die wordt getransformeerd naar het parallellogram gedefinieerd door *destPoints*. |
 
 ### Zie ook
 
 * struct [PointF](../../../system.drawing/pointf/)
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Warp(PointF[], RectangleF, Matrix) {#warp_1}
 
-Past hierop een vervormingstransformatie toe, gedefinieerd door een rechthoek en een parallellogram[`GraphicsPath`](../).
+Past een warp-transformatie, gedefinieerd door een rechthoek en een parallellogram, toe op deze [`GraphicsPath`](../).
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix)
@@ -39,9 +39,9 @@ public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| destPoints | PointF[] | Een reeks vanPointF structuren die een parallellogram definiëren waaraan de rechthoek wordt gedefinieerd door*srcRect* wordt getransformeerd. De array kan drie of vier elementen bevatten. Als de array drie elementen bevat, wordt de rechterbenedenhoek van het parallellogram geïmpliceerd door de eerste drie punten. |
-| srcRect | RectangleF | ARectangleF dat vertegenwoordigt de rechthoek die wordt getransformeerd naar het parallellogram gedefinieerd door*destPoints* . |
-| matrix | Matrix | A[`Matrix`](../../matrix/) die een geometrische transformatie specificeert die op het pad moet worden toegepast. |
+| destPoints | PointF[] | Een array van PointF-structuren die een parallellogram definiëren waartoe de door *srcRect* gedefinieerde rechthoek wordt getransformeerd. De array kan drie of vier elementen bevatten. Als de array drie elementen bevat, wordt de rechteronderhoek van het parallellogram geïmpliceerd door de eerste drie punten. |
+| srcRect | RectangleF | Een RectangleF die de rechthoek vertegenwoordigt die wordt getransformeerd naar het parallellogram gedefinieerd door *destPoints*. |
+| matrix | Matrix | Een [`Matrix`](../../matrix/) die een geometrische transformatie specificeert die op het pad moet worden toegepast. |
 
 ### Zie ook
 
@@ -49,14 +49,14 @@ public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix)
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Warp(PointF[], RectangleF, Matrix, WarpMode) {#warp_2}
 
-Past hierop een vervormingstransformatie toe, gedefinieerd door een rechthoek en een parallellogram[`GraphicsPath`](../).
+Past een warp-transformatie, gedefinieerd door een rechthoek en een parallellogram, toe op deze [`GraphicsPath`](../).
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMode warpMode)
@@ -64,10 +64,10 @@ public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMod
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| destPoints | PointF[] | Een reeks vanPointF structuren die een parallellogram definiëren waaraan de rechthoek wordt gedefinieerd door*srcRect* wordt getransformeerd. De array kan drie of vier elementen bevatten. Als de array drie elementen bevat, wordt de rechterbenedenhoek van het parallellogram geïmpliceerd door de eerste drie punten. |
-| srcRect | RectangleF | ARectangleF dat vertegenwoordigt de rechthoek die wordt getransformeerd naar het parallellogram gedefinieerd door*destPoints* . |
-| matrix | Matrix | A[`Matrix`](../../matrix/) die een geometrische transformatie specificeert die op het pad moet worden toegepast. |
-| warpMode | WarpMode | A[`WarpMode`](../../warpmode/) opsomming die specificeert of deze warp-bewerking gebruikmaakt van perspectief of bilineaire modus. |
+| destPoints | PointF[] | Een array van PointF-structuren die een parallellogram definiëren waartoe de door *srcRect* gedefinieerde rechthoek wordt getransformeerd. De array kan drie of vier elementen bevatten. Als de array drie elementen bevat, wordt de rechteronderhoek van het parallellogram geïmpliceerd door de eerste drie punten. |
+| srcRect | RectangleF | Een RectangleF die de rechthoek vertegenwoordigt die wordt getransformeerd naar het parallellogram gedefinieerd door *destPoints*. |
+| matrix | Matrix | Een [`Matrix`](../../matrix/) die een geometrische transformatie specificeert die op het pad moet worden toegepast. |
+| warpMode | WarpMode | Een [`WarpMode`](../../warpmode/) enumeratie die aangeeft of deze warp-bewerking perspectief- of bilineaire modus gebruikt. |
 
 ### Zie ook
 
@@ -76,14 +76,14 @@ public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMod
 * class [Matrix](../../matrix/)
 * enum [WarpMode](../../warpmode/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Warp(PointF[], RectangleF, Matrix, WarpMode, float) {#warp_3}
 
-Past hierop een vervormingstransformatie toe, gedefinieerd door een rechthoek en een parallellogram[`GraphicsPath`](../).
+Past een warp-transformatie, gedefinieerd door een rechthoek en een parallellogram, toe op deze [`GraphicsPath`](../).
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMode warpMode, 
@@ -92,11 +92,11 @@ public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMod
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| destPoints | PointF[] | Een reeks vanPointF structuren die een parallellogram definiëren waaraan de rechthoek wordt gedefinieerd door*srcRect* wordt getransformeerd. De array kan drie of vier elementen bevatten. Als de array drie elementen bevat, wordt de rechterbenedenhoek van het parallellogram geïmpliceerd door de eerste drie punten. |
-| srcRect | RectangleF | ARectangleF dat vertegenwoordigt de rechthoek die wordt getransformeerd naar het parallellogram gedefinieerd door*destPoints* . |
-| matrix | Matrix | A[`Matrix`](../../matrix/) die een geometrische transformatie specificeert die op het pad moet worden toegepast. |
-| warpMode | WarpMode | A[`WarpMode`](../../warpmode/) opsomming die specificeert of deze warp-bewerking gebruikmaakt van perspectief of bilineaire modus. |
-| flatness | Single | Een waarde van 0 tot en met 1 die aangeeft hoe vlak het resulterende pad is. Voor meer informatie, zie de[`Flatten`](../flatten/) methoden. |
+| destPoints | PointF[] | Een array van PointF-structuren die een parallellogram definiëren waartoe de door *srcRect* gedefinieerde rechthoek wordt getransformeerd. De array kan drie of vier elementen bevatten. Als de array drie elementen bevat, wordt de rechteronderhoek van het parallellogram geïmpliceerd door de eerste drie punten. |
+| srcRect | RectangleF | Een RectangleF die de rechthoek vertegenwoordigt die wordt getransformeerd naar het parallellogram gedefinieerd door *destPoints*. |
+| matrix | Matrix | Een [`Matrix`](../../matrix/) die een geometrische transformatie specificeert die op het pad moet worden toegepast. |
+| warpMode | WarpMode | Een [`WarpMode`](../../warpmode/) enumeratie die aangeeft of deze warp-bewerking perspectief- of bilineaire modus gebruikt. |
+| flatness | Single | Een waarde van 0 tot 1 die aangeeft hoe vlak het resulterende pad is. Zie voor meer informatie de [`Flatten`](../flatten/) methoden. |
 
 ### Zie ook
 
@@ -105,7 +105,7 @@ public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMod
 * class [Matrix](../../matrix/)
 * enum [WarpMode](../../warpmode/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

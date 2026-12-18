@@ -1,27 +1,27 @@
 ---
-title: Color.Crimson
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFDC143C.
+title: "Color.Crimson"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFDC143C"
 type: docs
 weight: 200
 url: /nl/net/system.drawing/color/crimson/
 ---
 ## Color.Crimson property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFDC143C.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFDC143C.
 
 ```csharp
 public static Color Crimson { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pen.Transform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Haalt of stelt hiervoor een kopie van de geometrische transformatie inPen .
+title: "Pen.Transform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt een kopie van de geometrische transformatie op of stelt deze in voor deze Pen."
 type: docs
 weight: 170
 url: /nl/net/system.drawing/pen/transform/
 ---
 ## Pen.Transform property
 
-Haalt of stelt hiervoor een kopie van de geometrische transformatie inPen .
+Haalt een kopie op of stelt deze in van de geometrische transformatie voor deze Pen.
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Een kopie van deMatrix dat vertegenwoordigt de geometrische transformatie hiervoorPen .
+Een kopie van de Matrix die de geometrische transformatie voor deze Pen vertegenwoordigt.
 
 ### Zie ook
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

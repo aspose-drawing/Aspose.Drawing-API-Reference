@@ -1,14 +1,14 @@
 ---
-title: Font.Italic
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt een waarde die aangeeft of ditFont is cursief.
+title: "Font.Italic"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font-eigenschap. Haalt een waarde op die aangeeft of dit lettertype cursief is."
 type: docs
 weight: 80
 url: /nl/net/system.drawing/font/italic/
 ---
 ## Font.Italic property
 
-Krijgt een waarde die aangeeft of ditFont is cursief.
+Geeft een waarde die aangeeft of dit Font cursief is.
 
 ```csharp
 public bool Italic { get; }
@@ -17,7 +17,7 @@ public bool Italic { get; }
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

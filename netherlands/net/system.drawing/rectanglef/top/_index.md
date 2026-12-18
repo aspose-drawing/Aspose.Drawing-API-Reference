@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Top
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF eigendom. Haalt de ycoördinaat op van de bovenrand van deze RectangleFstructuur.
+title: "RectangleF.Top"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF eigenschap. Haalt de y-coördinaat op van de bovenrand van deze RectangleF-structuur"
 type: docs
 weight: 140
 url: /nl/net/system.drawing/rectanglef/top/
 ---
 ## RectangleF.Top property
 
-Haalt de y-coördinaat op van de bovenrand van deze RectangleF-structuur.
+Haalt de y‑coördinaat op van de bovenzijde van deze RectangleF‑structuur.
 
 ```csharp
 public float Top { get; }
@@ -17,7 +17,7 @@ public float Top { get; }
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

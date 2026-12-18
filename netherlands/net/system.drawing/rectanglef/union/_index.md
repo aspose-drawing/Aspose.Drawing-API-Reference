@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Union
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF methode. Maakt de kleinst mogelijke derde rechthoek die beide rechthoeken kan bevatten die een unie vormen.
+title: "RectangleF.Union"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-methode. Creëert de kleinst mogelijke derde rechthoek die beide van de twee rechthoeken die een unie vormen, kan bevatten"
 type: docs
 weight: 60
 url: /nl/net/system.drawing/rectanglef/union/
 ---
 ## RectangleF.Union method
 
-Maakt de kleinst mogelijke derde rechthoek die beide rechthoeken kan bevatten die een unie vormen.
+Maakt de kleinste mogelijke derde rechthoek die zowel de twee rechthoeken die een unie vormen, kan bevatten.
 
 ```csharp
 public static RectangleF Union(RectangleF a, RectangleF b)
@@ -16,17 +16,17 @@ public static RectangleF Union(RectangleF a, RectangleF b)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| a | RectangleF | Eerste rechthoek naar unie. |
-| b | RectangleF | Tweede rechthoek naar unie. |
+| a | RectangleF | Eerste rechthoek voor de unie. |
+| b | RectangleF | Tweede rechthoek voor de unie. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een derdeRectangleF structuur die beide van de twee rechthoeken bevat die de unie vormen.
+Een derde RectangleF-structuur die beide van de twee rechthoeken die de unie vormen, bevat.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

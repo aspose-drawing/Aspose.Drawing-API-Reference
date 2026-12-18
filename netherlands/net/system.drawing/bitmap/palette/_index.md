@@ -1,28 +1,28 @@
 ---
-title: Bitmap.Palette
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap eigendom. Haalt of stelt het hiervoor gebruikte kleurenpalet inImage .
+title: "Bitmap.Palette"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap‑eigenschap. Haalt op of stelt het kleurenpalet in dat voor deze Image wordt gebruikt."
 type: docs
 weight: 40
 url: /nl/net/system.drawing/bitmap/palette/
 ---
 ## Bitmap.Palette property
 
-Haalt of stelt het hiervoor gebruikte kleurenpalet inImage .
+Haalt op of stelt het kleurenpalet in dat wordt gebruikt voor deze Image.
 
 ```csharp
 public override ColorPalette Palette { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColorPalette dat staat voor het kleurenpalet dat hiervoor wordt gebruiktImage.
+Een ColorPalette die het kleurenpalet vertegenwoordigt dat voor deze Image wordt gebruikt.
 
 ### Zie ook
 
 * class [ColorPalette](../../../system.drawing.imaging/colorpalette/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

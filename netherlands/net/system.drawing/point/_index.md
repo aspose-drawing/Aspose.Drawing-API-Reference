@@ -1,66 +1,66 @@
 ---
-title: Struct Point
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Point structuur. Vertegenwoordigt een geordend paar integer x en ycoördinaten dat een punt in een tweedimensionaal vlak definieert.
+title: "Struct Point"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Point struct. Vertegenwoordigt een geordend paar van gehele x- en y-coördinaten die een punt in een tweedimensionaal vlak definiëren."
 type: docs
-weight: 930
+weight: 900
 url: /nl/net/system.drawing/point/
 ---
 ## Point structure
 
-Vertegenwoordigt een geordend paar integer x- en y-coördinaten dat een punt in een tweedimensionaal vlak definieert.
+Stelt een geordend paar gehele x‑ en y‑coördinaten voor dat een punt in een tweedimensionaal vlak definieert.
 
 ```csharp
 public struct Point : IEquatable<Point>
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Point](point/#constructor)(int) | Initialiseert een nieuw exemplaar van het`Point` struct met behulp van coördinaten gespecificeerd door een geheel getal. |
-| [Point](point/#constructor_2)(Size) | Initialiseert een nieuw exemplaar van het`Point` structuur van een[`Size`](../size/) . |
-| [Point](point/#constructor_1)(int, int) | Initialiseert een nieuw exemplaar van het`Point` struct met de opgegeven coördinaten. |
+| [Point](point/#constructor)(int) | Initialiseert een nieuwe instantie van de `Point` struct met coördinaten gespecificeerd door een geheel getal. |
+| [Point](point/#constructor_2)(Size) | Initialiseert een nieuwe instantie van de `Point` struct vanuit een [`Size`](../size/) . |
+| [Point](point/#constructor_1)(int, int) | Initialiseert een nieuwe instantie van de `Point` struct met de opgegeven coördinaten. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [IsEmpty](../../system.drawing/point/isempty/) { get; } | Krijgt een waarde die aangeeft of dit dit isPoint is leeg. |
-| [X](../../system.drawing/point/x/) { get; set; } | Haalt of stelt de x-coördinaat van dit punt in. |
-| [Y](../../system.drawing/point/y/) { get; set; } | Haalt de y-coördinaat van dit punt op of stelt deze in. |
+| [IsEmpty](../../system.drawing/point/isempty/) { get; } | Haalt een waarde op die aangeeft of dit Point leeg is. |
+| [X](../../system.drawing/point/x/) { get; set; } | Haalt of stelt de x-coördinaat van dit Point in. |
+| [Y](../../system.drawing/point/y/) { get; set; } | Haalt of stelt de y-coördinaat van dit Point in. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Add](../../system.drawing/point/add/)(Point, Size) | Voegt het gespecificeerde toeSize naar het gespecificeerdePoint . |
-| static [Ceiling](../../system.drawing/point/ceiling/)(PointF) | Converteert een[`PointF`](../pointf/) naar een`Point` door een plafondbewerking uit te voeren op alle coördinaten. |
-| static [Round](../../system.drawing/point/round/)(PointF) | Converteert het gespecificeerdePointF naar een Point-object door het af te rondenPoint waarden tot op het dichtstbijzijnde gehele getal. |
-| static [Subtract](../../system.drawing/point/subtract/)(Point, Size) | Vertaalt een`Point` door de ontkenning van een gegeven[`Size`](../size/) . |
-| static [Truncate](../../system.drawing/point/truncate/)(PointF) | Converteert een PointF naar een Point door een afkapbewerking uit te voeren op alle coördinaten. |
-| override [Equals](../../system.drawing/point/equals/#equals_1)(object) | Specificeert of ditPoint bevat dezelfde coördinaten als de opgegevenObject . |
-| [Equals](../../system.drawing/point/equals/#equals)(Point) | Test of andere`Point` structuur heeft dezelfde locatie hiervan`Point` structuur. |
-| override [GetHashCode](../../system.drawing/point/gethashcode/)() | Retourneert hiervoor een hash-codePoint . |
-| [Offset](../../system.drawing/point/offset/#offset_1)(Point) | Vertaalt ditPoint door de opgegevenPoint . |
-| [Offset](../../system.drawing/point/offset/#offset)(int, int) | Vertaalt ditPoint met het opgegeven bedrag. |
-| override [ToString](../../system.drawing/point/tostring/)() | Converteert de attributen hiervan`Point` naar een voor mensen leesbare string. |
-| [operator +](../../system.drawing/point/op_addition/) | Vertaalt een`Point` door een gegeven[`Size`](../size/) . |
-| [operator ==](../../system.drawing/point/op_equality/) | Vergelijkt er tweePoint objects. Het resultaat geeft aan of de waarden van deX EnY properties van de tweePoint objecten zijn gelijk. |
-| [explicit operator](../../system.drawing/point/op_explicit/) | Creëert een[`Size`](../size/)met de coördinaten van de opgegeven`Point` . |
-| [implicit operator](../../system.drawing/point/op_implicit/) | Converteert het gespecificeerdePoint structuur aan eenPointF structuur. |
-| [operator !=](../../system.drawing/point/op_inequality/) | Vergelijkt er tweePoint objects. Het resultaat geeft aan of de waarden van deX ofY properties van de tweePoint objecten zijn ongelijk. |
-| [operator -](../../system.drawing/point/op_subtraction/) | Vertaalt een`Point` door de ontkenning van een gegeven[`Size`](../size/) . |
+| static [Add](../../system.drawing/point/add/)(Point, Size) | Voegt de opgegeven Size toe aan het opgegeven Point. |
+| static [Ceiling](../../system.drawing/point/ceiling/)(PointF) | Converteert een [`PointF`](../pointf/) naar een `Point` door een afronding naar boven uit te voeren op alle coördinaten. |
+| static [Round](../../system.drawing/point/round/)(PointF) | Converteert de opgegeven PointF naar een Point-object door de Point-waarden af te ronden op het dichtstbijzijnde gehele getal. |
+| static [Subtract](../../system.drawing/point/subtract/)(Point, Size) | Verschuift een `Point` met het negatieve van een gegeven [`Size`](../size/) . |
+| static [Truncate](../../system.drawing/point/truncate/)(PointF) | Converteert een PointF naar een Point door een afkappende bewerking uit te voeren op alle coördinaten. |
+| override [Equals](../../system.drawing/point/equals/#equals_1)(object) | Geeft aan of dit Point dezelfde coördinaten bevat als het opgegeven Object. |
+| [Equals](../../system.drawing/point/equals/#equals)(Point) | Test of een andere `Point`-structuur dezelfde locatie heeft als deze `Point`-structuur. |
+| override [GetHashCode](../../system.drawing/point/gethashcode/)() | Retourneert een hashcode voor dit Point. |
+| [Offset](../../system.drawing/point/offset/#offset_1)(Point) | Verschuift dit Point met het opgegeven Point. |
+| [Offset](../../system.drawing/point/offset/#offset)(int, int) | Verschuift dit Point met de opgegeven hoeveelheid. |
+| override [ToString](../../system.drawing/point/tostring/)() | Converteert de attributen van dit `Point` naar een leesbare tekenreeks. |
+| [operator +](../../system.drawing/point/op_addition/) | Verschuift een `Point` met een gegeven [`Size`](../size/) . |
+| [operator ==](../../system.drawing/point/op_equality/) | Vergelijkt twee Point-objecten. Het resultaat geeft aan of de waarden van de X- en Y-eigenschappen van de twee Point-objecten gelijk zijn. |
+| [explicit operator](../../system.drawing/point/op_explicit/) | Maakt een [`Size`](../size/) met de coördinaten van het opgegeven `Point`. |
+| [implicit operator](../../system.drawing/point/op_implicit/) | Converteert de opgegeven Point-structuur naar een PointF-structuur. |
+| [operator !=](../../system.drawing/point/op_inequality/) | Vergelijkt twee Point-objecten. Het resultaat geeft aan of de waarden van de X- of Y-eigenschappen van de twee Point-objecten ongelijk zijn. |
+| [operator -](../../system.drawing/point/op_subtraction/) | Verschuift een `Point` met het negatieve van een gegeven [`Size`](../size/) . |
 
 ## Velden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/point/empty/) | Vertegenwoordigt eenPoint dat heeftX EnY waarden ingesteld op nul. |
+| static readonly [Empty](../../system.drawing/point/empty/) | Stelt een Point voor waarvan de X- en Y-waarden op nul zijn gezet. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

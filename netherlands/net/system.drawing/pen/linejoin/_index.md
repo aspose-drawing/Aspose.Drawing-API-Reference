@@ -1,28 +1,28 @@
 ---
-title: Pen.LineJoin
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Hiermee wordt de verbindingsstijl opgehaald of ingesteld voor de uiteinden van twee opeenvolgende lijnen die met deze pen zijn getekend.
+title: "Pen.LineJoin"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt op of stelt de verbindingsstijl in voor de uiteinden van twee opeenvolgende lijnen die met deze Pen worden getekend"
 type: docs
 weight: 130
 url: /nl/net/system.drawing/pen/linejoin/
 ---
 ## Pen.LineJoin property
 
-Hiermee wordt de verbindingsstijl opgehaald of ingesteld voor de uiteinden van twee opeenvolgende lijnen die met deze pen zijn getekend.
+Haalt de verbindingsstijl op of stelt deze in voor de uiteinden van twee opeenvolgende lijnen die met deze Pen worden getekend.
 
 ```csharp
 public LineJoin LineJoin { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Op dit moment werkt Mitre join eigenlijk als MiterClipped.
+Op dit moment werkt de verstekverbinding eigenlijk als MiterClipped.
 
 ### Zie ook
 
 * enum [LineJoin](../../../system.drawing.drawing2d/linejoin/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

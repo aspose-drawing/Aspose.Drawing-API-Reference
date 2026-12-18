@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsEmfPlus
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetafileHeader methode. Retourneert een waarde die aangeeft of de gekoppeldeMetafile is in de verbeterde metafile plusindeling van Windows.
+title: "MetafileHeader.IsEmfPlus"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetafileHeader-methode. Retourneert een waarde die aangeeft of de bijbehorende Metafile zich in het Windows enhanced metafile plus-formaat bevindt."
 type: docs
 weight: 140
 url: /nl/net/system.drawing.imaging/metafileheader/isemfplus/
 ---
 ## MetafileHeader.IsEmfPlus method
 
-Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../../metafile/) is in de verbeterde metafile plus-indeling van Windows.
+Retourneert een waarde die aangeeft of de bijbehorende [`Metafile`](../../metafile/) zich in het Windows enhanced metafile plus-formaat bevindt.
 
 ```csharp
 public bool IsEmfPlus()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Waar als de bijbehorende[`Metafile`](../../metafile/) is in de verbeterde metafile plus-indeling van Windows; anders false.
+True als de bijbehorende [`Metafile`](../../metafile/) zich in het Windows enhanced metafile plus-formaat bevindt; anders false.
 
 ### Zie ook
 
 * class [MetafileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metafileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

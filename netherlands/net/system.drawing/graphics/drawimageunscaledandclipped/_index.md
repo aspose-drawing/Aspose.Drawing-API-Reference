@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawImageUnscaledAndClipped
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Tekent de opgegeven afbeelding zonder te schalen en knipt deze indien nodig af zodat deze in de opgegeven rechthoek past.
+title: "Graphics.DrawImageUnscaledAndClipped"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Tekent de opgegeven afbeelding zonder schalen en knipt deze indien nodig bij om in de opgegeven rechthoek te passen."
 type: docs
 weight: 360
 url: /nl/net/system.drawing/graphics/drawimageunscaledandclipped/
 ---
 ## Graphics.DrawImageUnscaledAndClipped method
 
-Tekent de opgegeven afbeelding zonder te schalen en knipt deze, indien nodig, af zodat deze in de opgegeven rechthoek past.
+Tekent de opgegeven afbeelding zonder te schalen en knipt deze, indien nodig, bij om te passen in de opgegeven rechthoek.
 
 ```csharp
 public void DrawImageUnscaledAndClipped(Image image, Rectangle rect)
@@ -16,15 +16,15 @@ public void DrawImageUnscaledAndClipped(Image image, Rectangle rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| image | Image | DeImage tekenen. |
-| rect | Rectangle | DeRectangle waarin de afbeelding moet worden getekend. |
+| afbeelding | Image | De afbeelding om te tekenen. |
+| rect | Rectangle | De rechthoek waarin de afbeelding moet worden getekend. |
 
 ### Zie ook
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

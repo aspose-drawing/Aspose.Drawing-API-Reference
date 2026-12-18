@@ -1,27 +1,27 @@
 ---
-title: Graphics.PageScale
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Haalt of stelt hiervoor de schaal tussen wereldeenheden en paginaeenheden inGraphics .
+title: "Graphics.PageScale"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Geeft of stelt de schaal tussen wereldeenheden en paginaneenheden in voor deze Graphics."
 type: docs
 weight: 120
 url: /nl/net/system.drawing/graphics/pagescale/
 ---
 ## Graphics.PageScale property
 
-Haalt of stelt hiervoor de schaal tussen wereldeenheden en pagina-eenheden inGraphics .
+Haalt op of stelt de schaalverhouding tussen wereldeenheden en pagina-eenheden voor deze Graphics in.
 
 ```csharp
 public float PageScale { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Deze eigenschap specificeert hiervoor een waarde voor de schaling tussen wereldeenheden en pagina-eenheden Graphics.
+Deze eigenschap specificeert een waarde voor de schaal tussen wereldeenheden en paginaneenheden voor deze Graphics.
 
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

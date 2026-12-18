@@ -1,28 +1,28 @@
 ---
-title: Pens.RosyBrown
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het rozebruinPen .
+title: "Pens.RosyBrown"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de roze bruine Pen op"
 type: docs
 weight: 1150
 url: /nl/net/system.drawing/pens/rosybrown/
 ---
 ## Pens.RosyBrown property
 
-Krijgt het rozebruinPen .
+Haalt de roze bruin Pen.
 
 ```csharp
 public static Pen RosyBrown { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het rozebruinPen .
+De roze bruine Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

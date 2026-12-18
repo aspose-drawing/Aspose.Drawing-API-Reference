@@ -1,14 +1,14 @@
 ---
-title: Enum WrapMode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.WrapMode opsomming. Specificeert hoe een structuur of verloop wordt betegeld wanneer deze kleiner is dan het gebied dat wordt gevuld.
+title: "Enum WrapMode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.WrapMode-enum. Specificeert hoe een textuur of verloop wordt getegeld wanneer deze kleiner is dan het gebied dat wordt gevuld."
 type: docs
-weight: 480
+weight: 470
 url: /nl/net/system.drawing.drawing2d/wrapmode/
 ---
 ## WrapMode enumeration
 
-Specificeert hoe een structuur of verloop wordt betegeld wanneer deze kleiner is dan het gebied dat wordt gevuld.
+Specificeert hoe een textuur of gradiënt wordt getegeld wanneer deze kleiner is dan het gebied dat wordt gevuld.
 
 ```csharp
 public enum WrapMode
@@ -18,15 +18,15 @@ public enum WrapMode
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Tile | `0` | Tegelt het verloop of de textuur. |
-| TileFlipX | `1` | Keert de structuur of het verloop horizontaal om en tegelt vervolgens de structuur of het verloop. |
-| TileFlipY | `2` | Draait de structuur of het verloop verticaal om en tegelt vervolgens de structuur of het verloop. |
-| TileFlipXY | `3` | Draait de structuur of het verloop horizontaal en verticaal om en tegelt vervolgens de structuur of het verloop. |
-| Clamp | `4` | De textuur of het verloop is niet betegeld. |
+| Tile | `0` | Tegelt de gradiënt of textuur. |
+| TileFlipX | `1` | Keert de textuur of gradiënt horizontaal om en tegelt vervolgens de textuur of gradiënt. |
+| TileFlipY | `2` | Keert de textuur of gradiënt verticaal om en tegelt vervolgens de textuur of gradiënt. |
+| TileFlipXY | `3` | Keert de textuur of gradiënt horizontaal en verticaal om en tegelt vervolgens de textuur of gradiënt. |
+| Clamp | `4` | De textuur of gradiënt wordt niet getegeld. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

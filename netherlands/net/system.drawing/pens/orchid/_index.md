@@ -1,28 +1,28 @@
 ---
-title: Pens.Orchid
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de orchideePen .
+title: "Pens.Orchid"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de orchidee Pen terug"
 type: docs
 weight: 1020
 url: /nl/net/system.drawing/pens/orchid/
 ---
 ## Pens.Orchid property
 
-Krijgt de orchideePen .
+Haalt de orchidee Pen.
 
 ```csharp
 public static Pen Orchid { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De orchideePen .
+De orchidee Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

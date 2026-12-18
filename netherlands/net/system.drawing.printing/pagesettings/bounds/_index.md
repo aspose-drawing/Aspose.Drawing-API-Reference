@@ -1,28 +1,28 @@
 ---
-title: PageSettings.Bounds
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PageSettings eigendom. Haalt de grootte van de pagina op rekening houdend met de paginaoriëntatie gespecificeerd door dePageSettings.Landscape eigenschap .
+title: "PageSettings.Bounds"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PageSettings-eigenschap. Haalt de grootte van de pagina op, rekening houdend met de paginarichting gespecificeerd door de PageSettings.Landscape property"
 type: docs
 weight: 20
 url: /nl/net/system.drawing.printing/pagesettings/bounds/
 ---
 ## PageSettings.Bounds property
 
-Haalt de grootte van de pagina op, rekening houdend met de pagina-oriëntatie gespecificeerd door de!:PageSettings.Landscape eigenschap .
+Haalt de grootte van de pagina op, rekening houdend met de paginarichting die is gespecificeerd door de !:PageSettings.Landscape-eigenschap .
 
 ```csharp
 public Rectangle Bounds { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-EENRectangle dat staat voor de lengte en breedte, in honderdsten van een inch, van de pagina.
+Een Rectangle die de lengte en breedte van de pagina weergeeft, in honderdsten van een inch.
 
 ### Zie ook
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [PageSettings](../)
-* naamruimte [System.Drawing.Printing](../../pagesettings/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

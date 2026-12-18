@@ -1,27 +1,27 @@
 ---
-title: FontFamily.GenericMonospace
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily eigendom. Krijgt een generieke monospaceFontFamily .
+title: "`FontFamily.GenericMonospace`"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-eigenschap. Haalt een generieke monospace FontFamily op"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/fontfamily/genericmonospace/
 ---
 ## FontFamily.GenericMonospace property
 
-Krijgt een generieke monospaceFontFamily .
+Haalt een generieke monospace FontFamily op.
 
 ```csharp
 public static FontFamily GenericMonospace { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AFontFamily dat een generiek monospace-lettertype vertegenwoordigt.
+Een FontFamily die een generieke monospace-lettertype vertegenwoordigt.
 
 ### Zie ook
 
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

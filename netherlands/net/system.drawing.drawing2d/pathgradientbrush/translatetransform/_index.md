@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.TranslateTransform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush methode. Past de opgegeven vertaling toe op de lokale geometrische transformatie. Deze methode voegt de vertaling toe aan de transformatie.
+title: "PathGradientBrush.TranslateTransform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush methode. Past de opgegeven translatie toe op de lokale geometrische transformatie. Deze methode plaatst de translatie vóór de transformatie"
 type: docs
 weight: 180
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-Past de opgegeven vertaling toe op de lokale geometrische transformatie. Deze methode voegt de vertaling toe aan de transformatie.
+Past de opgegeven translatie toe op de lokale geometrische transformatie. Deze methode plaatst de translatie vóór de transformatie.
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
@@ -16,20 +16,20 @@ public void TranslateTransform(float dx, float dy)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dx | Single | De waarde van de vertaling in x. |
-| dy | Single | De waarde van de vertaling in y. |
+| dx | Single | De waarde van de translatie in x. |
+| dy | Single | De waarde van de translatie in y. |
 
 ### Zie ook
 
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-Past de opgegeven vertaling toe op de lokale geometrische transformatie in de opgegeven volgorde.
+Past de opgegeven translatie toe op de lokale geometrische transformatie in de opgegeven volgorde.
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void TranslateTransform(float dx, float dy, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dx | Single | De waarde van de vertaling in x. |
-| dy | Single | De waarde van de vertaling in y. |
-| order | MatrixOrder | De volgorde (prepend of append) waarin de vertaling moet worden toegepast. |
+| dx | Single | De waarde van de translatie in x. |
+| dy | Single | De waarde van de translatie in y. |
+| volgorde | MatrixOrder | De volgorde (vooraf of achteraf) waarin de translatie wordt toegepast. |
 
 ### Zie ook
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

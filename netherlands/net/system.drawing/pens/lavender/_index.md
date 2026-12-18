@@ -1,28 +1,28 @@
 ---
-title: Pens.Lavender
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de lavendelPen .
+title: "Pens.Lavender"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de lavendel Pen op"
 type: docs
 weight: 600
 url: /nl/net/system.drawing/pens/lavender/
 ---
 ## Pens.Lavender property
 
-Krijgt de lavendelPen .
+Haalt de lavendel Pen op.
 
 ```csharp
 public static Pen Lavender { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De lavendelPen .
+De lavendel Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

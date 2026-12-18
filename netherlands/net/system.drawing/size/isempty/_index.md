@@ -1,14 +1,14 @@
 ---
-title: Size.IsEmpty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size eigendom. Krijgt een waarde die aangeeft of ditSize heeft breedte en hoogte van 0.
+title: "Size.IsEmpty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-eigenschap. Haalt een waarde op die aangeeft of deze Size een breedte en hoogte van 0 heeft"
 type: docs
 weight: 90
 url: /nl/net/system.drawing/size/isempty/
 ---
 ## Size.IsEmpty property
 
-Krijgt een waarde die aangeeft of ditSize heeft breedte en hoogte van 0.
+Haalt een waarde op die aangeeft of deze Size een breedte en hoogte van 0 heeft.
 
 ```csharp
 public bool IsEmpty { get; }
@@ -17,7 +17,7 @@ public bool IsEmpty { get; }
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 
