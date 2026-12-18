@@ -1,0 +1,28 @@
+---
+title: "Pens.SeaGreen"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "Pens egenskap. Hämtar den havsgröna pennan"
+type: docs
+weight: 1200
+url: /sv/net/aspose.drawing/pens/seagreen/
+---
+## Pens.SeaGreen property
+
+Hämtar den havgröna pennan.
+
+```csharp
+public static Pen SeaGreen { get; }
+```
+
+### Property Value
+
+Den havsgröna pennan.
+
+### Se även
+
+* class [Pen](../../pen/)
+* class [Pens](../)
+* namespace [Aspose.Drawing](../../pens/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

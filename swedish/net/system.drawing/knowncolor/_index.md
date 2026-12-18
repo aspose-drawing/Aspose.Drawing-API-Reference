@@ -1,9 +1,9 @@
 ---
-title: KnownColor
-second_title: Aspose.Drawing för .NET API Referens
-description: Anger de kända systemfärgerna.
+title: "Enum KnownColor"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "System.Drawing.KnownColor enum. Anger de kända systemfärgerna"
 type: docs
-weight: 890
+weight: 870
 url: /sv/net/system.drawing/knowncolor/
 ---
 ## KnownColor enumeration
@@ -14,36 +14,36 @@ Anger de kända systemfärgerna.
 public enum KnownColor
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| ActiveBorder | `1` | Den systemdefinierade färgen på det aktiva fönstrets kant. |
-| ActiveCaption | `2` | Den systemdefinierade färgen på bakgrunden i det aktiva fönstrets namnlist. |
-| ActiveCaptionText | `3` | Den systemdefinierade färgen på texten i det aktiva fönstrets namnlist. |
-| AppWorkspace | `4` | Den systemdefinierade färgen på programmets arbetsyta. Applikationsarbetsytan är det område i en vy med flera dokument som inte upptas av dokument. |
-| Control | `5` | Den systemdefinierade ansiktsfärgen för ett 3D-element. |
-| ControlDark | `6` | Den systemdefinierade skuggfärgen för ett 3D-element. Skuggfärgen appliceras på delar av ett 3D-element som är vända bort från ljuskällan. |
-| ControlDarkDark | `7` | Den systemdefinierade färgen som är den mörka skuggfärgen för ett 3D-element. Den mörka skuggfärgen appliceras på de delar av ett 3D-element som har den mörkaste färgen. |
-| ControlLight | `8` | Den systemdefinierade färgen som är den ljusa färgen för ett 3D-element. Ljusfärgen appliceras på delar av ett 3D-element som är vända mot ljuskällan. |
-| ControlLightLight | `9` | Den systemdefinierade höjdpunktsfärgen för ett 3D-element. Markeringsfärgen appliceras på de delar av ett 3D-element som har den ljusaste färgen. |
+| ActiveBorder | `1` | Den systemdefinierade färgen på den aktiva fönsterkanten. |
+| ActiveCaption | `2` | Den systemdefinierade färgen på bakgrunden i den aktiva fönstrets titelrad. |
+| ActiveCaptionText | `3` | Den systemdefinierade färgen på texten i den aktiva fönstrets titelrad. |
+| AppWorkspace | `4` | Den systemdefinierade färgen på applikationens arbetsyta. Applikationens arbetsyta är området i en flerdokumentvy som inte är upptaget av dokument. |
+| Control | `5` | Den systemdefinierade ytfärgen på ett 3D-element. |
+| ControlDark | `6` | Den systemdefinierade skuggfärgen på ett 3D-element. Skuggfärgen appliceras på delar av ett 3D-element som är vända bort från ljuskällan. |
+| ControlDarkDark | `7` | Den systemdefinierade färgen som är den mörka skuggfärgen på ett 3D-element. Den mörka skuggfärgen appliceras på de delar av ett 3D-element som har den mörkaste färgen. |
+| ControlLight | `8` | Den systemdefinierade färgen som är ljusfärgen på ett 3D-element. Ljusfärgen appliceras på delar av ett 3D-element som är vända mot ljuskällan. |
+| ControlLightLight | `9` | Den systemdefinierade markeringsfärgen på ett 3D-element. Markeringsfärgen appliceras på de delar av ett 3D-element som har den ljusaste färgen. |
 | ControlText | `10` | Den systemdefinierade färgen på text i ett 3D-element. |
 | Desktop | `11` | Den systemdefinierade färgen på skrivbordet. |
-| GrayText | `12` | Den systemdefinierade färgen på nedtonad text. Objekt i en lista som är inaktiverade visas i nedtonad text. |
-| Highlight | `13` | Den systemdefinierade färgen på bakgrunden för valda objekt. Detta inkluderar valda menyalternativ såväl som vald text. |
-| HighlightText | `14` | Den systemdefinierade färgen på texten för valda objekt. |
-| HotTrack | `15` | Den systemdefinierade färgen som används för att beteckna ett hot-tracked objekt. Ett enkelt klick på ett hot-tracked objekt kör objektet. |
-| InactiveBorder | `16` | Den systemdefinierade färgen på ett inaktivt fönsters kant. |
-| InactiveCaption | `17` | Den systemdefinierade färgen på bakgrunden i ett inaktivt fönsters namnlist. |
-| InactiveCaptionText | `18` | Den systemdefinierade färgen på texten i ett inaktivt fönsters namnlist. |
-| Info | `19` | Den systemdefinierade färgen på bakgrunden för ett verktygstips. |
-| InfoText | `20` | Den systemdefinierade färgen på texten i ett verktygstips. |
-| Menu | `21` | Den systemdefinierade färgen på en menybakgrund. |
-| MenuText | `22` | Den systemdefinierade färgen på en menytext. |
-| ScrollBar | `23` | Den systemdefinierade färgen på bakgrunden i en rullningslist. |
-| Window | `24` | Den systemdefinierade färgen på bakgrunden i klientområdet i ett fönster. |
-| WindowFrame | `25` | Den systemdefinierade färgen på en fönsterram. |
-| WindowText | `26` | Den systemdefinierade färgen på texten i klientområdet i ett fönster. |
+| GrayText | `12` | Den systemdefinierade färgen på dämpad text. Objekt i en lista som är inaktiverade visas i dämpad text. |
+| Highlight | `13` | Den systemdefinierade färgen på bakgrunden för markerade objekt. Detta inkluderar markerade menyobjekt samt markerad text. |
+| HighlightText | `14` | Den systemdefinierade färgen på texten för markerade objekt. |
+| HotTrack | `15` | Det systemdefinierade färgen som används för att beteckna ett hot‑spårat objekt. Att enkelt klicka på ett hot‑spårat objekt utför objektet. |
+| InactiveBorder | `16` | Det systemdefinierade färgen på en inaktivt fönsters ram. |
+| InactiveCaption | `17` | Det systemdefinierade färgen på bakgrunden av en inaktivt fönsters titelrad. |
+| InactiveCaptionText | `18` | Det systemdefinierade färgen på texten i en inaktivt fönsters titelrad. |
+| Info | `19` | Det systemdefinierade färgen på bakgrunden av ett ToolTip. |
+| InfoText | `20` | Det systemdefinierade färgen på texten i ett ToolTip. |
+| Menu | `21` | Det systemdefinierade färgen på en menybakgrund. |
+| MenuText | `22` | Det systemdefinierade färgen på en menytext. |
+| ScrollBar | `23` | Det systemdefinierade färgen på bakgrunden av en rullningslist. |
+| Window | `24` | Det systemdefinierade färgen på bakgrunden i ett fönsters klientområde. |
+| WindowFrame | `25` | Det systemdefinierade färgen på en fönsterram. |
+| WindowText | `26` | Det systemdefinierade färgen på texten i ett fönsters klientområde. |
 | Transparent | `27` | En systemdefinierad färg. |
 | AliceBlue | `28` | En systemdefinierad färg. |
 | AntiqueWhite | `29` | En systemdefinierad färg. |
@@ -185,17 +185,17 @@ public enum KnownColor
 | WhiteSmoke | `165` | En systemdefinierad färg. |
 | Yellow | `166` | En systemdefinierad färg. |
 | YellowGreen | `167` | En systemdefinierad färg. |
-| ButtonFace | `168` | Den systemdefinierade ansiktsfärgen för ett 3D-element. |
-| ButtonHighlight | `169` | Den systemdefinierade färgen som är höjdpunktsfärgen för ett 3D-element. Denna färg appliceras på delar av ett 3D-element som är vända mot ljuskällan. |
-| ButtonShadow | `170` | Den systemdefinierade färgen som är skuggfärgen för ett 3D-element. Denna färg appliceras på delar av ett 3D-element som är vända bort från ljuskällan. |
-| GradientActiveCaption | `171` | Den systemdefinierade färgen för den ljusaste färgen i färggradienten i ett aktivt fönsters namnlist. |
-| GradientInactiveCaption | `172` | Den systemdefinierade färgen för den ljusaste färgen i färggradienten i ett inaktivt fönsters namnlist. |
-| MenuBar | `173` | Den systemdefinierade färgen på bakgrunden i en menyrad. |
-| MenuHighlight | `174` | Den systemdefinierade färgen som används för att markera menyalternativ när menyn visas som en platt meny. |
+| ButtonFace | `168` | Den systemdefinierade ytfärgen på ett 3D-element. |
+| ButtonHighlight | `169` | Den systemdefinierade färgen som är markeringsfärgen för ett 3‑D‑element. Denna färg appliceras på delar av ett 3‑D‑element som vetter mot ljuskällan. |
+| ButtonShadow | `170` | Den systemdefinierade färgen som är skuggfärgen för ett 3‑D‑element. Denna färg appliceras på delar av ett 3‑D‑element som vetter bort från ljuskällan. |
+| GradientActiveCaption | `171` | Den systemdefinierade färgen på den ljusaste färgen i färggradienten för en aktivt fönsters titelrad. |
+| GradientInactiveCaption | `172` | Den systemdefinierade färgen på den ljusaste färgen i färggradienten för en inaktivt fönsters titelrad. |
+| MenuBar | `173` | Den systemdefinierade färgen på bakgrunden av en menylist. |
+| MenuHighlight | `174` | Den systemdefinierade färgen som används för att markera menyobjekt när menyn visas som en platt meny. |
 
 ### Se även
 
-* namnutrymme [System.Drawing](../../system.drawing)
-* hopsättning [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

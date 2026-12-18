@@ -1,14 +1,14 @@
 ---
-title: FontFamily
-second_title: Aspose.Drawing för .NET API Referens
-description: Definierar en grupp typsnitt som har en liknande grunddesign och vissa varianter i stilar. Denna klass kan inte ärvas.
+title: "Klass FontFamily"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "System.Drawing.FontFamily-klass. Definierar en grupp av typsnitt med en liknande grunddesign och vissa variationer i stilar. Denna klass kan inte ärvas"
 type: docs
-weight: 510
+weight: 500
 url: /sv/net/system.drawing/fontfamily/
 ---
 ## FontFamily class
 
-Definierar en grupp typsnitt som har en liknande grunddesign och vissa varianter i stilar. Denna klass kan inte ärvas.
+Definierar en grupp av teckensnitt med en liknande grunddesign och vissa variationer i stilar. Denna klass kan inte ärvas.
 
 ```csharp
 public sealed class FontFamily : IDisposable
@@ -16,38 +16,38 @@ public sealed class FontFamily : IDisposable
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [FontFamily](fontfamily#constructor)(string) | Initierar en ny instans av[`FontFamily`](../fontfamily) klass med det angivna namnet. |
-| [FontFamily](fontfamily#constructor_1)(string, FontCollection) | Initierar en ny instans av[`FontFamily`](../fontfamily) class. |
+| [FontFamily](fontfamily/#constructor)(string) | Initierar en ny instans av klassen `FontFamily` med det angivna namnet. |
+| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | Initierar en ny instans av klassen `FontFamily`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace) { get; } | Får ett generiskt monospaceFontFamily . |
-| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif) { get; } | Får en generisk sans serifFontFamily objekt. |
-| static [GenericSerif](../../system.drawing/fontfamily/genericserif) { get; } | Får en generisk serifFontFamily . |
-| [Name](../../system.drawing/fontfamily/name) { get; } | Får namnet på dettaFontFamily . |
-| static [Families](../../system.drawing/fontfamily/families) { get; } | Får en array som innehåller allaFontFamily objekt associerade med den aktuella grafikkontexten. |
+| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | Hämtar en generisk monospaced FontFamily. |
+| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | Hämtar ett generiskt sans serif FontFamily-objekt. |
+| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | Hämtar en generisk serif FontFamily. |
+| [Name](../../system.drawing/fontfamily/name/) { get; } | Hämtar namnet på denna FontFamily. |
+| static [Families](../../system.drawing/fontfamily/families/) { get; } | Hämtar en array som innehåller alla FontFamily-objekt som är associerade med det aktuella grafik‑kontextet. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Dispose](../../system.drawing/fontfamily/dispose)() | Frigör alla resurser som används av dettaFontFamily . |
-| override [Equals](../../system.drawing/fontfamily/equals)(object) | Indikerar om det angivna objektet är ettFontFamily och är identisk med dennaFontFamily . |
-| [GetCellAscent](../../system.drawing/fontfamily/getcellascent)(FontStyle) | Returnerar cellstigningen, i designenheter, avFontFamily av den angivna stilen. |
-| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent)(FontStyle) | Returnerar cellnedstigningen, i designenheter, förFontFamily av den angivna stilen. |
-| [GetEmHeight](../../system.drawing/fontfamily/getemheight)(FontStyle) | Hämtar höjden, i teckensnittsdesignenheter, på EM-kvadraten för den angivna stilen. |
-| override [GetHashCode](../../system.drawing/fontfamily/gethashcode)() | Får en hashkod för dettaFontFamily . |
-| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing)(FontStyle) | Returnerar radavståndet, i designenheter, förFontFamily av den angivna stilen. Radavståndet är det vertikala avståndet mellan basraderna för två på varandra följande textrader. |
-| [GetName](../../system.drawing/fontfamily/getname)(int) | Returnerar namnet, på det angivna språket, för dettaFontFamily . |
-| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable)(FontStyle) | Indikerar om den angivnaFontStyle uppräkning är tillgänglig. |
+| [Dispose](../../system.drawing/fontfamily/dispose/)() | Frigör alla resurser som används av denna FontFamily. |
+| override [Equals](../../system.drawing/fontfamily/equals/)(object) | Anger om det angivna objektet är en FontFamily och är identisk med denna FontFamily. |
+| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | Returnerar cellens uppstigning, i designenheter, för FontFamily för den angivna stilen. |
+| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | Returnerar cellens nedstigning, i designenheter, för FontFamily för den angivna stilen. |
+| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | Hämtar höjden, i teckensnittets designenheter, för EM‑kvadraten för den angivna stilen. |
+| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | Hämtar en hash‑kod för denna FontFamily. |
+| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | Returnerar radavståndet, i designenheter, för FontFamily för den angivna stilen. Radavståndet är det vertikala avståndet mellan baslinjerna för två på varandra följande textrader. |
+| [GetName](../../system.drawing/fontfamily/getname/)(int) | Returnerar namnet, på det angivna språket, för denna FontFamily. |
+| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | Anger om den angivna FontStyle‑enumerationen är tillgänglig. |
 
 ### Se även
 
-* namnutrymme [System.Drawing](../../system.drawing)
-* hopsättning [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush
-second_title: Aspose.Drawing för .NET API Referens
-description: Initierar en ny instans avLinearGradientBrushsystem.drawing.drawing2d/lineargradientbrush klass med de angivna punkterna och färgerna.
+title: "LinearGradientBrush.LinearGradientBrush"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "LinearGradientBrush-konstruktorn. Initierar en ny instans av LinearGradientBrush-klassen med de angivna punkterna och färgerna."
 type: docs
 weight: 10
 url: /sv/net/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ---
 ## LinearGradientBrush(PointF, PointF, Color, Color) {#constructor_1}
 
-Initierar en ny instans av[`LinearGradientBrush`](../../lineargradientbrush) klass med de angivna punkterna och färgerna.
+Initierar en ny instans av [`LinearGradientBrush`](../)-klassen med de angivna punkterna och färgerna.
 
 ```csharp
 public LinearGradientBrush(PointF point1, PointF point2, Color color1, Color color2)
@@ -16,24 +16,24 @@ public LinearGradientBrush(PointF point1, PointF point2, Color color1, Color col
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point1 | PointF | APointF struktur som representerar startpunkten för den linjära gradienten. |
-| point2 | PointF | APointF struktur som representerar slutpunkten för den linjära gradienten. |
-| color1 | Color | AColor struktur som representerar startfärgen för den linjära gradienten. |
-| color2 | Color | AColor struktur som representerar slutfärgen för den linjära gradienten. |
+| point1 | PointF | En PointF-struktur som representerar startpunkten för den linjära gradienten. |
+| point2 | PointF | En PointF-struktur som representerar slutpunkten för den linjära gradienten. |
+| color1 | Color | En Color-struktur som representerar startfärgen för den linjära gradienten. |
+| color2 | Color | En Color-struktur som representerar slutfärgen för den linjära gradienten. |
 
 ### Se även
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../lineargradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Point, Point, Color, Color) {#constructor}
 
-Initierar en ny instans av[`LinearGradientBrush`](../../lineargradientbrush) klass med de angivna punkterna och färgerna.
+Initierar en ny instans av [`LinearGradientBrush`](../)-klassen med de angivna punkterna och färgerna.
 
 ```csharp
 public LinearGradientBrush(Point point1, Point point2, Color color1, Color color2)
@@ -41,24 +41,24 @@ public LinearGradientBrush(Point point1, Point point2, Color color1, Color color
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point1 | Point | APoint struktur som representerar startpunkten för den linjära gradienten. |
-| point2 | Point | APoint struktur som representerar slutpunkten för den linjära gradienten. |
-| color1 | Color | AColor struktur som representerar startfärgen för den linjära gradienten. |
-| color2 | Color | AColor struktur som representerar slutfärgen för den linjära gradienten. |
+| point1 | Point | En Point-struktur som representerar startpunkten för den linjära gradienten. |
+| point2 | Point | En Point-struktur som representerar slutpunkten för den linjära gradienten. |
+| color1 | Color | En Color-struktur som representerar startfärgen för den linjära gradienten. |
+| color2 | Color | En Color-struktur som representerar slutfärgen för den linjära gradienten. |
 
 ### Se även
 
-* struct [Point](../../../system.drawing/point)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../lineargradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, LinearGradientMode) {#constructor_7}
 
-Initierar en ny instans av[`LinearGradientBrush`](../../lineargradientbrush) klass baserad på en rektangel, start- och slutfärger och ett orienteringsläge.
+Initierar en ny instans av [`LinearGradientBrush`](../)-klassen baserad på en rektangel, start- och slutfärger samt ett orienteringsläge.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, 
@@ -67,25 +67,25 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF struktur som specificerar gränserna för den linjära gradienten. |
-| color1 | Color | AColor struktur som representerar startfärgen för gradienten. |
-| color2 | Color | AColorstruktur som representerar slutfärgen för gradienten. |
-| linearGradientMode | LinearGradientMode | ALinearGradientMode uppräkningselement som specificerar orienteringen av gradienten. Orienteringen bestämmer start- och slutpunkterna för gradienten. Till exempel anger LinearGradientMode.ForwardDiagonal att startpunkten är det övre vänstra hörnet av rektangeln och slutpunkten är det nedre högra hörnet av rektangeln. |
+| rect | RectangleF | En RectangleF-struktur som specificerar gränserna för den linjära gradienten. |
+| color1 | Color | En Color‑struktur som representerar startfärgen för gradienten. |
+| color2 | Color | En Color‑struktur som representerar slutfärgen för gradienten. |
+| linearGradientMode | LinearGradientMode | Ett LinearGradientMode‑uppräkningsvärde som specificerar gradientens orientering. Orienteringen bestämmer start- och slutpunkterna för gradienten. Till exempel specificerar LinearGradientMode.ForwardDiagonal att startpunkten är rektangelns övre vänstra hörn och slutpunkten är rektangelns nedre högra hörn. |
 
 ### Se även
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [Color](../../../system.drawing/color)
-* enum [LinearGradientMode](../../lineargradientmode)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../lineargradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [Color](../../../system.drawing/color/)
+* enum [LinearGradientMode](../../lineargradientmode/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, LinearGradientMode) {#constructor_4}
 
-Initierar en ny instans av[`LinearGradientBrush`](../../lineargradientbrush) klass baserad på en rektangel, start- och slutfärger och orientering.
+Initierar en ny instans av klassen [`LinearGradientBrush`](../) baserad på en rektangel, start‑ och slutfärger samt orientering.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, 
@@ -94,25 +94,25 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2,
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle struktur som specificerar gränserna för den linjära gradienten. |
-| color1 | Color | AColor struktur som representerar startfärgen för gradienten. |
-| color2 | Color | AColorstruktur som representerar slutfärgen för gradienten. |
-| linearGradientMode | LinearGradientMode | ALinearGradientMode uppräkningselement som specificerar orienteringen av gradienten. Orienteringen bestämmer start- och slutpunkterna för gradienten. Till exempel anger LinearGradientMode.ForwardDiagonal att startpunkten är det övre vänstra hörnet av rektangeln och slutpunkten är det nedre högra hörnet av rektangeln. |
+| rect | Rectangle | En Rectangle‑struktur som specificerar gränserna för den linjära gradienten. |
+| color1 | Color | En Color‑struktur som representerar startfärgen för gradienten. |
+| color2 | Color | En Color‑struktur som representerar slutfärgen för gradienten. |
+| linearGradientMode | LinearGradientMode | Ett LinearGradientMode‑uppräkningsvärde som specificerar gradientens orientering. Orienteringen bestämmer start- och slutpunkterna för gradienten. Till exempel specificerar LinearGradientMode.ForwardDiagonal att startpunkten är rektangelns övre vänstra hörn och slutpunkten är rektangelns nedre högra hörn. |
 
 ### Se även
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Color](../../../system.drawing/color)
-* enum [LinearGradientMode](../../lineargradientmode)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../lineargradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Color](../../../system.drawing/color/)
+* enum [LinearGradientMode](../../lineargradientmode/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float) {#constructor_5}
 
-Initierar en ny instans av[`LinearGradientBrush`](../../lineargradientbrush)klass baserad på en rektangel, start- och slutfärger och en orienteringsvinkel.
+Initierar en ny instans av klassen [`LinearGradientBrush`](../) baserad på en rektangel, start‑ och slutfärger samt en orienteringsvinkel.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle)
@@ -120,24 +120,24 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float an
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF struktur som specificerar gränserna för den linjära gradienten. |
-| color1 | Color | AColor struktur som representerar startfärgen för gradienten. |
-| color2 | Color | AColorstruktur som representerar slutfärgen för gradienten. |
-| angle | Single | Vinkeln, mätt i grader medurs från x-axeln, för gradientens orienteringslinje. |
+| rect | RectangleF | En RectangleF-struktur som specificerar gränserna för den linjära gradienten. |
+| color1 | Color | En Color‑struktur som representerar startfärgen för gradienten. |
+| color2 | Color | En Color‑struktur som representerar slutfärgen för gradienten. |
+| vinkel | Single | Vinkeln, mätt i grader medurs från x-axeln, för gradientens orienteringslinje. |
 
 ### Se även
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../lineargradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float, bool) {#constructor_6}
 
-Initierar en ny instans av[`LinearGradientBrush`](../../lineargradientbrush)klass baserad på en rektangel, start- och slutfärger och en orienteringsvinkel.
+Initierar en ny instans av klassen [`LinearGradientBrush`](../) baserad på en rektangel, start‑ och slutfärger samt en orienteringsvinkel.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle, 
@@ -146,25 +146,25 @@ public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float an
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF struktur som specificerar gränserna för den linjära gradienten. |
-| color1 | Color | AColor struktur som representerar startfärgen för gradienten. |
-| color2 | Color | AColorstruktur som representerar slutfärgen för gradienten. |
-| angle | Single | Vinkeln, mätt i grader medurs från x-axeln, för gradientens orienteringslinje. |
-| isAngleScaleable | Boolean | Ställ in på sant för att ange att vinkeln påverkas av transform som är associerad med dettaLinearGradientBrush; annars falskt. |
+| rect | RectangleF | En RectangleF-struktur som specificerar gränserna för den linjära gradienten. |
+| color1 | Color | En Color‑struktur som representerar startfärgen för gradienten. |
+| color2 | Color | En Color‑struktur som representerar slutfärgen för gradienten. |
+| vinkel | Single | Vinkeln, mätt i grader medurs från x-axeln, för gradientens orienteringslinje. |
+| isAngleScaleable | Boolean | Sätt till true för att ange att vinkeln påverkas av den transform som är associerad med detta LinearGradientBrush; annars false. |
 
 ### Se även
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../lineargradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float) {#constructor_2}
 
-Initierar en ny instans av[`LinearGradientBrush`](../../lineargradientbrush)klass baserad på en rektangel, start- och slutfärger och en orienteringsvinkel.
+Initierar en ny instans av klassen [`LinearGradientBrush`](../) baserad på en rektangel, start‑ och slutfärger samt en orienteringsvinkel.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle)
@@ -172,24 +172,24 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float ang
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle struktur som specificerar gränserna för den linjära gradienten. |
-| color1 | Color | AColor struktur som representerar startfärgen för gradienten. |
-| color2 | Color | AColorstruktur som representerar slutfärgen för gradienten. |
-| angle | Single | Vinkeln, mätt i grader medurs från x-axeln, för gradientens orienteringslinje. |
+| rect | Rectangle | En Rectangle‑struktur som specificerar gränserna för den linjära gradienten. |
+| color1 | Color | En Color‑struktur som representerar startfärgen för gradienten. |
+| color2 | Color | En Color‑struktur som representerar slutfärgen för gradienten. |
+| vinkel | Single | Vinkeln, mätt i grader medurs från x-axeln, för gradientens orienteringslinje. |
 
 ### Se även
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../lineargradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float, bool) {#constructor_3}
 
-Initierar en ny instans av[`LinearGradientBrush`](../../lineargradientbrush)klass baserad på en rektangel, start- och slutfärger och en orienteringsvinkel.
+Initierar en ny instans av klassen [`LinearGradientBrush`](../) baserad på en rektangel, start‑ och slutfärger samt en orienteringsvinkel.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle, 
@@ -198,18 +198,18 @@ public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float ang
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle struktur som specificerar gränserna för den linjära gradienten. |
-| color1 | Color | AColor struktur som representerar startfärgen för gradienten. |
-| color2 | Color | AColorstruktur som representerar slutfärgen för gradienten. |
-| angle | Single | Vinkeln, mätt i grader medurs från x-axeln, för gradientens orienteringslinje. |
-| isAngleScaleable | Boolean | Ställ in på sant för att ange att vinkeln påverkas av transformationen som är associerad med dettaLinearGradientBrush; annars falskt. |
+| rect | Rectangle | En Rectangle‑struktur som specificerar gränserna för den linjära gradienten. |
+| color1 | Color | En Color‑struktur som representerar startfärgen för gradienten. |
+| color2 | Color | En Color‑struktur som representerar slutfärgen för gradienten. |
+| vinkel | Single | Vinkeln, mätt i grader medurs från x-axeln, för gradientens orienteringslinje. |
+| isAngleScaleable | Boolean | Sätt till true för att ange att vinkeln påverkas av den transform som är associerad med detta LinearGradientBrush; annars false. |
 
 ### Se även
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../lineargradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

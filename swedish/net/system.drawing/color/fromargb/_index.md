@@ -1,14 +1,14 @@
 ---
-title: FromArgb
-second_title: Aspose.Drawing för .NET API Referens
-description: Skapar enColor struktur från ett 32bitars ARGBvärde.
+title: "Color.FromArgb"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "Color‑metod. Skapar en Color‑struktur från ett 32‑bitars ARGB‑värde"
 type: docs
 weight: 1430
 url: /sv/net/system.drawing/color/fromargb/
 ---
 ## FromArgb(int) {#fromargb}
 
-Skapar enColor struktur från ett 32-bitars ARGB-värde.
+Skapar en Color‑struktur från ett 32‑bitars ARGB‑värde.
 
 ```csharp
 public static Color FromArgb(int argb)
@@ -16,23 +16,23 @@ public static Color FromArgb(int argb)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| argb | Int32 | Ett värde som anger 32-bitars ARGB-värdet. |
+| argb | Int32 | Ett värde som specificerar det 32‑bitars ARGB‑värdet. |
 
 ### Returvärde
 
-DeColor struktur som denna metod skapar.
+Color‑strukturen som den här metoden skapar.
 
 ### Se även
 
-* struct [Color](../../color)
-* namnutrymme [System.Drawing](../../color)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, Color) {#fromargb_3}
 
-Skapar enColor struktur från den angivnaColorstructure, men med det nya angivna alfavärdet. Även om denna metod tillåter att ett 32-bitars värde skickas för alfavärdet, är värdet begränsat till 8 bitar.
+Skapar en Color‑struktur från den angivna Color‑strukturen, men med det nya angivna alfa‑värdet. Även om den här metoden tillåter att ett 32‑bitars värde skickas för alfa‑värdet, är värdet begränsat till 8 bitar.
 
 ```csharp
 public static Color FromArgb(int alpha, Color baseColor)
@@ -40,24 +40,24 @@ public static Color FromArgb(int alpha, Color baseColor)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| alpha | Int32 | Alfavärdet för det nyaColor. Giltiga värden är 0 till 255. |
-| baseColor | Color | DeColor varifrån man skapar det nyaColor. |
+| alpha | Int32 | Alfavärdet för den nya Color. Giltiga värden är 0 till 255. |
+| baseColor | Color | Den Color som den nya Color ska skapas från. |
 
 ### Returvärde
 
-DeColor som denna metod skapar.
+Den Color som den här metoden skapar.
 
 ### Se även
 
-* struct [Color](../../color)
-* namnutrymme [System.Drawing](../../color)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int) {#fromargb_1}
 
-Skapar enColor struktur från de angivna 8-bitars färgvärdena (röd, grön och blå). Alfavärdet är implicit 255 (helt ogenomskinligt). Även om denna metod tillåter att ett 32-bitars värde skickas för varje färgkomponent, värdet för varje komponent är begränsat till 8 bitar.
+Skapar en Color‑struktur från de angivna 8‑bitars färgvärdena (röd, grön och blå). Alfa‑värdet är implicit 255 (fullt opakt). Även om den här metoden tillåter att ett 32‑bitars värde skickas för varje färgkomponent, är värdet för varje komponent begränsat till 8 bitar.
 
 ```csharp
 public static Color FromArgb(int red, int green, int blue)
@@ -65,25 +65,25 @@ public static Color FromArgb(int red, int green, int blue)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| red | Int32 | Det röda komponentvärdet för den nyaColor. Giltiga värden är 0 till 255. |
-| green | Int32 | Det gröna komponentvärdet för den nyaColor. Giltiga värden är 0 till 255. |
-| blue | Int32 | Det blå komponentvärdet för den nyaColor. Giltiga värden är 0 till 255. |
+| red | Int32 | Rödkomponentens värde för den nya Color. Giltiga värden är 0 till 255. |
+| green | Int32 | Grönkomponentens värde för den nya Color. Giltiga värden är 0 till 255. |
+| blue | Int32 | Blåkomponentens värde för den nya Color. Giltiga värden är 0 till 255. |
 
 ### Returvärde
 
-DeColor som denna metod skapar.
+Den Color som den här metoden skapar.
 
 ### Se även
 
-* struct [Color](../../color)
-* namnutrymme [System.Drawing](../../color)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int, int) {#fromargb_2}
 
-Skapar en färgstruktur från de fyra ARGB-komponentvärdena (alfa, röd, grön och blå). Även om denna metod tillåter att ett 32-bitars värde skickas för varje komponent, är värdet för varje komponent begränsat till 8 bitar .
+Skapar en Color‑struktur från de fyra ARGB‑komponenternas (alfa, röd, grön och blå) värden. Även om den här metoden tillåter att ett 32‑bitars värde skickas för varje komponent, är värdet för varje komponent begränsat till 8 bitar.
 
 ```csharp
 public static Color FromArgb(int alpha, int red, int green, int blue)
@@ -92,18 +92,18 @@ public static Color FromArgb(int alpha, int red, int green, int blue)
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
 | alpha | Int32 | Alfakomponenten. Giltiga värden är 0 till 255. |
-| red | Int32 | Den röda komponenten. Giltiga värden är 0 till 255. |
-| green | Int32 | Den gröna komponenten. Giltiga värden är 0 till 255. |
-| blue | Int32 | Den blå komponenten. Giltiga värden är 0 till 255. |
+| red | Int32 | Rödkomponenten. Giltiga värden är 0 till 255. |
+| green | Int32 | Grönkomponenten. Giltiga värden är 0 till 255. |
+| blue | Int32 | Blåkomponenten. Giltiga värden är 0 till 255. |
 
 ### Returvärde
 
-Färgen som den här metoden skapar.
+Den Color som den här metoden skapar.
 
 ### Se även
 
-* struct [Color](../../color)
-* namnutrymme [System.Drawing](../../color)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

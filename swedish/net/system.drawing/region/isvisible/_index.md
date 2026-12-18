@@ -1,14 +1,14 @@
 ---
-title: IsVisible
-second_title: Aspose.Drawing för .NET API Referens
-description: Testar om den angivna punkten finns i dennaRegion .
+title: "Region.IsVisible"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "Region-metoden. Testar om den angivna punkten finns inom denna Region"
 type: docs
 weight: 130
 url: /sv/net/system.drawing/region/isvisible/
 ---
 ## IsVisible(float, float) {#isvisible_3}
 
-Testar om den angivna punkten finns i dennaRegion .
+Testar om den angivna punkten finns inom detta Region.
 
 ```csharp
 public bool IsVisible(float x, float y)
@@ -16,24 +16,24 @@ public bool IsVisible(float x, float y)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Single | X-koordinaten för punkten som ska testas. |
-| y | Single | Y-koordinaten för punkten som ska testas. |
+| x | Single | x-koordinaten för punkten som ska testas. |
+| y | Single | y-koordinaten för punkten som ska testas. |
 
 ### Returvärde
 
-sant när den angivna punkten finns i dennaRegion; annars falskt.
+true när den angivna punkten finns inom denna Region; annars false.
 
 ### Se även
 
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF) {#isvisible_9}
 
-Testar om den angivnaPointF strukturen finns i dettaRegion .
+Testar om den angivna PointF-strukturen finns inom detta Region.
 
 ```csharp
 public bool IsVisible(PointF point)
@@ -41,24 +41,24 @@ public bool IsVisible(PointF point)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | PointF | DePointF struktur att testa. |
+| punkt | PointF | PointF-strukturen att testa. |
 
 ### Returvärde
 
-sant när*point* ingår i dettaRegion; annars falskt.
+true när *point* finns inom denna Region; annars false.
 
 ### Se även
 
-* struct [PointF](../../pointf)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, Graphics) {#isvisible_6}
 
-Testar om den angivna punkten finns i dennaRegion när den ritas med den angivnaGraphics.
+Testar om den angivna punkten finns inom detta Region när den ritas med den angivna Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y, Graphics g)
@@ -66,26 +66,26 @@ public bool IsVisible(float x, float y, Graphics g)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Single | X-koordinaten för punkten som ska testas. |
-| y | Single | Y-koordinaten för punkten som ska testas. |
-| g | Graphics | AGraphics som representerar ett grafiskt sammanhang. |
+| x | Single | x-koordinaten för punkten som ska testas. |
+| y | Single | y-koordinaten för punkten som ska testas. |
+| g | Graphics | Ett Graphics som representerar en grafikkontext. |
 
 ### Returvärde
 
-sant när den angivna punkten finns i dennaRegion; annars falskt.
+true när den angivna punkten finns inom denna Region; annars false.
 
 ### Se även
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF, Graphics) {#isvisible_10}
 
-Testar om den angivnaPointF strukturen finns i dettaRegion när den ritas med den angivnaGraphics .
+Testar om den angivna PointF-strukturen finns inom detta Region när den ritas med den angivna Graphics.
 
 ```csharp
 public bool IsVisible(PointF point, Graphics g)
@@ -93,26 +93,26 @@ public bool IsVisible(PointF point, Graphics g)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | PointF | DePointF struktur att testa. |
-| g | Graphics | AGraphics som representerar ett grafiskt sammanhang. |
+| punkt | PointF | PointF-strukturen att testa. |
+| g | Graphics | Ett Graphics som representerar en grafikkontext. |
 
 ### Returvärde
 
-sant när*point* ingår i dettaRegion; annars falskt.
+true när *point* finns inom denna Region; annars false.
 
 ### Se även
 
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_4}
 
-Testar om någon del av den angivna rektangeln finns i dennaRegion .
+Testar om någon del av den angivna rektangeln finns inom detta Region.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
@@ -120,26 +120,26 @@ public bool IsVisible(float x, float y, float width, float height)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Single | X-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
-| y | Single | Y-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
-| width | Single | Bredden på rektangeln som ska testas. |
-| height | Single | Höjden på rektangeln som ska testas. |
+| x | Single | x-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
+| y | Single | y-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
+| bredd | Single | Bredden på rektangeln som ska testas. |
+| höjd | Single | Höjden på rektangeln som ska testas. |
 
 ### Returvärde
 
-sant när någon del av den angivna rektangeln finns inom dettaRegion objekt; annars falskt.
+true när någon del av den angivna rektangeln finns inom detta Region-objekt; annars false.
 
 ### Se även
 
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_13}
 
-Testar om någon del av det angivnaRectangleF strukturen finns inom dettaRegion .
+Testar om någon del av den angivna RectangleF-strukturen finns inom detta Region.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
@@ -147,24 +147,24 @@ public bool IsVisible(RectangleF rect)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | RectangleF | DeRectangleF struktur att testa. |
+| rect | RectangleF | RectangleF-strukturen att testa. |
 
 ### Returvärde
 
-sant när någon del av*rect* ingår i dettaRegion; annars, falskt.
+true när någon del av *rect* finns inom denna Region; annars false.
 
 ### Se även
 
-* struct [RectangleF](../../rectanglef)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float, Graphics) {#isvisible_5}
 
-Testar om någon del av den angivna rektangeln finns i dennaRegion när den ritas med den angivnaGraphics .
+Testar om någon del av den angivna rektangeln finns inom detta Region när den ritas med den angivna Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height, Graphics g)
@@ -172,28 +172,28 @@ public bool IsVisible(float x, float y, float width, float height, Graphics g)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Single | X-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
-| y | Single | Y-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
-| width | Single | Bredden på rektangeln som ska testas. |
-| height | Single | Höjden på rektangeln som ska testas. |
-| g | Graphics | AGraphics som representerar ett grafiskt sammanhang. |
+| x | Single | x-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
+| y | Single | y-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
+| bredd | Single | Bredden på rektangeln som ska testas. |
+| höjd | Single | Höjden på rektangeln som ska testas. |
+| g | Graphics | Ett Graphics som representerar en grafikkontext. |
 
 ### Returvärde
 
-sant när någon del av den angivna rektangeln finns i dennaRegion; annars, falskt.
+true när någon del av den angivna rektangeln finns inom denna Region; annars false.
 
 ### Se även
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF, Graphics) {#isvisible_14}
 
-Testar om någon del av det angivnaRectangleF strukturen finns inom dettaRegion när den ritas med det angivnaGraphics .
+Testar om någon del av den angivna RectangleF-strukturen finns inom detta Region när den ritas med den angivna Graphics.
 
 ```csharp
 public bool IsVisible(RectangleF rect, Graphics g)
@@ -201,26 +201,26 @@ public bool IsVisible(RectangleF rect, Graphics g)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | RectangleF | DeRectangleF struktur att testa. |
-| g | Graphics | AGraphics som representerar ett grafiskt sammanhang. |
+| rect | RectangleF | RectangleF-strukturen att testa. |
+| g | Graphics | Ett Graphics som representerar en grafikkontext. |
 
 ### Returvärde
 
-sant när*rect* ingår i dettaRegion; annars, falskt.
+true när *rect* finns inom denna Region; annars false.
 
 ### Se även
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, Graphics) {#isvisible_2}
 
-Testar om den angivna punkten finns i dennaRegion objekt när det ritas med det angivnaGraphics objekt.
+Testar om den angivna punkten finns inom detta Region-objekt när den ritas med det angivna Graphics-objektet.
 
 ```csharp
 public bool IsVisible(int x, int y, Graphics g)
@@ -228,26 +228,26 @@ public bool IsVisible(int x, int y, Graphics g)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Int32 | X-koordinaten för punkten som ska testas. |
-| y | Int32 | Y-koordinaten för punkten som ska testas. |
-| g | Graphics | AGraphics som representerar ett grafiskt sammanhang. |
+| x | Int32 | x-koordinaten för punkten som ska testas. |
+| y | Int32 | y-koordinaten för punkten som ska testas. |
+| g | Graphics | Ett Graphics som representerar en grafikkontext. |
 
 ### Returvärde
 
-sant när den angivna punkten finns i dennaRegion; annars falskt.
+true när den angivna punkten finns inom denna Region; annars false.
 
 ### Se även
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_7}
 
-Testar om den angivnaPoint strukturen finns i dettaRegion .
+Testar om den angivna Point-strukturen finns inom detta Region.
 
 ```csharp
 public bool IsVisible(Point point)
@@ -255,24 +255,24 @@ public bool IsVisible(Point point)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | Point | DePoint struktur att testa. |
+| punkt | Point | Point-strukturen att testa. |
 
 ### Returvärde
 
-sant när*point* ingår i dettaRegion; annars falskt.
+true när *point* finns inom denna Region; annars false.
 
 ### Se även
 
-* struct [Point](../../point)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point, Graphics) {#isvisible_8}
 
-Testar om den angivnaPoint strukturen finns i dettaRegion när den ritas med den angivnaGraphics .
+Testar om den angivna Point-strukturen finns inom detta Region när den ritas med den angivna Graphics.
 
 ```csharp
 public bool IsVisible(Point point, Graphics g)
@@ -280,26 +280,26 @@ public bool IsVisible(Point point, Graphics g)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | Point | DePoint struktur att testa. |
-| g | Graphics | AGraphics som representerar ett grafiskt sammanhang. |
+| punkt | Point | Point-strukturen att testa. |
+| g | Graphics | Ett Graphics som representerar en grafikkontext. |
 
 ### Returvärde
 
-sant när*point* ingår i dettaRegion; annars falskt.
+true när *point* finns inom denna Region; annars false.
 
 ### Se även
 
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible}
 
-Testar om någon del av den angivna rektangeln finns i dennaRegion .
+Testar om någon del av den angivna rektangeln finns inom detta Region.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
@@ -307,26 +307,26 @@ public bool IsVisible(int x, int y, int width, int height)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Int32 | X-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
-| y | Int32 | Y-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
-| width | Int32 | Bredden på rektangeln som ska testas. |
-| height | Int32 | Höjden på rektangeln som ska testas. |
+| x | Int32 | x-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
+| y | Int32 | y-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
+| bredd | Int32 | Bredden på rektangeln som ska testas. |
+| höjd | Int32 | Höjden på rektangeln som ska testas. |
 
 ### Returvärde
 
-sant när någon del av den angivna rektangeln finns i dennaRegion; annars, falskt.
+true när någon del av den angivna rektangeln finns inom denna Region; annars false.
 
 ### Se även
 
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_11}
 
-Testar om någon del av det angivnaRectangle strukturen finns i this Region .
+Testar om någon del av den angivna Rectangle-strukturen finns inom detta Region.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
@@ -334,24 +334,24 @@ public bool IsVisible(Rectangle rect)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | Rectangle | DeRectangle struktur att testa. |
+| rect | Rectangle | Rectangle‑strukturen för test. |
 
 ### Returvärde
 
-Denna metod returnerar sant när någon del av*rect* finns inom dettaRegion; annars falskt.
+Denna metod returnerar true när någon del av *rect* finns inom detta Region; annars false.
 
 ### Se även
 
-* struct [Rectangle](../../rectangle)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int, Graphics) {#isvisible_1}
 
-Testar om någon del av den angivna rektangeln finns i dennaRegion när drawn använder den angivnaGraphics .
+Testar om någon del av den angivna rektangeln finns inom detta Region när den ritas med den angivna Graphics.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height, Graphics g)
@@ -359,28 +359,28 @@ public bool IsVisible(int x, int y, int width, int height, Graphics g)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Int32 | X-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
-| y | Int32 | Y-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
-| width | Int32 | Bredden på rektangeln som ska testas. |
-| height | Int32 | Höjden på rektangeln som ska testas. |
-| g | Graphics | AGraphics som representerar ett grafiskt sammanhang. |
+| x | Int32 | x-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
+| y | Int32 | y-koordinaten för det övre vänstra hörnet av rektangeln som ska testas. |
+| bredd | Int32 | Bredden på rektangeln som ska testas. |
+| höjd | Int32 | Höjden på rektangeln som ska testas. |
+| g | Graphics | Ett Graphics som representerar en grafikkontext. |
 
 ### Returvärde
 
-sant när någon del av den angivna rektangeln finns i dennaRegion; annars, falskt.
+true när någon del av den angivna rektangeln finns inom denna Region; annars false.
 
 ### Se även
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle, Graphics) {#isvisible_12}
 
-Testar om någon del av det angivnaRectangle strukturen finns inom dettaRegion när den ritas med det angivnaGraphics .
+Testar om någon del av den angivna Rectangle-strukturen finns inom detta Region när den ritas med den angivna Graphics.
 
 ```csharp
 public bool IsVisible(Rectangle rect, Graphics g)
@@ -388,19 +388,19 @@ public bool IsVisible(Rectangle rect, Graphics g)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | Rectangle | DeRectangle struktur att testa. |
-| g | Graphics | AGraphics som representerar ett grafiskt sammanhang. |
+| rect | Rectangle | Rectangle‑strukturen för test. |
+| g | Graphics | Ett Graphics som representerar en grafikkontext. |
 
 ### Returvärde
 
-sant när någon del av*rect* finns inom dettaRegion; annars falskt.
+true när någon del av *rect* finns inom detta Region; annars false.
 
 ### Se även
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* namnutrymme [System.Drawing](../../region)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
