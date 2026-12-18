@@ -1,14 +1,14 @@
 ---
-title: IsVisible
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Проверяет содержится ли указанная точка в этомRegion .
+title: "Region.IsVisible"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод Region. Проверяет, содержится ли указанная точка в этом Region"
 type: docs
 weight: 130
 url: /ru/net/system.drawing/region/isvisible/
 ---
 ## IsVisible(float, float) {#isvisible_3}
 
-Проверяет, содержится ли указанная точка в этомRegion .
+Проверяет, содержится ли указанная точка в этой Region.
 
 ```csharp
 public bool IsVisible(float x, float y)
@@ -16,24 +16,24 @@ public bool IsVisible(float x, float y)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Single | X-координата точки для проверки. |
-| y | Single | Y-координата точки для проверки. |
+| x | Single | Координата x точки для проверки. |
+| y | Single | Координата Y точки для проверки. |
 
 ### Возвращаемое значение
 
-истина, когда указанная точка содержится в этомRegion; в противном случае ложно.
+true, если указанная точка содержится в этом Region; в противном случае — false.
 
-### Смотрите также
+### См. также
 
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF) {#isvisible_9}
 
-Проверяет, указанныйPointF структура содержится в этомRegion .
+Проверяет, содержится ли указанная структура PointF в этой Region.
 
 ```csharp
 public bool IsVisible(PointF point)
@@ -41,24 +41,24 @@ public bool IsVisible(PointF point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | PointF | PointF структуру для тестирования. |
+| точка | PointF | Структура PointF для проверки. |
 
 ### Возвращаемое значение
 
-верно, когда*point* содержится в этомRegion; в противном случае ложно.
+true, если *point* содержится в этом Region; в противном случае — false.
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../pointf)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, Graphics) {#isvisible_6}
 
-Проверяет, содержится ли указанная точка в этомRegion при рисовании с использованием указанногоGraphics.
+Проверяет, содержится ли указанная точка в этой Region при отрисовке с использованием указанного Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y, Graphics g)
@@ -66,26 +66,26 @@ public bool IsVisible(float x, float y, Graphics g)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Single | X-координата точки для проверки. |
-| y | Single | Y-координата точки для проверки. |
-| g | Graphics | АGraphics который представляет графический контекст. |
+| x | Single | Координата x точки для проверки. |
+| y | Single | Координата Y точки для проверки. |
+| g | Graphics | Объект Graphics, представляющий графический контекст. |
 
 ### Возвращаемое значение
 
-истина, когда указанная точка содержится в этомRegion; в противном случае ложно.
+true, если указанная точка содержится в этом Region; в противном случае — false.
 
-### Смотрите также
+### См. также
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF, Graphics) {#isvisible_10}
 
-Проверяет, указанныйPointF структура содержится в этомRegion при рисовании с использованием указанногоGraphics .
+Проверяет, содержится ли указанная структура PointF в этой Region при отрисовке с использованием указанного Graphics.
 
 ```csharp
 public bool IsVisible(PointF point, Graphics g)
@@ -93,26 +93,26 @@ public bool IsVisible(PointF point, Graphics g)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | PointF | PointF структуру для тестирования. |
-| g | Graphics | АGraphics который представляет графический контекст. |
+| точка | PointF | Структура PointF для проверки. |
+| g | Graphics | Объект Graphics, представляющий графический контекст. |
 
 ### Возвращаемое значение
 
-верно, когда*point* содержится в этомRegion; в противном случае ложно.
+true, если *point* содержится в этом Region; в противном случае — false.
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_4}
 
-Проверяет, содержится ли какая-либо часть указанного прямоугольника в этомRegion .
+Проверяет, содержится ли какая-либо часть указанного прямоугольника в этой Region.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
@@ -120,26 +120,26 @@ public bool IsVisible(float x, float y, float width, float height)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Single | Координата x левого верхнего угла прямоугольника для проверки. |
-| y | Single | Y-координата левого верхнего угла прямоугольника для проверки. |
-| width | Single | Ширина прямоугольника для проверки. |
-| height | Single | Высота прямоугольника для проверки. |
+| x | Single | Координата x левого верхнего угла проверяемого прямоугольника. |
+| y | Single | Координата y левого верхнего угла проверяемого прямоугольника. |
+| ширина | Single | Ширина проверяемого прямоугольника. |
+| высота | Single | Высота проверяемого прямоугольника. |
 
 ### Возвращаемое значение
 
-Истинно, когда любая часть указанного прямоугольника содержится внутри этогоRegion объект; в противном случае ложно.
+true, когда любая часть указанного прямоугольника содержится в объекте Region; иначе false.
 
-### Смотрите также
+### См. также
 
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_13}
 
-Проверяет, является ли какая-либо часть указанногоRectangleF структура содержится внутри этогоRegion .
+Проверяет, содержится ли какая-либо часть указанной структуры RectangleF в этой Region.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
@@ -147,24 +147,24 @@ public bool IsVisible(RectangleF rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF структуру для тестирования. |
+| rect | RectangleF | Структура RectangleF для проверки. |
 
 ### Возвращаемое значение
 
-верно, когда какая-либо часть*rect* содержится в этомRegion; в противном случае false.
+true, когда любая часть *rect* содержится в этом Region; иначе false.
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../rectanglef)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float, Graphics) {#isvisible_5}
 
-Проверяет, содержится ли какая-либо часть указанного прямоугольника в этомRegion при рисовании с использованием указанногоGraphics .
+Проверяет, содержится ли какая-либо часть указанного прямоугольника в этой Region при отрисовке с использованием указанного Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height, Graphics g)
@@ -172,28 +172,28 @@ public bool IsVisible(float x, float y, float width, float height, Graphics g)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Single | Координата x левого верхнего угла прямоугольника для проверки. |
-| y | Single | Y-координата левого верхнего угла прямоугольника для проверки. |
-| width | Single | Ширина прямоугольника для проверки. |
-| height | Single | Высота прямоугольника для проверки. |
-| g | Graphics | АGraphics который представляет графический контекст. |
+| x | Single | Координата x левого верхнего угла проверяемого прямоугольника. |
+| y | Single | Координата y левого верхнего угла проверяемого прямоугольника. |
+| ширина | Single | Ширина проверяемого прямоугольника. |
+| высота | Single | Высота проверяемого прямоугольника. |
+| g | Graphics | Объект Graphics, представляющий графический контекст. |
 
 ### Возвращаемое значение
 
-истина, когда любая часть указанного прямоугольника содержится в этомRegion; в противном случае false.
+true, когда любая часть указанного прямоугольника содержится в этом Region; иначе false.
 
-### Смотрите также
+### См. также
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF, Graphics) {#isvisible_14}
 
-Проверяет, является ли какая-либо часть указанногоRectangleF структура содержится внутри этогоRegion при рисовании с использованием указанногоGraphics .
+Проверяет, содержится ли какая-либо часть указанной структуры RectangleF в этой Region при отрисовке с использованием указанного Graphics.
 
 ```csharp
 public bool IsVisible(RectangleF rect, Graphics g)
@@ -201,26 +201,26 @@ public bool IsVisible(RectangleF rect, Graphics g)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF структуру для тестирования. |
-| g | Graphics | АGraphics который представляет графический контекст. |
+| rect | RectangleF | Структура RectangleF для проверки. |
+| g | Graphics | Объект Graphics, представляющий графический контекст. |
 
 ### Возвращаемое значение
 
-верно, когда*rect* содержится в этомRegion; в противном случае false.
+true, когда *rect* содержится в этом Region; иначе false.
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, Graphics) {#isvisible_2}
 
-Проверяет, содержится ли указанная точка в этомRegion объект при рисовании с помощью указанногоGraphics объект.
+Проверяет, содержится ли указанная точка в этом объекте Region при отрисовке с использованием указанного объекта Graphics.
 
 ```csharp
 public bool IsVisible(int x, int y, Graphics g)
@@ -228,26 +228,26 @@ public bool IsVisible(int x, int y, Graphics g)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Int32 | X-координата точки для проверки. |
-| y | Int32 | Y-координата точки для проверки. |
-| g | Graphics | АGraphics который представляет графический контекст. |
+| x | Int32 | Координата x точки для проверки. |
+| y | Int32 | Координата Y точки для проверки. |
+| g | Graphics | Объект Graphics, представляющий графический контекст. |
 
 ### Возвращаемое значение
 
-истина, когда указанная точка содержится в этомRegion; в противном случае ложно.
+true, если указанная точка содержится в этом Region; в противном случае — false.
 
-### Смотрите также
+### См. также
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_7}
 
-Проверяет, указанныйPoint структура содержится в этомRegion .
+Проверяет, содержится ли указанная структура Point в этой Region.
 
 ```csharp
 public bool IsVisible(Point point)
@@ -255,24 +255,24 @@ public bool IsVisible(Point point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | Point | Point структуру для тестирования. |
+| точка | Point | Структура Point для проверки. |
 
 ### Возвращаемое значение
 
-верно, когда*point* содержится в этомRegion; в противном случае ложно.
+true, если *point* содержится в этом Region; в противном случае — false.
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../point)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point, Graphics) {#isvisible_8}
 
-Проверяет, указанныйPoint структура содержится в этомRegion при рисовании с использованием указанногоGraphics .
+Проверяет, содержится ли указанная структура Point в этой Region при отрисовке с использованием указанного Graphics.
 
 ```csharp
 public bool IsVisible(Point point, Graphics g)
@@ -280,26 +280,26 @@ public bool IsVisible(Point point, Graphics g)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | Point | Point структуру для тестирования. |
-| g | Graphics | АGraphics который представляет графический контекст. |
+| точка | Point | Структура Point для проверки. |
+| g | Graphics | Объект Graphics, представляющий графический контекст. |
 
 ### Возвращаемое значение
 
-верно, когда*point* содержится в этомRegion; в противном случае ложно.
+true, если *point* содержится в этом Region; в противном случае — false.
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible}
 
-Проверяет, содержится ли какая-либо часть указанного прямоугольника в этомRegion .
+Проверяет, содержится ли какая-либо часть указанного прямоугольника в этой Region.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
@@ -307,26 +307,26 @@ public bool IsVisible(int x, int y, int width, int height)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Int32 | Координата x левого верхнего угла прямоугольника для проверки. |
-| y | Int32 | Y-координата левого верхнего угла прямоугольника для проверки. |
-| width | Int32 | Ширина прямоугольника для проверки. |
-| height | Int32 | Высота прямоугольника для проверки. |
+| x | Int32 | Координата x левого верхнего угла проверяемого прямоугольника. |
+| y | Int32 | Координата y левого верхнего угла проверяемого прямоугольника. |
+| ширина | Int32 | Ширина проверяемого прямоугольника. |
+| высота | Int32 | Высота проверяемого прямоугольника. |
 
 ### Возвращаемое значение
 
-истина, когда любая часть указанного прямоугольника содержится в этомRegion; в противном случае false.
+true, когда любая часть указанного прямоугольника содержится в этом Region; иначе false.
 
-### Смотрите также
+### См. также
 
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_11}
 
-Проверяет, является ли какая-либо часть указанногоRectangle структура содержится внутри this Region .
+Проверяет, содержится ли какая-либо часть указанной структуры Rectangle в этой Region.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
@@ -334,24 +334,24 @@ public bool IsVisible(Rectangle rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle структуру для тестирования. |
+| rect | Rectangle | Структура Rectangle для проверки. |
 
 ### Возвращаемое значение
 
-Этот метод возвращает true, когда любая часть*rect* содержится внутри этогоRegion; в противном случае ложно.
+Этот метод возвращает true, когда любая часть *rect* содержится в этом Region; иначе false.
 
-### Смотрите также
+### См. также
 
-* struct [Rectangle](../../rectangle)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int, Graphics) {#isvisible_1}
 
-Проверяет, содержится ли какая-либо часть указанного прямоугольника в этомRegion когда нарисовано с использованием указанногоGraphics .
+Проверяет, содержится ли какая-либо часть указанного прямоугольника в этой Region при отрисовке с использованием указанного Graphics.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height, Graphics g)
@@ -359,28 +359,28 @@ public bool IsVisible(int x, int y, int width, int height, Graphics g)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | Int32 | Координата x левого верхнего угла прямоугольника для проверки. |
-| y | Int32 | Y-координата левого верхнего угла прямоугольника для проверки. |
-| width | Int32 | Ширина прямоугольника для проверки. |
-| height | Int32 | Высота прямоугольника для проверки. |
-| g | Graphics | АGraphics который представляет графический контекст. |
+| x | Int32 | Координата x левого верхнего угла проверяемого прямоугольника. |
+| y | Int32 | Координата y левого верхнего угла проверяемого прямоугольника. |
+| ширина | Int32 | Ширина проверяемого прямоугольника. |
+| высота | Int32 | Высота проверяемого прямоугольника. |
+| g | Graphics | Объект Graphics, представляющий графический контекст. |
 
 ### Возвращаемое значение
 
-истина, когда любая часть указанного прямоугольника содержится в этомRegion; в противном случае false.
+true, когда любая часть указанного прямоугольника содержится в этом Region; иначе false.
 
-### Смотрите также
+### См. также
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle, Graphics) {#isvisible_12}
 
-Проверяет, является ли какая-либо часть указанногоRectangle структура содержится внутри этогоRegion при рисовании с использованием указанногоGraphics .
+Проверяет, содержится ли какая-либо часть указанной структуры Rectangle в этой Region при отрисовке с использованием указанного Graphics.
 
 ```csharp
 public bool IsVisible(Rectangle rect, Graphics g)
@@ -388,19 +388,19 @@ public bool IsVisible(Rectangle rect, Graphics g)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle структуру для тестирования. |
-| g | Graphics | АGraphics который представляет графический контекст. |
+| rect | Rectangle | Структура Rectangle для проверки. |
+| g | Graphics | Объект Graphics, представляющий графический контекст. |
 
 ### Возвращаемое значение
 
-верно, когда какая-либо часть*rect* содержится внутри этогоRegion; в противном случае ложно.
+true, когда любая часть *rect* содержится в этом Region; иначе false.
 
-### Смотрите также
+### См. также
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* пространство имен [System.Drawing](../../region)
-* сборка [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

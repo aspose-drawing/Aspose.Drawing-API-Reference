@@ -1,14 +1,14 @@
 ---
-title: SetClip
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Устанавливает область отсечения этогоGraphicssystem.drawing/graphics к свойству Clip указанногоGraphicssystem.drawing/graphics
+title: "Graphics.SetClip"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод Graphics. Устанавливает область отсечения этого Graphics в свойство Clip указанного Graphics"
 type: docs
 weight: 710
 url: /ru/net/system.drawing/graphics/setclip/
 ---
 ## SetClip(Graphics) {#setclip_2}
 
-Устанавливает область отсечения этого[`Graphics`](../../graphics) к свойству Clip указанного[`Graphics`](../../graphics)
+Устанавливает область отсечения этого [`Graphics`](../) в свойство Clip указанного [`Graphics`](../)
 
 ```csharp
 public void SetClip(Graphics g)
@@ -16,19 +16,19 @@ public void SetClip(Graphics g)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| g | Graphics | [`Graphics`](../../graphics) - для источника свойства Clip. |
+| g | Graphics | Элемент [`Graphics`](../) — для получения свойства Clip. |
 
-### Смотрите также
+### См. также
 
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Graphics, CombineMode) {#setclip_3}
 
-Устанавливает область отсечения этого[`Graphics`](../../graphics) к результату указанной операции объединения текущей области клипа и свойства Clip указанного[`Graphics`](../../graphics) .
+Устанавливает область отсечения этого [`Graphics`](../) в результат указанной операции объединения текущей области отсечения и свойства Clip указанного [`Graphics`](../).
 
 ```csharp
 public void SetClip(Graphics g, CombineMode combineMode)
@@ -36,21 +36,21 @@ public void SetClip(Graphics g, CombineMode combineMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| g | Graphics | [`Graphics`](../../graphics) который указывает область клипа для объединения. |
-| combineMode | CombineMode | Член[`CombineMode`](../../../system.drawing.drawing2d/combinemode) перечисление, указывающее используемую операцию объединения. |
+| g | Graphics | Элемент [`Graphics`](../), который задает область отсечения для объединения. |
+| combineMode | CombineMode | Элемент перечисления [`CombineMode`](../../../system.drawing.drawing2d/combinemode/), который определяет используемую операцию объединения. |
 
-### Смотрите также
+### См. также
 
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle) {#setclip_4}
 
-Устанавливает область отсечения этого[`Graphics`](../../graphics) к результату указанной операции, объединяющей текущую область отсечения и прямоугольник, указанный[`Rectangle`](../../rectangle) структура.
+Устанавливает область отсечения этого [`Graphics`](../) в результат указанной операции, объединяющей текущую область отсечения и прямоугольник, заданный структурой [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect)
@@ -58,20 +58,20 @@ public void SetClip(Rectangle rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | Rectangle | [`Rectangle`](../../rectangle) структуру для объединения. |
+| rect | Rectangle | Структура [`Rectangle`](../../rectangle/) для объединения. |
 
-### Смотрите также
+### См. также
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle, CombineMode) {#setclip_5}
 
-Устанавливает область отсечения этого[`Graphics`](../../graphics) к результату указанной операции, объединяющей текущую область отсечения и прямоугольник, указанный[`Rectangle`](../../rectangle) структура.
+Устанавливает область отсечения этого [`Graphics`](../) в результат указанной операции, объединяющей текущую область отсечения и прямоугольник, заданный структурой [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect, CombineMode combineMode)
@@ -79,22 +79,22 @@ public void SetClip(Rectangle rect, CombineMode combineMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | Rectangle | [`Rectangle`](../../rectangle) структуру для объединения. |
-| combineMode | CombineMode | Член[`CombineMode`](../../../system.drawing.drawing2d/combinemode) перечисление, указывающее используемую операцию объединения. |
+| rect | Rectangle | Структура [`Rectangle`](../../rectangle/) для объединения. |
+| combineMode | CombineMode | Элемент перечисления [`CombineMode`](../../../system.drawing.drawing2d/combinemode/), который определяет используемую операцию объединения. |
 
-### Смотрите также
+### См. также
 
-* struct [Rectangle](../../rectangle)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF) {#setclip_6}
 
-Устанавливает область отсечения этого[`Graphics`](../../graphics) к результату указанной операции, объединяющей текущую область отсечения и прямоугольник, указанный[`RectangleF`](../../rectanglef) структура.
+Устанавливает область отсечения этого [`Graphics`](../) в результат указанной операции, объединяющей текущую область отсечения и прямоугольник, заданный структурой [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect)
@@ -102,20 +102,20 @@ public void SetClip(RectangleF rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | RectangleF | [`RectangleF`](../../rectanglef) структуру для объединения. |
+| rect | RectangleF | Структура [`RectangleF`](../../rectanglef/) для объединения. |
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF, CombineMode) {#setclip_7}
 
-Устанавливает область отсечения этого[`Graphics`](../../graphics) к результату указанной операции, объединяющей текущую область отсечения и прямоугольник, указанный[`RectangleF`](../../rectanglef) структура.
+Устанавливает область отсечения этого [`Graphics`](../) в результат указанной операции, объединяющей текущую область отсечения и прямоугольник, заданный структурой [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect, CombineMode combineMode)
@@ -123,22 +123,22 @@ public void SetClip(RectangleF rect, CombineMode combineMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | RectangleF | [`Rectangle`](../../rectangle) структуру для объединения. |
-| combineMode | CombineMode | Комбинированный режим. |
+| rect | RectangleF | Структура [`Rectangle`](../../rectangle/) для объединения. |
+| combineMode | CombineMode | Режим объединения. |
 
-### Смотрите также
+### См. также
 
-* struct [RectangleF](../../rectanglef)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath) {#setclip}
 
-Устанавливает область отсечения этого[`Graphics`](../../graphics) к указанному[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) .
+Устанавливает область отсечения этого [`Graphics`](../) в указанный [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/).
 
 ```csharp
 public void SetClip(GraphicsPath path)
@@ -146,20 +146,20 @@ public void SetClip(GraphicsPath path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | GraphicsPath | [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) который представляет новую область клипа. |
+| path | GraphicsPath | Элемент [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/), представляющий новую область отсечения. |
 
-### Смотрите также
+### См. также
 
-* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath, CombineMode) {#setclip_1}
 
-Устанавливает область отсечения этого[`Graphics`](../../graphics) к результату указанной операции, объединяющей текущий регион клипа и указанный[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) .
+Устанавливает область отсечения этого [`Graphics`](../) в результат указанной операции, объединяющей текущую область отсечения и указанный [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/).
 
 ```csharp
 public void SetClip(GraphicsPath path, CombineMode combineMode)
@@ -167,22 +167,22 @@ public void SetClip(GraphicsPath path, CombineMode combineMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | GraphicsPath | [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) комбинировать.. |
-| combineMode | CombineMode | Член[`CombineMode`](../../../system.drawing.drawing2d/combinemode) перечисление, указывающее операцию объединения для использования. |
+| path | GraphicsPath | Элемент [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) для объединения.. |
+| combineMode | CombineMode | Элемент перечисления [`CombineMode`](../../../system.drawing.drawing2d/combinemode/), который определяет используемую операцию объединения.. |
 
-### Смотрите также
+### См. также
 
-* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Region, CombineMode) {#setclip_8}
 
-Устанавливает область отсечения этогоGraphicsк результату указанной операции, объединяющей текущую область клипа и указанныйRegion .
+Устанавливает область отсечения этого Graphics в результат указанной операции, объединяющей текущую область отсечения и указанную Region.
 
 ```csharp
 public void SetClip(Region region, CombineMode combineMode)
@@ -190,15 +190,15 @@ public void SetClip(Region region, CombineMode combineMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| region | Region | Region комбинировать. |
-| combineMode | CombineMode | Член изCombineMode перечисление, указывающее используемую операцию объединения. |
+| region | Region | Область для объединения. |
+| combineMode | CombineMode | Элемент перечисления CombineMode, определяющий используемую операцию объединения. |
 
-### Смотрите также
+### См. также
 
-* class [Region](../../region)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [Region](../../region/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,170 @@
 ---
-title: IsVisible
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Указывает содержится ли указанная точка в этомGraphicsPath .
+title: "GraphicsPath.IsVisible"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод GraphicsPath. Указывает, содержится ли указанная точка внутри этого GraphicsPath."
 type: docs
 weight: 290
 url: /ru/net/system.drawing.drawing2d/graphicspath/isvisible/
 ---
-## GraphicsPath.IsVisible method
+## IsVisible(float, float) {#isvisible_2}
 
-Указывает, содержится ли указанная точка в этомGraphicsPath .
+Указывает, находится ли указанная точка внутри этого GraphicsPath.
+
+```csharp
+public bool IsVisible(float x, float y)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| x | Single | Координата X тестируемой точки. |
+| y | Single | Координата Y тестируемой точки. |
+
+### Возвращаемое значение
+
+Этот метод возвращает `true`, если указанная точка содержится в этом GraphicsPath; в противном случае — `false`.
+
+### См. также
+
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(float, float, Graphics) {#isvisible_3}
+
+Указывает, находится ли указанная точка внутри этого GraphicsPath, используя указанный Graphics.
+
+```csharp
+public bool IsVisible(float x, float y, Graphics graphics)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| x | Single | Координата X тестируемой точки. |
+| y | Single | Координата Y тестируемой точки. |
+| graphics | Graphics | GraphicsPath, для которого проверяется видимость. |
+
+### Возвращаемое значение
+
+Этот метод возвращает `true`, если указанная точка содержится в этом GraphicsPath; в противном случае — `false`.
+
+### См. также
+
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(int, int) {#isvisible}
+
+Указывает, находится ли указанная точка внутри этого GraphicsPath.
+
+```csharp
+public bool IsVisible(int x, int y)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| x | Int32 | Координата X тестируемой точки. |
+| y | Int32 | Координата Y тестируемой точки. |
+
+### Возвращаемое значение
+
+Этот метод возвращает `true`, если указанная точка содержится в этом GraphicsPath; в противном случае — `false`.
+
+### См. также
+
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(int, int, Graphics) {#isvisible_1}
+
+Указывает, находится ли указанная точка внутри этого GraphicsPath, используя указанный Graphics.
+
+```csharp
+public bool IsVisible(int x, int y, Graphics graphics)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| x | Int32 | Координата X тестируемой точки. |
+| y | Int32 | Координата Y тестируемой точки. |
+| graphics | Graphics | GraphicsPath, для которого проверяется видимость. |
+
+### Возвращаемое значение
+
+Этот метод возвращает `true`, если указанная точка содержится в этом GraphicsPath; в противном случае — `false`.
+
+### См. также
+
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(Point) {#isvisible_4}
+
+Указывает, находится ли указанная точка внутри этого GraphicsPath.
+
+```csharp
+public bool IsVisible(Point point)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| точка | Point | Точка Point, представляющая проверяемую точку. |
+
+### Возвращаемое значение
+
+Этот метод возвращает `true`, если указанная точка содержится в этом GraphicsPath; в противном случае — `false`.
+
+### См. также
+
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(Point, Graphics) {#isvisible_5}
+
+Указывает, находится ли указанная точка внутри этого GraphicsPath, используя указанный Graphics.
+
+```csharp
+public bool IsVisible(Point point, Graphics graphics)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| точка | Point | Точка Point, представляющая проверяемую точку. |
+| graphics | Graphics | GraphicsPath, для которого проверяется видимость. |
+
+### Возвращаемое значение
+
+Этот метод возвращает `true`, если указанная точка содержится в этом GraphicsPath; в противном случае — `false`.
+
+### См. также
+
+* struct [Point](../../../system.drawing/point/)
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+---
+
+## IsVisible(PointF) {#isvisible_6}
+
+Указывает, находится ли указанная точка внутри этого GraphicsPath.
 
 ```csharp
 public bool IsVisible(PointF point)
@@ -16,17 +172,44 @@ public bool IsVisible(PointF point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | PointF | АPointF который представляет точку для проверки. |
+| точка | PointF | Точка PointF, представляющая проверяемую точку. |
 
 ### Возвращаемое значение
 
-Этот метод возвращает`истинный` если указанная точка содержится в этомGraphicsPath ; в противном случае,`ЛОЖЬ` .
+Этот метод возвращает `true`, если указанная точка содержится в этом GraphicsPath; в противном случае — `false`.
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* пространство имен [System.Drawing.Drawing2D](../../graphicspath)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+---
+
+## IsVisible(PointF, Graphics) {#isvisible_7}
+
+Указывает, находится ли указанная точка внутри этого GraphicsPath, используя указанный Graphics.
+
+```csharp
+public bool IsVisible(PointF point, Graphics graphics)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| точка | PointF | Точка PointF, представляющая проверяемую точку. |
+| graphics | Graphics | GraphicsPath, для которого проверяется видимость. |
+
+### Возвращаемое значение
+
+Этот метод возвращает `true`, если указанная точка содержится в этом GraphicsPath; в противном случае — `false`.
+
+### См. также
+
+* struct [PointF](../../../system.drawing/pointf/)
+* class [Graphics](../../../system.drawing/graphics/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
+
+

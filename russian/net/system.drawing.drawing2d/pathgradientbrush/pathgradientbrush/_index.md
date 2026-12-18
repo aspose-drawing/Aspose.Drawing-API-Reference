@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Инициализирует новый экземплярPathGradientBrushsystem.drawing.drawing2d/pathgradientbrush класс с указанными баллами.
+title: "PathGradientBrush.PathGradientBrush"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Конструктор PathGradientBrush. Инициализирует новый экземпляр класса PathGradientBrush с указанными точками"
 type: docs
 weight: 10
 url: /ru/net/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ---
 ## PathGradientBrush(PointF[]) {#constructor_1}
 
-Инициализирует новый экземпляр[`PathGradientBrush`](../../pathgradientbrush) класс с указанными баллами.
+Инициализирует новый экземпляр класса [`PathGradientBrush`](../) с указанными точками.
 
 ```csharp
 public PathGradientBrush(PointF[] points)
@@ -16,20 +16,20 @@ public PathGradientBrush(PointF[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| points | PointF[] | МассивPointF структуры, представляющие точки , составляющие вершины пути. |
+| точки | PointF[] | Массив структур PointF, представляющих точки, образующие вершины пути. |
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [PathGradientBrush](../../pathgradientbrush)
-* пространство имен [System.Drawing.Drawing2D](../../pathgradientbrush)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(PointF[], WrapMode) {#constructor_2}
 
-Инициализирует новый экземпляр[`PathGradientBrush`](../../pathgradientbrush) class с указанными точками и режимом переноса.
+Инициализирует новый экземпляр класса [`PathGradientBrush`](../) с указанными точками и режимом обтекания.
 
 ```csharp
 public PathGradientBrush(PointF[] points, WrapMode wrapMode)
@@ -37,22 +37,22 @@ public PathGradientBrush(PointF[] points, WrapMode wrapMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| points | PointF[] | МассивPointF структуры, представляющие точки , составляющие вершины пути. |
-| wrapMode | WrapMode | АWrapMode который указывает, как заполняет нарисованный с помощью thisPathGradientBrush плиточные. |
+| точки | PointF[] | Массив структур PointF, представляющих точки, образующие вершины пути. |
+| wrapMode | WrapMode | Объект WrapMode, указывающий, как заполняемые области, нарисованные этим PathGradientBrush, чередуются. |
 
-### Смотрите также
+### См. также
 
-* struct [PointF](../../../system.drawing/pointf)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* пространство имен [System.Drawing.Drawing2D](../../pathgradientbrush)
-* сборка [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[]) {#constructor_3}
 
-Инициализирует новый экземпляр[`PathGradientBrush`](../../pathgradientbrush) класс с указанными баллами.
+Инициализирует новый экземпляр класса [`PathGradientBrush`](../) с указанными точками.
 
 ```csharp
 public PathGradientBrush(Point[] points)
@@ -60,20 +60,20 @@ public PathGradientBrush(Point[] points)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| points | Point[] | МассивPoint структуры, представляющие точки , составляющие вершины пути. |
+| точки | Point[] | Массив структур Point, представляющих точки, образующие вершины пути. |
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../../system.drawing/point)
-* class [PathGradientBrush](../../pathgradientbrush)
-* пространство имен [System.Drawing.Drawing2D](../../pathgradientbrush)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[], WrapMode) {#constructor_4}
 
-Инициализирует новый экземпляр[`PathGradientBrush`](../../pathgradientbrush) class с указанными точками и режимом переноса.
+Инициализирует новый экземпляр класса [`PathGradientBrush`](../) с указанными точками и режимом обтекания.
 
 ```csharp
 public PathGradientBrush(Point[] points, WrapMode wrapMode)
@@ -81,22 +81,22 @@ public PathGradientBrush(Point[] points, WrapMode wrapMode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| points | Point[] | МассивPoint структуры, представляющие точки, составляющие up вершины пути. |
-| wrapMode | WrapMode | АWrapMode который указывает, как заполняет нарисованный с помощью thisPathGradientBrush плиточные. |
+| точки | Point[] | Массив структур Point, представляющих точки, образующие вершины пути. |
+| wrapMode | WrapMode | Объект WrapMode, указывающий, как заполняемые области, нарисованные этим PathGradientBrush, чередуются. |
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../../system.drawing/point)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* пространство имен [System.Drawing.Drawing2D](../../pathgradientbrush)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(GraphicsPath) {#constructor}
 
-Инициализирует новый экземпляр[`PathGradientBrush`](../../pathgradientbrush) класс с указанным путем.
+Инициализирует новый экземпляр класса [`PathGradientBrush`](../) с указанным путем.
 
 ```csharp
 public PathGradientBrush(GraphicsPath path)
@@ -104,13 +104,13 @@ public PathGradientBrush(GraphicsPath path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | GraphicsPath | GraphicsPath который определяет область, заполненную этимPathGradientBrush. |
+| path | GraphicsPath | GraphicsPath, который определяет область, заполненную этим PathGradientBrush. |
 
-### Смотрите также
+### См. также
 
-* class [GraphicsPath](../../graphicspath)
-* class [PathGradientBrush](../../pathgradientbrush)
-* пространство имен [System.Drawing.Drawing2D](../../pathgradientbrush)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

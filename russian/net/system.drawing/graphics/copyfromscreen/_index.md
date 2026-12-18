@@ -1,14 +1,14 @@
 ---
-title: CopyFromScreen
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Выполняет побитовую передачу цветовых данных соответствующих прямоугольнику пикселей с экрана на поверхность рисованияGraphics .
+title: "Graphics.CopyFromScreen"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод Graphics. Выполняет поблочный перенос цветовых данных, соответствующих прямоугольнику пикселей, с экрана на поверхность рисования объекта Graphics."
 type: docs
 weight: 240
 url: /ru/net/system.drawing/graphics/copyfromscreen/
 ---
 ## CopyFromScreen(Point, Point, Size) {#copyfromscreen_1}
 
-Выполняет побитовую передачу цветовых данных, соответствующих прямоугольнику пикселей, с экрана на поверхность рисованияGraphics .
+Выполняет побитовый перенос цветовых данных, соответствующих прямоугольнику пикселей, с экрана на поверхность рисования Graphics.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize)
@@ -16,23 +16,23 @@ public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Si
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| upperLeftSource | Point | Точка в верхнем левом углу исходного прямоугольника. |
-| upperLeftDestination | Point | Точка в верхнем левом углу целевого прямоугольника. |
-| blockRegionSize | Size | Размер области, которую необходимо передать. |
+| upperLeftSource | Point | Точка в левом верхнем углу исходного прямоугольника. |
+| upperLeftDestination | Point | Точка в левом верхнем углу целевого прямоугольника. |
+| blockRegionSize | Size | Размер области, которую нужно передать. |
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../point)
-* struct [Size](../../size)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* struct [Size](../../size/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(int, int, int, int, Size, CopyPixelOperation) {#copyfromscreen}
 
-Выполняет побитовую передачу данных о цвете, соответствующих прямоугольнику пикселей, с экрана на поверхность рисованияGraphics .
+Выполняет побитовый перенос цветовых данных, соответствующих прямоугольнику пикселей, с экрана на поверхность рисования Graphics.
 
 ```csharp
 public void CopyFromScreen(int sourceX, int sourceY, int destinationX, int destinationY, 
@@ -41,26 +41,26 @@ public void CopyFromScreen(int sourceX, int sourceY, int destinationX, int desti
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sourceX | Int32 | Координата x точки в верхнем левом углу исходного прямоугольника. |
-| sourceY | Int32 | Y-координата точки в верхнем левом углу исходного прямоугольника. |
-| destinationX | Int32 | Координата x точки в верхнем левом углу целевого прямоугольника. |
-| destinationY | Int32 | Y-координата точки в верхнем левом углу целевого прямоугольника. |
-| blockRegionSize | Size | Размер области, которую необходимо передать. |
-| copyPixelOperation | CopyPixelOperation | Один из[`CopyPixelOperation`](../../copypixeloperation) ценности. |
+| sourceX | Int32 | Координата x точки в левом верхнем углу исходного прямоугольника. |
+| sourceY | Int32 | Координата y точки в левом верхнем углу исходного прямоугольника. |
+| destinationX | Int32 | Координата x точки в левом верхнем углу целевого прямоугольника. |
+| destinationY | Int32 | Координата y точки в левом верхнем углу целевого прямоугольника. |
+| blockRegionSize | Size | Размер области, которую нужно передать. |
+| copyPixelOperation | CopyPixelOperation | Одно из значений [`CopyPixelOperation`](../../copypixeloperation/). |
 
-### Смотрите также
+### См. также
 
-* struct [Size](../../size)
-* enum [CopyPixelOperation](../../copypixeloperation)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* enum [CopyPixelOperation](../../copypixeloperation/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(Point, Point, Size, CopyPixelOperation) {#copyfromscreen_2}
 
-Выполняет побитовую передачу цветовых данных, соответствующих прямоугольнику пикселей, с экрана на поверхность рисованияGraphics .
+Выполняет побитовый перенос цветовых данных, соответствующих прямоугольнику пикселей, с экрана на поверхность рисования Graphics.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize, 
@@ -69,18 +69,18 @@ public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Si
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| upperLeftSource | Point | Точка в верхнем левом углу исходного прямоугольника. |
-| upperLeftDestination | Point | Точка в верхнем левом углу целевого прямоугольника. |
-| blockRegionSize | Size | Размер передаваемой площади.. |
-| copyPixelOperation | CopyPixelOperation | не из[`CopyPixelOperation`](../../copypixeloperation) ценности. |
+| upperLeftSource | Point | Точка в левом верхнем углу исходного прямоугольника. |
+| upperLeftDestination | Point | Точка в левом верхнем углу целевого прямоугольника. |
+| blockRegionSize | Size | Размер области, которую нужно передать.. |
+| copyPixelOperation | CopyPixelOperation | ne из значений [`CopyPixelOperation`](../../copypixeloperation/). |
 
-### Смотрите также
+### См. также
 
-* struct [Point](../../point)
-* struct [Size](../../size)
-* enum [CopyPixelOperation](../../copypixeloperation)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* struct [Size](../../size/)
+* enum [CopyPixelOperation](../../copypixeloperation/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: Point
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Представляет упорядоченную пару целых чисел x и yкоординат определяющую точку на двумерной плоскости.
+title: "Структура Point"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Структура System.Drawing.Point. Представляет упорядоченную пару целочисленных координат x и y, определяющую точку на двумерной плоскости."
 type: docs
-weight: 930
+weight: 900
 url: /ru/net/system.drawing/point/
 ---
 ## Point structure
 
-Представляет упорядоченную пару целых чисел x- и y-координат, определяющую точку на двумерной плоскости.
+Представляет упорядоченную пару целочисленных координат x и y, определяющих точку в двумерной плоскости.
 
 ```csharp
 public struct Point : IEquatable<Point>
@@ -18,49 +18,49 @@ public struct Point : IEquatable<Point>
 
 | Имя | Описание |
 | --- | --- |
-| [Point](point#constructor)(int) | Инициализирует новый экземпляр[`Point`](../point) структура с использованием координат, заданных целочисленным значением. |
-| [Point](point#constructor_2)(Size) | Инициализирует новый экземпляр[`Point`](../point) структура из[`Size`](../size) . |
-| [Point](point#constructor_1)(int, int) | Инициализирует новый экземпляр[`Point`](../point) структура с указанными координатами. |
+| [Point](point/#constructor)(int) | Инициализирует новый экземпляр структуры `Point`, используя координаты, заданные целочисленным значением. |
+| [Point](point/#constructor_2)(Size) | Инициализирует новый экземпляр структуры `Point` из [`Size`](../size/) . |
+| [Point](point/#constructor_1)(int, int) | Инициализирует новый экземпляр структуры `Point` с указанными координатами. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [IsEmpty](../../system.drawing/point/isempty) { get; } | Получает значение, указывающее, является ли этоPoint пуст. |
-| [X](../../system.drawing/point/x) { get; set; } | Получает или задает координату x этой точки. |
-| [Y](../../system.drawing/point/y) { get; set; } | Получает или задает координату Y этой точки. |
+| [IsEmpty](../../system.drawing/point/isempty/) { get; } | Возвращает значение, указывающее, является ли эта точка пустой. |
+| [X](../../system.drawing/point/x/) { get; set; } | Получает или задает координату x этой точки. |
+| [Y](../../system.drawing/point/y/) { get; set; } | Получает или задает координату y этой точки. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| static [Add](../../system.drawing/point/add)(Point, Size) | Добавляет указанныйSize к указанномуPoint . |
-| static [Ceiling](../../system.drawing/point/ceiling)(PointF) | Преобразует[`PointF`](../pointf) к[`Point`](../point) выполнив потолочную операцию по всем координатам. |
-| static [Round](../../system.drawing/point/round)(PointF) | Преобразует указанныйPointF к объекту Point, округливPoint значения до ближайшего целого числа. |
-| static [Subtract](../../system.drawing/point/subtract)(Point, Size) | Переводит[`Point`](../point) отрицанием данного[`Size`](../size) . |
-| static [Truncate](../../system.drawing/point/truncate)(PointF) | Преобразует PointF в точку, выполняя операцию усечения для всех координат. |
-| override [Equals](../../system.drawing/point/equals#equals_1)(object) | Указывает, является ли этоPoint содержит те же координаты, что и указанныйObject . |
-| [Equals](../../system.drawing/point/equals#equals)(Point) | Проверяет,[`Point`](../point) структура имеет то же расположение, что и этот[`Point`](../point) структура. |
-| override [GetHashCode](../../system.drawing/point/gethashcode)() | Возвращает хеш-код для этогоPoint . |
-| [Offset](../../system.drawing/point/offset#offset_1)(Point) | Переводит этоPoint указаннымPoint . |
-| [Offset](../../system.drawing/point/offset#offset)(int, int) | Переводит этоPoint на указанную сумму. |
-| override [ToString](../../system.drawing/point/tostring)() | Преобразует атрибуты этого[`Point`](../point) в удобочитаемую строку. |
-| [operator +](../../system.drawing/point/op_addition) | Переводит[`Point`](../point) заданным[`Size`](../size) . |
-| [operator ==](../../system.drawing/point/op_equality) | Сравнивает дваPoint objects. Результат указывает, будут ли значенияX а такжеY properties из двухPoint объекты равны. |
-| [explicit operator](../../system.drawing/point/op_explicit) | Создает[`Size`](../size) с координатами указанного[`Point`](../point) . |
-| [implicit operator](../../system.drawing/point/op_implicit) | Преобразует указанныйPoint структура кPointF структура. |
-| [operator !=](../../system.drawing/point/op_inequality) | Сравнивает дваPoint objects. Результат указывает, будут ли значенияX или жеY properties из двухPoint объекты не равны. |
-| [operator -](../../system.drawing/point/op_subtraction) | Переводит[`Point`](../point) отрицанием данного[`Size`](../size) . |
+| static [Add](../../system.drawing/point/add/)(Point, Size) | Добавляет указанный объект Size к указанной точке. |
+| static [Ceiling](../../system.drawing/point/ceiling/)(PointF) | Преобразует [`PointF`](../pointf/) в `Point`, выполняя операцию округления вверх для всех координат. |
+| static [Round](../../system.drawing/point/round/)(PointF) | Преобразует указанный объект PointF в объект Point, округляя значения Point до ближайшего целого. |
+| static [Subtract](../../system.drawing/point/subtract/)(Point, Size) | Смещает `Point` на отрицательное значение заданного [`Size`](../size/) . |
+| static [Truncate](../../system.drawing/point/truncate/)(PointF) | Преобразует PointF в Point, выполняя операцию усечения для всех координат. |
+| override [Equals](../../system.drawing/point/equals/#equals_1)(object) | Указывает, содержит ли эта точка те же координаты, что и указанный объект. |
+| [Equals](../../system.drawing/point/equals/#equals)(Point) | Проверяет, имеет ли другая структура `Point` то же расположение, что и эта структура `Point`. |
+| override [GetHashCode](../../system.drawing/point/gethashcode/)() | Возвращает хеш-код для этой точки. |
+| [Offset](../../system.drawing/point/offset/#offset_1)(Point) | Смещает эту точку на указанную точку. |
+| [Offset](../../system.drawing/point/offset/#offset)(int, int) | Смещает эту точку на указанное значение. |
+| override [ToString](../../system.drawing/point/tostring/)() | Преобразует атрибуты этой `Point` в читаемую человеком строку. |
+| [operator +](../../system.drawing/point/op_addition/) | Смещает `Point` на заданный [`Size`](../size/) . |
+| [operator ==](../../system.drawing/point/op_equality/) | Сравнивает два объекта Point. Результат указывает, равны ли значения свойств X и Y у обоих объектов Point. |
+| [explicit operator](../../system.drawing/point/op_explicit/) | Создаёт [`Size`](../size/) с координатами указанного `Point`. |
+| [implicit operator](../../system.drawing/point/op_implicit/) | Преобразует указанную структуру Point в структуру PointF. |
+| [operator !=](../../system.drawing/point/op_inequality/) | Сравнивает два объекта Point. Результат указывает, различаются ли значения свойств X или Y у двух объектов Point. |
+| [operator -](../../system.drawing/point/op_subtraction/) | Смещает `Point` на отрицательное значение заданного [`Size`](../size/) . |
 
 ## Поля
 
 | Имя | Описание |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/point/empty) | ПредставляетPoint который имеетX а такжеY значения равны нулю. |
+| static readonly [Empty](../../system.drawing/point/empty/) | Представляет точку, у которой значения X и Y установлены в ноль. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [System.Drawing](../../system.drawing)
-* сборка [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,43 +1,43 @@
 ---
-title: ImageCodecInfo
-second_title: Справочник по API Aspose.Drawing для .NET
-description: ImageCodecInfo Класс предоставляет необходимые члены хранилища и методы для получения всей соответствующей информации об установленных кодировщиках и декодерах изображений называемых кодеками. Не передается по наследству.
+title: "Класс ImageCodecInfo"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Класс System.Drawing.Imaging.ImageCodecInfo. Класс ImageCodecInfo предоставляет необходимые члены хранения и методы для получения всей соответствующей информации об установленных кодеках изображений (энкодерах и декодерах). Не наследуемый"
 type: docs
-weight: 750
+weight: 740
 url: /ru/net/system.drawing.imaging/imagecodecinfo/
 ---
 ## ImageCodecInfo class
 
-ImageCodecInfo Класс предоставляет необходимые члены хранилища и методы для получения всей соответствующей информации об установленных кодировщиках и декодерах изображений (называемых кодеками). Не передается по наследству.
+Класс ImageCodecInfo предоставляет необходимые члены хранения и методы для получения всей соответствующей информации об установленных кодировщиках и декодерах изображений (называемых кодеками). Не наследуется.
 
 ```csharp
 public sealed class ImageCodecInfo
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Clsid](../../system.drawing.imaging/imagecodecinfo/clsid) { get; set; } | Получает или задаетGuid структура, содержащая GUID, идентифицирующий конкретный кодек. |
-| [CodecName](../../system.drawing.imaging/imagecodecinfo/codecname) { get; set; } | Получает или задает строку, содержащую имя кодека. |
-| [FilenameExtension](../../system.drawing.imaging/imagecodecinfo/filenameextension) { get; set; } | Получает или задает строку, содержащую расширение(я) имени файла, используемого в кодеке. Расширения разделяются точкой с запятой. |
-| [FormatDescription](../../system.drawing.imaging/imagecodecinfo/formatdescription) { get; set; } | Получает или задает строку, описывающую формат файла кодека. |
-| [FormatID](../../system.drawing.imaging/imagecodecinfo/formatid) { get; set; } | Получает или задаетGuid структура, содержащая идентификатор GUID, определяющий формат кодека. |
-| [MimeType](../../system.drawing.imaging/imagecodecinfo/mimetype) { get; set; } | Получает или задает строку, содержащую тип многоцелевого расширения почты Интернета (MIME) кодека. |
-| [SignatureMasks](../../system.drawing.imaging/imagecodecinfo/signaturemasks) { get; set; } | Получает или задает двумерный массив байтов, который можно использовать в качестве фильтра. |
-| [SignaturePatterns](../../system.drawing.imaging/imagecodecinfo/signaturepatterns) { get; set; } | Получает или задает двумерный массив байтов, представляющий сигнатуру кодека. |
-| [Version](../../system.drawing.imaging/imagecodecinfo/version) { get; set; } | Получает или задает номер версии кодека. |
+| [Clsid](../../system.drawing.imaging/imagecodecinfo/clsid/) { get; set; } | Получает или задает структуру Guid, содержащую GUID, идентифицирующий конкретный кодек. |
+| [CodecName](../../system.drawing.imaging/imagecodecinfo/codecname/) { get; set; } | Получает или задает строку, содержащую название кодека. |
+| [FilenameExtension](../../system.drawing.imaging/imagecodecinfo/filenameextension/) { get; set; } | Получает или задает строку, содержащую расширения имён файлов, используемые в кодеке. Расширения разделяются точкой с запятой. |
+| [FormatDescription](../../system.drawing.imaging/imagecodecinfo/formatdescription/) { get; set; } | Получает или задает строку, описывающую файловый формат кодека. |
+| [FormatID](../../system.drawing.imaging/imagecodecinfo/formatid/) { get; set; } | Получает или задает структуру Guid, содержащую GUID, идентифицирующий формат кодека. |
+| [MimeType](../../system.drawing.imaging/imagecodecinfo/mimetype/) { get; set; } | Получает или задает строку, содержащую тип MIME (Multipurpose Internet Mail Extensions) кодека. |
+| [SignatureMasks](../../system.drawing.imaging/imagecodecinfo/signaturemasks/) { get; set; } | Получает или задает двумерный массив байтов, который может использоваться как фильтр. |
+| [SignaturePatterns](../../system.drawing.imaging/imagecodecinfo/signaturepatterns/) { get; set; } | Получает или задает двумерный массив байтов, представляющий сигнатуру кодека. |
+| [Version](../../system.drawing.imaging/imagecodecinfo/version/) { get; set; } | Получает или задает номер версии кодека. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| static [GetImageDecoders](../../system.drawing.imaging/imagecodecinfo/getimagedecoders)() | Возвращает массивImageCodecInfo объекты, содержащие информацию о декодерах изображений, встроенных в GDI+. |
-| static [GetImageEncoders](../../system.drawing.imaging/imagecodecinfo/getimageencoders)() | Возвращает массивImageCodecInfoобъекты, содержащие информацию о кодировщиках изображений, встроенных в GDI+. |
+| static [GetImageDecoders](../../system.drawing.imaging/imagecodecinfo/getimagedecoders/)() | Возвращает массив объектов ImageCodecInfo, содержащих информацию о декодерах изображений, встроенных в GDI+. |
+| static [GetImageEncoders](../../system.drawing.imaging/imagecodecinfo/getimageencoders/)() | Возвращает массив объектов ImageCodecInfo, содержащих информацию о кодировщиках изображений, встроенных в GDI+. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [System.Drawing.Imaging](../../system.drawing.imaging)
-* сборка [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

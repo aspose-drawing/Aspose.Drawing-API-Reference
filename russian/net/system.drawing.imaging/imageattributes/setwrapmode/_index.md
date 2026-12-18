@@ -1,14 +1,14 @@
 ---
-title: SetWrapMode
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Устанавливает режим наложения который используется для принятия решения о том как размещать текстуру поперек формы или по ее границам. Текстура накладывается на форму чтобы заполнить ее когда текстура меньше чем форма которую она заполняет.
+title: "ImageAttributes.SetWrapMode"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод ImageAttributes. Устанавливает режим обтекания, который используется для определения способа наложения текстуры на форму или её границы. Текстура повторяется по форме, чтобы заполнить её, когда текстура меньше формы."
 type: docs
 weight: 240
 url: /ru/net/system.drawing.imaging/imageattributes/setwrapmode/
 ---
 ## SetWrapMode(WrapMode) {#setwrapmode}
 
-Устанавливает режим наложения, который используется для принятия решения о том, как размещать текстуру поперек формы или по ее границам. Текстура накладывается на форму, чтобы заполнить ее, когда текстура меньше, чем форма, которую она заполняет.
+Устанавливает режим обтекания, который используется для определения того, как заполнять текстуру по поверхности формы или на границах формы. Текстура заполняет форму, когда её размер меньше размера заполняемой формы.
 
 ```csharp
 public void SetWrapMode(WrapMode mode)
@@ -16,20 +16,20 @@ public void SetWrapMode(WrapMode mode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| mode | WrapMode | ЭлементWrapMode который указывает, как повторяющиеся копии image используются для разбиения области. |
+| режим | WrapMode | Элемент WrapMode, указывающий, как повторяющиеся копии изображения используются для заполнения области. |
 
-### Смотрите также
+### См. также
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* class [ImageAttributes](../../imageattributes)
-* пространство имен [System.Drawing.Imaging](../../imageattributes)
-* сборка [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color) {#setwrapmode_1}
 
-Устанавливает режим обтекания и цвет, используемые для принятия решения о том, как размещать текстуру поперек формы или по границам формы. Текстура накладывается на форму, чтобы заполнить ее, когда текстура меньше, чем форма, которую она заполняет.
+Устанавливает режим обтекания и цвет, используемые для определения того, как заполнять текстуру по поверхности формы или на границах формы. Текстура заполняет форму, когда её размер меньше размера заполняемой формы.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color)
@@ -37,22 +37,22 @@ public void SetWrapMode(WrapMode mode, Color color)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| mode | WrapMode | ЭлементWrapMode который указывает, как повторяющиеся копии image используются для разбиения области. |
-| color | Color | АнColorобъект, определяющий цвет пикселей за пределами визуализированного изображения. Этот цвет виден, если для параметра режима установлено значениеClamp и исходный прямоугольник передан в[`DrawImage`](../../../system.drawing/graphics/drawimage) больше, чем само изображение. |
+| режим | WrapMode | Элемент WrapMode, указывающий, как повторяющиеся копии изображения используются для заполнения области. |
+| color | Color | Объект Color, определяющий цвет пикселей за пределами отрисованного изображения. Этот цвет виден, если параметр mode установлен в Clamp и исходный прямоугольник, переданный в [`DrawImage`](../../../system.drawing/graphics/drawimage/), больше самого изображения. |
 
-### Смотрите также
+### См. также
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* пространство имен [System.Drawing.Imaging](../../imageattributes)
-* сборка [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color, bool) {#setwrapmode_2}
 
-Устанавливает режим обтекания и цвет, используемые для принятия решения о том, как размещать текстуру поперек формы или по границам формы. Текстура накладывается на форму, чтобы заполнить ее, когда текстура меньше, чем форма, которую она заполняет.
+Устанавливает режим обтекания и цвет, используемые для определения того, как заполнять текстуру по поверхности формы или на границах формы. Текстура заполняет форму, когда её размер меньше размера заполняемой формы.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color, bool clamp)
@@ -60,16 +60,16 @@ public void SetWrapMode(WrapMode mode, Color color, bool clamp)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| mode | WrapMode | ЭлементWrapMode который указывает, как повторяющиеся копии image используются для разбиения области. |
-| color | Color | Цветовой объект, определяющий цвет пикселей за пределами визуализированного изображения. Этот цвет виден, если для параметра режима установлено значениеClamp и исходный прямоугольник передан в[`DrawImage`](../../../system.drawing/graphics/drawimage) больше, чем само изображение. |
-| clamp | Boolean | Этот параметр не влияет. Установите его на ложь. |
+| режим | WrapMode | Элемент WrapMode, указывающий, как повторяющиеся копии изображения используются для заполнения области. |
+| color | Color | Объект Color, определяющий цвет пикселей за пределами отрисованного изображения. Этот цвет виден, если параметр mode установлен в Clamp и исходный прямоугольник, переданный в [`DrawImage`](../../../system.drawing/graphics/drawimage/), больше самого изображения. |
+| Clamp | Boolean | Этот параметр не оказывает влияния. Установите его в false. |
 
-### Смотрите также
+### См. также
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* пространство имен [System.Drawing.Imaging](../../imageattributes)
-* сборка [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

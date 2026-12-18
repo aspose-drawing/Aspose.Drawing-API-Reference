@@ -1,14 +1,14 @@
 ---
-title: BeginContainer
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Сохраняет графический контейнер с текущим состоянием этогоGraphics и открывает и использует новый графический контейнер.
+title: "Graphics.BeginContainer"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Метод Graphics. Сохраняет графический контейнер с текущим состоянием этого Graphics и открывает и использует новый графический контейнер."
 type: docs
 weight: 220
 url: /ru/net/system.drawing/graphics/begincontainer/
 ---
 ## BeginContainer() {#begincontainer}
 
-Сохраняет графический контейнер с текущим состоянием этогоGraphics и открывает и использует новый графический контейнер.
+Сохраняет графический контейнер с текущим состоянием этого Graphics и открывает и использует новый графический контейнер.
 
 ```csharp
 public GraphicsContainer BeginContainer()
@@ -16,20 +16,20 @@ public GraphicsContainer BeginContainer()
 
 ### Возвращаемое значение
 
-Этот метод возвращаетGraphicsContainer который представляет состояние этогоGraphics во время вызова метода.
+Этот метод возвращает объект GraphicsContainer, представляющий состояние этого Graphics в момент вызова метода.
 
-### Смотрите также
+### См. также
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(Rectangle, Rectangle, GraphicsUnit) {#begincontainer_1}
 
-Сохраняет графический контейнер с текущим состоянием этогоGraphics и открывает и использует новый графический контейнер с указанным преобразованием масштаба.
+Сохраняет графический контейнер с текущим состоянием этого Graphics и открывает и использует новый графический контейнер с указанным масштабным преобразованием.
 
 ```csharp
 public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, GraphicsUnit unit)
@@ -37,28 +37,28 @@ public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, Gr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dstrect | Rectangle | Rectangle структура, которая вместе с параметром srcrect определяет преобразование масштаба для контейнера. |
-| srcrect | Rectangle | Rectangle структура, которая вместе с параметром dstrect задает преобразование масштаба для контейнера. |
-| unit | GraphicsUnit | ЧленGraphicsUnit перечисление, указывающее единицу измерения для контейнера. |
+| dstrect | Rectangle | Структура Rectangle, которая совместно с параметром srcrect задаёт масштабное преобразование для контейнера. |
+| srcrect | Rectangle | Структура Rectangle, которая совместно с параметром dstrect задаёт масштабное преобразование для контейнера. |
+| unit | GraphicsUnit | Член перечисления GraphicsUnit, определяющего единицу измерения для контейнера. |
 
 ### Возвращаемое значение
 
-Этот метод возвращаетGraphicsContainer который представляет состояние этогоGraphics во время вызова метода.
+Этот метод возвращает объект GraphicsContainer, представляющий состояние этого Graphics в момент вызова метода.
 
-### Смотрите также
+### См. также
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* struct [Rectangle](../../rectangle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* struct [Rectangle](../../rectangle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(RectangleF, RectangleF, GraphicsUnit) {#begincontainer_2}
 
-Сохраняет графический контейнер с текущим состоянием этогоGraphics и открывает и использует новый графический контейнер с указанным преобразованием масштаба.
+Сохраняет графический контейнер с текущим состоянием этого Graphics и открывает и использует новый графический контейнер с указанным масштабным преобразованием.
 
 ```csharp
 public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, GraphicsUnit unit)
@@ -66,21 +66,21 @@ public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dstrect | RectangleF | RectangleF структура, которая вместе с параметром srcrect определяет преобразование масштаба для контейнера. |
-| srcrect | RectangleF | RectangleF структура, которая вместе с параметром dstrect задает преобразование масштаба для контейнера. |
-| unit | GraphicsUnit | ЧленGraphicsUnit перечисление, указывающее единицу измерения для контейнера. |
+| dstrect | RectangleF | Структура RectangleF, которая совместно с параметром srcrect задаёт масштабное преобразование для контейнера. |
+| srcrect | RectangleF | Структура RectangleF, которая вместе с параметром dstrect задает масштабное преобразование для контейнера. |
+| unit | GraphicsUnit | Член перечисления GraphicsUnit, определяющего единицу измерения для контейнера. |
 
 ### Возвращаемое значение
 
-Этот метод возвращаетGraphicsContainer который представляет состояние этогоGraphics во время вызова метода.
+Этот метод возвращает объект GraphicsContainer, представляющий состояние этого Graphics в момент вызова метода.
 
-### Смотрите также
+### См. также
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* struct [RectangleF](../../rectanglef)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Graphics](../../graphics)
-* пространство имен [System.Drawing](../../graphics)
-* сборка [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* struct [RectangleF](../../rectanglef/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

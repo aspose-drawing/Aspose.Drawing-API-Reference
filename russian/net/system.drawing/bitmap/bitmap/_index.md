@@ -1,14 +1,14 @@
 ---
-title: Bitmap
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Инициализирует новый экземплярBitmapsystem.drawing/bitmap класс с указанным размером.
+title: "Bitmap.Bitmap"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Конструктор Bitmap. Инициализирует новый экземпляр класса Bitmap с указанным размером."
 type: docs
 weight: 10
 url: /ru/net/system.drawing/bitmap/bitmap/
 ---
 ## Bitmap(int, int) {#constructor}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap) класс с указанным размером.
+Инициализирует новый экземпляр класса [`Bitmap`](../) с указанным размером.
 
 ```csharp
 public Bitmap(int width, int height)
@@ -16,24 +16,24 @@ public Bitmap(int width, int height)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| width | Int32 | Ширина нового растрового изображения в пикселях. |
-| height | Int32 | Высота нового растрового изображения в пикселях. |
+| ширина | Int32 | Ширина нового Bitmap в пикселях. |
+| высота | Int32 | Высота нового Bitmap в пикселях. |
 
-### Примечания
+## Примечания
 
-Единственный поддерживаемый внутренний растровый формат на данный момент эквивалентен`PixelFormat.Format32bppPArgb` .
+Единственный поддерживаемый внутренний формат bitmap в данный момент эквивалентен `PixelFormat.Format32bppPArgb`.
 
-### Смотрите также
+### См. также
 
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string) {#constructor_8}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap) класс из указанного файла.
+Инициализирует новый экземпляр класса [`Bitmap`](../) из указанного файла.
 
 ```csharp
 public Bitmap(string filename)
@@ -41,19 +41,19 @@ public Bitmap(string filename)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | String | Имя файла растрового изображения. |
+| filename | String | Имя файла bitmap. |
 
-### Смотрите также
+### См. также
 
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string, bool) {#constructor_9}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap) класс из указанного файла.
+Инициализирует новый экземпляр класса [`Bitmap`](../) из указанного файла.
 
 ```csharp
 public Bitmap(string filename, bool useIcm)
@@ -61,20 +61,20 @@ public Bitmap(string filename, bool useIcm)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | String | Имя файла растрового изображения. |
-| useIcm | Boolean | true, чтобы использовать коррекцию цвета для этогоBitmap; в противном случае ложно. |
+| filename | String | Имя файла bitmap. |
+| useIcm | Boolean | true для использования коррекции цвета для этого Bitmap; иначе false. |
 
-### Смотрите также
+### См. также
 
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream) {#constructor_6}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap) класс из указанного потока данных.
+Инициализирует новый экземпляр класса [`Bitmap`](../) из указанного потока данных.
 
 ```csharp
 public Bitmap(Stream stream)
@@ -84,17 +84,17 @@ public Bitmap(Stream stream)
 | --- | --- | --- |
 | stream | Stream | Поток данных, используемый для загрузки изображения. |
 
-### Смотрите также
+### См. также
 
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream, bool) {#constructor_7}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap) класс из указанного потока данных.
+Инициализирует новый экземпляр класса [`Bitmap`](../) из указанного потока данных.
 
 ```csharp
 public Bitmap(Stream stream, bool useIcm)
@@ -103,19 +103,19 @@ public Bitmap(Stream stream, bool useIcm)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | stream | Stream | Поток данных, используемый для загрузки изображения. |
-| useIcm | Boolean | `истинный` использовать цветокоррекцию для этогоBitmap ; в противном случае,`ЛОЖЬ`. |
+| useIcm | Boolean | `true` — использовать коррекцию цвета для этого Bitmap; иначе `false`. |
 
-### Смотрите также
+### См. также
 
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, PixelFormat) {#constructor_2}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap) класс с указанным размером и форматом.
+Инициализирует новый экземпляр класса [`Bitmap`](../) с указанным размером и форматом.
 
 ```csharp
 public Bitmap(int width, int height, PixelFormat format)
@@ -123,22 +123,22 @@ public Bitmap(int width, int height, PixelFormat format)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| width | Int32 | Ширина в пикселях новогоBitmap. |
-| height | Int32 | Высота в пикселях новогоBitmap. |
-| format | PixelFormat | PixelFormat перечисление для новогоBitmap. |
+| ширина | Int32 | Ширина нового Bitmap в пикселях. |
+| высота | Int32 | Высота нового Bitmap в пикселях. |
+| format | PixelFormat | Перечисление PixelFormat для нового Bitmap. |
 
-### Смотрите также
+### См. также
 
-* enum [PixelFormat](../../../system.drawing.imaging/pixelformat)
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, int, PixelFormat, int[]) {#constructor_1}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap) класс с указанным размером и данными в пикселях.
+Инициализирует новый экземпляр класса [`Bitmap`](../) с указанным размером и пиксельными данными.
 
 ```csharp
 public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
@@ -146,24 +146,24 @@ public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| width | Int32 | Ширина в пикселях новогоBitmap. |
-| height | Int32 | Высота в пикселях новогоBitmap. |
-| stride | Int32 | Смещение в байтах между началом одной строки развертки и следующей должно быть кратно четырем. |
-| format | PixelFormat | PixelFormat перечисление для новогоBitmap. |
+| ширина | Int32 | Ширина нового Bitmap в пикселях. |
+| высота | Int32 | Высота нового Bitmap в пикселях. |
+| шаг | Int32 | Смещение в байтах между началом одной строки сканирования и следующей, должно быть кратным четырём. |
+| format | PixelFormat | Перечисление PixelFormat для нового Bitmap. |
 | data | Int32[] | Пиксельные данные. |
 
-### Смотрите также
+### См. также
 
-* enum [PixelFormat](../../../system.drawing.imaging/pixelformat)
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image) {#constructor_3}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap) класс из указанного существующего образа.
+Инициализирует новый экземпляр класса [`Bitmap`](../) из указанного существующего изображения.
 
 ```csharp
 public Bitmap(Image original)
@@ -171,20 +171,20 @@ public Bitmap(Image original)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| original | Image | Image из которого создать новыйBitmap. |
+| оригинал | Image | Изображение, из которого создаётся новый Bitmap. |
 
-### Смотрите также
+### См. также
 
-* class [Image](../../image)
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, Size) {#constructor_5}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap)класс из указанного существующего изображения, масштабированного до указанного размера.
+Инициализирует новый экземпляр класса [`Bitmap`](../) из указанного существующего изображения, масштабированного до указанного размера.
 
 ```csharp
 public Bitmap(Image original, Size newSize)
@@ -192,22 +192,22 @@ public Bitmap(Image original, Size newSize)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| original | Image | Image из которого создать новыйBitmap |
-| newSize | Size | Size структуры, которые представляют размер новогоBitmap. |
+| оригинал | Image | Изображение, из которого создаётся новый Bitmap |
+| newSize | Size | Структура Size, представляющая размер нового Bitmap. |
 
-### Смотрите также
+### См. также
 
-* class [Image](../../image)
-* struct [Size](../../size)
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [Size](../../size/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, int, int) {#constructor_4}
 
-Инициализирует новый экземпляр[`Bitmap`](../../bitmap) класс из указанного существующего изображения, масштабируется до указанного размера.
+Инициализирует новый экземпляр класса [`Bitmap`](../) из указанного существующего изображения, масштабированного до указанного размера.
 
 ```csharp
 public Bitmap(Image original, int width, int height)
@@ -215,15 +215,15 @@ public Bitmap(Image original, int width, int height)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| original | Image | Image из которого создать новыйBitmap. |
-| width | Int32 | Ширина в пикселях новогоBitmap. |
-| height | Int32 | Высота в пикселях новогоBitmap. |
+| оригинал | Image | Изображение, из которого создаётся новый Bitmap. |
+| ширина | Int32 | Ширина нового Bitmap в пикселях. |
+| высота | Int32 | Высота нового Bitmap в пикселях. |
 
-### Смотрите также
+### См. также
 
-* class [Image](../../image)
-* class [Bitmap](../../bitmap)
-* пространство имен [System.Drawing](../../bitmap)
-* сборка [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

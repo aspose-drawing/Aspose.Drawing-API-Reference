@@ -1,14 +1,14 @@
 ---
-title: Font
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Определяет определенный формат текста включая начертание размер и атрибуты стиля шрифта. Этот класс не может быть унаследован.
+title: "Класс Font"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Класс System.Drawing.Font. Определяет определённый формат текста, включая размер шрифта, стиль и атрибуты. Этот класс не может быть унаследован"
 type: docs
-weight: 500
+weight: 490
 url: /ru/net/system.drawing/font/
 ---
 ## Font class
 
-Определяет определенный формат текста, включая начертание, размер и атрибуты стиля шрифта. Этот класс не может быть унаследован.
+Определяет конкретный формат текста, включая гарнитуру шрифта, размер и атрибуты стиля. Этот класс не может быть унаследован.
 
 ```csharp
 public sealed class Font : IDisposable
@@ -18,57 +18,57 @@ public sealed class Font : IDisposable
 
 | Имя | Описание |
 | --- | --- |
-| [Font](font#constructor)(Font, FontStyle) | Инициализирует новый экземпляр[`Font`](../font) класс использует указанный существующийFont а такжеFontStyle перечисление.. |
-| [Font](font#constructor_1)(FontFamily, float) | Инициализирует новый экземпляр[`Font`](../font) класс. |
-| [Font](font#constructor_7)(string, float) | Инициализирует новый экземпляр[`Font`](../font) класс, использующий указанный размер. |
-| [Font](font#constructor_2)(FontFamily, float, FontStyle) | Инициализирует новый экземпляр[`Font`](../font) класс с использованием указанного размера и стиля.. |
-| [Font](font#constructor_6)(FontFamily, float, GraphicsUnit) | Инициализирует новый экземпляр[`Font`](../font) класс, используя указанный размер и единицу измерения. Устанавливает стиль наRegular . |
-| [Font](font#constructor_8)(string, float, FontStyle) | Инициализирует новый экземпляр[`Font`](../font) класс с использованием указанного размера и стиля. |
-| [Font](font#constructor_12)(string, float, GraphicsUnit) | Инициализирует новый экземпляр[`Font`](../font) класс, используя указанный размер и единицу измерения. Стиль настроен наRegular . |
-| [Font](font#constructor_3)(FontFamily, float, FontStyle, GraphicsUnit) | Инициализирует новый экземпляр[`Font`](../font) класс, использующий указанный размер, стиль и единицу измерения. |
-| [Font](font#constructor_9)(string, float, FontStyle, GraphicsUnit) | Инициализирует новый экземпляр[`Font`](../font) класс, использующий указанный размер, стиль и единицу измерения. |
-| [Font](font#constructor_4)(FontFamily, float, FontStyle, GraphicsUnit, byte) | Инициализирует новый экземпляр[`Font`](../font) класс, использующий указанный размер, стиль, единицу измерения и набор символов.. |
-| [Font](font#constructor_10)(string, float, FontStyle, GraphicsUnit, byte) | Инициализирует новый экземпляр[`Font`](../font)класс, использующий указанный размер, стиль, единицу измерения и набор символов. |
-| [Font](font#constructor_5)(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) | Инициализирует новый экземпляр[`Font`](../font) класс, использующий указанный размер, стиль, единицу измерения и набор символов.. |
-| [Font](font#constructor_11)(string, float, FontStyle, GraphicsUnit, byte, bool) | Инициализирует новый экземпляр[`Font`](../font) class, используя указанный размер, стиль, единицу измерения и набор символов. |
+| [Font](font/#constructor)(Font, FontStyle) | Инициализирует новый экземпляр класса `Font`, используя указанный существующий Font и перечисление FontStyle.. |
+| [Font](font/#constructor_1)(FontFamily, float) | Инициализирует новый экземпляр класса `Font`. |
+| [Font](font/#constructor_7)(string, float) | Инициализирует новый экземпляр класса `Font`, используя указанный размер. |
+| [Font](font/#constructor_2)(FontFamily, float, FontStyle) | Инициализирует новый экземпляр класса `Font`, используя указанный размер и стиль.. |
+| [Font](font/#constructor_6)(FontFamily, float, GraphicsUnit) | Инициализирует новый экземпляр класса `Font`, используя указанный размер и единицу измерения. Устанавливает стиль в Regular. |
+| [Font](font/#constructor_8)(string, float, FontStyle) | Инициализирует новый экземпляр класса `Font`, используя указанный размер и стиль. |
+| [Font](font/#constructor_12)(string, float, GraphicsUnit) | Инициализирует новый экземпляр класса `Font`, используя указанный размер и единицу измерения. Стиль установлен в Regular. |
+| [Font](font/#constructor_3)(FontFamily, float, FontStyle, GraphicsUnit) | Инициализирует новый экземпляр класса `Font`, используя указанный размер, стиль и единицу измерения. |
+| [Font](font/#constructor_9)(string, float, FontStyle, GraphicsUnit) | Инициализирует новый экземпляр класса `Font`, используя указанный размер, стиль и единицу измерения. |
+| [Font](font/#constructor_4)(FontFamily, float, FontStyle, GraphicsUnit, byte) | Инициализирует новый экземпляр класса `Font`, используя указанный размер, стиль, единицу измерения и набор символов.. |
+| [Font](font/#constructor_10)(string, float, FontStyle, GraphicsUnit, byte) | Инициализирует новый экземпляр класса `Font`, используя указанный размер, стиль, единицу измерения и набор символов. |
+| [Font](font/#constructor_5)(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) | Инициализирует новый экземпляр класса `Font`, используя указанный размер, стиль, единицу измерения и набор символов.. |
+| [Font](font/#constructor_11)(string, float, FontStyle, GraphicsUnit, byte, bool) | Инициализирует новый экземпляр класса `Font`, используя указанный размер, стиль, единицу измерения и набор символов. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Bold](../../system.drawing/font/bold) { get; } | Получает значение, указывающее, является ли этоFont выделен жирным шрифтом. |
-| [FontFamily](../../system.drawing/font/fontfamily) { get; } | ПолучаетFontFamily связанные с этимFont . |
-| [GdiCharSet](../../system.drawing/font/gdicharset) { get; } | Получает значение байта, указывающее набор символов GDI, которыйFont использует. |
-| [GdiVerticalFont](../../system.drawing/font/gdiverticalfont) { get; } | Получает значение, указывающее, является ли этоFont получен из вертикального шрифта GDI.. |
-| [Height](../../system.drawing/font/height) { get; } | Получает межстрочный интервал этого шрифта. |
-| [IsSystemFont](../../system.drawing/font/issystemfont) { get; } | Получает значение, указывающее, является ли шрифт членомSystemFonts . |
-| [Italic](../../system.drawing/font/italic) { get; } | Получает значение, указывающее, является ли этоFont выделено курсивом. |
-| [Name](../../system.drawing/font/name) { get; } | Получает имя лица этогоFont . |
-| [OriginalFontName](../../system.drawing/font/originalfontname) { get; } | Получает имя изначально указанного шрифта. |
-| [Size](../../system.drawing/font/size) { get; } | Получает размер em этогоFont измеряется в единицах, указанных параметром the Unit свойство. |
-| [SizeInPoints](../../system.drawing/font/sizeinpoints) { get; } | Получает размер em в пунктах этогоFont . |
-| [Strikeout](../../system.drawing/font/strikeout) { get; } | Получает значение, указывающее, является ли этоFont определяет горизонтальную линию через шрифт. |
-| [Style](../../system.drawing/font/style) { get; } | Получает информацию о стиле для этогоFont . |
-| [SystemFontName](../../system.drawing/font/systemfontname) { get; } | Получает имя системного шрифта, если свойство IsSystemFont возвращает значение true. |
-| [Underline](../../system.drawing/font/underline) { get; } | Получает значение, указывающее, является ли этоFont подчеркнуто. |
-| [Unit](../../system.drawing/font/unit) { get; } | Получает единицу измерения для этогоFont . |
+| [Bold](../../system.drawing/font/bold/) { get; } | Возвращает значение, указывающее, является ли этот Font полужирным. |
+| [FontFamily](../../system.drawing/font/fontfamily/) { get; } | Возвращает FontFamily, связанный с этим Font. |
+| [GdiCharSet](../../system.drawing/font/gdicharset/) { get; } | Возвращает байтовое значение, указывающее набор символов GDI, используемый этим Font. |
+| [GdiVerticalFont](../../system.drawing/font/gdiverticalfont/) { get; } | Возвращает значение, указывающее, получен ли этот Font из вертикального шрифта GDI.. |
+| [Height](../../system.drawing/font/height/) { get; } | Возвращает межстрочный интервал этого шрифта. |
+| [IsSystemFont](../../system.drawing/font/issystemfont/) { get; } | Возвращает значение, указывающее, является ли шрифт членом SystemFonts. |
+| [Italic](../../system.drawing/font/italic/) { get; } | Возвращает значение, указывающее, является ли этот Font курсивным. |
+| [Name](../../system.drawing/font/name/) { get; } | Возвращает название гарнитуры этого Font. |
+| [OriginalFontName](../../system.drawing/font/originalfontname/) { get; } | Возвращает имя шрифта, указанного первоначально. |
+| [Size](../../system.drawing/font/size/) { get; } | Возвращает размер em этого Font, измеренный в единицах, указанных свойством Unit. |
+| [SizeInPoints](../../system.drawing/font/sizeinpoints/) { get; } | Возвращает размер em в пунктах этого Font. |
+| [Strikeout](../../system.drawing/font/strikeout/) { get; } | Возвращает значение, указывающее, задаёт ли этот Font горизонтальную линию через шрифт. |
+| [Style](../../system.drawing/font/style/) { get; } | Получает информацию о стиле для этого шрифта. |
+| [SystemFontName](../../system.drawing/font/systemfontname/) { get; } | Получает имя системного шрифта, если свойство IsSystemFont возвращает true. |
+| [Underline](../../system.drawing/font/underline/) { get; } | Получает значение, указывающее, подчеркнут ли этот шрифт. |
+| [Unit](../../system.drawing/font/unit/) { get; } | Получает единицу измерения для этого шрифта. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../system.drawing/font/clone)() | Создает точную копию этогоFont . |
-| [Dispose](../../system.drawing/font/dispose)() | Освобождает все ресурсы, используемые этимFont . |
-| override [Equals](../../system.drawing/font/equals)(object) | Указывает, является ли указанный объектFont и имеет то же самоеFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , иUnit значения свойств, как этоFont . |
-| override [GetHashCode](../../system.drawing/font/gethashcode)() | Получает хэш-код для этогоFont . |
-| [GetHeight](../../system.drawing/font/getheight#getheight)() | Возвращает межстрочный интервал в пикселях для этого шрифта. |
-| [GetHeight](../../system.drawing/font/getheight#getheight_1)(float) | Возвращает высоту в пикселях этогоFontпри отрисовке на устройство с указанным вертикальным разрешением. |
-| [GetHeight](../../system.drawing/font/getheight#getheight_2)(Graphics) | Возвращает межстрочный интервал в текущих единицах указанногоGraphics , этого шрифта. |
-| override [ToString](../../system.drawing/font/tostring)() | Возвращает удобочитаемое строковое представление этогоFont . |
+| [Clone](../../system.drawing/font/clone/)() | Создаёт точную копию этого шрифта. |
+| [Dispose](../../system.drawing/font/dispose/)() | Освобождает все ресурсы, используемые этим шрифтом. |
+| override [Equals](../../system.drawing/font/equals/)(object) | Указывает, является ли указанный объект шрифтом и имеет те же значения свойств FontFamily, GdiVerticalFont, GdiCharSet, Style, Size и Unit, что и у этого шрифта. |
+| override [GetHashCode](../../system.drawing/font/gethashcode/)() | Получает хеш‑код для этого шрифта. |
+| [GetHeight](../../system.drawing/font/getheight/#getheight)() | Возвращает межстрочный интервал в пикселях для этого шрифта. |
+| [GetHeight](../../system.drawing/font/getheight/#getheight_1)(float) | Возвращает высоту в пикселях этого шрифта при отрисовке на устройстве с указанным вертикальным разрешением. |
+| [GetHeight](../../system.drawing/font/getheight/#getheight_2)(Graphics) | Возвращает межстрочный интервал в текущей единице измерения указанного объекта Graphics для этого шрифта. |
+| override [ToString](../../system.drawing/font/tostring/)() | Возвращает человекочитаемое строковое представление этого шрифта. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [System.Drawing](../../system.drawing)
-* сборка [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

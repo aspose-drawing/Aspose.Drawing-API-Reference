@@ -1,14 +1,14 @@
 ---
-title: TextureBrush
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Каждое свойство класса TextureBrush представляет собой объект Brush использующий изображение для заполнения внутренней части фигуры. Этот класс не может быть унаследован.
+title: "Класс TextureBrush"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Класс System.Drawing.TextureBrush. Каждое свойство класса TextureBrush является объектом Brush, который использует изображение для заполнения внутренней части фигуры. Этот класс не может быть унаследован."
 type: docs
-weight: 1260
+weight: 1210
 url: /ru/net/system.drawing/texturebrush/
 ---
 ## TextureBrush class
 
-Каждое свойство класса TextureBrush представляет собой объект Brush, использующий изображение для заполнения внутренней части фигуры. Этот класс не может быть унаследован.
+Каждое свойство класса TextureBrush представляет объект Brush, который использует изображение для заполнения внутренней части фигуры. Этот класс не может быть наследован.
 
 ```csharp
 public sealed class TextureBrush : Brush
@@ -18,40 +18,40 @@ public sealed class TextureBrush : Brush
 
 | Имя | Описание |
 | --- | --- |
-| [TextureBrush](texturebrush#constructor)(Image) | Инициализирует новый экземпляр[`TextureBrush`](../texturebrush) класс, использующий указанное изображение. |
-| [TextureBrush](texturebrush#constructor_3)(Image, RectangleF) | Инициализирует новый экземпляр[`TextureBrush`](../texturebrush) класс, который использует указанное изображение и ограничивающий прямоугольник. |
-| [TextureBrush](texturebrush#constructor_1)(Image, WrapMode) | Инициализирует новый экземпляр[`TextureBrush`](../texturebrush) класс, который использует указанное изображение и режим переноса. |
-| [TextureBrush](texturebrush#constructor_4)(Image, RectangleF, ImageAttributes) | Инициализирует новый экземпляр[`TextureBrush`](../texturebrush) класс, который использует указанное изображение, ограничивающий прямоугольник и атрибуты изображения. |
-| [TextureBrush](texturebrush#constructor_2)(Image, WrapMode, RectangleF) | Инициализирует новый экземпляр[`TextureBrush`](../texturebrush) класс, который использует указанное изображение, режим переноса и ограничивающий прямоугольник. |
+| [TextureBrush](texturebrush/#constructor)(Image) | Инициализирует новый экземпляр класса `TextureBrush`, использующий указанное изображение. |
+| [TextureBrush](texturebrush/#constructor_3)(Image, RectangleF) | Инициализирует новый экземпляр класса `TextureBrush`, использующий указанное изображение и ограничивающий прямоугольник. |
+| [TextureBrush](texturebrush/#constructor_1)(Image, WrapMode) | Инициализирует новый экземпляр класса `TextureBrush`, использующий указанное изображение и режим обтекания. |
+| [TextureBrush](texturebrush/#constructor_4)(Image, RectangleF, ImageAttributes) | Инициализирует новый экземпляр класса `TextureBrush`, использующий указанное изображение, ограничивающий прямоугольник и атрибуты изображения. |
+| [TextureBrush](texturebrush/#constructor_2)(Image, WrapMode, RectangleF) | Инициализирует новый экземпляр класса `TextureBrush`, который использует указанное изображение, режим обтекания и ограничивающий прямоугольник. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Image](../../system.drawing/texturebrush/image) { get; } | Получает объект Image, связанный с этим объектом TextureBrush. |
-| [Transform](../../system.drawing/texturebrush/transform) { get; set; } | Получает или задает копию объекта Matrix, определяющего локальное геометрическое преобразование для изображения , связанного с этим объектом TextureBrush. |
-| [WrapMode](../../system.drawing/texturebrush/wrapmode) { get; set; } | Получает или задает перечисление WrapMode, указывающее режим переноса для этого объекта TextureBrush. |
+| [Image](../../system.drawing/texturebrush/image/) { get; } | Получает объект Image, связанный с этим объектом TextureBrush. |
+| [Transform](../../system.drawing/texturebrush/transform/) { get; set; } | Получает или задает копию объекта Matrix, определяющего локальное геометрическое преобразование изображения, связанного с этим объектом TextureBrush. |
+| [WrapMode](../../system.drawing/texturebrush/wrapmode/) { get; set; } | Получает или задает перечисление WrapMode, указывающее режим обтекания для этого объекта TextureBrush. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| override [Clone](../../system.drawing/texturebrush/clone)() | Создает точную копию этогоTextureBrush объект. |
-| [Dispose](../../system.drawing/brush/dispose)() | Освобождает все ресурсы, используемые этим объектом Brush. |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform#multiplytransform)(Matrix) | УмножаетMatrix объект, представляющий локальное геометрическое преобразование этогоTextureBrush объект по указанномуMatrix объект, добавив prepend указанныйMatrix объект. |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform#multiplytransform_1)(Matrix, MatrixOrder) | УмножаетMatrix объект, представляющий локальное геометрическое преобразование этогоTextureBrush объект по указанномуMatrix объект в указанном порядке. |
-| [ResetTransform](../../system.drawing/texturebrush/resettransform)() | Сбрасывает свойство Transform этогоTextureBrush объект для идентификации. |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform#rotatetransform)(float) | Вращает локальное геометрическое преобразование этогоTextureBrush объект на указанную величину. Этот метод добавляет поворот к преобразованию. |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform#rotatetransform_1)(float, MatrixOrder) | Вращает локальное геометрическое преобразование этогоTextureBrush объект на указанное количество в указанном порядке. |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform#scaletransform)(float, float) | Масштабирует локальное геометрическое преобразование этогоTextureBrush объект на указанное количество. Этот метод добавляет матрицу масштабирования к преобразованию. |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform#scaletransform_1)(float, float, MatrixOrder) | Масштабирует локальное геометрическое преобразование этогоTextureBrush object на указанные суммы в указанном порядке. |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform#translatetransform)(float, float) | Переводит локальное геометрическое преобразование этогоTextureBrushобъект по указанным размерам. Этот метод добавляет перевод к преобразованию. |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform#translatetransform_1)(float, float, MatrixOrder) | Переводит локальное геометрическое преобразование этогоTextureBrush объект по указанным размерам в указанном порядке. |
+| override [Clone](../../system.drawing/texturebrush/clone/)() | Создаёт точную копию этого объекта TextureBrush. |
+| [Dispose](../../system.drawing/brush/dispose/)() | Освобождает все ресурсы, используемые этим объектом Brush. |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform)(Matrix) | Умножает объект Matrix, представляющий локальное геометрическое преобразование этого объекта TextureBrush, на указанный объект Matrix, предварительно добавляя указанный объект Matrix. |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | Умножает объект Matrix, представляющий локальное геометрическое преобразование этого объекта TextureBrush, на указанный объект Matrix в указанном порядке. |
+| [ResetTransform](../../system.drawing/texturebrush/resettransform/)() | Сбрасывает свойство Transform этого объекта TextureBrush к единичному преобразованию. |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform)(float) | Вращает локальное геометрическое преобразование этого объекта TextureBrush на указанную величину. Этот метод предварительно добавляет вращение к преобразованию. |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | Вращает локальное геометрическое преобразование этого объекта TextureBrush на указанную величину в указанном порядке. |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform)(float, float) | Масштабирует локальное геометрическое преобразование этого объекта TextureBrush на указанные величины. Этот метод предварительно добавляет матрицу масштабирования к преобразованию. |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | Масштабирует локальное геометрическое преобразование этого объекта TextureBrush на указанные величины в указанном порядке. |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform)(float, float) | Смещает локальное геометрическое преобразование этого объекта TextureBrush на указанные размеры. Этот метод предварительно добавляет трансляцию к преобразованию. |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | Смещает локальное геометрическое преобразование этого объекта TextureBrush на указанные размеры в указанном порядке. |
 
-### Смотрите также
+### См. также
 
-* class [Brush](../brush)
-* пространство имен [System.Drawing](../../system.drawing)
-* сборка [Aspose.Drawing](../../)
+* class [Brush](../brush/)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

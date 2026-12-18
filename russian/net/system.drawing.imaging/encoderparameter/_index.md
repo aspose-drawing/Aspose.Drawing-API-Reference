@@ -1,14 +1,14 @@
 ---
-title: EncoderParameter
-second_title: Справочник по API Aspose.Drawing для .NET
-description: Используется для передачи значения или массива значений в кодировщик изображений.
+title: "Класс EncoderParameter"
+second_title: "Aspose.Drawing для .NET Справочник API"
+description: "Класс System.Drawing.Imaging.EncoderParameter. Используется для передачи значения или массива значений кодировщику изображения."
 type: docs
-weight: 700
+weight: 690
 url: /ru/net/system.drawing.imaging/encoderparameter/
 ---
 ## EncoderParameter class
 
-Используется для передачи значения или массива значений в кодировщик изображений.
+Используется для передачи значения или массива значений кодировщику изображения.
 
 ```csharp
 public sealed class EncoderParameter : IDisposable
@@ -18,39 +18,39 @@ public sealed class EncoderParameter : IDisposable
 
 | Имя | Описание |
 | --- | --- |
-| [EncoderParameter](encoderparameter#constructor)(Encoder, byte) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter) класс с указаннымEncoder object и одно 8-битное целое число без знака. УстанавливаетValueType свойство вValueTypeByte , и устанавливаетNumberOfValues свойство на 1. |
-| [EncoderParameter](encoderparameter#constructor_2)(Encoder, byte[]) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и массив 8-битных целых чисел без знака. УстанавливаетValueType собственность наValueTypeByte , и устанавливаетNumberOfValues свойство на количество элементов в массиве. |
-| [EncoderParameter](encoderparameter#constructor_11)(Encoder, long) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и одно 64-битное целое число. УстанавливаетValueType свойство вValueTypeLong (32 бита) и устанавливает the NumberOfValues свойство до 1. |
-| [EncoderParameter](encoderparameter#constructor_13)(Encoder, long[]) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и массив 64-битных целых чисел. УстанавливаетValueType свойство дляValueTypeLong (32-разрядная версия) и устанавливает NumberOfValues свойство на количество элементов в массиве. |
-| [EncoderParameter](encoderparameter#constructor_4)(Encoder, short) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и одно 16-битное целое число. УстанавливаетValueType свойство вValueTypeShort , и устанавливаетNumberOfValues свойство на 1. |
-| [EncoderParameter](encoderparameter#constructor_5)(Encoder, short[]) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и массив 16-битных целых чисел. УстанавливаетValueType свойство дляValueTypeShort , и устанавливает the NumberOfValues свойство на количество элементов в массиве. |
-| [EncoderParameter](encoderparameter#constructor_15)(Encoder, string) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объекта и строки символов. Строка преобразуется в строку ASCII с завершающим нулем до того, как будет сохранена вEncoderParameter объект. УстанавливаетValueType свойство дляValueTypeAscii , и устанавливает NumberOfValues свойство на длину строки ASCII, включая терминатор NULL. |
-| [EncoderParameter](encoderparameter#constructor_1)(Encoder, byte, bool) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и одно 8-битное значение. УстанавливаетValueType свойство вValueTypeUndefined или жеValueTypeByte , и устанавливаетNumberOfValues свойство до 1. |
-| [EncoderParameter](encoderparameter#constructor_3)(Encoder, byte[], bool) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и массив байтов. УстанавливаетValueType свойство дляValueTypeUndefined или ValueTypeByte , и устанавливаетNumberOfValues на количество элементов в массиве. |
-| [EncoderParameter](encoderparameter#constructor_6)(Encoder, int, int) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoderобъекта и пару 32-битных целых чисел. Пара целых чисел представляет дробь, первое целое число является числителем, а второе целое число является знаменателем. ЗадаетValueType собственность наValueTypeRational , и устанавливаетNumberOfValues свойство до 1. |
-| [EncoderParameter](encoderparameter#constructor_9)(Encoder, int[], int[]) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и два массива 32-битных целых чисел. Два массива представляют собой массив дробей. УстанавливаетValueType собственность наValueTypeRational , и устанавливаетNumberOfValuesсвойство на количество elements в*numerator* массив, который должен совпадать с количеством elements в*denominator* множество. |
-| [EncoderParameter](encoderparameter#constructor_12)(Encoder, long, long) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и пару 64-битных целых чисел. Пара целых чисел представляет диапазон целых чисел, первое целое число является наименьшим числом в диапазоне, а второе целое число является наибольшим числом в диапазоне. ЗадаетValueType собственность наValueTypeLongRange , и устанавливаетNumberOfValues свойство до 1. |
-| [EncoderParameter](encoderparameter#constructor_14)(Encoder, long[], long[]) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и два массива 64-битных целых чисел. Два массива представляют диапазоны целых чисел массива. УстанавливаетValueType собственность наValueTypeLongRange , и устанавливаетNumberOfValuesсвойство на количество elements в*rangebegin* массив, который должен совпадать с количеством elements в*rangeend* массив. |
-| [EncoderParameter](encoderparameter#constructor_7)(Encoder, int, int, int) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и три целых числа, которые определяют количество значений, тип данных значений, и указатель на значения, хранящиеся вEncoderParameter объект. |
-| [EncoderParameter](encoderparameter#constructor_8)(Encoder, int, int, int, int) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и четыре 32-битных целых числа. Четыре целых числа представляют собой диапазон дробей. Первые два целых числа представляют наименьшую дробь в диапазоне, а оставшиеся два целых числа представляют собой наибольшую дробь в диапазоне. УстанавливаетValueType свойство to ValueTypeRationalRange , и устанавливает NumberOfValues свойство до 1. |
-| [EncoderParameter](encoderparameter#constructor_10)(Encoder, int[], int[], int[], int[]) | Инициализирует новый экземпляр[`EncoderParameter`](../encoderparameter)класс с указанным Encoder объект и четыре массива 32-битных целых чисел. Четыре массива представляют собой массив рациональных диапазонов. Рациональный диапазон — это набор всех дробей от минимального дробного значения до максимального дробного значения. УстанавливаетValueType собственность наValueTypeRationalRange , и устанавливаетNumberOfValues свойство на количество элементов in *numerator1* массив, который должен совпадать с количеством элементов в трех других массивах. |
+| [EncoderParameter](encoderparameter/#constructor)(Encoder, byte) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и одним беззнаковым 8‑битным целым числом. Устанавливает свойство ValueType в ValueTypeByte и свойство NumberOfValues в 1. |
+| [EncoderParameter](encoderparameter/#constructor_2)(Encoder, byte[]) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и массивом беззнаковых 8‑битных целых чисел. Устанавливает свойство ValueType в ValueTypeByte и свойство NumberOfValues в количество элементов массива. |
+| [EncoderParameter](encoderparameter/#constructor_11)(Encoder, long) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и одним 64‑битным целым числом. Устанавливает свойство ValueType в ValueTypeLong (32 бита) и свойство NumberOfValues в 1. |
+| [EncoderParameter](encoderparameter/#constructor_13)(Encoder, long[]) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и массивом 64‑битных целых чисел. Устанавливает свойство ValueType в ValueTypeLong (32‑бит) и свойство NumberOfValues в количество элементов массива. |
+| [EncoderParameter](encoderparameter/#constructor_4)(Encoder, short) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и одним 16‑битным целым числом. Устанавливает свойство ValueType в ValueTypeShort и свойство NumberOfValues в 1. |
+| [EncoderParameter](encoderparameter/#constructor_5)(Encoder, short[]) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и массивом 16‑битных целых чисел. Устанавливает свойство ValueType в ValueTypeShort и свойство NumberOfValues в количество элементов массива. |
+| [EncoderParameter](encoderparameter/#constructor_15)(Encoder, string) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и строкой символов. Строка преобразуется в нуль‑терминированную ASCII‑строку перед сохранением в объекте EncoderParameter. Устанавливает свойство ValueType в ValueTypeAscii и свойство NumberOfValues в длину ASCII‑строки, включая нулевой терминатор. |
+| [EncoderParameter](encoderparameter/#constructor_1)(Encoder, byte, bool) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и одним 8‑битным значением. Устанавливает свойство ValueType в ValueTypeUndefined или ValueTypeByte и свойство NumberOfValues в 1. |
+| [EncoderParameter](encoderparameter/#constructor_3)(Encoder, byte[], bool) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и массивом байтов. Устанавливает свойство ValueType в ValueTypeUndefined или ValueTypeByte и свойство NumberOfValues в количество элементов массива. |
+| [EncoderParameter](encoderparameter/#constructor_6)(Encoder, int, int) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и парой 32‑битных целых чисел. Пара целых чисел представляет собой дробь: первое число — числитель, второе — знаменатель. Устанавливает свойство ValueType в ValueTypeRational и свойство NumberOfValues в 1. |
+| [EncoderParameter](encoderparameter/#constructor_9)(Encoder, int[], int[]) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и двумя массивами 32‑разрядных целых чисел. Эти два массива представляют массив дробей. Устанавливает свойство ValueType в ValueTypeRational и устанавливает свойство NumberOfValues в количество элементов массива *numerator*, которое должно быть таким же, как количество элементов массива *denominator*. |
+| [EncoderParameter](encoderparameter/#constructor_12)(Encoder, long, long) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и парой 64‑разрядных целых чисел. Пара целых чисел представляет диапазон целых чисел, где первое число — наименьшее в диапазоне, а второе число — наибольшее в диапазоне. Устанавливает свойство ValueType в ValueTypeLongRange и устанавливает свойство NumberOfValues в 1. |
+| [EncoderParameter](encoderparameter/#constructor_14)(Encoder, long[], long[]) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и двумя массивами 64‑разрядных целых чисел. Эти два массива представляют массив диапазонов целых чисел. Устанавливает свойство ValueType в ValueTypeLongRange и устанавливает свойство NumberOfValues в количество элементов массива *rangebegin*, которое должно совпадать с количеством элементов массива *rangeend*. |
+| [EncoderParameter](encoderparameter/#constructor_7)(Encoder, int, int, int) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и тремя целыми числами, которые задают количество значений, тип данных значений и указатель на значения, хранящиеся в объекте EncoderParameter. |
+| [EncoderParameter](encoderparameter/#constructor_8)(Encoder, int, int, int, int) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и четырьмя 32‑разрядными целыми числами. Эти четыре числа представляют диапазон дробей. Первые два числа представляют наименьшую дробь в диапазоне, а оставшиеся два числа — наибольшую дробь в диапазоне. Устанавливает свойство ValueType в ValueTypeRationalRange и устанавливает свойство NumberOfValues в 1. |
+| [EncoderParameter](encoderparameter/#constructor_10)(Encoder, int[], int[], int[], int[]) | Инициализирует новый экземпляр класса `EncoderParameter` с указанным объектом Encoder и четырьмя массивами 32‑разрядных целых чисел. Эти четыре массива представляют массив рациональных диапазонов. Рациональный диапазон — это набор всех дробей от минимального дробного значения до максимального дробного значения. Устанавливает свойство ValueType в ValueTypeRationalRange и устанавливает свойство NumberOfValues в количество элементов массива *numerator1*, которое должно совпадать с количеством элементов остальных трёх массивов. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Encoder](../../system.drawing.imaging/encoderparameter/encoder) { get; set; } | Получает или задаетEncoder объект, связанный с этимEncoderParameter object. Encoder Объект инкапсулирует глобальный уникальный идентификатор (GUID), который определяет категорию (например,Quality ,ColorDepth , илиCompression ) параметра, хранящегося в этомEncoderParameter объект. |
-| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues) { get; } | Получает количество элементов в массиве значений, хранящихся в этомEncoderParameter объект. |
+| [Encoder](../../system.drawing.imaging/encoderparameter/encoder/) { get; set; } | Получает или задаёт объект Encoder, связанный с этим объектом EncoderParameter. Объект Encoder инкапсулирует глобальный уникальный идентификатор (GUID), который определяет категорию (например, Quality, ColorDepth или Compression) параметра, хранящегося в этом объекте EncoderParameter. |
+| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues/) { get; } | Получает количество элементов в массиве значений, хранящемся в этом объекте EncoderParameter. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameter/dispose)() | Освобождает все ресурсы, используемые этимEncoderParameter объект. |
+| [Dispose](../../system.drawing.imaging/encoderparameter/dispose/)() | Освобождает все ресурсы, используемые этим объектом EncoderParameter. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [System.Drawing.Imaging](../../system.drawing.imaging)
-* сборка [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
