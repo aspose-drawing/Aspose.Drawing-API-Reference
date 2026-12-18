@@ -1,50 +1,50 @@
 ---
-title: MetafileHeader
-second_title: Aspose.Drawing for .NET API Referansı
-description: İlişkili birMetafile . Devralınamaz.
+title: "Sınıf MetafileHeader"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Imaging.MetafileHeader sınıfı. İlişkili bir Metafile'in özniteliklerini içerir. Kalıtılamaz"
 type: docs
-weight: 820
+weight: 810
 url: /tr/net/system.drawing.imaging/metafileheader/
 ---
 ## MetafileHeader class
 
-İlişkili birMetafile . Devralınamaz.
+İlişkili bir Metafile'ın özniteliklerini içerir. Kalıtılamaz.
 
 ```csharp
 public sealed class MetafileHeader
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Bounds](../../system.drawing.imaging/metafileheader/bounds) { get; } | [`Rectangle`](../../system.drawing/rectangle) ilişkili olanı sınırlayan[`Metafile`](../metafile) . |
-| [DpiX](../../system.drawing.imaging/metafileheader/dpix) { get; } | İlişkili görüntünün yatay çözünürlüğünü inç başına nokta olarak alır.[`Metafile`](../metafile) . |
-| [DpiY](../../system.drawing.imaging/metafileheader/dpiy) { get; } | İlişkili görüntünün dikey çözünürlüğünü inç başına nokta olarak alır.[`Metafile`](../metafile) . |
-| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize) { get; } | Gelişmiş meta dosyası artı başlık dosyasının bayt cinsinden boyutunu alır. |
-| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix) { get; } | İlişkili öğenin inç başına nokta cinsinden mantıksal yatay çözünürlüğünü alır.[`Metafile`](../metafile) . |
-| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy) { get; } | İlişkili görüntünün mantıksal dikey çözünürlüğünü inç başına nokta cinsinden alır.[`Metafile`](../metafile) . |
-| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize) { get; } | İlişkili dosyanın bayt cinsinden boyutunu alır.[`Metafile`](../metafile) . |
-| [Type](../../system.drawing.imaging/metafileheader/type) { get; } | İlişkili olanın türünü alır[`Metafile`](../metafile) |
-| [Version](../../system.drawing.imaging/metafileheader/version) { get; } | İlişkili olanın sürüm numarasını alır.[`Metafile`](../metafile) . |
-| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader) { get; } | İlişkili dosya için Windows meta dosyası (WMF) başlık dosyasını alır.[`Metafile`](../metafile) . |
+| [Bounds](../../system.drawing.imaging/metafileheader/bounds/) { get; } | İlişkili [`Metafile`](../metafile/)i sınırlayan bir [`Rectangle`](../../system.drawing/rectangle/) alır. |
+| [DpiX](../../system.drawing.imaging/metafileheader/dpix/) { get; } | İlişkili [`Metafile`](../metafile/)in inç başına nokta (dpi) cinsinden yatay çözünürlüğünü alır. |
+| [DpiY](../../system.drawing.imaging/metafileheader/dpiy/) { get; } | İlişkili [`Metafile`](../metafile/)in inç başına nokta (dpi) cinsinden dikey çözünürlüğünü alır. |
+| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize/) { get; } | Gelişmiş metafilenin ve başlık dosyasının bayt cinsinden boyutunu alır. |
+| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix/) { get; } | İlişkili [`Metafile`](../metafile/)in inç başına nokta (dpi) cinsinden mantıksal yatay çözünürlüğünü alır. |
+| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy/) { get; } | İlişkili [`Metafile`](../metafile/)in inç başına nokta (dpi) cinsinden mantıksal dikey çözünürlüğünü alır. |
+| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize/) { get; } | İlişkili [`Metafile`](../metafile/)in bayt cinsinden boyutunu alır. |
+| [Type](../../system.drawing.imaging/metafileheader/type/) { get; } | İlişkili [`Metafile`](../metafile/)in türünü alır |
+| [Version](../../system.drawing.imaging/metafileheader/version/) { get; } | İlişkili [`Metafile`](../metafile/)in sürüm numarasını alır. |
+| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader/) { get; } | İlişkili [`Metafile`](../metafile/) için Windows metafile (WMF) başlık dosyasını alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay)() | İlişkili olup olmadığını gösteren bir değer döndürür.[`Metafile`](../metafile) cihaza bağlıdır. |
-| [IsEmf](../../system.drawing.imaging/metafileheader/isemf)() | İlişkili olup olmadığını gösteren bir değer döndürür.[`Metafile`](../metafile) Windows geliştirilmiş meta dosyası biçimindedir. |
-| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus)() | İlişkili olup olmadığını gösteren bir değer döndürür.[`Metafile`](../metafile) , Windows geliştirilmiş meta dosyası biçiminde veya Windows geliştirilmiş meta dosyası artı biçimindedir. |
-| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus)() | İlişkili olup olmadığını gösteren bir değer döndürür.[`Metafile`](../metafile) , Windows geliştirilmiş meta dosyası artı biçimindedir. |
-| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual)() | İlişkili olup olmadığını gösteren bir değer döndürür.[`Metafile`](../metafile) Dual geliştirilmiş meta dosyası biçimindedir. Bu biçim, hem geliştirilmiş hem de geliştirilmiş artı biçimini destekler. |
-| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly)() | İlişkili olup olmadığını gösteren bir değer döndürür.[`Metafile`](../metafile) yalnızca Windows geliştirilmiş meta dosyası artı biçimini destekler . |
-| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf)() | İlişkili olup olmadığını gösteren bir değer döndürür.[`Metafile`](../metafile) Windows meta dosyası biçimindedir. |
-| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable)() | İlişkili olup olmadığını gösteren bir değer döndürür.[`Metafile`](../metafile)Windows yerleştirilebilir meta dosyası biçimindedir. |
+| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay/)() | İlişkili [`Metafile`](../metafile/)in cihaz bağımlı olup olmadığını gösteren bir değer döndürür. |
+| [IsEmf](../../system.drawing.imaging/metafileheader/isemf/)() | İlişkili [`Metafile`](../metafile/)in Windows geliştirilmiş metafile formatında olup olmadığını gösteren bir değer döndürür. |
+| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus/)() | İlgili [`Metafile`](../metafile/) öğesinin Windows geliştirilmiş metafile biçiminde mi yoksa Windows geliştirilmiş metafile plus biçiminde mi olduğunu gösteren bir değer döndürür. |
+| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus/)() | İlgili [`Metafile`](../metafile/) öğesinin Windows geliştirilmiş metafile plus biçiminde olup olmadığını gösteren bir değer döndürür. |
+| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual/)() | İlgili [`Metafile`](../metafile/) öğesinin Çift geliştirilmiş metafile biçiminde olup olmadığını gösteren bir değer döndürür. Bu biçim, hem geliştirilmiş hem de geliştirilmiş plus biçimini destekler. |
+| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly/)() | İlgili [`Metafile`](../metafile/) öğesinin yalnızca Windows geliştirilmiş metafile plus biçimini destekleyip desteklemediğini gösteren bir değer döndürür. |
+| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf/)() | İlgili [`Metafile`](../metafile/) öğesinin Windows metafile biçiminde olup olmadığını gösteren bir değer döndürür. |
+| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable/)() | İlgili [`Metafile`](../metafile/) öğesinin Windows taşınabilir metafile biçiminde olup olmadığını gösteren bir değer döndürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing.Imaging](../../system.drawing.imaging)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

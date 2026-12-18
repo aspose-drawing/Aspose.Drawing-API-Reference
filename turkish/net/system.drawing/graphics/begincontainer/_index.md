@@ -1,86 +1,86 @@
 ---
-title: BeginContainer
-second_title: Aspose.Drawing for .NET API Referansı
-description: Bunun geçerli durumuyla bir grafik kapsayıcısını kaydederGraphics ve yeni bir grafik kapsayıcısı açar ve kullanır.
+title: "Graphics.BeginContainer"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Graphics yöntemi. Bu Graphics'in mevcut durumuyla bir grafik konteyneri kaydeder ve yeni bir grafik konteyneri açar ve kullanır."
 type: docs
 weight: 220
 url: /tr/net/system.drawing/graphics/begincontainer/
 ---
 ## BeginContainer() {#begincontainer}
 
-Bunun geçerli durumuyla bir grafik kapsayıcısını kaydederGraphics ve yeni bir grafik kapsayıcısı açar ve kullanır.
+Bu Graphics'in mevcut durumu ile bir grafik konteyneri kaydeder ve yeni bir grafik konteyneri açar ve kullanır.
 
 ```csharp
 public GraphicsContainer BeginContainer()
 ```
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birGraphicsContainer bu durumu temsil edenGraphics yöntem çağrısı sırasında.
+Bu yöntem, çağrı anındaki bu Graphics'in durumunu temsil eden bir GraphicsContainer döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(Rectangle, Rectangle, GraphicsUnit) {#begincontainer_1}
 
-Bunun geçerli durumuyla bir grafik kapsayıcısını kaydederGraphics ve belirtilen ölçek dönüşümüne sahip yeni bir grafik kapsayıcısını açar ve kullanır.
+Bu Graphics'in mevcut durumu ile bir grafik konteyneri kaydeder ve belirtilen ölçek dönüşümüyle yeni bir grafik konteyneri açar ve kullanır.
 
 ```csharp
 public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, GraphicsUnit unit)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dstrect | Rectangle | Rectangle srcect parametresiyle birlikte kap için bir ölçek dönüşümünü belirten yapı. |
-| srcrect | Rectangle | Rectangle dstrect parametresiyle birlikte kap için bir ölçek dönüşümünü belirten yapı. |
-| unit | GraphicsUnit | ÜyesiGraphicsUnit kapsayıcı için ölçü birimini belirten numaralandırma. |
+| dstrect | Dikdörtgen | srcrect parametresiyle birlikte konteyner için bir ölçek dönüşümünü belirten Rectangle yapısı. |
+| srcrect | Dikdörtgen | dstrect parametresiyle birlikte konteyner için bir ölçek dönüşümünü belirten Rectangle yapısı. |
+| birim | GraphicsUnit | Konteyner için ölçü birimini belirten GraphicsUnit sayımının üyesi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birGraphicsContainer bu durumu temsil edenGraphics yöntem çağrısı sırasında.
+Bu yöntem, çağrı anındaki bu Graphics'in durumunu temsil eden bir GraphicsContainer döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* struct [Rectangle](../../rectangle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* struct [Rectangle](../../rectangle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(RectangleF, RectangleF, GraphicsUnit) {#begincontainer_2}
 
-Bunun geçerli durumuyla bir grafik kapsayıcısını kaydederGraphics ve belirtilen ölçek dönüşümüne sahip yeni bir grafik kapsayıcısını açar ve kullanır.
+Bu Graphics'in mevcut durumu ile bir grafik konteyneri kaydeder ve belirtilen ölçek dönüşümüyle yeni bir grafik konteyneri açar ve kullanır.
 
 ```csharp
 public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, GraphicsUnit unit)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| dstrect | RectangleF | RectangleF srcect parametresiyle birlikte kap için bir ölçek dönüşümünü belirten yapı. |
-| srcrect | RectangleF | RectangleF dstrect parametresiyle birlikte kap için bir ölçek dönüşümünü belirten yapı. |
-| unit | GraphicsUnit | ÜyesiGraphicsUnit kapsayıcı için ölçü birimini belirten numaralandırma. |
+| dstrect | RectangleF | Konteyner için ölçek dönüşümünü belirten, srcrect parametresiyle birlikte kullanılan RectangleF yapısı. |
+| srcrect | RectangleF | Konteyner için ölçek dönüşümünü belirten, dstrect parametresiyle birlikte kullanılan RectangleF yapısı. |
+| birim | GraphicsUnit | Konteyner için ölçü birimini belirten GraphicsUnit sayımının üyesi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birGraphicsContainer bu durumu temsil edenGraphics yöntem çağrısı sırasında.
+Bu yöntem, çağrı anındaki bu Graphics'in durumunu temsil eden bir GraphicsContainer döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* struct [RectangleF](../../rectanglef)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* struct [RectangleF](../../rectanglef/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

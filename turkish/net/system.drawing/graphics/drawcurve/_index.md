@@ -1,178 +1,178 @@
 ---
-title: DrawCurve
-second_title: Aspose.Drawing for .NET API Referansı
-description: Belirtilen bir dizi aracılığıyla bir ana eğri çizgi çizer.PointF yapılar.
+title: "Graphics.DrawCurve"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Graphics yöntemi. Belirtilen PointF yapı dizisi üzerinden bir kardinal spline çizer."
 type: docs
 weight: 300
 url: /tr/net/system.drawing/graphics/drawcurve/
 ---
 ## DrawCurve(Pen, PointF[]) {#drawcurve}
 
-Belirtilen bir dizi aracılığıyla bir ana eğri çizgi çizer.PointF yapılar.
+Belirtilen PointF yapıları dizisi üzerinden bir kardinal spline çizer.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | Pen eğrinin rengini, genişliğini ve stilini belirler. |
-| points | PointF[] | dizisiPointF spline'ı tanımlayan yapılar. |
+| pen | Pen | Eğrinin rengini, genişliğini ve stilini belirleyen Pen. |
+| noktalar | PointF[] | Spline'i tanımlayan PointF yapı dizisi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[]) {#drawcurve_4}
 
-Belirtilen bir dizi aracılığıyla bir ana eğri çizgi çizer.Point yapılar.
+Belirtilen Point yapıları dizisi üzerinden bir kardinal spline çizer.
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | Pen eğrinin rengini, genişliğini ve stilini belirler. |
-| points | Point[] | dizisiPoint spline'ı tanımlayan yapılar. |
+| pen | Pen | Eğrinin rengini, genişliğini ve stilini belirleyen Pen. |
+| noktalar | Point[] | Spline'i tanımlayan Point yapı dizisi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], float) {#drawcurve_6}
 
-Belirtilen bir dizi aracılığıyla bir ana eğri çizgi çizer.Point belirli bir gerilimi kullanan yapılar.
+Belirtilen bir gerilim kullanarak, belirtilen Point yapıları dizisi üzerinden bir kardinal spline çizer.
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, float tension)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | Pen eğrinin rengini, genişliğini ve stilini belirler. |
-| points | Point[] | dizisiPoint spline'ı tanımlayan yapılar. |
-| tension | Single | Eğrinin gerilimini belirten 0.0F'ye eşit veya daha büyük değer. |
+| pen | Pen | Eğrinin rengini, genişliğini ve stilini belirleyen Pen. |
+| noktalar | Point[] | Spline'i tanımlayan Point yapı dizisi. |
+| tension | Single | Eğrinin gerilimini belirten, 0.0F değerine eşit veya daha büyük bir değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int) {#drawcurve_1}
 
-Belirtilen bir dizi aracılığıyla bir ana eğri çizgi çizer.PointF Belirli bir gerilim kullanan yapılar. Çizim, dizinin başından itibaren ofset ile başlar.
+Belirtilen bir gerilim kullanarak, belirtilen PointF yapıları dizisi üzerinden bir kardinal spline çizer. Çizim, dizinin başından bir kayma ile başlar.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | Pen eğrinin rengini, genişliğini ve stilini belirler. |
-| points | PointF[] | dizisiPointF spline'ı tanımlayan yapılar. |
-| offset | Int32 | Nokta parametresi dizisindeki ilk öğeden eğrideki başlangıç noktasına kadar ofset. |
-| numberOfSegments | Int32 | Başlangıç noktasından sonra eğriye dahil edilecek segment sayısı. |
+| pen | Pen | Eğrinin rengini, genişliğini ve stilini belirleyen Pen. |
+| noktalar | PointF[] | Spline'i tanımlayan PointF yapı dizisi. |
+| offset | Int32 | points parametresinin dizi içindeki ilk elemanından eğrinin başlangıç noktasına olan offset. |
+| numberOfSegments | Int32 | Eğrinin başlangıç noktasından sonraki dahil edilecek segment sayısı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], int, int, float) {#drawcurve_2}
 
-Belirtilen bir dizi aracılığıyla bir ana eğri çizgi çizer.PointF Belirli bir gerilim kullanan yapılar. Çizim, dizinin başından itibaren ofset ile başlar.
+Belirtilen bir gerilim kullanarak, belirtilen PointF yapıları dizisi üzerinden bir kardinal spline çizer. Çizim, dizinin başından bir kayma ile başlar.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments, float tension)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | Pen eğrinin rengini, genişliğini ve stilini belirler. |
-| points | PointF[] | dizisiPointF spline'ı tanımlayan yapılar. |
-| offset | Int32 | Nokta parametresi dizisindeki ilk öğeden eğrideki başlangıç noktasına kadar ofset. |
-| numberOfSegments | Int32 | Başlangıç noktasından sonra eğriye dahil edilecek segment sayısı. |
-| tension | Single | Eğrinin gerilimini belirten 0.0F'ye eşit veya daha büyük değer. |
+| pen | Pen | Eğrinin rengini, genişliğini ve stilini belirleyen Pen. |
+| noktalar | PointF[] | Spline'i tanımlayan PointF yapı dizisi. |
+| offset | Int32 | points parametresinin dizi içindeki ilk elemanından eğrinin başlangıç noktasına olan offset. |
+| numberOfSegments | Int32 | Eğrinin başlangıç noktasından sonraki dahil edilecek segment sayısı. |
+| tension | Single | Eğrinin gerilimini belirten, 0.0F değerine eşit veya daha büyük bir değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, Point[], int, int, float) {#drawcurve_5}
 
-Belirtilen bir dizi aracılığıyla bir ana eğri çizgi çizer.Point Belirli bir gerilim kullanan yapılar. Çizim, dizinin başından itibaren ofset ile başlar.
+Belirtilen bir gerilim kullanarak, belirtilen Point yapıları dizisi üzerinden bir kardinal spline çizer. Çizim, dizinin başından bir kayma ile başlar.
 
 ```csharp
 public void DrawCurve(Pen pen, Point[] points, int offset, int numberOfSegments, float tension)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | Pen eğrinin rengini, genişliğini ve stilini belirler. |
-| points | Point[] | dizisiPoint spline'ı tanımlayan yapılar. |
-| offset | Int32 | Nokta parametresi dizisindeki ilk öğeden eğrideki başlangıç noktasına kadar ofset. |
-| numberOfSegments | Int32 | Başlangıç noktasından sonra eğriye dahil edilecek segment sayısı. |
-| tension | Single | Eğrinin gerilimini belirten 0.0F'ye eşit veya daha büyük değer. |
+| pen | Pen | Eğrinin rengini, genişliğini ve stilini belirleyen Pen. |
+| noktalar | Point[] | Spline'i tanımlayan Point yapı dizisi. |
+| offset | Int32 | points parametresinin dizi içindeki ilk elemanından eğrinin başlangıç noktasına olan offset. |
+| numberOfSegments | Int32 | Eğrinin başlangıç noktasından sonraki dahil edilecek segment sayısı. |
+| tension | Single | Eğrinin gerilimini belirten, 0.0F değerine eşit veya daha büyük bir değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawCurve(Pen, PointF[], float) {#drawcurve_3}
 
-Belirtilen bir dizi aracılığıyla bir ana eğri çizgi çizer.PointF belirli bir gerilimi kullanan yapılar.
+Belirtilen bir gerilim kullanarak, belirtilen PointF yapıları dizisi üzerinden bir kardinal spline çizer.
 
 ```csharp
 public void DrawCurve(Pen pen, PointF[] points, float tension)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | Pen eğrinin rengini, genişliğini ve stilini belirler. |
-| points | PointF[] | dizisiPointF spline'ı tanımlayan yapılar. |
-| tension | Single | Eğrinin gerilimini belirten 0.0F'ye eşit veya daha büyük değer. |
+| pen | Pen | Eğrinin rengini, genişliğini ve stilini belirleyen Pen. |
+| noktalar | PointF[] | Spline'i tanımlayan PointF yapı dizisi. |
+| tension | Single | Eğrinin gerilimini belirten, 0.0F değerine eşit veya daha büyük bir değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

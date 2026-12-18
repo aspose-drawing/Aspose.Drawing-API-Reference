@@ -1,65 +1,65 @@
 ---
-title: Size
-second_title: Aspose.Drawing for .NET API Referansı
-description: Tipik olarak bir dikdörtgenin genişliği ve yüksekliği olan sıralı bir tamsayı çiftini saklar.
+title: "Yapı Size"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Size yapısı. Genellikle bir dikdörtgenin genişliği ve yüksekliği olan sıralı bir tamsayı çifti saklar."
 type: docs
-weight: 1080
+weight: 1040
 url: /tr/net/system.drawing/size/
 ---
 ## Size structure
 
-Tipik olarak bir dikdörtgenin genişliği ve yüksekliği olan sıralı bir tamsayı çiftini saklar.
+Genellikle bir dikdörtgenin genişliği ve yüksekliği olan tamsayılardan oluşan sıralı bir çifti depolar.
 
 ```csharp
 public struct Size : IEquatable<Size>
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Size](size#constructor_1)(Point) | Yeni bir örneğini başlatır[`Size`](../size) belirtilen yapıdanPoint . |
-| [Size](size#constructor)(int, int) | Yeni bir örneğini başlatır[`Size`](../size) belirtilen boyutlardan yapı. |
+| [Size](size/#constructor_1)(Point) | `Size` yapısının yeni bir örneğini belirtilen Nokta'dan başlatır. |
+| [Size](size/#constructor)(int, int) | `Size` yapısının yeni bir örneğini belirtilen boyutlardan başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Height](../../system.drawing/size/height) { get; set; } | Bunun dikey bileşenini alır veya ayarlarSize . |
-| [IsEmpty](../../system.drawing/size/isempty) { get; } | Bunun olup olmadığını gösteren bir değer alır.Size 0. genişlik ve yüksekliğe sahiptir |
-| [Width](../../system.drawing/size/width) { get; set; } | Bunun yatay bileşenini alır veya ayarlarSize . |
+| [Height](../../system.drawing/size/height/) { get; set; } | Bu Size'ın dikey bileşenini alır veya ayarlar. |
+| [IsEmpty](../../system.drawing/size/isempty/) { get; } | Bu Size'ın genişlik ve yüksekliğinin 0 olup olmadığını gösteren bir değer alır. |
+| [Width](../../system.drawing/size/width/) { get; set; } | Bu Size'ın yatay bileşenini alır veya ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Add](../../system.drawing/size/add)(Size, Size) | Birinin genişliğini ve yüksekliğini eklerSize diğerinin genişliğine ve yüksekliğine göre yapıSize yapı. |
-| static [Ceiling](../../system.drawing/size/ceiling)(SizeF) | Belirtileni dönüştürürSizeF bir yapıyaSize değerlerin değerini yuvarlayarak yapıSize sonraki daha yüksek tamsayı değerlerine yapı. |
-| static [Round](../../system.drawing/size/round)(SizeF) | Belirtileni dönüştürürSizeF bir yapıyaSize yapı değerlerini yuvarlayarakSizeF en yakın tamsayı değerlerine yapı. |
-| static [Subtract](../../system.drawing/size/subtract)(Size, Size) | Birinin genişliğini ve yüksekliğini çıkarırSize başka bir genişlik ve yükseklikten yapıSize yapı. |
-| static [Truncate](../../system.drawing/size/truncate)(SizeF) | Belirtileni dönüştürürSizeF bir yapıyaSize yapı değerlerini kısaltarakSizeF sonraki düşük tamsayı değerlerine yapı. |
-| override [Equals](../../system.drawing/size/equals#equals_1)(object) | Belirtilen nesnenin bir nesne olup olmadığını test eder.Size bununla aynı boyutlara sahipSize . |
-| [Equals](../../system.drawing/size/equals#equals)(Size) | Diğer olup olmadığını test eder[`Size`](../size) yapı bununla aynı boyuta sahip[`Size`](../size) yapı. |
-| override [GetHashCode](../../system.drawing/size/gethashcode)() | Bunun için bir karma kod döndürürSize yapı. |
-| override [ToString](../../system.drawing/size/tostring)() | Bunun özniteliklerini dönüştürür[`Size`](../size) insan tarafından okunabilir bir dizeye. |
-| [operator +](../../system.drawing/size/op_addition) | Birinin genişliğini ve yüksekliğini eklerSize diğerinin genişliğine ve yüksekliğine göre yapıSize yapı. |
-| [operator /](../../system.drawing/size/op_division#op_division) | Bölmeler[`Size`](../size) tarafındanInt32 üreten[`Size`](../size) . (2 operators) |
-| [operator ==](../../system.drawing/size/op_equality) | İki tane olup olmadığını test eder.Size yapılar eşittir. |
-| [explicit operator](../../system.drawing/size/op_explicit) | Belirtileni dönüştürürSize birPoint . |
-| [implicit operator](../../system.drawing/size/op_implicit) | Belirtileni dönüştürürSize birSizeF . |
-| [operator !=](../../system.drawing/size/op_inequality) | İki tane olup olmadığını test eder.Size yapılar farklıdır. |
-| [operator *](../../system.drawing/size/op_multiply#op_multiply) | a ile çarpar[`Size`](../size) tarafındanInt32 üreten[`Size`](../size) . (4 operators) |
-| [operator -](../../system.drawing/size/op_subtraction) | Birinin genişliğini ve yüksekliğini çıkarırSize başka bir genişlik ve yükseklikten yapıSize yapı. |
+| static [Add](../../system.drawing/size/add/)(Size, Size) | Bir Size yapısının genişlik ve yüksekliğini başka bir Size yapısının genişlik ve yüksekliğine ekler. |
+| static [Ceiling](../../system.drawing/size/ceiling/)(SizeF) | Belirtilen SizeF yapısını, Size yapısının değerlerini bir sonraki daha yüksek tam sayıya yuvarlayarak Size yapısına dönüştürür. |
+| static [Round](../../system.drawing/size/round/)(SizeF) | Belirtilen SizeF yapısını, SizeF yapısının değerlerini en yakın tam sayıya yuvarlayarak Size yapısına dönüştürür. |
+| static [Subtract](../../system.drawing/size/subtract/)(Size, Size) | Bir Size yapısının genişlik ve yüksekliğini, başka bir Size yapısının genişlik ve yüksekliğinden çıkarır. |
+| static [Truncate](../../system.drawing/size/truncate/)(SizeF) | Belirtilen SizeF yapısını, SizeF yapısının değerlerini bir sonraki daha düşük tam sayıya kırparak Size yapısına dönüştürür. |
+| override [Equals](../../system.drawing/size/equals/#equals_1)(object) | Belirtilen nesnenin, bu Size ile aynı boyutlara sahip bir Size olup olmadığını test eder. |
+| [Equals](../../system.drawing/size/equals/#equals)(Size) | Diğer `Size` yapısının bu `Size` yapısıyla aynı boyuta sahip olup olmadığını test eder. |
+| override [GetHashCode](../../system.drawing/size/gethashcode/)() | Bu Size yapısı için bir karma kodu döndürür. |
+| override [ToString](../../system.drawing/size/tostring/)() | Bu `Size` nesnesinin özelliklerini insan tarafından okunabilir bir dizeye dönüştürür. |
+| [operator +](../../system.drawing/size/op_addition/) | Bir Size yapısının genişlik ve yüksekliğini başka bir Size yapısının genişlik ve yüksekliğine ekler. |
+| [operator /](../../system.drawing/size/op_division/#op_division) | `Size` değerini bir Int32 ile bölerek `Size` üretir. (2 operatör) |
+| [operator ==](../../system.drawing/size/op_equality/) | İki Size yapısının eşit olup olmadığını test eder. |
+| [explicit operator](../../system.drawing/size/op_explicit/) | Belirtilen Size değerini bir Point'e dönüştürür. |
+| [implicit operator](../../system.drawing/size/op_implicit/) | Belirtilen Size değerini bir SizeF'e dönüştürür. |
+| [operator !=](../../system.drawing/size/op_inequality/) | İki Size yapısının farklı olup olmadığını test eder. |
+| [operator *](../../system.drawing/size/op_multiply/#op_multiply) | `Size` değerini bir Int32 ile çarparak `Size` üretir. (4 operatör) |
+| [operator -](../../system.drawing/size/op_subtraction/) | Bir Size yapısının genişlik ve yüksekliğini, başka bir Size yapısının genişlik ve yüksekliğinden çıkarır. |
 
 ## Alanlar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/size/empty) | Size sahip bir yapıya sahipHeight veWidth 0. değeri |
+| static readonly [Empty](../../system.drawing/size/empty/) | Yükseklik ve Genişlik değeri 0 olan bir Size yapısı alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing](../../system.drawing)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

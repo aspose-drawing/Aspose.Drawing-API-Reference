@@ -1,59 +1,59 @@
 ---
-title: PointF
-second_title: Aspose.Drawing for .NET API Referansı
-description: İki boyutlu bir düzlemde bir noktayı tanımlayan sıralı bir kayan nokta x ve y koordinatları çiftini temsil eder.
+title: "Yapı PointF"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.PointF yapısı. İki boyutlu bir düzlemde bir noktayı tanımlayan, kayan noktalı x ve y koordinatlarından oluşan sıralı bir çift temsil eder."
 type: docs
-weight: 940
+weight: 910
 url: /tr/net/system.drawing/pointf/
 ---
 ## PointF structure
 
-İki boyutlu bir düzlemde bir noktayı tanımlayan sıralı bir kayan nokta x ve y koordinatları çiftini temsil eder.
+İki boyutlu bir düzlemde bir noktayı tanımlayan kayan noktalı x ve y koordinatlarından oluşan sıralı bir çifti temsil eder.
 
 ```csharp
 public struct PointF : IEquatable<PointF>
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [PointF](pointf)(float, float) | Belirtilen koordinatlarla PointF yapısının yeni bir örneğini başlatır. |
+| [PointF](pointf/)(float, float) | Belirtilen koordinatlarla yeni bir PointF yapısı örneği başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [IsEmpty](../../system.drawing/pointf/isempty) { get; } | Bunun olup olmadığını gösteren bir değer alır.PointF boş. |
-| [X](../../system.drawing/pointf/x) { get; set; } | Bu Noktanın x koordinatını alır veya ayarlarF. |
-| [Y](../../system.drawing/pointf/y) { get; set; } | Bu Noktanın y koordinatını alır veya ayarlarF. |
+| [IsEmpty](../../system.drawing/pointf/isempty/) { get; } | Bu PointF'nin boş olup olmadığını gösteren bir değer alır. |
+| [X](../../system.drawing/pointf/x/) { get; set; } | Bu PointF'nin x koordinatını alır veya ayarlar. |
+| [Y](../../system.drawing/pointf/y/) { get; set; } | Bu PointF'nin y koordinatını alır veya ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Add](../../system.drawing/pointf/add#add)(PointF, Size) | Belirli bir metni çevirirPointF belirtilen birSizeF . |
-| static [Add](../../system.drawing/pointf/add#add_1)(PointF, SizeF) | Belirli bir metni çevirirPointF belirtilen birSizeF . |
-| static [Subtract](../../system.drawing/pointf/subtract#subtract)(PointF, Size) | Bir çevirir[`PointF`](../pointf) verilen bir olumsuz tarafından[`Size`](../size) . |
-| static [Subtract](../../system.drawing/pointf/subtract#subtract_1)(PointF, SizeF) | Bir çevirir[`PointF`](../pointf) verilen bir olumsuz tarafından[`Size`](../size) . |
-| override [Equals](../../system.drawing/pointf/equals#equals_1)(object) | Bunun olup olmadığını belirtirPointF belirtilen koordinatlarla aynı koordinatları içerirObject . |
-| [Equals](../../system.drawing/pointf/equals#equals)(PointF) | Diğer olup olmadığını test eder[`PointF`](../pointf) yapı bununla aynı konuma sahiptir[`PointF`](../pointf) yapı. |
-| override [GetHashCode](../../system.drawing/pointf/gethashcode)() | Bu örnek için bir karma kod döndürür. |
-| override [ToString](../../system.drawing/pointf/tostring)() | Bunun özniteliklerini dönüştürür[`PointF`](../pointf) insan tarafından okunabilir bir dizeye. |
-| [operator +](../../system.drawing/pointf/op_addition#op_addition) | Bir çevirir[`PointF`](../pointf) verilen tarafından[`Size`](../size) . (2 operators) |
-| [operator ==](../../system.drawing/pointf/op_equality) | İkisini karşılaştırırPointF Structures. Sonuç, değerlerinin olup olmadığını belirtir.X veY ikisinden property PointF yapılar eşittir. |
-| [operator !=](../../system.drawing/pointf/op_inequality) | Belirtilen noktaların koordinatlarının eşit olup olmadığını belirler. |
-| [operator -](../../system.drawing/pointf/op_subtraction#op_subtraction) | Bir çevirir[`PointF`](../pointf) verilen bir olumsuz tarafından[`Size`](../size) . (2 operators) |
+| static [Add](../../system.drawing/pointf/add/#add)(PointF, Size) | Verilen PointF'yi belirtilen SizeF ile çevirir. |
+| static [Add](../../system.drawing/pointf/add/#add_1)(PointF, SizeF) | Verilen PointF'yi belirtilen SizeF ile çevirir. |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract)(PointF, Size) | Verilen [`Size`](../size/) negatifine göre bir `PointF`'yi çevirir. |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract_1)(PointF, SizeF) | Verilen [`Size`](../size/) negatifine göre bir `PointF`'yi çevirir. |
+| override [Equals](../../system.drawing/pointf/equals/#equals_1)(object) | Bu PointF'nin belirtilen Nesne ile aynı koordinatları içerip içermediğini belirtir. |
+| [Equals](../../system.drawing/pointf/equals/#equals)(PointF) | Diğer `PointF` yapısının bu `PointF` yapısının aynı konumda olup olmadığını test eder. |
+| override [GetHashCode](../../system.drawing/pointf/gethashcode/)() | Bu örnek için bir hash kodu döndürür. |
+| override [ToString](../../system.drawing/pointf/tostring/)() | Bu `PointF`'nin özniteliklerini insan tarafından okunabilir bir dizeye dönüştürür. |
+| [operator +](../../system.drawing/pointf/op_addition/#op_addition) | Verilen bir [`Size`](../size/) ile bir `PointF`'yi çevirir. (2 operatör) |
+| [operator ==](../../system.drawing/pointf/op_equality/) | İki PointF yapısını karşılaştırır. Sonuç, iki PointF yapısının X ve Y özellik değerlerinin eşit olup olmadığını belirtir. |
+| [operator !=](../../system.drawing/pointf/op_inequality/) | Belirtilen noktaların koordinatlarının eşit olmamış olup olmadığını belirler. |
+| [operator -](../../system.drawing/pointf/op_subtraction/#op_subtraction) | Verilen bir [`Size`](../size/) negatif değeriyle bir `PointF`'yi çevirir. (2 operatör) |
 
 ## Alanlar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/pointf/empty) | Yeni bir örneğini temsil ederPointF üye verilerinin bulunduğu sınıf başlatılmamış olarak bırakıldı. |
+| static readonly [Empty](../../system.drawing/pointf/empty/) | Üye verileri başlatılmamış şekilde PointF sınıfının yeni bir örneğini temsil eder. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing](../../system.drawing)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,144 +1,144 @@
 ---
-title: GraphicsPath
-second_title: Aspose.Drawing for .NET API Referansı
-description: FillMode Alternate değeriyle GraphicsPath sınıfının yeni bir örneğini başlatır.
+title: "GraphicsPath.GraphicsPath"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "GraphicsPath yapıcı. GraphicsPath sınıfının yeni bir örneğini Alternatif bir FillMode değeriyle başlatır."
 type: docs
 weight: 10
 url: /tr/net/system.drawing.drawing2d/graphicspath/graphicspath/
 ---
 ## GraphicsPath() {#constructor}
 
-FillMode Alternate değeriyle GraphicsPath sınıfının yeni bir örneğini başlatır.
+GraphicsPath sınıfının yeni bir örneğini Alternate değerine sahip FillMode ile başlatır.
 
 ```csharp
 public GraphicsPath()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(FillMode) {#constructor_1}
 
-Yeni bir örneğini başlatır[`GraphicsPath`](../../graphicspath)Belirtilen ile sınıfFillMode numaralandırma.
+Belirtilen FillMode enum'ı ile [`GraphicsPath`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public GraphicsPath(FillMode fillMode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fillMode | FillMode | buFillMode Bunun internal öğesinin nasıl olacağını belirleyen numaralandırmaGraphicsPath dolduruldu. |
+| fillMode | FillMode | Bu GraphicsPath'in içinin nasıl doldurulacağını belirleyen FillMode enum'ı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[]) {#constructor_2}
 
-Yeni bir örneğini başlatır[`GraphicsPath`](../../graphicspath) belirtilen sınıf[`PathPointType`](../../pathpointtype) vePointF diziler.
+Belirtilen [`PathPointType`](../../pathpointtype/) ve PointF dizileriyle [`GraphicsPath`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pts | PointF[] | bir diziPointF bunu oluşturan noktaların koordinatlarını tanımlayan yapılar[`GraphicsPath`](../../graphicspath). |
-| types | Byte[] | bir dizi[`PathPointType`](../../pathpointtype) içindeki her bir karşılık gelen noktanın türünü belirten numaralandırma elemanları*pts* dizi. |
+| pts | PointF[] | Bu [`GraphicsPath`](../) öğesini oluşturan noktaların koordinatlarını tanımlayan PointF yapılarının bir dizisi. |
+| types | Byte[] | *pts* dizisindeki her karşılık gelen noktanın tipini belirten [`PathPointType`](../../pathpointtype/) enum öğelerinin bir dizisi. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem aslında hiçbir şey yapmaz. Yalnızca System.Drawing API. ile uyumluluk içindir.
+Bu yöntem aslında hiçbir şey yapmaz. Sadece System.Drawing API ile uyumluluk sağlamak için vardır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[]) {#constructor_4}
 
-Yeni bir örneğini başlatır[`GraphicsPath`](../../graphicspath) belirtilen sınıf[`PathPointType`](../../pathpointtype) vePoint diziler.
+Belirtilen [`PathPointType`](../../pathpointtype/) ve Point dizileriyle [`GraphicsPath`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pts | Point[] | bir diziPoint bunu oluşturan noktaların koordinatlarını tanımlayan yapılar[`GraphicsPath`](../../graphicspath). |
-| types | Byte[] | bir dizi[`PathPointType`](../../pathpointtype) içindeki her bir karşılık gelen noktanın türünü belirten numaralandırma elemanları*pts* dizi. |
+| pts | Point[] | Bu [`GraphicsPath`](../) öğesini oluşturan noktaların koordinatlarını tanımlayan Point yapılarının bir dizisi. |
+| types | Byte[] | *pts* dizisindeki her karşılık gelen noktanın tipini belirten [`PathPointType`](../../pathpointtype/) enum öğelerinin bir dizisi. |
 
-### Notlar
+## Açıklamalar
 
-Bu yöntem aslında hiçbir şey yapmaz. Yalnızca System.Drawing API. ile uyumluluk içindir.
+Bu yöntem aslında hiçbir şey yapmaz. Sadece System.Drawing API ile uyumluluk sağlamak için vardır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Point](../../../system.drawing/point)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[], FillMode) {#constructor_3}
 
-Yeni bir örneğini başlatır[`GraphicsPath`](../../graphicspath) belirtilen sınıfPathPointType vePointF diziler ve belirtilen ileFillMode numaralandırma öğesi..
+Belirtilen PathPointType ve PointF dizileriyle ve belirtilen FillMode enum öğesiyle [`GraphicsPath`](../) sınıfının yeni bir örneğini başlatır..
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pts | PointF[] | bir diziPointF bunu oluşturan noktaların koordinatlarını tanımlayan yapılarGraphicsPath. |
-| types | Byte[] | bir diziPathPointType pts dizisindeki karşılık gelen her noktanın türünü belirten numaralandırma öğeleri. |
-| fillMode | FillMode | AFillMode buradaki şekillerin iç kısımlarının nasıl olduğunu belirten numaralandırmaGraphicsPath dolu. |
+| pts | PointF[] | Bu GraphicsPath'i oluşturan noktaların koordinatlarını tanımlayan PointF yapılarının bir dizisi. |
+| türler | Byte[] | pts dizisindeki her karşılık gelen noktanın tipini belirten PathPointType enum öğelerinin bir dizisi. |
+| fillMode | FillMode | Bu GraphicsPath içindeki şekillerin içlerinin nasıl doldurulacağını belirten bir FillMode enum'ı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[], FillMode) {#constructor_5}
 
-Yeni bir örneğini başlatır[`GraphicsPath`](../../graphicspath) belirtilen sınıfPathPointType vePoint diziler ve belirtilen ileFillMode numaralandırma öğesi..
+Belirtilen PathPointType ve Point dizileriyle ve belirtilen FillMode enum öğesiyle [`GraphicsPath`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pts | Point[] | bir diziPoint bunu oluşturan noktaların koordinatlarını tanımlayan yapılarGraphicsPath. |
-| types | Byte[] | bir diziPathPointType pts dizisindeki karşılık gelen her noktanın türünü belirten numaralandırma öğeleri. |
-| fillMode | FillMode | AFillMode buradaki şekillerin iç kısımlarının nasıl olduğunu belirten numaralandırmaGraphicsPath dolu. |
+| pts | Point[] | Bu GraphicsPath'i oluşturan noktaların koordinatlarını tanımlayan Point yapılarının bir dizisi. |
+| türler | Byte[] | pts dizisindeki her karşılık gelen noktanın tipini belirten PathPointType enum öğelerinin bir dizisi. |
+| fillMode | FillMode | Bu GraphicsPath içindeki şekillerin içlerinin nasıl doldurulacağını belirten bir FillMode enum'ı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Point](../../../system.drawing/point)
-* enum [FillMode](../../fillmode)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* enum [FillMode](../../fillmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

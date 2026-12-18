@@ -1,109 +1,109 @@
 ---
-title: FromArgb
-second_title: Aspose.Drawing for .NET API Referansı
-description: BirColor 32 bitlik bir ARGB değerinden yapı.
+title: "Color.FromArgb"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Color yöntemi. 32 bit ARGB değerinden bir Color yapısı oluşturur"
 type: docs
 weight: 1430
 url: /tr/net/system.drawing/color/fromargb/
 ---
 ## FromArgb(int) {#fromargb}
 
-BirColor 32 bitlik bir ARGB değerinden yapı.
+32 bitlik bir ARGB değerinden bir Color yapısı oluşturur.
 
 ```csharp
 public static Color FromArgb(int argb)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| argb | Int32 | 32 bit ARGB değerini belirten bir değer. |
+| argb | Int32 | 32-bit ARGB değerini belirten bir değer. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-buColor Bu yöntemin oluşturduğu yapı.
+Bu yöntemin oluşturduğu Color yapısı.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Color](../../color)
-* ad alanı [System.Drawing](../../color)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, Color) {#fromargb_3}
 
-BirColor belirtilen yapıdanColoryapı, ancak yeni belirtilen alfa değeriyle. Bu yöntem alfa değeri için 32 bitlik bir değerin iletilmesine izin verse de, değer 8 bit ile sınırlıdır.
+Belirtilen Color yapısından, ancak yeni belirtilen alfa değeriyle bir Color yapısı oluşturur. Bu yöntem alfa değeri için 32 bitlik bir değer almasına izin verse de, değer 8 bit ile sınırlıdır.
 
 ```csharp
 public static Color FromArgb(int alpha, Color baseColor)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| alpha | Int32 | Yeni için alfa değeriColor. Geçerli değerler 0 ile 255 arasındadır. |
-| baseColor | Color | buColor hangi yeni oluşturmak içinColor. |
+| alpha | Int32 | Yeni Color için alfa değeri. Geçerli değerler 0 ile 255 arasındadır. |
+| baseColor | Renk | Yeni Color'ı oluşturmak için kullanılacak Color. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-buColor bu yöntemin oluşturduğunu.
+Bu yöntemin oluşturduğu Color.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Color](../../color)
-* ad alanı [System.Drawing](../../color)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int) {#fromargb_1}
 
-BirColor belirtilen 8 bitlik renk değerlerinden (kırmızı, yeşil ve mavi) yapı. Alfa değeri örtük olarak 255'tir (tamamen opak). Bu yöntem her renk bileşeni için 32 bitlik bir değerin iletilmesine izin verse de, her bileşenin değeri 8 bit ile sınırlıdır.
+Belirtilen 8 bitlik renk değerlerinden (kırmızı, yeşil ve mavi) bir Color yapısı oluşturur. Alfa değeri varsayılan olarak 255'tir (tamamen opak). Bu yöntem her renk bileşeni için 32 bitlik bir değer almasına izin verse de, her bileşenin değeri 8 bit ile sınırlıdır.
 
 ```csharp
 public static Color FromArgb(int red, int green, int blue)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| red | Int32 | Yeni için kırmızı bileşen değeriColor. Geçerli değerler 0 ile 255 arasındadır. |
-| green | Int32 | Yeni için yeşil bileşen değeriColor. Geçerli değerler 0 ile 255 arasındadır. |
-| blue | Int32 | Yeni için mavi bileşen değeriColor. Geçerli değerler 0 ile 255 arasındadır. |
+| kırmızı | Int32 | Yeni Color için kırmızı bileşen değeri. Geçerli değerler 0 ile 255 arasındadır. |
+| yeşil | Int32 | Yeni Color için yeşil bileşen değeri. Geçerli değerler 0 ile 255 arasındadır. |
+| mavi | Int32 | Yeni Color için mavi bileşen değeri. Geçerli değerler 0 ile 255 arasındadır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-buColor bu yöntemin oluşturduğunu.
+Bu yöntemin oluşturduğu Color.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Color](../../color)
-* ad alanı [System.Drawing](../../color)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int, int) {#fromargb_2}
 
-Dört ARGB bileşeni (alfa, kırmızı, yeşil ve mavi) değerinden bir Renk yapısı oluşturur. Bu yöntem her bileşen için 32 bitlik bir değerin iletilmesine izin verse de, her bileşenin değeri 8 bit ile sınırlıdır .
+Dört ARGB bileşen (alfa, kırmızı, yeşil ve mavi) değerlerinden bir Color yapısı oluşturur. Bu yöntem her bileşen için 32-bit bir değer alabilse de, her bileşenin değeri 8 bit ile sınırlıdır.
 
 ```csharp
 public static Color FromArgb(int alpha, int red, int green, int blue)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | alpha | Int32 | Alfa bileşeni. Geçerli değerler 0 ile 255 arasındadır. |
-| red | Int32 | Kırmızı bileşen. Geçerli değerler 0 ile 255 arasındadır. |
-| green | Int32 | Yeşil bileşen. Geçerli değerler 0 ile 255 arasındadır. |
-| blue | Int32 | Mavi bileşen. Geçerli değerler 0 ile 255 arasındadır. |
+| kırmızı | Int32 | Kırmızı bileşen. Geçerli değerler 0 ile 255 arasındadır. |
+| yeşil | Int32 | Yeşil bileşen. Geçerli değerler 0 ile 255 arasındadır. |
+| mavi | Int32 | Mavi bileşen. Geçerli değerler 0 ile 255 arasındadır. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntemin oluşturduğu Renk.
+Bu yöntemin oluşturduğu Color.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Color](../../color)
-* ad alanı [System.Drawing](../../color)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

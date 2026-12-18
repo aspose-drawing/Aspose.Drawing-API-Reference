@@ -1,94 +1,94 @@
 ---
-title: Matrix
-second_title: Aspose.Drawing for .NET API Referansı
-description: Kimlik matrisi olarak Matrix sınıfının yeni bir örneğini başlatır.
+title: "Matrix.Matrix"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Matrix yapıcı. Matrix sınıfının yeni bir örneğini birim matris olarak başlatır."
 type: docs
 weight: 10
 url: /tr/net/system.drawing.drawing2d/matrix/matrix/
 ---
 ## Matrix() {#constructor}
 
-Kimlik matrisi olarak Matrix sınıfının yeni bir örneğini başlatır.
+Matrix sınıfının yeni bir örneğini birim matris olarak başlatır.
 
 ```csharp
 public Matrix()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Matrix](../../matrix)
-* ad alanı [System.Drawing.Drawing2D](../../matrix)
-* toplantı [Aspose.Drawing](../../../)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(float, float, float, float, float, float) {#constructor_1}
 
-Belirtilen öğelerle Matrix sınıfının yeni bir örneğini başlatır.
+Matrix sınıfının yeni bir örneğini belirtilen öğelerle başlatır.
 
 ```csharp
 public Matrix(float m11, float m12, float m21, float m22, float dx, float dy)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| m11 | Single | Yeni Matrix'in ilk satırındaki ve ilk sütunundaki değer. |
-| m12 | Single | Yeni Matrix'in ilk satırındaki ve ikinci sütunundaki değer. |
-| m21 | Single | Yeni Matrix'in ikinci satırındaki ve ilk sütunundaki değer. |
-| m22 | Single | Yeni Matrix'in ikinci satırındaki ve ikinci sütunundaki değer. |
-| dx | Single | Yeni Matrix'in üçüncü satırındaki ve ilk sütunundaki değer. |
-| dy | Single | Yeni Matrix'in üçüncü satırındaki ve ikinci sütunundaki değer. |
+| m11 | Single | Yeni Matrix'in birinci satır ve birinci sütunundaki değer. |
+| m12 | Single | Yeni Matrix'in birinci satır ve ikinci sütunundaki değer. |
+| m21 | Single | Yeni Matrisin ikinci satır ve birinci sütunundaki değer. |
+| m22 | Single | Yeni Matrisin ikinci satır ve ikinci sütunundaki değer. |
+| dx | Single | Yeni Matrisin üçüncü satır ve birinci sütunundaki değer. |
+| dy | Single | Yeni Matrisin üçüncü satır ve ikinci sütunundaki değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Matrix](../../matrix)
-* ad alanı [System.Drawing.Drawing2D](../../matrix)
-* toplantı [Aspose.Drawing](../../../)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(Rectangle, Point[]) {#constructor_2}
 
-Yeni bir örneğini başlatır[`Matrix`](../../matrix) belirtilen dikdörtgen ve nokta dizisi tarafından tanımlanan geometrik dönüşüme sınıf.
+Belirtilen dikdörtgen ve nokta dizisi tarafından tanımlanan geometrik dönüşümle [`Matrix`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Matrix(Rectangle rect, Point[] plgpts)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle dönüştürülecek dikdörtgeni temsil eden yapı. |
-| plgpts | Point[] | Üçlü bir diziPoint dikdörtgenin sol üst, sağ üst ve sol alt köşelerinin dönüştürüleceği bir paralelkenarın noktalarını temsil eden yapılar. Paralelkenarın sağ alt köşesi, ilk üç köşe tarafından ima edilir. |
+| rect | Dikdörtgen | Dönüştürülecek dikdörtgeni temsil eden bir Rectangle yapısı. |
+| plgpts | Point[] | Dikdörtgenin sol üst, sağ üst ve sol alt köşelerinin dönüştürüleceği paralelkenarın noktalarını temsil eden üç Point yapısından oluşan bir dizi. Paralelkenarın sağ alt köşesi ilk üç köşe tarafından belirlenir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Point](../../../system.drawing/point)
-* class [Matrix](../../matrix)
-* ad alanı [System.Drawing.Drawing2D](../../matrix)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Point](../../../system.drawing/point/)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(RectangleF, PointF[]) {#constructor_3}
 
-Yeni bir örneğini başlatır[`Matrix`](../../matrix) belirtilen dikdörtgen ve nokta dizisi tarafından tanımlanan geometrik dönüşüme sınıf.
+Belirtilen dikdörtgen ve nokta dizisi tarafından tanımlanan geometrik dönüşümle [`Matrix`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Matrix(RectangleF rect, PointF[] plgpts)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF dönüştürülecek dikdörtgeni temsil eden yapı. |
-| plgpts | PointF[] | Üçlü bir diziPointF dikdörtgenin sol üst, sağ üst ve sol alt köşelerinin dönüştürüleceği bir paralelkenarın noktalarını temsil eden yapılar. Paralelkenarın sağ alt köşesi, ilk üç köşe tarafından ima edilir. |
+| rect | RectangleF | Dönüştürülecek dikdörtgeni temsil eden bir RectangleF yapısı. |
+| plgpts | PointF[] | Üst sol, üst sağ ve alt sol köşeleri dönüştürülecek dikdörtgenin bir paralelkenarın noktalarını temsil eden üç PointF yapısından oluşan bir dizi. Paralelkenarın alt sağ köşesi ilk üç köşe tarafından varsayılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [PointF](../../../system.drawing/pointf)
-* class [Matrix](../../matrix)
-* ad alanı [System.Drawing.Drawing2D](../../matrix)
-* toplantı [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

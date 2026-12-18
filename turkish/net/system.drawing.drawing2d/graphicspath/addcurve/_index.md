@@ -1,95 +1,95 @@
 ---
-title: AddCurve
-second_title: Aspose.Drawing for .NET API Referansı
-description: Geçerli şekle bir spline eğrisi ekler. Eğri dizideki noktaların her birinden geçtiği için bir ana eğri eğrisi kullanılır.
+title: "GraphicsPath.AddCurve"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "GraphicsPath yöntemi. Mevcut şekle bir spline eğrisi ekler. Dizi içindeki her noktadan geçen bir kardinal spline eğrisi kullanılır."
 type: docs
 weight: 110
 url: /tr/net/system.drawing.drawing2d/graphicspath/addcurve/
 ---
 ## AddCurve(Point[]) {#addcurve_3}
 
-Geçerli şekle bir spline eğrisi ekler. Eğri dizideki noktaların her birinden geçtiği için bir ana eğri eğrisi kullanılır.
+Geçerli şekle spline eğrisi ekler. Eğri, dizi içindeki her noktadan geçtiği için kardinal spline eğrisi kullanılır.
 
 ```csharp
 public void AddCurve(Point[] points)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| points | Point[] | bir diziPoint eğriyi tanımlayan noktaları temsil eden yapılar. |
+| noktalar | Point[] | Eğriyi tanımlayan noktaları temsil eden Point yapılarının bir dizisi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Point](../../../system.drawing/point)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[]) {#addcurve}
 
-Geçerli şekle bir spline eğrisi ekler. Eğri dizideki noktaların her birinden geçtiği için bir ana eğri eğrisi kullanılır.
+Geçerli şekle spline eğrisi ekler. Eğri, dizi içindeki her noktadan geçtiği için kardinal spline eğrisi kullanılır.
 
 ```csharp
 public void AddCurve(PointF[] points)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| points | PointF[] | bir diziPointF eğriyi tanımlayan noktaları temsil eden yapılar. |
+| noktalar | PointF[] | Eğriyi tanımlayan noktaları temsil eden PointF yapılarının bir dizisi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], float) {#addcurve_2}
 
-Geçerli şekle bir spline eğrisi ekler.
+Geçerli şekle spline eğrisi ekler.
 
 ```csharp
 public void AddCurve(PointF[] points, float tension)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| points | PointF[] | Eğriyi tanımlayan noktaları temsil eden bir PointF yapıları dizisi. |
-| tension | Single | Eğrinin kontrol noktaları arasında bükülme miktarını belirten bir değer. 1'den büyük değerler öngörülemeyen sonuçlar verir. |
+| noktalar | PointF[] | Eğriyi tanımlayan noktaları temsil eden PointF yapılarının bir dizisi. |
+| tension | Single | Eğrinin kontrol noktaları arasındaki bükülme miktarını belirten bir değer. 1'den büyük değerler öngörülemeyen sonuçlar üretir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], int, int, float) {#addcurve_1}
 
-Geçerli şekle bir spline eğrisi ekler.
+Geçerli şekle spline eğrisi ekler.
 
 ```csharp
 public void AddCurve(PointF[] points, int offset, int numberOfSegments, float tension)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| points | PointF[] | bir diziPointF eğriyi tanımlayan noktaları temsil eden yapılar. |
-| offset | Int32 | içindeki elemanın indeksi*points* eğrideki ilk nokta olarak kullanılan dizi. |
-| numberOfSegments | Int32 | Eğriyi çizmek için kullanılan parça sayısı. Segment, iki noktayı birleştiren bir çizgi olarak düşünülebilir. |
-| tension | Single | Eğrinin kontrol noktaları arasında bükülme miktarını belirten bir değer. 1'den büyük değerler öngörülemeyen sonuçlar verir. |
+| noktalar | PointF[] | Eğriyi tanımlayan noktaları temsil eden PointF yapılarının bir dizisi. |
+| offset | Int32 | *points* dizisindeki öğenin, eğrinin ilk noktası olarak kullanılan indeksi. |
+| numberOfSegments | Int32 | Eğriyi çizerken kullanılan segment sayısı. Bir segment, iki noktayı bağlayan bir çizgi olarak düşünülebilir. |
+| tension | Single | Eğrinin kontrol noktaları arasındaki bükülme miktarını belirten bir değer. 1'den büyük değerler öngörülemeyen sonuçlar üretir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

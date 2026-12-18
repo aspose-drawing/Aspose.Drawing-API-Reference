@@ -1,101 +1,101 @@
 ---
-title: DrawImageUnscaled
-second_title: Aspose.Drawing for .NET API Referansı
-description: Bir koordinat çifti tarafından belirtilen konumda orijinal fiziksel boyutunu kullanarak belirtilen görüntüyü çizer.
+title: "Graphics.DrawImageUnscaled"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Graphics yöntemi. Belirtilen görüntüyü, koordinat çiftinin belirttiği konumda, özgün fiziksel boyutu ile çizer."
 type: docs
 weight: 350
 url: /tr/net/system.drawing/graphics/drawimageunscaled/
 ---
 ## DrawImageUnscaled(Image, int, int, int, int) {#drawimageunscaled_1}
 
-Bir koordinat çifti tarafından belirtilen konumda orijinal fiziksel boyutunu kullanarak belirtilen görüntüyü çizer.
+Belirtilen resmi, özgün fiziksel boyutunu kullanarak, koordinat çiftiyle belirtilen konumda çizer.
 
 ```csharp
 public void DrawImageUnscaled(Image image, int x, int y, int width, int height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| image | Image | Image çizmek. |
+| image | Image | Çizilecek görüntü. |
 | x | Int32 | Çizilen görüntünün sol üst köşesinin x koordinatı. |
 | y | Int32 | Çizilen görüntünün sol üst köşesinin y koordinatı. |
-| width | Int32 | Çizilen görüntünün genişliği. |
-| height | Int32 | Çizilen görüntünün yüksekliği. |
+| genişlik | Int32 | Çizilen görüntünün genişliği. |
+| yükseklik | Int32 | Çizilen görüntünün yüksekliği. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImageUnscaled(Image, int, int) {#drawimageunscaled}
 
-Bir koordinat çifti tarafından belirtilen konumda orijinal fiziksel boyutunu kullanarak belirtilen görüntüyü çizer.
+Belirtilen resmi, özgün fiziksel boyutunu kullanarak, koordinat çiftiyle belirtilen konumda çizer.
 
 ```csharp
 public void DrawImageUnscaled(Image image, int x, int y)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| image | Image | Image çizmek. |
+| image | Image | Çizilecek görüntü. |
 | x | Int32 | Çizilen görüntünün sol üst köşesinin x koordinatı. |
 | y | Int32 | Çizilen görüntünün sol üst köşesinin y koordinatı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImageUnscaled(Image, Point) {#drawimageunscaled_2}
 
-Belirtilen bir konumda orijinal fiziksel boyutunu kullanarak belirli bir görüntü çizer.
+Belirtilen resmi, özgün fiziksel boyutunu kullanarak, belirtilen konumda çizer.
 
 ```csharp
 public void DrawImageUnscaled(Image image, Point point)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| image | Image | Image çizmek. |
-| point | Point | Point çizilen görüntünün sol üst köşesini belirten yapı. |
+| image | Image | Çizilecek görüntü. |
+| nokta | Point | Çizilen görüntünün sol üst köşesini belirten Point yapısı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImageUnscaled(Image, Rectangle) {#drawimageunscaled_3}
 
-Belirtilen bir konumda orijinal fiziksel boyutunu kullanarak belirli bir görüntü çizer.
+Belirtilen resmi, özgün fiziksel boyutunu kullanarak, belirtilen konumda çizer.
 
 ```csharp
 public void DrawImageUnscaled(Image image, Rectangle rect)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| image | Image | Image çizmek. |
-| rect | Rectangle | Rectanglebu çizilen görüntünün sol üst köşesini belirtir. Dikdörtgenin X ve Y özellikleri sol üst köşeyi belirtir. Genişlik ve Yükseklik özellikleri yoksayılır. |
+| image | Image | Çizilecek görüntü. |
+| rect | Dikdörtgen | Çizilen görüntünün sol üst köşesini belirten Rectangle. Dikdörtgenin X ve Y özellikleri sol üst köşeyi belirler. Width ve Height özellikleri yok sayılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

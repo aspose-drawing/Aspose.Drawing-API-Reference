@@ -1,229 +1,229 @@
 ---
-title: Bitmap
-second_title: Aspose.Drawing for .NET API Referansı
-description: Yeni bir örneğini başlatırBitmapsystem.drawing/bitmap belirtilen boyuta sahip sınıf.
+title: "Bitmap.Bitmap"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Bitmap yapıcı. Belirtilen boyutla Bitmap sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/system.drawing/bitmap/bitmap/
 ---
 ## Bitmap(int, int) {#constructor}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap) belirtilen boyuta sahip sınıf.
+Belirtilen boyutla [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(int width, int height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| width | Int32 | Yeni Bitmap'in piksel cinsinden genişliği. |
-| height | Int32 | Yeni Bitmap'in piksel cinsinden yüksekliği. |
+| genişlik | Int32 | Yeni Bitmap'in piksel cinsinden genişliği. |
+| yükseklik | Int32 | Yeni Bitmap'in piksel cinsinden yüksekliği. |
 
-### Notlar
+## Açıklamalar
 
-Şu anda desteklenen tek dahili bit eşlem biçimi şuna eşdeğerdir:`PixelFormat.Format32bppPARrgb` .
+Şu anda desteklenen tek iç bitmap formatı, `PixelFormat.Format32bppPArgb` ile eşdeğerdir.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string) {#constructor_8}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap) belirtilen dosyadan sınıf.
+Belirtilen dosyadan [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(string filename)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | Bit eşlem dosyasının adı. |
+| filename | String | Bitmap dosyasının adı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string, bool) {#constructor_9}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap) belirtilen dosyadan sınıf.
+Belirtilen dosyadan [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(string filename, bool useIcm)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | Bit eşlem dosyasının adı. |
-| useIcm | Boolean | bunun için renk düzeltmeyi kullanmak doğruBitmap; aksi halde yanlış. |
+| filename | String | Bitmap dosyasının adı. |
+| useIcm | Boolean | Bu Bitmap için renk düzeltmesi kullanılacaksa true; aksi takdirde false. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream) {#constructor_6}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap) belirtilen veri akışından sınıf.
+Belirtilen veri akışından [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(Stream stream)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | stream | Stream | Görüntüyü yüklemek için kullanılan veri akışı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream, bool) {#constructor_7}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap) belirtilen veri akışından sınıf.
+Belirtilen veri akışından [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(Stream stream, bool useIcm)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | stream | Stream | Görüntüyü yüklemek için kullanılan veri akışı. |
-| useIcm | Boolean | `doğru` bunun için renk düzeltmeyi kullanmak içinBitmap ; aksi halde,`yanlış`. |
+| useIcm | Boolean | `true` bu Bitmap için renk düzeltmesi kullanılacaksa; aksi takdirde `false`. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, PixelFormat) {#constructor_2}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap) belirtilen boyut ve biçime sahip sınıf.
+Belirtilen boyut ve format ile [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(int width, int height, PixelFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| width | Int32 | Yeni görüntünün piksel cinsinden genişliğiBitmap. |
-| height | Int32 | Yeni öğenin piksel cinsinden yüksekliğiBitmap. |
-| format | PixelFormat | buPixelFormat yeni için numaralandırmaBitmap. |
+| genişlik | Int32 | Yeni Bitmap'in piksel cinsinden genişliği. |
+| yükseklik | Int32 | Yeni Bitmap'in piksel cinsinden yüksekliği. |
+| biçim | PixelFormat | Yeni Bitmap için PixelFormat numaralandırması. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [PixelFormat](../../../system.drawing.imaging/pixelformat)
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, int, PixelFormat, int[]) {#constructor_1}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap) belirtilen boyut ve piksel verisine sahip sınıf.
+Belirtilen boyut ve piksel verisi ile [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| width | Int32 | Yeni görüntünün piksel cinsinden genişliğiBitmap. |
-| height | Int32 | Yeni öğenin piksel cinsinden yüksekliğiBitmap. |
-| stride | Int32 | Bir tarama satırının başlangıcı ile sonraki arasındaki bayt ofseti dördün katı olmalıdır. |
-| format | PixelFormat | buPixelFormat yeni için numaralandırmaBitmap. |
-| data | Int32[] | Piksel verileri. |
+| genişlik | Int32 | Yeni Bitmap'in piksel cinsinden genişliği. |
+| yükseklik | Int32 | Yeni Bitmap'in piksel cinsinden yüksekliği. |
+| stride | Int32 | Bir tarama satırının başlangıcı ile bir sonraki satır arasındaki bayt ofseti, dörtün katı olmalıdır. |
+| biçim | PixelFormat | Yeni Bitmap için PixelFormat numaralandırması. |
+| data | Int32[] | Piksel verisi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [PixelFormat](../../../system.drawing.imaging/pixelformat)
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image) {#constructor_3}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap) belirtilen mevcut görüntüden sınıf.
+Belirtilen mevcut görüntüden [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(Image original)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| original | Image | buImage hangi yeni oluşturmak içinBitmap. |
+| original | Image | Yeni Bitmap'in oluşturulacağı Image. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, Size) {#constructor_5}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap)belirtilen boyuta ölçeklenmiş, belirtilen mevcut görüntüden sınıf.
+Belirtilen mevcut görüntüden, belirtilen boyuta ölçeklendirilmiş şekilde [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(Image original, Size newSize)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| original | Image | buImage hangi yeni oluşturmak içinBitmap |
-| newSize | Size | buSize yeni boyutunu temsil eden yapıBitmap. |
+| original | Image | Yeni Bitmap'in oluşturulacağı Image |
+| newSize | Boyut | Yeni Bitmap'in boyutunu temsil eden Size yapısı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* struct [Size](../../size)
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [Size](../../size/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, int, int) {#constructor_4}
 
-Yeni bir örneğini başlatır[`Bitmap`](../../bitmap) belirtilen mevcut görüntüden sınıf, belirtilen boyuta ölçeklendi.
+Belirtilen mevcut görüntüden, belirtilen boyuta ölçeklendirilmiş şekilde [`Bitmap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Bitmap(Image original, int width, int height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| original | Image | buImage hangi yeni oluşturmak içinBitmap. |
-| width | Int32 | Yeni görüntünün piksel cinsinden genişliğiBitmap. |
-| height | Int32 | Yeni öğenin piksel cinsinden yüksekliğiBitmap. |
+| original | Image | Yeni Bitmap'in oluşturulacağı Image. |
+| genişlik | Int32 | Yeni Bitmap'in piksel cinsinden genişliği. |
+| yükseklik | Int32 | Yeni Bitmap'in piksel cinsinden yüksekliği. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* class [Bitmap](../../bitmap)
-* ad alanı [System.Drawing](../../bitmap)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

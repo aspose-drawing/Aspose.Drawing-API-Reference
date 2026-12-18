@@ -1,183 +1,183 @@
 ---
-title: Metafile
-second_title: Aspose.Drawing for .NET API Referansı
-description: Yeni bir örneğini başlatırMetafilesystem.drawing.imaging/metafile belirtilen tanıtıcıdan sınıf.
+title: "Metafile.Metafile"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Metafile yapıcı. Belirtilen tutamadan Metafile sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/system.drawing.imaging/metafile/metafile/
 ---
 ## Metafile(IntPtr, bool) {#constructor}
 
-Yeni bir örneğini başlatır[`Metafile`](../../metafile) belirtilen tanıtıcıdan sınıf.
+Belirtilen tutamadan [`Metafile`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Metafile(IntPtr henhmetafile, bool deleteEmf)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| henhmetafile | IntPtr | Gelişmiş bir meta dosyası için bir tanıtıcı. |
-| deleteEmf | Boolean | true olduğunda, gelişmiş meta dosyası tanıtıcısını silmek için Metafile silindi; aksi halde yanlış. |
+| henhmetafile | IntPtr | Gelişmiş bir metafile için bir tutamacı. |
+| deleteEmf | Boolean | Metafile silindiğinde geliştirilmiş metafile tutamacını silmek için true; aksi takdirde false. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Metafile](../../metafile)
-* ad alanı [System.Drawing.Imaging](../../metafile)
-* toplantı [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(IntPtr, EmfType) {#constructor_1}
 
-Yeni bir örneğini başlatır[`Metafile`](../../metafile) belirtilen tanıtıcıdan bir aygıt bağlamına ve birEmfTypebiçimini belirten numaralandırmaMetafile .
+Belirtilen tutamadan bir cihaz bağlamına ve Metafile formatını belirten bir EmfType enum'ına [`Metafile`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Metafile(IntPtr referenceHdc, EmfType emfType)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| referenceHdc | IntPtr | Bir aygıt bağlamının tanıtıcısı. |
-| emfType | EmfType | BirEmfType biçimini belirtenMetafile. |
+| referenceHdc | IntPtr | Cihaz bağlamına tutamaç. |
+| emfType | EmfType | Metafile'ın formatını belirten bir EmfType. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* ad alanı [System.Drawing.Imaging](../../metafile)
-* toplantı [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string) {#constructor_6}
 
-Yeni bir örneğini başlatır[`Metafile`](../../metafile) belirtilen dosya adından sınıf.
+Belirtilen dosya adından [`Metafile`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Metafile(string filename)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | AString bu, yeni dosyanın oluşturulacağı name dosyasını temsil eder.Metafile. |
+| filename | String | Yeni Metafile'ı oluşturmak için kullanılacak dosya adını temsil eden bir String. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Metafile](../../metafile)
-* ad alanı [System.Drawing.Imaging](../../metafile)
-* toplantı [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string, IntPtr) {#constructor_7}
 
-Yeni bir örneğini başlatır[`Metafile`](../../metafile) belirtilen dosya adından sınıf.
+Belirtilen dosya adından [`Metafile`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Metafile(string filename, IntPtr referenceHdc)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | AString bu, yeni dosyanın oluşturulacağı name dosyasını temsil eder.Metafile. |
-| referenceHdc | IntPtr | Bir aygıt bağlamına yönelik bir Windows tanıtıcısı. |
+| filename | String | Yeni Metafile'ı oluşturmak için kullanılacak dosya adını temsil eden bir String. |
+| referenceHdc | IntPtr | Bir cihaz bağlamına Windows tutamacı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Metafile](../../metafile)
-* ad alanı [System.Drawing.Imaging](../../metafile)
-* toplantı [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream) {#constructor_2}
 
-Yeni bir örneğini başlatır[`Metafile`](../../metafile) belirtilen veri akışından sınıf.
+Belirtilen veri akışından [`Metafile`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Metafile(Stream stream)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | buStream yeniyi oluşturmak için Metafile. |
+| stream | Stream | Yeni Metafile'i oluşturmak için kullanılacak Akış. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Metafile](../../metafile)
-* ad alanı [System.Drawing.Imaging](../../metafile)
-* toplantı [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr) {#constructor_3}
 
-Yeni bir örneğini başlatır[`Metafile`](../../metafile) Belirtilen veri akışından bir sınıf ve bir Windows tanıtıcısından bir aygıt bağlamına. /&gt;.
+Belirtilen veri akışından ve bir cihaz bağlamına Windows tutamacından [`Metafile`](../) sınıfının yeni bir örneğini başlatır. /&gt;.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | AStream bunun için verilerini içerenMetafile. |
-| referenceHdc | IntPtr | Bir aygıt bağlamına yönelik bir Windows tanıtıcısıMetafile nesne. |
+| stream | Stream | Bu Metafile için verileri içeren bir Akış. |
+| referenceHdc | IntPtr | Metafile nesnesinin bir cihaz bağlamına Windows tutamacı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Metafile](../../metafile)
-* ad alanı [System.Drawing.Imaging](../../metafile)
-* toplantı [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, EmfType) {#constructor_4}
 
-Yeni bir örneğini başlatır[`Metafile`](../../metafile) Belirtilen veri akışından bir sınıf, bir aygıt bağlamına bir Windows tanıtıcısı ve birEmfType biçimini belirten numaralandırma Metafile .
+Belirtilen veri akışından, bir cihaz bağlamına Windows tutamacından ve Metafile biçimini belirten bir EmfType sayımından [`Metafile`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | AStream bunun için verilerini içerenMetafile. |
-| referenceHdc | IntPtr | Bir aygıt bağlamına yönelik bir Windows tanıtıcısı. |
-| type | EmfType | BirEmfType bu, format öğesini belirtir.Metafile. |
+| stream | Stream | Bu Metafile için verileri içeren bir Akış. |
+| referenceHdc | IntPtr | Bir cihaz bağlamına Windows tutamacı. |
+| tip | EmfType | Metafile'ın formatını belirten bir EmfType. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* ad alanı [System.Drawing.Imaging](../../metafile)
-* toplantı [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) {#constructor_5}
 
-Yeni bir örneğini başlatır[`Metafile`](../../metafile) Belirtilen veri akışından bir sınıf, bir aygıt bağlamına bir Windows tanıtıcısı ve birEmfType biçimini belirten numaralandırma Metafile .
+Belirtilen veri akışından, bir cihaz bağlamına Windows tutamacından ve Metafile biçimini belirten bir EmfType sayımından [`Metafile`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect, 
     MetafileFrameUnit frameUnit, EmfType type)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | AStream bunun için verilerini içerenMetafile. |
-| referenceHdc | IntPtr | Bir aygıt bağlamına yönelik bir Windows tanıtıcısı. |
-| frameRect | RectangleF | ARectangle yeniyi sınırlayan dikdörtgeni temsil edenMetafile . |
-| frameUnit | MetafileFrameUnit | AMetafileFrameUnit frameRect için ölçü birimini belirtir. |
-| type | EmfType | BirEmfType bu, format öğesini belirtir.Metafile. |
+| stream | Stream | Bu Metafile için verileri içeren bir Akış. |
+| referenceHdc | IntPtr | Bir cihaz bağlamına Windows tutamacı. |
+| frameRect | RectangleF | Yeni Metafile'i sınırlayan dikdörtgeni temsil eden bir Rectangle. |
+| frameUnit | MetafileFrameUnit | frameRect için ölçü birimini belirten bir MetafileFrameUnit. |
+| tip | EmfType | Metafile'ın formatını belirten bir EmfType. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* enum [MetafileFrameUnit](../../metafileframeunit)
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* ad alanı [System.Drawing.Imaging](../../metafile)
-* toplantı [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* enum [MetafileFrameUnit](../../metafileframeunit/)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

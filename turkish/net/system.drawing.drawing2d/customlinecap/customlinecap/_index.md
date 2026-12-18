@@ -1,79 +1,79 @@
 ---
-title: CustomLineCap
-second_title: Aspose.Drawing for .NET API Referansı
-description: Yeni bir örneğini başlatırCustomLineCapsystem.drawing.drawing2d/customlinecap belirtilen anahat ve fill. ile sınıf
+title: "CustomLineCap.CustomLineCap"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "CustomLineCap yapıcı. Belirtilen dış hat ve dolgu ile yeni bir CustomLineCap sınıfı örneği başlatır"
 type: docs
 weight: 10
 url: /tr/net/system.drawing.drawing2d/customlinecap/customlinecap/
 ---
 ## CustomLineCap(GraphicsPath, GraphicsPath) {#constructor}
 
-Yeni bir örneğini başlatır[`CustomLineCap`](../../customlinecap) belirtilen anahat ve fill. ile sınıf
+Belirtilen dış hat ve dolgu ile [`CustomLineCap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fillPath | GraphicsPath | AGraphicsPath özel kapak için dolguyu tanımlayan nesne. |
-| strokePath | GraphicsPath | AGraphicsPath özel başlığın ana hatlarını tanımlayan nesne. |
+| fillPath | GraphicsPath | Özel kap için dolguyu tanımlayan bir GraphicsPath nesnesi. |
+| strokePath | GraphicsPath | Özel kap için dış hattı tanımlayan bir GraphicsPath nesnesi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GraphicsPath](../../graphicspath)
-* class [CustomLineCap](../../customlinecap)
-* ad alanı [System.Drawing.Drawing2D](../../customlinecap)
-* toplantı [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* class [CustomLineCap](../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CustomLineCap(GraphicsPath, GraphicsPath, LineCap) {#constructor_1}
 
-Yeni bir örneğini başlatır[`CustomLineCap`](../../customlinecap) Mevcut belirtilen sınıfından sınıfLineCap belirtilen anahat ve fill. ile numaralandırma
+Belirtilen mevcut LineCap enum'undan, belirtilen dış hat ve dolgu ile [`CustomLineCap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap baseCap)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fillPath | GraphicsPath | AGraphicsPath özel kapak için dolguyu tanımlayan nesne. |
-| strokePath | GraphicsPath | AGraphicsPath özel başlığın ana hatlarını tanımlayan nesne. |
-| baseCap | LineCap | Özel sınırın oluşturulacağı satır sınırı. |
+| fillPath | GraphicsPath | Özel kap için dolguyu tanımlayan bir GraphicsPath nesnesi. |
+| strokePath | GraphicsPath | Özel kap için dış hattı tanımlayan bir GraphicsPath nesnesi. |
+| baseCap | LineCap | Özel kapağı oluşturmak için kullanılacak çizgi kapağı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GraphicsPath](../../graphicspath)
-* enum [LineCap](../../linecap)
-* class [CustomLineCap](../../customlinecap)
-* ad alanı [System.Drawing.Drawing2D](../../customlinecap)
-* toplantı [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* enum [LineCap](../../linecap/)
+* class [CustomLineCap](../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CustomLineCap(GraphicsPath, GraphicsPath, LineCap, float) {#constructor_2}
 
-Yeni bir örneğini başlatır[`CustomLineCap`](../../customlinecap) Mevcut belirtilen sınıfından sınıfLineCap belirtilen anahat, dolgu ve iç metinle numaralandırma.
+Belirtilen mevcut LineCap enum'undan, belirtilen dış hat, dolgu ve iç boşluk (inset) ile [`CustomLineCap`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap baseCap, 
     float baseInset)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fillPath | GraphicsPath | AGraphicsPath özel kapak için dolguyu tanımlayan nesne. |
-| strokePath | GraphicsPath | AGraphicsPath özel başlığın ana hatlarını tanımlayan nesne. |
-| baseCap | LineCap | Özel sınırın oluşturulacağı satır sınırı. |
-| baseInset | Single | Kapak ve çizgi arasındaki mesafe. |
+| fillPath | GraphicsPath | Özel kap için dolguyu tanımlayan bir GraphicsPath nesnesi. |
+| strokePath | GraphicsPath | Özel kap için dış hattı tanımlayan bir GraphicsPath nesnesi. |
+| baseCap | LineCap | Özel kapağı oluşturmak için kullanılacak çizgi kapağı. |
+| baseInset | Single | Kap ile çizgi arasındaki mesafe. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GraphicsPath](../../graphicspath)
-* enum [LineCap](../../linecap)
-* class [CustomLineCap](../../customlinecap)
-* ad alanı [System.Drawing.Drawing2D](../../customlinecap)
-* toplantı [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* enum [LineCap](../../linecap/)
+* class [CustomLineCap](../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

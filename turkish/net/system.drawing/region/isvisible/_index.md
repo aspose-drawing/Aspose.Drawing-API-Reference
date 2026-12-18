@@ -1,406 +1,406 @@
 ---
-title: IsVisible
-second_title: Aspose.Drawing for .NET API Referansı
-description: Belirtilen noktanın bunun içinde olup olmadığını test eder.Region .
+title: "Region.IsVisible"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Region yöntemi. Belirtilen noktanın bu Region içinde olup olmadığını test eder."
 type: docs
 weight: 130
 url: /tr/net/system.drawing/region/isvisible/
 ---
 ## IsVisible(float, float) {#isvisible_3}
 
-Belirtilen noktanın bunun içinde olup olmadığını test eder.Region .
+Belirtilen noktanın bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(float x, float y)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Single | Test edilecek noktanın x koordinatı. |
-| y | Single | Test edilecek noktanın y koordinatı. |
+| y | Single | test edilecek noktanın y koordinatı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-belirtilen nokta bunun içinde yer aldığında trueRegion; aksi halde yanlış.
+Belirtilen nokta bu Region içinde ise true; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF) {#isvisible_9}
 
-BelirtilenPointF yapı bunun içinde yer alırRegion .
+Belirtilen PointF yapısının bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(PointF point)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | PointF | buPointF test edilecek yapı. |
+| nokta | PointF | Test edilecek PointF yapısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-ne zaman doğru*point* bunun içinde yer alırRegion; aksi halde yanlış.
+Bu Bölge içinde *point* bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../pointf)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, Graphics) {#isvisible_6}
 
-Belirtilen noktanın bunun içinde olup olmadığını test eder.Region belirtilen kullanılarak çizildiğindeGraphics.
+Belirtilen Graphics kullanılarak çizildiğinde, belirtilen noktanın bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(float x, float y, Graphics g)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Single | Test edilecek noktanın x koordinatı. |
-| y | Single | Test edilecek noktanın y koordinatı. |
-| g | Graphics | AGraphics bu bir grafik bağlamını temsil eder. |
+| y | Single | test edilecek noktanın y koordinatı. |
+| g | Graphics | Bir Graphics nesnesi, grafik bağlamını temsil eder. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-belirtilen nokta bunun içinde yer aldığında trueRegion; aksi halde yanlış.
+Belirtilen nokta bu Region içinde ise true; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF, Graphics) {#isvisible_10}
 
-BelirtilenPointF yapı bunun içinde yer alırRegion belirtilen kullanılarak çizildiğindeGraphics .
+Belirtilen Graphics kullanılarak çizildiğinde, belirtilen PointF yapısının bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(PointF point, Graphics g)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | PointF | buPointF test edilecek yapı. |
-| g | Graphics | AGraphics bu bir grafik bağlamını temsil eder. |
+| nokta | PointF | Test edilecek PointF yapısı. |
+| g | Graphics | Bir Graphics nesnesi, grafik bağlamını temsil eder. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-ne zaman doğru*point* bunun içinde yer alırRegion; aksi halde yanlış.
+Bu Bölge içinde *point* bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_4}
 
-Belirtilen dikdörtgenin herhangi bir bölümünün bunun içinde bulunup bulunmadığını test ederRegion .
+Belirtilen dikdörtgenin herhangi bir bölümünün bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Single | Test edilecek dikdörtgenin sol üst köşesinin x koordinatı. |
 | y | Single | Test edilecek dikdörtgenin sol üst köşesinin y koordinatı. |
-| width | Single | Test edilecek dikdörtgenin genişliği. |
-| height | Single | Test edilecek dikdörtgenin yüksekliği. |
+| genişlik | Single | Test edilecek dikdörtgenin genişliği. |
+| yükseklik | Single | Test edilecek dikdörtgenin yüksekliği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-belirtilen dikdörtgenin herhangi bir kısmı bu içinde yer aldığında true .Region nesne; aksi halde yanlış.
+Belirtilen dikdörtgenin herhangi bir kısmı bu Bölge nesnesi içinde bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_13}
 
-Belirtilenin herhangi bir bölümününRectangleF yapı bu içinde bulunurRegion .
+Belirtilen RectangleF yapısının herhangi bir bölümünün bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | RectangleF | buRectangleF test edilecek yapı. |
+| rect | RectangleF | Test edilecek RectangleF yapısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-herhangi bir kısmı olduğunda doğru*rect* bunun içinde yer alırRegion; aksi halde yanlış.
+Bu Bölge içinde *rect*'in herhangi bir kısmı bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [RectangleF](../../rectanglef)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float, Graphics) {#isvisible_5}
 
-Belirtilen dikdörtgenin herhangi bir bölümünün bunun içinde bulunup bulunmadığını test ederRegion belirtilen kullanılarak çizildiğindeGraphics .
+Belirtilen Graphics kullanılarak çizildiğinde, belirtilen dikdörtgenin herhangi bir bölümünün bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height, Graphics g)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Single | Test edilecek dikdörtgenin sol üst köşesinin x koordinatı. |
 | y | Single | Test edilecek dikdörtgenin sol üst köşesinin y koordinatı. |
-| width | Single | Test edilecek dikdörtgenin genişliği. |
-| height | Single | Test edilecek dikdörtgenin yüksekliği. |
-| g | Graphics | AGraphics bu bir grafik bağlamını temsil eder. |
+| genişlik | Single | Test edilecek dikdörtgenin genişliği. |
+| yükseklik | Single | Test edilecek dikdörtgenin yüksekliği. |
+| g | Graphics | Bir Graphics nesnesi, grafik bağlamını temsil eder. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-belirtilen dikdörtgenin herhangi bir kısmı bu içinde bulunduğunda trueRegion; aksi halde yanlış.
+Belirtilen dikdörtgenin herhangi bir kısmı bu Bölge içinde bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF, Graphics) {#isvisible_14}
 
-Belirtilenin herhangi bir bölümününRectangleF yapı bu içinde bulunurRegion belirtilen kullanılarak çizildiğindeGraphics .
+Belirtilen Graphics kullanılarak çizildiğinde, belirtilen RectangleF yapısının herhangi bir bölümünün bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(RectangleF rect, Graphics g)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | RectangleF | buRectangleF test edilecek yapı. |
-| g | Graphics | AGraphics bu bir grafik bağlamını temsil eder. |
+| rect | RectangleF | Test edilecek RectangleF yapısı. |
+| g | Graphics | Bir Graphics nesnesi, grafik bağlamını temsil eder. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-ne zaman doğru*rect* bunun içinde yer alırRegion; aksi halde yanlış.
+*rect* bu Bölge içinde bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, Graphics) {#isvisible_2}
 
-Belirtilen noktanın bunun içinde olup olmadığını test eder.Region belirtilen kullanılarak çizildiğinde nesneGraphics nesne.
+Belirtilen Graphics nesnesi kullanılarak çizildiğinde, belirtilen noktanın bu Region nesnesi içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(int x, int y, Graphics g)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Int32 | Test edilecek noktanın x koordinatı. |
-| y | Int32 | Test edilecek noktanın y koordinatı. |
-| g | Graphics | AGraphics bu bir grafik bağlamını temsil eder. |
+| y | Int32 | test edilecek noktanın y koordinatı. |
+| g | Graphics | Bir Graphics nesnesi, grafik bağlamını temsil eder. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-belirtilen nokta bunun içinde yer aldığında trueRegion; aksi halde yanlış.
+Belirtilen nokta bu Region içinde ise true; aksi takdirde false.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_7}
 
-BelirtilenPoint yapı bunun içinde yer alırRegion .
+Belirtilen Point yapısının bu Region içinde olup olmadığını test eder.
 
 ```csharp
 public bool IsVisible(Point point)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | Point | buPoint test edilecek yapı. |
+| nokta | Point | Test edilecek Point yapısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-ne zaman doğru*point* bunun içinde yer alırRegion; aksi halde yanlış.
+Bu Bölge içinde *point* bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Point](../../point)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point, Graphics) {#isvisible_8}
 
-BelirtilenPoint yapı bunun içinde yer alırRegion belirtilen kullanılarak çizildiğindeGraphics .
+Belirtilen Graphics kullanılarak çizildiğinde, belirtilen Point yapısının bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(Point point, Graphics g)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | Point | buPoint test edilecek yapı. |
-| g | Graphics | AGraphics bu bir grafik bağlamını temsil eder. |
+| nokta | Point | Test edilecek Point yapısı. |
+| g | Graphics | Bir Graphics nesnesi, grafik bağlamını temsil eder. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-ne zaman doğru*point* bunun içinde yer alırRegion; aksi halde yanlış.
+Bu Bölge içinde *point* bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible}
 
-Belirtilen dikdörtgenin herhangi bir bölümünün bunun içinde bulunup bulunmadığını test ederRegion .
+Belirtilen dikdörtgenin herhangi bir bölümünün bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Int32 | Test edilecek dikdörtgenin sol üst köşesinin x koordinatı. |
 | y | Int32 | Test edilecek dikdörtgenin sol üst köşesinin y koordinatı. |
-| width | Int32 | Test edilecek dikdörtgenin genişliği. |
-| height | Int32 | Test edilecek dikdörtgenin yüksekliği. |
+| genişlik | Int32 | Test edilecek dikdörtgenin genişliği. |
+| yükseklik | Int32 | Test edilecek dikdörtgenin yüksekliği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-belirtilen dikdörtgenin herhangi bir kısmı bu içinde bulunduğunda trueRegion; aksi halde yanlış.
+Belirtilen dikdörtgenin herhangi bir kısmı bu Bölge içinde bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_11}
 
-Belirtilenin herhangi bir bölümününRectangle yapı this içinde yer alıyorRegion .
+Belirtilen Rectangle yapısının herhangi bir bölümünün bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | Rectangle | buRectangle test edilecek yapı. |
+| rect | Dikdörtgen | Test edilecek Rectangle yapısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, herhangi bir kısmı olduğunda true değerini döndürür.*rect* bu içinde yer alırRegion; aksi halde yanlış.
+Bu yöntem, *rect*'in herhangi bir kısmı bu Bölge içinde bulunduğunda doğru, aksi takdirde yanlış döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Rectangle](../../rectangle)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int, Graphics) {#isvisible_1}
 
-Belirtilen dikdörtgenin herhangi bir bölümünün bunun içinde bulunup bulunmadığını test ederRegion belirtilen kullanılarak çizildiğinde Graphics .
+Belirtilen Graphics kullanılarak çizildiğinde, belirtilen dikdörtgenin herhangi bir bölümünün bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height, Graphics g)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Int32 | Test edilecek dikdörtgenin sol üst köşesinin x koordinatı. |
 | y | Int32 | Test edilecek dikdörtgenin sol üst köşesinin y koordinatı. |
-| width | Int32 | Test edilecek dikdörtgenin genişliği. |
-| height | Int32 | Test edilecek dikdörtgenin yüksekliği. |
-| g | Graphics | AGraphics bu bir grafik bağlamını temsil eder. |
+| genişlik | Int32 | Test edilecek dikdörtgenin genişliği. |
+| yükseklik | Int32 | Test edilecek dikdörtgenin yüksekliği. |
+| g | Graphics | Bir Graphics nesnesi, grafik bağlamını temsil eder. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-belirtilen dikdörtgenin herhangi bir kısmı bu içinde bulunduğunda trueRegion; aksi halde yanlış.
+Belirtilen dikdörtgenin herhangi bir kısmı bu Bölge içinde bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle, Graphics) {#isvisible_12}
 
-Belirtilenin herhangi bir bölümününRectangle yapı bu içinde bulunurRegion belirtilen kullanılarak çizildiğindeGraphics .
+Belirtilen Graphics kullanılarak çizildiğinde, belirtilen Rectangle yapısının herhangi bir bölümünün bu Region içinde bulunup bulunmadığını test eder.
 
 ```csharp
 public bool IsVisible(Rectangle rect, Graphics g)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | Rectangle | buRectangle test edilecek yapı. |
-| g | Graphics | AGraphics bu bir grafik bağlamını temsil eder. |
+| rect | Dikdörtgen | Test edilecek Rectangle yapısı. |
+| g | Graphics | Bir Graphics nesnesi, grafik bağlamını temsil eder. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-herhangi bir kısmı olduğunda doğru*rect* bu içinde yer alırRegion; aksi halde yanlış.
+Bu Bölge içinde *rect*'in herhangi bir kısmı bulunduğunda doğru; aksi takdirde yanlış.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* ad alanı [System.Drawing](../../region)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

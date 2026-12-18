@@ -1,53 +1,53 @@
 ---
-title: FontFamily
-second_title: Aspose.Drawing for .NET API Referansı
-description: Benzer bir temel tasarıma ve stillerde belirli varyasyonlara sahip bir grup yazı yüzü tanımlar. Bu sınıf devralınamaz.
+title: "Sınıf FontFamily"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.FontFamily sınıfı. Benzer temel tasarıma ve belirli stil varyasyonlarına sahip bir grup tip yüzünü tanımlar. Bu sınıf kalıtılamaz."
 type: docs
-weight: 510
+weight: 500
 url: /tr/net/system.drawing/fontfamily/
 ---
 ## FontFamily class
 
-Benzer bir temel tasarıma ve stillerde belirli varyasyonlara sahip bir grup yazı yüzü tanımlar. Bu sınıf devralınamaz.
+Benzer temel tasarıma ve belirli stil varyasyonlarına sahip bir grup yazı tipini tanımlar. Bu sınıf kalıtılamaz.
 
 ```csharp
 public sealed class FontFamily : IDisposable
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [FontFamily](fontfamily#constructor)(string) | Yeni bir örneğini başlatır[`FontFamily`](../fontfamily) belirtilen ada sahip sınıf. |
-| [FontFamily](fontfamily#constructor_1)(string, FontCollection) | Yeni bir örneğini başlatır[`FontFamily`](../fontfamily) sınıf. |
+| [FontFamily](fontfamily/#constructor)(string) | Belirtilen adla `FontFamily` sınıfının yeni bir örneğini başlatır. |
+| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | `FontFamily` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace) { get; } | Genel bir monospace alırFontFamily . |
-| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif) { get; } | Genel bir sans serif alırFontFamily nesne. |
-| static [GenericSerif](../../system.drawing/fontfamily/genericserif) { get; } | Genel bir serif alırFontFamily . |
-| [Name](../../system.drawing/fontfamily/name) { get; } | Bunun adını alırFontFamily . |
-| static [Families](../../system.drawing/fontfamily/families) { get; } | Tüm öğeleri içeren bir dizi alır.FontFamily geçerli grafik bağlamıyla ilişkili nesneler. |
+| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | Genel bir tek aralıklı FontFamily alır. |
+| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | Genel bir sans serif FontFamily nesnesi alır. |
+| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | Genel bir serif FontFamily alır. |
+| [Name](../../system.drawing/fontfamily/name/) { get; } | Bu FontFamily'nin adını alır. |
+| static [Families](../../system.drawing/fontfamily/families/) { get; } | Geçerli grafik bağlamıyla ilişkili tüm FontFamily nesnelerini içeren bir dizi alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Dispose](../../system.drawing/fontfamily/dispose)() | Bunun kullandığı tüm kaynakları serbest bırakırFontFamily . |
-| override [Equals](../../system.drawing/fontfamily/equals)(object) | Belirtilen nesnenin birFontFamily ve bununla aynıFontFamily . |
-| [GetCellAscent](../../system.drawing/fontfamily/getcellascent)(FontStyle) | Tasarım birimlerinde hücre çıkışını döndürür.FontFamily belirtilen stilin. |
-| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent)(FontStyle) | Tasarım birimlerinde hücre inişini döndürür.FontFamily belirtilen stilin. |
-| [GetEmHeight](../../system.drawing/fontfamily/getemheight)(FontStyle) | Belirtilen stil için EM karesinin yazı tipi tasarım birimleri cinsinden yüksekliğini alır. |
-| override [GetHashCode](../../system.drawing/fontfamily/gethashcode)() | Bunun için bir karma kod alırFontFamily . |
-| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing)(FontStyle) | Tasarım birimlerindeki satır aralığını döndürür.FontFamily belirtilen stilin. Satır aralığı, birbirini izleyen iki metin satırının taban satırları arasındaki dikey mesafedir. |
-| [GetName](../../system.drawing/fontfamily/getname)(int) | Bunun belirtilen dilde adını döndürürFontFamily . |
-| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable)(FontStyle) | BelirtilenFontStyle numaralandırma mevcut. |
+| [Dispose](../../system.drawing/fontfamily/dispose/)() | Bu FontFamily tarafından kullanılan tüm kaynakları serbest bırakır. |
+| override [Equals](../../system.drawing/fontfamily/equals/)(object) | Belirtilen nesnenin bir FontFamily olup olmadığını ve bu FontFamily ile aynı olup olmadığını gösterir. |
+| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | Belirtilen stilin FontFamily'sinin tasarım birimlerindeki hücre yükselişini döndürür. |
+| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | Belirtilen stilin FontFamily'sinin tasarım birimlerindeki hücre alçalmasını döndürür. |
+| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | Belirtilen stil için EM karesinin, yazı tipi tasarım birimlerinde yüksekliğini alır. |
+| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | Bu FontFamily için bir karma kodu alır. |
+| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | Belirtilen stilin FontFamily'sinin tasarım birimlerindeki satır aralığını döndürür. Satır aralığı, iki ardışık metin satırının temel çizgileri arasındaki dikey mesafedir. |
+| [GetName](../../system.drawing/fontfamily/getname/)(int) | Bu FontFamily'nin, belirtilen dildeki adını döndürür. |
+| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | Belirtilen FontStyle numarasının mevcut olup olmadığını gösterir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing](../../system.drawing)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

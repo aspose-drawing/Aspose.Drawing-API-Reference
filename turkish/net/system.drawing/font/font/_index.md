@@ -1,327 +1,327 @@
 ---
-title: Font
-second_title: Aspose.Drawing for .NET API Referansı
-description: Yeni bir örneğini başlatırFontsystem.drawing/font sınıf belirtilen mevcut olanı kullanırFont veFontStyle numaralandırma..
+title: "Font.Font"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Font yapıcı. Belirtilen mevcut Font ve FontStyle enum'ını kullanan Font sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/system.drawing/font/font/
 ---
 ## Font(Font, FontStyle) {#constructor}
 
-Yeni bir örneğini başlatır[`Font`](../../font) sınıf belirtilen mevcut olanı kullanırFont veFontStyle numaralandırma..
+[`Font`](../) sınıfının yeni bir örneğini başlatır, belirtilen mevcut Font ve FontStyle enum'ını kullanır..
 
 ```csharp
 public Font(Font prototype, FontStyle newStyle)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| prototype | Font | Var olanFont hangi yeni oluşturmak içinFont. |
-| newStyle | FontStyle | buFontStyleyenisine başvurmakFont . Birden çok değerFontStyle numaralandırma VEYA operatörü ile birleştirilebilir. |
+| prototip | YazıTipi | Yeni Fontu oluşturmak için kullanılacak mevcut Font. |
+| newStyle | FontStyle | Yeni Fonta uygulanacak FontStyle. FontStyle enum'ının birden fazla değeri OR operatörüyle birleştirilebilir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [FontStyle](../../fontstyle)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float) {#constructor_1}
 
-Yeni bir örneğini başlatır[`Font`](../../font) sınıf.
+Yeni bir [`Font`](../) sınıf örneği başlatır.
 
 ```csharp
 public Font(FontFamily family, float emSize)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| family | FontFamily | buFontFamily yeniFont. |
-| emSize | Single | Yeni yazı tipinin punto cinsinden em boyutu. |
+| family | FontFamily | Yeni Fontun FontFamily'si. |
+| emSize | Single | Yeni fontun puan cinsinden em-boyutu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../fontfamily)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle) {#constructor_2}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirli bir boyut ve stil kullanan sınıf..
+Belirtilen boyut ve stil kullanılarak yeni bir [`Font`](../) sınıf örneği başlatır.
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| family | FontFamily | buFontFamily yeniFont. |
-| emSize | Single | Yeni yazı tipinin punto cinsinden em boyutu. |
-| style | FontStyle | buFontStyle yeni yazı tipi. |
+| family | FontFamily | Yeni Fontun FontFamily'si. |
+| emSize | Single | Yeni fontun puan cinsinden em-boyutu. |
+| stil | FontStyle | Yeni fontun FontStyle'ı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../fontfamily)
-* enum [FontStyle](../../fontstyle)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [FontStyle](../../fontstyle/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit) {#constructor_3}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirtilen bir boyut, stil ve birim kullanan sınıf.
+Belirtilen boyut, stil ve birim kullanılarak yeni bir [`Font`](../) sınıf örneği başlatır.
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| family | FontFamily | buFontFamily yeniFont. |
-| emSize | Single | tarafından belirtilen birimlerde yeni yazı tipinin em-boyutu*unit* parametre. |
-| style | FontStyle | buFontStyle yeni yazı tipi. |
-| unit | GraphicsUnit | buGraphicsUnit yeni yazı tipi. |
+| family | FontFamily | Yeni Fontun FontFamily'si. |
+| emSize | Single | Yeni fontun *unit* parametresiyle belirtilen birimlerdeki em-boyutu. |
+| stil | FontStyle | Yeni fontun FontStyle'ı. |
+| birim | GraphicsUnit | Yeni fontun GraphicsUnit'ı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../fontfamily)
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte) {#constructor_4}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirtilen bir boyut, stil, birim ve karakter kümesi kullanan sınıf..
+Belirtilen boyut, stil, birim ve karakter kümesi kullanılarak yeni bir [`Font`](../) sınıf örneği başlatır.
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| family | FontFamily | buFontFamily yeniFont. |
-| emSize | Single | tarafından belirtilen birimlerde yeni yazı tipinin em-boyutu*unit* parametre. |
-| style | FontStyle | buFontStyle yeni yazı tipi. |
-| unit | GraphicsUnit | buGraphicsUnit yeni yazı tipi. |
-| gdiCharSet | Byte | Yeni yazı tipi için kullanılacak GDI karakter kümesi. |
+| family | FontFamily | Yeni Fontun FontFamily'si. |
+| emSize | Single | Yeni fontun *unit* parametresiyle belirtilen birimlerdeki em-boyutu. |
+| stil | FontStyle | Yeni fontun FontStyle'ı. |
+| birim | GraphicsUnit | Yeni fontun GraphicsUnit'ı. |
+| gdiCharSet | Byte | Yeni font için kullanılacak GDI karakter kümesi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../fontfamily)
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_5}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirtilen bir boyut, stil, birim ve karakter kümesi kullanan sınıf..
+Belirtilen boyut, stil, birim ve karakter kümesi kullanılarak yeni bir [`Font`](../) sınıf örneği başlatır.
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
     bool gdiVerticalFont)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| family | FontFamily | buFontFamily yeniFont. |
-| emSize | Single | tarafından belirtilen birimlerde yeni yazı tipinin em-boyutu*unit* parametre. |
-| style | FontStyle | buFontStyle yeni yazı tipi. |
-| unit | GraphicsUnit | buGraphicsUnit yeni yazı tipi. |
-| gdiCharSet | Byte | Yeni yazı tipi için kullanılacak GDI karakter kümesi. |
-| gdiVerticalFont | Boolean | Yeni yazı tipinin bir GDI dikey yazı tipinden türetilmiş olup olmadığını gösteren bir Boole değeri. |
+| family | FontFamily | Yeni Fontun FontFamily'si. |
+| emSize | Single | Yeni fontun *unit* parametresiyle belirtilen birimlerdeki em-boyutu. |
+| stil | FontStyle | Yeni fontun FontStyle'ı. |
+| birim | GraphicsUnit | Yeni fontun GraphicsUnit'ı. |
+| gdiCharSet | Byte | Yeni font için kullanılacak GDI karakter kümesi. |
+| gdiVerticalFont | Boolean | Yeni fontun bir GDI dikey fontundan türetilip türetilmediğini belirten Boolean değer. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../fontfamily)
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, GraphicsUnit) {#constructor_6}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirli bir boyut ve birim kullanan sınıf. Stili şu şekilde ayarlar:Regular .
+Belirtilen boyut ve birim kullanılarak yeni bir [`Font`](../) sınıf örneği başlatır. Stili Regular olarak ayarlar.
 
 ```csharp
 public Font(FontFamily family, float emSize, GraphicsUnit unit)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| family | FontFamily | buFontFamily yeniFont. |
-| emSize | Single | tarafından belirtilen birimlerde yeni yazı tipinin em-boyutu*unit* parametre. |
-| unit | GraphicsUnit | buGraphicsUnit yeni yazı tipi. |
+| family | FontFamily | Yeni Fontun FontFamily'si. |
+| emSize | Single | Yeni fontun *unit* parametresiyle belirtilen birimlerdeki em-boyutu. |
+| birim | GraphicsUnit | Yeni fontun GraphicsUnit'ı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../fontfamily)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../fontfamily/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float) {#constructor_7}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirtilen bir boyutu kullanan sınıf.
+Belirtilen boyut kullanılarak yeni bir [`Font`](../) sınıf örneği başlatır.
 
 ```csharp
 public Font(string familyName, float emSize)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| familyName | String | Yeni için FontFamily'nin bir dize temsiliFont. |
-| emSize | Single | Yeni yazı tipinin punto cinsinden em boyutu. |
+| familyName | String | Yeni Font için FontFamily'nin dize temsili. |
+| emSize | Single | Yeni fontun puan cinsinden em-boyutu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle) {#constructor_8}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirtilen bir boyut ve stil kullanan sınıf.
+Belirtilen boyut ve stil kullanılarak yeni bir [`Font`](../) sınıf örneği başlatır.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| familyName | String | Yeni için FontFamily'nin bir dize temsiliFont. |
-| emSize | Single | Yeni yazı tipinin punto cinsinden em boyutu. |
-| style | FontStyle | buFontStyle yeni yazı tipi. |
+| familyName | String | Yeni Font için FontFamily'nin dize temsili. |
+| emSize | Single | Yeni fontun puan cinsinden em-boyutu. |
+| stil | FontStyle | Yeni fontun FontStyle'ı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [FontStyle](../../fontstyle)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit) {#constructor_9}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirtilen bir boyut, stil ve birim kullanan sınıf.
+Belirtilen boyut, stil ve birim kullanılarak yeni bir [`Font`](../) sınıf örneği başlatır.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| familyName | String | bir dize temsiliFontFamily yeni içinFont. |
-| emSize | Single | tarafından belirtilen birimlerde yeni yazı tipinin em-boyutu*unit* parametre. |
-| style | FontStyle | buFontStyle yeni yazı tipi. |
-| unit | GraphicsUnit | buGraphicsUnit yeni yazı tipi. |
+| familyName | String | Yeni Font için FontFamily'nin dize temsili. |
+| emSize | Single | Yeni fontun *unit* parametresiyle belirtilen birimlerdeki em-boyutu. |
+| stil | FontStyle | Yeni fontun FontStyle'ı. |
+| birim | GraphicsUnit | Yeni fontun GraphicsUnit'ı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte) {#constructor_10}
 
-Yeni bir örneğini başlatır[`Font`](../../font)belirtilen bir boyut, stil, birim ve karakter kümesi kullanan sınıf.
+Belirtilen bir boyut, stil, birim ve karakter kümesi kullanarak [`Font`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| familyName | String | Yeni için FontFamily'nin bir dize temsiliFont. |
-| emSize | Single | tarafından belirtilen birimlerde yeni yazı tipinin em-boyutu*unit* parametre. |
-| style | FontStyle | buFontStyle yeni yazı tipi. |
-| unit | GraphicsUnit | buGraphicsUnit yeni yazı tipi. |
-| gdiCharSet | Byte | AByte bu yazı tipi için kullanılacak bir GDI karakter kümesini belirtir. |
+| familyName | String | Yeni Font için FontFamily'nin dize temsili. |
+| emSize | Single | Yeni fontun *unit* parametresiyle belirtilen birimlerdeki em-boyutu. |
+| stil | FontStyle | Yeni fontun FontStyle'ı. |
+| birim | GraphicsUnit | Yeni fontun GraphicsUnit'ı. |
+| gdiCharSet | Byte | Bu yazı tipi için kullanılacak bir GDI karakter kümesini belirten bir Byte. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_11}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirtilen boyut, stil, birim ve karakter kümesini kullanan sınıf.
+Belirtilen boyut, stil, birim ve karakter kümesini kullanarak [`Font`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
     bool gdiVerticalFont)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| familyName | String | Yeni için FontFamily'nin bir dize temsiliFont. |
-| emSize | Single | tarafından belirtilen birimlerde yeni yazı tipinin em-boyutu*unit* parametre. |
-| style | FontStyle | buFontStyle yeni yazı tipi. |
-| unit | GraphicsUnit | buGraphicsUnit yeni yazı tipi. |
-| gdiCharSet | Byte | AByte bu yazı tipi için kullanılacak bir GDI karakter kümesini belirtir. |
-| gdiVerticalFont | Boolean | Yeni olup olmadığını gösteren bir Boole değeriFont GDI dikey yazı tipinden türetilmiştir. |
+| familyName | String | Yeni Font için FontFamily'nin dize temsili. |
+| emSize | Single | Yeni fontun *unit* parametresiyle belirtilen birimlerdeki em-boyutu. |
+| stil | FontStyle | Yeni fontun FontStyle'ı. |
+| birim | GraphicsUnit | Yeni fontun GraphicsUnit'ı. |
+| gdiCharSet | Byte | Bu yazı tipi için kullanılacak bir GDI karakter kümesini belirten bir Byte. |
+| gdiVerticalFont | Boolean | Yeni Font'un bir GDI dikey yazı tipinden türetilip türetilmediğini gösteren bir Boolean değeri. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [FontStyle](../../fontstyle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* enum [FontStyle](../../fontstyle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, GraphicsUnit) {#constructor_12}
 
-Yeni bir örneğini başlatır[`Font`](../../font) belirtilen bir boyut ve birim kullanan sınıf. Stil şu şekilde ayarlandı:Regular .
+Belirtilen bir boyut ve birim kullanarak [`Font`](../) sınıfının yeni bir örneğini başlatır. Stil Regular olarak ayarlanır.
 
 ```csharp
 public Font(string familyName, float emSize, GraphicsUnit unit)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| familyName | String | Yeni için FontFamily'nin bir dize temsiliFont. |
-| emSize | Single | tarafından belirtilen birimlerde yeni yazı tipinin em-boyutu*unit* parametre. |
-| unit | GraphicsUnit | buGraphicsUnit yeni yazı tipi. |
+| familyName | String | Yeni Font için FontFamily'nin dize temsili. |
+| emSize | Single | Yeni fontun *unit* parametresiyle belirtilen birimlerdeki em-boyutu. |
+| birim | GraphicsUnit | Yeni fontun GraphicsUnit'ı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Font](../../font)
-* ad alanı [System.Drawing](../../font)
-* toplantı [Aspose.Drawing](../../../)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Font](../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

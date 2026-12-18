@@ -1,51 +1,62 @@
 ---
-title: System.Drawing
-second_title: Aspose.Drawing for .NET API Referansı
-description: Drawingad alanı GDI temel grafik işlevine erişim sağlar. Drawing2D Imaging  veText ad alanları.
+title: "System.Drawing"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Drawing ad alanı, GDI temel grafik işlevselliğine erişim sağlar. Daha gelişmiş işlevsellik, Drawing2D, Imaging ve Text ad alanlarında sağlanır."
 type: docs
-weight: 20
+weight: 10
 url: /tr/net/system.drawing/
 ---
-Drawingad alanı, GDI+ temel grafik işlevine erişim sağlar. Drawing2D ,Imaging , veText ad alanları.
+Drawing ad alanı, GDI+ temel grafik işlevselliğine erişim sağlar. Daha gelişmiş işlevsellik, Drawing2D, Imaging ve Text ad alanlarında sağlanır.
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [Bitmap](./bitmap) | Bir grafik görüntüsü için piksel verilerinden ve özniteliklerinden oluşan bir bit eşlemi kapsüller. A[`Bitmap`](../system.drawing/bitmap) piksel verileriyle tanımlanan resimlerle çalışmak için kullanılan bir nesnedir. |
-| [Brush](./brush) | Dikdörtgenler, elipsler, turtalar, çokgenler ve yollar gibi grafik şekillerin iç kısımlarını doldurmak için kullanılan nesneleri tanımlar. |
-| [Brushes](./brushes) | Tüm standart renkler için fırçalar. Bu sınıf devralınamaz. |
-| [ColorConverter](./colorconverter) | Renkleri bir veri türünden diğerine dönüştürür. |
-| [ColorTranslator](./colortranslator) | Renkleri GDI+'ya ve GDI+'dan çevirirColor yapılar. Bu sınıf devralınamaz. |
-| [DrawingSettings](./drawingsettings) | Henüz tam olarak uygulanmayan bazı özelliklerin kullanılması durumunda çizim kitaplığının davranışını ayarlamaya izin verir. |
-| [Font](./font) | Yazı tipi yüzü, boyutu ve stil öznitelikleri dahil olmak üzere metin için belirli bir biçim tanımlar. Bu sınıf devralınamaz. |
-| [FontFamily](./fontfamily) | Benzer bir temel tasarıma ve stillerde belirli varyasyonlara sahip bir grup yazı yüzü tanımlar. Bu sınıf devralınamaz. |
-| [Graphics](./graphics) | Çizim yüzeyini içine alır. |
-| [Icon](./icon) | Bir nesneyi temsil etmek için kullanılan küçük bir bitmap görüntüsü olan bir Windows simgesini temsil eder. Boyutları sistem tarafından belirlense de simgeler saydam bitmapler olarak düşünülebilir. |
-| [Image](./image) | Bitmap ve Metafile kökenli sınıflar için işlevsellik sağlayan soyut bir temel sınıf. |
-| [NamespaceDoc](./namespacedoc) | Drawingad alanı, GDI+ temel grafik işlevine erişim sağlar. Drawing2D ,Imaging , veText ad alanları. |
-| [Pen](./pen) | Çizgiler ve eğriler çizmek için kullanılan bir nesneyi tanımlar. |
-| [Pens](./pens) | Tüm standart renkler için kalemler. Bu sınıf devralınamaz. |
-| [Region](./region) | Dikdörtgenler ve yollardan oluşan bir grafik şeklinin içini tanımlar. Bu sınıf devralınamaz. |
-| [SolidBrush](./solidbrush) | Tek renkli bir fırça tanımlar. Fırçalar, dikdörtgenler, elipsler, turtalar, çokgenler ve yollar gibi grafik şekillerini doldurmak için kullanılır. |
-| [StringFormat](./stringformat) | Metin düzeni bilgilerini (hizalama, yönlendirme ve sekme durakları gibi) içine alır görüntüleme manipülasyonları (üç nokta ekleme ve ulusal rakam değiştirme gibi) ve OpenType özellikleri. Bu sınıf devralınamaz. |
-| [SystemColors](./systemcolors) | SystemColors sınıf birColor Windows görüntüleme öğesinin rengi olan Structure . |
-| [SystemFonts](./systemfonts) | Windows görüntüleme öğelerinde metni görüntülemek için kullanılan yazı tiplerini belirtir. |
-| [SystemIcons](./systemicons) | SystemIcons sınıfının her özelliği birIcon Windows sistem genelindeki simgeler için nesne. Bu sınıf devralınamaz. |
-| [TextureBrush](./texturebrush) | TextureBrush sınıfının her özelliği, bir şeklin içini doldurmak için bir görüntü kullanan bir Brush nesnesidir. Bu sınıf devralınamaz. |
-## numaralandırma
+| [Bitmap](./bitmap/) | Bir bitmap'i kapsüller; bu, bir grafik görüntüsünün piksel verileri ve özelliklerinden oluşur. A [`Bitmap`](../system.drawing/bitmap/) piksel verileriyle tanımlanan görüntülerle çalışmak için kullanılan bir nesnedir. |
+| [Brush](./brush/) | Dikdörtgenler, elipsler, dilimler, çokgenler ve yollar gibi grafik şekillerin içini doldurmak için kullanılan nesneleri tanımlar. |
+| [Brushes](./brushes/) | Standart tüm renkler için fırçalar. Bu sınıf kalıtılamaz. |
+| [ColorConverter](./colorconverter/) | Renkleri bir veri tipinden diğerine dönüştürür. |
+| [ColorTranslator](./colortranslator/) | Renkleri GDI+ Color yapılarıyla ileri ve geri çevirir. Bu sınıf kalıtılamaz. |
+| [DrawingSettings](./drawingsettings/) | Henüz tamamen uygulanmamış bazı özelliklerin kullanılması durumunda çizim kütüphanesinin davranışını ayarlamaya izin verir. |
+| [Font](./font/) | Metin için belirli bir format tanımlar; font tipi, boyutu ve stil özelliklerini içerir. Bu sınıf kalıtılamaz. |
+| [FontFamily](./fontfamily/) | Benzer temel tasarıma ve belirli stil varyasyonlarına sahip bir grup yazı tipini tanımlar. Bu sınıf kalıtılamaz. |
+| [Graphics](./graphics/) | Çizim yüzeyini kapsüller. |
+| [Icon](./icon/) | Bir Windows simgesini temsil eder; bu, bir nesneyi temsil etmek için kullanılan küçük bir bitmap görüntüsüdür. Simgeler, boyutları sistem tarafından belirlense de, şeffaf bitmapler olarak düşünülebilir. |
+| [Image](./image/) | Bitmap ve Metafile türevi sınıflar için işlevsellik sağlayan soyut bir temel sınıftır. |
+| [Pen](./pen/) | Çizgileri ve eğrileri çizmek için kullanılan bir nesneyi tanımlar. |
+| [Pens](./pens/) | Standart tüm renkler için kalemler. Bu sınıf kalıtılamaz. |
+| [Region](./region/) | Dikdörtgenler ve yollarla oluşturulmuş bir grafik şeklinin iç kısmını tanımlar. Bu sınıf kalıtılamaz. |
+| [SolidBrush](./solidbrush/) | Tek renkli bir fırça tanımlar. Fırçalar, dikdörtgenler, elipsler, pasta dilimleri, çokgenler ve yollar gibi grafik şekilleri doldurmak için kullanılır. |
+| [StringFormat](./stringformat/) | Metin yerleşim bilgilerini (hizalama, yönelim ve sekme durakları gibi) ve görüntü manipülasyonlarını (üç nokta ekleme ve ulusal rakam ikamesi gibi) ve OpenType özelliklerini kapsar. Bu sınıf miras alınamaz. |
+| [SystemColors](./systemcolors/) | SystemColors sınıfının her özelliği, bir Windows görüntü öğesinin rengi olan bir Color yapısıdır. |
+| [SystemFonts](./systemfonts/) | Windows görüntü öğelerinde metni görüntülemek için kullanılan yazı tiplerini belirtir. |
+| [SystemIcons](./systemicons/) | SystemIcons sınıfının her özelliği, Windows genel sistem simgeleri için bir Icon nesnesidir. Bu sınıf kalıtılamaz. |
+| [TextureBrush](./texturebrush/) | TextureBrush sınıfının her özelliği, bir şeklin içini bir görüntüyle dolduran bir Brush nesnesidir. Bu sınıf kalıtılamaz. |
+## Structures
 
-| numaralandırma | Tanım |
+| Yapı | Açıklama |
 | --- | --- |
-| [ContentAlignment](./contentalignment) | Çizim yüzeyindeki içeriğin hizalamasını belirtir. |
-| [CopyPixelOperation](./copypixeloperation) | Bir piksel kopyalama işlemindeki kaynak rengin, nihai rengi elde etmek için hedef renkle nasıl birleştirileceğini belirler. |
-| [FontStyle](./fontstyle) | Metne uygulanan stil bilgilerini belirtir. |
-| [GraphicsUnit](./graphicsunit) | Verilen veriler için ölçü birimini belirtir. |
-| [KnownColor](./knowncolor) | Bilinen sistem renklerini belirtir. |
-| [RotateFlipType](./rotatefliptype) | Bir görüntünün dönüş yönünü ve görüntüyü çevirmek için kullanılan ekseni belirtir. |
-| [StringAlignment](./stringalignment) | Bir metin dizesinin yerleşim dikdörtgenine göre hizalamasını belirtir. |
-| [StringDigitSubstitute](./stringdigitsubstitute) | StringDigitSubstitute numaralandırma, bir dizede digits öğesinin kullanıcının yerel ayarına veya diline göre nasıl değiştirileceğini belirtir. |
-| [StringFormatFlags](./stringformatflags) | Metin dizeleri için görüntüleme ve düzen bilgilerini belirtir. |
-| [StringTrimming](./stringtrimming) | Bir düzen şekline tam olarak sığmayan bir dizeden karakterlerin nasıl kırpılacağını belirtir. |
+| [CharacterRange](./characterrange/) | Bir dizedeki karakter konumları aralığını belirtir. |
+| [Color](./color/) | ARGB (alfa, kırmızı, yeşil, mavi) rengi temsil eder. |
+| [Point](./point/) | İki boyutlu bir düzlemde bir noktayı tanımlayan tamsayı x ve y koordinatlarından oluşan sıralı bir çifti temsil eder. |
+| [PointF](./pointf/) | İki boyutlu bir düzlemde bir noktayı tanımlayan kayan noktalı x ve y koordinatlarından oluşan sıralı bir çifti temsil eder. |
+| [Rectangle](./rectangle/) | Bir dikdörtgenin konumunu ve boyutunu temsil eden dört tamsayıdan oluşan bir küme depolar. |
+| [RectangleF](./rectanglef/) | Bir dikdörtgenin konumunu ve boyutunu temsil eden dört kayan nokta sayısını depolar. Daha gelişmiş bölge işlevleri için bir Region nesnesi kullanın. |
+| [Size](./size/) | Genellikle bir dikdörtgenin genişliği ve yüksekliği olan tamsayılardan oluşan sıralı bir çifti depolar. |
+| [SizeF](./sizef/) | Genellikle bir dikdörtgenin genişliği ve yüksekliği olan kayan noktalı sayılardan oluşan sıralı bir çifti depolar. |
+## Numaralandırma
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+| Numaralandırma | Açıklama |
+| --- | --- |
+| [ContentAlignment](./contentalignment/) | Çizim yüzeyindeki içeriğin hizalamasını belirtir. |
+| [CopyPixelOperation](./copypixeloperation/) | Kopya piksel işleminde kaynak rengin hedef renk ile nasıl birleştirileceğini ve nihai rengi oluşturacağını belirler. |
+| [FontStyle](./fontstyle/) | Metne uygulanan stil bilgilerini belirtir. |
+| [GraphicsUnit](./graphicsunit/) | Verilen veri için ölçü birimini belirtir. |
+| [KnownColor](./knowncolor/) | Bilinen sistem renklerini belirtir. |
+| [RotateFlipType](./rotatefliptype/) | Bir görüntünün döndürülme yönünü ve görüntüyü çevirmek için kullanılan ekseni belirtir. |
+| [StringAlignment](./stringalignment/) | Bir metin dizesinin yerleşim dikdörtgenine göre hizalamasını belirtir. |
+| [StringDigitSubstitute](./stringdigitsubstitute/) | StringDigitSubstitute sayımı, bir dizedeki rakamların kullanıcının yerel ayarı veya dili doğrultusunda nasıl değiştirileceğini belirtir. |
+| [StringFormatFlags](./stringformatflags/) | Metin dizeleri için görüntüleme ve yerleşim bilgilerini belirtir. |
+| [StringTrimming](./stringtrimming/) | Bir yerleşim şekline tamamen sığmayan bir dizeden karakterlerin nasıl kırpılacağını belirtir. |
+
+
