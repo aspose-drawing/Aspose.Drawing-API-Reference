@@ -1,14 +1,14 @@
 ---
-title: ColorPalette.Entries
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorPalette 財産. の配列を取得しますColor構造物.
+title: "ColorPalette.Entries"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorPalette プロパティ。Color 構造体の配列を取得します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.imaging/colorpalette/entries/
 ---
 ## ColorPalette.Entries property
 
-の配列を取得しますColor構造物.
+Color 構造体の配列を取得します。
 
 ```csharp
 public Color[] Entries { get; }
@@ -16,13 +16,13 @@ public Color[] Entries { get; }
 
 ### 戻り値
 
-の配列Colorこれを構成する構造ColorPalette.
+この ColorPalette を構成する Color 構造体の配列です。
 
-### 関連項目
+### 参照
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorPalette](../)
-* 名前空間 [System.Drawing.Imaging](../../colorpalette/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colorpalette/)
+* assembly [Aspose.Drawing](../../../)
 
 

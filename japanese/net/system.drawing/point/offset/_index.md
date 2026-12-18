@@ -1,48 +1,48 @@
 ---
-title: Point.Offset
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. これを翻訳しますPoint指定された量によって.
+title: "Point.Offset"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。 指定された量だけこの Point を平行移動します"
 type: docs
 weight: 130
 url: /ja/net/system.drawing/point/offset/
 ---
 ## Offset(int, int) {#offset}
 
-これを翻訳しますPoint指定された量によって.
+この Point を指定された量だけ平行移動します。
 
 ```csharp
 public void Offset(int dx, int dy)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dx | Int32 | x 座標をオフセットする量。 |
-| dy | Int32 | 座標をオフセットする量。 |
+| dx | Int32 | x座標をオフセットする量 |
+| dy | Int32 | y座標をオフセットする量 |
 
-### 関連項目
+### 参照
 
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Offset(Point) {#offset_1}
 
-これを翻訳しますPoint指定されたPoint.
+この Point を指定された Point で平行移動します。
 
 ```csharp
 public void Offset(Point p)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| p | Point | のPointこれをオフセットして使用Point. |
+| p | Point | この Point をオフセットするために使用される Point |
 
-### 関連項目
+### 参照
 
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PrinterResolution.Y
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrinterResolution 財産. プリンターの垂直解像度を取得または設定します ドット/インチ
+title: "PrinterResolution.Y"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrinterResolution プロパティ。垂直方向のプリンター解像度（ドットパーインチ）を取得または設定します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing.printing/printerresolution/y/
 ---
 ## PrinterResolution.Y property
 
-プリンターの垂直解像度を取得または設定します (ドット/インチ)。
+垂直プリンター解像度（dpi）を取得または設定します。
 
 ```csharp
 public int Y { get; set; }
@@ -16,12 +16,12 @@ public int Y { get; set; }
 
 ### 戻り値
 
-プリンターの垂直解像度 (ドット/インチ)。
+垂直方向のプリンター解像度（ドットパーインチ）です。
 
-### 関連項目
+### 参照
 
 * class [PrinterResolution](../)
-* 名前空間 [System.Drawing.Printing](../../printerresolution/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printerresolution/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: StringFormat.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: StringFormat 方法. これの正確なコピーを作成しますStringFormat物体
+title: "StringFormat.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "StringFormat メソッド。この StringFormat オブジェクトの完全なコピーを作成します。"
 type: docs
 weight: 110
 url: /ja/net/system.drawing/stringformat/clone/
 ---
 ## StringFormat.Clone method
 
-これの正確なコピーを作成します[`StringFormat`](../)物体。
+この [`StringFormat`](../) オブジェクトの完全なコピーを作成します。
 
 ```csharp
 public StringFormat Clone()
@@ -16,12 +16,12 @@ public StringFormat Clone()
 
 ### 戻り値
 
-の[`StringFormat`](../)このメソッドが作成するオブジェクト。
+このメソッドが作成する [`StringFormat`](../) オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [StringFormat](../)
-* 名前空間 [System.Drawing](../../stringformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

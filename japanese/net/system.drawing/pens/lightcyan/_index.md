@@ -1,28 +1,28 @@
 ---
-title: Pens.LightCyan
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. ライトシアンを取得しますPen.
+title: "Pens.LightCyan"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。ライトシアン ペンを取得します"
 type: docs
 weight: 660
 url: /ja/net/system.drawing/pens/lightcyan/
 ---
 ## Pens.LightCyan property
 
-ライトシアンを取得しますPen.
+ライトシアンのペンを取得します。
 
 ```csharp
 public static Pen LightCyan { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ライトシアンPen.
+ライトシアン ペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

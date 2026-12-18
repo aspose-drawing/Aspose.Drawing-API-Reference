@@ -1,28 +1,28 @@
 ---
-title: StringFormat.SetMeasurableCharacterRanges
-second_title: Aspose.Drawing for .NET API リファレンス
-description: StringFormat 方法. の配列を指定しますCharacterRangeへの呼び出しによって測定される文字の範囲を表す構造体MeasureCharacterRanges method.
+title: "StringFormat.SetMeasurableCharacterRanges"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "StringFormat メソッド。MeasureCharacterRanges メソッドの呼び出しで測定される文字範囲を表す CharacterRange 構造体の配列を指定します。"
 type: docs
 weight: 150
 url: /ja/net/system.drawing/stringformat/setmeasurablecharacterranges/
 ---
 ## StringFormat.SetMeasurableCharacterRanges method
 
-の配列を指定しますCharacterRangeへの呼び出しによって測定される文字の範囲を表す構造体MeasureCharacterRanges method.
+MeasureCharacterRanges メソッドの呼び出しで測定される文字範囲を表す CharacterRange 構造体の配列を指定します。
 
 ```csharp
 public void SetMeasurableCharacterRanges(CharacterRange[] ranges)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| ranges | CharacterRange[] | の配列CharacterRangeへの呼び出しによって測定される文字の範囲を指定する構造体MeasureCharacterRanges方法。 |
+| ranges | CharacterRange[] | MeasureCharacterRanges メソッドの呼び出しで測定される文字範囲を指定する CharacterRange 構造体の配列です。 |
 
-### 関連項目
+### 参照
 
 * struct [CharacterRange](../../characterrange/)
 * class [StringFormat](../)
-* 名前空間 [System.Drawing](../../stringformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

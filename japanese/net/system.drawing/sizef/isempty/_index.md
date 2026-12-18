@@ -1,23 +1,23 @@
 ---
-title: SizeF.IsEmpty
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 財産. かどうかを示す値を取得しますSizeF構造体の幅と高さはゼロです.
+title: "SizeF.IsEmpty"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF プロパティ。この SizeF 構造体の幅と高さがゼロかどうかを示す値を取得します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/sizef/isempty/
 ---
 ## SizeF.IsEmpty property
 
-かどうかを示す値を取得します。SizeF構造体の幅と高さはゼロです.
+この SizeF 構造体の幅と高さがゼロかどうかを示す値を取得します。
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.MetafileSize
-second_title: Aspose.Drawing for .NET API リファレンス
-description: MetafileHeader 財産. 関連付けられているファイルのサイズをバイト単位で取得しますMetafile.
+title: "MetafileHeader.MetafileSize"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "MetafileHeader プロパティ。関連付けられた Metafile のサイズ（バイト単位）を取得します"
 type: docs
 weight: 70
 url: /ja/net/system.drawing.imaging/metafileheader/metafilesize/
 ---
 ## MetafileHeader.MetafileSize property
 
-関連付けられているファイルのサイズをバイト単位で取得します[`Metafile`](../../metafile/).
+関連付けられた [`Metafile`](../../metafile/) のサイズ（バイト単位）を取得します。
 
 ```csharp
 public int MetafileSize { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [MetafileHeader](../)
-* 名前空間 [System.Drawing.Imaging](../../metafileheader/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

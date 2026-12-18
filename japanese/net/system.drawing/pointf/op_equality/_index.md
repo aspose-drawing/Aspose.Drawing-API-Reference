@@ -1,32 +1,32 @@
 ---
-title: PointF.op_Equality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PointF 方法. 2 つの比較PointF構造体. 結果は構造体の値がXとY つの properties PointF構造は等しい.
+title: "PointF.op_Equality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PointF メソッド。2 つの PointF 構造体を比較します。結果は、2 つの PointF 構造体の X および Y プロパティの値が等しいかどうかを示します"
 type: docs
 weight: 120
 url: /ja/net/system.drawing/pointf/op_equality/
 ---
 ## PointF Equality operator
 
-2 つの比較PointF構造体. 結果は、構造体の値がXとY つの properties PointF構造は等しい.
+2 つの PointF 構造体を比較します。結果は、2 つの PointF 構造体の X および Y プロパティの値が等しいかどうかを指定します。
 
 ```csharp
 public static bool operator ==(PointF left, PointF right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | PointF | 初めPointF比べる。 |
-| right | PointF | 2番PointF比べる。 |
+| 左 | PointF | 比較する最初の PointF。 |
+| 右 | PointF | 比較する2番目の PointF。 |
 
 ### 戻り値
 
-真の場合XとY left と right の値PointF構造は等しいです。それ以外の場合は false。
+左側と右側の PointF 構造体の X と Y の値が等しい場合は true、そうでない場合は false。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../)
-* 名前空間 [System.Drawing](../../pointf/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

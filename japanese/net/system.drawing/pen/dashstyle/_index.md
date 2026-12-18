@@ -1,14 +1,14 @@
 ---
-title: Pen.DashStyle
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pen 財産. これで描かれた破線に使用されるスタイルを取得または設定しますPen.
+title: "Pen.DashStyle"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pen プロパティ。 この Pen で描画された破線に使用されるスタイルを取得または設定します。"
 type: docs
 weight: 110
 url: /ja/net/system.drawing/pen/dashstyle/
 ---
 ## Pen.DashStyle property
 
-これで描かれた破線に使用されるスタイルを取得または設定しますPen.
+このペンで描画された破線に使用されるスタイルを取得または設定します。
 
 ```csharp
 public DashStyle DashStyle { get; set; }
@@ -16,13 +16,13 @@ public DashStyle DashStyle { get; set; }
 
 ### 戻り値
 
-あDashStyleこれは、これで破線 draw に使用されるスタイルを表しますPen.
+この Pen で描画された破線に使用されるスタイルを表す DashStyle。
 
-### 関連項目
+### 参照
 
 * enum [DashStyle](../../../system.drawing.drawing2d/dashstyle/)
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,51 +1,51 @@
 ---
-title: ImageAttributes.SetOutputChannel
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリの CMYK シアンマゼンタイエローブラック 出力チャネルを設定します
+title: "ImageAttributes.SetOutputChannel"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトのカテゴリ用に CMYK cyanmagentayellowblack 出力チャンネルを設定します。"
 type: docs
 weight: 200
 url: /ja/net/system.drawing.imaging/imageattributes/setoutputchannel/
 ---
 ## SetOutputChannel(ColorChannelFlag) {#setoutputchannel}
 
-デフォルト カテゴリの CMYK (シアン-マゼンタ-イエロー-ブラック) 出力チャネルを設定します。
+デフォルトカテゴリのCMYK（シアン・マゼンタ・イエロー・ブラック）出力チャンネルを設定します。
 
 ```csharp
 public void SetOutputChannel(ColorChannelFlag flags)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| flags | ColorChannelFlag | の要素ColorChannelFlag出力チャネルを指定します。 |
+| フラグ | ColorChannelFlag | 出力チャネルを指定する ColorChannelFlag の要素です。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorChannelFlag](../../colorchannelflag/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetOutputChannel(ColorChannelFlag, ColorAdjustType) {#setoutputchannel_1}
 
-指定したカテゴリの CMYK (シアン-マゼンタ-イエロー-ブラック) 出力チャネルを設定します。
+指定されたカテゴリのCMYK（シアン・マゼンタ・イエロー・ブラック）出力チャンネルを設定します。
 
 ```csharp
 public void SetOutputChannel(ColorChannelFlag flags, ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| flags | ColorChannelFlag | の要素ColorChannelFlag出力チャネルを指定します。 |
-| type | ColorAdjustType | の要素ColorAdjustType出力チャネルが設定されている カテゴリを指定します。 |
+| フラグ | ColorChannelFlag | 出力チャネルを指定する ColorChannelFlag の要素です。 |
+| type | ColorAdjustType | 出力チャネルが設定されるカテゴリを指定する ColorAdjustType の要素です。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorChannelFlag](../../colorchannelflag/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: Point.Subtract
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. を変換しますPoint与えられたの負によってSize.
+title: "Point.Subtract"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。指定された Size の負の値で Point を平行移動します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/point/subtract/
 ---
 ## Point.Subtract method
 
-を変換します[`Point`](../)与えられたの負によって[`Size`](../../size/).
+指定された [`Size`](../../size/) の負の値で [`Point`](../) を平行移動します。
 
 ```csharp
 public static Point Subtract(Point pt, Size sz)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pt | Point | の[`Point`](../)たす。 |
-| sz | Size | の[`Size`](../../size/)たす |
+| pt | Point | 追加する [`Point`](../) |
+| sz | Size | 加算する [`Size`](../../size/) |
 
 ### 戻り値
 
-の[`Point`](../)これが変換操作の結果です。
+平行移動操作の結果得られる [`Point`](../)。
 
-### 関連項目
+### 参照
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

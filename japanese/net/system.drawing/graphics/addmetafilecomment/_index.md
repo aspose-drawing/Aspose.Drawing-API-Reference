@@ -1,27 +1,27 @@
 ---
-title: Graphics.AddMetafileComment
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. 現在のMetafile.
+title: "Graphics.AddMetafileComment"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。現在の Metafile にコメントを追加します。"
 type: docs
 weight: 210
 url: /ja/net/system.drawing/graphics/addmetafilecomment/
 ---
 ## Graphics.AddMetafileComment method
 
-現在のMetafile.
+現在の Metafile にコメントを追加します。
 
 ```csharp
 public void AddMetafileComment(byte[] data)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| data | Byte[] | コメントを含むバイト配列。 |
+| データ | Byte[] | コメントを含むバイト配列です。 |
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

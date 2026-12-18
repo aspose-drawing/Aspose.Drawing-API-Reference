@@ -1,51 +1,51 @@
 ---
-title: Graphics.MultiplyTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. これのワールド変換を乗算しますGraphicsを指定しMatrix.
+title: "Graphics.MultiplyTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。この Graphics のワールド変換に乗算し、指定された Matrix を適用します。"
 type: docs
 weight: 630
 url: /ja/net/system.drawing/graphics/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-これのワールド変換を乗算しますGraphicsを指定し、Matrix.
+この `Graphics` のワールド変換に、指定された Matrix を掛け合わせます。
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | 4x4Matrixそれは世界の変容を倍増させます。 |
+| matrix | Matrix | ワールド変換に乗算する 4x4 Matrix。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-これのワールド変換を乗算しますGraphicsおよび指定された Matrix指定された順序で.
+この `Graphics` のワールド変換に、指定された順序で指定された Matrix を掛け合わせます。
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | 4x4Matrixそれは世界の変容を倍増させます。 |
-| order | MatrixOrder | のメンバーMatrixOrder乗算の次数 を決定する列挙。 |
+| matrix | Matrix | ワールド変換に乗算する 4x4 Matrix。 |
+| order | MatrixOrder | 乗算の順序を決定する MatrixOrder 列挙体のメンバー。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

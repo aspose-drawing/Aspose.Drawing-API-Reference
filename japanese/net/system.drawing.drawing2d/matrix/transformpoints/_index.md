@@ -1,49 +1,49 @@
 ---
-title: Matrix.TransformPoints
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Matrix 方法. これで表される幾何学的変換を適用しますMatrixポイントの指定された配列に.
+title: "Matrix.TransformPoints"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Matrix method. この Matrix が表す幾何変換を指定された点の配列に適用します"
 type: docs
 weight: 160
 url: /ja/net/system.drawing.drawing2d/matrix/transformpoints/
 ---
 ## TransformPoints(PointF[]) {#transformpoints}
 
-これで表される幾何学的変換を適用しますMatrixポイントの指定された配列に.
+この Matrix が表す幾何変換を、指定された点の配列に適用します。
 
 ```csharp
 public void TransformPoints(PointF[] pts)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pts | PointF[] | の配列PointF変換するポイントを表す構造。 |
+| pts | PointF[] | 変換対象の点を表す PointF 構造体の配列です。 |
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TransformPoints(Point[]) {#transformpoints_1}
 
-これで表される幾何学的変換を適用しますMatrixポイントの指定された配列に.
+この Matrix が表す幾何変換を、指定された点の配列に適用します。
 
 ```csharp
 public void TransformPoints(Point[] pts)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pts | Point[] | の配列Point変換するポイントを表す構造。 |
+| pts | Point[] | 変換対象の点を表す Point 構造体の配列です。 |
 
-### 関連項目
+### 参照
 
 * struct [Point](../../../system.drawing/point/)
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: Color.FromName
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 方法. を作成しますColor定義済みの色の指定された名前からの構造体.
+title: "Color.FromName"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color メソッド。指定された事前定義カラー名から Color 構造体を作成します"
 type: docs
 weight: 1450
 url: /ja/net/system.drawing/color/fromname/
 ---
 ## Color.FromName method
 
-を作成しますColor定義済みの色の指定された名前からの構造体.
+指定された既定のカラー名から Color 構造体を作成します。
 
 ```csharp
 public static Color FromName(string name)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| name | String | 定義済みの色の名前である文字列。 有効な名前は、KnownColor列挙。 |
+| 名前 | String | 事前定義カラーの名前を表す文字列です。有効な名前は KnownColor 列挙体の要素名と同じです。 |
 
 ### 戻り値
 
-のColorこのメソッドが作成するもの。
+このメソッドが作成する Color です。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

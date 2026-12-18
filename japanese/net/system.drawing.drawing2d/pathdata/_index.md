@@ -1,35 +1,35 @@
 ---
-title: Class PathData
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Drawing2D.PathData クラス. を構成するグラフィック データが含まれていますGraphicsPath物体このクラスは継承できません.
+title: "クラス PathData"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Drawing2D.PathData クラス。GraphicsPath オブジェクトを構成するグラフィックデータを含みます。このクラスは継承できません"
 type: docs
-weight: 390
+weight: 380
 url: /ja/net/system.drawing.drawing2d/pathdata/
 ---
 ## PathData class
 
-を構成するグラフィック データが含まれています。GraphicsPath物体。このクラスは継承できません.
+GraphicsPath オブジェクトを構成するグラフィカル データを含みます。このクラスは継承できません。
 
 ```csharp
 public sealed class PathData
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PathData](pathdata/)() | デフォルトのコンストラクター。 |
+| [PathData](pathdata/)() | デフォルト コンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Points](../../system.drawing.drawing2d/pathdata/points/) { get; set; } | の配列を取得または設定しますPointFパスが構築されるポイントを表す構造. |
-| [Types](../../system.drawing.drawing2d/pathdata/types/) { get; set; } | パス内の対応するポイントのタイプを取得または設定します。 |
+| [Points](../../system.drawing.drawing2d/pathdata/points/) { get; set; } | パスが構成される点を表す PointF 構造体の配列を取得または設定します。 |
+| [Types](../../system.drawing.drawing2d/pathdata/types/) { get; set; } | パス内の対応する点のタイプを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Indigo
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. インディゴを取得Pen.
+title: "Pens.Indigo"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。インディゴの Pen を取得します"
 type: docs
 weight: 570
 url: /ja/net/system.drawing/pens/indigo/
 ---
 ## Pens.Indigo property
 
-インディゴを取得Pen.
+インディゴのペンを取得します。
 
 ```csharp
 public static Pen Indigo { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-インディゴPen.
+インディゴの Pen。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

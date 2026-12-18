@@ -1,14 +1,14 @@
 ---
-title: Icon.ToString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Icon 方法. を説明する人間が読める文字列を取得しますIcon.
+title: "Icon.ToString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Icon メソッド。Icon を説明する人が読める文字列を取得します"
 type: docs
 weight: 120
 url: /ja/net/system.drawing/icon/tostring/
 ---
 ## Icon.ToString method
 
-を説明する人間が読める文字列を取得します。Icon.
+Icon を説明する人間が読める文字列を取得します。
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### 戻り値
 
-説明する文字列Icon.
+Icon を説明する文字列です。
 
-### 関連項目
+### 参照
 
 * class [Icon](../)
-* 名前空間 [System.Drawing](../../icon/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

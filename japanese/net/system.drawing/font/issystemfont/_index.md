@@ -1,27 +1,27 @@
 ---
-title: Font.IsSystemFont
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 財産. フォントがメンバーであるかどうかを示す値を取得しますSystemFonts.
+title: "Font.IsSystemFont"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font プロパティ。 フォントが SystemFonts のメンバーかどうかを示す値を取得します。"
 type: docs
 weight: 70
 url: /ja/net/system.drawing/font/issystemfont/
 ---
 ## Font.IsSystemFont property
 
-フォントがメンバーであるかどうかを示す値を取得しますSystemFonts.
+フォントが SystemFonts のメンバーかどうかを示す値を取得します。
 
 ```csharp
 public bool IsSystemFont { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`真実`フォントがのメンバーである場合SystemFonts;さもないと、`間違い`.
+`true` はフォントが SystemFonts のメンバーであることを示し、そうでなければ `false` です。
 
-### 関連項目
+### 参照
 
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

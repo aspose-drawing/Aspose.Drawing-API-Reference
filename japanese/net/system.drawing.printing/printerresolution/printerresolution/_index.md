@@ -1,23 +1,23 @@
 ---
-title: PrinterResolution.PrinterResolution
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrinterResolution コンストラクタ. デフォルトのコンストラクター
+title: "PrinterResolution.PrinterResolution"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrinterResolution コンストラクタ。デフォルトコンストラクタ"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.printing/printerresolution/printerresolution/
 ---
 ## PrinterResolution constructor
 
-デフォルトのコンストラクター。
+デフォルト コンストラクタです。
 
 ```csharp
 public PrinterResolution()
 ```
 
-### 関連項目
+### 参照
 
 * class [PrinterResolution](../)
-* 名前空間 [System.Drawing.Printing](../../printerresolution/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printerresolution/)
+* assembly [Aspose.Drawing](../../../)
 
 

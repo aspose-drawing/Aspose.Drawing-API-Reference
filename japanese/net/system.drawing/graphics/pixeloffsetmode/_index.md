@@ -1,14 +1,14 @@
 ---
-title: Graphics.PixelOffsetMode
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. このレンダリング中にピクセルがどのようにオフセットされるかを指定する値を取得または設定しますGraphics.
+title: "Graphics.PixelOffsetMode"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。 この Graphics のレンダリング中にピクセルがどのようにオフセットされるかを指定する値を取得または設定します。"
 type: docs
 weight: 140
 url: /ja/net/system.drawing/graphics/pixeloffsetmode/
 ---
 ## Graphics.PixelOffsetMode property
 
-このレンダリング中にピクセルがどのようにオフセットされるかを指定する値を取得または設定しますGraphics.
+この Graphics のレンダリング中にピクセルがどのようにオフセットされるかを指定する値を取得または設定します。
 
 ```csharp
 public PixelOffsetMode PixelOffsetMode { get; set; }
@@ -16,13 +16,13 @@ public PixelOffsetMode PixelOffsetMode { get; set; }
 
 ### 戻り値
 
-このプロパティは、PixelOffsetMode列挙。
+このプロパティは PixelOffsetMode 列挙体のメンバーを指定します。
 
-### 関連項目
+### 参照
 
 * enum [PixelOffsetMode](../../../system.drawing.drawing2d/pixeloffsetmode/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

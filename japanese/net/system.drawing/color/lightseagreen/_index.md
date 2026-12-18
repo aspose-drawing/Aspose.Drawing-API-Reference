@@ -1,14 +1,14 @@
 ---
-title: Color.LightSeaGreen
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. FF20B2AA の ARGB 値を持つシステム定義の色を取得します
+title: "Color.LightSeaGreen"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。ARGB 値が FF20B2AA のシステム定義カラーを取得します"
 type: docs
 weight: 720
 url: /ja/net/system.drawing/color/lightseagreen/
 ---
 ## Color.LightSeaGreen property
 
-#FF20B2AA の ARGB 値を持つシステム定義の色を取得します。
+システム定義の色を取得します。ARGB 値は #FF20B2AA です。
 
 ```csharp
 public static Color LightSeaGreen { get; }
@@ -16,12 +16,12 @@ public static Color LightSeaGreen { get; }
 
 ### 戻り値
 
-あColorシステム定義の色を表します。
+システム定義カラーを表す Color。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

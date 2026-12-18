@@ -1,14 +1,14 @@
 ---
-title: Color.B
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. この青成分値を取得しますColor構造体.
+title: "Color.B"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。この Color 構造体の青成分の値を取得します"
 type: docs
 weight: 1470
 url: /ja/net/system.drawing/color/b/
 ---
 ## Color.B property
 
-この青成分値を取得しますColor構造体.
+この Color 構造体のブルー コンポーネント値を取得します。
 
 ```csharp
 public byte B { get; }
@@ -16,12 +16,12 @@ public byte B { get; }
 
 ### 戻り値
 
-これの青成分値Color.
+この Color の青成分の値です。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

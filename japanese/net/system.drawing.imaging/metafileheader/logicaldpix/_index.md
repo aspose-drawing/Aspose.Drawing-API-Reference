@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.LogicalDpiX
-second_title: Aspose.Drawing for .NET API リファレンス
-description: MetafileHeader 財産. 関連付けられたオブジェクトの論理水平解像度 インチあたりのドット数 を取得しますMetafile.
+title: "MetafileHeader.LogicalDpiX"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "MetafileHeader プロパティ。関連付けられた Metafile の論理水平解像度（dpi）を取得します。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing.imaging/metafileheader/logicaldpix/
 ---
 ## MetafileHeader.LogicalDpiX property
 
-関連付けられたオブジェクトの論理水平解像度 (インチあたりのドット数) を取得します。[`Metafile`](../../metafile/).
+関連付けられた [`Metafile`](../../metafile/) の論理水平解像度（dpi）を取得します。
 
 ```csharp
 public int LogicalDpiX { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [MetafileHeader](../)
-* 名前空間 [System.Drawing.Imaging](../../metafileheader/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

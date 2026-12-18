@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Exclamation
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons 財産. を取得しますIconシステム感嘆符アイコンを含むオブジェクト WIN32 IDI_EXCLAMATION.
+title: "SystemIcons.Exclamation"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons プロパティ。 システム感嘆符アイコン WIN32 IDI_EXCLAMATION を含む Icon オブジェクトを取得します"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/systemicons/exclamation/
 ---
 ## SystemIcons.Exclamation property
 
-を取得しますIconシステム感嘆符アイコンを含むオブジェクト (WIN32: IDI_EXCLAMATION).
+システムの感嘆符 アイコン (WIN32: IDI_EXCLAMATION) を含む Icon オブジェクトを取得します。
 
 ```csharp
 public static Icon Exclamation { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アンIconシステム感嘆符アイコンを含むオブジェクト.
+システム感嘆符アイコンを含む Icon オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,64 +1,64 @@
 ---
-title: Metafile.GetMetafileHeader
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 方法. を返しますMetafileHeader指定されたMetafile.
+title: "Metafile.GetMetafileHeader"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile メソッド。指定された Metafile に関連付けられた MetafileHeader を返します。"
 type: docs
 weight: 160
 url: /ja/net/system.drawing.imaging/metafile/getmetafileheader/
 ---
 ## GetMetafileHeader(Stream) {#getmetafileheader}
 
-を返しますMetafileHeader指定されたMetafile.
+指定された Metafile に関連付けられた MetafileHeader を返します。
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(Stream stream)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| stream | Stream | あStreamを含むMetafileヘッダーが取得されます。 |
+| stream | Stream | ヘッダーが取得される Metafile を含む Stream。 |
 
 ### 戻り値
 
-MetafileHeader指定されたMetafile.
+指定された Metafile に関連付けられた MetafileHeader。
 
-### 関連項目
+### 参照
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader(string) {#getmetafileheader_1}
 
-を返しますMetafileHeader指定されたMetafile.
+指定された Metafile に関連付けられた MetafileHeader を返します。
 
 ```csharp
 public static MetafileHeader GetMetafileHeader(string fileName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| fileName | String | あStringの名前を含むMetafileヘッダーが取得されます。 |
+| fileName | String | ヘッダーが取得される Metafile の名前を含む String。 |
 
 ### 戻り値
 
-MetafileHeader指定されたMetafile.
+指定された Metafile に関連付けられた MetafileHeader。
 
-### 関連項目
+### 参照
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetMetafileHeader()
 
-を返しますMetafileHeaderこれに関連するMetafile.
+この Metafile に関連付けられた MetafileHeader を返します。
 
 ```csharp
 public MetafileHeader GetMetafileHeader()
@@ -66,13 +66,13 @@ public MetafileHeader GetMetafileHeader()
 
 ### 戻り値
 
-のMetafileHeaderこれに関連するMetafile.
+この Metafile に関連付けられた MetafileHeader。
 
-### 関連項目
+### 参照
 
 * class [MetafileHeader](../../metafileheader/)
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

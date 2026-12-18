@@ -1,33 +1,33 @@
 ---
-title: Image.GetBounds
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Image 方法. 指定された単位でイメージの境界を取得します
+title: "Image.GetBounds"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Image メソッド。指定された単位で画像の境界を取得します。"
 type: docs
 weight: 200
 url: /ja/net/system.drawing/image/getbounds/
 ---
 ## Image.GetBounds method
 
-指定された単位でイメージの境界を取得します。
+指定された単位で画像の境界を取得します。
 
 ```csharp
 public RectangleF GetBounds(ref GraphicsUnit pageUnit)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pageUnit | GraphicsUnit& | 一つGraphicsUnit境界矩形の測定単位 を示す値。 |
+| pageUnit | GraphicsUnit& | 境界矩形の測定単位を示す GraphicsUnit の値のいずれかです。 |
 
 ### 戻り値
 
-のRectangleF指定された単位で画像の境界を表します。
+指定された単位で画像の境界を表す RectangleF。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Image](../)
-* 名前空間 [System.Drawing](../../image/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

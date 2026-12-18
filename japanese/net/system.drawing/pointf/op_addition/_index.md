@@ -1,59 +1,59 @@
 ---
-title: PointF.op_Addition
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PointF 方法. を変換しますPointF与えられたSize.
+title: "PointF.op_Addition"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PointF メソッド。指定された Size で PointF を変換します"
 type: docs
 weight: 110
 url: /ja/net/system.drawing/pointf/op_addition/
 ---
 ## operator + {#op_addition}
 
-を変換します[`PointF`](../)与えられた[`Size`](../../size/).
+指定された [`Size`](../../size/) で [`PointF`](../) を変換します。
 
 ```csharp
 public static PointF operator +(PointF pt, Size sz)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pt | PointF | の[`PointF`](../)たす。 |
-| sz | Size | の[`Size`](../../size/)たす |
+| pt | PointF | 加算する [`PointF`](../) 。 |
+| sz | Size | 加算する [`Size`](../../size/) |
 
 ### 戻り値
 
-の[`PointF`](../)それが足し算の結果です。
+加算操作の結果となる [`PointF`](../) 。
 
-### 関連項目
+### 参照
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* 名前空間 [System.Drawing](../../pointf/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator + {#op_addition_1}
 
-を変換します[`PointF`](../)与えられた[`SizeF`](../../sizef/).
+指定された [`SizeF`](../../sizef/) で [`PointF`](../) を変換します。
 
 ```csharp
 public static PointF operator +(PointF pt, SizeF sz)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pt | PointF | の[`PointF`](../)たす。 |
-| sz | SizeF | の[`SizeF`](../../sizef/)たす |
+| pt | PointF | 加算する [`PointF`](../) 。 |
+| sz | SizeF | 加算する [`SizeF`](../../sizef/) |
 
 ### 戻り値
 
-の[`PointF`](../)それが足し算の結果です。
+加算操作の結果となる [`PointF`](../) 。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* 名前空間 [System.Drawing](../../pointf/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

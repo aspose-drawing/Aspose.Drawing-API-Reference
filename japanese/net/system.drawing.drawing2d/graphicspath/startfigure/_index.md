@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.StartFigure
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. 現在の Figure を閉じずに新しい Figure を開始します パスに追加された後続のすべてのポイントはこの新しい Figure に追加されます
+title: "GraphicsPath.StartFigure"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。現在の図形を閉じずに新しい図形を開始します。その後にパスに追加されるすべての点はこの新しい図形に追加されます"
 type: docs
 weight: 330
 url: /ja/net/system.drawing.drawing2d/graphicspath/startfigure/
 ---
 ## GraphicsPath.StartFigure method
 
-現在の Figure を閉じずに新しい Figure を開始します。 パスに追加された後続のすべてのポイントは、この新しい Figure に追加されます。
+現在の図形を閉じずに新しい図形を開始します。パスに追加されるすべての後続ポイントはこの新しい図形に追加されます。
 
 ```csharp
 public void StartFigure()
 ```
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

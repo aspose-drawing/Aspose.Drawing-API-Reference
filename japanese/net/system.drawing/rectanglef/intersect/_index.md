@@ -1,52 +1,52 @@
 ---
-title: RectangleF.Intersect
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF 方法. を返しますRectangleF 2 つの長方形の交点を表す構造体. 交点がなく空の場合RectangleF返されます.
+title: "RectangleF.Intersect"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF メソッド。2 つの矩形の交差部分を表す RectangleF 構造体を返します。交差がない場合は空の RectangleF が返されます。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/rectanglef/intersect/
 ---
 ## Intersect(RectangleF, RectangleF)
 
-を返しますRectangleF 2 つの長方形の交点を表す構造体. 交点がなく、空の場合RectangleF返されます.
+2 つの矩形の交差を表す RectangleF 構造体を返します。交差がない場合は空の RectangleF が返されます。
 
 ```csharp
 public static RectangleF Intersect(RectangleF a, RectangleF b)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| a | RectangleF | 交差する最初の四角形。 |
-| b | RectangleF | 交差する 2 番目の四角形。 |
+| a | RectangleF | 交差させる最初の矩形。 |
+| b | RectangleF | 交差させる2番目の矩形。 |
 
 ### 戻り値
 
-三分の一RectangleF指定された 2 つの長方形の重なった area を表すサイズの構造体。
+指定された 2 つの矩形の重なり合う領域を表すサイズを持つ 3 番目の RectangleF 構造体。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(RectangleF)
 
-これを置き換えますRectangleFそれ自体と指定された の交点を持つ構造RectangleF構造体.
+この RectangleF 構造体を、自己と指定された RectangleF 構造体との交差部分に置き換えます。
 
 ```csharp
 public void Intersect(RectangleF rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | 交差する四角形。 |
+| rect | RectangleF | 交差させる矩形。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RectangleF.Y
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF 財産. この RectangleF 構造体の左上隅の x 座標を取得または設定します
+title: "RectangleF.Y"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF プロパティ。この RectangleF 構造体の左上隅の x 座標を取得または設定します。"
 type: docs
 weight: 170
 url: /ja/net/system.drawing/rectanglef/y/
@@ -14,10 +14,10 @@ url: /ja/net/system.drawing/rectanglef/y/
 public float Y { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

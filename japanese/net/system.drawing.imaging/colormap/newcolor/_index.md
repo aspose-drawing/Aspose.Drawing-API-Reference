@@ -1,14 +1,14 @@
 ---
-title: ColorMap.NewColor
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorMap 財産. 新しいColor変換先の構造体.
+title: "ColorMap.NewColor"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorMap プロパティ。変換先の新しい Color 構造体を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.imaging/colormap/newcolor/
 ---
 ## ColorMap.NewColor property
 
-新しいColor変換先の構造体.
+変換先となる新しい Color 構造体を取得または設定します。
 
 ```csharp
 public Color NewColor { get; set; }
@@ -16,13 +16,13 @@ public Color NewColor { get; set; }
 
 ### 戻り値
 
-新しいColor変換先の構造。
+変換先の新しい Color 構造体です。
 
-### 関連項目
+### 参照
 
 * struct [Color](../../../system.drawing/color/)
 * class [ColorMap](../)
-* 名前空間 [System.Drawing.Imaging](../../colormap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormap/)
+* assembly [Aspose.Drawing](../../../)
 
 

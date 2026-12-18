@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Division
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 方法. 割り算SizeFによってSingle生産SizeF.
+title: "SizeF.op_Division"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF メソッド。SizeF を Single で除算し、SizeF を生成します。"
 type: docs
 weight: 140
 url: /ja/net/system.drawing/sizef/op_division/
 ---
 ## SizeF Division operator
 
-割り算[`SizeF`](../)によってSingle生産[`SizeF`](../).
+[`SizeF`](../) を Single で除算し、[`SizeF`](../) を生成します。
 
 ```csharp
 public static SizeF operator /(SizeF left, float right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | SizeF | 配当の種類[`SizeF`](../). |
-| right | Single | タイプの除数Int32. |
+| left | SizeF | [`SizeF`](../) 型の被除数です。 |
+| 右 | Single | Int32 型の除数。 |
 
 ### 戻り値
 
-タイプの結果[`SizeF`](../).
+結果は [`SizeF`](../) 型です。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

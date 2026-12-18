@@ -1,32 +1,32 @@
 ---
-title: Rectangle.Truncate
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Rectangle 方法. 指定されたRectangleFにRectangleを切り捨てることによってRectangleF値.
+title: "Rectangle.Truncate"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Rectangle メソッド。指定された RectangleF の値を切り捨てて Rectangle に変換します。"
 type: docs
 weight: 80
 url: /ja/net/system.drawing/rectangle/truncate/
 ---
 ## Rectangle.Truncate method
 
-指定されたRectangleFにRectangleを切り捨てることによってRectangleF値.
+指定された RectangleF を、RectangleF の値を切り捨てて Rectangle に変換します。
 
 ```csharp
 public static Rectangle Truncate(RectangleF value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| value | RectangleF | のRectangleF変換されます。 |
+| 値 | RectangleF | 変換対象の RectangleF。 |
 
 ### 戻り値
 
-の切り捨てられた値Rectangle.
+切り捨てられた Rectangle の値。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* 名前空間 [System.Drawing](../../rectangle/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Point.op_Explicit
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. を作成しますSize指定された座標でPoint.
+title: "Point.op_Explicit"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。指定された Point の座標で Size を作成します。"
 type: docs
 weight: 170
 url: /ja/net/system.drawing/point/op_explicit/
 ---
 ## Point Explicit operator
 
-を作成します[`Size`](../../size/)指定された座標で[`Point`](../).
+指定された [`Point`](../) の座標で [`Size`](../../size/) を作成します。
 
 ```csharp
 public static explicit operator Size(Point p)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| p | Point | の[`Point`](../)変換されます。 |
+| p | Point | 変換対象の [`Point`](../)。 |
 
 ### 戻り値
 
-の[`Size`](../../size/)変換の結果です。
+変換の結果得られる [`Size`](../../size/)。
 
-### 関連項目
+### 参照
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkGoldenrod
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. ダーク アキノキリンソウを取得しますPen.
+title: "Pens.DarkGoldenrod"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。ダークゴールデンロッド ペンを取得します"
 type: docs
 weight: 240
 url: /ja/net/system.drawing/pens/darkgoldenrod/
 ---
 ## Pens.DarkGoldenrod property
 
-ダーク アキノキリンソウを取得しますPen.
+濃いゴールデンロッドのペンを取得します。
 
 ```csharp
 public static Pen DarkGoldenrod { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ダークゴールデンロッドPen.
+ダークゴールデンロッド ペン。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Size.op_Equality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size 方法. 2 つのSize構造は等しい.
+title: "Size.op_Equality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size メソッド。2 つの Size 構造体が等しいかどうかをテストします。"
 type: docs
 weight: 160
 url: /ja/net/system.drawing/size/op_equality/
 ---
 ## Size Equality operator
 
-2 つのSize構造は等しい.
+2 つの Size 構造体が等しいかどうかをテストします。
 
 ```csharp
 public static bool operator ==(Size sz1, Size sz2)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| sz1 | Size | のSize等号演算子の左側の構造。 |
-| sz2 | Size | のSize等号演算子の右側の構造。 |
+| sz1 | Size | 等価演算子の左側にある Size 構造体。 |
+| sz2 | Size | 等価演算子の右側にある Size 構造体。 |
 
 ### 戻り値
 
-真の場合*sz1*と*sz2*幅と高さが等しい。 そうでない場合は false。
+*sz1* と *sz2* の幅と高さが等しい場合は true、そうでなければ false。
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

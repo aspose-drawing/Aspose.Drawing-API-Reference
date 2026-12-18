@@ -1,57 +1,57 @@
 ---
-title: SizeF.op_Multiply
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 方法. 乗算SizeFによってSingle生産SizeF.
+title: "SizeF.op_Multiply"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF メソッド。SizeF を Single で乗算し、SizeF を生成します。"
 type: docs
 weight: 180
 url: /ja/net/system.drawing/sizef/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-乗算[`SizeF`](../)によってSingle生産[`SizeF`](../).
+[`SizeF`](../) を Single で乗算し、[`SizeF`](../) を生成します。
 
 ```csharp
 public static SizeF operator *(float left, SizeF right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | Single | タイプの乗数Single. |
-| right | SizeF | タイプの被乗数[`SizeF`](../). |
+| 左 | Single | Single 型の乗数。 |
+| right | SizeF | [`SizeF`](../) 型の乗数です。 |
 
 ### 戻り値
 
-タイプの製品[`SizeF`](../).
+[`SizeF`](../) 型の積です。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-乗算[`SizeF`](../)によってSingle生産[`SizeF`](../).
+[`SizeF`](../) を Single で乗算し、[`SizeF`](../) を生成します。
 
 ```csharp
 public static SizeF operator *(SizeF left, float right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | SizeF | タイプの被乗数[`SizeF`](../). |
-| right | Single | タイプの乗数Single. |
+| left | SizeF | [`SizeF`](../) 型の乗数です。 |
+| 右 | Single | Single 型の乗数。 |
 
 ### 戻り値
 
-タイプの製品[`SizeF`](../).
+[`SizeF`](../) 型の積です。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

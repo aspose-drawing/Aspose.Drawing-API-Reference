@@ -1,24 +1,24 @@
 ---
-title: SystemColors.ActiveCaptionText
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemColors 財産. を取得しますColorアクティブなウィンドウのタイトル バーのテキストの色である構造体
+title: "SystemColors.ActiveCaptionText"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemColors プロパティ。アクティブ ウィンドウのタイトルバー内のテキストの色である Color 構造体を取得します。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/systemcolors/activecaptiontext/
 ---
 ## SystemColors.ActiveCaptionText property
 
-を取得しますColorアクティブなウィンドウのタイトル バーのテキストの色である構造体。
+アクティブ ウィンドウのタイトルバーのテキスト色を表す Color 構造体を取得します。
 
 ```csharp
 public static Color ActiveCaptionText { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* 名前空間 [System.Drawing](../../systemcolors/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

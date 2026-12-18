@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.ClearNoOp
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリの NoOp 設定をクリアします
+title: "ImageAttributes.ClearNoOp"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトカテゴリの NoOp 設定をクリアします。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing.imaging/imageattributes/clearnoop/
@@ -14,31 +14,31 @@ url: /ja/net/system.drawing.imaging/imageattributes/clearnoop/
 public void ClearNoOp()
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearNoOp(ColorAdjustType) {#clearnoop_1}
 
-指定したカテゴリの NoOp 設定をクリアします。
+指定されたカテゴリの NoOp 設定をクリアします。
 
 ```csharp
 public void ClearNoOp(ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| type | ColorAdjustType | の要素ColorAdjustType NoOp 設定がクリアされる カテゴリを指定します。 |
+| type | ColorAdjustType | ColorAdjustType の要素で、NoOp 設定がクリアされるカテゴリを指定します。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

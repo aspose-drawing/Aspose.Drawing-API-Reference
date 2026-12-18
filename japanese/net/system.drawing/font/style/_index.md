@@ -1,24 +1,24 @@
 ---
-title: Font.Style
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 財産. このスタイル情報を取得しますFont.
+title: "Font.Style"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font プロパティ。 このフォントのスタイル情報を取得します。"
 type: docs
 weight: 140
 url: /ja/net/system.drawing/font/style/
 ---
 ## Font.Style property
 
-このスタイル情報を取得しますFont.
+このフォントのスタイル情報を取得します。
 
 ```csharp
 public FontStyle Style { get; }
 ```
 
-### 関連項目
+### 参照
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

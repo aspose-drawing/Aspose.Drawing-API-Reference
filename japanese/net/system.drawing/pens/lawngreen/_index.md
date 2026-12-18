@@ -1,28 +1,28 @@
 ---
-title: Pens.LawnGreen
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 芝生の緑を取得しますPen.
+title: "Pens.LawnGreen"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens property. ローングリーンのペンを取得します"
 type: docs
 weight: 620
 url: /ja/net/system.drawing/pens/lawngreen/
 ---
 ## Pens.LawnGreen property
 
-芝生の緑を取得しますPen.
+ローングリーンのペンを取得します。
 
 ```csharp
 public static Pen LawnGreen { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-芝生の緑Pen.
+ローングリーンのペン。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

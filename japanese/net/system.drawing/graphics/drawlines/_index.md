@@ -1,53 +1,53 @@
 ---
-title: Graphics.DrawLines
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. の配列を接続する一連の線分を描画しますPointF構造物.
+title: "Graphics.DrawLines"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。 PointF 構造体の配列を接続する一連の線分を描画します。"
 type: docs
 weight: 380
 url: /ja/net/system.drawing/graphics/drawlines/
 ---
 ## DrawLines(Pen, PointF[]) {#drawlines}
 
-の配列を接続する一連の線分を描画しますPointF構造物.
+PointF 構造体の配列を接続する一連の線分を描画します。
 
 ```csharp
 public void DrawLines(Pen pen, PointF[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | Pen線分の色、幅、スタイルを決定します。 |
-| points | PointF[] | の配列PointF接続するポイントを表す構造。 |
+| ペン | Pen | 線分の色、幅、スタイルを決定する Pen。 |
+| points | PointF[] | 接続するポイントを表す PointF 構造体の配列。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawLines(Pen, Point[]) {#drawlines_1}
 
-の配列を接続する一連の線分を描画しますPoint構造物.
+Point 構造体の配列を接続する一連の線分を描画します。
 
 ```csharp
 public void DrawLines(Pen pen, Point[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | Pen線分の色、幅、スタイルを決定します。 |
-| points | Point[] | の配列Point接続するポイントを表す構造。 |
+| ペン | Pen | 線分の色、幅、スタイルを決定する Pen。 |
+| points | Point[] | 接続するポイントを表す Point 構造体の配列。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

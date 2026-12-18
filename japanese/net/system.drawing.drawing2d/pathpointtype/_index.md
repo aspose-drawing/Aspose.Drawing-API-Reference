@@ -1,14 +1,14 @@
 ---
-title: Enum PathPointType
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Drawing2D.PathPointType 列挙. 内の点のタイプを指定しますGraphicsPathobject.
+title: "列挙体 PathPointType"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Drawing2D.PathPointType 列挙体。GraphicsPath オブジェクト内のポイントの種類を指定します。"
 type: docs
-weight: 410
+weight: 400
 url: /ja/net/system.drawing.drawing2d/pathpointtype/
 ---
 ## PathPointType enumeration
 
-内の点のタイプを指定しますGraphicsPathobject.
+GraphicsPath オブジェクト内のポイントのタイプを指定します。
 
 ```csharp
 public enum PathPointType
@@ -16,20 +16,20 @@ public enum PathPointType
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Start | `0` | の開始点GraphicsPathobject. |
-| Line | `1` | 線分. |
-| Bezier | `3` | デフォルトのベジェ曲線。 |
-| PathTypeMask | `7` | マスクポイント. |
+| Start | `0` | GraphicsPath オブジェクトの開始点です。 |
+| Line | `1` | 線分です。 |
+| Bezier | `3` | デフォルトのベジェ曲線です。 |
+| PathTypeMask | `7` | マスクポイントです。 |
 | DashMode | `16` | 対応するセグメントは破線です。 |
-| PathMarker | `32` | パス マーカー。 |
-| CloseSubpath | `128` | サブパスの終点。 |
-| Bezier3 | `3` | 3 次ベジエ曲線。 |
+| PathMarker | `32` | パスマーカーです。 |
+| CloseSubpath | `128` | サブパスの終点です。 |
+| Bezier3 | `3` | 3 次ベジェ曲線です。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

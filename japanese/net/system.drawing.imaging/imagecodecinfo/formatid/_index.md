@@ -1,23 +1,23 @@
 ---
-title: ImageCodecInfo.FormatID
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageCodecInfo 財産. を取得または設定しますGuidコーデックの形式を識別する GUID を含む構造体.
+title: "ImageCodecInfo.FormatID"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageCodecInfo プロパティ。Guid 構造体を取得または設定します。この構造体はコーデックの形式を識別する GUID を含みます。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing.imaging/imagecodecinfo/formatid/
 ---
 ## ImageCodecInfo.FormatID property
 
-を取得または設定しますGuidコーデックの形式を識別する GUID を含む構造体.
+コーデックの形式を識別する GUID を含む Guid 構造体を取得または設定します。
 
 ```csharp
 public Guid FormatID { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageCodecInfo](../)
-* 名前空間 [System.Drawing.Imaging](../../imagecodecinfo/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

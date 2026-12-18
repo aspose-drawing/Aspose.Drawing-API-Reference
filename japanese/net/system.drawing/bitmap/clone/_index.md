@@ -1,68 +1,68 @@
 ---
-title: Bitmap.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Bitmap 方法. このセクションのコピーを作成しますBitmapによって定義されますRectanglestructure および指定されたPixelFormat列挙.
+title: "Bitmap.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Bitmap メソッド。Rectangle 構造体で定義されたこの Bitmap のセクションのコピーを、指定された PixelFormat 列挙体で作成します。"
 type: docs
 weight: 100
 url: /ja/net/system.drawing/bitmap/clone/
 ---
 ## Clone(Rectangle, PixelFormat) {#clone}
 
-このセクションのコピーを作成しますBitmapによって定義されますRectanglestructure および指定されたPixelFormat列挙.
+Rectangle 構造体で定義され、指定された PixelFormat 列挙体を使用したこの Bitmap のセクションのコピーを作成します。
 
 ```csharp
 public Bitmap Clone(Rectangle rect, PixelFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | この部分を定義しますBitmapto copy. 座標はこれを基準にしていますBitmap. |
-| format | PixelFormat | を指定しますPixelFormatthe 宛先の列挙Bitmap. |
+| rect | Rectangle | コピーするこの Bitmap の領域を定義します。座標はこの Bitmap を基準とします。 |
+| format | PixelFormat | 宛先 Bitmap の PixelFormat 列挙体を指定します。 |
 
 ### 戻り値
 
-新しいBitmapこのメソッドが作成するもの。
+このメソッドが作成する新しい Bitmap。
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../rectangle/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Clone(RectangleF, PixelFormat) {#clone_1}
 
-このセクションのコピーを作成しますBitmap指定されたPixelFormat列挙.
+指定された PixelFormat 列挙体で定義されたこの Bitmap のセクションのコピーを作成します。
 
 ```csharp
 public Bitmap Clone(RectangleF rect, PixelFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | この部分を定義しますBitmapコピーする。 |
-| format | PixelFormat | を指定しますPixelFormat宛先の列挙Bitmap. |
+| rect | RectangleF | コピーするこの Bitmap の領域を定義します。 |
+| format | PixelFormat | 宛先 Bitmap の PixelFormat 列挙体を指定します。 |
 
 ### 戻り値
 
-のBitmapこのメソッドが作成するもの。
+このメソッドが作成する Bitmap。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| OutOfMemoryException | *rect*ソース ビットマップの範囲外です。 |
-| ArgumentException | 高さまたは幅*rect*は 0 です。 |
+| OutOfMemoryException | *rect* はソースビットマップの境界外です。 |
+| ArgumentException | *rect* の高さまたは幅が 0 です。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: CustomLineCap.StrokeJoin
-second_title: Aspose.Drawing for .NET API リファレンス
-description: CustomLineCap 財産. を取得または設定しますLineJoin行を構成する方法を決定する列挙型 thisCustomLineCapオブジェクトが結合されています.
+title: "CustomLineCap.StrokeJoin"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "CustomLineCap プロパティ。この CustomLineCap オブジェクトを構成する線がどのように結合されるかを決定する LineJoin 列挙体を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/system.drawing.drawing2d/customlinecap/strokejoin/
 ---
 ## CustomLineCap.StrokeJoin property
 
-を取得または設定しますLineJoin行を構成する方法を決定する列挙型 thisCustomLineCapオブジェクトが結合されています.
+この CustomLineCap オブジェクトを構成するラインの結合方法を決定する LineJoin 列挙体を取得または設定します。
 
 ```csharp
 public LineJoin StrokeJoin { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * enum [LineJoin](../../linejoin/)
 * class [CustomLineCap](../)
-* 名前空間 [System.Drawing.Drawing2D](../../customlinecap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

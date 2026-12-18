@@ -1,7 +1,7 @@
 ---
-title: Color.ToArgb
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 方法. この Color 構造体の 32 ビット ARGB 値を取得します
+title: "Color.ToArgb"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color メソッド。この Color 構造体の 32 ビット ARGB 値を取得します。"
 type: docs
 weight: 1600
 url: /ja/net/system.drawing/color/toargb/
@@ -18,10 +18,10 @@ public int ToArgb()
 
 この Color の 32 ビット ARGB 値。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

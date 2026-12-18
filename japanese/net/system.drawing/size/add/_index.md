@@ -1,32 +1,32 @@
 ---
-title: Size.Add
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size 方法. 1 の幅と高さを加算しますSize幅と高さの 別の構造Size構造体.
+title: "Size.Add"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size メソッド。一つの Size 構造体の幅と高さを別の Size 構造体の幅と高さに加算します。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/size/add/
 ---
 ## Size.Add method
 
-1 の幅と高さを加算しますSize幅と高さの 別の構造Size構造体.
+ある Size 構造体の幅と高さを別の Size 構造体の幅と高さに加算します。
 
 ```csharp
 public static Size Add(Size sz1, Size sz2)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| sz1 | Size | 最初Sizeたす。 |
-| sz2 | Size | 二番目Sizeたす。 |
+| sz1 | Size | 加算する最初の Size。 |
+| sz2 | Size | 加算する二番目の Size。 |
 
 ### 戻り値
 
-あSize加算演算の結果である構造。
+加算操作の結果となる Size 構造体。
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

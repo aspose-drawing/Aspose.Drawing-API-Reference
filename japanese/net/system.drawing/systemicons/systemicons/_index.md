@@ -1,23 +1,23 @@
 ---
-title: SystemIcons.SystemIcons
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons コンストラクタ. デフォルトのコンストラクター
+title: "SystemIcons.SystemIcons"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons コンストラクタ。デフォルトコンストラクタです。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/systemicons/systemicons/
 ---
 ## SystemIcons constructor
 
-デフォルトのコンストラクター。
+デフォルト コンストラクタです。
 
 ```csharp
 public SystemIcons()
 ```
 
-### 関連項目
+### 参照
 
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

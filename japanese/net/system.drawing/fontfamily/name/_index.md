@@ -1,14 +1,14 @@
 ---
-title: FontFamily.Name
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FontFamily 財産. この名前を取得しますFontFamily.
+title: "FontFamily.Name"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FontFamily プロパティ。この FontFamily の名前を取得します"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/fontfamily/name/
 ---
 ## FontFamily.Name property
 
-この名前を取得しますFontFamily.
+この FontFamily の名前を取得します。
 
 ```csharp
 public string Name { get; }
@@ -16,12 +16,12 @@ public string Name { get; }
 
 ### 戻り値
 
-あStringこれの名前を表すFontFamily.
+この FontFamily の名前を表す文字列。
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../)
-* 名前空間 [System.Drawing](../../fontfamily/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

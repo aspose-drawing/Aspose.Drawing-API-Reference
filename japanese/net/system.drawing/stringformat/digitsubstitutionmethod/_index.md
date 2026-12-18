@@ -1,14 +1,14 @@
 ---
-title: StringFormat.DigitSubstitutionMethod
-second_title: Aspose.Drawing for .NET API リファレンス
-description: StringFormat 財産. 桁置換に使用するメソッドを取得します
+title: "StringFormat.DigitSubstitutionMethod"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "StringFormat プロパティ。数字置換に使用される方法を取得します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/stringformat/digitsubstitutionmethod/
 ---
 ## StringFormat.DigitSubstitutionMethod property
 
-桁置換に使用するメソッドを取得します。
+数字置換に使用される方法を取得します。
 
 ```csharp
 public StringDigitSubstitute DigitSubstitutionMethod { get; }
@@ -16,13 +16,13 @@ public StringDigitSubstitute DigitSubstitutionMethod { get; }
 
 ### 戻り値
 
-A[`StringDigitSubstitute`](../../stringdigitsubstitute/) 現在のフォントでサポートされていないために表示できない文字列内の文字を置き換える方法を指定する列挙値.
+現在のフォントでサポートされていないため表示できない文字を置換する方法を指定する [`StringDigitSubstitute`](../../stringdigitsubstitute/) 列挙値です。
 
-### 関連項目
+### 参照
 
 * enum [StringDigitSubstitute](../../stringdigitsubstitute/)
 * class [StringFormat](../)
-* 名前空間 [System.Drawing](../../stringformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

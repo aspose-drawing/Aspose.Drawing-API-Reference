@@ -1,23 +1,23 @@
 ---
-title: Metafile.Height
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 財産. この高さをピクセル単位で取得しますMetafile.
+title: "Metafile.Height"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile プロパティ。 この Metafile の高さ（ピクセル単位）を取得します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing.imaging/metafile/height/
 ---
 ## Metafile.Height property
 
-この高さをピクセル単位で取得しますMetafile.
+この Metafile の高さ（ピクセル単位）を取得します。
 
 ```csharp
 public override int Height { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

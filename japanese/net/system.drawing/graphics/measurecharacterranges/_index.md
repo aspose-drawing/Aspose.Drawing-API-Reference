@@ -1,39 +1,39 @@
 ---
-title: Graphics.MeasureCharacterRanges
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. の配列を取得しますRegion各オブジェクトは指定された string. 内の文字位置の範囲を制限します
+title: "Graphics.MeasureCharacterRanges"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。指定された文字列内の文字位置範囲を囲む Region オブジェクトの配列を取得します。"
 type: docs
 weight: 610
 url: /ja/net/system.drawing/graphics/measurecharacterranges/
 ---
 ## Graphics.MeasureCharacterRanges method
 
-の配列を取得しますRegion各オブジェクトは、指定された string. 内の文字位置の範囲を制限します。
+指定された文字列内の文字位置範囲を囲む Region オブジェクトの配列を取得します。
 
 ```csharp
 public Region[] MeasureCharacterRanges(string text, Font font, RectangleF layoutRect, 
     StringFormat stringFormat)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| text | String | 測定する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| layoutRect | RectangleF | RectangleF文字列のレイアウト四角形を指定する構造体。 |
-| stringFormat | StringFormat | StringFormat文字列の行間隔などの書式設定情報を表します。 |
+| text | String | 測定する文字列です。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| layoutRect | RectangleF | 文字列のレイアウト矩形を指定する RectangleF 構造体。 |
+| stringFormat | StringFormat | 文字列の書式情報（行間など）を表す StringFormat。 |
 
 ### 戻り値
 
-このメソッドは、Region各オブジェクトは、指定された文字列内の文字位置の範囲を制限します。
+このメソッドは Region オブジェクトの配列を返します。各オブジェクトは指定された文字列内の文字位置範囲を境界付けします。
 
-### 関連項目
+### 参照
 
 * class [Region](../../region/)
 * class [Font](../../font/)
 * struct [RectangleF](../../rectanglef/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

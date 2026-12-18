@@ -1,14 +1,14 @@
 ---
-title: Region.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. これの正確なコピーを作成しますRegion.
+title: "Region.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。この Region の正確なコピーを作成します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing/region/clone/
 ---
 ## Region.Clone method
 
-これの正確なコピーを作成しますRegion.
+この Region の正確なコピーを作成します。
 
 ```csharp
 public Region Clone()
@@ -16,12 +16,12 @@ public Region Clone()
 
 ### 戻り値
 
-のRegionこのメソッドが作成するもの。
+このメソッドが作成する Region です。
 
-### 関連項目
+### 参照
 
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: PathGradientBrush.SurroundColors
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PathGradientBrush 財産. パス内のポイントに対応する色の配列を取得または設定します thisPathGradientBrush fills.
+title: "PathGradientBrush.SurroundColors"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PathGradientBrush プロパティ。 この PathGradientBrush が塗りつぶすパスのポイントに対応する色の配列を取得または設定します"
 type: docs
 weight: 80
 url: /ja/net/system.drawing.drawing2d/pathgradientbrush/surroundcolors/
 ---
 ## PathGradientBrush.SurroundColors property
 
-パス内のポイントに対応する色の配列を取得または設定します thisPathGradientBrush fills.
+この `PathGradientBrush` が塗りつぶすパスのポイントに対応する色の配列を取得または設定します。
 
 ```csharp
 public Color[] SurroundColors { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Color](../../../system.drawing/color/)
 * class [PathGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

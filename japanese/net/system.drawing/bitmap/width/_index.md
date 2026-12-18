@@ -1,23 +1,23 @@
 ---
-title: Bitmap.Width
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Bitmap 財産. この Bitmap の幅をピクセル単位で取得します
+title: "Bitmap.Width"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Bitmap プロパティ。この Bitmap の幅（ピクセル単位）を取得します。"
 type: docs
 weight: 90
 url: /ja/net/system.drawing/bitmap/width/
 ---
 ## Bitmap.Width property
 
-この Bitmap の幅をピクセル単位で取得します。
+この Bitmap の幅（ピクセル単位）を取得します。
 
 ```csharp
 public override int Width { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

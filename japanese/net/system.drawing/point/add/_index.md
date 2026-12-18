@@ -1,33 +1,33 @@
 ---
-title: Point.Add
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. 指定されたSize指定されたPoint.
+title: "Point.Add"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。指定された Size を指定された Point に加算します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/point/add/
 ---
 ## Point.Add method
 
-指定されたSize指定されたPoint.
+指定された Size を指定された Point に加算します。
 
 ```csharp
 public static Point Add(Point pt, Size sz)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pt | Point | のPointたす。 |
-| sz | Size | のSizeたす |
+| pt | Point | 加算する Point。 |
+| sz | Size | 加算する Size |
 
 ### 戻り値
 
-のPointそれが足し算の結果です。
+加算操作の結果となる Point。
 
-### 関連項目
+### 参照
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

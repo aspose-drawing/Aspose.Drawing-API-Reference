@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.ClearThreshold
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリのしきい値をクリアします
+title: "ImageAttributes.ClearThreshold"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトカテゴリのしきい値をクリアします。"
 type: docs
 weight: 100
 url: /ja/net/system.drawing.imaging/imageattributes/clearthreshold/
 ---
 ## ClearThreshold() {#clearthreshold}
 
-デフォルト カテゴリのしきい値をクリアします。
+デフォルトカテゴリのしきい値をクリアします。
 
 ```csharp
 public void ClearThreshold()
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearThreshold(ColorAdjustType) {#clearthreshold_1}
 
-指定したカテゴリのしきい値をクリアします。
+指定されたカテゴリのしきい値をクリアします。
 
 ```csharp
 public void ClearThreshold(ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| type | ColorAdjustType | の要素ColorAdjustTypeこれは、 しきい値がクリアされるカテゴリを指定します。 |
+| type | ColorAdjustType | ColorAdjustType の要素で、しきい値がクリアされるカテゴリを指定します。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ColorMatrix.Matrix33
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorMatrix 財産. この要素の 3 行 3 列目の要素を取得または設定しますColorMatrix.
+title: "ColorMatrix.Matrix33"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorMatrix プロパティ。 この ColorMatrix の3番目の行と3番目の列の要素を取得または設定します。"
 type: docs
 weight: 210
 url: /ja/net/system.drawing.imaging/colormatrix/matrix33/
 ---
 ## ColorMatrix.Matrix33 property
 
-この要素の 3 行 3 列目の要素を取得または設定しますColorMatrix.
+この ColorMatrix の第3行および第3列の要素を取得または設定します。
 
 ```csharp
 public float Matrix33 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * class [ColorMatrix](../)
-* 名前空間 [System.Drawing.Imaging](../../colormatrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

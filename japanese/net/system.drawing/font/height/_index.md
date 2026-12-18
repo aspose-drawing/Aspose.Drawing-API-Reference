@@ -1,7 +1,7 @@
 ---
-title: Font.Height
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 財産. このフォントの行間隔を取得します
+title: "Font.Height"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font プロパティ。この Font の行間を取得します"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/font/height/
@@ -14,14 +14,14 @@ url: /ja/net/system.drawing/font/height/
 public int Height { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-このフォントの行間隔 (ピクセル単位)。
+このフォントの行間（ピクセル単位）。
 
-### 関連項目
+### 参照
 
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

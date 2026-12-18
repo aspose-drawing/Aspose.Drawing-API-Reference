@@ -1,23 +1,23 @@
 ---
-title: Pen.ResetTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pen 方法. この幾何変換行列をリセットしますPenidentity. へ
+title: "Pen.ResetTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pen メソッド。この Pen の幾何変換行列を単位行列にリセットします。"
 type: docs
 weight: 220
 url: /ja/net/system.drawing/pen/resettransform/
 ---
 ## Pen.ResetTransform method
 
-この幾何変換行列をリセットしますPenidentity. へ
+このペンの幾何変換行列を単位行列にリセットします。
 
 ```csharp
 public void ResetTransform()
 ```
 
-### 関連項目
+### 参照
 
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

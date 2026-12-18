@@ -1,31 +1,31 @@
 ---
-title: StringFormat.GetTabStops
-second_title: Aspose.Drawing for .NET API リファレンス
-description: StringFormat 方法. このタブ位置を取得しますStringFormatobject.
+title: "StringFormat.GetTabStops"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "StringFormat メソッド。この StringFormat オブジェクトのタブ位置を取得します。"
 type: docs
 weight: 130
 url: /ja/net/system.drawing/stringformat/gettabstops/
 ---
 ## StringFormat.GetTabStops method
 
-このタブ位置を取得しますStringFormatobject.
+この StringFormat オブジェクトのタブストップを取得します。
 
 ```csharp
 public float[] GetTabStops(out float firstTabOffset)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| firstTabOffset | Single& | テキスト行の先頭と最初のタブ ストップの間のスペースの数。 |
+| firstTabOffset | Single& | テキスト行の開始位置と最初のタブ位置との間のスペース数。 |
 
 ### 戻り値
 
-タブストップ間の距離 (スペース数) の配列。
+タブ位置間の距離（スペース数）を格納した配列。
 
-### 関連項目
+### 参照
 
 * class [StringFormat](../)
-* 名前空間 [System.Drawing](../../stringformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

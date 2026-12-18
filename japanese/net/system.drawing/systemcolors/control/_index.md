@@ -1,24 +1,24 @@
 ---
-title: SystemColors.Control
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemColors 財産. を取得しますColor 3D 要素の面の色である構造
+title: "SystemColors.Control"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemColors プロパティ。3D 要素の表面色である Color 構造体を取得します。"
 type: docs
 weight: 80
 url: /ja/net/system.drawing/systemcolors/control/
 ---
 ## SystemColors.Control property
 
-を取得しますColor 3D 要素の面の色である構造。
+3-D 要素の表面色を表す Color 構造体を取得します。
 
 ```csharp
 public static Color Control { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* 名前空間 [System.Drawing](../../systemcolors/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

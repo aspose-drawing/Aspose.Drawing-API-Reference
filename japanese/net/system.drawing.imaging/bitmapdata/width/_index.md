@@ -1,14 +1,14 @@
 ---
-title: BitmapData.Width
-second_title: Aspose.Drawing for .NET API リファレンス
-description: BitmapData 財産. のピクセル幅を取得または設定しますBitmapobject. これは1 つのスキャン ラインのピクセル数と考えることもできます
+title: "BitmapData.Width"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "BitmapData プロパティ。Bitmap オブジェクトのピクセル幅を取得または設定します。これは 1 行のスキャンラインあたりのピクセル数と考えることもできます。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing.imaging/bitmapdata/width/
 ---
 ## BitmapData.Width property
 
-のピクセル幅を取得または設定しますBitmapobject. これは、1 つのスキャン ラインのピクセル数と考えることもできます。
+Bitmap オブジェクトのピクセル幅を取得または設定します。これは1つのスキャンライン内のピクセル数と考えることができます。
 
 ```csharp
 public int Width { get; set; }
@@ -16,12 +16,12 @@ public int Width { get; set; }
 
 ### 戻り値
 
-のピクセル幅Bitmap物体。
+Bitmap オブジェクトのピクセル幅です。
 
-### 関連項目
+### 参照
 
 * class [BitmapData](../)
-* 名前空間 [System.Drawing.Imaging](../../bitmapdata/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

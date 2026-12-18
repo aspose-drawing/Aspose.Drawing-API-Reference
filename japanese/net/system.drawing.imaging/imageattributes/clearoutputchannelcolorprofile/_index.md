@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.ClearOutputChannelColorProfile
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリの出力チャネル カラー プロファイル設定をクリアします
+title: "ImageAttributes.ClearOutputChannelColorProfile"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトのカテゴリ用の出力チャンネル カラープロファイル設定をクリアします。"
 type: docs
 weight: 80
 url: /ja/net/system.drawing.imaging/imageattributes/clearoutputchannelcolorprofile/
 ---
 ## ClearOutputChannelColorProfile() {#clearoutputchannelcolorprofile}
 
-デフォルト カテゴリの出力チャネル カラー プロファイル設定をクリアします。
+デフォルトカテゴリの出力チャンネルのカラープロファイル設定をクリアします。
 
 ```csharp
 public void ClearOutputChannelColorProfile()
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearOutputChannelColorProfile(ColorAdjustType) {#clearoutputchannelcolorprofile_1}
 
-指定したカテゴリの出力チャネル カラー プロファイル設定をクリアします。
+指定されたカテゴリの出力チャンネルのカラープロファイル設定をクリアします。
 
 ```csharp
 public void ClearOutputChannelColorProfile(ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| type | ColorAdjustType | の要素ColorAdjustTypeこれは、 出力チャネル プロファイル設定がクリアされるカテゴリを指定します。 |
+| type | ColorAdjustType | ColorAdjustType の要素で、出力チャンネル プロファイル設定がクリアされるカテゴリを指定します。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkSlateGray
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 暗いスレート グレーを取得しますPen.
+title: "Pens.DarkSlateGray"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。ダークスレートグレーのペンを取得します。"
 type: docs
 weight: 360
 url: /ja/net/system.drawing/pens/darkslategray/
 ---
 ## Pens.DarkSlateGray property
 
-暗いスレート グレーを取得しますPen.
+暗いスレートグレーのペンを取得します。
 
 ```csharp
 public static Pen DarkSlateGray { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ダーク スレート グレーPen.
+暗いスレートグレーのペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

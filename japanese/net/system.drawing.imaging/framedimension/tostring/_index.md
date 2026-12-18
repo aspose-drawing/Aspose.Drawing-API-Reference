@@ -1,14 +1,14 @@
 ---
-title: FrameDimension.ToString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FrameDimension 方法. これを変換FrameDimension人間が読める文字列へのオブジェクト.
+title: "FrameDimension.ToString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FrameDimension メソッド。この FrameDimension オブジェクトを人間が読みやすい文字列に変換します。"
 type: docs
 weight: 80
 url: /ja/net/system.drawing.imaging/framedimension/tostring/
 ---
 ## FrameDimension.ToString method
 
-これを変換FrameDimension人間が読める文字列へのオブジェクト.
+この FrameDimension オブジェクトを人間が読みやすい文字列に変換します。
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### 戻り値
 
-これを表す文字列FrameDimension物体。
+この FrameDimension オブジェクトを表す文字列です。
 
-### 関連項目
+### 参照
 
 * class [FrameDimension](../)
-* 名前空間 [System.Drawing.Imaging](../../framedimension/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

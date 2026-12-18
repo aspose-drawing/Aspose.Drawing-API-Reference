@@ -1,23 +1,23 @@
 ---
-title: PrivateFontCollection.PrivateFontCollection
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrivateFontCollection コンストラクタ. の新しいインスタンスを初期化しますPrivateFontCollectionclass.
+title: "PrivateFontCollection.PrivateFontCollection"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrivateFontCollection コンストラクタ。デフォルト コンストラクタです。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.text/privatefontcollection/privatefontcollection/
 ---
 ## PrivateFontCollection constructor
 
-の新しいインスタンスを初期化します[`PrivateFontCollection`](../)class.
+デフォルト コンストラクタです。
 
 ```csharp
 public PrivateFontCollection()
 ```
 
-### 関連項目
+### 参照
 
 * class [PrivateFontCollection](../)
-* 名前空間 [System.Drawing.Text](../../privatefontcollection/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

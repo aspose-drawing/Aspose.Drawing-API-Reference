@@ -1,24 +1,24 @@
 ---
-title: CustomLineCap.BaseCap
-second_title: Aspose.Drawing for .NET API リファレンス
-description: CustomLineCap 財産. を取得または設定しますLineCapこれの列挙CustomLineCapベースです.
+title: "CustomLineCap.BaseCap"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "CustomLineCap プロパティ。この CustomLineCap が基づく LineCap 列挙体を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.drawing2d/customlinecap/basecap/
 ---
 ## CustomLineCap.BaseCap property
 
-を取得または設定しますLineCapこれの列挙CustomLineCapベースです.
+この CustomLineCap が基づく LineCap 列挙体を取得または設定します。
 
 ```csharp
 public LineCap BaseCap { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * enum [LineCap](../../linecap/)
 * class [CustomLineCap](../)
-* 名前空間 [System.Drawing.Drawing2D](../../customlinecap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.IsKnownColor
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. かどうかを示す値を取得しますColor構造は事前定義された色です定義済みの色はKnownColor列挙.
+title: "Color.IsKnownColor"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。 この Color 構造体が既定の色かどうかを示す値を取得します。既定の色は KnownColor 列挙体の要素で表されます"
 type: docs
 weight: 1500
 url: /ja/net/system.drawing/color/isknowncolor/
 ---
 ## Color.IsKnownColor property
 
-かどうかを示す値を取得します。Color構造は事前定義された色です。定義済みの色は、KnownColor列挙.
+この Color 構造体が事前定義されたカラーかどうかを示す値を取得します。事前定義カラーは KnownColor 列挙体の要素で表されます。
 
 ```csharp
 public bool IsKnownColor { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`真実`これならColorのいずれかを使用して、定義済みの色から作成されました。String) メソッドまたはKnownColor)方法;さもないと、`間違い`.
+`true` この Color が既定の色から、String) メソッドまたは KnownColor) メソッドのいずれかを使用して作成された場合；それ以外の場合は `false`。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

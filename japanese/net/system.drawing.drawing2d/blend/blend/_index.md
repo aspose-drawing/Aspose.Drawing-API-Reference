@@ -1,43 +1,43 @@
 ---
-title: Blend.Blend
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Blend コンストラクタ. の新しいインスタンスを初期化しますBlendclass.
+title: "Blend.Blend"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Blend コンストラクタ。Blend クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.drawing2d/blend/blend/
 ---
 ## Blend() {#constructor}
 
-の新しいインスタンスを初期化します[`Blend`](../)class.
+[`Blend`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Blend()
 ```
 
-### 関連項目
+### 参照
 
 * class [Blend](../)
-* 名前空間 [System.Drawing.Drawing2D](../../blend/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Blend(int) {#constructor_1}
 
-の新しいインスタンスを初期化します[`Blend`](../) class 指定された数の因子と位置を持つ.
+[`Blend`](../) クラスの新しいインスタンスを、指定された因子数と位置数で初期化します。
 
 ```csharp
 public Blend(int count)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| count | Int32 | の要素数Factors とPositions配列。 |
+| count | Int32 | Factors と Positions 配列の要素数。 |
 
-### 関連項目
+### 参照
 
 * class [Blend](../)
-* 名前空間 [System.Drawing.Drawing2D](../../blend/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 

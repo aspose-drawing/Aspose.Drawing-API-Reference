@@ -1,31 +1,31 @@
 ---
-title: Graphics.FromHwnd
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. 新しいGraphics指定されたハンドルから window. へ
+title: "Graphics.FromHwnd"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。指定されたハンドルからウィンドウへ新しい Graphics を作成します"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/graphics/fromhwnd/
 ---
 ## Graphics.FromHwnd method
 
-新しいGraphics指定されたハンドルから window. へ
+指定されたウィンドウハンドルから新しい Graphics を作成します。
 
 ```csharp
 public static Graphics FromHwnd(IntPtr hwnd)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | hwnd | IntPtr | ウィンドウへのハンドル。 |
 
 ### 戻り値
 
-このメソッドは新しいGraphics指定されたウィンドウ ハンドル。
+このメソッドは、指定されたウィンドウハンドル用の新しい Graphics を返します。
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

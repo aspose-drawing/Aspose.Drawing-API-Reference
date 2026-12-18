@@ -1,14 +1,14 @@
 ---
-title: Class RegionData
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Drawing2D.RegionData クラス. を構成するデータをカプセル化しますRegion物体このクラスは継承できません.
+title: "クラス RegionData"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Drawing2D.RegionData クラス。Region オブジェクトを構成するデータをカプセル化します。このクラスは継承できません。"
 type: docs
-weight: 450
+weight: 440
 url: /ja/net/system.drawing.drawing2d/regiondata/
 ---
 ## RegionData class
 
-を構成するデータをカプセル化します。Region物体。このクラスは継承できません.
+Region オブジェクトを構成するデータをカプセル化します。このクラスは継承できません。
 
 ```csharp
 public sealed class RegionData
@@ -18,11 +18,11 @@ public sealed class RegionData
 
 | 名前 | 説明 |
 | --- | --- |
-| [Data](../../system.drawing.drawing2d/regiondata/data/) { get; set; } | を指定するバイト配列を取得または設定します。Regionobject. |
+| [Data](../../system.drawing.drawing2d/regiondata/data/) { get; set; } | Region オブジェクトを指定するバイト配列を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

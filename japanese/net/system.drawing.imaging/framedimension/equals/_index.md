@@ -1,31 +1,31 @@
 ---
-title: FrameDimension.Equals
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FrameDimension 方法. 指定されたオブジェクトがオブジェクトかどうかを示す値を返しますFrameDimensionこれに相当する FrameDimensionobject.
+title: "FrameDimension.Equals"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FrameDimension メソッド。指定されたオブジェクトがこの FrameDimension オブジェクトと同等の FrameDimension かどうかを示す値を返します"
 type: docs
 weight: 60
 url: /ja/net/system.drawing.imaging/framedimension/equals/
 ---
 ## FrameDimension.Equals method
 
-指定されたオブジェクトがオブジェクトかどうかを示す値を返します。FrameDimensionこれに相当する FrameDimensionobject.
+指定されたオブジェクトがこの FrameDimension オブジェクトと同等の FrameDimension かどうかを示す値を返します。
 
 ```csharp
 public override bool Equals(object o)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| o | Object | テストするオブジェクト。 |
+| o | Object | テスト対象のオブジェクトです。 |
 
 ### 戻り値
 
-場合に true を返します*o*ですFrameDimensionこれに相当する FrameDimension物体;それ以外の場合は false。
+*o* がこの FrameDimension オブジェクトと同等の FrameDimension である場合は true を返し、そうでない場合は false を返します。
 
-### 関連項目
+### 参照
 
 * class [FrameDimension](../)
-* 名前空間 [System.Drawing.Imaging](../../framedimension/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

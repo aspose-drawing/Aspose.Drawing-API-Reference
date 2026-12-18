@@ -1,14 +1,14 @@
 ---
-title: SolidBrush.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SolidBrush 方法. これの正確なコピーを作成しますSolidBrushobject.
+title: "SolidBrush.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SolidBrush メソッド。この SolidBrush オブジェクトの正確なコピーを作成します。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/solidbrush/clone/
 ---
 ## SolidBrush.Clone method
 
-これの正確なコピーを作成しますSolidBrushobject.
+この SolidBrush オブジェクトの正確なコピーを作成します。
 
 ```csharp
 public override object Clone()
@@ -16,12 +16,12 @@ public override object Clone()
 
 ### 戻り値
 
-のSolidBrushこのメソッドが作成するオブジェクト。
+このメソッドが作成する SolidBrush オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [SolidBrush](../)
-* 名前空間 [System.Drawing](../../solidbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

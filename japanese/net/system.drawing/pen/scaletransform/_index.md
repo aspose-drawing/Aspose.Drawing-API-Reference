@@ -1,51 +1,51 @@
 ---
-title: Pen.ScaleTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pen 方法. 指定された係数でローカル ジオメトリック トランスフォームをスケーリングしますこのメソッドはスケーリング マトリックスを変換の先頭に追加します
+title: "Pen.ScaleTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pen メソッド。 指定された係数でローカルの幾何変換を拡大縮小します。このメソッドは拡大縮小行列を変換の先頭に追加します。"
 type: docs
 weight: 240
 url: /ja/net/system.drawing/pen/scaletransform/
 ---
 ## ScaleTransform(float, float) {#scaletransform}
 
-指定された係数でローカル ジオメトリック トランスフォームをスケーリングします。このメソッドは、スケーリング マトリックスを変換の先頭に追加します。
+ローカルの幾何変換を指定された係数で拡大縮小します。このメソッドは拡大縮小行列を変換の先頭に追加します。
 
 ```csharp
 public void ScaleTransform(float sx, float sy)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| sx | Single | x 軸方向の変換をスケーリングする係数。 |
-| sy | Single | 軸方向の変換をスケーリングする係数。 |
+| sx | Single | x 軸方向に変換を拡大縮小する係数です。 |
+| sy | Single | y 軸方向に変換を拡大縮小する係数です。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ScaleTransform(float, float, MatrixOrder) {#scaletransform_1}
 
-指定された順序で、指定された係数によってローカル ジオメトリック変換をスケーリングします。
+ローカルの幾何変換を、指定された順序で指定された係数で拡大縮小します。
 
 ```csharp
 public void ScaleTransform(float sx, float sy, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| sx | Single | x 軸方向の変換をスケーリングする係数。 |
-| sy | Single | 軸方向の変換をスケーリングする係数。 |
-| order | MatrixOrder | あMatrixOrderスケーリング行列を追加するか先頭に追加するかを指定します。 |
+| sx | Single | x 軸方向に変換を拡大縮小する係数です。 |
+| sy | Single | y 軸方向に変換を拡大縮小する係数です。 |
+| order | MatrixOrder | 拡大縮小行列を追加するか先頭に付加するかを指定する MatrixOrder です。 |
 
-### 関連項目
+### 参照
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

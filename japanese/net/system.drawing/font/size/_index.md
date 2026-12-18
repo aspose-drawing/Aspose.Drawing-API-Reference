@@ -1,23 +1,23 @@
 ---
-title: Font.Size
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 財産. この全角サイズを取得しますFontthe で指定された単位で測定Unitプロパティ.
+title: "Font.Size"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font プロパティ。 Unit プロパティで指定された単位で測定された、このフォントの em サイズを取得します。"
 type: docs
 weight: 110
 url: /ja/net/system.drawing/font/size/
 ---
 ## Font.Size property
 
-この全角サイズを取得しますFontthe で指定された単位で測定Unitプロパティ.
+Unit プロパティで指定された単位で測定されたこの Font の em サイズを取得します。
 
 ```csharp
 public float Size { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

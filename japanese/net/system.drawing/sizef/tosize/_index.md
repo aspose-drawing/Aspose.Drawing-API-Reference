@@ -1,14 +1,14 @@
 ---
-title: SizeF.ToSize
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 方法. を変換しますSizeFへの構造Size構造体.
+title: "SizeF.ToSize"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF メソッド。SizeF 構造体を Size 構造体に変換します。"
 type: docs
 weight: 110
 url: /ja/net/system.drawing/sizef/tosize/
 ---
 ## SizeF.ToSize method
 
-を変換しますSizeFへの構造Size構造体.
+SizeF 構造体を Size 構造体に変換します。
 
 ```csharp
 public Size ToSize()
@@ -16,13 +16,13 @@ public Size ToSize()
 
 ### 戻り値
 
-を返しますSize構造体.
+Size 構造体を返します。
 
-### 関連項目
+### 参照
 
 * struct [Size](../../size/)
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

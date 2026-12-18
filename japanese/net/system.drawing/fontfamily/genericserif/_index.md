@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GenericSerif
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FontFamily 財産. 一般的なセリフを取得しますFontFamily.
+title: "FontFamily.GenericSerif"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FontFamily プロパティ。 一般的なセリフ体の FontFamily を取得します。"
 type: docs
 weight: 40
 url: /ja/net/system.drawing/fontfamily/genericserif/
 ---
 ## FontFamily.GenericSerif property
 
-一般的なセリフを取得しますFontFamily.
+汎用のセリフ FontFamily を取得します。
 
 ```csharp
 public static FontFamily GenericSerif { get; }
@@ -16,12 +16,12 @@ public static FontFamily GenericSerif { get; }
 
 ### 戻り値
 
-あFontFamily一般的なセリフ フォントを表します。
+一般的なセリフ体フォントを表す FontFamily。
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../)
-* 名前空間 [System.Drawing](../../fontfamily/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

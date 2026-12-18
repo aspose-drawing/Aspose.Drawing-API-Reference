@@ -1,49 +1,49 @@
 ---
-title: Size.Size
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size コンストラクタ. の新しいインスタンスを初期化しますSize指定された構造体Point.
+title: "Size.Size"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size コンストラクタ。指定された Point から Size 構造体の新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/size/size/
 ---
 ## Size(Point) {#constructor_1}
 
-の新しいインスタンスを初期化します[`Size`](../)指定された構造体Point.
+指定された Point から [`Size`](../) 構造体の新しいインスタンスを初期化します。
 
 ```csharp
 public Size(Point pt)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pt | Point | のPointこれを初期化する元Size. |
+| pt | Point | この Size を初期化する元となる Point。 |
 
-### 関連項目
+### 参照
 
 * struct [Point](../../point/)
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Size(int, int) {#constructor}
 
-の新しいインスタンスを初期化します[`Size`](../)指定された次元からの構造体.
+指定された寸法から [`Size`](../) 構造体の新しいインスタンスを初期化します。
 
 ```csharp
 public Size(int width, int height)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| width | Int32 | 新しいの幅コンポーネントSize. |
-| height | Int32 | 新しいの高さコンポーネントSize. |
+| 幅 | Int32 | 新しい Size の幅コンポーネント。 |
+| 高さ | Int32 | 新しい Size の高さコンポーネント。 |
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

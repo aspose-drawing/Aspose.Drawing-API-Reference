@@ -1,14 +1,14 @@
 ---
-title: Image.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Image 方法. これの正確なコピーを作成しますImage.
+title: "Image.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Image メソッド。この Image の正確なコピーを作成します。"
 type: docs
 weight: 180
 url: /ja/net/system.drawing/image/clone/
 ---
 ## Image.Clone method
 
-これの正確なコピーを作成しますImage.
+この Image の正確なコピーを作成します。
 
 ```csharp
 public object Clone()
@@ -16,12 +16,12 @@ public object Clone()
 
 ### 戻り値
 
-のImageこのメソッドは、オブジェクトとしてキャストして作成します。
+このメソッドが作成する Image を object にキャストしたもの。
 
-### 関連項目
+### 参照
 
 * class [Image](../)
-* 名前空間 [System.Drawing](../../image/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

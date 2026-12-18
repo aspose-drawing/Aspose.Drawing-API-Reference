@@ -1,33 +1,33 @@
 ---
-title: Point.op_Addition
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. を変換しますPoint与えられたSize.
+title: "Point.op_Addition"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。指定された Size によって Point を平行移動します"
 type: docs
 weight: 150
 url: /ja/net/system.drawing/point/op_addition/
 ---
 ## Point Addition operator
 
-を変換します[`Point`](../)与えられた[`Size`](../../size/).
+指定された [`Size`](../../size/) によって [`Point`](../) を平行移動します。
 
 ```csharp
 public static Point operator +(Point pt, Size sz)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pt | Point | の[`Point`](../)たす。 |
-| sz | Size | の[`Size`](../../size/)たす |
+| pt | Point | 追加する [`Point`](../) |
+| sz | Size | 加算する [`Size`](../../size/) |
 
 ### 戻り値
 
-の[`Point`](../)それが足し算の結果です。
+加算操作の結果である [`Point`](../)
 
-### 関連項目
+### 参照
 
 * struct [Size](../../size/)
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

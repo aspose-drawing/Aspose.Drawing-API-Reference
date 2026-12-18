@@ -1,27 +1,27 @@
 ---
-title: Point.IsEmpty
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 財産. これがこれかどうかを示す値を取得しますPoint空です.
+title: "Point.IsEmpty"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point プロパティ。この Point が空かどうかを示す値を取得します"
 type: docs
 weight: 80
 url: /ja/net/system.drawing/point/isempty/
 ---
 ## Point.IsEmpty property
 
-これがこれかどうかを示す値を取得しますPoint空です.
+この Point が空かどうかを示す値を取得します。
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`真実` と Y の両方が 0 の場合。さもないと、`間違い`.
+`true` は X と Y が両方とも 0 の場合です。それ以外の場合は `false` です。
 
-### 関連項目
+### 参照
 
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

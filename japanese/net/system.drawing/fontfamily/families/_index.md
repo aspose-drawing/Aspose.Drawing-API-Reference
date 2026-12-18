@@ -1,14 +1,14 @@
 ---
-title: FontFamily.Families
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FontFamily 財産. すべてを含む配列を取得しますFontFamily現在のグラフィック コンテキストに関連付けられているオブジェクト
+title: "FontFamily.Families"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FontFamily プロパティ。現在のグラフィックス コンテキストに関連付けられたすべての FontFamily オブジェクトを含む配列を取得します"
 type: docs
 weight: 150
 url: /ja/net/system.drawing/fontfamily/families/
 ---
 ## FontFamily.Families property
 
-すべてを含む配列を取得しますFontFamily現在のグラフィック コンテキストに関連付けられているオブジェクト。
+現在のグラフィックスコンテキストに関連付けられたすべての FontFamily オブジェクトを含む配列を取得します。
 
 ```csharp
 public static FontFamily[] Families { get; }
@@ -16,12 +16,12 @@ public static FontFamily[] Families { get; }
 
 ### 戻り値
 
-の配列FontFamily現在のグラフィックス コンテキストに関連付けられているオブジェクト。
+現在のグラフィックス コンテキストに関連付けられた FontFamily オブジェクトの配列。
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../)
-* 名前空間 [System.Drawing](../../fontfamily/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

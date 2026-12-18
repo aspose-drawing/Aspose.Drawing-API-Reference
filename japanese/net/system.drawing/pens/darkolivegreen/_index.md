@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkOliveGreen
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 濃いオリーブ グリーンを取得しますPen.
+title: "Pens.DarkOliveGreen"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。ダークオリーブグリーンの Pen を取得します"
 type: docs
 weight: 290
 url: /ja/net/system.drawing/pens/darkolivegreen/
 ---
 ## Pens.DarkOliveGreen property
 
-濃いオリーブ グリーンを取得しますPen.
+濃いオリーブグリーンのペンを取得します。
 
 ```csharp
 public static Pen DarkOliveGreen { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ダークオリーブグリーンPen.
+ダークオリーブグリーンの Pen。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

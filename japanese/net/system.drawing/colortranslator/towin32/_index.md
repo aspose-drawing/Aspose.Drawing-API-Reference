@@ -1,32 +1,32 @@
 ---
-title: ColorTranslator.ToWin32
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorTranslator 方法. 変換Color色の Win32 プレゼンテーションへの構造.
+title: "ColorTranslator.ToWin32"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorTranslator メソッド。Color 構造体を Win32 のカラー表現に変換します"
 type: docs
 weight: 70
 url: /ja/net/system.drawing/colortranslator/towin32/
 ---
 ## ColorTranslator.ToWin32 method
 
-変換[`Color`](../../color/)色の Win32 プレゼンテーションへの構造.
+[`Color`](../../color/) 構造体を Win32 のカラー表現に変換します。
 
 ```csharp
 public static int ToWin32(Color c)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| c | Color | [`Color`](../../color/)変換する構造。 |
+| c | Color | [`Color`](../../color/) 構造体を変換します。 |
 
 ### 戻り値
 
-色の Win32 形式を表す値。
+カラーの Win32 形式を表す値です。
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* 名前空間 [System.Drawing](../../colortranslator/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

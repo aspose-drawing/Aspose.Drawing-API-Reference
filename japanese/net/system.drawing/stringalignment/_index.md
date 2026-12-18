@@ -1,14 +1,14 @@
 ---
-title: Enum StringAlignment
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.StringAlignment 列挙. レイアウト四角形に対するテキスト文字列の配置を指定します
+title: "列挙体 StringAlignment"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.StringAlignment 列挙体。テキスト文字列のレイアウト矩形に対する配置を指定します"
 type: docs
-weight: 1110
+weight: 1070
 url: /ja/net/system.drawing/stringalignment/
 ---
 ## StringAlignment enumeration
 
-レイアウト四角形に対するテキスト文字列の配置を指定します。
+テキスト文字列のレイアウト矩形に対する配置を指定します。
 
 ```csharp
 public enum StringAlignment
@@ -16,15 +16,15 @@ public enum StringAlignment
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Near | `0` | レイアウトの近くに配置するテキストを指定します。 左から右のレイアウトでは、近くの位置は左です。 右から左のレイアウトでは、近くの位置は右です。 |
-| Center | `1` | テキストがレイアウト四角形の中央に配置されるように指定します。 |
-| Far | `2` | テキストがレイアウト四角形の原点位置から遠い位置に配置されるように指定します。 左から右のレイアウトでは、遠い位置は右です。 右から左のレイアウトでは、遠い位置は左です。 |
+| Near | `0` | テキストをレイアウトの近くに配置することを指定します。左から右へのレイアウトでは、近い位置は左です。右から左へのレイアウトでは、近い位置は右です。 |
+| Center | `1` | テキストがレイアウト矩形の中央に配置されることを指定します。 |
+| Far | `2` | テキストがレイアウト矩形の原点から遠くに配置されることを指定します。左から右へのレイアウトでは、遠い位置は右です。右から左へのレイアウトでは、遠い位置は左です。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

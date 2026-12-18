@@ -1,28 +1,28 @@
 ---
-title: PathData.Points
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PathData 財産. の配列を取得または設定しますPointFパスが構築されるポイントを表す構造.
+title: "PathData.Points"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PathData プロパティ。パスが構成されるポイントを表す PointF 構造体の配列を取得または設定します"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.drawing2d/pathdata/points/
 ---
 ## PathData.Points property
 
-の配列を取得または設定しますPointFパスが構築されるポイントを表す構造.
+パスが構成される点を表す PointF 構造体の配列を取得または設定します。
 
 ```csharp
 public PointF[] Points { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-TAn の配列PointFパスが構築されるポイントを表すオブジェクト.
+TAn 配列は、パスが構成されるポイントを表す PointF オブジェクトです。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathData](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathdata/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

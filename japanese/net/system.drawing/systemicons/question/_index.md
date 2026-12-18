@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Question
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons 財産. を取得しますIconシステム質問アイコンを含むオブジェクト WIN32 IDI_QUESTION.
+title: "SystemIcons.Question"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons プロパティ。 システム質問アイコン WIN32 IDI_QUESTION を含む Icon オブジェクトを取得します"
 type: docs
 weight: 80
 url: /ja/net/system.drawing/systemicons/question/
 ---
 ## SystemIcons.Question property
 
-を取得しますIconシステム質問アイコンを含むオブジェクト (WIN32: IDI_QUESTION).
+システムの質問 アイコン (WIN32: IDI_QUESTION) を含む Icon オブジェクトを取得します。
 
 ```csharp
 public static Icon Question { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アンIconシステム質問アイコンを含むオブジェクト.
+システム質問アイコンを含む Icon オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

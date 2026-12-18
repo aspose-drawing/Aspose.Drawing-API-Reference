@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Information
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons 財産. を取得しますIconシステム情報アイコンを含むオブジェクト WIN32 IDI_INFORMATION.
+title: "SystemIcons.Information"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons プロパティ。システム情報アイコン WIN32 IDI_INFORMATION を含む Icon オブジェクトを取得します"
 type: docs
 weight: 70
 url: /ja/net/system.drawing/systemicons/information/
 ---
 ## SystemIcons.Information property
 
-を取得しますIconシステム情報アイコンを含むオブジェクト (WIN32: IDI_INFORMATION).
+システムの情報 アイコン (WIN32: IDI_INFORMATION) を含む Icon オブジェクトを取得します。
 
 ```csharp
 public static Icon Information { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アンIconシステム情報アイコンを含むオブジェクト.
+システム情報アイコンを含む Icon オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

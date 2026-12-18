@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.Gif
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageFormat 財産. Graphics Interchange Format GIF 画像形式を取得します
+title: "ImageFormat.Gif"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageFormat プロパティ。Graphics Interchange Format（GIF）画像形式を取得します。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing.imaging/imageformat/gif/
@@ -14,10 +14,10 @@ Graphics Interchange Format (GIF) 画像形式を取得します。
 public static ImageFormat Gif { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageFormat](../)
-* 名前空間 [System.Drawing.Imaging](../../imageformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

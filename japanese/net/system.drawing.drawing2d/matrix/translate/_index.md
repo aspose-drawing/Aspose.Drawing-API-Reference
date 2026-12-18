@@ -1,51 +1,51 @@
 ---
-title: Matrix.Translate
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Matrix 方法. 指定された平行移動ベクトル offsetX および offsetY を平行移動ベクトルを先頭に追加してこの Matrix に適用します
+title: "Matrix.Translate"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Matrix メソッド。指定された平行移動ベクトル offsetX と offsetY を、この Matrix の前に付加して適用します。"
 type: docs
 weight: 180
 url: /ja/net/system.drawing.drawing2d/matrix/translate/
 ---
 ## Translate(float, float) {#translate}
 
-指定された平行移動ベクトル (offsetX および offsetY) を、平行移動ベクトルを先頭に追加して、この Matrix に適用します。
+指定された平行移動ベクトル（offsetX と offsetY）を、この Matrix の先頭に付加して適用します。
 
 ```csharp
 public void Translate(float offsetX, float offsetY)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| offsetX | Single | この Matrix を変換する x 値。 |
-| offsetY | Single | この Matrix を変換する y 値。 |
+| offsetX | Single | この Matrix を平行移動させる x 値です。 |
+| offsetY | Single | この Matrix を平行移動させる y 値です。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Translate(float, float, MatrixOrder) {#translate_1}
 
-指定された平行移動ベクトルを指定された順序でこの Matrix に適用します。
+指定された順序で、指定された平行移動ベクトルをこの Matrix に適用します。
 
 ```csharp
 public void Translate(float offsetX, float offsetY, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| offsetX | Single | この Matrix を変換する x 値。 |
-| offsetY | Single | この Matrix を変換する y 値。 |
-| order | MatrixOrder | この Matrix に変換が適用される 順序 (追加または前置) を指定する MatrixOrder。 |
+| offsetX | Single | この Matrix を平行移動させる x 値です。 |
+| offsetY | Single | この Matrix を平行移動させる y 値です。 |
+| order | MatrixOrder | 平行移動がこの Matrix に適用される順序（追加または前置）を指定する MatrixOrder です。 |
 
-### 関連項目
+### 参照
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

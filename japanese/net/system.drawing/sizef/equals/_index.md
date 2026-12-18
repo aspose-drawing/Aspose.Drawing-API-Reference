@@ -1,55 +1,55 @@
 ---
-title: SizeF.Equals
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 方法. 指定されたオブジェクトがSizeFこれと同じ寸法の構造SizeF構造体.
+title: "SizeF.Equals"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF メソッド。指定されたオブジェクトがこの SizeF 構造体と同じ寸法を持つ SizeF 構造体かどうかをテストします。"
 type: docs
 weight: 80
 url: /ja/net/system.drawing/sizef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-指定されたオブジェクトがSizeFこれと同じ寸法の構造SizeF構造体.
+指定されたオブジェクトがこの SizeF 構造体と同じ寸法の SizeF 構造体かどうかをテストします。
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| obj | Object | のObjectテストする。 |
+| obj | Object | テスト対象のオブジェクト。 |
 
 ### 戻り値
 
-このメソッドは`真実`obj がSizeFこの SizeF と同じ幅と高さを持ちます。さもないと、`間違い`.
+このメソッドは、obj が SizeF であり、この SizeF と同じ幅と高さを持つ場合に `true` を返し、そうでない場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(SizeF) {#equals}
 
-他の[`SizeF`](../)構造体はこれと同じサイズです[`SizeF`](../)構造体.
+他の [`SizeF`](../) 構造体がこの [`SizeF`](../) 構造体と同じサイズかどうかをテストします。
 
 ```csharp
 public bool Equals(SizeF other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | other | SizeF | テストする他のサイズ |
 
 ### 戻り値
 
-このメソッドは`真実`その他の場合[`SizeF`](../)構造体とその幅と高さのプロパティは、これの対応するプロパティと同じです[`SizeF`](../)構造;さもないと、`間違い`.
+このメソッドは、他の [`SizeF`](../) 構造体とその幅と高さのプロパティがこの [`SizeF`](../) 構造体の対応するプロパティと等しい場合に `true` を返し、そうでない場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

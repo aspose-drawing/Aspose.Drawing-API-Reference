@@ -1,32 +1,32 @@
 ---
-title: Size.op_Subtraction
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size 方法. 幅と高さを 1 減算しますSize幅と高さの 別の構造Size構造体.
+title: "Size.op_Subtraction"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size メソッド。ある Size 構造体の幅と高さを、別の Size 構造体の幅と高さから減算します。"
 type: docs
 weight: 210
 url: /ja/net/system.drawing/size/op_subtraction/
 ---
 ## Size Subtraction operator
 
-幅と高さを 1 減算しますSize幅と高さの 別の構造Size構造体.
+ある Size 構造体の幅と高さを別の Size 構造体の幅と高さから減算します。
 
 ```csharp
 public static Size operator -(Size sz1, Size sz2)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| sz1 | Size | のSize減算演算子の左側の構造。 |
-| sz2 | Size | のSize減算演算子の右側の構造。 |
+| sz1 | Size | 減算演算子の左側にある Size 構造体。 |
+| sz2 | Size | 減算演算子の右側にある Size 構造体。 |
 
 ### 戻り値
 
-あSize減算演算の結果である構造。
+減算操作の結果として得られる Size 構造体。
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

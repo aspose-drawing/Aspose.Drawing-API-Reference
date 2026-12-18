@@ -1,28 +1,28 @@
 ---
-title: Pens.RoyalBlue
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. ロイヤル ブルーを取得しますPen.
+title: "Pens.RoyalBlue"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。ロイヤルブルーのペンを取得します"
 type: docs
 weight: 1160
 url: /ja/net/system.drawing/pens/royalblue/
 ---
 ## Pens.RoyalBlue property
 
-ロイヤル ブルーを取得しますPen.
+ロイヤルブルーのペンを取得します。
 
 ```csharp
 public static Pen RoyalBlue { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ロイヤルブルーPen.
+ロイヤルブルーのペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

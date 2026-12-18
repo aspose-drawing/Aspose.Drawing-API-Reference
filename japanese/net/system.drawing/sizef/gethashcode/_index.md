@@ -1,14 +1,14 @@
 ---
-title: SizeF.GetHashCode
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 方法. このハッシュコードを返しますSizeF構造体.
+title: "SizeF.GetHashCode"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF メソッド。この SizeF 構造体のハッシュコードを返します。"
 type: docs
 weight: 90
 url: /ja/net/system.drawing/sizef/gethashcode/
 ---
 ## SizeF.GetHashCode method
 
-このハッシュコードを返しますSizeF構造体.
+この SizeF 構造体のハッシュコードを返します。
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### 戻り値
 
-このハッシュ値を指定する整数値SizeF構造体.
+この SizeF 構造体のハッシュ値を指定する整数値です。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

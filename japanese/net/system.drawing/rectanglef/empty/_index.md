@@ -1,23 +1,23 @@
 ---
-title: RectangleF.Empty
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF 分野. のインスタンスを表しますRectangleFメンバーが初期化されていないクラス.
+title: "RectangleF.Empty"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF フィールド。メンバーが初期化されていない RectangleF クラスのインスタンスを表します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing/rectanglef/empty/
 ---
 ## RectangleF.Empty field
 
-のインスタンスを表しますRectangleFメンバーが初期化されていないクラス.
+メンバーが未初期化の RectangleF クラスのインスタンスを表します。
 
 ```csharp
 public static readonly RectangleF Empty;
 ```
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Bitmap.UnlockBits
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Bitmap 方法. これのロックを解除しますBitmapシステムメモリから.
+title: "Bitmap.UnlockBits"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Bitmap メソッド。この Bitmap をシステムメモリからアンロックします。"
 type: docs
 weight: 210
 url: /ja/net/system.drawing/bitmap/unlockbits/
 ---
 ## Bitmap.UnlockBits method
 
-これのロックを解除しますBitmapシステムメモリから.
+この Bitmap をシステムメモリからアンロックします。
 
 ```csharp
 public void UnlockBits(BitmapData bitmapData)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| bitmapData | BitmapData | あBitmapDataロック操作に関する情報を指定します。 |
+| bitmapData | BitmapData | ロック操作に関する情報を指定する BitmapData。 |
 
-### 関連項目
+### 参照
 
 * class [BitmapData](../../../system.drawing.imaging/bitmapdata/)
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

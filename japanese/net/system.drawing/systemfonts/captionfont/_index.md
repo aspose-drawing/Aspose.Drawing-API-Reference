@@ -1,24 +1,24 @@
 ---
-title: SystemFonts.CaptionFont
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemFonts 財産. を取得しますFontウィンドウのタイトル バーにテキストを表示するために使用されます
+title: "SystemFonts.CaptionFont"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemFonts プロパティ。ウィンドウのタイトルバーにテキストを表示するために使用される Font を取得します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/systemfonts/captionfont/
 ---
 ## SystemFonts.CaptionFont property
 
-を取得しますFontウィンドウのタイトル バーにテキストを表示するために使用されます。
+ウィンドウのタイトルバーにテキストを表示するために使用される Font を取得します。
 
 ```csharp
 public static Font CaptionFont { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* 名前空間 [System.Drawing](../../systemfonts/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

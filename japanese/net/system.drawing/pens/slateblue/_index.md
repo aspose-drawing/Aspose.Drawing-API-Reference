@@ -1,28 +1,28 @@
 ---
-title: Pens.SlateBlue
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. スレート ブルーを取得しますPen.
+title: "Pens.SlateBlue"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。slate blue Pen を取得します"
 type: docs
 weight: 1250
 url: /ja/net/system.drawing/pens/slateblue/
 ---
 ## Pens.SlateBlue property
 
-スレート ブルーを取得しますPen.
+スレートブルーのペンを取得します。
 
 ```csharp
 public static Pen SlateBlue { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-スレートブルーPen.
+slate blue Penです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

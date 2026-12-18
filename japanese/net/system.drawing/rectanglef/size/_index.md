@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Size
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF 財産. このサイズを取得または設定しますRectangleF.
+title: "RectangleF.Size"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF プロパティ。この RectangleF のサイズを取得または設定します。"
 type: docs
 weight: 130
 url: /ja/net/system.drawing/rectanglef/size/
 ---
 ## RectangleF.Size property
 
-このサイズを取得または設定しますRectangleF.
+この RectangleF のサイズを取得または設定します。
 
 ```csharp
 public SizeF Size { get; set; }
@@ -16,13 +16,13 @@ public SizeF Size { get; set; }
 
 ### 戻り値
 
-あSizeFこの幅と高さを表すRectangleF構造。
+この RectangleF 構造体の幅と高さを表す SizeF。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

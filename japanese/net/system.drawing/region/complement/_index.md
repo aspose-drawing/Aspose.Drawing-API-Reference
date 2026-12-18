@@ -1,90 +1,90 @@
 ---
-title: Region.Complement
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. これを更新しますRegion指定された部分を含むRectangleFこれと交差しない構造体 Region.
+title: "Region.Complement"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。 この領域が指定された RectangleF 構造体のうち、この領域と交差しない部分を含むように更新します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/region/complement/
 ---
 ## Complement(RectangleF) {#complement_2}
 
-これを更新しますRegion指定された部分を含むRectangleFこれと交差しない構造体 Region.
+この Region を更新し、指定された RectangleF 構造体のうちこの Region と交差しない部分を含めます。
 
 ```csharp
 public void Complement(RectangleF rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | のRectangleFこれを補完する構造Region. |
+| rect | RectangleF | この領域を補完する RectangleF 構造体。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Rectangle) {#complement_1}
 
-これを更新しますRegion指定された部分を含むRectangleこれと交差しない構造体 Region.
+この Region を更新し、指定された Rectangle 構造体のうちこの Region と交差しない部分を含めます。
 
 ```csharp
 public void Complement(Rectangle rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | のRectangleこれを補完する構造Region. |
+| rect | Rectangle | この領域を補完する Rectangle 構造体。 |
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(GraphicsPath) {#complement}
 
-これを更新しますRegion指定された部分を含むGraphicsPathdos はこれと交差しませんRegion.
+この Region を更新し、指定された GraphicsPath のうちこの Region と交差しない部分を含めます。
 
 ```csharp
 public void Complement(GraphicsPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| path | GraphicsPath | のGraphicsPathこれを補完するRegion. |
+| パス | GraphicsPath | この領域を補完する GraphicsPath。 |
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Complement(Region) {#complement_3}
 
-これを更新しますRegion指定された部分を含むRegionこれと 交差しないものRegion.
+この Region を更新し、指定された Region のうちこの Region と交差しない部分を含めます。
 
 ```csharp
 public void Complement(Region region)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| region | Region | のRegionこれを補完するオブジェクトRegion物体。 |
+| 領域 | 領域 | この Region オブジェクトを補完する Region オブジェクト。 |
 
-### 関連項目
+### 参照
 
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

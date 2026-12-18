@@ -1,14 +1,14 @@
 ---
-title: Image.PixelFormat
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Image 財産. このピクセル形式を取得しますImage.
+title: "Image.PixelFormat"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Image プロパティ。この Image のピクセル形式を取得します。"
 type: docs
 weight: 100
 url: /ja/net/system.drawing/image/pixelformat/
 ---
 ## Image.PixelFormat property
 
-このピクセル形式を取得しますImage.
+この Image のピクセル形式を取得します。
 
 ```csharp
 public abstract PixelFormat PixelFormat { get; }
@@ -16,13 +16,13 @@ public abstract PixelFormat PixelFormat { get; }
 
 ### 戻り値
 
-あPixelFormatこれは、このピクセル形式を表しますImage.
+この Image のピクセル形式を表す PixelFormat。
 
-### 関連項目
+### 参照
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* 名前空間 [System.Drawing](../../image/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,51 +1,51 @@
 ---
-title: PathGradientBrush.TranslateTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PathGradientBrush 方法. 指定された平行移動をローカル ジオメトリック トランスフォームに適用します このメソッドはトランスフォームの前に平行移動を追加します
+title: "PathGradientBrush.TranslateTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PathGradientBrush メソッド。 指定された平行移動をローカル幾何変換に適用します。このメソッドは平行移動を変換の先頭に追加します"
 type: docs
 weight: 180
 url: /ja/net/system.drawing.drawing2d/pathgradientbrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-指定された平行移動をローカル ジオメトリック トランスフォームに適用します。 このメソッドは、トランスフォームの前に平行移動を追加します。
+指定された平行移動をローカル幾何変換に適用します。このメソッドは変換の先頭に平行移動を追加します。
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dx | Single | x の平行移動の値。 |
-| dy | Single | y の平行移動の値。 |
+| dx | Single | x 軸の平行移動の値です。 |
+| dy | Single | y 軸の平行移動の値です。 |
 
-### 関連項目
+### 参照
 
 * class [PathGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-指定された順序で、指定された平行移動をローカル ジオメトリック トランスフォームに適用します。
+指定された順序で指定された平行移動をローカル幾何変換に適用します。
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dx | Single | x の平行移動の値。 |
-| dy | Single | y の平行移動の値。 |
-| order | MatrixOrder | 翻訳を適用する順序 (先頭または末尾)。 |
+| dx | Single | x 軸の平行移動の値です。 |
+| dy | Single | y 軸の平行移動の値です。 |
+| order | MatrixOrder | 平行移動を適用する順序（先頭に追加または末尾に追加）です。 |
 
-### 関連項目
+### 参照
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [PathGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

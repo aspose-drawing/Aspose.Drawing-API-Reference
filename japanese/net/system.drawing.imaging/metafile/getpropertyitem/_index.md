@@ -1,32 +1,32 @@
 ---
-title: Metafile.GetPropertyItem
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 方法. これから指定されたプロパティ項目を取得しますImage.
+title: "Metafile.GetPropertyItem"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile メソッド。この Image から指定されたプロパティ項目を取得します。"
 type: docs
 weight: 110
 url: /ja/net/system.drawing.imaging/metafile/getpropertyitem/
 ---
 ## Metafile.GetPropertyItem method
 
-これから指定されたプロパティ項目を取得しますImage.
+この Image から指定されたプロパティ項目を取得します。
 
 ```csharp
 public override PropertyItem GetPropertyItem(int propid)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| propid | Int32 | 取得するプロパティ アイテムの ID。 |
+| propid | Int32 | 取得するプロパティ項目の ID です。 |
 
 ### 戻り値
 
-の[`PropertyItem`](../../propertyitem/)このメソッドは取得します。
+このメソッドが取得する [`PropertyItem`](../../propertyitem/)。
 
-### 関連項目
+### 参照
 
 * class [PropertyItem](../../propertyitem/)
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

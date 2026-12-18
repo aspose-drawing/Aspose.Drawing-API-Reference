@@ -1,51 +1,51 @@
 ---
-title: Bitmap.MakeTransparent
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Bitmap 方法. 指定した色を透明にしますBitmap.
+title: "Bitmap.MakeTransparent"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Bitmap method. 指定された色をこの Bitmap の透明色に設定します。"
 type: docs
 weight: 140
 url: /ja/net/system.drawing/bitmap/maketransparent/
 ---
 ## MakeTransparent() {#maketransparent}
 
-指定した色を透明にしますBitmap.
+この Bitmap の指定された色を透明にします。
 
 ```csharp
 public void MakeTransparent()
 ```
 
-### 関連項目
+### 参照
 
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MakeTransparent(Color) {#maketransparent_1}
 
-指定した色を透明にしますBitmap.
+この Bitmap の指定された色を透明にします。
 
 ```csharp
 public void MakeTransparent(Color transparentColor)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| transparentColor | Color | のColor透明にする色を表す構造体。 |
+| transparentColor | Color | 透明にする色を表す Color 構造体です。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | の画像フォーマットBitmapアイコン形式です。 |
-| Exception | 操作に失敗しました。 |
+| InvalidOperationException | Bitmap の画像形式はアイコン形式です。 |
+| Exception | 操作が失敗しました。 |
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

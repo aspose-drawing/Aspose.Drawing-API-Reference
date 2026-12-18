@@ -1,14 +1,14 @@
 ---
-title: Font.SizeInPoints
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 財産. これの em サイズをポイント単位で取得しますFont.
+title: "Font.SizeInPoints"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font プロパティ。 このフォントのポイント単位のエムサイズを取得します。"
 type: docs
 weight: 120
 url: /ja/net/system.drawing/font/sizeinpoints/
 ---
 ## Font.SizeInPoints property
 
-これの em サイズをポイント単位で取得しますFont.
+この Font のポイント単位の em サイズを取得します。
 
 ```csharp
 public float SizeInPoints { get; }
@@ -16,12 +16,12 @@ public float SizeInPoints { get; }
 
 ### 戻り値
 
-これの em サイズ (ポイント単位)Font.
+このフォントのエムサイズ（ポイント単位）。
 
-### 関連項目
+### 参照
 
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

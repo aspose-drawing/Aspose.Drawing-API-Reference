@@ -1,32 +1,32 @@
 ---
-title: Point.Round
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. 指定されたPointFを丸めることによって Point オブジェクトにPoint最も近い整数への値.
+title: "Point.Round"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。指定された PointF を、Point の値を最も近い整数に丸めて Point オブジェクトに変換します。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/point/round/
 ---
 ## Point.Round method
 
-指定されたPointFを丸めることによって Point オブジェクトにPoint最も近い整数への値.
+指定された PointF を最も近い整数に丸めて、Point オブジェクトに変換します。
 
 ```csharp
 public static Point Round(PointF value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| value | PointF | のPointF変換する。 |
+| 値 | PointF | 変換する PointF。 |
 
 ### 戻り値
 
-のPointこのメソッドはに変換します。
+このメソッドが変換する先の Point。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

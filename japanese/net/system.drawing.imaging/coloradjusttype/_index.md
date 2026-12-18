@@ -1,14 +1,14 @@
 ---
-title: Enum ColorAdjustType
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Imaging.ColorAdjustType 列挙. 色調整情報を使用する GDI オブジェクトを指定します
+title: "列挙体 ColorAdjustType"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Imaging.ColorAdjustType 列挙体。どの GDI オブジェクトがカラー調整情報を使用するかを指定します"
 type: docs
-weight: 610
+weight: 600
 url: /ja/net/system.drawing.imaging/coloradjusttype/
 ---
 ## ColorAdjustType enumeration
 
-色調整情報を使用する GDI+ オブジェクトを指定します。
+どの GDI+ オブジェクトがカラー調整情報を使用するかを指定します。
 
 ```csharp
 public enum ColorAdjustType
@@ -16,19 +16,19 @@ public enum ColorAdjustType
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Default | `0` | 独自の色調整情報を持たないすべての GDI+ オブジェクトによって使用される色調整情報. |
-| Bitmap | `1` | の色調整情報Bitmapオブジェクト. |
-| Brush | `2` | の色調整情報Brushオブジェクト. |
-| Pen | `3` | の色調整情報Penオブジェクト. |
-| Text | `4` | テキストの色調整情報. |
-| Count | `5` | 指定された型の数. |
-| Any | `6` | 指定された型の数. |
+| Default | `0` | 独自のカラー調整情報を持たないすべての GDI+ オブジェクトで使用されるカラー調整情報です。 |
+| Bitmap | `1` | Bitmap オブジェクト用のカラー調整情報です。 |
+| Brush | `2` | Brush オブジェクト用のカラー調整情報です。 |
+| Pen | `3` | Pen オブジェクト用のカラー調整情報です。 |
+| Text | `4` | テキスト用のカラー調整情報です。 |
+| Count | `5` | 指定されたタイプの数です。 |
+| Any | `6` | 指定されたタイプの数です。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,85 +1,85 @@
 ---
-title: GraphicsPath.Widen
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. パスにアウトラインを追加します
+title: "GraphicsPath.Widen"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。パスに追加のアウトラインを加えます。"
 type: docs
 weight: 360
 url: /ja/net/system.drawing.drawing2d/graphicspath/widen/
 ---
 ## Widen(Pen) {#widen}
 
-パスにアウトラインを追加します。
+パスに追加のアウトラインを追加します。
 
 ```csharp
 public void Widen(Pen pen)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | あPenパスの元のアウトラインとこのメソッドが作成する新しいアウトラインの間の幅を指定します。 |
+| ペン | Pen | このメソッドが作成する新しいアウトラインと、パスの元のアウトラインとの間の幅を指定する Pen。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| NotImplementedException | メソッドが実装されていません。 |
+| NotImplementedException | メソッドは実装されていません。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix) {#widen_1}
 
-に追加のアウトラインを追加しますGraphicsPath.
+GraphicsPath に追加のアウトラインを追加します。
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | あPenパスの元のアウトラインとこのメソッドが作成する新しいアウトラインの間の幅を指定します。 |
-| matrix | Matrix | あMatrix拡大する前にパスに適用する変換を指定します。 |
+| ペン | Pen | このメソッドが作成する新しいアウトラインと、パスの元のアウトラインとの間の幅を指定する Pen。 |
+| matrix | Matrix | 拡張前にパスに適用する変換を指定する Matrix。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Widen(Pen, Matrix, float) {#widen_2}
 
-これを置き換えますGraphicsPathこのパスが指定されたペンで描かれたときに塗りつぶされる領域を囲む曲線で.
+この GraphicsPath を、指定されたペンで描画されたときに塗りつぶされる領域を囲む曲線に置き換えます。
 
 ```csharp
 public void Widen(Pen pen, Matrix matrix, float flatness)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | あPenパスの元のアウトラインとこのメソッドが作成する新しいアウトラインの間の幅を指定します。 |
-| matrix | Matrix | あMatrix拡大する前にパスに適用する変換を指定します。 |
+| ペン | Pen | このメソッドが作成する新しいアウトラインと、パスの元のアウトラインとの間の幅を指定する Pen。 |
+| matrix | Matrix | 拡張前にパスに適用する変換を指定する Matrix。 |
 | flatness | Single | 曲線の平坦度を指定する値。 |
 
-### 備考
+## 備考
 
-MS System.Drawing の実装は、Widen() 内で Flatten() を呼び出すか、同じアルゴリズムを使用します。 Aspose.Drawing の実装は、曲線を線分に置き換えずに Skia アルゴリズムを使用します。を無視します。`平坦度`パラメータ.
+MS System.Drawing の実装は Widen() 内で Flatten() を呼び出すか、同じアルゴリズムを使用します。Aspose.Drawing の実装は曲線を線分に置き換えることなく Skia アルゴリズムを使用します。`flatness` パラメータは無視されます。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../../system.drawing/pen/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

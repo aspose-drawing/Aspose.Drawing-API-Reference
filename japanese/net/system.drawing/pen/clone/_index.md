@@ -1,14 +1,14 @@
 ---
-title: Pen.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pen 方法. これの正確なコピーを作成しますPen.
+title: "Pen.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pen メソッド。この Pen の正確なコピーを作成します。"
 type: docs
 weight: 190
 url: /ja/net/system.drawing/pen/clone/
 ---
 ## Pen.Clone method
 
-これの正確なコピーを作成しますPen.
+このペンの正確なコピーを作成します。
 
 ```csharp
 public object Clone()
@@ -16,18 +16,18 @@ public object Clone()
 
 ### 戻り値
 
-アンObjectにキャストできるPen.
+Pen にキャストできるオブジェクトです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| NotImplementedException | メソッドが実装されていません。 |
+| NotImplementedException | メソッドは実装されていません。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,90 +1,90 @@
 ---
-title: Region.Intersect
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. これを更新しますRegion指定された との交点にRectangleF構造体.
+title: "Region.Intersect"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。指定された RectangleF 構造体との交差により、この Region を更新します。"
 type: docs
 weight: 100
 url: /ja/net/system.drawing/region/intersect/
 ---
 ## Intersect(RectangleF) {#intersect_2}
 
-これを更新しますRegion指定された との交点にRectangleF構造体.
+この Region を、指定された RectangleF 構造体との交差に更新します。
 
 ```csharp
 public void Intersect(RectangleF rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | のRectangleFこれと交差する構造Region. |
+| rect | RectangleF | この Region と交差させる RectangleF 構造体です。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Rectangle) {#intersect_1}
 
-これを更新しますRegion指定されたRectangle構造体.
+この Region を、指定された Rectangle 構造体との交差に更新します。
 
 ```csharp
 public void Intersect(Rectangle rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | のRectangleこれと交差する構造Region. |
+| rect | Rectangle | この Region と交差させる Rectangle 構造体です。 |
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(GraphicsPath) {#intersect}
 
-これを更新しますRegion指定されたGraphicsPath.
+この Region を、指定された GraphicsPath との交差に更新します。
 
 ```csharp
 public void Intersect(GraphicsPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| path | GraphicsPath | のGraphicsPathこれと交わるRegion. |
+| パス | GraphicsPath | この Region と交差させる GraphicsPath です。 |
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Region) {#intersect_3}
 
-これを更新しますRegion指定されたRegion.
+この Region を、指定された Region との交差に更新します。
 
 ```csharp
 public void Intersect(Region region)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| region | Region | のRegionこれと交わるRegion. |
+| 領域 | 領域 | この Region と交差させる Region です。 |
 
-### 関連項目
+### 参照
 
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

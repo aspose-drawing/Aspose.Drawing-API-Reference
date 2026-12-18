@@ -1,53 +1,53 @@
 ---
-title: Class FontFamily
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.FontFamily クラス. 基本的なデザインが類似しておりスタイルに特定のバリエーションがある書体のグループを定義します このクラスは継承できません
+title: "クラス FontFamily"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.FontFamily クラス。基本的なデザインが似ており、スタイルにいくつかのバリエーションがあるフォントファミリのグループを定義します。このクラスは継承できません。"
 type: docs
-weight: 510
+weight: 500
 url: /ja/net/system.drawing/fontfamily/
 ---
 ## FontFamily class
 
-基本的なデザインが類似しており、スタイルに特定のバリエーションがある書体のグループを定義します。 このクラスは継承できません。
+類似した基本デザインとスタイルのバリエーションを持つフォントファミリのグループを定義します。このクラスは継承できません。
 
 ```csharp
 public sealed class FontFamily : IDisposable
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [FontFamily](fontfamily/#constructor)(string) | の新しいインスタンスを初期化します`FontFamily`指定された名前のクラス. |
-| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | の新しいインスタンスを初期化します`FontFamily`class. |
+| [FontFamily](fontfamily/#constructor)(string) | `FontFamily` クラスの新しいインスタンスを指定された名前で初期化します。 |
+| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | `FontFamily` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | 汎用モノスペースを取得しますFontFamily. |
-| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | 一般的なサンセリフを取得しますFontFamilyobject. |
-| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | 一般的なセリフを取得しますFontFamily. |
-| [Name](../../system.drawing/fontfamily/name/) { get; } | この名前を取得しますFontFamily. |
-| static [Families](../../system.drawing/fontfamily/families/) { get; } | すべてを含む配列を取得しますFontFamily現在のグラフィック コンテキストに関連付けられているオブジェクト。 |
+| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | 汎用の等幅 FontFamily を取得します。 |
+| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | 汎用のサンセリフ FontFamily オブジェクトを取得します。 |
+| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | 汎用のセリフ FontFamily を取得します。 |
+| [Name](../../system.drawing/fontfamily/name/) { get; } | この FontFamily の名前を取得します。 |
+| static [Families](../../system.drawing/fontfamily/families/) { get; } | 現在のグラフィックスコンテキストに関連付けられたすべての FontFamily オブジェクトを含む配列を取得します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [Dispose](../../system.drawing/fontfamily/dispose/)() | これによって使用されたすべてのリソースを解放しますFontFamily. |
-| override [Equals](../../system.drawing/fontfamily/equals/)(object) | 指定されたオブジェクトがFontFamilyそしてこれと同じですFontFamily. |
-| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | セルのアセントを設計単位で返します。FontFamily指定されたスタイルの. |
-| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | のセル降下を設計単位で返します。FontFamily指定されたスタイルの. |
-| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | 指定されたスタイルの EM 正方形のフォント デザイン単位での高さを取得します。 |
-| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | このハッシュコードを取得しますFontFamily. |
-| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | ライン間隔をデザイン単位で返します。FontFamily指定されたスタイルの. 行間隔は、2 つの連続するテキスト行のベースライン間の垂直距離です. |
-| [GetName](../../system.drawing/fontfamily/getname/)(int) | この名前を、指定された言語で返しますFontFamily. |
-| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | 指定されたFontStyle列挙が可能です. |
+| [Dispose](../../system.drawing/fontfamily/dispose/)() | この FontFamily が使用しているすべてのリソースを解放します。 |
+| override [Equals](../../system.drawing/fontfamily/equals/)(object) | 指定されたオブジェクトが FontFamily であり、この FontFamily と同一かどうかを示します。 |
+| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | 指定されたスタイルの FontFamily のセル上昇量（デザイン単位）を返します。 |
+| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | 指定されたスタイルの FontFamily のセル下降量（デザイン単位）を返します。 |
+| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | 指定されたスタイルの EM スクエアの高さ（フォントデザイン単位）を取得します。 |
+| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | この FontFamily のハッシュコードを取得します。 |
+| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | 指定されたスタイルの FontFamily の行間隔（デザイン単位）を返します。行間隔は、連続する 2 行のテキストのベースライン間の垂直距離です。 |
+| [GetName](../../system.drawing/fontfamily/getname/)(int) | 指定された言語でこの FontFamily の名前を返します。 |
+| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | 指定された FontStyle 列挙体が利用可能かどうかを示します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,48 +1,48 @@
 ---
-title: PathGradientBrush.SetSigmaBellShape
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PathGradientBrush 方法. パスの中心から外側に向かってパスの境界に向かって色を変化させるグラデーション ブラシを作成します ある色から別の色への移行はベル型の曲線に基づいています
+title: "PathGradientBrush.SetSigmaBellShape"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PathGradientBrush メソッド。パスの中心から外側のパス境界へ向かって色が変化するグラデーションブラシを作成します。色の遷移は鐘形曲線に基づいています。"
 type: docs
 weight: 170
 url: /ja/net/system.drawing.drawing2d/pathgradientbrush/setsigmabellshape/
 ---
 ## SetSigmaBellShape(float) {#setsigmabellshape}
 
-パスの中心から外側に向かってパスの境界に向かって色を変化させるグラデーション ブラシを作成します。 ある色から別の色への移行は、ベル型の曲線に基づいています。
+パスの中心からパスの境界まで色が変化するグラデーションブラシを作成します。色の遷移はベル型曲線に基づいています。
 
 ```csharp
 public void SetSigmaBellShape(float focus)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| focus | Single | path の中心からパスの境界までの放射状に沿って、中心の色が最も高い強度になる場所を指定する 0 ～ 1 の値。パスの。 |
+| 焦点 | Single | 0 から 1 の値で、パスの中心からパスの境界までの任意の半径上で中心色が最高強度になる位置を指定します。値が 1（既定値）の場合、最高強度はパスの中心に配置されます。 |
 
-### 関連項目
+### 参照
 
 * class [PathGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetSigmaBellShape(float, float) {#setsigmabellshape_1}
 
-パスの中心から外側に向かってパスの境界に向かって色を変化させるグラデーション ブラシを作成します。 ある色から別の色への移行は、ベル型の曲線に基づいています。
+パスの中心からパスの境界まで色が変化するグラデーションブラシを作成します。色の遷移はベル型曲線に基づいています。
 
 ```csharp
 public void SetSigmaBellShape(float focus, float scale)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| focus | Single | path の中心からパスの境界までの放射状に沿って、中心の色が最も高い強度になる場所を指定する 0 ～ 1 の値。パスの。 |
-| scale | Single | gets 境界色とブレンドされる中心色の最大強度を指定する 0 ～ 1 の値。値 1 を指定すると、中央の色の強度が可能な限り高くなり、 がデフォルト値になります。 |
+| 焦点 | Single | 0 から 1 の値で、パスの中心からパスの境界までの任意の半径上で中心色が最高強度になる位置を指定します。値が 1（既定値）の場合、最高強度はパスの中心に配置されます。 |
+| スケール | Single | 0 から 1 の値で、中心色が境界色とブレンドされる最大強度を指定します。値が 1 の場合、中心色の可能な限り最高の強度になり、これが既定値です。 |
 
-### 関連項目
+### 参照
 
 * class [PathGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

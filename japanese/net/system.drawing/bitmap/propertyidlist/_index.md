@@ -1,14 +1,14 @@
 ---
-title: Bitmap.PropertyIdList
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Bitmap 財産. これに格納されているプロパティ アイテムの ID を取得しますImage.
+title: "Bitmap.PropertyIdList"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Bitmap プロパティ。 この Image に保存されているプロパティ項目の ID を取得します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/bitmap/propertyidlist/
 ---
 ## Bitmap.PropertyIdList property
 
-これに格納されているプロパティ アイテムの ID を取得しますImage.
+この Image に保存されているプロパティ項目の ID を取得します。
 
 ```csharp
 public override int[] PropertyIdList { get; }
@@ -16,12 +16,12 @@ public override int[] PropertyIdList { get; }
 
 ### 戻り値
 
-プロパティ ID の配列。このイメージに格納されているプロパティ アイテムごとに 1 つです。
+この画像に保存されている各プロパティ項目に対するプロパティ ID の配列。
 
-### 関連項目
+### 参照
 
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Graphics.Save
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. これの現在の状態を保存しますGraphics保存された状態をGraphicsState.
+title: "Graphics.Save"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。現在のこの Graphics の状態を保存し、保存された状態を GraphicsState で識別します。"
 type: docs
 weight: 690
 url: /ja/net/system.drawing/graphics/save/
 ---
 ## Graphics.Save method
 
-これの現在の状態を保存します[`Graphics`](../)保存された状態を[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/).
+この [`Graphics`](../) の現在の状態を保存し、保存された状態を [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) で識別します。
 
 ```csharp
 public GraphicsState Save()
@@ -16,13 +16,13 @@ public GraphicsState Save()
 
 ### 戻り値
 
-を返します[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/)これは保存された状態を表します[`Graphics`](../).
+この [`Graphics`](../) の保存された状態を表す [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) を返します。
 
-### 関連項目
+### 参照
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

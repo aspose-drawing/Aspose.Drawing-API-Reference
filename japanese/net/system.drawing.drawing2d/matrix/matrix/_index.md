@@ -1,7 +1,7 @@
 ---
-title: Matrix.Matrix
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Matrix コンストラクタ. Matrix クラスの新しいインスタンスを単位行列として初期化します
+title: "Matrix.Matrix"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Matrix コンストラクタ。Matrix クラスの新しいインスタンスを単位行列として初期化します"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.drawing2d/matrix/matrix/
@@ -14,11 +14,11 @@ Matrix クラスの新しいインスタンスを単位行列として初期化�
 public Matrix()
 ```
 
-### 関連項目
+### 参照
 
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -30,65 +30,65 @@ public Matrix()
 public Matrix(float m11, float m12, float m21, float m22, float dx, float dy)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| m11 | Single | 新しい Matrix の最初の行と最初の列の値。 |
-| m12 | Single | 新しい Matrix の最初の行と 2 番目の列の値。 |
-| m21 | Single | 新しい Matrix の 2 行目の 1 列目の値。 |
-| m22 | Single | 新しい Matrix の 2 行目の 2 列目の値。 |
-| dx | Single | 新しい Matrix の 3 行目の 1 列目の値。 |
-| dy | Single | 新しい Matrix の 3 行目の 2 列目の値。 |
+| m11 | Single | 新しい Matrix の第1行第1列の値です。 |
+| m12 | Single | 新しい Matrix の第1行第2列の値です。 |
+| m21 | Single | 新しい Matrix の第2行第1列の値です。 |
+| m22 | Single | 新しい Matrix の第2行第2列の値です。 |
+| dx | Single | 新しい Matrix の第3行第1列の値です。 |
+| dy | Single | 新しい Matrix の第3行第2列の値です。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(Rectangle, Point[]) {#constructor_2}
 
-の新しいインスタンスを初期化します[`Matrix`](../)指定された長方形と点の配列によって定義される幾何学的変換へのクラス.
+指定された矩形とポイントの配列で定義された幾何変換に対して、[`Matrix`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Matrix(Rectangle rect, Point[] plgpts)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | あRectangle変換する四角形を表す構造体。 |
-| plgpts | Point[] | 3 つの配列Point四角形の左上隅、右上隅、左下隅が変換される平行四辺形の点を表す構造体。平行四辺形の右下隅は、最初の 3 つの隅によって暗示されます。 |
+| rect | Rectangle | 変換対象の矩形を表す Rectangle 構造体です。 |
+| plgpts | Point[] | 矩形の左上、右上、左下の各コーナーが変換される平行四辺形の点を表す、3 つの Point 構造体の配列です。平行四辺形の右下コーナーは最初の 3 つのコーナーから暗黙的に決定されます。 |
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * struct [Point](../../../system.drawing/point/)
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(RectangleF, PointF[]) {#constructor_3}
 
-の新しいインスタンスを初期化します[`Matrix`](../)指定された長方形と点の配列によって定義される幾何学的変換へのクラス.
+指定された矩形とポイントの配列で定義された幾何変換に対して、[`Matrix`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Matrix(RectangleF rect, PointF[] plgpts)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | あRectangleF変換する四角形を表す構造体。 |
-| plgpts | PointF[] | 3 つの配列PointF四角形の左上隅、右上隅、左下隅が変換される平行四辺形の点を表す構造体。平行四辺形の右下隅は、最初の 3 つの隅によって暗示されます。 |
+| rect | RectangleF | 変換対象の矩形を表す RectangleF 構造体です。 |
+| plgpts | PointF[] | 矩形の左上、右上、左下の各コーナーが変換される平行四辺形の点を表す、3 つの PointF 構造体の配列です。平行四辺形の右下コーナーは最初の 3 つのコーナーから暗黙的に決定されます。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

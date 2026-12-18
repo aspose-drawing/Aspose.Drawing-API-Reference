@@ -1,23 +1,23 @@
 ---
-title: Font.Strikeout
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 財産. かどうかを示す値を取得しますFontフォントを通る水平線を指定します
+title: "Font.Strikeout"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font プロパティ。この Font がフォントに横線を指定しているかどうかを示す値を取得します"
 type: docs
 weight: 130
 url: /ja/net/system.drawing/font/strikeout/
 ---
 ## Font.Strikeout property
 
-かどうかを示す値を取得します。Fontフォントを通る水平線を指定します。
+この Font がフォントに横線を指定しているかどうかを示す値を取得します。
 
 ```csharp
 public bool Strikeout { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: Font.Unit
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 財産. この測定単位を取得しますFont.
+title: "Font.Unit"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font プロパティ。 この Font の測定単位を取得します"
 type: docs
 weight: 170
 url: /ja/net/system.drawing/font/unit/
 ---
 ## Font.Unit property
 
-この測定単位を取得しますFont.
+このフォントの測定単位を取得します。
 
 ```csharp
 public GraphicsUnit Unit { get; }
 ```
 
-### 関連項目
+### 参照
 
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

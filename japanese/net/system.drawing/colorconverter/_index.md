@@ -1,38 +1,38 @@
 ---
-title: Class ColorConverter
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.ColorConverter クラス. 色をあるデータ型から別のデータ型に変換します
+title: "クラス ColorConverter"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.ColorConverter クラス。色をあるデータ型から別のデータ型へ変換します"
 type: docs
 weight: 90
 url: /ja/net/system.drawing/colorconverter/
 ---
 ## ColorConverter class
 
-色をあるデータ型から別のデータ型に変換します。
+色をあるデータ型から別のデータ型へ変換します。
 
 ```csharp
 public class ColorConverter
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ColorConverter](colorconverter/)() | デフォルトのコンストラクター。 |
+| [ColorConverter](colorconverter/)() | デフォルト コンストラクタです。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| static [ConvertFrom](../../system.drawing/colorconverter/convertfrom/)(CultureInfo, object) | から変換. |
+| static [ConvertFrom](../../system.drawing/colorconverter/convertfrom/)(CultureInfo, object) | 変換元。 |
 
-### 備考
+## 備考
 
-Aspose.Drawing は、簡略化のためにこのクラスに直接アクセスします。
+Aspose.Drawing はこのクラスに直接アクセスして簡素化します。
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

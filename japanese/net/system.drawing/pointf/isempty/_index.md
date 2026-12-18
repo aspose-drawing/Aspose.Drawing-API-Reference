@@ -1,23 +1,23 @@
 ---
-title: PointF.IsEmpty
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PointF 財産. かどうかを示す値を取得しますPointF空です.
+title: "PointF.IsEmpty"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PointF プロパティ。この PointF が空かどうかを示す値を取得します"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/pointf/isempty/
 ---
 ## PointF.IsEmpty property
 
-かどうかを示す値を取得します。PointF空です.
+この PointF が空であるかどうかを示す値を取得します。
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [PointF](../)
-* 名前空間 [System.Drawing](../../pointf/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

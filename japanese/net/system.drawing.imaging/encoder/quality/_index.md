@@ -1,23 +1,23 @@
 ---
-title: Encoder.Quality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Encoder 分野. を表しますEncoder品質パラメータ category. のグローバルに一意の識別子 で初期化されるオブジェクト
+title: "Encoder.Quality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Encoder フィールド。品質 パラメーター カテゴリのグローバル一意識別子で初期化された Encoder オブジェクトを表します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing.imaging/encoder/quality/
 ---
 ## Encoder.Quality field
 
-を表しますEncoder品質パラメータ category. のグローバルに一意の識別子 で初期化されるオブジェクト
+品質パラメータカテゴリのグローバルに一意な識別子で初期化された Encoder オブジェクトを表します。
 
 ```csharp
 public static readonly Encoder Quality;
 ```
 
-### 関連項目
+### 参照
 
 * class [Encoder](../)
-* 名前空間 [System.Drawing.Imaging](../../encoder/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.GhostWhite
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. ゴーストホワイトを取得しますPen.
+title: "Pens.GhostWhite"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。ghost white Pen を取得します"
 type: docs
 weight: 480
 url: /ja/net/system.drawing/pens/ghostwhite/
 ---
 ## Pens.GhostWhite property
 
-ゴーストホワイトを取得しますPen.
+ゴーストホワイトのペンを取得します。
 
 ```csharp
 public static Pen GhostWhite { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ゴーストホワイトPen.
+ghost white Penです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Salmon
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. サーモンを取得しますPen.
+title: "Pens.Salmon"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。サーモンのペンを取得します"
 type: docs
 weight: 1180
 url: /ja/net/system.drawing/pens/salmon/
 ---
 ## Pens.Salmon property
 
-サーモンを取得しますPen.
+サーモンのペンを取得します。
 
 ```csharp
 public static Pen Salmon { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-サーモンPen.
+サーモンのペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

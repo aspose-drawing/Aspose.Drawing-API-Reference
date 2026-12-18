@@ -1,32 +1,32 @@
 ---
-title: RectangleF.op_Equality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF 方法. 2 つのRectangleF構造体の位置とサイズは同じです.
+title: "RectangleF.op_Equality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF メソッド。2 つの RectangleF 構造体の位置とサイズが等しいかどうかをテストします。"
 type: docs
 weight: 240
 url: /ja/net/system.drawing/rectanglef/op_equality/
 ---
 ## RectangleF Equality operator
 
-2 つのRectangleF構造体の位置とサイズは同じです.
+2 つの RectangleF 構造体が同じ位置とサイズかどうかをテストします。
 
 ```csharp
 public static bool operator ==(RectangleF left, RectangleF right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | RectangleF | のRectangleF等値演算子の左側にある構造。 |
-| right | RectangleF | のRectangleF等値演算子の右側にある構造。 |
+| 左 | RectangleF | 等価演算子の左側にある RectangleF 構造体。 |
+| 右 | RectangleF | 等価演算子の右側にある RectangleF 構造体。 |
 
 ### 戻り値
 
-この演算子は、指定された 2 つの場合に true を返します。RectangleF構造体には equal がありますX 、Y 、Width, とHeightプロパティ。
+この演算子は、指定された 2 つの RectangleF 構造体の X、Y、Width、Height プロパティが等しい場合に true を返します。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

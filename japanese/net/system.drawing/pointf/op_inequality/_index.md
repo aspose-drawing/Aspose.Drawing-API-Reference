@@ -1,32 +1,32 @@
 ---
-title: PointF.op_Inequality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PointF 方法. 指定した点の座標が等しくないかどうかを判定します
+title: "PointF.op_Inequality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PointF メソッド。指定されたポイントの座標が等しくないかどうかを判定します"
 type: docs
 weight: 130
 url: /ja/net/system.drawing/pointf/op_inequality/
 ---
 ## PointF Inequality operator
 
-指定した点の座標が等しくないかどうかを判定します。
+指定された点の座標が等しくないかどうかを判定します。
 
 ```csharp
 public static bool operator !=(PointF left, PointF right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | PointF | 初めPointF比べる。 |
-| right | PointF | 2番PointF比べる。 |
+| 左 | PointF | 比較する最初の PointF。 |
+| 右 | PointF | 比較する2番目の PointF。 |
 
 ### 戻り値
 
-を示す場合は trueXとYvalues の*left*と*right*等しくありません。それ以外の場合は false。
+true は *left* と *right* の X と Y の値が等しくないことを示し、そうでなければ false。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../)
-* 名前空間 [System.Drawing](../../pointf/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

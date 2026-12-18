@@ -1,14 +1,14 @@
 ---
-title: RegionData.Data
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RegionData 財産. を指定するバイト配列を取得または設定しますRegionobject.
+title: "RegionData.Data"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RegionData プロパティ。Region オブジェクトを指定するバイト配列を取得または設定します"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.drawing2d/regiondata/data/
 ---
 ## RegionData.Data property
 
-を指定するバイト配列を取得または設定します。Regionobject.
+Region オブジェクトを指定するバイト配列を取得または設定します。
 
 ```csharp
 public byte[] Data { get; set; }
@@ -16,12 +16,12 @@ public byte[] Data { get; set; }
 
 ### 戻り値
 
-を指定するバイト配列。Regionobject.
+Region オブジェクトを指定するバイト配列。
 
-### 関連項目
+### 参照
 
 * class [RegionData](../)
-* 名前空間 [System.Drawing.Drawing2D](../../regiondata/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../regiondata/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.DeepSkyBlue
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. ディープ スカイ ブルーを取得しますPen.
+title: "Pens.DeepSkyBlue"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。濃い空色のペンを取得します"
 type: docs
 weight: 400
 url: /ja/net/system.drawing/pens/deepskyblue/
 ---
 ## Pens.DeepSkyBlue property
 
-ディープ スカイ ブルーを取得しますPen.
+ディープスカイブルーのペンを取得します。
 
 ```csharp
 public static Pen DeepSkyBlue { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-深い空色Pen.
+濃い空色のペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

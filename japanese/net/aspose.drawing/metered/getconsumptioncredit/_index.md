@@ -1,7 +1,7 @@
 ---
-title: Metered.GetConsumptionCredit
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metered 方法. 消費クレジットを取得します
+title: "Metered.GetConsumptionCredit"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metered メソッド。 消費クレジットを取得します"
 type: docs
 weight: 40
 url: /ja/net/aspose.drawing/metered/getconsumptioncredit/
@@ -16,12 +16,12 @@ public static decimal GetConsumptionCredit()
 
 ### 戻り値
 
-返品消費量
+消費量を返します
 
-### 関連項目
+### 参照
 
 * class [Metered](../)
-* 名前空間 [Aspose.Drawing](../../metered/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

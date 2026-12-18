@@ -1,33 +1,33 @@
 ---
-title: Region.Equals
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. 指定されたRegionこれと同じですRegion指定された描画面の .
+title: "Region.Equals"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。指定された描画面上で指定された Region がこの Region と同一かどうかをテストします"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/region/equals/
 ---
 ## Region.Equals method
 
-指定されたRegionこれと同じですRegion指定された描画面の .
+指定された描画サーフェス上で、指定された Region がこの Region と同一かどうかをテストします。
 
 ```csharp
 public bool Equals(Region region, Graphics g)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| region | Region | のRegionテストする。 |
-| g | Graphics | あGraphics描画面を表します。 |
+| 領域 | 領域 | テスト対象の Region。 |
+| g | Graphics | 描画面を表す Graphics。 |
 
 ### 戻り値
 
-領域の内部がこの領域の内部と同一である場合は true*g*パラメータが適用されます。それ以外の場合は false。
+*g* パラメータに関連付けられた変換が適用されたときに、region の内部がこの region の内部と同一である場合は true、そうでなければ false。
 
-### 関連項目
+### 参照
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

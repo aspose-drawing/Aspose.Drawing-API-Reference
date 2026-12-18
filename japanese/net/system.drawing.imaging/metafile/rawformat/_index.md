@@ -1,14 +1,14 @@
 ---
-title: Metafile.RawFormat
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 財産. このファイル形式を取得しますImage.
+title: "Metafile.RawFormat"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile プロパティ。この Image のファイル形式を取得します。"
 type: docs
 weight: 80
 url: /ja/net/system.drawing.imaging/metafile/rawformat/
 ---
 ## Metafile.RawFormat property
 
-このファイル形式を取得しますImage.
+この Image のファイル形式を取得します。
 
 ```csharp
 public override ImageFormat RawFormat { get; }
@@ -16,13 +16,13 @@ public override ImageFormat RawFormat { get; }
 
 ### 戻り値
 
-のImageFormatこのファイル形式を表すImage.
+この Image のファイル形式を表す ImageFormat です。
 
-### 関連項目
+### 参照
 
 * class [ImageFormat](../../imageformat/)
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

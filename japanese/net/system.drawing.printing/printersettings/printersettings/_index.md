@@ -1,23 +1,23 @@
 ---
-title: PrinterSettings.PrinterSettings
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrinterSettings コンストラクタ. デフォルトのコンストラクター
+title: "PrinterSettings.PrinterSettings"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrinterSettings コンストラクタ。デフォルト コンストラクタ"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.printing/printersettings/printersettings/
 ---
 ## PrinterSettings constructor
 
-デフォルトのコンストラクター。
+デフォルト コンストラクタです。
 
 ```csharp
 public PrinterSettings()
 ```
 
-### 関連項目
+### 参照
 
 * class [PrinterSettings](../)
-* 名前空間 [System.Drawing.Printing](../../printersettings/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

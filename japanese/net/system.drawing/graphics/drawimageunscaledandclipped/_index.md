@@ -1,30 +1,30 @@
 ---
-title: Graphics.DrawImageUnscaledAndClipped
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. 指定された画像をスケーリングせずに描画し必要に応じて指定された四角形に収まるようにクリップします
+title: "Graphics.DrawImageUnscaledAndClipped"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。指定された画像をスケーリングせずに描画し、必要に応じて指定された矩形に収まるようにクリップします。"
 type: docs
 weight: 360
 url: /ja/net/system.drawing/graphics/drawimageunscaledandclipped/
 ---
 ## Graphics.DrawImageUnscaledAndClipped method
 
-指定された画像をスケーリングせずに描画し、必要に応じて、指定された四角形に収まるようにクリップします。
+指定された画像をスケーリングせずに描画し、必要に応じて指定された矩形に収まるようにクリップします。
 
 ```csharp
 public void DrawImageUnscaledAndClipped(Image image, Rectangle rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| image | Image | のImage描く。 |
-| rect | Rectangle | のRectangle画像を描画する場所。 |
+| image | Image | 描画する Image。 |
+| rect | Rectangle | 画像を描画する Rectangle。 |
 
-### 関連項目
+### 参照
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,55 +1,55 @@
 ---
-title: Size.Equals
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size 方法. 指定されたオブジェクトがSizeこれと同じ dimension でSize.
+title: "Size.Equals"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size メソッド。指定されたオブジェクトがこの Size と同じ寸法の Size かどうかをテストします。"
 type: docs
 weight: 110
 url: /ja/net/system.drawing/size/equals/
 ---
 ## Equals(object) {#equals_1}
 
-指定されたオブジェクトがSizeこれと同じ dimension でSize.
+指定されたオブジェクトが、この Size と同じ寸法の Size であるかどうかをテストします。
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| obj | Object | のObjectテストする。 |
+| obj | Object | テスト対象のオブジェクト。 |
 
 ### 戻り値
 
-真の場合*obj*ですSizeこれと同じ幅と高さ を持っていますSize;それ以外の場合は false。
+*obj* が Size であり、この Size と同じ幅と高さを持つ場合は true、そうでなければ false。
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Size) {#equals}
 
-他の[`Size`](../)構造体はこれと同じサイズです[`Size`](../)構造体.
+他の [`Size`](../) 構造体がこの [`Size`](../) 構造体と同じサイズかどうかをテストします。
 
 ```csharp
 public bool Equals(Size other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | other | Size | テストする他のサイズ |
 
 ### 戻り値
 
-このメソッドは`真実`その他の場合[`Size`](../)構造体とその幅と高さのプロパティは、これの対応するプロパティと同じです[`Size`](../)構造;さもないと、`間違い`.
+このメソッドは、他の [`Size`](../) 構造体とその Width および Height プロパティがこの [`Size`](../) 構造体の対応するプロパティと等しい場合に `true` を返し、そうでない場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Image.GetPixelFormatSize
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Image 方法. 指定されたピクセル形式の色深度をピクセルあたりのビット数で返します.
+title: "Image.GetPixelFormatSize"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Image メソッド。指定されたピクセル形式の 1 ピクセルあたりのビット数で表される色深度を返します"
 type: docs
 weight: 310
 url: /ja/net/system.drawing/image/getpixelformatsize/
 ---
 ## Image.GetPixelFormatSize method
 
-指定されたピクセル形式の色深度をピクセルあたりのビット数で返します.
+指定されたピクセル形式の、1 ピクセルあたりのビット数で表される色深度を返します。
 
 ```csharp
 public static int GetPixelFormatSize(PixelFormat pixfmt)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pixfmt | PixelFormat | のPixelFormatサイズを検索する形式を指定するメンバー。 |
+| pixfmt | PixelFormat | サイズを検索するフォーマットを指定する PixelFormat メンバーです。 |
 
 ### 戻り値
 
-指定されたピクセル形式の色深度。
+指定されたピクセルフォーマットの色深度です。
 
-### 関連項目
+### 参照
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* 名前空間 [System.Drawing](../../image/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

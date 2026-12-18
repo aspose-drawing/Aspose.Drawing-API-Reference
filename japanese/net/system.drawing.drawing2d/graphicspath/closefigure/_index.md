@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.CloseFigure
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. 現在の Figure を閉じて新しい Figure を開始します現在の Figure に一連の接続された直線と曲線が含まれている場合メソッドは終点から開始点までの直線を 接続してループを閉じます
+title: "GraphicsPath.CloseFigure"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。 現在の図形を閉じて新しい図形を開始します。現在の図形が連続した線や曲線で構成されている場合、メソッドは終点から開始点へ線を接続してループを閉じます。"
 type: docs
 weight: 230
 url: /ja/net/system.drawing.drawing2d/graphicspath/closefigure/
 ---
 ## GraphicsPath.CloseFigure method
 
-現在の Figure を閉じて、新しい Figure を開始します。現在の Figure に一連の接続された直線と曲線が含まれている場合、メソッドは終点から開始点までの直線を 接続してループを閉じます。
+現在の図形を閉じ、新しい図形を開始します。現在の図形が接続された線と曲線のシーケンスを含む場合、メソッドは終点から始点へ線を接続してループを閉じます。
 
 ```csharp
 public void CloseFigure()
 ```
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

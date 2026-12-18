@@ -1,55 +1,55 @@
 ---
-title: Rectangle.Equals
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Rectangle 方法. obj がRectangleこれと同じ位置とサイズの構造Rectangle構造体.
+title: "Rectangle.Equals"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Rectangle メソッド。obj がこの Rectangle 構造体と同じ位置とサイズを持つ Rectangle 構造体かどうかをテストします。"
 type: docs
 weight: 220
 url: /ja/net/system.drawing/rectangle/equals/
 ---
 ## Equals(object) {#equals_1}
 
-obj がRectangleこれと同じ位置とサイズの構造Rectangle構造体.
+obj がこの Rectangle 構造体と同じ位置とサイズを持つ Rectangle 構造体かどうかをテストします。
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| obj | Object | のObjectテストする。 |
+| obj | Object | テスト対象のオブジェクト。 |
 
 ### 戻り値
 
-このメソッドは`真実`obj がRectangle構造体とその X、Y、Width、および Height プロパティは、この構造体の対応するプロパティと同じですRectangle構造;さもないと、`間違い`.
+このメソッドは、obj が Rectangle 構造体であり、その X、Y、Width、Height プロパティがこの Rectangle 構造体の対応するプロパティと等しい場合に `true` を返します。それ以外の場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../)
-* 名前空間 [System.Drawing](../../rectangle/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Rectangle) {#equals}
 
-他の[`Rectangle`](../)構造体はこれと同じ位置とサイズを持っています[`Rectangle`](../)構造体.
+他の [`Rectangle`](../) 構造体がこの [`Rectangle`](../) 構造体と同じ位置とサイズを持つかどうかをテストします。
 
 ```csharp
 public bool Equals(Rectangle other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| other | Rectangle | テストする他の長方形 |
+| other | Rectangle | テストする他の矩形 |
 
 ### 戻り値
 
-このメソッドは`真実`その他の場合[`Rectangle`](../)構造体とその X、Y、Width、および Height プロパティは、この構造体の対応するプロパティと同じです[`Rectangle`](../)構造;さもないと、`間違い`.
+このメソッドは、他の [`Rectangle`](../) 構造体とその X、Y、Width、Height プロパティがこの [`Rectangle`](../) 構造体の対応するプロパティと等しい場合に `true` を返します。それ以外の場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../)
-* 名前空間 [System.Drawing](../../rectangle/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

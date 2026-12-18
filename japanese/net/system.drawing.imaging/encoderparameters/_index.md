@@ -1,41 +1,41 @@
 ---
-title: Class EncoderParameters
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Imaging.EncoderParameters クラス. の配列をカプセル化しますEncoderParameterオブジェクト.
+title: "クラス EncoderParameters"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Imaging.EncoderParameters クラス。EncoderParameter オブジェクトの配列をカプセル化します。"
 type: docs
-weight: 710
+weight: 700
 url: /ja/net/system.drawing.imaging/encoderparameters/
 ---
 ## EncoderParameters class
 
-の配列をカプセル化しますEncoderParameterオブジェクト.
+EncoderParameter オブジェクトの配列をカプセル化します。
 
 ```csharp
 public sealed class EncoderParameters : IDisposable
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EncoderParameters](encoderparameters/#constructor)() | の新しいインスタンスを初期化します`EncoderParameters` one を含むことができるクラスEncoderParameterobject. |
-| [EncoderParameters](encoderparameters/#constructor_1)(int) | の新しいインスタンスを初期化します`EncoderParameters`指定されたnumber のを含むことができるクラスEncoderParameterオブジェクト. |
+| [EncoderParameters](encoderparameters/#constructor)() | `EncoderParameters` クラスの新しいインスタンスを初期化します。このインスタンスは 1 つの EncoderParameter オブジェクトを格納できます。 |
+| [EncoderParameters](encoderparameters/#constructor_1)(int) | `EncoderParameters` クラスの新しいインスタンスを初期化します。このインスタンスは指定された数の EncoderParameter オブジェクトを格納できます。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | の配列を取得または設定しますEncoderParameterオブジェクト. |
+| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | EncoderParameter オブジェクトの配列を取得または設定します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | これによって使用されたすべてのリソースを解放しますEncoderParametersobject. |
+| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | この EncoderParameters オブジェクトが使用しているすべてのリソースを解放します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

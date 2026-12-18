@@ -1,49 +1,49 @@
 ---
-title: Pen.RotateTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pen 方法. 指定した角度でローカル ジオメトリック トランスフォームを回転しますこのメソッドは変換の前に回転を追加します.
+title: "Pen.RotateTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pen メソッド。 指定された角度でローカルの幾何変換を回転させます。このメソッドは回転を変換の先頭に追加します。"
 type: docs
 weight: 230
 url: /ja/net/system.drawing/pen/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-指定した角度でローカル ジオメトリック トランスフォームを回転します。このメソッドは、変換の前に回転を追加します.
+ローカルの幾何変換を指定された角度だけ回転させます。このメソッドは回転を変換の先頭に追加します。
 
 ```csharp
 public void RotateTransform(float angle)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| angle | Single | 回転角度。 |
+| angle | Single | 回転角度です。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-指定された順序で、指定された角度だけローカル ジオメトリック変換を回転させます。
+ローカルの幾何変換を、指定された順序で指定された角度だけ回転させます。
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| angle | Single | 回転角度。 |
-| order | MatrixOrder | あMatrixOrder回転行列を追加するか先頭に追加するかを指定します。 |
+| angle | Single | 回転角度です。 |
+| order | MatrixOrder | 回転行列を追加するか先頭に付加するかを指定する MatrixOrder。 |
 
-### 関連項目
+### 参照
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

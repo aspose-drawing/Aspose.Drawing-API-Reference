@@ -1,14 +1,14 @@
 ---
-title: Rectangle.GetHashCode
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Rectangle 方法. このハッシュコードを返しますRectangle構造ハッシュ コードの使用についてはGetHashCode . を参照してください
+title: "Rectangle.GetHashCode"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Rectangle メソッド。この Rectangle 構造体のハッシュコードを返します。ハッシュコードの使用に関する情報は GetHashCode を参照してください。"
 type: docs
 weight: 230
 url: /ja/net/system.drawing/rectangle/gethashcode/
 ---
 ## Rectangle.GetHashCode method
 
-このハッシュコードを返しますRectangle構造。ハッシュ コードの使用については、GetHashCode . を参照してください。
+この Rectangle 構造体のハッシュコードを返します。ハッシュコードの使用に関する情報は GetHashCode を参照してください。
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### 戻り値
 
-この四角形のハッシュ コードを表す整数。
+この矩形のハッシュコードを表す整数です。
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../)
-* 名前空間 [System.Drawing](../../rectangle/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

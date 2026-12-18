@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.IsWmfPlaceable
-second_title: Aspose.Drawing for .NET API リファレンス
-description: MetafileHeader 方法. 関連付けられているかどうかを示す値を返しますMetafileWindows の配置可能なメタファイル形式です
+title: "MetafileHeader.IsWmfPlaceable"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "MetafileHeader メソッド。関連付けられた Metafile が Windows プレース可能メタファイル形式であるかどうかを示す値を返します"
 type: docs
 weight: 180
 url: /ja/net/system.drawing.imaging/metafileheader/iswmfplaceable/
 ---
 ## MetafileHeader.IsWmfPlaceable method
 
-関連付けられているかどうかを示す値を返します。[`Metafile`](../../metafile/)Windows の配置可能なメタファイル形式です。
+関連付けられた [`Metafile`](../../metafile/) が Windows プレース可能メタファイル形式であるかどうかを示す値を返します。
 
 ```csharp
 public bool IsWmfPlaceable()
@@ -16,12 +16,12 @@ public bool IsWmfPlaceable()
 
 ### 戻り値
 
-関連付けられている場合は true[`Metafile`](../../metafile/) Windows の配置可能なメタファイル形式です。それ以外の場合は false。
+関連付けられた [`Metafile`](../../metafile/) が Windows プレース可能メタファイル形式の場合は True、そうでない場合は false。
 
-### 関連項目
+### 参照
 
 * class [MetafileHeader](../)
-* 名前空間 [System.Drawing.Imaging](../../metafileheader/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

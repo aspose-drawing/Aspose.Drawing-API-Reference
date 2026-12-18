@@ -1,32 +1,32 @@
 ---
-title: Image.FromHbitmap
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Image 方法. を作成しますBitmapハンドルから GDI ビットマップへ.
+title: "Image.FromHbitmap"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Image メソッド。GDI ビットマップへのハンドルから Bitmap を作成します"
 type: docs
 weight: 300
 url: /ja/net/system.drawing/image/fromhbitmap/
 ---
 ## Image.FromHbitmap method
 
-を作成しますBitmapハンドルから GDI ビットマップへ.
+GDI ビットマップへのハンドルから Bitmap を作成します。
 
 ```csharp
 public static Bitmap FromHbitmap(IntPtr hbitmap)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| hbitmap | IntPtr | 作成元の GDI ビットマップ ハンドル。Bitmap. |
+| hbitmap | IntPtr | Bitmap を作成する元となる GDI ビットマップハンドルです。 |
 
 ### 戻り値
 
-のBitmapこのメソッドは作成します。
+このメソッドが作成する Bitmap です。
 
-### 関連項目
+### 参照
 
 * class [Bitmap](../../bitmap/)
 * class [Image](../)
-* 名前空間 [System.Drawing](../../image/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

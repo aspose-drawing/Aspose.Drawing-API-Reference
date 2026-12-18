@@ -1,27 +1,27 @@
 ---
-title: Icon.Save
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Icon 方法. これを保存しますIcon指定された出力へStream.
+title: "Icon.Save"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Icon メソッド。この Icon を指定された出力ストリームに保存します"
 type: docs
 weight: 100
 url: /ja/net/system.drawing/icon/save/
 ---
 ## Icon.Save method
 
-これを保存しますIcon指定された出力へStream.
+この Icon を指定された出力ストリームに保存します。
 
 ```csharp
 public void Save(Stream outputStream)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| outputStream | Stream | のStreamに保存します。 |
+| outputStream | Stream | 保存先のストリームです。 |
 
-### 関連項目
+### 参照
 
 * class [Icon](../)
-* 名前空間 [System.Drawing](../../icon/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

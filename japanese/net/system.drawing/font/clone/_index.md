@@ -1,14 +1,14 @@
 ---
-title: Font.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 方法. これの正確なコピーを作成しますFont.
+title: "Font.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font メソッド。この Font の正確なコピーを作成します"
 type: docs
 weight: 180
 url: /ja/net/system.drawing/font/clone/
 ---
 ## Font.Clone method
 
-これの正確なコピーを作成しますFont.
+このフォントの正確なコピーを作成します。
 
 ```csharp
 public Font Clone()
@@ -16,12 +16,12 @@ public Font Clone()
 
 ### 戻り値
 
-のFontこのメソッドは作成し、としてキャストしますObject.
+このメソッドが作成する Font を Object としてキャストしたもの。
 
-### 関連項目
+### 参照
 
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

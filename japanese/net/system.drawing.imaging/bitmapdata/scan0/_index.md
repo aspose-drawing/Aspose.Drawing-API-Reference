@@ -1,14 +1,14 @@
 ---
-title: BitmapData.Scan0
-second_title: Aspose.Drawing for .NET API リファレンス
-description: BitmapData 財産. ビットマップの最初のピクセル データのアドレスを取得または設定します これはビットマップの最初のスキャン ラインと見なすこともできます
+title: "BitmapData.Scan0"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "BitmapData プロパティ。ビットマップ内の最初のピクセルデータのアドレスを取得または設定します。これはビットマップの最初のスキャンラインと考えることもできます。"
 type: docs
 weight: 40
 url: /ja/net/system.drawing.imaging/bitmapdata/scan0/
 ---
 ## BitmapData.Scan0 property
 
-ビットマップの最初のピクセル データのアドレスを取得または設定します。 これは、ビットマップの最初のスキャン ラインと見なすこともできます。
+ビットマップ内の最初のピクセルデータのアドレスを取得または設定します。これはビットマップの最初のスキャンラインと考えることもできます。
 
 ```csharp
 public IntPtr Scan0 { get; set; }
@@ -16,12 +16,12 @@ public IntPtr Scan0 { get; set; }
 
 ### 戻り値
 
-ビットマップ内の最初のピクセル データのアドレス。
+ビットマップ内の最初のピクセルデータのアドレスです。
 
-### 関連項目
+### 参照
 
 * class [BitmapData](../)
-* 名前空間 [System.Drawing.Imaging](../../bitmapdata/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

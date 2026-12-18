@@ -1,49 +1,49 @@
 ---
-title: Matrix.Multiply
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Matrix 方法. これを掛けますMatrixで指定された行列によってmatrixパラメータ 指定されたMatrix.
+title: "Matrix.Multiply"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Matrix メソッド。matrix パラメーターで指定された行列を前置して、この Matrix に掛け合わせます。"
 type: docs
 weight: 100
 url: /ja/net/system.drawing.drawing2d/matrix/multiply/
 ---
 ## Multiply(Matrix) {#multiply}
 
-これを掛けますMatrixで指定された行列によって*matrix*パラメータ、 、指定されたMatrix.
+指定された *matrix* パラメーターの行列でこの Matrix を掛け合わせ、指定された Matrix を前置します。
 
 ```csharp
 public void Multiply(Matrix matrix)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | のMatrixこれによってMatrix乗算することです。 |
+| matrix | Matrix | この Matrix が掛け合わされる行列です。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Multiply(Matrix, MatrixOrder) {#multiply_1}
 
-これを掛けますMatrixで指定された行列によって*matrix*パラメータ、 で指定された順序で*order*パラメータ.
+指定された *matrix* パラメーターの行列でこの Matrix を掛け合わせ、*order* パラメーターで指定された順序で実行します。
 
 ```csharp
 public void Multiply(Matrix matrix, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | のMatrixこれによってMatrix乗算することです。 |
-| order | MatrixOrder | のMatrixOrder乗算の順序を表します。 |
+| matrix | Matrix | この Matrix が掛け合わされる行列です。 |
+| order | MatrixOrder | 掛け算の順序を表す MatrixOrder です。 |
 
-### 関連項目
+### 参照
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

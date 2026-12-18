@@ -1,33 +1,33 @@
 ---
-title: GraphicsPath.PathTypes
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 財産. の対応する点のタイプを取得しますPathPoints配列.
+title: "GraphicsPath.PathTypes"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath プロパティ。PathPoints 配列内の対応するポイントのタイプを取得します。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing.drawing2d/graphicspath/pathtypes/
 ---
 ## GraphicsPath.PathTypes property
 
-の対応する点のタイプを取得しますPathPoints配列.
+PathPoints 配列内の対応するポイントのタイプを取得します。
 
 ```csharp
 public byte[] PathTypes { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-パス内の対応するポイントのタイプを指定するバイトの配列。
+パス内の対応するポイントのタイプを指定するバイト配列です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | パスにポイントはありません。 |
+| ArgumentException | パスにポイントがありません。 |
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

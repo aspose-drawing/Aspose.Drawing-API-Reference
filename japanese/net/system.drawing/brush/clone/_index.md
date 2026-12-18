@@ -1,14 +1,14 @@
 ---
-title: Brush.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Brush 方法. 派生クラスでオーバーライドされるとこれの正確なコピーを作成しますBrush.
+title: "Brush.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Brush メソッド。派生クラスでオーバーライドされた場合、この Brush の正確なコピーを作成します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/brush/clone/
 ---
 ## Brush.Clone method
 
-派生クラスでオーバーライドされると、これの正確なコピーを作成しますBrush.
+派生クラスでオーバーライドされた場合、この Brush の正確なコピーを作成します。
 
 ```csharp
 public abstract object Clone()
@@ -16,12 +16,12 @@ public abstract object Clone()
 
 ### 戻り値
 
-新しいBrushこのメソッドが作成するもの。
+このメソッドが作成する新しい Brush。
 
-### 関連項目
+### 参照
 
 * class [Brush](../)
-* 名前空間 [System.Drawing](../../brush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brush/)
+* assembly [Aspose.Drawing](../../../)
 
 

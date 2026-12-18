@@ -1,23 +1,23 @@
 ---
-title: FrameDimension.Time
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FrameDimension 財産. 時間ディメンションを取得します
+title: "FrameDimension.Time"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FrameDimension プロパティ。時間の次元を取得します。"
 type: docs
 weight: 40
 url: /ja/net/system.drawing.imaging/framedimension/time/
 ---
 ## FrameDimension.Time property
 
-時間ディメンションを取得します。
+時間寸法を取得します。
 
 ```csharp
 public static FrameDimension Time { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [FrameDimension](../)
-* 名前空間 [System.Drawing.Imaging](../../framedimension/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

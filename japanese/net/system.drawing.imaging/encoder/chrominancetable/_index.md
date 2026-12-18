@@ -1,23 +1,23 @@
 ---
-title: Encoder.ChrominanceTable
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Encoder 分野. アンEncoderクロミナンス テーブル パラメータ category. のグローバルに一意の識別子 で初期化されるオブジェクト
+title: "Encoder.ChrominanceTable"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Encoder フィールド。色差テーブル パラメーター カテゴリのグローバル一意識別子で初期化された Encoder オブジェクトです。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.imaging/encoder/chrominancetable/
 ---
 ## Encoder.ChrominanceTable field
 
-アンEncoderクロミナンス テーブル パラメータ category. のグローバルに一意の識別子 で初期化されるオブジェクト
+色差テーブルパラメータカテゴリのグローバルに一意な識別子で初期化された Encoder オブジェクトです。
 
 ```csharp
 public static readonly Encoder ChrominanceTable;
 ```
 
-### 関連項目
+### 参照
 
 * class [Encoder](../)
-* 名前空間 [System.Drawing.Imaging](../../encoder/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

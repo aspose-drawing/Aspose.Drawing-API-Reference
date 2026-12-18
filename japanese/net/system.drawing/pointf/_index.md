@@ -1,20 +1,20 @@
 ---
-title: Struct PointF
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.PointF 構造体. 2 次元平面内の点を定義する浮動小数点の x 座標と y 座標の順序付けられたペアを表します
+title: "構造体 PointF"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.PointF 構造体。2 次元平面上の点を定義する、浮動小数点の x と y 座標の順序付けられたペアを表します。"
 type: docs
-weight: 940
+weight: 910
 url: /ja/net/system.drawing/pointf/
 ---
 ## PointF structure
 
-2 次元平面内の点を定義する浮動小数点の x 座標と y 座標の順序付けられたペアを表します。
+2 次元平面上の点を定義する浮動小数点の x 座標と y 座標の順序付きペアを表します。
 
 ```csharp
 public struct PointF : IEquatable<PointF>
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
@@ -24,7 +24,7 @@ public struct PointF : IEquatable<PointF>
 
 | 名前 | 説明 |
 | --- | --- |
-| [IsEmpty](../../system.drawing/pointf/isempty/) { get; } | かどうかを示す値を取得します。PointF空です. |
+| [IsEmpty](../../system.drawing/pointf/isempty/) { get; } | この PointF が空であるかどうかを示す値を取得します。 |
 | [X](../../system.drawing/pointf/x/) { get; set; } | この PointF の x 座標を取得または設定します。 |
 | [Y](../../system.drawing/pointf/y/) { get; set; } | この PointF の y 座標を取得または設定します。 |
 
@@ -32,28 +32,28 @@ public struct PointF : IEquatable<PointF>
 
 | 名前 | 説明 |
 | --- | --- |
-| static [Add](../../system.drawing/pointf/add/#add)(PointF, Size) | 指定されたPointF指定によってSizeF. |
-| static [Add](../../system.drawing/pointf/add/#add_1)(PointF, SizeF) | 指定されたPointF指定によってSizeF. |
-| static [Subtract](../../system.drawing/pointf/subtract/#subtract)(PointF, Size) | を変換します`PointF`与えられたの負によって[`Size`](../size/). |
-| static [Subtract](../../system.drawing/pointf/subtract/#subtract_1)(PointF, SizeF) | を変換します`PointF`与えられたの負によって[`Size`](../size/). |
-| override [Equals](../../system.drawing/pointf/equals/#equals_1)(object) | これがPointF指定されたものと同じ座標を含むObject. |
-| [Equals](../../system.drawing/pointf/equals/#equals)(PointF) | 他の`PointF`構造はこれと同じ場所にあります`PointF`構造体. |
-| override [GetHashCode](../../system.drawing/pointf/gethashcode/)() | このインスタンスのハッシュ コードを返します。 |
-| override [ToString](../../system.drawing/pointf/tostring/)() | この属性を変換します`PointF`人間が読める文字列. |
-| [operator +](../../system.drawing/pointf/op_addition/#op_addition) | を変換します`PointF`与えられた[`Size`](../size/). (2 operators) |
-| [operator ==](../../system.drawing/pointf/op_equality/) | 2 つの比較PointF構造体. 結果は、構造体の値がXとY つの properties PointF構造は等しい. |
-| [operator !=](../../system.drawing/pointf/op_inequality/) | 指定した点の座標が等しくないかどうかを判定します。 |
-| [operator -](../../system.drawing/pointf/op_subtraction/#op_subtraction) | を変換します`PointF`与えられたの負によって[`Size`](../size/). (2 operators) |
+| static [Add](../../system.drawing/pointf/add/#add)(PointF, Size) | 指定された SizeF によって与えられた PointF を平行移動します。 |
+| static [Add](../../system.drawing/pointf/add/#add_1)(PointF, SizeF) | 指定された SizeF によって与えられた PointF を平行移動します。 |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract)(PointF, Size) | 指定された [`Size`](../size/) の負の値で `PointF` を平行移動します。 |
+| static [Subtract](../../system.drawing/pointf/subtract/#subtract_1)(PointF, SizeF) | 指定された [`Size`](../size/) の負の値で `PointF` を平行移動します。 |
+| override [Equals](../../system.drawing/pointf/equals/#equals_1)(object) | この PointF が指定されたオブジェクトと同じ座標を含むかどうかを指定します。 |
+| [Equals](../../system.drawing/pointf/equals/#equals)(PointF) | 他の `PointF` 構造体がこの `PointF` 構造体と同じ位置にあるかどうかをテストします。 |
+| override [GetHashCode](../../system.drawing/pointf/gethashcode/)() | このインスタンスのハッシュコードを返します。 |
+| override [ToString](../../system.drawing/pointf/tostring/)() | この `PointF` の属性を人間が読みやすい文字列に変換します。 |
+| [operator +](../../system.drawing/pointf/op_addition/#op_addition) | 指定された [`Size`](../size/) で `PointF` を平行移動します。（2 つの演算子） |
+| [operator ==](../../system.drawing/pointf/op_equality/) | 2 つの PointF 構造体を比較します。結果は、2 つの PointF 構造体の X および Y プロパティの値が等しいかどうかを指定します。 |
+| [operator !=](../../system.drawing/pointf/op_inequality/) | 指定された点の座標が等しくないかどうかを判定します。 |
+| [operator -](../../system.drawing/pointf/op_subtraction/#op_subtraction) | 指定された [`Size`](../size/) の負の値で `PointF` を平行移動します。（2 つの演算子） |
 
-## 田畑
+## フィールド
 
 | 名前 | 説明 |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/pointf/empty/) | の新しいインスタンスを表しますPointFメンバー データが初期化されていないクラス. |
+| static readonly [Empty](../../system.drawing/pointf/empty/) | メンバーデータが未初期化のままの PointF クラスの新しいインスタンスを表します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

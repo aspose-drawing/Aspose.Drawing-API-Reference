@@ -1,28 +1,28 @@
 ---
-title: Pens.Aquamarine
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. アクアマリンを取得しますPen.
+title: "Pens.Aquamarine"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。アクアマリンの Pen を取得します"
 type: docs
 weight: 40
 url: /ja/net/system.drawing/pens/aquamarine/
 ---
 ## Pens.Aquamarine property
 
-アクアマリンを取得しますPen.
+aquamarine ペンを取得します。
 
 ```csharp
 public static Pen Aquamarine { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アクアマリンPen.
+アクアマリンの Pen。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

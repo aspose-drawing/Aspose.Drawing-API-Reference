@@ -1,14 +1,14 @@
 ---
-title: Class FontCollection
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Text.FontCollection クラス. インストール済みおよびプライベート フォント コレクションの基本クラスを提供します
+title: "クラス FontCollection"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Text.FontCollection クラス。インストール済みおよびプライベート フォント コレクションの基底クラスを提供します。"
 type: docs
-weight: 1190
+weight: 1150
 url: /ja/net/system.drawing.text/fontcollection/
 ---
 ## FontCollection class
 
-インストール済みおよびプライベート フォント コレクションの基本クラスを提供します。
+インストール済みおよびプライベートフォントコレクションの基底クラスを提供します。
 
 ```csharp
 public abstract class FontCollection : IDisposable
@@ -18,17 +18,17 @@ public abstract class FontCollection : IDisposable
 
 | 名前 | 説明 |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | の配列を取得しますFontFamilyこれに関連付けられたオブジェクトFontCollection. |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | この FontCollection に関連付けられた FontFamily オブジェクトの配列を取得します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | これによって使用されたすべてのリソースを解放しますFontCollection. |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | この FontCollection が使用しているすべてのリソースを解放します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Text](../../system.drawing.text/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

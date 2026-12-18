@@ -1,28 +1,28 @@
 ---
-title: Pens.LightYellow
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 薄い黄色を取得しますPen.
+title: "Pens.LightYellow"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。淡い黄色のペンを取得します"
 type: docs
 weight: 760
 url: /ja/net/system.drawing/pens/lightyellow/
 ---
 ## Pens.LightYellow property
 
-薄い黄色を取得しますPen.
+ライトイエローのペンを取得します。
 
 ```csharp
 public static Pen LightYellow { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ライトイエローPen.
+淡い黄色のペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

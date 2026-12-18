@@ -1,24 +1,24 @@
 ---
-title: Class SolidBrush
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.SolidBrush クラス. 単色のブラシを定義しますブラシは長方形楕円パイ多角形パスなどのグラフィック形状を塗りつぶすために使用されます.
+title: "クラス SolidBrush"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.SolidBrush クラス。単一の色のブラシを定義します。ブラシは、矩形、楕円、パイ、ポリゴン、パスなどのグラフィック形状を塗りつぶすために使用されます。"
 type: docs
-weight: 1100
+weight: 1060
 url: /ja/net/system.drawing/solidbrush/
 ---
 ## SolidBrush class
 
-単色のブラシを定義します。ブラシは、長方形、楕円、パイ、多角形、パスなどのグラフィック形状を塗りつぶすために使用されます.
+単一色のブラシを定義します。ブラシは矩形、楕円、パイ、ポリゴン、パスなどのグラフィック形状を塗りつぶすために使用されます。
 
 ```csharp
 public class SolidBrush : Brush
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SolidBrush](solidbrush/)(Color) | の新しいインスタンスを初期化します`SolidBrush`class. |
+| [SolidBrush](solidbrush/)(Color) | `SolidBrush` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
@@ -30,13 +30,13 @@ public class SolidBrush : Brush
 
 | 名前 | 説明 |
 | --- | --- |
-| override [Clone](../../system.drawing/solidbrush/clone/)() | これの正確なコピーを作成しますSolidBrushobject. |
-| [Dispose](../../system.drawing/brush/dispose/)() | このブラシ オブジェクトで使用されているすべてのリソースを解放します。 |
+| override [Clone](../../system.drawing/solidbrush/clone/)() | この SolidBrush オブジェクトの正確なコピーを作成します。 |
+| [Dispose](../../system.drawing/brush/dispose/)() | この Brush オブジェクトが使用しているすべてのリソースを解放します。 |
 
-### 関連項目
+### 参照
 
 * class [Brush](../brush/)
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

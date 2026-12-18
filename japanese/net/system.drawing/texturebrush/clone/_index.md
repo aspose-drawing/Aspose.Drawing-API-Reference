@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: TextureBrush 方法. これの正確なコピーを作成しますTextureBrushobject.
+title: "TextureBrush.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "TextureBrush メソッド。 この TextureBrush オブジェクトの正確なコピーを作成します。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/texturebrush/clone/
 ---
 ## TextureBrush.Clone method
 
-これの正確なコピーを作成しますTextureBrushobject.
+この TextureBrush オブジェクトの正確なコピーを作成します。
 
 ```csharp
 public override object Clone()
@@ -16,12 +16,12 @@ public override object Clone()
 
 ### 戻り値
 
-のTextureBrushこのメソッドが作成するオブジェクトは、Object物体。
+このメソッドが作成する TextureBrush オブジェクトを Object としてキャストしたもの。
 
-### 関連項目
+### 参照
 
 * class [TextureBrush](../)
-* 名前空間 [System.Drawing](../../texturebrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

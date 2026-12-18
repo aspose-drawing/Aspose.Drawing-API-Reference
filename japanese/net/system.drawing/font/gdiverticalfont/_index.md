@@ -1,27 +1,27 @@
 ---
-title: Font.GdiVerticalFont
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 財産. かどうかを示す値を取得しますFont GDI 垂直フォントから派生した..
+title: "Font.GdiVerticalFont"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font プロパティ。この Font が GDI 縦書きフォントから派生しているかどうかを示す値を取得します"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/font/gdiverticalfont/
 ---
 ## Font.GdiVerticalFont property
 
-かどうかを示す値を取得します。Font GDI 垂直フォントから派生した..
+この Font が GDI 縦書きフォントから派生しているかどうかを示す値を取得します..
 
 ```csharp
 public bool GdiVerticalFont { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`真実`これならFont GDI 縦書きフォントから派生しています。さもないと、`間違い`.
+`true` この Font が GDI 縦書きフォントから派生している場合。そうでなければ `false`。
 
-### 関連項目
+### 参照
 
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

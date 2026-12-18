@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddArc
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. 現在の図形に楕円弧を追加します
+title: "GraphicsPath.AddArc"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。現在の図形に楕円弧を追加します。"
 type: docs
 weight: 70
 url: /ja/net/system.drawing.drawing2d/graphicspath/addarc/
@@ -14,18 +14,18 @@ url: /ja/net/system.drawing.drawing2d/graphicspath/addarc/
 public void AddArc(RectangleF rect, float startAngle, float sweepAngle)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | 円弧を取得する楕円の四角形の境界を表す RectangleF。 |
-| startAngle | Single | X 軸から時計回りに度単位で測定された円弧の開始角度。 |
-| sweepAngle | Single | startAngle と円弧の終点の間の角度。 |
+| rect | RectangleF | 弧が取られる楕円の矩形境界を表す RectangleF。 |
+| startAngle | Single | x 軸から時計回りに測定した、弧の開始角度（度）。 |
+| sweepAngle | Single | startAngle と弧の終端との間の角度。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,19 +37,19 @@ public void AddArc(RectangleF rect, float startAngle, float sweepAngle)
 public void AddArc(float x, float y, float width, float height, float startAngle, float sweepAngle)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | x | Single | x 座標。 |
-| y | Single | Y 座標。 |
-| width | Single | 幅。 |
-| height | Single | 高さ。 |
+| y | Single | y 座標。 |
+| 幅 | Single | 幅。 |
+| 高さ | Single | 高さ。 |
 | startAngle | Single | 開始角度。 |
 | sweepAngle | Single | スイープ角度。 |
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

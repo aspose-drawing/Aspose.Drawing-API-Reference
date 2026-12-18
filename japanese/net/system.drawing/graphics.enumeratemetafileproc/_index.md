@@ -1,38 +1,38 @@
 ---
-title: Delegate Graphics.EnumerateMetafileProc
-second_title: Aspose.Drawing for .NET API リファレンス
-description: のコールバック メソッドを提供しますEnumerateMetafile方法
+title: "デリゲート Graphics.EnumerateMetafileProc"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "EnumerateMetafile メソッドのコールバック メソッドを提供します。"
 type: docs
-weight: 550
+weight: 540
 url: /ja/net/system.drawing/graphics.enumeratemetafileproc/
 ---
 ## Graphics.EnumerateMetafileProc delegate
 
-のコールバック メソッドを提供します。[`EnumerateMetafile`](../graphics/enumeratemetafile/)方法。
+[`EnumerateMetafile`](../graphics/enumeratemetafile/) メソッドのコールバック メソッドを提供します。
 
 ```csharp
 public delegate bool EnumerateMetafileProc(EmfPlusRecordType recordType, int flags, int dataSize, 
     IntPtr data, PlayRecordCallback callbackData);
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| recordType | EmfPlusRecordType | のメンバー[`EmfPlusRecordType`](../../system.drawing.imaging/emfplusrecordtype/)メタファイル レコードの種類を指定する列挙。 |
-| flags | Int32 | レコードの属性を指定するフラグのセット。 |
-| dataSize | Int32 | レコード データのバイト数。 |
-| data | IntPtr | レコード データを含むバッファーへのポインター。 |
-| callbackData | PlayRecordCallback | 引数は使用されません。 |
+| recordType | EmfPlusRecordType | [`EmfPlusRecordType`](../../system.drawing.imaging/emfplusrecordtype/) 列挙体のメンバーで、メタファイル レコードのタイプを指定します。 |
+| フラグ | Int32 | レコードの属性を指定するフラグの集合です。 |
+| dataSize | Int32 | レコード データのバイト数です。 |
+| データ | IntPtr | レコードデータを含むバッファへのポインタです。 |
+| callbackData | PlayRecordCallback | この引数は使用されません。 |
 
 ### 戻り値
 
-レコードの列挙を続行する場合は true を返します。それ以外の場合は false。
+レコードの列挙を続行したい場合は true を返し、そうでなければ false を返します。
 
-### 関連項目
+### 参照
 
 * enum [EmfPlusRecordType](../../system.drawing.imaging/emfplusrecordtype/)
 * delegate [PlayRecordCallback](../../system.drawing.imaging/playrecordcallback/)
 * class [Graphics](../graphics/)
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

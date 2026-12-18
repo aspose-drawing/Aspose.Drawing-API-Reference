@@ -1,49 +1,49 @@
 ---
-title: LinearGradientBrush.RotateTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: LinearGradientBrush 方法. 指定された量だけローカル ジオメトリック トランスフォームを回転させます このメソッドはトランスフォームの前に回転を追加します
+title: "LinearGradientBrush.RotateTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "LinearGradientBrush メソッド。指定された量だけローカル幾何変換を回転させます。このメソッドは回転を変換の先頭に追加します。"
 type: docs
 weight: 120
 url: /ja/net/system.drawing.drawing2d/lineargradientbrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-指定された量だけローカル ジオメトリック トランスフォームを回転させます。 このメソッドは、トランスフォームの前に回転を追加します。
+ローカル幾何変換を指定された量だけ回転させます。このメソッドは回転を変換に前置します。
 
 ```csharp
 public void RotateTransform(float angle)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| angle | Single | 回転角度。 |
+| angle | Single | 回転角度です。 |
 
-### 関連項目
+### 参照
 
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-指定された順序で、指定された量だけローカル ジオメトリック トランスフォームを回転させます。
+ローカル幾何変換を指定された順序で指定された量だけ回転させます。
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| angle | Single | 回転角度。 |
-| order | MatrixOrder | あMatrixOrder回転行列を追加するか先頭に追加するかを指定します。 |
+| angle | Single | 回転角度です。 |
+| order | MatrixOrder | 回転行列を追加するか先頭に付加するかを指定する MatrixOrder。 |
 
-### 関連項目
+### 参照
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

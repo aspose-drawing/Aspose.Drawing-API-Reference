@@ -1,24 +1,24 @@
 ---
-title: MetafileHeader.Bounds
-second_title: Aspose.Drawing for .NET API リファレンス
-description: MetafileHeader 財産. を取得しますRectangle関連するMetafile.
+title: "MetafileHeader.Bounds"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "MetafileHeader プロパティ。関連付けられた Metafile を囲む Rectangle を取得します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.imaging/metafileheader/bounds/
 ---
 ## MetafileHeader.Bounds property
 
-を取得します[`Rectangle`](../../../system.drawing/rectangle/)関連する[`Metafile`](../../metafile/).
+関連付けられた [`Metafile`](../../metafile/) を囲む [`Rectangle`](../../../system.drawing/rectangle/) を取得します。
 
 ```csharp
 public Rectangle Bounds { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [MetafileHeader](../)
-* 名前空間 [System.Drawing.Imaging](../../metafileheader/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

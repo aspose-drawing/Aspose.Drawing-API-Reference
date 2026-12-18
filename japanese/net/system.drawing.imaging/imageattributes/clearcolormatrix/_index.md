@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.ClearColorMatrix
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリの色調整マトリックスをクリアします
+title: "ImageAttributes.ClearColorMatrix"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトカテゴリのカラー調整マトリックスをクリアします。"
 type: docs
 weight: 40
 url: /ja/net/system.drawing.imaging/imageattributes/clearcolormatrix/
 ---
 ## ClearColorMatrix() {#clearcolormatrix}
 
-デフォルト カテゴリの色調整マトリックスをクリアします。
+デフォルト カテゴリのカラー調整マトリックスをクリアします。
 
 ```csharp
 public void ClearColorMatrix()
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearColorMatrix(ColorAdjustType) {#clearcolormatrix_1}
 
-指定したカテゴリの色調整マトリックスをクリアします。
+指定されたカテゴリのカラー調整マトリックスをクリアします。
 
 ```csharp
 public void ClearColorMatrix(ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| type | ColorAdjustType | の要素ColorAdjustTypeこれは、色調整マトリックスがクリアされる category を指定します。 |
+| type | ColorAdjustType | カラー調整マトリックスがクリアされるカテゴリを指定する ColorAdjustType の要素です。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

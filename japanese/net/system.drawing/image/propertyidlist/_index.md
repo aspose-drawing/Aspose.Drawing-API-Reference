@@ -1,14 +1,14 @@
 ---
-title: Image.PropertyIdList
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Image 財産. これに格納されているプロパティ アイテムの ID を取得しますImage.
+title: "Image.PropertyIdList"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Image プロパティ。この Image に保存されているプロパティ項目の ID を取得します。"
 type: docs
 weight: 110
 url: /ja/net/system.drawing/image/propertyidlist/
 ---
 ## Image.PropertyIdList property
 
-これに格納されているプロパティ アイテムの ID を取得しますImage.
+この Image に保存されているプロパティ項目の ID を取得します。
 
 ```csharp
 public abstract int[] PropertyIdList { get; }
@@ -16,12 +16,12 @@ public abstract int[] PropertyIdList { get; }
 
 ### 戻り値
 
-プロパティ ID の配列。このイメージに格納されているプロパティ アイテムごとに 1 つです。
+この画像に保存されている各プロパティ項目に対するプロパティ ID の配列。
 
-### 関連項目
+### 参照
 
 * class [Image](../)
-* 名前空間 [System.Drawing](../../image/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

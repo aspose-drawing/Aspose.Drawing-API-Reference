@@ -1,22 +1,22 @@
 ---
-title: License.SetLicense
-second_title: Aspose.Drawing for .NET API リファレンス
-description: License 方法. コンポーネントのライセンスを取得します
+title: "License.SetLicense"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "License メソッド。 コンポーネントにライセンスを付与します"
 type: docs
 weight: 20
 url: /ja/net/aspose.drawing/license/setlicense/
 ---
 ## SetLicense(string) {#setlicense_1}
 
-コンポーネントのライセンスを取得します。
+コンポーネントにライセンスを付与します。
 
 ```csharp
 public void SetLicense(string licenseName)
 ```
 
-### 備考
+## 備考
 
-次の場所でライセンスを見つけようとします。
+次の場所でライセンスを検索しようとします:
 
 1. 明示的なパス。
 
@@ -24,23 +24,23 @@ public void SetLicense(string licenseName)
 
 3. クライアントの呼び出しアセンブリを含むフォルダー。
 
-4. エントリ (スタートアップ) アセンブリを含むフォルダー。
+4. エントリ（スタートアップ）アセンブリを含むフォルダー。
 
-5. クライアントの呼び出しアセンブリに埋め込まれたリソース。
+5. クライアントの呼び出しアセンブリ内の埋め込みリソース。
 
-**ノート：**.NET Compact Framework では、次の場所でのみライセンスを見つけようとします。
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. 明示的なパス。
 
-2. クライアントの呼び出しアセンブリに埋め込まれたリソース。
+2. クライアントの呼び出しアセンブリ内の埋め込みリソース。
 
-2. Aspose コンポーネント JAR ファイルを含むフォルダー。
+2. Aspose コンポーネント JAR ファイルが含まれるフォルダーです。
 
-3. クライアントの呼び出し JAR ファイルを含むフォルダー。
+3. クライアントの呼び出し JAR ファイルが含まれるフォルダーです。
 
-### 例
+## 例
 
-この例では、 を含むフォルダーで MyLicense.lic という名前のライセンス ファイルを検索しようとします。 呼び出しアセンブリを含むフォルダー内のコンポーネント、 エントリ アセンブリのフォルダー内、および呼び出しアセンブリの埋め込みリソース内のコンポーネント.
+この例では、コンポーネントが含まれるフォルダー、呼び出し元アセンブリが含まれるフォルダー、エントリ アセンブリのフォルダー、そして呼び出し元アセンブリの埋め込みリソース内で、MyLicense.lic という名前のライセンス ファイルを検索しようとします。
 
 ```csharp
 [C#]
@@ -62,33 +62,33 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-完全または短いファイル名にすることができますまたは埋め込みリソースの名前. 空の文字列を使用して、評価モードに切り替えます。
+完全または短いファイル名、または埋め込みリソースの名前にできます。空文字列を使用して評価モードに切り替えます。
 
-### 関連項目
+### 参照
 
 * class [License](../)
-* 名前空間 [Aspose.Drawing](../../license/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../license/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 ---
 
 ## SetLicense(Stream) {#setlicense}
 
-コンポーネントのライセンスを取得します。
+コンポーネントにライセンスを付与します。
 
 ```csharp
 public void SetLicense(Stream stream)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | stream | Stream | ライセンスを含むストリーム。 |
 
-### 備考
+## 備考
 
-このメソッドを使用して、ストリームからライセンスをロードします。
+このメソッドを使用してストリームからライセンスをロードします。
 
-### 例
+## 例
 
 ```csharp
 [C#]
@@ -106,10 +106,10 @@ License license = new License();
 license.setLicense(myStream);
 ```
 
-### 関連項目
+### 参照
 
 * class [License](../)
-* 名前空間 [Aspose.Drawing](../../license/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../license/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

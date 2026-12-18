@@ -1,33 +1,33 @@
 ---
-title: GraphicsPathIterator.Enumerate
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPathIterator 方法. 関連するGraphicsPath指定された2つの配列に.
+title: "GraphicsPathIterator.Enumerate"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPathIterator メソッド。関連付けられたGraphicsPathのGraphicsPath.PathPointsプロパティとGraphicsPath.PathTypesプロパティの配列を、指定された2つの配列にコピーします。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing.drawing2d/graphicspathiterator/enumerate/
 ---
 ## GraphicsPathIterator.Enumerate method
 
-関連する[`GraphicsPath`](../../graphicspath/)指定された2つの配列に.
+関連付けられた[`GraphicsPath`](../../graphicspath/)のGraphicsPath.PathPointsプロパティとGraphicsPath.PathTypesプロパティの配列を、指定された2つの配列にコピーします。
 
 ```csharp
 public int Enumerate(ref PointF[] points, ref byte[] types)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| points | PointF[]& | 返されると、パス内のポイントを表す System.Drawing.PointF 構造体の配列が含まれます。 |
-| types | Byte[]& | 返されると、パス内のポイントのタイプを表すバイト配列が含まれます。 |
+| points | PointF[]& | 戻り時に、パス内のポイントを表すSystem.Drawing.PointF構造体の配列が含まれます。 |
+| タイプ | Byte[]& | 戻り時に、パス内のポイントの種類を表すバイト配列が含まれます。 |
 
 ### 戻り値
 
-コピーされたポイントの数。
+コピーされたポイント数です。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPathIterator](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PropertyItem.Len
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PropertyItem 財産. の長さ バイト単位 を取得または設定しますValue財産
+title: "PropertyItem.Len"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PropertyItem プロパティ。 Value プロパティのバイト単位の長さを取得または設定します"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.imaging/propertyitem/len/
 ---
 ## PropertyItem.Len property
 
-の長さ (バイト単位) を取得または設定します。[`Value`](../value/)財産。
+[`Value`](../value/) プロパティの長さ（バイト単位）を取得または設定します。
 
 ```csharp
 public int Len { get; set; }
@@ -16,12 +16,12 @@ public int Len { get; set; }
 
 ### 戻り値
 
-ファイルの長さ (バイト単位) を表す整数[`Value`](../value/)バイト配列。
+[`Value`](../value/) バイト配列の長さ（バイト単位）を表す整数。
 
-### 関連項目
+### 参照
 
 * class [PropertyItem](../)
-* 名前空間 [System.Drawing.Imaging](../../propertyitem/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

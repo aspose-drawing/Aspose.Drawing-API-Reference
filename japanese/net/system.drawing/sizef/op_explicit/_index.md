@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Explicit
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 方法. 指定されたSizeFにPointF.
+title: "SizeF.op_Explicit"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF メソッド。指定された SizeF を PointF に変換します。"
 type: docs
 weight: 160
 url: /ja/net/system.drawing/sizef/op_explicit/
 ---
 ## SizeF Explicit operator
 
-指定された[`SizeF`](../)に[`PointF`](../../pointf/).
+指定された [`SizeF`](../) を [`PointF`](../../pointf/) に変換します。
 
 ```csharp
 public static explicit operator PointF(SizeF size)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| size | SizeF | タイプの値[`SizeF`](../). |
+| size | SizeF | 型[`SizeF`](../)の値です。 |
 
 ### 戻り値
 
-タイプの結果[`PointF`](../../pointf/).
+型[`PointF`](../../pointf/)の結果です。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

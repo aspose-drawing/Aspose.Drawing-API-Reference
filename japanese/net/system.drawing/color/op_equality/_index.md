@@ -1,32 +1,32 @@
 ---
-title: Color.op_Equality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 方法. 2 つが指定されているかどうかをテストしますColor構造は同等です.
+title: "Color.op_Equality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color メソッド。指定された 2 つの Color 構造体が等しいかどうかをテストします"
 type: docs
 weight: 1630
 url: /ja/net/system.drawing/color/op_equality/
 ---
 ## Color Equality operator
 
-2 つが指定されているかどうかをテストしますColor構造は同等です.
+指定された 2 つの Color 構造体が等しいかどうかをテストします。
 
 ```csharp
 public static bool operator ==(Color left, Color right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | Color | のColorつまり、等値演算子の左側にあります。 |
-| right | Color | のColorつまり、等値演算子の右側にあります。 |
+| 左 | Color | 等価演算子の左側にある Color |
+| 右 | Color | 等価演算子の右側にある Color |
 
 ### 戻り値
 
-`真実`二つならColor構造は等しいです。さもないと、`間違い`.
+`true` は 2 つの Color 構造体が等しい場合; それ以外の場合は `false`。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

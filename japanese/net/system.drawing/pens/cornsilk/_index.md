@@ -1,28 +1,28 @@
 ---
-title: Pens.Cornsilk
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. コーンシルクを取得しますPen.
+title: "Pens.Cornsilk"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。 cornsilk ペンを取得します"
 type: docs
 weight: 190
 url: /ja/net/system.drawing/pens/cornsilk/
 ---
 ## Pens.Cornsilk property
 
-コーンシルクを取得しますPen.
+コーンシルク色のペンを取得します。
 
 ```csharp
 public static Pen Cornsilk { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-コーンシルクPen.
+cornsilk ペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

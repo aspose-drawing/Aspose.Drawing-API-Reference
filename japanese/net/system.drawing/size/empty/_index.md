@@ -1,23 +1,23 @@
 ---
-title: Size.Empty
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size 分野. を取得しますSizeを持つ構造HeightとWidth0. の値
+title: "Size.Empty"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size フィールド。高さと幅が 0 の Size 構造体を取得します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing/size/empty/
 ---
 ## Size.Empty field
 
-を取得しますSizeを持つ構造HeightとWidth0. の値
+高さと幅が 0 の Size 構造体を取得します。
 
 ```csharp
 public static readonly Size Empty;
 ```
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

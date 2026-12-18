@@ -1,49 +1,49 @@
 ---
-title: GraphicsPath.AddLines
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. 一連の接続された線分をこの末尾に追加しますGraphicsPath.
+title: "GraphicsPath.AddLines"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。接続された線分の系列をこの GraphicsPath の末尾に追加します。"
 type: docs
 weight: 140
 url: /ja/net/system.drawing.drawing2d/graphicspath/addlines/
 ---
 ## AddLines(PointF[]) {#addlines}
 
-一連の接続された線分をこの末尾に追加しますGraphicsPath.
+この GraphicsPath の末尾に接続された線分の系列を追加します。
 
 ```csharp
 public void AddLines(PointF[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| points | PointF[] | の配列PointF追加する線分を定義するポイントを表す 構造。 |
+| points | PointF[] | 追加する線分を定義するポイントを表す PointF 構造体の配列。 |
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddLines(Point[]) {#addlines_1}
 
-一連の接続された線分をこの末尾に追加しますGraphicsPath.
+この GraphicsPath の末尾に接続された線分の系列を追加します。
 
 ```csharp
 public void AddLines(Point[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| points | Point[] | の配列Point追加する線分を定義する points を表す構造体。 |
+| points | Point[] | 追加する線分を定義するポイントを表す Point 構造体の配列。 |
 
-### 関連項目
+### 参照
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

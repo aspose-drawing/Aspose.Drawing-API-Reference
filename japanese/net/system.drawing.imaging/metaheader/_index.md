@@ -1,40 +1,40 @@
 ---
-title: Class MetaHeader
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Imaging.MetaHeader クラス. Windows 形式 WMF メタファイルに関する情報が含まれています
+title: "クラス MetaHeader"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Imaging.MetaHeader クラス。Windows フォーマット WMF メタファイルに関する情報を含みます。"
 type: docs
-weight: 790
+weight: 780
 url: /ja/net/system.drawing.imaging/metaheader/
 ---
 ## MetaHeader class
 
-Windows 形式 (WMF) メタファイルに関する情報が含まれています。
+Windows 形式（WMF）のメタファイルに関する情報を含みます。
 
 ```csharp
 public sealed class MetaHeader
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MetaHeader](metaheader/)() | の新しいインスタンスを初期化します`MetaHeader` class |
+| [MetaHeader](metaheader/)() | デフォルト コンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [HeaderSize](../../system.drawing.imaging/metaheader/headersize/) { get; set; } | ヘッダー ファイルのサイズをバイト単位で取得または設定します。 |
-| [MaxRecord](../../system.drawing.imaging/metaheader/maxrecord/) { get; set; } | 関連付けられている最大レコードのサイズ (バイト単位) を取得または設定します[`Metafile`](../metafile/)object. |
-| [NoObjects](../../system.drawing.imaging/metaheader/noobjects/) { get; set; } | に存在するオブジェクトの最大数を取得または設定します[`Metafile`](../metafile/)オブジェクトを同時に. |
-| [NoParameters](../../system.drawing.imaging/metaheader/noparameters/) { get; set; } | パラメータの最大数を取得または設定します[`Metafile`](../metafile/)物体。使用されていない。常に 0. を返します |
-| [Size](../../system.drawing.imaging/metaheader/size/) { get; set; } | 関連付けられているファイルのサイズをバイト単位で取得または設定します[`Metafile`](../metafile/)object. |
-| [Type](../../system.drawing.imaging/metaheader/type/) { get; set; } | 関連する型を取得または設定します[`Metafile`](../metafile/)object. |
+| [HeaderSize](../../system.drawing.imaging/metaheader/headersize/) { get; set; } | ヘッダーファイルのサイズ（バイト単位）を取得または設定します。 |
+| [MaxRecord](../../system.drawing.imaging/metaheader/maxrecord/) { get; set; } | 関連する [`Metafile`](../metafile/) オブジェクトの最大レコードのサイズ（バイト単位）を取得または設定します。 |
+| [NoObjects](../../system.drawing.imaging/metaheader/noobjects/) { get; set; } | [`Metafile`](../metafile/) オブジェクト内に同時に存在できるオブジェクトの最大数を取得または設定します。 |
+| [NoParameters](../../system.drawing.imaging/metaheader/noparameters/) { get; set; } | [`Metafile`](../metafile/) オブジェクトのパラメータの最大数を取得または設定します。使用されません。常に 0 を返します。 |
+| [Size](../../system.drawing.imaging/metaheader/size/) { get; set; } | 関連する[`Metafile`](../metafile/)オブジェクトのサイズ（バイト単位）を取得または設定します。 |
+| [Type](../../system.drawing.imaging/metaheader/type/) { get; set; } | 関連する[`Metafile`](../metafile/)オブジェクトのタイプを取得または設定します。 |
 | [Version](../../system.drawing.imaging/metaheader/version/) { get; set; } | ヘッダー形式のバージョン番号を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

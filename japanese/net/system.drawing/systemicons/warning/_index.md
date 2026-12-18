@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Warning
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons 財産. を取得しますIconシステム警告アイコンを含むオブジェクト WIN32 IDI_WARNING.
+title: "SystemIcons.Warning"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons プロパティ。システム警告アイコン WIN32 IDI_WARNING を含む Icon オブジェクトを取得します"
 type: docs
 weight: 100
 url: /ja/net/system.drawing/systemicons/warning/
 ---
 ## SystemIcons.Warning property
 
-を取得しますIconシステム警告アイコンを含むオブジェクト (WIN32: IDI_WARNING).
+システムの警告 アイコン (WIN32: IDI_WARNING) を含む Icon オブジェクトを取得します。
 
 ```csharp
 public static Icon Warning { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アンIcon警告アイコンを含むオブジェクト.
+警告アイコンを含む Icon オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: BitmapData.Height
-second_title: Aspose.Drawing for .NET API リファレンス
-description: BitmapData 財産. のピクセルの高さを取得または設定しますBitmapobject. スキャンライン数と呼ばれることもあります.
+title: "BitmapData.Height"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "BitmapData プロパティ。Bitmap オブジェクトのピクセル高さを取得または設定します。また、スキャンライン数とも呼ばれることがあります。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.imaging/bitmapdata/height/
 ---
 ## BitmapData.Height property
 
-のピクセルの高さを取得または設定しますBitmapobject. スキャンライン数と呼ばれることもあります.
+Bitmap オブジェクトのピクセル高さを取得または設定します。スキャンライン数とも呼ばれることがあります。
 
 ```csharp
 public int Height { get; set; }
@@ -16,12 +16,12 @@ public int Height { get; set; }
 
 ### 戻り値
 
-のピクセル高さBitmap物体。
+Bitmap オブジェクトのピクセル高さです。
 
-### 関連項目
+### 参照
 
 * class [BitmapData](../)
-* 名前空間 [System.Drawing.Imaging](../../bitmapdata/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

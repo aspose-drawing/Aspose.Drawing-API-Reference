@@ -1,28 +1,28 @@
 ---
-title: Icon.Size
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Icon 財産. このサイズを取得しますIcon.
+title: "Icon.Size"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Icon プロパティ。この Icon のサイズを取得します"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/icon/size/
 ---
 ## Icon.Size property
 
-このサイズを取得しますIcon.
+この Icon のサイズを取得します。
 
 ```csharp
 public Size Size { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ASizeこの幅と高さを指定する構造体Icon.
+この Icon の幅と高さを指定する Size 構造体です。
 
-### 関連項目
+### 参照
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* 名前空間 [System.Drawing](../../icon/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

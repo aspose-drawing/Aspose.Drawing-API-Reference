@@ -1,31 +1,31 @@
 ---
-title: Rectangle.IntersectsWith
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Rectangle 方法. この長方形が交差するかどうかを決定しますrect.
+title: "Rectangle.IntersectsWith"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Rectangle メソッド。この矩形が rect と交差するかどうかを判定します"
 type: docs
 weight: 240
 url: /ja/net/system.drawing/rectangle/intersectswith/
 ---
 ## Rectangle.IntersectsWith method
 
-この長方形が交差するかどうかを決定します*rect*.
+この矩形が *rect* と交差するかどうかを判定します。
 
 ```csharp
 public bool IntersectsWith(Rectangle rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | テストする四角形。 |
+| rect | Rectangle | テスト対象の矩形。 |
 
 ### 戻り値
 
-このメソッドは、交点がある場合は true、そうでない場合は false を返します。
+交差がある場合は true を返し、そうでない場合は false を返します。
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../)
-* 名前空間 [System.Drawing](../../rectangle/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

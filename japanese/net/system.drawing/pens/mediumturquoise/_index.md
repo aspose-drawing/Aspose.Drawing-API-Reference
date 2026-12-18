@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumTurquoise
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. ミディアム ターコイズを取得しますPen.
+title: "Pens.MediumTurquoise"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。ミディアムターコイズペンを取得します"
 type: docs
 weight: 890
 url: /ja/net/system.drawing/pens/mediumturquoise/
 ---
 ## Pens.MediumTurquoise property
 
-ミディアム ターコイズを取得しますPen.
+中ターコイズのペンを取得します。
 
 ```csharp
 public static Pen MediumTurquoise { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ミディアム ターコイズPen.
+ミディアムターコイズペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

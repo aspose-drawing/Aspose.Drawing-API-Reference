@@ -1,14 +1,14 @@
 ---
-title: Metafile.Palette
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 財産. これに使用されるカラー パレットを取得または設定しますImage.
+title: "Metafile.Palette"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile のプロパティです。この画像に使用されるカラーパレットを取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/system.drawing.imaging/metafile/palette/
 ---
 ## Metafile.Palette property
 
-これに使用されるカラー パレットを取得または設定しますImage.
+この Image に使用されるカラーパレットを取得または設定します。
 
 ```csharp
 public override ColorPalette Palette { get; set; }
@@ -16,13 +16,13 @@ public override ColorPalette Palette { get; set; }
 
 ### 戻り値
 
-あColorPaletteこれは、このために使用されるカラー パレットを表しますImage.
+この Image に使用されるカラーパレットを表す ColorPalette。
 
-### 関連項目
+### 参照
 
 * class [ColorPalette](../../colorpalette/)
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

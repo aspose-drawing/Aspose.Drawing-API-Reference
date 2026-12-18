@@ -1,53 +1,53 @@
 ---
-title: Graphics.DrawIcon
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. 指定されたIcon指定された座標で.
+title: "Graphics.DrawIcon"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。指定された座標に、指定された Icon が表す画像を描画します。"
 type: docs
 weight: 320
 url: /ja/net/system.drawing/graphics/drawicon/
 ---
 ## DrawIcon(Icon, int, int) {#drawicon}
 
-指定されたIcon指定された座標で.
+指定された Icon が表す画像を、指定された座標に描画します。
 
 ```csharp
 public void DrawIcon(Icon icon, int x, int y)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| icon | Icon | Icon描く。 |
-| x | Int32 | 描画されたイメージの左上隅の x 座標。 |
-| y | Int32 | 描画されたイメージの左上隅の y 座標。 |
+| icon | Icon | 描画する Icon。 |
+| x | Int32 | 描画された画像の左上隅の x 座標。 |
+| y | Int32 | 描画された画像の左上隅の y 座標。 |
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawIcon(Icon, Rectangle) {#drawicon_1}
 
-指定されたIconによって指定された領域内Rectangle構造体.
+指定された Icon が表す画像を、Rectangle 構造体で指定された領域内に描画します。
 
 ```csharp
 public void DrawIcon(Icon icon, Rectangle targetRect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| icon | Icon | Icon描く。 |
-| targetRect | Rectangle | Rectangle表示面上の結果の画像の位置とサイズを指定する構造体. に含まれる画像*icon*パラメータは、この長方形領域の寸法にスケーリングされます。 |
+| icon | Icon | 描画する Icon。 |
+| targetRect | Rectangle | 表示サーフェス上に結果画像の位置とサイズを指定する Rectangle 構造体。*icon* パラメーターに含まれる画像は、この矩形領域の寸法に合わせてスケーリングされます。 |
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

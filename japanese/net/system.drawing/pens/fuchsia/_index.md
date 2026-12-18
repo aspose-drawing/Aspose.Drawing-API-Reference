@@ -1,28 +1,28 @@
 ---
-title: Pens.Fuchsia
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. フクシアを取得しますPen.
+title: "Pens.Fuchsia"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens property. フューシャのペンを取得します"
 type: docs
 weight: 460
 url: /ja/net/system.drawing/pens/fuchsia/
 ---
 ## Pens.Fuchsia property
 
-フクシアを取得しますPen.
+フューシャのペンを取得します。
 
 ```csharp
 public static Pen Fuchsia { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-フクシアPen.
+フューシャのペン。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

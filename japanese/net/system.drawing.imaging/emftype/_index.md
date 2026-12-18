@@ -1,14 +1,14 @@
 ---
-title: Enum EmfType
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Imaging.EmfType 列挙. 拡張メタファイル EMF ファイルに配置されるレコードの性質を指定します この列挙はMetafileclass.
+title: "列挙体 EmfType"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Imaging.EmfType 列挙体。拡張メタファイル（EMF）ファイルに配置されるレコードの性質を指定します。この列挙体は Metafile クラスの複数のコンストラクタで使用されます。"
 type: docs
-weight: 680
+weight: 670
 url: /ja/net/system.drawing.imaging/emftype/
 ---
 ## EmfType enumeration
 
-拡張メタファイル (EMF) ファイルに配置されるレコードの性質を指定します。 この列挙は、Metafileclass.
+拡張メタファイル (EMF) に配置されるレコードの性質を指定します。この列挙体は Metafile クラスの複数のコンストラクタで使用されます。
 
 ```csharp
 public enum EmfType
@@ -16,15 +16,15 @@ public enum EmfType
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| EmfOnly | `3` | メタファイル内のすべてのレコードが EMF レコードであり、GDI または GDI+ で表示できることを指定します。 |
-| EmfPlusOnly | `4` | メタファイル内のすべてのレコードが EMF+ レコードであることを指定します。これは GDI+ では表示できますが、GDI では表示できません。 |
-| EmfPlusDual | `5` | メタファイル内のすべての EMF+ レコードが代替 EMF レコードに関連付けられることを指定します。 タイプのメタファイルEmfPlusDualGDI または GDI+. で表示できます。 |
+| EmfOnly | `3` | メタファイル内のすべてのレコードが EMF レコードであることを指定します。これらは GDI または GDI+ で表示できます。 |
+| EmfPlusOnly | `4` | メタファイル内のすべてのレコードが EMF+ レコードであることを指定します。これらは GDI+ では表示できますが GDI では表示できません。 |
+| EmfPlusDual | `5` | メタファイル内のすべての EMF+ レコードが代替の EMF レコードと関連付けられていることを指定します。EmfPlusDual タイプのメタファイルは GDI または GDI+ で表示できます。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Point.op_Implicit
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. 指定されたPointへの構造PointF構造体.
+title: "Point.op_Implicit"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。 指定された Point 構造体を PointF 構造体に変換します"
 type: docs
 weight: 180
 url: /ja/net/system.drawing/point/op_implicit/
 ---
 ## Point Implicit operator
 
-指定されたPointへの構造PointF構造体.
+指定された Point 構造体を PointF 構造体に変換します。
 
 ```csharp
 public static implicit operator PointF(Point p)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| p | Point | のPoint変換されます。 |
+| p | Point | 変換対象の Point |
 
 ### 戻り値
 
-のPointF変換の結果です。
+変換の結果得られる PointF
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: MetafileHeader.Type
-second_title: Aspose.Drawing for .NET API リファレンス
-description: MetafileHeader 財産. 関連の型を取得しますMetafile
+title: "MetafileHeader.Type"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "MetafileHeader プロパティ。関連付けられた Metafile のタイプを取得します"
 type: docs
 weight: 80
 url: /ja/net/system.drawing.imaging/metafileheader/type/
 ---
 ## MetafileHeader.Type property
 
-関連の型を取得します[`Metafile`](../../metafile/)
+関連付けられた [`Metafile`](../../metafile/) のタイプを取得します
 
 ```csharp
 public MetafileType Type { get; }
 ```
 
-### 関連項目
+### 参照
 
 * enum [MetafileType](../../metafiletype/)
 * class [MetafileHeader](../)
-* 名前空間 [System.Drawing.Imaging](../../metafileheader/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

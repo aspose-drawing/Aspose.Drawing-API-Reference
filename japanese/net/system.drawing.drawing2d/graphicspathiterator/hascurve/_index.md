@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.HasCurve
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPathIterator 方法. パスがこれに関連付けられているかどうかを示しますGraphicsPathIterator曲線が含まれています.
+title: "GraphicsPathIterator.HasCurve"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPathIterator メソッド。このGraphicsPathIteratorに関連付けられたパスが曲線を含むかどうかを示します。"
 type: docs
 weight: 70
 url: /ja/net/system.drawing.drawing2d/graphicspathiterator/hascurve/
 ---
 ## GraphicsPathIterator.HasCurve method
 
-パスがこれに関連付けられているかどうかを示します[`GraphicsPathIterator`](../)曲線が含まれています.
+この[`GraphicsPathIterator`](../)に関連付けられたパスが曲線を含むかどうかを示します。
 
 ```csharp
 public bool HasCurve()
@@ -16,12 +16,12 @@ public bool HasCurve()
 
 ### 戻り値
 
-現在のサブパスに曲線が含まれている場合、このメソッドは true を返します。それ以外の場合は false。
+現在のサブパスが曲線を含む場合は true を返し、そうでない場合は false を返します。
 
-### 関連項目
+### 参照
 
 * class [GraphicsPathIterator](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

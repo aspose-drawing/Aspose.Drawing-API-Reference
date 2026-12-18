@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddPath
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. 指定された GraphicsPath をこのパスに追加します
+title: "GraphicsPath.AddPath"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。 指定された GraphicsPath をこのパスに追加します。"
 type: docs
 weight: 150
 url: /ja/net/system.drawing.drawing2d/graphicspath/addpath/
@@ -14,15 +14,15 @@ url: /ja/net/system.drawing.drawing2d/graphicspath/addpath/
 public void AddPath(GraphicsPath addingPath, bool connect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| addingPath | GraphicsPath | 追加する GraphicsPath。 |
-| connect | Boolean | 追加された path の最初の図が、このパスの最後の図の一部であるかどうかを指定するブール値。 true の値は、(可能であれば) 追加されたパスの最初の図がこのパスの最後の図の一部であることを指定します。道。 |
+| addingPath | GraphicsPath | 追加する GraphicsPath です。 |
+| connect | Boolean | 追加されたパスの最初の図形がこのパスの最後の図形の一部であるかどうかを指定する Boolean 値です。true の場合、（可能であれば）追加されたパスの最初の図形がこのパスの最後の図形の一部であることを示します。false の場合、追加されたパスの最初の図形がこのパスの最後の図形とは別であることを示します。 |
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

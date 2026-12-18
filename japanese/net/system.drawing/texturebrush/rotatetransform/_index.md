@@ -1,49 +1,49 @@
 ---
-title: TextureBrush.RotateTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: TextureBrush 方法. このローカル幾何学的変換を回転させますTextureBrush このメソッドは変換の前に回転を追加します.
+title: "TextureBrush.RotateTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "TextureBrush メソッド。指定された量だけこの TextureBrush オブジェクトのローカル幾何変換を回転させます。このメソッドは回転を変換に先行させます。"
 type: docs
 weight: 80
 url: /ja/net/system.drawing/texturebrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-このローカル幾何学的変換を回転させますTextureBrush このメソッドは、変換の前に回転を追加します.
+この TextureBrush オブジェクトのローカル幾何変換を指定された量だけ回転させます。このメソッドは回転を変換に前置します。
 
 ```csharp
 public void RotateTransform(float angle)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| angle | Single | 回転角度。 |
+| angle | Single | 回転角度です。 |
 
-### 関連項目
+### 参照
 
 * class [TextureBrush](../)
-* 名前空間 [System.Drawing](../../texturebrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-このローカル幾何学的変換を回転させますTextureBrush指定された順序で指定された量 によってオブジェクト。
+この TextureBrush オブジェクトのローカル幾何変換を、指定された順序で指定された量だけ回転させます。
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| angle | Single | 回転角度。 |
-| order | MatrixOrder | あMatrixOrder回転行列を追加するか先頭に追加するかを指定する列挙。 |
+| angle | Single | 回転角度です。 |
+| order | MatrixOrder | 回転行列を追加するか先行させるかを指定する MatrixOrder 列挙体です。 |
 
-### 関連項目
+### 参照
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* 名前空間 [System.Drawing](../../texturebrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

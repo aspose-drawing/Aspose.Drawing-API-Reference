@@ -1,30 +1,30 @@
 ---
-title: Graphics.DrawIconUnstretched
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. 指定されたIcon画像をスケーリングせずに.
+title: "Graphics.DrawIconUnstretched"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。指定された Icon が表す画像をスケーリングせずに描画します。"
 type: docs
 weight: 330
 url: /ja/net/system.drawing/graphics/drawiconunstretched/
 ---
 ## Graphics.DrawIconUnstretched method
 
-指定されたIcon画像をスケーリングせずに.
+指定された Icon が表す画像を、スケーリングせずに描画します。
 
 ```csharp
 public void DrawIconUnstretched(Icon icon, Rectangle targetRect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| icon | Icon | Icon描く。 |
-| targetRect | Rectangle | Rectangle結果の画像の位置とサイズを指定する構造体. 画像はこの四角形に合わせてスケーリングされませんが、元のサイズは保持されます。画像が四角形よりも大きい場合、 内に収まるように切り取られます。 |
+| icon | Icon | 描画する Icon。 |
+| targetRect | Rectangle | 結果画像の位置とサイズを指定する Rectangle 構造体。画像はこの矩形に合わせてスケーリングされず、元のサイズを保持します。画像が矩形より大きい場合は、矩形内に収まるようにクリップされます。 |
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

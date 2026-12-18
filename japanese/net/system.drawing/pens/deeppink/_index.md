@@ -1,28 +1,28 @@
 ---
-title: Pens.DeepPink
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 濃いピンクを取得Pen.
+title: "Pens.DeepPink"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。深いピンクのペンを取得します"
 type: docs
 weight: 390
 url: /ja/net/system.drawing/pens/deeppink/
 ---
 ## Pens.DeepPink property
 
-濃いピンクを取得Pen.
+ディープピンクのペンを取得します。
 
 ```csharp
 public static Pen DeepPink { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-濃いピンクPen.
+深いピンクのペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

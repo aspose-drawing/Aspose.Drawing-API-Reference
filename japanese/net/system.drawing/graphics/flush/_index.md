@@ -1,44 +1,44 @@
 ---
-title: Graphics.Flush
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. 保留中のすべてのグラフィックス操作の実行を強制し操作が完了するのを待たずにすぐに戻ります.
+title: "Graphics.Flush"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。保留中のすべてのグラフィック操作の実行を強制し、操作が完了するのを待たずにすぐに戻ります。"
 type: docs
 weight: 560
 url: /ja/net/system.drawing/graphics/flush/
 ---
 ## Flush() {#flush}
 
-保留中のすべてのグラフィックス操作の実行を強制し、操作が完了するのを待たずにすぐに戻ります.
+保留中のすべてのグラフィック操作を強制的に実行し、操作が完了するのを待たずにすぐに戻ります。
 
 ```csharp
 public void Flush()
 ```
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Flush(FlushIntention) {#flush_1}
 
-保留中のすべてのグラフィックス操作の実行を、指定されたようにメソッドが待機中または待機していない状態で強制的に実行し、操作が終了する前に戻ります.
+指定されたとおり、待機するかしないかの方法で、すべての保留中のグラフィック操作の実行を強制し、操作が完了する前に戻ります。
 
 ```csharp
 public void Flush(FlushIntention intention)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| intention | FlushIntention | のメンバー[`FlushIntention`](../../../system.drawing.drawing2d/flushintention/)メソッドがすぐに戻るか、既存の操作が終了するまで待機するかを指定する列挙。 |
+| intention | FlushIntention | メソッドがすぐに戻るか、既存の操作が完了するのを待つかを指定する [`FlushIntention`](../../../system.drawing.drawing2d/flushintention/) 列挙体のメンバー。 |
 
-### 関連項目
+### 参照
 
 * enum [FlushIntention](../../../system.drawing.drawing2d/flushintention/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

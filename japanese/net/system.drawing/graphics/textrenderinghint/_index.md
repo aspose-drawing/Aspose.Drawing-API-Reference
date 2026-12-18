@@ -1,24 +1,24 @@
 ---
-title: Graphics.TextRenderingHint
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. これに関連付けられたテキストのレンダリング モードを取得または設定しますGraphics.
+title: "Graphics.TextRenderingHint"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。この Graphics に関連付けられたテキストのレンダリングモードを取得または設定します。"
 type: docs
 weight: 180
 url: /ja/net/system.drawing/graphics/textrenderinghint/
 ---
 ## Graphics.TextRenderingHint property
 
-これに関連付けられたテキストのレンダリング モードを取得または設定しますGraphics.
+この Graphics に関連付けられたテキストのレンダリングモードを取得または設定します。
 
 ```csharp
 public TextRenderingHint TextRenderingHint { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * enum [TextRenderingHint](../../../system.drawing.text/textrenderinghint/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 
