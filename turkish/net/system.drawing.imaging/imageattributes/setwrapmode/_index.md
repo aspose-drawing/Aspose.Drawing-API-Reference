@@ -1,75 +1,75 @@
 ---
-title: SetWrapMode
-second_title: Aspose.Drawing for .NET API Referansı
-description: Bir dokunun bir şekilde veya şekil sınırlarında nasıl döşeneceğine karar vermek için kullanılan sarma modunu ayarlar. Doku doldurduğu şekilden daha küçük olduğunda doldurmak için bir şekle döşenir.
+title: "ImageAttributes.SetWrapMode"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "ImageAttributes yöntemi. Bir dokunun bir şekil üzerinde veya şekil sınırlarında nasıl döşeneceğine karar vermek için kullanılan sarma modunu ayarlar. Dokunun, doldurduğu şekilden daha küçük olduğu durumlarda, şekil boyunca döşenerek doldurulmasını sağlar."
 type: docs
 weight: 240
 url: /tr/net/system.drawing.imaging/imageattributes/setwrapmode/
 ---
 ## SetWrapMode(WrapMode) {#setwrapmode}
 
-Bir dokunun bir şekilde veya şekil sınırlarında nasıl döşeneceğine karar vermek için kullanılan sarma modunu ayarlar. Doku, doldurduğu şekilden daha küçük olduğunda doldurmak için bir şekle döşenir.
+Bir doku şekil üzerinde veya şekil sınırlarında nasıl döşeneceğine karar vermek için kullanılan sarma modunu ayarlar. Doku, dolduracağı şekilden daha küçük olduğunda şekil boyunca döşenerek doldurulur.
 
 ```csharp
 public void SetWrapMode(WrapMode mode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| mode | WrapMode | bir öğeWrapMode bu, bir alanı döşemek için image öğesinin tekrarlanan kopyalarının nasıl kullanıldığını belirtir. |
+| mod | WrapMode | WrapMode öğesinin, bir görüntünün yinelenen kopyalarının bir alanı nasıl döşemek için kullanılacağını belirten bir öğe. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* class [ImageAttributes](../../imageattributes)
-* ad alanı [System.Drawing.Imaging](../../imageattributes)
-* toplantı [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color) {#setwrapmode_1}
 
-Bir dokunun bir şekilde veya şekil sınırlarında nasıl döşeneceğine karar vermek için kullanılan sarma modunu ve rengi ayarlar. Doku, doldurduğu şekilden daha küçük olduğunda doldurmak için bir şekle döşenir.
+Bir dokuyu bir şekil boyunca ya da şekil sınırlarında döşeme şeklini belirlemek için kullanılan sarma modunu ve rengi ayarlar. Doku, doldurulacak şekilden daha küçük olduğunda, şekli doldurmak için şekil boyunca döşenir.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| mode | WrapMode | bir öğeWrapMode bu, bir alanı döşemek için image öğesinin tekrarlanan kopyalarının nasıl kullanıldığını belirtir. |
-| color | Color | BirColorişlenen görüntünün dışındaki piksellerin rengini belirten nesne. Bu renk, mod parametresi olarak ayarlanmışsa görünürClamp ve kaynak dikdörtgeni geçirilen [`DrawImage`](../../../system.drawing/graphics/drawimage) görüntünün kendisinden daha büyüktür. |
+| mod | WrapMode | WrapMode öğesinin, bir görüntünün yinelenen kopyalarının bir alanı nasıl döşemek için kullanılacağını belirten bir öğe. |
+| color | Color | Render edilmiş bir görüntünün dışındaki piksellerin rengini belirten bir Color nesnesi. Bu renk, mod parametresi Clamp olarak ayarlandığında ve [`DrawImage`](../../../system.drawing/graphics/drawimage/) yöntemine geçirilen kaynak dikdörtgeni görüntünün kendisinden daha büyük olduğunda görünür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* ad alanı [System.Drawing.Imaging](../../imageattributes)
-* toplantı [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color, bool) {#setwrapmode_2}
 
-Bir dokunun bir şekilde veya şekil sınırlarında nasıl döşeneceğine karar vermek için kullanılan sarma modunu ve rengi ayarlar. Doku, doldurduğu şekilden daha küçük olduğunda doldurmak için bir şekle döşenir.
+Bir dokuyu bir şekil boyunca ya da şekil sınırlarında döşeme şeklini belirlemek için kullanılan sarma modunu ve rengi ayarlar. Doku, doldurulacak şekilden daha küçük olduğunda, şekli doldurmak için şekil boyunca döşenir.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color, bool clamp)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| mode | WrapMode | bir öğeWrapMode bu, bir alanı döşemek için image öğesinin tekrarlanan kopyalarının nasıl kullanıldığını belirtir. |
-| color | Color | Oluşturulan görüntünün dışındaki piksellerin rengini belirten bir renk nesnesi. Bu renk, mod parametresi olarak ayarlanmışsa görünürClamp ve kaynak rectangle iletildi[`DrawImage`](../../../system.drawing/graphics/drawimage) görüntünün kendisinden daha büyüktür. |
-| clamp | Boolean | Bu parametrenin etkisi yoktur. Yanlış olarak ayarlayın. |
+| mod | WrapMode | WrapMode öğesinin, bir görüntünün yinelenen kopyalarının bir alanı nasıl döşemek için kullanılacağını belirten bir öğe. |
+| color | Color | Render edilmiş bir görüntünün dışındaki piksellerin rengini belirten bir renk nesnesi. Bu renk, mod parametresi Clamp olarak ayarlandığında ve [`DrawImage`](../../../system.drawing/graphics/drawimage/) yöntemine geçirilen kaynak dikdörtgeni görüntünün kendisinden daha büyük olduğunda görünür. |
+| sıkıştır | Boolean | Bu parametrenin bir etkisi yoktur. False olarak ayarlayın. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* ad alanı [System.Drawing.Imaging](../../imageattributes)
-* toplantı [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

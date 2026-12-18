@@ -1,111 +1,111 @@
 ---
-title: Warp
-second_title: Aspose.Drawing for .NET API Referansı
-description: Buna bir dikdörtgen ve bir paralelkenar ile tanımlanan bir çarpıtma dönüşümü uygular.GraphicsPathsystem.drawing.drawing2d/graphicspath .
+title: "GraphicsPath.Warp"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "GraphicsPath yöntemi. Bir dikdörtgen ve paralelkenar tarafından tanımlanan bir bükülme dönüşümünü bu GraphicsPath'e uygular"
 type: docs
 weight: 350
 url: /tr/net/system.drawing.drawing2d/graphicspath/warp/
 ---
 ## Warp(PointF[], RectangleF) {#warp}
 
-Buna bir dikdörtgen ve bir paralelkenar ile tanımlanan bir çarpıtma dönüşümü uygular.[`GraphicsPath`](../../graphicspath) .
+Bir dikdörtgen ve paralelkenar tarafından tanımlanan bir bükülme dönüşümünü bu [`GraphicsPath`](../) öğesine uygular.
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| destPoints | PointF[] | Bir diziPointF tarafından tanımlanan dikdörtgenin bir paralelkenarı tanımlayan yapılar*srcRect* dönüştürülür. Dizi, üç veya dört eleman içerebilir. Dizi üç öğe içeriyorsa, paralelkenarın sağ alt köşesi ilk üç nokta tarafından belirtilir. |
-| srcRect | RectangleF | ARectangleF tarafından tanımlanan paralelkenara dönüştürülen dikdörtgeni temsil eden*destPoints* . |
+| destPoints | PointF[] | srcRect tarafından tanımlanan dikdörtgenin dönüştürüleceği bir paralelkenarı tanımlayan PointF yapıların bir dizisi. Dizi üç ya da dört öğe içerebilir. Dizi üç öğe içeriyorsa, paralelkenarın sağ‑alt köşesi ilk üç nokta ile ima edilir. |
+| srcRect | RectangleF | destPoints tarafından tanımlanan paralelkenara dönüştürülen dikdörtgeni temsil eden bir RectangleF. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Warp(PointF[], RectangleF, Matrix) {#warp_1}
 
-Buna bir dikdörtgen ve bir paralelkenar ile tanımlanan bir çarpıtma dönüşümü uygular.[`GraphicsPath`](../../graphicspath).
+Bir dikdörtgen ve paralelkenar tarafından tanımlanan bir bükülme dönüşümünü bu [`GraphicsPath`](../) öğesine uygular.
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| destPoints | PointF[] | Bir diziPointF tarafından tanımlanan dikdörtgenin bir paralelkenarı tanımlayan yapılar*srcRect* dönüştürülür. Dizi, üç veya dört eleman içerebilir. Dizi üç öğe içeriyorsa, paralelkenarın sağ alt köşesi ilk üç nokta tarafından belirtilir. |
-| srcRect | RectangleF | ARectangleF tarafından tanımlanan paralelkenara dönüştürülen dikdörtgeni temsil eden*destPoints* . |
-| matrix | Matrix | A[`Matrix`](../../matrix) bu, yola uygulanacak bir geometrik dönüşümü belirtir. |
+| destPoints | PointF[] | srcRect tarafından tanımlanan dikdörtgenin dönüştürüleceği bir paralelkenarı tanımlayan PointF yapıların bir dizisi. Dizi üç ya da dört öğe içerebilir. Dizi üç öğe içeriyorsa, paralelkenarın sağ‑alt köşesi ilk üç nokta ile ima edilir. |
+| srcRect | RectangleF | destPoints tarafından tanımlanan paralelkenara dönüştürülen dikdörtgeni temsil eden bir RectangleF. |
+| matrix | Matrix | Yola uygulanacak geometrik bir dönüşümü belirten bir [`Matrix`](../../matrix/). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Warp(PointF[], RectangleF, Matrix, WarpMode) {#warp_2}
 
-Buna bir dikdörtgen ve bir paralelkenar ile tanımlanan bir çarpıtma dönüşümü uygular.[`GraphicsPath`](../../graphicspath).
+Bir dikdörtgen ve paralelkenar tarafından tanımlanan bir bükülme dönüşümünü bu [`GraphicsPath`](../) öğesine uygular.
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMode warpMode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| destPoints | PointF[] | Bir diziPointF tarafından tanımlanan dikdörtgenin bir paralelkenarı tanımlayan yapılar*srcRect* dönüştürülür. Dizi, üç veya dört öğe içerebilir. Dizi üç öğe içeriyorsa, paralelkenarın sağ alt köşesi ilk üç nokta tarafından belirtilir. |
-| srcRect | RectangleF | ARectangleF tarafından tanımlanan paralelkenara dönüştürülen dikdörtgeni temsil eden*destPoints* . |
-| matrix | Matrix | A[`Matrix`](../../matrix) bu, yola uygulanacak bir geometrik dönüşümü belirtir. |
-| warpMode | WarpMode | A[`WarpMode`](../../warpmode) Bu çarpıtma işleminin perspektif mi yoksa çift doğrusal mod mu kullandığını belirten numaralandırma. |
+| destPoints | PointF[] | srcRect tarafından tanımlanan dikdörtgenin dönüştürüleceği bir paralelkenarı tanımlayan PointF yapıların bir dizisi. Dizi üç ya da dört öğe içerebilir. Dizi üç öğe içeriyorsa, paralelkenarın sağ‑alt köşesi ilk üç nokta ile ima edilir. |
+| srcRect | RectangleF | destPoints tarafından tanımlanan paralelkenara dönüştürülen dikdörtgeni temsil eden bir RectangleF. |
+| matrix | Matrix | Yola uygulanacak geometrik bir dönüşümü belirten bir [`Matrix`](../../matrix/). |
+| warpMode | WarpMode | Bu bükülme işleminin perspektif mi yoksa bilinear mod mu kullandığını belirten bir [`WarpMode`](../../warpmode/) enumarasyonu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* enum [WarpMode](../../warpmode)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* enum [WarpMode](../../warpmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Warp(PointF[], RectangleF, Matrix, WarpMode, float) {#warp_3}
 
-Buna bir dikdörtgen ve bir paralelkenar ile tanımlanan bir çarpıtma dönüşümü uygular.[`GraphicsPath`](../../graphicspath).
+Bir dikdörtgen ve paralelkenar tarafından tanımlanan bir bükülme dönüşümünü bu [`GraphicsPath`](../) öğesine uygular.
 
 ```csharp
 public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMode warpMode, 
     float flatness)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| destPoints | PointF[] | Bir diziPointF tarafından tanımlanan dikdörtgenin bir paralelkenarı tanımlayan yapılar*srcRect* dönüştürülür. Dizi, üç veya dört öğe içerebilir. Dizi üç öğe içeriyorsa, paralelkenarın sağ alt köşesi ilk üç nokta tarafından belirtilir. |
-| srcRect | RectangleF | ARectangleF tarafından tanımlanan paralelkenara dönüştürülen dikdörtgeni temsil eden*destPoints* . |
-| matrix | Matrix | A[`Matrix`](../../matrix) bu, yola uygulanacak bir geometrik dönüşümü belirtir. |
-| warpMode | WarpMode | A[`WarpMode`](../../warpmode) Bu çarpıtma işleminin perspektif mi yoksa çift doğrusal mod mu kullandığını belirten numaralandırma. |
-| flatness | Single | Ortaya çıkan yolun ne kadar düz olduğunu belirten 0 ile 1 arasında bir değer. Daha fazla bilgi için bkz.[`Flatten`](../flatten) yöntemler. |
+| destPoints | PointF[] | srcRect tarafından tanımlanan dikdörtgenin dönüştürüleceği bir paralelkenarı tanımlayan PointF yapıların bir dizisi. Dizi üç ya da dört öğe içerebilir. Dizi üç öğe içeriyorsa, paralelkenarın sağ‑alt köşesi ilk üç nokta ile ima edilir. |
+| srcRect | RectangleF | destPoints tarafından tanımlanan paralelkenara dönüştürülen dikdörtgeni temsil eden bir RectangleF. |
+| matrix | Matrix | Yola uygulanacak geometrik bir dönüşümü belirten bir [`Matrix`](../../matrix/). |
+| warpMode | WarpMode | Bu bükülme işleminin perspektif mi yoksa bilinear mod mu kullandığını belirten bir [`WarpMode`](../../warpmode/) enumarasyonu. |
+| flatness | Single | 0 ile 1 arasında bir değer, ortaya çıkan yolun ne kadar düz olduğunu belirtir. Daha fazla bilgi için [`Flatten`](../flatten/) yöntemlerine bakın. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* enum [WarpMode](../../warpmode)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* enum [WarpMode](../../warpmode/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

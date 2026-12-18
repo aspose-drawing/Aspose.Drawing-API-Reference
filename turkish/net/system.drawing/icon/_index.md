@@ -1,57 +1,57 @@
 ---
-title: Icon
-second_title: Aspose.Drawing for .NET API Referansı
-description: Bir nesneyi temsil etmek için kullanılan küçük bir bitmap görüntüsü olan bir Windows simgesini temsil eder. Boyutları sistem tarafından belirlense de simgeler saydam bitmapler olarak düşünülebilir.
+title: "Sınıf Icon"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Icon sınıfı. Bir nesneyi temsil etmek için kullanılan küçük bir bitmap görüntüsü olan Windows simgesini temsil eder. Simge, boyutu sistem tarafından belirlense de şeffaf bitmapler gibi düşünülebilir."
 type: docs
-weight: 570
+weight: 560
 url: /tr/net/system.drawing/icon/
 ---
 ## Icon class
 
-Bir nesneyi temsil etmek için kullanılan küçük bir bitmap görüntüsü olan bir Windows simgesini temsil eder. Boyutları sistem tarafından belirlense de simgeler saydam bitmapler olarak düşünülebilir.
+Bir Windows simgesini temsil eder; bu, bir nesneyi temsil etmek için kullanılan küçük bir bitmap görüntüsüdür. Simgeler, boyutları sistem tarafından belirlense de, şeffaf bitmapler olarak düşünülebilir.
 
 ```csharp
 public sealed class Icon : ICloneable, IDisposable, ISerializable
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Icon](icon#constructor_2)(Stream) | Yeni bir örneğini başlatır[`Icon`](../icon) belirtilen veri akışından sınıf. |
-| [Icon](icon#constructor_5)(string) | Yeni bir örneğini başlatır[`Icon`](../icon) belirtilen dosya adından sınıf. |
-| [Icon](icon#constructor_1)(Icon, Size) | Yeni bir örneğini başlatır[`Icon`](../icon) sınıfı ve istenen boyutla eşleşen simge sürümünü bulmaya çalışır. |
-| [Icon](icon#constructor_4)(Stream, Size) | Yeni bir örneğini başlatır[`Icon`](../icon) belirtilen akıştan belirtilen boyuttaki sınıf. |
-| [Icon](icon#constructor_7)(string, Size) | Yeni bir örneğini başlatır[`Icon`](../icon) belirtilen dosyadan belirtilen boyuttaki sınıf. |
-| [Icon](icon#constructor_8)(Type, string) | Yeni bir örneğini başlatır[`Icon`](../icon) belirtilen derlemedeki bir kaynaktan sınıf. |
-| [Icon](icon#constructor)(Icon, int, int) | Yeni bir örneğini başlatır[`Icon`](../icon) sınıfı ve istenen boyutla eşleşen simgenin bir sürümünü bulmaya çalışır.. |
-| [Icon](icon#constructor_3)(Stream, int, int) | Yeni bir örneğini başlatır[`Icon`](../icon) belirtilen veri akışından ve belirtilen genişlik ve yüksekliğe sahip sınıf. |
-| [Icon](icon#constructor_6)(string, int, int) | Yeni bir örneğini başlatır[`Icon`](../icon) belirtilen dosyadan belirtilen genişlik ve yüksekliğe sahip sınıf. |
+| [Icon](icon/#constructor_2)(Stream) | Belirtilen veri akışından `Icon` sınıfının yeni bir örneğini başlatır. |
+| [Icon](icon/#constructor_5)(string) | Belirtilen dosya adından `Icon` sınıfının yeni bir örneğini başlatır. |
+| [Icon](icon/#constructor_1)(Icon, Size) | `Icon` sınıfının yeni bir örneğini başlatır ve istenen boyuta uyan bir simge sürümünü bulmaya çalışır. |
+| [Icon](icon/#constructor_4)(Stream, Size) | Belirtilen akıştan belirtilen boyutta `Icon` sınıfının yeni bir örneğini başlatır. |
+| [Icon](icon/#constructor_7)(string, Size) | Belirtilen dosyadan belirtilen boyutta `Icon` sınıfının yeni bir örneğini başlatır. |
+| [Icon](icon/#constructor_8)(Type, string) | Belirtilen derlemedeki bir kaynaktan `Icon` sınıfının yeni bir örneğini başlatır. |
+| [Icon](icon/#constructor)(Icon, int, int) | `Icon` sınıfının yeni bir örneğini başlatır ve istenen boyuta uyan bir simge sürümünü bulmaya çalışır.. |
+| [Icon](icon/#constructor_3)(Stream, int, int) | Belirtilen veri akışından ve belirtilen genişlik ve yükseklik ile `Icon` sınıfının yeni bir örneğini başlatır. |
+| [Icon](icon/#constructor_6)(string, int, int) | Belirtilen dosyadan belirtilen genişlik ve yükseklik ile `Icon` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Handle](../../system.drawing/icon/handle) { get; } | Bunun için tutamacı alırIcon . Bu, tanıtıcının bir kopyası değildir; serbest bırakmayın. |
-| [Height](../../system.drawing/icon/height) { get; } | Bunun yüksekliğini alırIcon . |
-| [Size](../../system.drawing/icon/size) { get; } | Bunun boyutunu alırIcon . |
-| [Width](../../system.drawing/icon/width) { get; } | Bunun genişliğini alırIcon . |
+| [Handle](../../system.drawing/icon/handle/) { get; } | Bu Icon için tutamağı alır. Bu, tutamağın bir kopyası değildir; serbest bırakmayın. |
+| [Height](../../system.drawing/icon/height/) { get; } | Bu Icon'un yüksekliğini alır. |
+| [Size](../../system.drawing/icon/size/) { get; } | Bu Icon'un boyutunu alır. |
+| [Width](../../system.drawing/icon/width/) { get; } | Bu Icon'un genişliğini alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [ExtractAssociatedIcon](../../system.drawing/icon/extractassociatedicon)(string) | Belirtilen dosyada bulunan bir görüntünün simge temsilini döndürür. |
-| static [FromHandle](../../system.drawing/icon/fromhandle)(IntPtr) | Bir GDI+ oluştururIcon belirtilen Windows tanıtıcısından bir simgeye (HICON). |
-| [Clone](../../system.drawing/icon/clone)() | KlonlarIcon , yinelenen bir görüntü oluşturma. |
-| [Dispose](../../system.drawing/icon/dispose)() | Yönetilmeyen kaynakları serbest bırakma, serbest bırakma veya sıfırlama ile ilişkili uygulama tanımlı görevleri gerçekleştirir. |
-| [Save](../../system.drawing/icon/save)(Stream) | Bunu kaydederIcon belirtilen çıktıyaStream . |
-| [ToBitmap](../../system.drawing/icon/tobitmap)() | Bunu dönüştürürIcon bir GDI+'aBitmap . |
-| override [ToString](../../system.drawing/icon/tostring)() | Aşağıdakileri açıklayan, insan tarafından okunabilir bir dize alır.Icon . |
+| static [ExtractAssociatedIcon](../../system.drawing/icon/extractassociatedicon/)(string) | Belirtilen dosyada bulunan bir görüntünün simge temsili döndürür. |
+| static [FromHandle](../../system.drawing/icon/fromhandle/)(IntPtr) | Belirtilen Windows tutamacından bir simge (HICON) oluşturmak için GDI+ Icon oluşturur. |
+| [Clone](../../system.drawing/icon/clone/)() | Icon'u klonlar, bir kopya görüntü oluşturur. |
+| [Dispose](../../system.drawing/icon/dispose/)() | Yönetilmeyen kaynakların serbest bırakılması, bırakılması veya sıfırlanmasıyla ilgili uygulama tanımlı görevleri yürütür. |
+| [Save](../../system.drawing/icon/save/)(Stream) | Bu Icon'u belirtilen çıktı Stream'ine kaydeder. |
+| [ToBitmap](../../system.drawing/icon/tobitmap/)() | Bu Icon'u GDI+ Bitmap'e dönüştürür. |
+| override [ToString](../../system.drawing/icon/tostring/)() | Icon'u tanımlayan insan tarafından okunabilir bir dize alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing](../../system.drawing)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

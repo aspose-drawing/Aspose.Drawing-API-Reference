@@ -1,52 +1,52 @@
 ---
-title: ImageFormat
-second_title: Aspose.Drawing for .NET API Referansı
-description: Görüntünün dosya biçimini belirtir. Devralınamaz.
+title: "Sınıf ImageFormat"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Imaging.ImageFormat sınıfı. Görüntünün dosya biçimini belirtir. Kalıtılamaz"
 type: docs
-weight: 770
+weight: 760
 url: /tr/net/system.drawing.imaging/imageformat/
 ---
 ## ImageFormat class
 
-Görüntünün dosya biçimini belirtir. Devralınamaz.
+Görselin dosya formatını belirtir. Kalıtılamaz.
 
 ```csharp
 public sealed class ImageFormat
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [ImageFormat](imageformat)(Guid) | Yeni bir örneğini başlatır[`ImageFormat`](../imageformat) belirtilenleri kullanarak sınıfGuid yapı. |
+| [ImageFormat](imageformat/)(Guid) | Belirtilen Guid yapısını kullanarak `ImageFormat` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| static [Bmp](../../system.drawing.imaging/imageformat/bmp) { get; } | Bitmap (BMP) görüntü biçimini alır. |
-| static [Emf](../../system.drawing.imaging/imageformat/emf) { get; } | Gelişmiş meta dosyası (EMF) görüntü biçimini alır. |
-| static [Exif](../../system.drawing.imaging/imageformat/exif) { get; } | Değiştirilebilir Görüntü Dosyası (EXIF) biçimini alır. |
-| static [Gif](../../system.drawing.imaging/imageformat/gif) { get; } | Grafik Değişim Biçimi (GIF) görüntü biçimini alır. |
-| static [Icon](../../system.drawing.imaging/imageformat/icon) { get; } | Windows simge görüntü biçimini alır. |
-| static [Jpeg](../../system.drawing.imaging/imageformat/jpeg) { get; } | Joint Photographic Experts Group (JPEG) görüntü biçimini alır. |
-| static [MemoryBmp](../../system.drawing.imaging/imageformat/memorybmp) { get; } | Bir bellek bit eşlem görüntü biçimi alır. |
-| static [Png](../../system.drawing.imaging/imageformat/png) { get; } | W3C Taşınabilir Ağ Grafikleri (PNG) görüntü biçimini alır. |
-| static [Tiff](../../system.drawing.imaging/imageformat/tiff) { get; } | Etiketli Görüntü Dosyası Biçimi (TIFF) görüntü biçimini alır. |
-| static [Wmf](../../system.drawing.imaging/imageformat/wmf) { get; } | Windows meta dosyası (WMF) görüntü biçimini alır. |
-| [Guid](../../system.drawing.imaging/imageformat/guid) { get; } | GuidBunu temsil eden yapıImageFormat nesne. |
+| static [Bmp](../../system.drawing.imaging/imageformat/bmp/) { get; } | Bitmap (BMP) görüntü formatını alır. |
+| static [Emf](../../system.drawing.imaging/imageformat/emf/) { get; } | Geliştirilmiş metafile (EMF) görüntü formatını alır. |
+| static [Exif](../../system.drawing.imaging/imageformat/exif/) { get; } | Değiştirilebilir Görüntü Dosyası (EXIF) formatını alır. |
+| static [Gif](../../system.drawing.imaging/imageformat/gif/) { get; } | Graphics Interchange Format (GIF) görüntü formatını alır. |
+| static [Icon](../../system.drawing.imaging/imageformat/icon/) { get; } | Windows simgesi görüntü formatını alır. |
+| static [Jpeg](../../system.drawing.imaging/imageformat/jpeg/) { get; } | Joint Photographic Experts Group (JPEG) görüntü formatını alır. |
+| static [MemoryBmp](../../system.drawing.imaging/imageformat/memorybmp/) { get; } | Bellek bitmap görüntü formatını alır. |
+| static [Png](../../system.drawing.imaging/imageformat/png/) { get; } | W3C Portable Network Graphics (PNG) görüntü formatını alır. |
+| static [Tiff](../../system.drawing.imaging/imageformat/tiff/) { get; } | Etiketlenmiş Görüntü Dosyası Formatı (TIFF) görüntü formatını alır. |
+| static [Wmf](../../system.drawing.imaging/imageformat/wmf/) { get; } | Windows metafile (WMF) görüntü formatını alır. |
+| [Guid](../../system.drawing.imaging/imageformat/guid/) { get; } | Bu ImageFormat nesnesini temsil eden bir Guid yapısı alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| override [Equals](../../system.drawing.imaging/imageformat/equals)(object) | Belirtilen nesnenin bir nesne olup olmadığını gösteren bir değer döndürür.ImageFormat buna eşdeğer olan nesneImageFormat nesne. |
-| override [GetHashCode](../../system.drawing.imaging/imageformat/gethashcode)() | Bu nesneyi temsil eden bir karma kod değeri döndürür. |
-| override [ToString](../../system.drawing.imaging/imageformat/tostring)() | Bunu dönüştürürImageFormat insan tarafından okunabilir bir dizeye nesne. |
+| override [Equals](../../system.drawing.imaging/imageformat/equals/)(object) | Belirtilen nesnenin bu ImageFormat nesnesine eşdeğer bir ImageFormat nesnesi olup olmadığını gösteren bir değer döndürür. |
+| override [GetHashCode](../../system.drawing.imaging/imageformat/gethashcode/)() | Bu nesneyi temsil eden bir karma kod değeri döndürür. |
+| override [ToString](../../system.drawing.imaging/imageformat/tostring/)() | Bu ImageFormat nesnesini insan tarafından okunabilir bir dizeye dönüştürür. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing.Imaging](../../system.drawing.imaging)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

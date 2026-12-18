@@ -1,65 +1,65 @@
 ---
-title: Matrix
-second_title: Aspose.Drawing for .NET API Referansı
-description: Geometrik bir dönüşümü temsil eden 3e 3 afin matrisi kapsüller. Bu sınıf devralınamaz.
+title: "Class Matrix"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Drawing2D.Matrix class. Geometrik bir dönüşümü temsil eden 3x3 affine matrisini kapsüller. Bu sınıf kalıtılamaz."
 type: docs
 weight: 360
 url: /tr/net/system.drawing.drawing2d/matrix/
 ---
 ## Matrix class
 
-Geometrik bir dönüşümü temsil eden 3'e 3 afin matrisi kapsüller. Bu sınıf devralınamaz.
+Geometrik bir dönüşümü temsil eden 3x3 affine matrisini kapsüller. Bu sınıf kalıtılamaz.
 
 ```csharp
 public sealed class Matrix : IDisposable
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Matrix](matrix#constructor)() | Kimlik matrisi olarak Matrix sınıfının yeni bir örneğini başlatır. |
-| [Matrix](matrix#constructor_2)(Rectangle, Point[]) | Yeni bir örneğini başlatır[`Matrix`](../matrix) belirtilen dikdörtgen ve nokta dizisi tarafından tanımlanan geometrik dönüşüme sınıf. |
-| [Matrix](matrix#constructor_3)(RectangleF, PointF[]) | Yeni bir örneğini başlatır[`Matrix`](../matrix) belirtilen dikdörtgen ve nokta dizisi tarafından tanımlanan geometrik dönüşüme sınıf. |
-| [Matrix](matrix#constructor_1)(float, float, float, float, float, float) | Belirtilen öğelerle Matrix sınıfının yeni bir örneğini başlatır. |
+| [Matrix](matrix/#constructor)() | Matrix sınıfının yeni bir örneğini birim matris olarak başlatır. |
+| [Matrix](matrix/#constructor_2)(Rectangle, Point[]) | Belirtilen dikdörtgen ve nokta dizisi tarafından tanımlanan geometrik dönüşümle `Matrix` sınıfının yeni bir örneğini başlatır. |
+| [Matrix](matrix/#constructor_3)(RectangleF, PointF[]) | Belirtilen dikdörtgen ve nokta dizisi tarafından tanımlanan geometrik dönüşümle `Matrix` sınıfının yeni bir örneğini başlatır. |
+| [Matrix](matrix/#constructor_1)(float, float, float, float, float, float) | Matrix sınıfının yeni bir örneğini belirtilen öğelerle başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Elements](../../system.drawing.drawing2d/matrix/elements) { get; } | Bu Matrisin öğelerini temsil eden bir dizi kayan nokta değeri alır. |
-| [IsIdentity](../../system.drawing.drawing2d/matrix/isidentity) { get; } | Bu Matrisin kimlik matrisi olup olmadığını gösteren bir değer alır. |
-| [IsInvertible](../../system.drawing.drawing2d/matrix/isinvertible) { get; } | Bu Matrix'in ters çevrilebilir olup olmadığını gösteren bir değer alır. |
-| [OffsetX](../../system.drawing.drawing2d/matrix/offsetx) { get; } | Bu Matrix'in x çeviri değerini (dx değeri veya üçüncü satır ve ilk sütundaki öğe) alır. |
-| [OffsetY](../../system.drawing.drawing2d/matrix/offsety) { get; } | y çeviri değerini alır (`ölmek` değeri veya bu Matrix'in üçüncü satırındaki ve ikinci sütunundaki öğe). |
+| [Elements](../../system.drawing.drawing2d/matrix/elements/) { get; } | Bu Matrix'in öğelerini temsil eden kayan nokta değerlerinden oluşan bir dizi alır. |
+| [IsIdentity](../../system.drawing.drawing2d/matrix/isidentity/) { get; } | Bu Matrix'in birim matris olup olmadığını gösteren bir değer alır. |
+| [IsInvertible](../../system.drawing.drawing2d/matrix/isinvertible/) { get; } | Bu Matrix'in terslenebilir olup olmadığını gösteren bir değer alır. |
+| [OffsetX](../../system.drawing.drawing2d/matrix/offsetx/) { get; } | Bu Matrix'in x çeviri değerini (dx değeri veya üçüncü satırın birinci sütunundaki öğeyi) alır. |
+| [OffsetY](../../system.drawing.drawing2d/matrix/offsety/) { get; } | Bu Matrix'in y çeviri değerini (`dy` değeri veya üçüncü satırın ikinci sütunundaki öğeyi) alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/matrix/clone)() | Bu Matrix'in tam bir kopyasını oluşturur. |
-| [Dispose](../../system.drawing.drawing2d/matrix/dispose)() | Bu Matrix tarafından kullanılan tüm kaynakları serbest bırakır. |
-| [Invert](../../system.drawing.drawing2d/matrix/invert)() | Tersine çevrilebilirse, bu Matrisi tersine çevirir. |
-| [Multiply](../../system.drawing.drawing2d/matrix/multiply#multiply)(Matrix) | Bunu çarparMatrix belirtilen matris tarafından*matrix* parametre, belirtilenin başına eklenerekMatrix . |
-| [Multiply](../../system.drawing.drawing2d/matrix/multiply#multiply_1)(Matrix, MatrixOrder) | Bunu çarparMatrix belirtilen matris tarafından*matrix* parametresi, ve içinde belirtilen sırada*order* parametre. |
-| [Reset](../../system.drawing.drawing2d/matrix/reset)() | Bunu sıfırlarMatrixkimlik matrisinin öğelerine sahip olmak için. |
-| [Rotate](../../system.drawing.drawing2d/matrix/rotate#rotate)(float) | Bunun başına ekleMatrix orijin etrafında ve belirtilen açıyla saat yönünde dönüş. |
-| [Rotate](../../system.drawing.drawing2d/matrix/rotate#rotate_1)(float, MatrixOrder) | Bunun için orijin (sıfır x ve y koordinatları) etrafında açı parametresinde belirtilen bir miktarın saat yönünde dönüşünü uygularMatrix . |
-| [RotateAt](../../system.drawing.drawing2d/matrix/rotateat#rotateat)(float, PointF) | Bu Matrise, nokta parametresinde belirtilen nokta etrafında ve dönüşün başına eklenerek saat yönünde bir dönüş uygular. |
-| [RotateAt](../../system.drawing.drawing2d/matrix/rotateat#rotateat_1)(float, PointF, MatrixOrder) | Bu Matrix'e belirtilen sırada belirtilen nokta etrafında saat yönünde bir dönüş uygular. |
-| [Scale](../../system.drawing.drawing2d/matrix/scale#scale)(float, float) | Ölçek vektörünü başa ekleyerek belirtilen ölçek vektörünü bu Matrise uygular. |
-| [Scale](../../system.drawing.drawing2d/matrix/scale#scale_1)(float, float, MatrixOrder) | Belirtilen ölçek vektörünü (scaleX ve scaleY) belirtilen sırayı kullanarak bu Matrise uygular. |
-| [Shear](../../system.drawing.drawing2d/matrix/shear#shear)(float, float) | Kayma dönüşümünü başına ekleyerek belirtilen kesme vektörünü bu Matrise uygular. |
-| [Shear](../../system.drawing.drawing2d/matrix/shear#shear_1)(float, float, MatrixOrder) | Belirtilen kesme vektörünü bu Matrix'e belirtilen sırada uygular. |
-| [TransformPoints](../../system.drawing.drawing2d/matrix/transformpoints#transformpoints)(PointF[]) | Bununla temsil edilen geometrik dönüşümü uygular.Matrix belirli bir nokta dizisine. |
-| [TransformPoints](../../system.drawing.drawing2d/matrix/transformpoints#transformpoints_1)(Point[]) | Bununla temsil edilen geometrik dönüşümü uygular.Matrix belirli bir nokta dizisine. |
-| [TransformVectors](../../system.drawing.drawing2d/matrix/transformvectors)(PointF[]) | Bir dizideki her vektörü matrisle çarpar. Bu matrisin (üçüncü satır) çeviri öğeleri yok sayılır. |
-| [Translate](../../system.drawing.drawing2d/matrix/translate#translate)(float, float) | Belirtilen çeviri vektörünü (offsetX ve offsetY), çeviri vektörünü başa ekleyerek bu Matrise uygular. |
-| [Translate](../../system.drawing.drawing2d/matrix/translate#translate_1)(float, float, MatrixOrder) | Belirtilen çeviri vektörünü belirtilen sırayla bu Matrix'e uygular. |
+| [Clone](../../system.drawing.drawing2d/matrix/clone/)() | Bu Matrix'in tam bir kopyasını oluşturur. |
+| [Dispose](../../system.drawing.drawing2d/matrix/dispose/)() | Bu Matrix tarafından kullanılan tüm kaynakları serbest bırakır. |
+| [Invert](../../system.drawing.drawing2d/matrix/invert/)() | Bu Matrix'i, eğer terslenebilir ise, tersine çevirir. |
+| [Multiply](../../system.drawing.drawing2d/matrix/multiply/#multiply)(Matrix) | Bu Matrix'i, *matrix* parametresinde belirtilen matrisle, belirtilen Matrix'i ön ekleyerek çarpar. |
+| [Multiply](../../system.drawing.drawing2d/matrix/multiply/#multiply_1)(Matrix, MatrixOrder) | Bu Matrix'i, *matrix* parametresinde belirtilen matrisle ve *order* parametresinde belirtilen sırayla çarpar. |
+| [Reset](../../system.drawing.drawing2d/matrix/reset/)() | Bu Matrix'i birim matrisin elemanlarına sıfırlar. |
+| [Rotate](../../system.drawing.drawing2d/matrix/rotate/#rotate)(float) | Bu Matrix'e, orijinin etrafında ve belirtilen açıyla saat yönünde bir döndürme ekler. |
+| [Rotate](../../system.drawing.drawing2d/matrix/rotate/#rotate_1)(float, MatrixOrder) | Bu Matrix için, açı parametresinde belirtilen miktarda, orijinin (sıfır x ve y koordinatları) etrafında saat yönünde bir döndürme uygular. |
+| [RotateAt](../../system.drawing.drawing2d/matrix/rotateat/#rotateat)(float, PointF) | Point parametresinde belirtilen nokta etrafında, bu Matrix'e saat yönünde bir döndürme uygular ve döndürmeyi ön ekleyerek gerçekleştirir. |
+| [RotateAt](../../system.drawing.drawing2d/matrix/rotateat/#rotateat_1)(float, PointF, MatrixOrder) | Belirtilen nokta etrafında saat yönünde bir döndürmeyi bu Matrix'e belirtilen sırada uygular. |
+| [Scale](../../system.drawing.drawing2d/matrix/scale/#scale)(float, float) | Belirtilen ölçek vektörünü bu Matrix'e, ölçek vektörünü ön ekleyerek uygular. |
+| [Scale](../../system.drawing.drawing2d/matrix/scale/#scale_1)(float, float, MatrixOrder) | Belirtilen ölçek vektörünü (scaleX ve scaleY) bu Matrix'e belirtilen sırayı kullanarak uygular. |
+| [Shear](../../system.drawing.drawing2d/matrix/shear/#shear)(float, float) | Belirtilen kayma vektörünü bu Matrix'e, kayma dönüşümünü ön ekleyerek uygular. |
+| [Shear](../../system.drawing.drawing2d/matrix/shear/#shear_1)(float, float, MatrixOrder) | Belirtilen kayma vektörünü bu Matrix'e belirtilen sırada uygular. |
+| [TransformPoints](../../system.drawing.drawing2d/matrix/transformpoints/#transformpoints)(PointF[]) | Bu Matrix tarafından temsil edilen geometrik dönüşümü belirtilen nokta dizisine uygular. |
+| [TransformPoints](../../system.drawing.drawing2d/matrix/transformpoints/#transformpoints_1)(Point[]) | Bu Matrix tarafından temsil edilen geometrik dönüşümü belirtilen nokta dizisine uygular. |
+| [TransformVectors](../../system.drawing.drawing2d/matrix/transformvectors/)(PointF[]) | Bir dizideki her vektörü matrisle çarpar. Bu matrisin kaydırma öğeleri (üçüncü satır) göz ardı edilir. |
+| [Translate](../../system.drawing.drawing2d/matrix/translate/#translate)(float, float) | Belirtilen çeviri vektörünü (offsetX ve offsetY) bu Matrix'e, çeviri vektörünü ön ekleyerek uygular. |
+| [Translate](../../system.drawing.drawing2d/matrix/translate/#translate_1)(float, float, MatrixOrder) | Belirtilen çeviri vektörünü bu Matrix'e belirtilen sırada uygular. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

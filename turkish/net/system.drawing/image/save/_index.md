@@ -1,119 +1,119 @@
 ---
-title: Save
-second_title: Aspose.Drawing for .NET API Referansı
-description: Bunu kaydederImagebelirtilen dosyaya veya akışa.
+title: "Image.Save"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Image yöntemi. Bu Image'i belirtilen dosyaya veya akışa kaydeder"
 type: docs
 weight: 260
 url: /tr/net/system.drawing/image/save/
 ---
 ## Save(string) {#save_2}
 
-Bunu kaydederImagebelirtilen dosyaya veya akışa.
+Bu Görüntüyü belirtilen dosyaya veya akışa kaydeder.
 
 ```csharp
 public void Save(string filename)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | Bunun kaydedileceği dosyanın adını içeren bir dizeImage . |
+| filename | String | Bu Image'i kaydetmek için kullanılacak dosyanın adını içeren bir dize. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* ad alanı [System.Drawing](../../image)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(string, ImageFormat) {#save_4}
 
-Bunu kaydederImage belirtilen dosyaya belirtilen biçimde.
+Bu Görüntüyü belirtilen biçimde belirtilen dosyaya kaydeder.
 
 ```csharp
 public void Save(string filename, ImageFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | Bunun kaydedileceği dosyanın adını içeren bir dizeImage. |
-| format | ImageFormat | buImageFormat bunun içinImage. |
+| filename | String | Bu Image'i kaydetmek için kullanılacak dosyanın adını içeren bir dize. |
+| biçim | ImageFormat | Bu Image için ImageFormat. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [ImageFormat](../../../system.drawing.imaging/imageformat)
-* class [Image](../../image)
-* ad alanı [System.Drawing](../../image)
-* toplantı [Aspose.Drawing](../../../)
+* class [ImageFormat](../../../system.drawing.imaging/imageformat/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(string, ImageCodecInfo, EncoderParameters) {#save_3}
 
-Bunu kaydederImage belirtilen kodlayıcı ve görüntü kodlayıcı parametreleriyle belirtilen dosyaya.
+Bu Görüntüyü belirtilen dosyaya, belirtilen kodlayıcı ve görüntü‑kodlayıcı parametreleriyle kaydeder.
 
 ```csharp
 public void Save(string filename, ImageCodecInfo encoder, EncoderParameters encoderParams)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | Bunun kaydedileceği dosyanın adını içeren bir dizeImage. |
-| encoder | ImageCodecInfo | buImageCodecInfo bunun içinImage. |
-| encoderParams | EncoderParameters | BirEncoderParameters bunun için kullanmakImage. |
+| filename | String | Bu Image'i kaydetmek için kullanılacak dosyanın adını içeren bir dize. |
+| encoder | ImageCodecInfo | Bu Image için ImageCodecInfo. |
+| encoderParams | EncoderParameters | Bu Image için kullanılacak bir EncoderParameters. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo)
-* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters)
-* class [Image](../../image)
-* ad alanı [System.Drawing](../../image)
-* toplantı [Aspose.Drawing](../../../)
+* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo/)
+* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(Stream, ImageFormat) {#save_1}
 
-Bu görüntüyü belirtilen akışa belirtilen biçimde kaydeder.
+Bu görüntüyü belirtilen biçimde belirtilen akışa kaydeder.
 
 ```csharp
 public void Save(Stream stream, ImageFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | buStream görüntünün kaydedileceği yer. |
-| format | ImageFormat | BirImageFormat kaydedilen görüntünün biçimini belirtir. |
+| stream | Stream | Image'in kaydedileceği Stream. |
+| biçim | ImageFormat | Kaydedilen Image'in formatını belirten bir ImageFormat. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [ImageFormat](../../../system.drawing.imaging/imageformat)
-* class [Image](../../image)
-* ad alanı [System.Drawing](../../image)
-* toplantı [Aspose.Drawing](../../../)
+* class [ImageFormat](../../../system.drawing.imaging/imageformat/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(Stream, ImageCodecInfo, EncoderParameters) {#save}
 
-Bu görüntüyü belirtilen kodlayıcı ve görüntü kodlayıcı parametreleriyle belirtilen akışa kaydeder.
+Bu görüntüyü belirtilen akışa, belirtilen kodlayıcı ve görüntü kodlayıcı parametreleriyle kaydeder.
 
 ```csharp
 public void Save(Stream stream, ImageCodecInfo encoder, EncoderParameters encoderParams)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | buStream görüntünün kaydedileceği yer. |
-| encoder | ImageCodecInfo | buImageCodecInfo bunun içinImage. |
-| encoderParams | EncoderParameters | BirEncoderParameters görüntü kodlayıcı tarafından kullanılan parametreleri belirtir. |
+| stream | Stream | Image'in kaydedileceği Stream. |
+| encoder | ImageCodecInfo | Bu Image için ImageCodecInfo. |
+| encoderParams | EncoderParameters | Image kodlayıcı tarafından kullanılan parametreleri belirten bir EncoderParameters. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo)
-* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters)
-* class [Image](../../image)
-* ad alanı [System.Drawing](../../image)
-* toplantı [Aspose.Drawing](../../../)
+* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo/)
+* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

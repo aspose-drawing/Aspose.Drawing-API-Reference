@@ -1,48 +1,48 @@
 ---
-title: CustomLineCap
-second_title: Aspose.Drawing for .NET API Referansı
-description: Kullanıcı tanımlı özel bir satır üst sınırını içine alır.
+title: "Sınıf CustomLineCap"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Drawing2D.CustomLineCap sınıfı. Özel bir kullanıcı tanımlı çizgi ucunu kapsüller"
 type: docs
 weight: 200
 url: /tr/net/system.drawing.drawing2d/customlinecap/
 ---
 ## CustomLineCap class
 
-Kullanıcı tanımlı özel bir satır üst sınırını içine alır.
+Özel kullanıcı tanımlı bir çizgi ucunu kapsüller.
 
 ```csharp
 public class CustomLineCap : ICloneable, IDisposable
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [CustomLineCap](customlinecap#constructor)(GraphicsPath, GraphicsPath) | Yeni bir örneğini başlatır[`CustomLineCap`](../customlinecap) belirtilen anahat ve fill. ile sınıf |
-| [CustomLineCap](customlinecap#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Yeni bir örneğini başlatır[`CustomLineCap`](../customlinecap) Mevcut belirtilen sınıfından sınıfLineCap belirtilen anahat ve fill. ile numaralandırma |
-| [CustomLineCap](customlinecap#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Yeni bir örneğini başlatır[`CustomLineCap`](../customlinecap) Mevcut belirtilen sınıfından sınıfLineCap belirtilen anahat, dolgu ve iç metinle numaralandırma. |
+| [CustomLineCap](customlinecap/#constructor)(GraphicsPath, GraphicsPath) | Belirtilen dış hat ve dolgu ile `CustomLineCap` sınıfının yeni bir örneğini başlatır. |
+| [CustomLineCap](customlinecap/#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Belirtilen mevcut LineCap sayımından, belirtilen dış hat ve dolgu ile `CustomLineCap` sınıfının yeni bir örneğini başlatır. |
+| [CustomLineCap](customlinecap/#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Belirtilen mevcut LineCap sayımından, belirtilen dış hat, dolgu ve iç boşluk ile `CustomLineCap` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap) { get; set; } | Alır veya ayarlarLineCap bunun üzerine numaralandırmaCustomLineCap dayanmaktadır. |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset) { get; set; } | Başlık ile çizgi arasındaki mesafeyi alır veya ayarlar. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin) { get; set; } | Alır veya ayarlarLineJoin Bunu oluşturan satırların nasıl oluşturulacağını belirleyen numaralandırmaCustomLineCap nesne birleştirildi. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale) { get; set; } | Bunun ölçekleneceği miktarı alır veya ayarlarCustomLineCap Genişliğine göre Class nesnesiPen nesne. |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Bu CustomLineCap'in dayandığı LineCap sayımını alır veya ayarlar. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Kap ile çizgi arasındaki mesafeyi alır veya ayarlar. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Bu CustomLineCap nesnesini oluşturan çizgilerin nasıl birleştirileceğini belirleyen LineJoin sayımını alır veya ayarlar. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Pen nesnesinin genişliğine göre bu CustomLineCap Sınıfı nesnesinin ölçekleneceği miktarı alır veya ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone)() | Bunun tam bir kopyasını oluştururCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose)() | Bunun kullandığı tüm kaynakları serbest bırakırCustomLineCap nesne. |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps)(out LineCap, out LineCap) | Bu özel sınırı oluşturan satırları başlatmak ve bitirmek için kullanılan büyük harfleri alır. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps)(LineCap, LineCap) | Bu özel sınırı oluşturan satırları başlatmak ve bitirmek için kullanılan büyük harfleri ayarlar. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Bu CustomLineCap'in tam bir kopyasını oluşturur. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Bu CustomLineCap nesnesi tarafından kullanılan tüm kaynakları serbest bırakır. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Bu özel kapağı oluşturan çizgileri başlatmak ve bitirmek için kullanılan kapları alır. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Bu özel kapağı oluşturan çizgileri başlatmak ve bitirmek için kullanılan kapları ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,211 +1,211 @@
 ---
-title: IsVisible
-second_title: Aspose.Drawing for .NET API Referansı
-description: BelirtilenPointF yapı bunun görünür klip bölgesi içinde yer alır.Graphics .
+title: "Graphics.IsVisible"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Graphics yöntemi. Belirtilen PointF yapısının bu Graphics nesnesinin görünür kırpma bölgesi içinde olup olmadığını gösterir."
 type: docs
 weight: 600
 url: /tr/net/system.drawing/graphics/isvisible/
 ---
 ## IsVisible(PointF) {#isvisible_5}
 
-BelirtilenPointF yapı, bunun görünür klip bölgesi içinde yer alır.Graphics .
+Belirtilen PointF yapısının bu Grafik nesnesinin görünür kırpma bölgesi içinde olup olmadığını gösterir.
 
 ```csharp
 public bool IsVisible(PointF point)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | PointF | PointF Görünürlüğü test etmek için yapı. |
+| nokta | PointF | Görünürlük testinde kullanılacak PointF yapısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`doğru` tarafından tanımlanan nokta ise*point* parametre, bunun görünür klibi zone içinde bulunurGraphics ; aksi halde,`yanlış` .
+`true` eğer *point* parametresiyle tanımlanan nokta bu Graphics nesnesinin görünür kırpma bölgesi içinde ise; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible_1}
 
-Bir koordinat çifti, bir genişlik ve bir yükseklik tarafından belirtilen dikdörtgenin, bunun görünür klip bölgesinde içerilip içerilmeyeceğini gösterir.Graphics .
+Bir çift koordinat, bir genişlik ve bir yükseklik ile belirtilen dikdörtgenin bu Grafik nesnesinin görünür kırpma bölgesi içinde olup olmadığını gösterir.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | Int32 | Görünürlüğü test etmek için dikdörtgenin sol üst köşesinin x koordinatı. |
-| y | Int32 | Görünürlüğü test etmek için dikdörtgenin sol üst köşesinin y koordinatı. |
-| width | Int32 | Görünürlüğü test etmek için dikdörtgenin genişliği. |
-| height | Int32 | Görünürlüğü test etmek için dikdörtgenin yüksekliği. |
+| x | Int32 | Görünürlük testinde kullanılacak dikdörtgenin sol üst köşesinin x koordinatı. |
+| y | Int32 | Görünürlük testinde kullanılacak dikdörtgenin sol üst köşesinin y koordinatı. |
+| genişlik | Int32 | Görünürlük testinde kullanılacak dikdörtgenin genişliği. |
+| yükseklik | Int32 | Görünürlük testinde kullanılacak dikdörtgenin yüksekliği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`doğru` tarafından tanımlanan dikdörtgen ise*x* ,*y* ,*width* , ve*height*parametreler bunun görünür klip bölgesinde bulunurGraphics ; aksi halde,`yanlış` .
+`true` eğer *x*, *y*, *width* ve *height* parametreleriyle tanımlanan dikdörtgen bu Graphics nesnesinin görünür kırpma bölgesi içinde ise; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_6}
 
-Bir tarafından belirtilen dikdörtgeninRectangle yapı, bunun görünür klip bölgesi içinde yer alır.Graphics .
+Rectangle yapısı ile belirtilen dikdörtgenin bu Grafik nesnesinin görünür kırpma bölgesi içinde olup olmadığını gösterir.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle Görünürlüğü test etmek için yapı. |
+| rect | Dikdörtgen | Görünürlük testinde kullanılacak Rectangle yapısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`doğru` tarafından belirtilen dikdörtgen ise*rect* parametre, bunun görünür klip bölgesi içinde bulunurGraphics ; aksi halde,`yanlış` .
+`true` eğer *rect* parametresiyle belirtilen dikdörtgen bu Graphics nesnesinin görünür kırpma bölgesi içinde ise; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_3}
 
-Bir koordinat çifti, bir genişlik ve bir yükseklik tarafından belirtilen dikdörtgenin, bunun görünür klip bölgesinde içerilip içerilmeyeceğini gösterir.Graphics .
+Bir çift koordinat, bir genişlik ve bir yükseklik ile belirtilen dikdörtgenin bu Grafik nesnesinin görünür kırpma bölgesi içinde olup olmadığını gösterir.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| x | Single | Görünürlüğü test etmek için dikdörtgenin sol üst köşesinin x koordinatı. |
-| y | Single | Görünürlüğü test etmek için dikdörtgenin sol üst köşesinin y koordinatı. |
-| width | Single | Görünürlüğü test etmek için dikdörtgenin genişliği. |
-| height | Single | Görünürlüğü test etmek için dikdörtgenin yüksekliği. |
+| x | Single | Görünürlük testinde kullanılacak dikdörtgenin sol üst köşesinin x koordinatı. |
+| y | Single | Görünürlük testinde kullanılacak dikdörtgenin sol üst köşesinin y koordinatı. |
+| genişlik | Single | Görünürlük testinde kullanılacak dikdörtgenin genişliği. |
+| yükseklik | Single | Görünürlük testinde kullanılacak dikdörtgenin yüksekliği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`doğru` tarafından tanımlanan dikdörtgen ise*x* ,*y* ,*width* , ve*height*parametreler bunun görünür klip bölgesinde bulunurGraphics ; aksi halde,`yanlış` .
+`true` eğer *x*, *y*, *width* ve *height* parametreleriyle tanımlanan dikdörtgen bu Graphics nesnesinin görünür kırpma bölgesi içinde ise; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_7}
 
-Bir tarafından belirtilen dikdörtgeninRectangleF yapı, bunun görünür klip bölgesi içinde yer alır.Graphics .
+RectangleF yapısı ile belirtilen dikdörtgenin bu Grafik nesnesinin görünür kırpma bölgesi içinde olup olmadığını gösterir.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF Görünürlüğü test etmek için yapı. |
+| rect | RectangleF | Görünürlük testinde kullanılacak RectangleF yapısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`doğru` tarafından belirtilen dikdörtgen ise*rect* parametre, bunun görünür klip bölgesi içinde bulunurGraphics ; aksi halde,`yanlış` .
+`true` eğer *rect* parametresiyle belirtilen dikdörtgen bu Graphics nesnesinin görünür kırpma bölgesi içinde ise; aksi takdirde `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int) {#isvisible}
 
-Bir koordinat çifti tarafından belirtilen noktanın, bunun görünür klip bölgesi içinde olup olmadığını gösterir.Graphics .
+Bir çift koordinat ile belirtilen noktanın bu Grafik nesnesinin görünür kırpma bölgesi içinde olup olmadığını gösterir.
 
 ```csharp
 public bool IsVisible(int x, int y)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Int32 | Görünürlük için test edilecek noktanın x koordinatı. |
 | y | Int32 | Görünürlük için test edilecek noktanın y koordinatı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`doğru` tarafından tanımlanan nokta ise*x* ve*y* parametreler, bunun görünür klibi zone içinde bulunurGraphics ; aksi halde,`yanlış` .
+`true` eğer *x* ve *y* parametreleriyle tanımlanan nokta bu Graphics'in görünür kırpma bölgesinde bulunuyorsa; aksi takdirde, `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_4}
 
-BelirtilenPoint yapı, bunun görünür klip bölgesi içinde yer alır.Graphics .
+Belirtilen Point yapısının bu Grafik nesnesinin görünür kırpma bölgesi içinde olup olmadığını gösterir.
 
 ```csharp
 public bool IsVisible(Point point)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| point | Point | Point Görünürlüğü test etmek için yapı. |
+| nokta | Point | Görünürlük için test edilecek nokta yapısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`doğru` nokta bunun görünür klip bölgesi içindeyseGraphics ; aksi halde,`yanlış` .
+`true` eğer nokta bu Graphics'in görünür kırpma bölgesinde bulunuyorsa; aksi takdirde, `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float) {#isvisible_2}
 
-Bir koordinat çifti tarafından belirtilen noktanın, bunun görünür klip bölgesi içinde olup olmadığını gösterir.Graphics .
+Bir çift koordinat ile belirtilen noktanın bu Grafik nesnesinin görünür kırpma bölgesi içinde olup olmadığını gösterir.
 
 ```csharp
 public bool IsVisible(float x, float y)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | x | Single | Görünürlük için test edilecek noktanın x koordinatı. |
 | y | Single | Görünürlük için test edilecek noktanın y koordinatı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-`doğru` tarafından tanımlanan nokta ise*x* ve*y* parametreler, bunun görünür klibi zone içinde bulunurGraphics ; aksi halde,`yanlış` .
+`true` eğer *x* ve *y* parametreleriyle tanımlanan nokta bu Graphics'in görünür kırpma bölgesinde bulunuyorsa; aksi takdirde, `false`.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

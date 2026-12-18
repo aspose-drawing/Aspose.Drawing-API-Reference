@@ -1,88 +1,88 @@
 ---
-title: FillPie
-second_title: Aspose.Drawing for .NET API Referansı
-description: Dikdörtgen yapısı ve iki radyal çizgi tarafından belirtilen bir elips tarafından tanımlanan pasta bölümünün içini doldurur.
+title: "Graphics.FillPie"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Graphics yöntemi. Bir Rectangle yapısı ile tanımlanan elips ve iki radyal çizgi tarafından tanımlanan dilim bölümünün içini doldurur."
 type: docs
 weight: 510
 url: /tr/net/system.drawing/graphics/fillpie/
 ---
 ## FillPie(Brush, Rectangle, float, float) {#fillpie_2}
 
-Dikdörtgen yapısı ve iki radyal çizgi tarafından belirtilen bir elips tarafından tanımlanan pasta bölümünün içini doldurur.
+Bir Dikdörtgen yapısı ve iki radyal çizgiyle tanımlanan bir elips tarafından belirlenen pasta diliminin içini doldurur.
 
 ```csharp
 public void FillPie(Brush brush, Rectangle rect, float startAngle, float sweepAngle)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| brush | Brush | Dolgunun özelliklerini belirleyen fırça. |
-| rect | Rectangle | Pasta bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgeni temsil eden dikdörtgen yapısı. |
-| startAngle | Single | x ekseninden pasta bölümünün ilk tarafına saat yönünde ölçülen derece cinsinden açı. |
-| sweepAngle | Single | StartAngle parametresinden pasta bölümünün ikinci tarafına saat yönünde ölçülen derece cinsinden açı. |
+| brush | Brush | Doldurmanın özelliklerini belirleyen Brush. |
+| rect | Dikdörtgen | Dilim bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgeni temsil eden Rectangle yapısı. |
+| startAngle | Single | X ekseninden saat yönünde ölçülen, pasta diliminin ilk kenarına kadar olan açı (derece). |
+| sweepAngle | Single | startAngle parametresinden saat yönünde ölçülen, pasta diliminin ikinci kenarına kadar olan açı (derece). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Brush](../../brush)
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPie(Brush, float, float, float, float, float, float) {#fillpie_1}
 
-Bir çift koordinat, genişlik, yükseklik ve iki radyal çizgi ile belirtilen bir elips tarafından tanımlanan pasta bölümünün içini doldurur.
+Bir çift koordinat, bir genişlik, bir yükseklik ve iki radyal çizgiyle tanımlanan bir elips tarafından belirlenen pasta diliminin içini doldurur.
 
 ```csharp
 public void FillPie(Brush brush, float x, float y, float width, float height, float startAngle, 
     float sweepAngle)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| brush | Brush | Brush dolgunun özelliklerini belirler. |
-| x | Single | Pasta bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin sol üst köşesinin x koordinatı. |
-| y | Single | Pasta bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin sol üst köşesinin y koordinatı. |
-| width | Single | Pasta bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin genişliği. |
-| height | Single | Pasta bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin yüksekliği. |
-| startAngle | Single | x ekseninden pasta bölümünün ilk tarafına saat yönünde ölçülen derece cinsinden açı. |
-| sweepAngle | Single | StartAngle parametresinden pasta bölümünün ikinci tarafına saat yönünde ölçülen derece cinsinden açı. |
+| brush | Brush | Doldurmanın özelliklerini belirleyen Brush. |
+| x | Single | Pasta diliminin geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin sol üst köşesinin x koordinatı. |
+| y | Single | Pasta diliminin geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin sol üst köşesinin y koordinatı. |
+| genişlik | Single | Pasta diliminin geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin genişliği. |
+| yükseklik | Single | Pasta diliminin geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin yüksekliği. |
+| startAngle | Single | X ekseninden saat yönünde ölçülen, pasta diliminin ilk kenarına kadar olan açı (derece). |
+| sweepAngle | Single | startAngle parametresinden saat yönünde ölçülen, pasta diliminin ikinci kenarına kadar olan açı (derece). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Brush](../../brush)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPie(Brush, int, int, int, int, int, int) {#fillpie}
 
-Bir çift koordinat, genişlik, yükseklik ve iki radyal çizgi ile belirtilen bir elips tarafından tanımlanan pasta bölümünün içini doldurur.
+Bir çift koordinat, bir genişlik, bir yükseklik ve iki radyal çizgiyle tanımlanan bir elips tarafından belirlenen pasta diliminin içini doldurur.
 
 ```csharp
 public void FillPie(Brush brush, int x, int y, int width, int height, int startAngle, 
     int sweepAngle)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| brush | Brush | Brush dolgunun özelliklerini belirler. |
-| x | Int32 | Pasta bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin sol üst köşesinin x koordinatı. |
-| y | Int32 | Pasta bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin sol üst köşesinin y koordinatı. |
-| width | Int32 | Pasta bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin genişliği. |
-| height | Int32 | Pasta bölümünün geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin yüksekliği. |
-| startAngle | Int32 | x ekseninden pasta bölümünün ilk tarafına saat yönünde ölçülen derece cinsinden açı. |
-| sweepAngle | Int32 | StartAngle parametresinden pasta bölümünün ikinci tarafına saat yönünde ölçülen derece cinsinden açı. |
+| brush | Brush | Doldurmanın özelliklerini belirleyen Brush. |
+| x | Int32 | Pasta diliminin geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin sol üst köşesinin x koordinatı. |
+| y | Int32 | Pasta diliminin geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin sol üst köşesinin y koordinatı. |
+| genişlik | Int32 | Pasta diliminin geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin genişliği. |
+| yükseklik | Int32 | Pasta diliminin geldiği elipsi tanımlayan sınırlayıcı dikdörtgenin yüksekliği. |
+| startAngle | Int32 | X ekseninden saat yönünde ölçülen, pasta diliminin ilk kenarına kadar olan açı (derece). |
+| sweepAngle | Int32 | startAngle parametresinden saat yönünde ölçülen, pasta diliminin ikinci kenarına kadar olan açı (derece). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Brush](../../brush)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

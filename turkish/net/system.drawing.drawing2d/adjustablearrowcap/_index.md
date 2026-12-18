@@ -1,52 +1,52 @@
 ---
-title: AdjustableArrowCap
-second_title: Aspose.Drawing for .NET API Referansı
-description: Ayarlanabilir ok şeklinde bir satır başlığını temsil eder. Bu sınıf devralınamaz.
+title: "Sınıf AdjustableArrowCap"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Drawing2D.AdjustableArrowCap sınıfı. Ayarlanabilir ok şekilli bir çizgi ucunu temsil eder. Bu sınıf devralınamaz"
 type: docs
 weight: 130
 url: /tr/net/system.drawing.drawing2d/adjustablearrowcap/
 ---
 ## AdjustableArrowCap class
 
-Ayarlanabilir ok şeklinde bir satır başlığını temsil eder. Bu sınıf devralınamaz.
+Ayarlanabilir ok şeklinde bir çizgi kapağını temsil eder. Bu sınıf miras alınamaz.
 
 ```csharp
 public sealed class AdjustableArrowCap : CustomLineCap
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AdjustableArrowCap](adjustablearrowcap#constructor)(float, float) | Yeni bir örneğini başlatır[`AdjustableArrowCap`](../adjustablearrowcap) sınıf. |
-| [AdjustableArrowCap](adjustablearrowcap#constructor_1)(float, float, bool) | Yeni bir örneğini başlatır[`AdjustableArrowCap`](../adjustablearrowcap) sınıf. |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor)(float, float) | `AdjustableArrowCap` sınıfının yeni bir örneğini başlatır. |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor_1)(float, float, bool) | `AdjustableArrowCap` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap) { get; set; } | Alır veya ayarlarLineCap bunun üzerine numaralandırmaCustomLineCap dayanmaktadır. |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset) { get; set; } | Başlık ile çizgi arasındaki mesafeyi alır veya ayarlar. |
-| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled) { get; set; } | Ok başlığının doldurulup doldurulmadığını gösteren bir değer alır veya ayarlar. |
-| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height) { get; set; } | Ok başlığının yüksekliğini alır veya ayarlar. |
-| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset) { get; set; } | Ok başlığının anahattı ile dolgu arasındaki birim sayısını alır veya ayarlar. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin) { get; set; } | Alır veya ayarlarLineJoin Bunu oluşturan satırların nasıl oluşturulacağını belirleyen numaralandırmaCustomLineCap nesne birleştirildi. |
-| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width) { get; set; } | Ok başlığının genişliğini alır veya ayarlar. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale) { get; set; } | Bunun ölçekleneceği miktarı alır veya ayarlarCustomLineCap Genişliğine göre Class nesnesiPen nesne. |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Bu CustomLineCap'in dayandığı LineCap sayımını alır veya ayarlar. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Kap ile çizgi arasındaki mesafeyi alır veya ayarlar. |
+| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled/) { get; set; } | Ok ucunun doldurulup doldurulmadığını gösteren bir değeri alır veya ayarlar. |
+| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height/) { get; set; } | Ok ucunun yüksekliğini alır veya ayarlar. |
+| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset/) { get; set; } | Ok kapağının dış çizgisi ile doldurma arasındaki birim sayısını alır veya ayarlar. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Bu CustomLineCap nesnesini oluşturan çizgilerin nasıl birleştirileceğini belirleyen LineJoin sayımını alır veya ayarlar. |
+| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width/) { get; set; } | Ok kapağının genişliğini alır veya ayarlar. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Pen nesnesinin genişliğine göre bu CustomLineCap Sınıfı nesnesinin ölçekleneceği miktarı alır veya ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone)() | Bunun tam bir kopyasını oluştururCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose)() | Bunun kullandığı tüm kaynakları serbest bırakırCustomLineCap nesne. |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps)(out LineCap, out LineCap) | Bu özel sınırı oluşturan satırları başlatmak ve bitirmek için kullanılan büyük harfleri alır. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps)(LineCap, LineCap) | Bu özel sınırı oluşturan satırları başlatmak ve bitirmek için kullanılan büyük harfleri ayarlar. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Bu CustomLineCap'in tam bir kopyasını oluşturur. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Bu CustomLineCap nesnesi tarafından kullanılan tüm kaynakları serbest bırakır. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Bu özel kapağı oluşturan çizgileri başlatmak ve bitirmek için kullanılan kapları alır. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Bu özel kapağı oluşturan çizgileri başlatmak ve bitirmek için kullanılan kapları ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [CustomLineCap](../customlinecap)
-* ad alanı [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* toplantı [Aspose.Drawing](../../)
+* class [CustomLineCap](../customlinecap/)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

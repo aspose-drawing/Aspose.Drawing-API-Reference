@@ -1,70 +1,70 @@
 ---
-title: Pen
-second_title: Aspose.Drawing for .NET API Referansı
-description: Çizgiler ve eğriler çizmek için kullanılan bir nesneyi tanımlar.
+title: "Pen sınıfı"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Pen sınıfı. Çizgileri ve eğrileri çizmek için kullanılan bir nesneyi tanımlar."
 type: docs
-weight: 910
+weight: 880
 url: /tr/net/system.drawing/pen/
 ---
 ## Pen class
 
-Çizgiler ve eğriler çizmek için kullanılan bir nesneyi tanımlar.
+Çizgileri ve eğrileri çizmek için kullanılan bir nesneyi tanımlar.
 
 ```csharp
 public class Pen : IDisposable
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Pen](pen#constructor)(Brush) | Yeni bir örneğini başlatır[`Pen`](../pen) belirtilen sınıfBrush . |
-| [Pen](pen#constructor_2)(Color) | Yeni bir örneğini başlatır[`Pen`](../pen) belirtilen sınıfColor . |
-| [Pen](pen#constructor_1)(Brush, float) | Belirtilen Brush ve Width ile Pen sınıfının yeni bir örneğini başlatır. |
-| [Pen](pen#constructor_3)(Color, float) | Belirtilen Renk ve Genişlik özellikleriyle Pen sınıfının yeni bir örneğini başlatır. |
+| [Pen](pen/#constructor)(Brush) | `Pen` sınıfının belirtilen Brush ile yeni bir örneğini başlatır. |
+| [Pen](pen/#constructor_2)(Color) | `Pen` sınıfının belirtilen Color ile yeni bir örneğini başlatır. |
+| [Pen](pen/#constructor_1)(Brush, float) | Pen sınıfının belirtilen Brush ve Width ile yeni bir örneğini başlatır. |
+| [Pen](pen/#constructor_3)(Color, float) | Pen sınıfının belirtilen Color ve Width özellikleri ile yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Alignment](../../system.drawing/pen/alignment) { get; set; } | Bunun için hizalamayı alır veya ayarlarPen . |
-| [Brush](../../system.drawing/pen/brush) { get; set; } | Bunun özniteliklerini belirleyen Fırçayı alır veya ayarlar.Pen . |
-| [Color](../../system.drawing/pen/color) { get; set; } | Bunun rengini alır veya ayarlarPen . |
-| [CompoundArray](../../system.drawing/pen/compoundarray) { get; set; } | Bileşik kalemi belirten bir dizi değer alır veya ayarlar. Bileşik kalem, paralel çizgilerden ve boşluklardan oluşan bir bileşik çizgi çizer . |
-| [CustomEndCap](../../system.drawing/pen/customendcap) { get; set; } | Bununla çizilen satırların sonunda kullanılacak özel bir başlık alır veya ayarlarPen . |
-| [CustomStartCap](../../system.drawing/pen/customstartcap) { get; set; } | Bununla çizilen satırların başında kullanılacak özel bir başlık alır veya ayarlarPen . |
-| [DashCap](../../system.drawing/pen/dashcap) { get; set; } | this ile çizilen kesikli çizgileri oluşturan tirelerin sonunda kullanılan büyük harf stilini alır veya ayarlarPen . |
-| [DashOffset](../../system.drawing/pen/dashoffset) { get; set; } | Çizginin başlangıcından kısa çizgi deseninin başlangıcına kadar olan mesafeyi alır veya ayarlar. |
-| [DashPattern](../../system.drawing/pen/dashpattern) { get; set; } | Bir dizi özel tire ve boşluk alır veya ayarlar. |
-| [DashStyle](../../system.drawing/pen/dashstyle) { get; set; } | Bununla çizilen kesikli çizgiler için kullanılan stili alır veya ayarlarPen . |
-| [EndCap](../../system.drawing/pen/endcap) { get; set; } | Bu Kalemle çizilen çizgilerin sonunda kullanılan başlık stilini alır veya ayarlar. |
-| [LineJoin](../../system.drawing/pen/linejoin) { get; set; } | Bu Kalemle çizilen iki ardışık çizginin sonları için birleştirme stilini alır veya ayarlar. |
-| [MiterLimit](../../system.drawing/pen/miterlimit) { get; set; } | Köşeli bir köşede birleştirmenin kalınlığının sınırını alır veya ayarlar. |
-| [PenType](../../system.drawing/pen/pentype) { get; } | Bu Kalemle çizilen çizgilerin stilini alır. |
-| [StartCap](../../system.drawing/pen/startcap) { get; set; } | Bu Kalemle çizilen çizgilerin başında kullanılan başlık stilini alır veya ayarlar. |
-| [Transform](../../system.drawing/pen/transform) { get; set; } | Bunun için geometrik dönüşümün bir kopyasını alır veya ayarlarPen . |
-| [Width](../../system.drawing/pen/width) { get; set; } | Bu Kalemin genişliğini çizim için kullanılan Graphics nesnesinin birimlerinde alır veya ayarlar. |
+| [Alignment](../../system.drawing/pen/alignment/) { get; set; } | Bu Pen için hizalamayı alır veya ayarlar. |
+| [Brush](../../system.drawing/pen/brush/) { get; set; } | Bu Pen'in özelliklerini belirleyen Brush'ı alır veya ayarlar. |
+| [Color](../../system.drawing/pen/color/) { get; set; } | Bu Pen'in rengini alır veya ayarlar. |
+| [CompoundArray](../../system.drawing/pen/compoundarray/) { get; set; } | Bir birleşik kalemi belirten değerler dizisini alır veya ayarlar. Bir birleşik kalem, paralel çizgiler ve boşluklardan oluşan birleşik bir çizgi çizer. |
+| [CustomEndCap](../../system.drawing/pen/customendcap/) { get; set; } | Bu Pen ile çizilen satırların sonunda kullanılacak özel bir kapak alır veya ayarlar. |
+| [CustomStartCap](../../system.drawing/pen/customstartcap/) { get; set; } | Bu Pen ile çizilen satırların başlangıcında kullanılacak özel bir kapak alır veya ayarlar. |
+| [DashCap](../../system.drawing/pen/dashcap/) { get; set; } | Bu Pen ile çizilen kesikli çizgileri oluşturan tirelerin sonunda kullanılan kapak stilini alır veya ayarlar. |
+| [DashOffset](../../system.drawing/pen/dashoffset/) { get; set; } | Bir satırın başlangıcından tire deseninin başlangıcına olan mesafeyi alır veya ayarlar. |
+| [DashPattern](../../system.drawing/pen/dashpattern/) { get; set; } | Özel tire ve boşluklardan oluşan bir dizi alır veya ayarlar. |
+| [DashStyle](../../system.drawing/pen/dashstyle/) { get; set; } | Bu Pen ile çizilen kesikli çizgiler için kullanılan stili alır veya ayarlar. |
+| [EndCap](../../system.drawing/pen/endcap/) { get; set; } | Bu Pen ile çizilen satırların sonunda kullanılan kapak stilini alır veya ayarlar. |
+| [LineJoin](../../system.drawing/pen/linejoin/) { get; set; } | Bu Pen ile çizilen iki ardışık satırın uçları için birleşim stilini alır veya ayarlar. |
+| [MiterLimit](../../system.drawing/pen/miterlimit/) { get; set; } | Köşe birleşiminde eklemenin kalınlık sınırını alır veya ayarlar. |
+| [PenType](../../system.drawing/pen/pentype/) { get; } | Bu Pen ile çizilen çizgilerin stilini alır. |
+| [StartCap](../../system.drawing/pen/startcap/) { get; set; } | Bu `Pen` ile çizilen satırların başlangıcında kullanılan kap stilini alır veya ayarlar. |
+| [Transform](../../system.drawing/pen/transform/) { get; set; } | Bu `Pen` için geometrik dönüşümün bir kopyasını alır veya ayarlar. |
+| [Width](../../system.drawing/pen/width/) { get; set; } | Bu `Pen`in genişliğini, çizim için kullanılan Graphics nesnesinin birimlerinde alır veya ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Clone](../../system.drawing/pen/clone)() | Bunun tam bir kopyasını oluştururPen . |
-| [Dispose](../../system.drawing/pen/dispose)() | Bu Kalem tarafından kullanılan tüm kaynakları serbest bırakır. |
-| [MultiplyTransform](../../system.drawing/pen/multiplytransform#multiplytransform)(Matrix) | Bunun için dönüşüm matrisini çarparPen belirtilen tarafındanMatrix . |
-| [MultiplyTransform](../../system.drawing/pen/multiplytransform#multiplytransform_1)(Matrix, MatrixOrder) | Bunun için dönüşüm matrisini çarparPen belirtilen tarafındanMatrix belirtilen sırada. |
-| [ResetTransform](../../system.drawing/pen/resettransform)() | Bunun için geometrik dönüşüm matrisini sıfırlarPen kimliğe. |
-| [RotateTransform](../../system.drawing/pen/rotatetransform#rotatetransform)(float) | Yerel geometrik dönüşümü belirtilen açıyla döndürür. Bu yöntem, dönüşü dönüşüme hazırlar. |
-| [RotateTransform](../../system.drawing/pen/rotatetransform#rotatetransform_1)(float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen sırada belirtilen açıyla döndürür. |
-| [ScaleTransform](../../system.drawing/pen/scaletransform#scaletransform)(float, float) | Yerel geometrik dönüşümü belirtilen faktörlere göre ölçekler. Bu yöntem, ölçeklendirme matrisini dönüşümün başına ekler. |
-| [ScaleTransform](../../system.drawing/pen/scaletransform#scaletransform_1)(float, float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen sırada belirtilen faktörlere göre ölçeklendirir. |
-| [SetLineCap](../../system.drawing/pen/setlinecap)(LineCap, LineCap, DashCap) | Bunun tarafından çizilen satırları sonlandırmak için kullanılan başlık stilini belirleyen değerleri ayarlar.[`Pen`](../pen) . |
-| [TranslateTransform](../../system.drawing/pen/translatetransform#translatetransform)(float, float) | Belirtilen boyutlara göre yerel geometrik dönüşümü öteler. Bu yöntem, dönüşüme çeviriyi hazırlar. |
-| [TranslateTransform](../../system.drawing/pen/translatetransform#translatetransform_1)(float, float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen sırada belirtilen boyutlara göre çevirir. |
+| [Clone](../../system.drawing/pen/clone/)() | Bu `Pen`in tam bir kopyasını oluşturur. |
+| [Dispose](../../system.drawing/pen/dispose/)() | Bu `Pen` tarafından kullanılan tüm kaynakları serbest bırakır. |
+| [MultiplyTransform](../../system.drawing/pen/multiplytransform/#multiplytransform)(Matrix) | Bu `Pen` için dönüşüm matrisini belirtilen Matrix ile çarpar. |
+| [MultiplyTransform](../../system.drawing/pen/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | Bu `Pen` için dönüşüm matrisini belirtilen Matrix ile belirtilen sırada çarpar. |
+| [ResetTransform](../../system.drawing/pen/resettransform/)() | Bu `Pen` için geometrik dönüşüm matrisini birim (identity) matrisine sıfırlar. |
+| [RotateTransform](../../system.drawing/pen/rotatetransform/#rotatetransform)(float) | Yerel geometrik dönüşümü belirtilen açıyla döndürür. Bu yöntem dönüşüme rotasyonu ön ekler. |
+| [RotateTransform](../../system.drawing/pen/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen açıyla belirtilen sırada döndürür. |
+| [ScaleTransform](../../system.drawing/pen/scaletransform/#scaletransform)(float, float) | Yerel geometrik dönüşümü belirtilen faktörlerle ölçeklendirir. Bu yöntem dönüşüme ölçekleme matrisini ön ekler. |
+| [ScaleTransform](../../system.drawing/pen/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen faktörlerle belirtilen sırada ölçeklendirir. |
+| [SetLineCap](../../system.drawing/pen/setlinecap/)(LineCap, LineCap, DashCap) | Bu `Pen` ile çizilen satırların sonlandırılmasında kullanılan kap stilini belirleyen değerleri ayarlar. |
+| [TranslateTransform](../../system.drawing/pen/translatetransform/#translatetransform)(float, float) | Yerel geometrik dönüşümü belirtilen boyutlarla çevirir. Bu yöntem dönüşüme çevirme (translation) işlemini ön ekler. |
+| [TranslateTransform](../../system.drawing/pen/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen boyutlarla belirtilen sırada çevirir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing](../../system.drawing)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

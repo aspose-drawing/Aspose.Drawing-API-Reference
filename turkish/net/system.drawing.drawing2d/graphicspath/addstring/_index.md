@@ -1,7 +1,7 @@
 ---
-title: AddString
-second_title: Aspose.Drawing for .NET API Referansı
-description: Bu yola bir metin dizesi ekler.
+title: "GraphicsPath.AddString"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "GraphicsPath yöntemi. Bu yola bir metin dizesi ekler"
 type: docs
 weight: 200
 url: /tr/net/system.drawing.drawing2d/graphicspath/addstring/
@@ -15,23 +15,23 @@ public void AddString(string s, FontFamily family, int style, float emSize, Poin
     StringFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| s | String | buString eklemek. |
-| family | FontFamily | AFontFamily bu, testin çizildiği yazı tipinin adını temsil eder. |
-| style | Int32 | AFontStyle metinle ilgili stil bilgisini temsil eden numaralandırma (kalın, italik vb.). Bu, bir tamsayı olarak dönüştürülmelidir (bu bölümde daha sonra yer alan örnek koda bakın). |
+| s | String | Eklenecek String. |
+| family | FontFamily | Metnin çizildiği yazı tipinin adını temsil eden bir FontFamily. |
+| stil | Int32 | Metinle ilgili stil bilgilerini (kalın, italik vb.) temsil eden bir FontStyle enumarasyonu. Bu bir tam sayı olarak dönüştürülmelidir (bu bölümdeki örnek koda bakın). |
 | emSize | Single | Karakteri sınırlayan EM kare kutusunun yüksekliği. |
-| origin | Point | APoint Bu, metnin başladığı noktayı temsil eder. |
-| format | StringFormat | AStringFormatbu, satır aralığı ve hizalama gibi metin biçimlendirme bilgilerini, belirtir. |
+| orijin | Point | Metnin başladığı noktayı temsil eden bir Point. |
+| biçim | StringFormat | Satır aralığı ve hizalama gibi metin biçimlendirme bilgilerini belirten bir StringFormat. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [Point](../../../system.drawing/point)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [Point](../../../system.drawing/point/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -44,23 +44,23 @@ public void AddString(string s, FontFamily family, int style, float emSize, Poin
     StringFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| s | String | buString eklemek. |
-| family | FontFamily | AFontFamily bu, testin çizildiği yazı tipinin adını temsil eder. |
-| style | Int32 | AFontStyle metinle ilgili stil bilgisini temsil eden numaralandırma (kalın, italik vb.). Bu, bir tamsayı olarak dönüştürülmelidir (bu bölümde daha sonra yer alan örnek koda bakın). |
+| s | String | Eklenecek String. |
+| family | FontFamily | Metnin çizildiği yazı tipinin adını temsil eden bir FontFamily. |
+| stil | Int32 | Metinle ilgili stil bilgilerini (kalın, italik vb.) temsil eden bir FontStyle enumarasyonu. Bu bir tam sayı olarak dönüştürülmelidir (bu bölümdeki örnek koda bakın). |
 | emSize | Single | Karakteri sınırlayan EM kare kutusunun yüksekliği. |
-| origin | PointF | APointF Bu, metnin başladığı noktayı temsil eder. |
-| format | StringFormat | AStringFormatbu, satır aralığı ve hizalama gibi metin biçimlendirme bilgilerini, belirtir. |
+| orijin | PointF | Metnin başladığı noktayı temsil eden bir PointF. |
+| biçim | StringFormat | Satır aralığı ve hizalama gibi metin biçimlendirme bilgilerini belirten bir StringFormat. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [PointF](../../../system.drawing/pointf)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -73,23 +73,23 @@ public void AddString(string s, FontFamily family, int style, float emSize, Rect
     StringFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| s | String | buString eklemek. |
-| family | FontFamily | AFontFamily bu, testin çizildiği yazı tipinin adını temsil eder. |
-| style | Int32 | AFontStyle text (kalın, italik vb.) hakkında stil bilgilerini temsil eden numaralandırma. Bu, bir tamsayı olarak dönüştürülmelidir (bu bölümün ilerisindeki örnek koda bakın). |
+| s | String | Eklenecek String. |
+| family | FontFamily | Metnin çizildiği yazı tipinin adını temsil eden bir FontFamily. |
+| stil | Int32 | Metinle ilgili stil bilgilerini (kalın, italik vb.) temsil eden bir FontStyle enumarasyonu. Bu bir tam sayı olarak dönüştürülmelidir (bu bölümdeki örnek koda bakın). |
 | emSize | Single | Karakteri sınırlayan EM kare kutusunun yüksekliği. |
-| layoutRect | Rectangle | ARectangle Bu, metni sınırlayan dikdörtgeni temsil eder. |
-| format | StringFormat | AStringFormatbu, satır aralığı ve hizalama gibi metin biçimlendirme bilgilerini, belirtir. |
+| layoutRect | Dikdörtgen | Metni sınırlayan dikdörtgeni temsil eden bir Rectangle. |
+| biçim | StringFormat | Satır aralığı ve hizalama gibi metin biçimlendirme bilgilerini belirten bir StringFormat. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [Rectangle](../../../system.drawing/rectangle)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -102,22 +102,22 @@ public void AddString(string s, FontFamily family, int style, float emSize, Rect
     StringFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| s | String | buString eklemek. |
-| family | FontFamily | AFontFamily bu, testin çizildiği yazı tipinin adını temsil eder. |
-| style | Int32 | AFontStyle text (kalın, italik vb.) hakkında stil bilgilerini temsil eden numaralandırma. Bu, bir tamsayı olarak dönüştürülmelidir (bu bölümün ilerisindeki örnek koda bakın). |
+| s | String | Eklenecek String. |
+| family | FontFamily | Metnin çizildiği yazı tipinin adını temsil eden bir FontFamily. |
+| stil | Int32 | Metinle ilgili stil bilgilerini (kalın, italik vb.) temsil eden bir FontStyle enumarasyonu. Bu bir tam sayı olarak dönüştürülmelidir (bu bölümdeki örnek koda bakın). |
 | emSize | Single | Karakteri sınırlayan EM kare kutusunun yüksekliği. |
-| layoutRect | RectangleF | ARectangleF Bu, metni sınırlayan dikdörtgeni temsil eder. |
-| format | StringFormat | AStringFormatbu, satır aralığı ve hizalama gibi metin biçimlendirme bilgilerini, belirtir. |
+| layoutRect | RectangleF | Metni sınırlayan dikdörtgeni temsil eden bir RectangleF. |
+| biçim | StringFormat | Satır aralığı ve hizalama gibi metin biçimlendirme bilgilerini belirten bir StringFormat. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* ad alanı [System.Drawing.Drawing2D](../../graphicspath)
-* toplantı [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

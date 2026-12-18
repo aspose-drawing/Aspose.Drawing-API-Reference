@@ -1,68 +1,68 @@
 ---
-title: LinearGradientBrush
-second_title: Aspose.Drawing for .NET API Referansı
-description: BirBrush doğrusal bir gradyan ile. Bu sınıf devralınamaz.
+title: "Sınıf LinearGradientBrush"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Drawing2D.LinearGradientBrush sınıfı. Lineer bir degrade içeren bir Fırçayı kapsüller. Bu sınıf kalıtılamaz."
 type: docs
 weight: 340
 url: /tr/net/system.drawing.drawing2d/lineargradientbrush/
 ---
 ## LinearGradientBrush class
 
-BirBrush doğrusal bir gradyan ile. Bu sınıf devralınamaz.
+Doğrusal bir degrade ile bir Brush'ı kapsüller. Bu sınıf devralınamaz.
 
 ```csharp
 public sealed class LinearGradientBrush : Brush
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [LinearGradientBrush](lineargradientbrush#constructor)(Point, Point, Color, Color) | Yeni bir örneğini başlatır[`LinearGradientBrush`](../lineargradientbrush) belirtilen noktalara ve renklere sahip sınıf. |
-| [LinearGradientBrush](lineargradientbrush#constructor_1)(PointF, PointF, Color, Color) | Yeni bir örneğini başlatır[`LinearGradientBrush`](../lineargradientbrush) belirtilen noktalara ve renklere sahip sınıf. |
-| [LinearGradientBrush](lineargradientbrush#constructor_2)(Rectangle, Color, Color, float) | Yeni bir örneğini başlatır[`LinearGradientBrush`](../lineargradientbrush)bir dikdörtgene dayalı sınıf, başlangıç ve bitiş renkleri ve bir yönlendirme açısı. |
-| [LinearGradientBrush](lineargradientbrush#constructor_4)(Rectangle, Color, Color, LinearGradientMode) | Yeni bir örneğini başlatır[`LinearGradientBrush`](../lineargradientbrush) bir dikdörtgene dayalı sınıf, başlangıç ve bitiş renkleri ve yönlendirme. |
-| [LinearGradientBrush](lineargradientbrush#constructor_5)(RectangleF, Color, Color, float) | Yeni bir örneğini başlatır[`LinearGradientBrush`](../lineargradientbrush)bir dikdörtgene dayalı sınıf, başlangıç ve bitiş renkleri ve bir yönlendirme açısı. |
-| [LinearGradientBrush](lineargradientbrush#constructor_7)(RectangleF, Color, Color, LinearGradientMode) | Yeni bir örneğini başlatır[`LinearGradientBrush`](../lineargradientbrush) bir dikdörtgene dayalı sınıf, başlangıç ve bitiş renkleri ve bir yönlendirme modu. |
-| [LinearGradientBrush](lineargradientbrush#constructor_3)(Rectangle, Color, Color, float, bool) | Yeni bir örneğini başlatır[`LinearGradientBrush`](../lineargradientbrush)bir dikdörtgene dayalı sınıf, başlangıç ve bitiş renkleri ve bir yönlendirme açısı. |
-| [LinearGradientBrush](lineargradientbrush#constructor_6)(RectangleF, Color, Color, float, bool) | Yeni bir örneğini başlatır[`LinearGradientBrush`](../lineargradientbrush)bir dikdörtgene dayalı sınıf, başlangıç ve bitiş renkleri ve bir yönlendirme açısı. |
+| [LinearGradientBrush](lineargradientbrush/#constructor)(Point, Point, Color, Color) | `LinearGradientBrush` sınıfının belirtilen noktalar ve renklerle yeni bir örneğini başlatır. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_1)(PointF, PointF, Color, Color) | `LinearGradientBrush` sınıfının belirtilen noktalar ve renklerle yeni bir örneğini başlatır. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_2)(Rectangle, Color, Color, float) | `LinearGradientBrush` sınıfının bir dikdörtgen, başlangıç ve bitiş renkleri ve bir yön açısı temelinde yeni bir örneğini başlatır. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_4)(Rectangle, Color, Color, LinearGradientMode) | `LinearGradientBrush` sınıfının bir dikdörtgen, başlangıç ve bitiş renkleri ve yön temelinde yeni bir örneğini başlatır. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_5)(RectangleF, Color, Color, float) | `LinearGradientBrush` sınıfının bir dikdörtgen, başlangıç ve bitiş renkleri ve bir yön açısı temelinde yeni bir örneğini başlatır. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_7)(RectangleF, Color, Color, LinearGradientMode) | `LinearGradientBrush` sınıfının bir dikdörtgen, başlangıç ve bitiş renkleri ve bir yön modu temelinde yeni bir örneğini başlatır. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_3)(Rectangle, Color, Color, float, bool) | `LinearGradientBrush` sınıfının bir dikdörtgen, başlangıç ve bitiş renkleri ve bir yön açısı temelinde yeni bir örneğini başlatır. |
+| [LinearGradientBrush](lineargradientbrush/#constructor_6)(RectangleF, Color, Color, float, bool) | `LinearGradientBrush` sınıfının bir dikdörtgen, başlangıç ve bitiş renkleri ve bir yön açısı temelinde yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Blend](../../system.drawing.drawing2d/lineargradientbrush/blend) { get; set; } | Alır veya ayarlarBlend degrade için custom düşüşünü tanımlayan konumları ve faktörleri belirtir. |
-| [GammaCorrection](../../system.drawing.drawing2d/lineargradientbrush/gammacorrection) { get; set; } | Bunun için gama düzeltmesinin etkinleştirilip etkinleştirilmediğini gösteren bir değer alır veya ayarlarLinearGradientBrush . |
-| [InterpolationColors](../../system.drawing.drawing2d/lineargradientbrush/interpolationcolors) { get; set; } | Alır veya ayarlarColorBlendbu, çok renkli bir doğrusal gradyanı tanımlar. |
-| [LinearColors](../../system.drawing.drawing2d/lineargradientbrush/linearcolors) { get; set; } | Degradenin başlangıç ve bitiş renklerini alır veya ayarlar. |
-| [Rectangle](../../system.drawing.drawing2d/lineargradientbrush/rectangle) { get; } | Degradenin başlangıç ve bitiş noktalarını tanımlayan dikdörtgen bir bölge alır. |
-| [Transform](../../system.drawing.drawing2d/lineargradientbrush/transform) { get; set; } | Bir kopya alır veya ayarlarMatrix bunun için yerel bir geometrik transform tanımlayanLinearGradientBrush . |
-| [WrapMode](../../system.drawing.drawing2d/lineargradientbrush/wrapmode) { get; set; } | Alır veya ayarlarWrapMode bunun için sarma mode gösteren numaralandırmaLinearGradientBrush . |
+| [Blend](../../system.drawing.drawing2d/lineargradientbrush/blend/) { get; set; } | Degrenin özel bir düşüşünü tanımlayan konumları ve faktörleri belirten bir Blend'i alır veya ayarlar. |
+| [GammaCorrection](../../system.drawing.drawing2d/lineargradientbrush/gammacorrection/) { get; set; } | Bu LinearGradientBrush için gama düzeltmesinin etkin olup olmadığını gösteren bir değeri alır veya ayarlar. |
+| [InterpolationColors](../../system.drawing.drawing2d/lineargradientbrush/interpolationcolors/) { get; set; } | Çok renkli bir lineer degrade tanımlayan bir ColorBlend'i alır veya ayarlar. |
+| [LinearColors](../../system.drawing.drawing2d/lineargradientbrush/linearcolors/) { get; set; } | Degrenin başlangıç ve bitiş renklerini alır veya ayarlar. |
+| [Rectangle](../../system.drawing.drawing2d/lineargradientbrush/rectangle/) { get; } | Degrenin başlangıç ve bitiş noktalarını tanımlayan dikdörtgen bir bölgeyi alır. |
+| [Transform](../../system.drawing.drawing2d/lineargradientbrush/transform/) { get; set; } | Bu LinearGradientBrush için yerel bir geometrik dönüşüm tanımlayan bir kopya Matrix'i alır veya ayarlar. |
+| [WrapMode](../../system.drawing.drawing2d/lineargradientbrush/wrapmode/) { get; set; } | Bu LinearGradientBrush için sarma modunu gösteren bir WrapMode enum değerini alır veya ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| override [Clone](../../system.drawing.drawing2d/lineargradientbrush/clone)() | Bunun tam bir kopyasını oluştururLinearGradientBrush . |
-| [Dispose](../../system.drawing/brush/dispose)() | Bu Brush nesnesi tarafından kullanılan tüm kaynakları serbest bırakır. |
-| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform#multiplytransform)(Matrix) | Matrix bunun yerel geometrik transform değerini temsil edenLinearGradientBrush belirtilen tarafındanMatrix belirtilenleri başına ekleyerekMatrix . |
-| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform#multiplytransform_1)(Matrix, MatrixOrder) | Matrix bunun yerel geometrik transform değerini temsil edenLinearGradientBrush belirtilen tarafındanMatrix belirtilen sırada. |
-| [ResetTransform](../../system.drawing.drawing2d/lineargradientbrush/resettransform)() | Transform kimlik özelliği. |
-| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform#rotatetransform)(float) | Yerel geometrik dönüşümü belirtilen miktarda döndürür. Bu yöntem, dönüşümün başına dönüşü ekler. |
-| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform#rotatetransform_1)(float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen sırada belirtilen miktarda döndürür. |
-| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform#scaletransform)(float, float) | Yerel geometrik dönüşümü belirtilen miktarlara göre ölçekler. Bu yöntem, ölçeklendirme matrisini dönüşüme ekler. |
-| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform#scaletransform_1)(float, float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen sırada belirtilen miktarlara göre ölçeklendirir. |
-| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape#setblendtriangularshape)(float) | Merkez rengi olan doğrusal bir degrade ve her iki uçta da tek bir renge doğrusal düşüş oluşturur. |
-| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape#setblendtriangularshape_1)(float, float) | Merkez rengi olan doğrusal bir degrade ve her iki uçta da tek bir renge doğrusal düşüş oluşturur. |
-| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape#setsigmabellshape)(float) | Çan şeklindeki bir eğriye dayalı bir degrade düşüşü oluşturur. |
-| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape#setsigmabellshape_1)(float, float) | Çan şeklindeki bir eğriye dayalı bir degrade düşüşü oluşturur. |
-| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform#translatetransform)(float, float) | Belirtilen boyutlara göre yerel geometrik dönüşümü çevirir. Bu yöntem, dönüşümün başına çeviriyi ekler. |
-| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform#translatetransform_1)(float, float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen sırada belirtilen boyutlara göre çevirir. |
+| override [Clone](../../system.drawing.drawing2d/lineargradientbrush/clone/)() | Bu LinearGradientBrush'ın tam bir kopyasını oluşturur. |
+| [Dispose](../../system.drawing/brush/dispose/)() | Bu Brush nesnesi tarafından kullanılan tüm kaynakları serbest bırakır. |
+| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform)(Matrix) | Bu LinearGradientBrush'ın yerel geometrik dönüşümünü temsil eden Matrix'i, belirtilen Matrix'i ön ekleyerek belirtilen Matrix ile çarpar. |
+| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | Bu LinearGradientBrush'ın yerel geometrik dönüşümünü temsil eden Matrix'i, belirtilen sırada belirtilen Matrix ile çarpar. |
+| [ResetTransform](../../system.drawing.drawing2d/lineargradientbrush/resettransform/)() | Transform özelliğini birim matrisine sıfırlar. |
+| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform)(float) | Yerel geometrik dönüşümü belirtilen miktarda döndürür. Bu yöntem rotasyonu dönüşüme ön ekler. |
+| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen miktarda, belirtilen sırada döndürür. |
+| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform)(float, float) | Yerel geometrik dönüşümü belirtilen miktarlarda ölçeklendirir. Bu yöntem ölçekleme matrisini dönüşüme ön ekler. |
+| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen miktarlarla, belirtilen sırada ölçeklendirir. |
+| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape)(float) | Ortadaki renk ve her iki uçta tek bir renge doğru doğrusal bir düşüşle bir doğrusal degrade oluşturur. |
+| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape_1)(float, float) | Ortadaki renk ve her iki uçta tek bir renge doğru doğrusal bir düşüşle bir doğrusal degrade oluşturur. |
+| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape)(float) | Çan şeklinde bir eğriye dayalı bir degrade düşüşü oluşturur. |
+| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape_1)(float, float) | Çan şeklinde bir eğriye dayalı bir degrade düşüşü oluşturur. |
+| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform)(float, float) | Yerel geometrik dönüşümü belirtilen boyutlarla çevirir. Bu yöntem çeviriyi dönüşüme ön ek olarak ekler. |
+| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | Yerel geometrik dönüşümü belirtilen boyutlarla, belirtilen sırada çevirir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Brush](../../system.drawing/brush)
-* ad alanı [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* toplantı [Aspose.Drawing](../../)
+* class [Brush](../../system.drawing/brush/)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

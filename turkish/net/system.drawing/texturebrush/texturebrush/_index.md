@@ -1,154 +1,154 @@
 ---
-title: TextureBrush
-second_title: Aspose.Drawing for .NET API Referansı
-description: Yeni bir örneğini başlatırTextureBrushsystem.drawing/texturebrush belirtilen görüntüyü kullanan sınıf.
+title: "TextureBrush.TextureBrush"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "TextureBrush yapıcı. Belirtilen görüntüyü kullanan TextureBrush sınıfının yeni bir örneğini başlatır."
 type: docs
 weight: 10
 url: /tr/net/system.drawing/texturebrush/texturebrush/
 ---
 ## TextureBrush(Image) {#constructor}
 
-Yeni bir örneğini başlatır[`TextureBrush`](../../texturebrush) belirtilen görüntüyü kullanan sınıf.
+Belirtilen görüntüyü kullanan [`TextureBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public TextureBrush(Image bitmap)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| bitmap | Image | buImage bununla nesneTextureBrush nesne içleri doldurur. |
+| bitmap | Image | Bu TextureBrush nesnesinin iç kısımları doldurmak için kullandığı Image nesnesi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bu*bitmap* boş. |
+| ArgumentNullException | *bitmap* null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* class [TextureBrush](../../texturebrush)
-* ad alanı [System.Drawing](../../texturebrush)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode) {#constructor_1}
 
-Yeni bir örneğini başlatır[`TextureBrush`](../../texturebrush) belirtilen görüntüyü ve sarma modunu kullanan sınıf.
+Belirtilen görüntüyü ve sarma modunu kullanan [`TextureBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | image | Image | Görüntü. |
-| wrapMode | WrapMode | AWrapMode bunun nasıl olduğunu belirten numaralandırmaTextureBrush nesne döşenmiştir. |
+| wrapMode | WrapMode | Bu TextureBrush nesnesinin nasıl döşeneceğini belirten bir WrapMode enum'ı. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bu*image* boş. |
+| ArgumentNullException | *image* null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* class [TextureBrush](../../texturebrush)
-* ad alanı [System.Drawing](../../texturebrush)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode, RectangleF) {#constructor_2}
 
-Yeni bir örneğini başlatır[`TextureBrush`](../../texturebrush) belirtilen görüntüyü, sarma modunu ve sınırlayıcı dikdörtgeni kullanan sınıf.
+Belirtilen görüntüyü, sarma modunu ve sınırlayıcı dikdörtgeni kullanan [`TextureBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | image | Image | Görüntü. |
-| wrapMode | WrapMode | AWrapMode bunun nasıl olduğunu belirten numaralandırmaTextureBrush nesne döşenmiştir. |
-| dstRect | RectangleF | ARectangleF bunun için sınırlayıcı dikdörtgeni temsil eden yapıTextureBrush nesne. |
+| wrapMode | WrapMode | Bu TextureBrush nesnesinin nasıl döşeneceğini belirten bir WrapMode enum'ı. |
+| dstRect | RectangleF | Bu TextureBrush nesnesi için sınırlayıcı dikdörtgeni temsil eden RectangleF yapısı. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bu*image* boş. |
+| ArgumentNullException | *image* null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [RectangleF](../../rectanglef)
-* class [TextureBrush](../../texturebrush)
-* ad alanı [System.Drawing](../../texturebrush)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [RectangleF](../../rectanglef/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF) {#constructor_3}
 
-Yeni bir örneğini başlatır[`TextureBrush`](../../texturebrush) belirtilen görüntüyü ve sınırlayıcı dikdörtgeni kullanan sınıf.
+Belirtilen görüntüyü ve sınırlayıcı dikdörtgeni kullanan [`TextureBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| image | Image | buImage bununla nesneTextureBrush nesne içleri doldurur. |
-| dstRect | RectangleF | ARectangleF bunun için sınırlayıcı dikdörtgeni temsil eden yapıTextureBrush nesne. |
+| image | Image | Bu TextureBrush nesnesinin iç kısımları doldurmak için kullandığı Image nesnesi. |
+| dstRect | RectangleF | Bu TextureBrush nesnesi için sınırlayıcı dikdörtgeni temsil eden RectangleF yapısı. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bu*image* boş. |
+| ArgumentNullException | *image* null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* struct [RectangleF](../../rectanglef)
-* class [TextureBrush](../../texturebrush)
-* ad alanı [System.Drawing](../../texturebrush)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [RectangleF](../../rectanglef/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF, ImageAttributes) {#constructor_4}
 
-Yeni bir örneğini başlatır[`TextureBrush`](../../texturebrush) belirtilen görüntüyü, sınırlayıcı dikdörtgeni ve görüntü özniteliklerini kullanan sınıf.
+Belirtilen görüntüyü, sınırlayıcı dikdörtgeni ve görüntü özniteliklerini kullanan [`TextureBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| image | Image | Bu TextureBrush nesnesinin iç mekanları doldurduğu Image nesnesi. |
-| dstRect | RectangleF | Bu TextureBrush nesnesi için sınırlayıcı dikdörtgeni temsil eden bir RectangleF yapısı. |
-| imageAttr | ImageAttributes | Bu TextureBrush nesnesi tarafından kullanılan image hakkında ek bilgiler içeren bir ImageAttributes nesnesi. |
+| image | Image | Bu TextureBrush nesnesinin iç kısımları doldurmak için kullandığı Image nesnesi. |
+| dstRect | RectangleF | Bu TextureBrush nesnesi için sınırlayıcı dikdörtgeni temsil eden RectangleF yapısı. |
+| imageAttr | ImageAttributes | Bu TextureBrush nesnesi tarafından kullanılan görüntü hakkında ek bilgi içeren ImageAttributes nesnesi. |
 
-### istisnalar
+### İstisnalar
 
-| istisna | şart |
+| istisna | koşul |
 | --- | --- |
-| ArgumentNullException | bu*image* boş. |
+| ArgumentNullException | *image* null. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Image](../../image)
-* struct [RectangleF](../../rectanglef)
-* class [ImageAttributes](../../../system.drawing.imaging/imageattributes)
-* class [TextureBrush](../../texturebrush)
-* ad alanı [System.Drawing](../../texturebrush)
-* toplantı [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [RectangleF](../../rectanglef/)
+* class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

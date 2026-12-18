@@ -1,200 +1,200 @@
 ---
-title: Icon
-second_title: Aspose.Drawing for .NET API Referansı
-description: Yeni bir örneğini başlatırIconsystem.drawing/icon belirtilen dosya adından sınıf.
+title: "Icon.Icon"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Icon yapıcı. Belirtilen dosya adından Icon sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/system.drawing/icon/icon/
 ---
 ## Icon(string) {#constructor_5}
 
-Yeni bir örneğini başlatır[`Icon`](../../icon) belirtilen dosya adından sınıf.
+Belirtilen dosya adından [`Icon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Icon(string fileName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fileName | String | Yüklenecek dosyaIcon itibaren. |
+| fileName | String | Icon'un yükleneceği dosya. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Icon](../../icon)
-* ad alanı [System.Drawing](../../icon)
-* toplantı [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream) {#constructor_2}
 
-Yeni bir örneğini başlatır[`Icon`](../../icon) belirtilen veri akışından sınıf.
+Belirtilen veri akışından [`Icon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Icon(Stream stream)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | Yüklenecek veri akışıIcon. |
+| stream | Stream | Icon'un yükleneceği veri akışı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Icon](../../icon)
-* ad alanı [System.Drawing](../../icon)
-* toplantı [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, Size) {#constructor_7}
 
-Yeni bir örneğini başlatır[`Icon`](../../icon) belirtilen dosyadan belirtilen boyuttaki sınıf.
+Belirtilen dosyadan belirtilen boyutta [`Icon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Icon(string fileName, Size size)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fileName | String | Simge verilerini içeren dosyanın adı ve yolu. |
-| size | Size | Simgenin istenen boyutu. |
+| fileName | String | Icon verilerini içeren dosyanın adı ve yolu. |
+| size | Boyut | Icon'un istenen boyutu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Size](../../size)
-* class [Icon](../../icon)
-* ad alanı [System.Drawing](../../icon)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, Size) {#constructor_1}
 
-Yeni bir örneğini başlatır[`Icon`](../../icon) sınıfı ve istenen boyutla eşleşen simge sürümünü bulmaya çalışır.
+[`Icon`](../) sınıfının yeni bir örneğini başlatır ve istenen boyuta uyan bir icon sürümünü bulmaya çalışır.
 
 ```csharp
 public Icon(Icon original, Size size)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| original | Icon | buIcon yeni boyutlandırılmış simgenin yükleneceği yer. |
-| size | Size | ASizeyenisinin yüksekliğini ve genişliğini belirten yapıIcon. |
+| original | Icon | Yeni boyutlandırılmış icon'un yükleneceği Icon. |
+| size | Boyut | Yeni Icon'un yüksekliğini ve genişliğini belirten bir Size yapısı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Size](../../size)
-* class [Icon](../../icon)
-* ad alanı [System.Drawing](../../icon)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Type, string) {#constructor_8}
 
-Yeni bir örneğini başlatır[`Icon`](../../icon) belirtilen derlemedeki bir kaynaktan sınıf.
+Belirtilen derlemedeki bir kaynaktan [`Icon`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public Icon(Type type, string resource)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| type | Type | AType kaynağın aranacağı derlemeyi belirtir. |
-| resource | String | Yüklenecek kaynak adı. |
+| tip | Tür | Kaynağın aranacağı derlemeyi belirten bir Tür. |
+| kaynak | String | Yüklenecek kaynak adı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Icon](../../icon)
-* ad alanı [System.Drawing](../../icon)
-* toplantı [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, Size) {#constructor_4}
 
-Yeni bir örneğini başlatır[`Icon`](../../icon) belirtilen akıştan belirtilen boyuttaki sınıf.
+Belirtilen akıştan belirtilen boyutta yeni bir [`Icon`](../) sınıfı örneği başlatır.
 
 ```csharp
 public Icon(Stream stream, Size size)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | Simge verilerini içeren akış. |
-| size | Size | Simgenin istenen boyutu. |
+| stream | Stream | Simge verisini içeren akış. |
+| size | Boyut | Icon'un istenen boyutu. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Size](../../size)
-* class [Icon](../../icon)
-* ad alanı [System.Drawing](../../icon)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, int, int) {#constructor_6}
 
-Yeni bir örneğini başlatır[`Icon`](../../icon) belirtilen dosyadan belirtilen genişlik ve yüksekliğe sahip sınıf.
+Belirtilen dosyadan belirtilen genişlik ve yükseklikte yeni bir [`Icon`](../) sınıfı örneği başlatır.
 
 ```csharp
 public Icon(string fileName, int width, int height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| fileName | String | içeren dosyanın adı ve yoluIcon veri. |
-| width | Int32 | İstenilen genişlikIcon. |
-| height | Int32 | İstenilen yükseklikIcon. |
+| fileName | String | Simge verisini içeren dosyanın adı ve yolu. |
+| genişlik | Int32 | Simgenin istenen genişliği. |
+| yükseklik | Int32 | Simgenin istenen yüksekliği. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Icon](../../icon)
-* ad alanı [System.Drawing](../../icon)
-* toplantı [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, int, int) {#constructor}
 
-Yeni bir örneğini başlatır[`Icon`](../../icon) sınıfı ve istenen boyutla eşleşen simgenin bir sürümünü bulmaya çalışır..
+Yeni bir [`Icon`](../) sınıfı örneği başlatır ve istenen boyuta uyan bir simge sürümü bulmaya çalışır.
 
 ```csharp
 public Icon(Icon original, int width, int height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| original | Icon | Farklı boyuttan yüklenecek simge. |
-| width | Int32 | Yeni simgenin genişliği. |
-| height | Int32 | Yeni simgenin yüksekliği. |
+| original | Icon | Farklı boyutta yüklenecek simge. |
+| genişlik | Int32 | Yeni simgenin genişliği. |
+| yükseklik | Int32 | Yeni simgenin yüksekliği. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Icon](../../icon)
-* ad alanı [System.Drawing](../../icon)
-* toplantı [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, int, int) {#constructor_3}
 
-Yeni bir örneğini başlatır[`Icon`](../../icon) belirtilen veri akışından ve belirtilen genişlik ve yüksekliğe sahip sınıf.
+Belirtilen veri akışından ve belirtilen genişlik ve yükseklikte yeni bir [`Icon`](../) sınıfı örneği başlatır.
 
 ```csharp
 public Icon(Stream stream, int width, int height)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | Simgenin yükleneceği veri akışı. |
-| width | Int32 | Simgenin piksel cinsinden genişliği. |
-| height | Int32 | Simgenin piksel cinsinden yüksekliği. |
+| stream | Stream | Simgeyi yüklemek için kullanılan veri akışı. |
+| genişlik | Int32 | Simgenin piksel cinsinden genişliği. |
+| yükseklik | Int32 | Simgenin piksel cinsinden yüksekliği. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Icon](../../icon)
-* ad alanı [System.Drawing](../../icon)
-* toplantı [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

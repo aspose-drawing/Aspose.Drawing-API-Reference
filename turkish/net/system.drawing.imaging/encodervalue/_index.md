@@ -1,51 +1,51 @@
 ---
-title: EncoderValue
-second_title: Aspose.Drawing for .NET API Referansı
-description: Bir JPEG veya TIFF görüntü kodlayıcısına iletilen parametre değerini belirtmek için kullanılır.EncoderParameters veyaEncoderParameters yöntemler.
+title: "EncoderValue Enum'ı"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Imaging.EncoderValue enum. EncoderParameters veya EncoderParameters yöntemleri kullanılırken JPEG veya TIFF görüntü kodlayıcısına iletilen parametre değerini belirtmek için kullanılır."
 type: docs
-weight: 720
+weight: 710
 url: /tr/net/system.drawing.imaging/encodervalue/
 ---
 ## EncoderValue enumeration
 
-Bir JPEG veya TIFF görüntü kodlayıcısına iletilen parametre değerini belirtmek için kullanılır.EncoderParameters) veyaEncoderParameters) yöntemler.
+EncoderParameters) veya EncoderParameters) yöntemlerini kullanırken bir JPEG veya TIFF görüntü kodlayıcısına geçirilen parametre değerini belirtmek için kullanılır.
 
 ```csharp
 public enum EncoderValue
 ```
 
-### değerler
+### Değerler
 
-| İsim | Değer | Tanım |
+| Ad | Değer | Açıklama |
 | --- | --- | --- |
 | ColorTypeCMYK | `0` | GDI+ sürüm 1.0'da kullanılmaz. |
 | ColorTypeYCCK | `1` | GDI+ sürüm 1.0'da kullanılmaz. |
-| CompressionLZW | `2` | LZW sıkıştırma şemasını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcıya geçirilebilir. |
-| CompressionCCITT3 | `3` | CCITT3 sıkıştırma şemasını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcıya geçirilebilir. |
-| CompressionCCITT4 | `4` | CCITT4 sıkıştırma şemasını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcıya geçirilebilir. |
-| CompressionRle | `5` | RLE sıkıştırma şemasını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcıya geçirilebilir. |
-| CompressionNone | `6` | Sıkıştırma olmadığını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcıya geçirilebilir. |
+| CompressionLZW | `2` | LZW sıkıştırma şemasını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcısına geçirilebilir. |
+| CompressionCCITT3 | `3` | CCITT3 sıkıştırma şemasını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcısına geçirilebilir. |
+| CompressionCCITT4 | `4` | CCITT4 sıkıştırma şemasını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcısına geçirilebilir. |
+| CompressionRle | `5` | RLE sıkıştırma şemasını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcısına geçirilebilir. |
+| CompressionNone | `6` | Sıkıştırma olmadığını belirtir. Sıkıştırma kategorisine ait bir parametre olarak TIFF kodlayıcısına geçirilebilir. |
 | ScanMethodInterlaced | `7` | GDI+ sürüm 1.0'da kullanılmaz. |
 | ScanMethodNonInterlaced | `8` | GDI+ sürüm 1.0'da kullanılmaz. |
 | VersionGif87 | `9` | GDI+ sürüm 1.0'da kullanılmaz. |
 | VersionGif89 | `10` | GDI+ sürüm 1.0'da kullanılmaz. |
 | RenderProgressive | `11` | GDI+ sürüm 1.0'da kullanılmaz. |
 | RenderNonProgressive | `12` | GDI+ sürüm 1.0'da kullanılmaz. |
-| TransformRotate90 | `13` | Görüntünün merkezi etrafında saat yönünde 90 derece döndürüleceğini belirtir. Dönüştürme kategorisine ait bir parametre olarak JPEG kodlayıcıya geçirilebilir. |
-| TransformRotate180 | `14` | Görüntünün merkezi etrafında 180 derece döndürüleceğini belirtir. Dönüştürme kategorisine ait bir parametre olarak JPEG kodlayıcıya geçirilebilir. |
-| TransformRotate270 | `15` | Görüntünün merkezi etrafında saat yönünde 270 derece döndürüleceğini belirtir. Dönüştürme kategorisine ait bir parametre olarak JPEG kodlayıcıya geçirilebilir. |
-| TransformFlipHorizontal | `16` | Resmin yatay olarak (dikey eksen etrafında) çevrileceğini belirtir. Dönüştürme kategorisine ait bir parametre olarak JPEG kodlayıcıya geçirilebilir. |
-| TransformFlipVertical | `17` | Resmin dikey olarak (yatay eksen etrafında) çevrileceğini belirtir. Dönüştürme kategorisine ait bir parametre olarak JPEG kodlayıcıya geçirilebilir. |
-| MultiFrame | `18` | Görüntünün birden fazla çerçevesi (sayfası) olduğunu belirtir. Kaydetme bayrağı kategorisine ait bir parametre olarak TIFF kodlayıcıya geçirilebilir. |
-| LastFrame | `19` | Çok kareli bir görüntüdeki son kareyi belirtir. Kaydetme bayrağı kategorisine ait bir parametre olarak TIFF kodlayıcıya geçirilebilir. |
-| Flush | `20` | Birden çok çerçeveli bir dosyanın veya akışın kapatılması gerektiğini belirtir. Kaydetme bayrağı kategorisine ait bir parametre olarak TIFF kodlayıcıya geçirilebilir. |
+| TransformRotate90 | `13` | Görüntünün merkez etrafında saat yönünde 90 derece döndürülmesi gerektiğini belirtir. Dönüşüm kategorisine ait bir parametre olarak JPEG kodlayıcısına geçirilebilir. |
+| TransformRotate180 | `14` | Görüntünün merkez etrafında 180 derece döndürülmesi gerektiğini belirtir. Dönüşüm kategorisine ait bir parametre olarak JPEG kodlayıcısına geçirilebilir. |
+| TransformRotate270 | `15` | Görüntünün merkez etrafında saat yönünde 270 derece döndürülmesi gerektiğini belirtir. Dönüşüm kategorisine ait bir parametre olarak JPEG kodlayıcısına geçirilebilir. |
+| TransformFlipHorizontal | `16` | Görüntünün yatay olarak (dikey eksen etrafında) ters çevrilmesi gerektiğini belirtir. Dönüşüm kategorisine ait bir parametre olarak JPEG kodlayıcısına geçirilebilir. |
+| TransformFlipVertical | `17` | Görüntünün dikey olarak (yatay eksen etrafında) ters çevrilmesi gerektiğini belirtir. Dönüşüm kategorisine ait bir parametre olarak JPEG kodlayıcısına geçirilebilir. |
+| MultiFrame | `18` | Görüntünün birden fazla çerçeve (sayfa) içerdiğini belirtir. Kaydetme bayrağı kategorisine ait bir parametre olarak TIFF kodlayıcısına geçirilebilir. |
+| LastFrame | `19` | Çoklu çerçeveli bir görüntüdeki son çerçeveyi belirtir. Kaydetme bayrağı kategorisine ait bir parametre olarak TIFF kodlayıcısına geçirilebilir. |
+| Flush | `20` | Çoklu çerçeveli bir dosya veya akışın kapatılması gerektiğini belirtir. Kaydetme bayrağı kategorisine ait bir parametre olarak TIFF kodlayıcısına geçirilebilir. |
 | FrameDimensionTime | `21` | GDI+ sürüm 1.0'da kullanılmaz. |
 | FrameDimensionResolution | `22` | GDI+ sürüm 1.0'da kullanılmaz. |
-| FrameDimensionPage | `23` | Bir görüntünün sayfa boyutuna bir çerçevenin ekleneceğini belirtir. Kaydetme bayrağı kategorisine ait bir parametre olarak TIFF kodlayıcıya geçirilebilir. |
+| FrameDimensionPage | `23` | Bir çerçevenin bir görüntünün sayfa boyutuna eklenmesi gerektiğini belirtir. Kaydetme bayrağı kategorisine ait bir parametre olarak TIFF kodlayıcısına geçirilebilir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing.Imaging](../../system.drawing.imaging)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

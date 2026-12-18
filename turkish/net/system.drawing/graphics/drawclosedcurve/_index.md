@@ -1,105 +1,105 @@
 ---
-title: DrawClosedCurve
-second_title: Aspose.Drawing for .NET API Referansı
-description: Belirtilen bir gerilimi kullanarak bir dizi PointF yapısı tarafından tanımlanan kapalı bir ana eğri çizer.
+title: "Graphics.DrawClosedCurve"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Graphics yöntemi. Belirtilen bir gerilim kullanarak PointF yapılarının bir dizisiyle tanımlanan kapalı bir kardinal spline çizer."
 type: docs
 weight: 290
 url: /tr/net/system.drawing/graphics/drawclosedcurve/
 ---
 ## DrawClosedCurve(Pen, PointF[], float, FillMode) {#drawclosedcurve_1}
 
-Belirtilen bir gerilimi kullanarak bir dizi PointF yapısı tarafından tanımlanan kapalı bir ana eğri çizer.
+Belirtilen bir gerilim kullanarak, PointF yapılarının bir dizisiyle tanımlanan kapalı bir kardinal spline çizer.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fillmode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | Pen eğrinin rengini, genişliğini ve yüksekliğini belirler. |
-| points | PointF[] | dizisiPointF spline'ı tanımlayan yapılar. |
-| tension | Single | Eğrinin gerilimini belirten 0.0F'ye eşit veya daha büyük değer. |
-| fillmode | FillMode | Eğrinin nasıl doldurulacağını belirleyen FillMode numaralandırmasının üyesi. Bu parametre gereklidir ancak yok sayılır. |
+| pen | Pen | Eğrinin renk, genişlik ve yüksekliğini belirleyen Pen. |
+| noktalar | PointF[] | Spline'i tanımlayan PointF yapı dizisi. |
+| tension | Single | Eğrinin gerilimini belirten, 0.0F değerine eşit veya daha büyük bir değer. |
+| fillmode | FillMode | FillMode sayımının üyesi, eğrinin nasıl doldurulacağını belirler. Bu parametre gereklidir ancak yok sayılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, PointF[]) {#drawclosedcurve}
 
-Bir dizi tarafından tanımlanan kapalı bir ana eğri çizerPointF yapılar.
+PointF yapılarının bir dizisiyle tanımlanan kapalı bir kardinal spline çizer.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen) eğrinin rengini, genişliğini ve yüksekliğini belirler. |
-| points | PointF[] | dizisiPointF spline'ı tanımlayan yapılar. |
+| pen | Pen | [`Pen`](../../pen/) eğrinin renk, genişlik ve yüksekliğini belirler. |
+| noktalar | PointF[] | Spline'i tanımlayan PointF yapı dizisi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[], float, FillMode) {#drawclosedcurve_3}
 
-Bir dizi tarafından tanımlanan kapalı bir ana eğri çizerPoint belirli bir gerilimi kullanan yapılar.
+Belirtilen bir gerilim kullanarak, Point yapılarının bir dizisiyle tanımlanan kapalı bir kardinal spline çizer.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fillmode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | Pen eğrinin rengini, genişliğini ve yüksekliğini belirler. |
-| points | Point[] | dizisiPoint spline'ı tanımlayan yapılar. |
-| tension | Single | Eğrinin gerilimini belirten 0.0F'ye eşit veya daha büyük değer. |
-| fillmode | FillMode | Eğrinin nasıl doldurulacağını belirleyen FillMode numaralandırmasının üyesi. Bu parametre gereklidir ancak yok sayılır. |
+| pen | Pen | Eğrinin renk, genişlik ve yüksekliğini belirleyen Pen. |
+| noktalar | Point[] | Spline'i tanımlayan Point yapı dizisi. |
+| tension | Single | Eğrinin gerilimini belirten, 0.0F değerine eşit veya daha büyük bir değer. |
+| fillmode | FillMode | FillMode sayımının üyesi, eğrinin nasıl doldurulacağını belirler. Bu parametre gereklidir ancak yok sayılır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[]) {#drawclosedcurve_2}
 
-Bir dizi tarafından tanımlanan kapalı bir ana eğri çizerPoint yapılar.
+Point yapılarının bir dizisiyle tanımlanan kapalı bir kardinal spline çizer.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen) eğrinin rengini, genişliğini ve yüksekliğini belirler. |
-| points | Point[] | dizisiPoint spline'ı tanımlayan yapılar. |
+| pen | Pen | [`Pen`](../../pen/) eğrinin renk, genişlik ve yüksekliğini belirler. |
+| noktalar | Point[] | Spline'i tanımlayan Point yapı dizisi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

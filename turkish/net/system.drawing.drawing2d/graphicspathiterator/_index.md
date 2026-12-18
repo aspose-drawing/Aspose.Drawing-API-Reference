@@ -1,50 +1,50 @@
 ---
-title: GraphicsPathIterator
-second_title: Aspose.Drawing for .NET API Referansı
-description: Bir dizindeki alt yollar boyunca yineleme yeteneği sağlar.GraphicsPath ve her alt yolda bulunan şekil türlerini test edin. Bu sınıf devralınamaz.
+title: "Sınıf GraphicsPathIterator"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "System.Drawing.Drawing2D.GraphicsPathIterator sınıfı. Bir GraphicsPath içindeki alt yolları yineleme ve her alt yolda bulunan şekil türlerini test etme yeteneği sağlar. Bu sınıf miras alınamaz."
 type: docs
 weight: 270
 url: /tr/net/system.drawing.drawing2d/graphicspathiterator/
 ---
 ## GraphicsPathIterator class
 
-Bir dizindeki alt yollar boyunca yineleme yeteneği sağlar.GraphicsPath ve her alt yolda bulunan şekil türlerini test edin. Bu sınıf devralınamaz.
+Bir GraphicsPath içindeki alt yolları dolaşma ve her alt yolda bulunan şekil türlerini test etme yeteneği sağlar. Bu sınıf devralınamaz.
 
 ```csharp
 public sealed class GraphicsPathIterator : IDisposable
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [GraphicsPathIterator](graphicspathiterator)(GraphicsPath) | Yeni bir örneğini başlatır[`GraphicsPathIterator`](../graphicspathiterator) sınıf. |
+| [GraphicsPathIterator](graphicspathiterator/)(GraphicsPath) | `GraphicsPathIterator` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../system.drawing.drawing2d/graphicspathiterator/count) { get; } | Yoldaki noktaların sayısını alır. |
-| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount) { get; } | Yoldaki alt yolların sayısını alır. |
+| [Count](../../system.drawing.drawing2d/graphicspathiterator/count/) { get; } | Yoldaki nokta sayısını alır. |
+| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount/) { get; } | Yoldaki alt yol sayısını alır. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata)(ref PointF[], ref byte[], int, int) | İlişkili öğenin GraphicsPath.PathPoints özelliğini ve GraphicsPath.PathTypes özelliğini arrays kopyalar.[`GraphicsPath`](../graphicspath) belirtilen iki diziye. |
-| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose)() | Yönetilmeyen kaynakları serbest bırakma, serbest bırakma veya sıfırlama ile ilişkili uygulama tanımlı görevleri gerçekleştirir. |
-| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate)(ref PointF[], ref byte[]) | İlişkili öğenin GraphicsPath.PathPoints özelliğini ve GraphicsPath.PathTypes özelliğini arrays kopyalar.[`GraphicsPath`](../graphicspath) belirtilen iki diziye. |
-| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve)() | Yolun bununla ilişkili olup olmadığını gösterir.[`GraphicsPathIterator`](../graphicspathiterator) bir eğri içerir. |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker#nextmarker_1)(GraphicsPath) | Bu[`GraphicsPathIterator`](../graphicspathiterator) nesnenin bir[`GraphicsPath`](../graphicspath) onunla ilişkili nesne. Bu yöntem ilişkili nesneyi artırır.[`GraphicsPath`](../graphicspath) path içindeki bir sonraki işaretçiye ve geçerli işaretçi ile sonraki işaretçi (veya yolun sonu) arasındaki tüm noktaları bir saniyeye kopyalar[`GraphicsPath`](../graphicspath) nesne parametresine aktarıldı. |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker#nextmarker)(out int, out int) | Artırır[`GraphicsPathIterator`](../graphicspathiterator)path içindeki bir sonraki işaretçiye geçer ve [out] parametreleri aracılığıyla başlangıç ve bitiş dizinlerini döndürür. |
-| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype)(out byte, out int, out int) | Hepsi aynı türe sahip olan sonraki veri noktası grubunun başlangıç dizinini ve bitiş dizinini alır. |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath#nextsubpath_1)(GraphicsPath, out bool) | Bunun ilişkili yolundan sonraki şekli (alt yol) alır[`GraphicsPathIterator`](../graphicspathiterator) . |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath#nextsubpath)(out int, out int, out bool) | [`GraphicsPathIterator`](../graphicspathiterator) yoldaki bir sonraki alt yola. Sonraki alt yolun başlangıç dizini ve bitiş dizini [out] parametrelerinde bulunur. |
-| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind)() | Bunu geri sarar[`GraphicsPathIterator`](../graphicspathiterator) ilişkili yolunun başına. |
+| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata/)(ref PointF[], ref byte[], int, int) | İlgili [`GraphicsPath`](../graphicspath/) nesnesinin GraphicsPath.PathPoints özelliği ve GraphicsPath.PathTypes özelliği dizilerini belirtilen iki diziye kopyalar. |
+| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose/)() | Yönetilmeyen kaynakların serbest bırakılması, bırakılması veya sıfırlanmasıyla ilgili uygulama tanımlı görevleri yürütür. |
+| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate/)(ref PointF[], ref byte[]) | İlgili [`GraphicsPath`](../graphicspath/) nesnesinin GraphicsPath.PathPoints özelliği ve GraphicsPath.PathTypes özelliği dizilerini belirtilen iki diziye kopyalar. |
+| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve/)() | Bu `GraphicsPathIterator` ile ilişkili yolun bir eğri içerip içermediğini gösterir. |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker_1)(GraphicsPath) | Bu `GraphicsPathIterator` nesnesi, ona ilişkilendirilmiş bir [`GraphicsPath`](../graphicspath/) nesnesine sahiptir. Bu yöntem, ilişkili [`GraphicsPath`](../graphicspath/) nesnesini yolundaki bir sonraki işaretçiye ilerletir ve mevcut işaretçi ile bir sonraki işaretçi (veya yol sonu) arasındaki tüm noktaları parametre olarak verilen ikinci bir [`GraphicsPath`](../graphicspath/) nesnesine kopyalar. |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker)(out int, out int) | `GraphicsPathIterator` nesnesini yoldaki bir sonraki işaretçiye ilerletir ve başlangıç ve bitiş indekslerini [out] parametreleri aracılığıyla döndürür. |
+| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype/)(out byte, out int, out int) | Aynı türe sahip bir sonraki veri noktası grubunun başlangıç ve bitiş indekslerini alır. |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath_1)(GraphicsPath, out bool) | Bu `GraphicsPathIterator`'ın ilişkili yolundan bir sonraki şekli (alt yolu) alır. |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath)(out int, out int, out bool) | `GraphicsPathIterator` nesnesini yoldaki bir sonraki alt yola taşır. Bir sonraki alt yolun başlangıç ve bitiş indeksleri [out] parametrelerinde bulunur. |
+| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind/)() | Bu `GraphicsPathIterator` nesnesini ilişkili yolunun başına geri sarar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* toplantı [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,116 +1,116 @@
 ---
-title: PathGradientBrush
-second_title: Aspose.Drawing for .NET API Referansı
-description: Yeni bir örneğini başlatırPathGradientBrushsystem.drawing.drawing2d/pathgradientbrush belirtilen noktalara sahip sınıf.
+title: "PathGradientBrush.PathGradientBrush"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "PathGradientBrush yapıcı. Belirtilen noktalarla PathGradientBrush sınıfının yeni bir örneğini başlatır"
 type: docs
 weight: 10
 url: /tr/net/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ---
 ## PathGradientBrush(PointF[]) {#constructor_1}
 
-Yeni bir örneğini başlatır[`PathGradientBrush`](../../pathgradientbrush) belirtilen noktalara sahip sınıf.
+Belirtilen noktalarla [`PathGradientBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public PathGradientBrush(PointF[] points)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| points | PointF[] | bir diziPointF yolun köşelerini oluşturan point 'yi temsil eden yapılar. |
+| noktalar | PointF[] | Yolun köşe noktalarını oluşturan noktaları temsil eden PointF yapılarının bir dizisi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [PathGradientBrush](../../pathgradientbrush)
-* ad alanı [System.Drawing.Drawing2D](../../pathgradientbrush)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(PointF[], WrapMode) {#constructor_2}
 
-Yeni bir örneğini başlatır[`PathGradientBrush`](../../pathgradientbrush) belirtilen noktalara ve kaydırma moduna sahip sınıf.
+Belirtilen noktalar ve sarma modu ile [`PathGradientBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public PathGradientBrush(PointF[] points, WrapMode wrapMode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| points | PointF[] | bir diziPointF yolun köşelerini oluşturan point 'yi temsil eden yapılar. |
-| wrapMode | WrapMode | AWrapMode bu, dolguların ile nasıl çizileceğini belirtir.PathGradientBrush kiremitlidir. |
+| noktalar | PointF[] | Yolun köşe noktalarını oluşturan noktaları temsil eden PointF yapılarının bir dizisi. |
+| wrapMode | WrapMode | Bu PathGradientBrush ile çizilen doldurmaların nasıl döşeneceğini belirten bir WrapMode. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [PointF](../../../system.drawing/pointf)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* ad alanı [System.Drawing.Drawing2D](../../pathgradientbrush)
-* toplantı [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[]) {#constructor_3}
 
-Yeni bir örneğini başlatır[`PathGradientBrush`](../../pathgradientbrush) belirtilen noktalara sahip sınıf.
+Belirtilen noktalarla [`PathGradientBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public PathGradientBrush(Point[] points)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| points | Point[] | bir diziPoint yolun köşelerini oluşturan point 'yi temsil eden yapılar. |
+| noktalar | Point[] | Yolun köşe noktalarını oluşturan noktaları temsil eden Point yapılarının bir dizisi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Point](../../../system.drawing/point)
-* class [PathGradientBrush](../../pathgradientbrush)
-* ad alanı [System.Drawing.Drawing2D](../../pathgradientbrush)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[], WrapMode) {#constructor_4}
 
-Yeni bir örneğini başlatır[`PathGradientBrush`](../../pathgradientbrush) belirtilen noktalara ve kaydırma moduna sahip sınıf.
+Belirtilen noktalar ve sarma modu ile [`PathGradientBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public PathGradientBrush(Point[] points, WrapMode wrapMode)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| points | Point[] | bir diziPoint yolun köşelerini oluşturan noktaları temsil eden yapılar. |
-| wrapMode | WrapMode | AWrapMode bu, dolguların ile nasıl çizileceğini belirtir.PathGradientBrush kiremitlidir. |
+| noktalar | Point[] | Yolun köşe noktalarını oluşturan noktaları temsil eden Point yapılarının bir dizisi. |
+| wrapMode | WrapMode | Bu PathGradientBrush ile çizilen doldurmaların nasıl döşeneceğini belirten bir WrapMode. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [Point](../../../system.drawing/point)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* ad alanı [System.Drawing.Drawing2D](../../pathgradientbrush)
-* toplantı [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(GraphicsPath) {#constructor}
 
-Yeni bir örneğini başlatır[`PathGradientBrush`](../../pathgradientbrush) belirtilen yola sahip sınıf.
+Belirtilen yol ile [`PathGradientBrush`](../) sınıfının yeni bir örneğini başlatır.
 
 ```csharp
 public PathGradientBrush(GraphicsPath path)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| path | GraphicsPath | buGraphicsPath bu, tarafından doldurulan alanı tanımlar.PathGradientBrush. |
+| path | GraphicsPath | Bu PathGradientBrush tarafından doldurulan alanı tanımlayan GraphicsPath. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [GraphicsPath](../../graphicspath)
-* class [PathGradientBrush](../../pathgradientbrush)
-* ad alanı [System.Drawing.Drawing2D](../../pathgradientbrush)
-* toplantı [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

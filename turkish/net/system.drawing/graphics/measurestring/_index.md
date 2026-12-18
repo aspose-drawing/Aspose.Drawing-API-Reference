@@ -1,214 +1,214 @@
 ---
-title: MeasureString
-second_title: Aspose.Drawing for .NET API Referansı
-description: Belirtilen dizeyle çizildiğinde belirtilen dizeyi ölçerFont .
+title: "Graphics.MeasureString"
+second_title: "Aspose.Drawing .NET API Referansı"
+description: "Graphics yöntemi. Belirtilen Font ile çizildiğinde belirtilen dizeyi ölçer."
 type: docs
 weight: 620
 url: /tr/net/system.drawing/graphics/measurestring/
 ---
 ## MeasureString(string, Font) {#measurestring}
 
-Belirtilen dizeyle çizildiğinde belirtilen dizeyi ölçerFont .
+Belirtilen Yazı Tipi ile çizildiğinde belirtilen dizeyi ölçer.
 
 ```csharp
 public SizeF MeasureString(string text, Font font)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| text | String | Ölçmek için dize. |
-| font | Font | Font dizenin metin biçimini tanımlar. |
+| metin | String | Ölçülecek dize. |
+| yazı tipi | YazıTipi | Dizenin metin biçimini tanımlayan yazı tipi. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birSizeF tarafından belirtilen birimlerde, boyutunu temsil eden yapıPageUnit tarafından belirtilen dizesinin özelliği*text* ile çizilen parametre*font* parametre.
+Bu yöntem, *text* parametresiyle belirtilen ve *font* parametresiyle çizilen dizenin, PageUnit özelliğiyle belirtilen birimlerdeki boyutunu temsil eden bir SizeF yapısı döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF) {#measurestring_4}
 
-Belirtilen dizeyle çizildiğinde belirtilen dizeyi ölçerFont .
+Belirtilen Yazı Tipi ile çizildiğinde belirtilen dizeyi ölçer.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| text | String | Ölçmek için dize. |
-| font | Font | Font dizenin metin biçimini tanımlar. |
-| layoutArea | SizeF | SizeF metin için maksimum yerleşim alanını belirten yapı. |
+| metin | String | Ölçülecek dize. |
+| yazı tipi | YazıTipi | Dizenin metin biçimini tanımlayan yazı tipi. |
+| layoutArea | SizeF | Metin için maksimum yerleşim alanını belirten SizeF yapısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birSizeF tarafından belirtilen birimlerde, boyutunu temsil eden yapıPageUnit tarafından belirtilen dizesinin özelliği*text* ile çizilen parametre*font* parametre.
+Bu yöntem, *text* parametresiyle belirtilen ve *font* parametresiyle çizilen dizenin, PageUnit özelliğiyle belirtilen birimlerdeki boyutunu temsil eden bir SizeF yapısı döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int) {#measurestring_1}
 
-Belirtilen dizeyle çizildiğinde belirtilen dizeyi ölçerFont .
+Belirtilen Yazı Tipi ile çizildiğinde belirtilen dizeyi ölçer.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| text | String | Ölçmek için dize. |
-| font | Font | Font dizenin metin biçimini tanımlar. |
-| width | Int32 | Dizenin piksel cinsinden maksimum genişliği. |
+| metin | String | Ölçülecek dize. |
+| yazı tipi | YazıTipi | Dizenin metin biçimini tanımlayan yazı tipi. |
+| genişlik | Int32 | Dizgenin piksel cinsinden maksimum genişliği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birSizeF tarafından belirtilen birimlerde, boyutunu temsil eden yapıPageUnit tarafından belirtilen dizesinin özelliği*text* ile çizilen parametre*font* parametre.
+Bu yöntem, *text* parametresiyle belirtilen ve *font* parametresiyle çizilen dizenin, PageUnit özelliğiyle belirtilen birimlerdeki boyutunu temsil eden bir SizeF yapısı döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, PointF, StringFormat) {#measurestring_3}
 
-Belirtilen dizeyle çizildiğinde belirtilen dizeyi ölçerFont ve belirtilen ile biçimlendirilmiş StringFormat .
+Belirtilen Yazı Tipi ile çizildiğinde ve belirtilen StringFormat ile biçimlendirildiğinde belirtilen dizeyi ölçer.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, PointF origin, StringFormat stringFormat)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| text | String | Ölçmek için dize. |
-| font | Font | Fontdizenin metin biçimini tanımlar. |
-| origin | PointF | PointF dizenin sol üst köşesini temsil eden yapı. |
-| stringFormat | StringFormat | StringFormat dize için satır aralığı gibi biçimlendirme bilgilerini temsil eder. |
+| metin | String | Ölçülecek dize. |
+| yazı tipi | YazıTipi | Font, dizgenin metin biçimini tanımlar. |
+| orijin | PointF | Dizgenin sol üst köşesini temsil eden PointF yapısı. |
+| stringFormat | StringFormat | Dize için satır aralığı gibi biçimlendirme bilgilerini temsil eden StringFormat. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birSizeF tarafından belirtilen birimlerde, boyutunu temsil eden yapıPageUnit tarafından belirtilen dizesinin özelliği*text* ile çizilen parametre*font* parametresi ve*stringFormat* parametre.
+Bu yöntem, *text* parametresiyle belirtilen ve *font* parametresi ile *stringFormat* parametresi kullanılarak çizilen dizgenin, PageUnit özelliğiyle belirtilen birimlerdeki boyutunu temsil eden bir SizeF yapısı döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* struct [PointF](../../pointf)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* struct [PointF](../../pointf/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int, StringFormat) {#measurestring_2}
 
-Belirtilen dizeyle çizildiğinde belirtilen dizeyi ölçerFont ve belirtilen ile biçimlendirilmiş StringFormat .
+Belirtilen Yazı Tipi ile çizildiğinde ve belirtilen StringFormat ile biçimlendirildiğinde belirtilen dizeyi ölçer.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width, StringFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| text | String | Ölçmek için dize. |
-| font | Font | Font dizenin metin biçimini tanımlar. |
-| width | Int32 | Dizenin maksimum genişliği. |
-| format | StringFormat | StringFormat bu, dize için satır aralığı gibi biçimlendirme bilgilerini, temsil eder. |
+| metin | String | Ölçülecek dize. |
+| yazı tipi | YazıTipi | Dizenin metin biçimini tanımlayan yazı tipi. |
+| genişlik | Int32 | Dizgenin maksimum genişliği. |
+| biçim | StringFormat | Dize için satır aralığı gibi biçimlendirme bilgilerini temsil eden StringFormat. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birSizeF tarafından belirtilen birimlerde, boyutunu temsil eden yapıPageUnit özelliği, içinde belirtilen dizenin*text* ile çizilen parametre*font* parametre ve*format* parametre.
+Bu yöntem, *text* parametresinde belirtilen ve *font* parametresi ile *format* parametresi kullanılarak çizilen dizgenin, PageUnit özelliğiyle belirtilen birimlerdeki boyutunu temsil eden bir SizeF yapısı döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat) {#measurestring_5}
 
-Belirtilen dizeyle çizildiğinde belirtilen dizeyi ölçerFont ve belirtilen ile biçimlendirilmiş StringFormat .
+Belirtilen Yazı Tipi ile çizildiğinde ve belirtilen StringFormat ile biçimlendirildiğinde belirtilen dizeyi ölçer.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| text | String | Ölçmek için dize. |
-| font | Font | Fontdizenin metin biçimini tanımlar. |
-| layoutArea | SizeF | SizeF metin için maksimum yerleşim alanını belirten yapı. |
-| stringFormat | StringFormat | StringFormat bu, dize için satır aralığı gibi biçimlendirme bilgilerini, temsil eder. |
+| metin | String | Ölçülecek dize. |
+| yazı tipi | YazıTipi | Font, dizgenin metin biçimini tanımlar. |
+| layoutArea | SizeF | Metin için maksimum yerleşim alanını belirten SizeF yapısı. |
+| stringFormat | StringFormat | Dize için satır aralığı gibi biçimlendirme bilgilerini temsil eden StringFormat. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birSizeF tarafından belirtilen birimlerde, boyutunu temsil eden yapıPageUnit özelliği, içinde belirtilen dizenin*text* ile çizilen parametre*font* parametre ve*stringFormat* parametre.
+Bu yöntem, *text* parametresiyle belirtilen ve *font* parametresi ile *stringFormat* parametresi kullanılarak çizilen dizgenin, PageUnit özelliğiyle belirtilen birimlerdeki boyutunu temsil eden bir SizeF yapısı döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat, out int, out int) {#measurestring_6}
 
-Belirtilen dizeyle çizildiğinde belirtilen dizeyi ölçerFont ve belirtilen ile biçimlendirilmiş StringFormat .
+Belirtilen Yazı Tipi ile çizildiğinde ve belirtilen StringFormat ile biçimlendirildiğinde belirtilen dizeyi ölçer.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat, 
     out int charactersFitted, out int linesFilled)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| text | String | Ölçmek için dize. |
-| font | Font | Fontdizenin metin biçimini tanımlar. |
-| layoutArea | SizeF | SizeF metin için maksimum yerleşim alanını belirten yapı. |
-| stringFormat | StringFormat | StringFormat bu, dize için satır aralığı gibi biçimlendirme bilgilerini, temsil eder. |
-| charactersFitted | Int32& | Dizedeki karakter sayısı. |
-| linesFilled | Int32& | Dizedeki metin satırı sayısı. |
+| metin | String | Ölçülecek dize. |
+| yazı tipi | YazıTipi | Font, dizgenin metin biçimini tanımlar. |
+| layoutArea | SizeF | Metin için maksimum yerleşim alanını belirten SizeF yapısı. |
+| stringFormat | StringFormat | Dize için satır aralığı gibi biçimlendirme bilgilerini temsil eden StringFormat. |
+| charactersFitted | Int32& | Dizgedeki karakter sayısı. |
+| linesFilled | Int32& | Dizgedeki metin satır sayısı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu yöntem, birSizeF tarafından belirtilen birimlerde, boyutunu temsil eden yapıPageUnit özelliği, içinde belirtilen dizenin*text* ile çizilen parametre*font* parametre ve*stringFormat* parametre.
+Bu yöntem, *text* parametresiyle belirtilen ve *font* parametresi ile *stringFormat* parametresi kullanılarak çizilen dizgenin, PageUnit özelliğiyle belirtilen birimlerdeki boyutunu temsil eden bir SizeF yapısı döndürür.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* ad alanı [System.Drawing](../../graphics)
-* toplantı [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
