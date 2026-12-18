@@ -1,44 +1,44 @@
 ---
-title: CopyPixelOperation
-second_title: Aspose.Drawing för .NET API Referens
-description: Bestämmer hur källfärgen i en kopieringspixeloperation kombineras med målfärgen för att resultera i en slutlig färg.
+title: "Enum CopyPixelOperation"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "System.Drawing.CopyPixelOperation‑enum. Bestämmer hur källfärgen i en copy‑pixel‑operation kombineras med destinationsfärgen för att resultera i en slutgiltig färg."
 type: docs
 weight: 120
 url: /sv/net/system.drawing/copypixeloperation/
 ---
 ## CopyPixelOperation enumeration
 
-Bestämmer hur källfärgen i en kopieringspixeloperation kombineras med målfärgen för att resultera i en slutlig färg.
+Bestämmer hur källfärgen i en kopiera-pixel-operation kombineras med destinationsfärgen för att resultera i en slutgiltig färg.
 
 ```csharp
 public enum CopyPixelOperation
 ```
 
-### Värderingar
+### Värden
 
-| namn | Värde | Beskrivning |
+| Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| NoMirrorBitmap | `-2147483648` | Bitmappen är inte speglad. |
-| Blackness | `66` | Destinationsområdet fylls med färgen som är associerad med index 0 i den fysiska paletten. (Denna färg är svart för den fysiska standardpaletten.) |
-| NotSourceErase | `1114278` | Käll- och målfärgerna kombineras med hjälp av Boolean`ELLER` operatorn, och den resulterande färgen inverteras sedan. |
+| NoMirrorBitmap | `-2147483648` | Bitmap‑bilden är inte speglad. |
+| Blackness | `66` | Destinationsområdet fylls genom att använda färgen som är associerad med index 0 i den fysiska paletten. (Denna färg är svart för standard‑fysisk palett.) |
+| NotSourceErase | `1114278` | Käll‑ och destinationsfärger kombineras med den boolska `OR`‑operatorn, och den resulterande färgen inverteras sedan. |
 | NotSourceCopy | `3342344` | Det inverterade källområdet kopieras till destinationen. |
-| SourceErase | `4457256` | De inverterade färgerna i målområdet kombineras med färgerna i källområdet med hjälp av det booleska`OCH` operator. |
-| DestinationInvert | `5570569` | Destinationsområdet är inverterat. |
-| PatInvert | `5898313` | Färgerna på penseln som för närvarande är valda i destinationsenhetskontexten kombineras med färgerna på destinationen använder den booleska`XOR` operator. |
-| SourceInvert | `6684742` | Färgerna i käll- och målområdena kombineras med hjälp av Boolean`XOR` operator. |
-| SourceAnd | `8913094` | Färgerna i käll- och målområdena kombineras med hjälp av Boolean`OCH` operator. |
-| MergePaint | `12255782` | Färgerna i det inverterade källområdet slås samman med färgerna i målområdet genom att använda det booleska`ELLER` operator. |
-| MergeCopy | `12583114` | Färgerna i källområdet slås samman med färgerna på den valda borsten i målenhetskontexten med hjälp av den booleska`OCH` operator. |
-| SourceCopy | `13369376` | Källområdet kopieras direkt till målområdet. |
-| SourcePaint | `15597702` | Färgerna i käll- och målområdena kombineras med hjälp av Boolean`ELLER` operator. |
-| PatCopy | `15728673` | Den pensel som för närvarande är vald i destinationsenhetskontexten kopieras till destinationsbitmappen. |
-| PatPaint | `16452105` | Färgerna på penseln som för närvarande är valda i målenhetskontexten kombineras med färgerna i det inverterade källområdet med hjälp av boolesk`ELLER` operatör. Resultatet av denna operation kombineras med färgerna i målområdet med hjälp av det booleska`ELLER` operator. |
-| Whiteness | `16711778` | Destinationsområdet fylls med färgen som är associerad med index 1 i den fysiska paletten. (Denna färg är vit för den fysiska standardpaletten.) |
-| CaptureBlt | `1073741824` | Fönster som är lagrade ovanpå ditt fönster ingår i den resulterande bilden. Som standard innehåller bilden bara ditt fönster. Observera att detta i allmänhet inte kan användas för utskriftsenhetssammanhang. |
+| SourceErase | `4457256` | De inverterade färgerna i destinationsområdet kombineras med färgerna i källområdet med den boolska `AND`‑operatorn. |
+| DestinationInvert | `5570569` | Destinationsområdet inverteras. |
+| PatInvert | `5898313` | Färgerna på den pensel som för närvarande är vald i destinationsenhetens kontext kombineras med färgerna i destinationen med den boolska `XOR`‑operatorn. |
+| SourceInvert | `6684742` | Färgerna i käll‑ och destinationsområdena kombineras med den boolska `XOR`‑operatorn. |
+| SourceAnd | `8913094` | Färgerna i käll‑ och destinationsområdena kombineras med den boolska `AND`‑operatorn. |
+| MergePaint | `12255782` | Färgerna i det inverterade källområdet slås samman med färgerna i destinationsområdet genom att använda den boolska `OR`‑operatorn. |
+| MergeCopy | `12583114` | Färgerna i källområdet slås samman med färgerna i den valda penseln i destinationsenhetens kontext med hjälp av den booleska `AND`-operatorn. |
+| SourceCopy | `13369376` | Källområdet kopieras direkt till destinationsområdet. |
+| SourcePaint | `15597702` | Färgerna i käll- och destinationsområdena kombineras med den booleska `OR`-operatorn. |
+| PatCopy | `15728673` | Den pensel som för närvarande är vald i destinationsenhetens kontext kopieras till destinationsbitmapen. |
+| PatPaint | `16452105` | Färgerna i den pensel som för närvarande är vald i destinationsenhetens kontext kombineras med färgerna i det inverterade källområdet med den booleska `OR`-operatorn. Resultatet av denna operation kombineras med färgerna i destinationsområdet med den booleska `OR`-operatorn. |
+| Whiteness | `16711778` | Destinationsområdet fylls genom att använda färgen som är associerad med index 1 i den fysiska paletten. (Denna färg är vit för standardpaletten.) |
+| CaptureBlt | `1073741824` | Fönster som är lagrade ovanpå ditt fönster inkluderas i den resulterande bilden. Som standard innehåller bilden endast ditt fönster. Observera att detta generellt inte kan användas för utskriftsenhetens kontexter. |
 
 ### Se även
 
-* namnutrymme [System.Drawing](../../system.drawing)
-* hopsättning [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

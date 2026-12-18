@@ -1,14 +1,14 @@
 ---
-title: FillPolygon
-second_title: Aspose.Drawing för .NET API Referens
-description: Fyller det inre av en polygon som definieras av en matris med punkter specificerade av PointFstrukturer med det angivna fyllningsläget.
+title: "Graphics.FillPolygon"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "Graphics‑metod. Fyller insidan av en polygon som definieras av en array av punkter specificerade av PointF‑strukturer med det angivna fyllningsläget."
 type: docs
 weight: 520
 url: /sv/net/system.drawing/graphics/fillpolygon/
 ---
 ## FillPolygon(Brush, PointF[], FillMode) {#fillpolygon_1}
 
-Fyller det inre av en polygon som definieras av en matris med punkter specificerade av PointF-strukturer med det angivna fyllningsläget.
+Fyller insidan av en polygon definierad av en array av punkter specificerade av PointF‑strukturer med det angivna fyllningsläget.
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
@@ -16,24 +16,24 @@ public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| brush | Brush | Pensel som bestämmer fyllningens egenskaper. |
-| points | PointF[] | Array av PointF-strukturer som representerar toppen av polygonen som ska fyllas. |
-| fillMode | FillMode | Medlem av FillMode-uppräkningen som bestämmer stilen på fyllningen. |
+| pensel | Pensel | Pensel som bestämmer egenskaperna för fyllningen. |
+| punkter | PointF[] | Array av PointF‑strukturer som representerar polygonens hörn som ska fyllas. |
+| fillMode | FillMode | Medlem av FillMode‑enumerationen som bestämmer fyllningsstilen. |
 
 ### Se även
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, PointF[]) {#fillpolygon}
 
-Fyller det inre av en polygon som definieras av en matris med punkter som specificeras avPointF strukturer.
+Fyller insidan av en polygon definierad av en array av punkter specificerade av PointF‑strukturer.
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points)
@@ -41,22 +41,22 @@ public void FillPolygon(Brush brush, PointF[] points)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| brush | Brush | Brush som bestämmer fyllningens egenskaper. |
-| points | PointF[] | Uppsättning avPointF strukturer som representerar toppen av polygonen som ska fyllas. |
+| pensel | Pensel | Pensel som bestämmer egenskaperna för fyllningen. |
+| punkter | PointF[] | Array av PointF‑strukturer som representerar polygonens hörn som ska fyllas. |
 
 ### Se även
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[]) {#fillpolygon_2}
 
-Fyller det inre av en polygon som definieras av en matris med punkter som specificeras avPoint strukturer.
+Fyller insidan av en polygon definierad av en array av punkter specificerade av Point‑strukturer.
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points)
@@ -64,22 +64,22 @@ public void FillPolygon(Brush brush, Point[] points)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| brush | Brush | Brush som bestämmer fyllningens egenskaper. |
-| points | Point[] | Uppsättning avPoint strukturer som representerar toppen av polygonen som ska fyllas. |
+| pensel | Pensel | Pensel som bestämmer egenskaperna för fyllningen. |
+| punkter | Point[] | Array av Point‑strukturer som representerar polygonens hörn som ska fyllas. |
 
 ### Se även
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[], FillMode) {#fillpolygon_3}
 
-Fyller det inre av en polygon som definieras av en matris med punkter som specificeras avPoint strukturer som använder det angivna fyllningsläget.
+Fyller insidan av en polygon definierad av en array av punkter specificerade av Point‑strukturer med det angivna fyllningsläget.
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
@@ -87,17 +87,17 @@ public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| brush | Brush | Brush som bestämmer fyllningens egenskaper. |
-| points | Point[] | Uppsättning avPointstrukturer som representerar toppen av polygonen som ska fyllas. |
-| fillMode | FillMode | Medlem av FillMode-uppräkningen som bestämmer stilen på fyllningen. |
+| pensel | Pensel | Pensel som bestämmer egenskaperna för fyllningen. |
+| punkter | Point[] | Array av Point‑strukturer som representerar polygonens hörn som ska fyllas. |
+| fillMode | FillMode | Medlem av FillMode‑enumerationen som bestämmer fyllningsstilen. |
 
 ### Se även
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

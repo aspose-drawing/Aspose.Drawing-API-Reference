@@ -1,14 +1,14 @@
 ---
-title: SetWrapMode
-second_title: Aspose.Drawing för .NET API Referens
-description: Ställer in lindningsläget som används för att bestämma hur en textur ska kaklas över en form eller vid formgränser. En textur är sida vid sida över en form för att fylla i den när strukturen är mindre än formen den fyller.
+title: "ImageAttributes.SetWrapMode"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "ImageAttributes‑metod. Ställer in omslagsläget som används för att bestämma hur en textur ska tile‑läggas över en form eller vid formgränser. En textur tile‑läggs över en form för att fylla den när texturen är mindre än den form den fyller."
 type: docs
 weight: 240
 url: /sv/net/system.drawing.imaging/imageattributes/setwrapmode/
 ---
 ## SetWrapMode(WrapMode) {#setwrapmode}
 
-Ställer in lindningsläget som används för att bestämma hur en textur ska kaklas över en form, eller vid formgränser. En textur är sida vid sida över en form för att fylla i den när strukturen är mindre än formen den fyller.
+Ställer in wrap-läget som används för att bestämma hur en textur ska tileas över en form, eller vid formens gränser. En textur tileas över en form för att fylla i den när texturen är mindre än den form den fyller.
 
 ```csharp
 public void SetWrapMode(WrapMode mode)
@@ -16,20 +16,20 @@ public void SetWrapMode(WrapMode mode)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| mode | WrapMode | Ett inslag avWrapMode som anger hur upprepade kopior av en image används för att lägga till ett område. |
+| läge | WrapMode | Ett element av WrapMode som specificerar hur upprepade kopior av en bild används för att tile‑lägga ett område. |
 
 ### Se även
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* class [ImageAttributes](../../imageattributes)
-* namnutrymme [System.Drawing.Imaging](../../imageattributes)
-* hopsättning [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color) {#setwrapmode_1}
 
-Ställer in lindningsläget och färgen som används för att bestämma hur en textur ska kaklas över en form, eller vid formgränser. En textur är sida vid sida över en form för att fylla i den när strukturen är mindre än formen den fyller.
+Ställer in wrap-läget och färgen som används för att bestämma hur en textur ska tileas över en form, eller vid formens gränser. En textur tileas över en form för att fylla i den när texturen är mindre än den form den fyller.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color)
@@ -37,22 +37,22 @@ public void SetWrapMode(WrapMode mode, Color color)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| mode | WrapMode | Ett inslag avWrapMode som anger hur upprepade kopior av en image används för att lägga till ett område. |
-| color | Color | EnColorobjekt som anger färgen på pixlar utanför en renderad bild. Denna färg är synlig om lägesparametern är inställd påClamp och källrektangeln passerade till[`DrawImage`](../../../system.drawing/graphics/drawimage) är större än själva bilden. |
+| läge | WrapMode | Ett element av WrapMode som specificerar hur upprepade kopior av en bild används för att tile‑lägga ett område. |
+| color | Color | Ett Color‑objekt som specificerar färgen på pixlar utanför en renderad bild. Denna färg är synlig om läges‑parametern är satt till Clamp och källrektangeln som skickas till [`DrawImage`](../../../system.drawing/graphics/drawimage/) är större än själva bilden. |
 
 ### Se även
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* namnutrymme [System.Drawing.Imaging](../../imageattributes)
-* hopsättning [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color, bool) {#setwrapmode_2}
 
-Ställer in lindningsläget och färgen som används för att bestämma hur en textur ska kaklas över en form, eller vid formgränser. En textur är sida vid sida över en form för att fylla i den när strukturen är mindre än formen den fyller.
+Ställer in wrap-läget och färgen som används för att bestämma hur en textur ska tileas över en form, eller vid formens gränser. En textur tileas över en form för att fylla i den när texturen är mindre än den form den fyller.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color, bool clamp)
@@ -60,16 +60,16 @@ public void SetWrapMode(WrapMode mode, Color color, bool clamp)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| mode | WrapMode | Ett inslag avWrapMode som anger hur upprepade kopior av en image används för att lägga till ett område. |
-| color | Color | Ett färgobjekt som anger färgen på pixlar utanför en renderad bild. Denna färg är synlig om lägesparametern är inställd påClamp och källan rectangle skickades till[`DrawImage`](../../../system.drawing/graphics/drawimage) är större än själva bilden. |
-| clamp | Boolean | Denna parameter har ingen effekt. Ställ in den på false. |
+| läge | WrapMode | Ett element av WrapMode som specificerar hur upprepade kopior av en bild används för att tile‑lägga ett område. |
+| color | Color | Ett färgobjekt som specificerar färgen på pixlar utanför en renderad bild. Denna färg är synlig om läges‑parametern är satt till Clamp och källrektangeln som skickas till [`DrawImage`](../../../system.drawing/graphics/drawimage/) är större än själva bilden. |
+| clamp | Boolean | Denna parameter har ingen effekt. Sätt den till false. |
 
 ### Se även
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* namnutrymme [System.Drawing.Imaging](../../imageattributes)
-* hopsättning [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush
-second_title: Aspose.Drawing för .NET API Referens
-description: Initierar en ny instans avPathGradientBrushsystem.drawing.drawing2d/pathgradientbrush klass med de angivna punkterna.
+title: "PathGradientBrush.PathGradientBrush"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "PathGradientBrush konstruktor. Initierar en ny instans av PathGradientBrush-klassen med de angivna punkterna"
 type: docs
 weight: 10
 url: /sv/net/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ---
 ## PathGradientBrush(PointF[]) {#constructor_1}
 
-Initierar en ny instans av[`PathGradientBrush`](../../pathgradientbrush) klass med de angivna punkterna.
+Initierar en ny instans av [`PathGradientBrush`](../)-klassen med de angivna punkterna.
 
 ```csharp
 public PathGradientBrush(PointF[] points)
@@ -16,20 +16,20 @@ public PathGradientBrush(PointF[] points)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| points | PointF[] | En uppställning avPointF strukturer som representerar punkterna som utgör banans hörn. |
+| punkter | PointF[] | En array av PointF-strukturer som representerar de punkter som utgör hörnen på banan. |
 
 ### Se även
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [PathGradientBrush](../../pathgradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../pathgradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(PointF[], WrapMode) {#constructor_2}
 
-Initierar en ny instans av[`PathGradientBrush`](../../pathgradientbrush) klass med de angivna punkterna och lindningsläget.
+Initierar en ny instans av [`PathGradientBrush`](../)-klassen med de angivna punkterna och omslagsläget.
 
 ```csharp
 public PathGradientBrush(PointF[] points, WrapMode wrapMode)
@@ -37,22 +37,22 @@ public PathGradientBrush(PointF[] points, WrapMode wrapMode)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| points | PointF[] | En uppställning avPointF strukturer som representerar punkterna som utgör banans hörn. |
-| wrapMode | WrapMode | AWrapMode som anger hur fyllningar ritas med dettaPathGradientBrush är kaklade. |
+| punkter | PointF[] | En array av PointF-strukturer som representerar de punkter som utgör hörnen på banan. |
+| wrapMode | WrapMode | Ett WrapMode som specificerar hur fyllningar som ritas med denna PathGradientBrush tileas. |
 
 ### Se även
 
-* struct [PointF](../../../system.drawing/pointf)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../pathgradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[]) {#constructor_3}
 
-Initierar en ny instans av[`PathGradientBrush`](../../pathgradientbrush) klass med de angivna punkterna.
+Initierar en ny instans av [`PathGradientBrush`](../)-klassen med de angivna punkterna.
 
 ```csharp
 public PathGradientBrush(Point[] points)
@@ -60,20 +60,20 @@ public PathGradientBrush(Point[] points)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| points | Point[] | En uppställning avPoint strukturer som representerar punkterna som utgör banans hörn. |
+| punkter | Point[] | En array av Point-strukturer som representerar de punkter som utgör hörnen på banan. |
 
 ### Se även
 
-* struct [Point](../../../system.drawing/point)
-* class [PathGradientBrush](../../pathgradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../pathgradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[], WrapMode) {#constructor_4}
 
-Initierar en ny instans av[`PathGradientBrush`](../../pathgradientbrush) klass med de angivna punkterna och lindningsläget.
+Initierar en ny instans av [`PathGradientBrush`](../)-klassen med de angivna punkterna och omslagsläget.
 
 ```csharp
 public PathGradientBrush(Point[] points, WrapMode wrapMode)
@@ -81,22 +81,22 @@ public PathGradientBrush(Point[] points, WrapMode wrapMode)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| points | Point[] | En uppställning avPoint strukturer som representerar de punkter som utgör up spårens hörn. |
-| wrapMode | WrapMode | AWrapMode som anger hur fyllningar ritas med dettaPathGradientBrush är kaklade. |
+| punkter | Point[] | En array av Point-strukturer som representerar de punkter som utgör hörnen på banan. |
+| wrapMode | WrapMode | Ett WrapMode som specificerar hur fyllningar som ritas med denna PathGradientBrush tileas. |
 
 ### Se även
 
-* struct [Point](../../../system.drawing/point)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../pathgradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(GraphicsPath) {#constructor}
 
-Initierar en ny instans av[`PathGradientBrush`](../../pathgradientbrush) klass med den angivna sökvägen.
+Initierar en ny instans av [`PathGradientBrush`](../)-klassen med den angivna banan.
 
 ```csharp
 public PathGradientBrush(GraphicsPath path)
@@ -104,13 +104,13 @@ public PathGradientBrush(GraphicsPath path)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| path | GraphicsPath | DeGraphicsPath som definierar området fyllt av dettaPathGradientBrush. |
+| sökväg | GraphicsPath | GraphicsPath som definierar området som fylls av denna PathGradientBrush. |
 
 ### Se även
 
-* class [GraphicsPath](../../graphicspath)
-* class [PathGradientBrush](../../pathgradientbrush)
-* namnutrymme [System.Drawing.Drawing2D](../../pathgradientbrush)
-* hopsättning [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: Encoder
-second_title: Aspose.Drawing för .NET API Referens
-description: AnEncoder objekt kapslar in en globalt unik identifierare GUID som identifierar kategorin för en bildkodarparameter.
+title: "Klass Encoder"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "System.Drawing.Imaging.Encoder-klass. Ett Encoder-objekt kapslar in en globalt unik identifierare (GUID) som identifierar kategorin för en bildkodarparameter"
 type: docs
-weight: 690
+weight: 680
 url: /sv/net/system.drawing.imaging/encoder/
 ---
 ## Encoder class
 
-AnEncoder objekt kapslar in en globalt unik identifierare (GUID) som identifierar kategorin för en bildkodarparameter.
+Ett Encoder‑objekt kapslar in en globalt unik identifierare (GUID) som identifierar kategorin för en bildkodarparameter.
 
 ```csharp
 public sealed class Encoder
@@ -16,34 +16,34 @@ public sealed class Encoder
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Encoder](encoder)(Guid) | Initierar en ny instans av[`Encoder`](../encoder) klass från den angivna globalt unika identifieraren (GUID). GUID anger en bildkodarparameterkategori. |
+| [Encoder](encoder/)(Guid) | Initierar en ny instans av klassen `Encoder` från den angivna globalt unika identifieraren (GUID). GUID:en specificerar en bildkodarkategori för en parameter. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Guid](../../system.drawing.imaging/encoder/guid) { get; } | Får en globalt unik identifierare (GUID) som identifierar en parameterkategori för bildkodare. |
+| [Guid](../../system.drawing.imaging/encoder/guid/) { get; } | Hämtar en globalt unik identifierare (GUID) som identifierar en bildkodarens parameterkategori. |
 
 ## Fält
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static readonly [ChrominanceTable](../../system.drawing.imaging/encoder/chrominancetable) | AnEncoder objekt som initieras med den globalt unika identifieraren för krominanstabellens parameterkategori. |
-| static readonly [ColorDepth](../../system.drawing.imaging/encoder/colordepth) | AnEncoder objekt som initieras med den globalt unika identifieraren för parameterkategorin color depth . |
-| static readonly [Compression](../../system.drawing.imaging/encoder/compression) | AnEncoder objekt som initieras med den globalt unika identifieraren för parameterkategorin compression . |
-| static readonly [LuminanceTable](../../system.drawing.imaging/encoder/luminancetable) | Representerar enEncoder objekt som initieras med den globalt unika identifieraren för parameterkategorin luminanstabell. |
-| static readonly [Quality](../../system.drawing.imaging/encoder/quality) | Representerar enEncoder objekt som initieras med den globalt unika identifieraren för kvalitetsparameterkategorin. |
-| static readonly [RenderMethod](../../system.drawing.imaging/encoder/rendermethod) | Representerar enEncoder objekt som initieras med den globalt unika identifieraren för rendermetodens parameter kategori. |
-| static readonly [SaveFlag](../../system.drawing.imaging/encoder/saveflag) | Representerar enEncoderobjekt som initieras med den globalt unika identifieraren för parameterkategorin spara flaggan. |
-| static readonly [ScanMethod](../../system.drawing.imaging/encoder/scanmethod) | Representerar enEncoder objekt som initieras med den globalt unika identifieraren för parameterkategorin scan method . |
-| static readonly [Transformation](../../system.drawing.imaging/encoder/transformation) | Representerar enEncoder objekt som initieras med den globalt unika identifieraren för transformationsparameterkategorin. |
-| static readonly [Version](../../system.drawing.imaging/encoder/version) | Representerar enEncoderobjekt som initieras med den globalt unika identifieraren för versionsparameterkategorin. |
+| static readonly [ChrominanceTable](../../system.drawing.imaging/encoder/chrominancetable/) | Ett Encoder-objekt som initieras med den globalt unika identifieraren för krominansbordets parameterkategori. |
+| static readonly [ColorDepth](../../system.drawing.imaging/encoder/colordepth/) | Ett Encoder-objekt som initieras med den globalt unika identifieraren för färgdjupparameterkategorin. |
+| static readonly [Compression](../../system.drawing.imaging/encoder/compression/) | Ett Encoder-objekt som initieras med den globalt unika identifieraren för komprimeringsparameterkategorin. |
+| static readonly [LuminanceTable](../../system.drawing.imaging/encoder/luminancetable/) | Representerar ett Encoder-objekt som initieras med den globalt unika identifieraren för luminanstabellparameterkategorin. |
+| static readonly [Quality](../../system.drawing.imaging/encoder/quality/) | Representerar ett Encoder-objekt som initieras med den globalt unika identifieraren för kvalitetsparameterkategorin. |
+| static readonly [RenderMethod](../../system.drawing.imaging/encoder/rendermethod/) | Representerar ett Encoder-objekt som initieras med den globalt unika identifieraren för renderingsmetodparameterkategorin. |
+| static readonly [SaveFlag](../../system.drawing.imaging/encoder/saveflag/) | Representerar ett Encoder-objekt som initieras med den globalt unika identifieraren för sparflaggparameterkategorin. |
+| static readonly [ScanMethod](../../system.drawing.imaging/encoder/scanmethod/) | Representerar ett Encoder-objekt som initieras med den globalt unika identifieraren för skanningsmetodparameterkategorin. |
+| static readonly [Transformation](../../system.drawing.imaging/encoder/transformation/) | Representerar ett Encoder-objekt som initieras med den globalt unika identifieraren för transformationsparameterkategorin. |
+| static readonly [Version](../../system.drawing.imaging/encoder/version/) | Representerar ett Encoder-objekt som initieras med den globalt unika identifieraren för versionsparameterkategorin. |
 
 ### Se även
 
-* namnutrymme [System.Drawing.Imaging](../../system.drawing.imaging)
-* hopsättning [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

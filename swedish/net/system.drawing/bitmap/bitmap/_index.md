@@ -1,14 +1,14 @@
 ---
-title: Bitmap
-second_title: Aspose.Drawing för .NET API Referens
-description: Initierar en ny instans avBitmapsystem.drawing/bitmap klass med angiven storlek.
+title: "Bitmap.Bitmap"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "Bitmap-konstruktor. Initierar en ny instans av Bitmap-klassen med den angivna storleken"
 type: docs
 weight: 10
 url: /sv/net/system.drawing/bitmap/bitmap/
 ---
 ## Bitmap(int, int) {#constructor}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap) klass med angiven storlek.
+Initierar en ny instans av [`Bitmap`](../) klassen med den angivna storleken.
 
 ```csharp
 public Bitmap(int width, int height)
@@ -16,24 +16,24 @@ public Bitmap(int width, int height)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| width | Int32 | Bredden, i pixlar, på den nya bitmappen. |
-| height | Int32 | Höjden, i pixlar, på den nya bitmappen. |
+| bredd | Int32 | Bredden, i pixlar, på den nya Bitmap. |
+| höjd | Int32 | Höjden, i pixlar, på den nya Bitmap. |
 
-### Anmärkningar
+## Anmärkningar
 
-Det enda stödda interna bitmappsformatet för närvarande motsvarar`PixelFormat.Format32bppPARgb` .
+Det enda stödda interna bitmapformatet för närvarande är motsvarande `PixelFormat.Format32bppPArgb`.
 
 ### Se även
 
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string) {#constructor_8}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap) klass från den angivna filen.
+Initierar en ny instans av [`Bitmap`](../) klassen från den angivna filen.
 
 ```csharp
 public Bitmap(string filename)
@@ -41,19 +41,19 @@ public Bitmap(string filename)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| filename | String | Namnet på bitmappsfilen. |
+| filnamn | String | Namnet på bitmap-filen. |
 
 ### Se även
 
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string, bool) {#constructor_9}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap) klass från den angivna filen.
+Initierar en ny instans av [`Bitmap`](../) klassen från den angivna filen.
 
 ```csharp
 public Bitmap(string filename, bool useIcm)
@@ -61,20 +61,20 @@ public Bitmap(string filename, bool useIcm)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| filename | String | Namnet på bitmappsfilen. |
-| useIcm | Boolean | sant att använda färgkorrigering för dettaBitmap; annars falskt. |
+| filnamn | String | Namnet på bitmap-filen. |
+| useIcm | Boolean | true för att använda färgkorrigering för denna Bitmap; annars false. |
 
 ### Se även
 
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream) {#constructor_6}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap) klass från den angivna dataströmmen.
+Initierar en ny instans av [`Bitmap`](../) klassen från den angivna datastreamen.
 
 ```csharp
 public Bitmap(Stream stream)
@@ -82,19 +82,19 @@ public Bitmap(Stream stream)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| stream | Stream | Dataströmmen som används för att ladda bilden. |
+| stream | Stream | Datastreamen som används för att läsa in bilden. |
 
 ### Se även
 
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream, bool) {#constructor_7}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap) klass från den angivna dataströmmen.
+Initierar en ny instans av [`Bitmap`](../) klassen från den angivna datastreamen.
 
 ```csharp
 public Bitmap(Stream stream, bool useIcm)
@@ -102,20 +102,20 @@ public Bitmap(Stream stream, bool useIcm)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| stream | Stream | Dataströmmen som används för att ladda bilden. |
-| useIcm | Boolean | `Sann` att använda färgkorrigering för dettaBitmap ; annat,`falsk`. |
+| stream | Stream | Datastreamen som används för att läsa in bilden. |
+| useIcm | Boolean | `true` för att använda färgkorrigering för denna Bitmap; annars `false`. |
 
 ### Se även
 
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, PixelFormat) {#constructor_2}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap) klass med angiven storlek och format.
+Initierar en ny instans av [`Bitmap`](../) klassen med den angivna storleken och formatet.
 
 ```csharp
 public Bitmap(int width, int height, PixelFormat format)
@@ -123,22 +123,22 @@ public Bitmap(int width, int height, PixelFormat format)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| width | Int32 | Bredden, i pixlar, på den nyaBitmap. |
-| height | Int32 | Höjden, i pixlar, på den nyaBitmap. |
-| format | PixelFormat | DePixelFormat uppräkning för det nyaBitmap. |
+| bredd | Int32 | Bredden, i pixlar, på den nya Bitmap. |
+| höjd | Int32 | Höjden, i pixlar, på den nya Bitmap. |
+| format | PixelFormat | PixelFormat‑enumerationen för den nya Bitmap. |
 
 ### Se även
 
-* enum [PixelFormat](../../../system.drawing.imaging/pixelformat)
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, int, PixelFormat, int[]) {#constructor_1}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap) klass med angiven storlek och pixeldata.
+Initierar en ny instans av [`Bitmap`](../) klassen med den angivna storleken och pixeldata.
 
 ```csharp
 public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
@@ -146,24 +146,24 @@ public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| width | Int32 | Bredden, i pixlar, på den nyaBitmap. |
-| height | Int32 | Höjden, i pixlar, på den nyaBitmap. |
-| stride | Int32 | Byteförskjutningen mellan början av en avsökningsrad och nästa måste vara en multipel av fyra. |
-| format | PixelFormat | DePixelFormat uppräkning för det nyaBitmap. |
+| bredd | Int32 | Bredden, i pixlar, på den nya Bitmap. |
+| höjd | Int32 | Höjden, i pixlar, på den nya Bitmap. |
+| stride | Int32 | Byteavståndet mellan början av en rad och nästa, måste vara en multipel av fyra. |
+| format | PixelFormat | PixelFormat‑enumerationen för den nya Bitmap. |
 | data | Int32[] | Pixeldata. |
 
 ### Se även
 
-* enum [PixelFormat](../../../system.drawing.imaging/pixelformat)
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image) {#constructor_3}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap) klass från den angivna befintliga bilden.
+Initierar en ny instans av klassen [`Bitmap`](../) från den angivna befintliga bilden.
 
 ```csharp
 public Bitmap(Image original)
@@ -171,20 +171,20 @@ public Bitmap(Image original)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| original | Image | DeImage varifrån man skapar det nyaBitmap. |
+| original | Image | Bilden som den nya Bitmap ska skapas från. |
 
 ### Se även
 
-* class [Image](../../image)
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, Size) {#constructor_5}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap)klass från den angivna befintliga bilden, skalad till den angivna storleken.
+Initierar en ny instans av klassen [`Bitmap`](../) från den angivna befintliga bilden, skalad till den angivna storleken.
 
 ```csharp
 public Bitmap(Image original, Size newSize)
@@ -192,22 +192,22 @@ public Bitmap(Image original, Size newSize)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| original | Image | DeImage varifrån man skapar det nyaBitmap |
-| newSize | Size | DeSize struktur som representerar storleken på det nyaBitmap. |
+| original | Image | Bilden som den nya Bitmap ska skapas från |
+| newSize | Size | Size‑strukturen som representerar storleken på den nya Bitmap. |
 
 ### Se även
 
-* class [Image](../../image)
-* struct [Size](../../size)
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [Size](../../size/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, int, int) {#constructor_4}
 
-Initierar en ny instans av[`Bitmap`](../../bitmap) klass från den angivna befintliga bilden, skalad till den angivna storleken.
+Initierar en ny instans av klassen [`Bitmap`](../) från den angivna befintliga bilden, skalad till den angivna storleken.
 
 ```csharp
 public Bitmap(Image original, int width, int height)
@@ -215,15 +215,15 @@ public Bitmap(Image original, int width, int height)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| original | Image | DeImage varifrån man skapar det nyaBitmap. |
-| width | Int32 | Bredden, i pixlar, på den nyaBitmap. |
-| height | Int32 | Höjden, i pixlar, på den nyaBitmap. |
+| original | Image | Bilden som den nya Bitmap ska skapas från. |
+| bredd | Int32 | Bredden, i pixlar, på den nya Bitmap. |
+| höjd | Int32 | Höjden, i pixlar, på den nya Bitmap. |
 
 ### Se även
 
-* class [Image](../../image)
-* class [Bitmap](../../bitmap)
-* namnutrymme [System.Drawing](../../bitmap)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Bitmap](../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

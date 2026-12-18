@@ -1,14 +1,14 @@
 ---
-title: BeginContainer
-second_title: Aspose.Drawing för .NET API Referens
-description: Sparar en grafikbehållare med den aktuella statusen för dennaGraphics och öppnar och använder en ny grafikbehållare.
+title: "Graphics.BeginContainer"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "Graphics-metod. Sparar en grafikbehållare med det aktuella tillståndet för detta Graphics och öppnar samt använder en ny grafikbehållare."
 type: docs
 weight: 220
 url: /sv/net/system.drawing/graphics/begincontainer/
 ---
 ## BeginContainer() {#begincontainer}
 
-Sparar en grafikbehållare med den aktuella statusen för dennaGraphics och öppnar och använder en ny grafikbehållare.
+Sparar en grafikbehållare med det aktuella tillståndet för denna Graphics och öppnar och använder en ny grafikbehållare.
 
 ```csharp
 public GraphicsContainer BeginContainer()
@@ -16,20 +16,20 @@ public GraphicsContainer BeginContainer()
 
 ### Returvärde
 
-Denna metod returnerar enGraphicsContainer som representerar tillståndet i dettaGraphics vid tidpunkten för metodanropet.
+Denna metod returnerar en GraphicsContainer som representerar tillståndet för detta Graphics vid tidpunkten för metodanropet.
 
 ### Se även
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(Rectangle, Rectangle, GraphicsUnit) {#begincontainer_1}
 
-Sparar en grafikbehållare med den aktuella statusen för dennaGraphics och öppnar och använder en ny grafikbehållare med den angivna skalomvandlingen.
+Sparar en grafikbehållare med det aktuella tillståndet för denna Graphics och öppnar och använder en ny grafikbehållare med den angivna skaltransformeringen.
 
 ```csharp
 public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, GraphicsUnit unit)
@@ -37,28 +37,28 @@ public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, Gr
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| dstrect | Rectangle | Rectangle struktur som tillsammans med parametern srcrect anger en skalomvandling för behållaren. |
-| srcrect | Rectangle | Rectangle struktur som tillsammans med parametern dstrect specificerar en skalomvandling för behållaren. |
-| unit | GraphicsUnit | Medlem avGraphicsUnit uppräkning som anger måttenheten för behållaren. |
+| dstrect | Rectangle | Rectangle-struktur som, tillsammans med srcrect-parametern, specificerar en skaltransform för behållaren. |
+| srcrect | Rectangle | Rectangle-struktur som, tillsammans med dstrect-parametern, specificerar en skaltransform för behållaren. |
+| unit | GraphicsUnit | Medlem i GraphicsUnit-enumerationen som specificerar måttenheten för behållaren. |
 
 ### Returvärde
 
-Denna metod returnerar enGraphicsContainer som representerar tillståndet i dettaGraphics vid tidpunkten för metodanropet.
+Denna metod returnerar en GraphicsContainer som representerar tillståndet för detta Graphics vid tidpunkten för metodanropet.
 
 ### Se även
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* struct [Rectangle](../../rectangle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* struct [Rectangle](../../rectangle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(RectangleF, RectangleF, GraphicsUnit) {#begincontainer_2}
 
-Sparar en grafikbehållare med den aktuella statusen för dennaGraphics och öppnar och använder en ny grafikbehållare med den angivna skalomvandlingen.
+Sparar en grafikbehållare med det aktuella tillståndet för denna Graphics och öppnar och använder en ny grafikbehållare med den angivna skaltransformeringen.
 
 ```csharp
 public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, GraphicsUnit unit)
@@ -66,21 +66,21 @@ public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, 
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| dstrect | RectangleF | RectangleF struktur som tillsammans med parametern srcrect anger en skalomvandling för behållaren. |
-| srcrect | RectangleF | RectangleF struktur som tillsammans med parametern dstrect specificerar en skalomvandling för behållaren. |
-| unit | GraphicsUnit | Medlem avGraphicsUnit uppräkning som anger måttenheten för behållaren. |
+| dstrect | RectangleF | RectangleF-struktur som, tillsammans med srcrect-parametern, specificerar en skaltransform för behållaren. |
+| srcrect | RectangleF | RectangleF-struktur som, tillsammans med dstrect-parametern, specificerar en skaltransform för behållaren. |
+| unit | GraphicsUnit | Medlem i GraphicsUnit-enumerationen som specificerar måttenheten för behållaren. |
 
 ### Returvärde
 
-Denna metod returnerar enGraphicsContainer som representerar tillståndet i dettaGraphics vid tidpunkten för metodanropet.
+Denna metod returnerar en GraphicsContainer som representerar tillståndet för detta Graphics vid tidpunkten för metodanropet.
 
 ### Se även
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* struct [RectangleF](../../rectanglef)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* struct [RectangleF](../../rectanglef/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

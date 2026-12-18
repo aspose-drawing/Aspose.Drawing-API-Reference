@@ -1,14 +1,14 @@
 ---
-title: FillPie
-second_title: Aspose.Drawing för .NET API Referens
-description: Fyller det inre av en pajsektion definierad av en ellips specificerad av en rektangelstruktur och två radiella linjer.
+title: "Graphics.FillPie"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "Graphics‑metod. Fyller insidan av en pajsektion som definieras av en ellips angiven av en Rectangle‑struktur och två radiala linjer"
 type: docs
 weight: 510
 url: /sv/net/system.drawing/graphics/fillpie/
 ---
 ## FillPie(Brush, Rectangle, float, float) {#fillpie_2}
 
-Fyller det inre av en pajsektion definierad av en ellips specificerad av en rektangelstruktur och två radiella linjer.
+Fyller insidan av ett pajsegment definierat av en ellips specificerad av en Rectangle‑struktur och två radiala linjer.
 
 ```csharp
 public void FillPie(Brush brush, Rectangle rect, float startAngle, float sweepAngle)
@@ -16,24 +16,24 @@ public void FillPie(Brush brush, Rectangle rect, float startAngle, float sweepAn
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| brush | Brush | Pensel som bestämmer fyllningens egenskaper. |
-| rect | Rectangle | Rektangelstruktur som representerar den avgränsande rektangeln som definierar ellipsen från vilken pajsektionen kommer. |
-| startAngle | Single | Vinkel i grader mätt medurs från x-axeln till första sidan av pajsektionen. |
-| sweepAngle | Single | Vinkel i grader mätt medurs från startAngle-parametern till den andra sidan av pajsektionen. |
+| pensel | Pensel | Pensel som bestämmer egenskaperna för fyllningen. |
+| rect | Rectangle | Rectangle‑struktur som representerar den omgivande rektangeln som definierar ellipsen som pajsektionen härrör från. |
+| startAngle | Single | Vinkel i grader mätt medurs från x‑axeln till den första sidan av pajsektionen. |
+| sweepAngle | Single | Vinkel i grader mätt medurs från parametern startAngle till den andra sidan av pajsektionen. |
 
 ### Se även
 
-* class [Brush](../../brush)
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPie(Brush, float, float, float, float, float, float) {#fillpie_1}
 
-Fyller det inre av en pajsektion definierad av en ellips specificerad av ett par koordinater, en bredd, en höjd och två radiella linjer.
+Fyller insidan av ett pajsegment definierat av en ellips specificerad av ett par koordinater, en bredd, en höjd och två radiala linjer.
 
 ```csharp
 public void FillPie(Brush brush, float x, float y, float width, float height, float startAngle, 
@@ -42,26 +42,26 @@ public void FillPie(Brush brush, float x, float y, float width, float height, fl
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| brush | Brush | Brush som bestämmer fyllningens egenskaper. |
-| x | Single | X-koordinaten för det övre vänstra hörnet av den avgränsande rektangeln som definierar ellipsen från vilken pajsektionen kommer. |
-| y | Single | Y-koordinaten för det övre vänstra hörnet av den avgränsande rektangeln som definierar ellipsen från vilken pajsektionen kommer. |
-| width | Single | Bredden på den avgränsande rektangeln som definierar ellipsen från vilken pajsektionen kommer. |
-| height | Single | Höjden på den avgränsande rektangeln som definierar ellipsen från vilken pajsektionen kommer. |
-| startAngle | Single | Vinkel i grader mätt medurs från x-axeln till första sidan av pajsektionen. |
-| sweepAngle | Single | Vinkel i grader mätt medurs från startAngle-parametern till den andra sidan av pajsektionen. |
+| pensel | Pensel | Pensel som bestämmer egenskaperna för fyllningen. |
+| x | Single | X‑koordinaten för det övre vänstra hörnet av den omgivande rektangeln som definierar ellipsen som pajsektionen härrör från. |
+| y | Single | Y‑koordinaten för det övre vänstra hörnet av den omgivande rektangeln som definierar ellipsen som pajsektionen härrör från. |
+| bredd | Single | Bredden på den omgivande rektangeln som definierar ellipsen som pajsektionen härrör från. |
+| höjd | Single | Höjden på den omgivande rektangeln som definierar ellipsen som pajsektionen härrör från. |
+| startAngle | Single | Vinkel i grader mätt medurs från x‑axeln till den första sidan av pajsektionen. |
+| sweepAngle | Single | Vinkel i grader mätt medurs från parametern startAngle till den andra sidan av pajsektionen. |
 
 ### Se även
 
-* class [Brush](../../brush)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPie(Brush, int, int, int, int, int, int) {#fillpie}
 
-Fyller det inre av en pajsektion definierad av en ellips specificerad av ett par koordinater, en bredd, en höjd och två radiella linjer.
+Fyller insidan av ett pajsegment definierat av en ellips specificerad av ett par koordinater, en bredd, en höjd och två radiala linjer.
 
 ```csharp
 public void FillPie(Brush brush, int x, int y, int width, int height, int startAngle, 
@@ -70,19 +70,19 @@ public void FillPie(Brush brush, int x, int y, int width, int height, int startA
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| brush | Brush | Brush som bestämmer fyllningens egenskaper. |
-| x | Int32 | X-koordinaten för det övre vänstra hörnet av den avgränsande rektangeln som definierar ellipsen från vilken pajsektionen kommer. |
-| y | Int32 | Y-koordinaten för det övre vänstra hörnet av den avgränsande rektangeln som definierar ellipsen från vilken pajsektionen kommer. |
-| width | Int32 | Bredden på den avgränsande rektangeln som definierar ellipsen från vilken pajsektionen kommer. |
-| height | Int32 | Höjden på den avgränsande rektangeln som definierar ellipsen från vilken pajsektionen kommer. |
-| startAngle | Int32 | Vinkel i grader mätt medurs från x-axeln till första sidan av pajsektionen. |
-| sweepAngle | Int32 | Vinkel i grader mätt medurs från startAngle-parametern till den andra sidan av pajsektionen. |
+| pensel | Pensel | Pensel som bestämmer egenskaperna för fyllningen. |
+| x | Int32 | X‑koordinaten för det övre vänstra hörnet av den omgivande rektangeln som definierar ellipsen som pajsektionen härrör från. |
+| y | Int32 | Y‑koordinaten för det övre vänstra hörnet av den omgivande rektangeln som definierar ellipsen som pajsektionen härrör från. |
+| bredd | Int32 | Bredden på den omgivande rektangeln som definierar ellipsen som pajsektionen härrör från. |
+| höjd | Int32 | Höjden på den omgivande rektangeln som definierar ellipsen som pajsektionen härrör från. |
+| startAngle | Int32 | Vinkel i grader mätt medurs från x‑axeln till den första sidan av pajsektionen. |
+| sweepAngle | Int32 | Vinkel i grader mätt medurs från parametern startAngle till den andra sidan av pajsektionen. |
 
 ### Se även
 
-* class [Brush](../../brush)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

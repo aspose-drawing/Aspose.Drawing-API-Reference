@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap
-second_title: Aspose.Drawing för .NET API Referens
-description: Kapslar in ett anpassat användardefinierat linjetak.
+title: "Klass CustomLineCap"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "System.Drawing.Drawing2D.CustomLineCap-klass. Inkapslar en anpassad användardefinierad linjekap."
 type: docs
 weight: 200
 url: /sv/net/system.drawing.drawing2d/customlinecap/
 ---
 ## CustomLineCap class
 
-Kapslar in ett anpassat användardefinierat linjetak.
+Inkapslar en anpassad användardefinierad linjekap.
 
 ```csharp
 public class CustomLineCap : ICloneable, IDisposable
@@ -16,33 +16,33 @@ public class CustomLineCap : ICloneable, IDisposable
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [CustomLineCap](customlinecap#constructor)(GraphicsPath, GraphicsPath) | Initierar en ny instans av[`CustomLineCap`](../customlinecap) klass med den angivna dispositionen och fyll. |
-| [CustomLineCap](customlinecap#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Initierar en ny instans av[`CustomLineCap`](../customlinecap) klass från den specificerade existerandeLineCap uppräkning med den angivna konturen och fyll. |
-| [CustomLineCap](customlinecap#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Initierar en ny instans av[`CustomLineCap`](../customlinecap) klass från den specificerade existerandeLineCap uppräkning med angiven kontur, fyllning och insättning. |
+| [CustomLineCap](customlinecap/#constructor)(GraphicsPath, GraphicsPath) | Initierar en ny instans av `CustomLineCap`-klassen med den angivna konturen och fyllningen. |
+| [CustomLineCap](customlinecap/#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Initierar en ny instans av `CustomLineCap`-klassen från den angivna befintliga LineCap‑enumerationen med den angivna konturen och fyllningen. |
+| [CustomLineCap](customlinecap/#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Initierar en ny instans av `CustomLineCap`-klassen från den angivna befintliga LineCap‑enumerationen med den angivna konturen, fyllningen och insättningen. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap) { get; set; } | Hämtar eller ställer inLineCap uppräkning på vilken dettaCustomLineCap är baserat. |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset) { get; set; } | Hämtar eller ställer in avståndet mellan locket och linjen. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin) { get; set; } | Hämtar eller ställer inLineJoin uppräkning som bestämmer hur linjer som komponerar dettaCustomLineCap objekt är sammanfogade. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale) { get; set; } | Hämtar eller ställer in hur mycket detta ska skalas medCustomLineCap Class objekt med avseende på bredden påPen objekt. |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Hämtar eller anger LineCap‑enumerationen som denna CustomLineCap är baserad på. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Hämtar eller anger avståndet mellan kappen och linjen. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Hämtar eller anger LineJoin‑enumerationen som bestämmer hur linjer som utgör detta CustomLineCap‑objekt sammanfogas. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Hämtar eller anger mängden som detta CustomLineCap‑klassobjekt ska skalas med avseende på bredden av Pen‑objektet. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone)() | Skapar en exakt kopia av dettaCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose)() | Frigör alla resurser som används av dettaCustomLineCap objekt. |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps)(out LineCap, out LineCap) | Används för att använda kepsarna för start- och slutlinjer som utgör denna anpassade keps. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps)(LineCap, LineCap) | Ställer in kapslarna som används för start- och slutlinjer som utgör denna anpassade cap. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Skapar en exakt kopia av detta CustomLineCap. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Frigör alla resurser som används av detta CustomLineCap‑objekt. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Hämtar de kapslar som används för att starta och avsluta linjer som utgör denna anpassade kapsel. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Ställer in de kapslar som används för att starta och avsluta linjer som utgör denna anpassade kapsel. |
 
 ### Se även
 
-* namnutrymme [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* hopsättning [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

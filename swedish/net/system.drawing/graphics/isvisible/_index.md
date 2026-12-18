@@ -1,14 +1,14 @@
 ---
-title: IsVisible
-second_title: Aspose.Drawing för .NET API Referens
-description: Indikerar om den angivnaPointF strukturen är innesluten inom det synliga klämområdet av dennaGraphics .
+title: "Graphics.IsVisible"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "Graphics‑metod. Anger om den angivna PointF‑strukturen finns inom det synliga klippområdet för detta Graphics"
 type: docs
 weight: 600
 url: /sv/net/system.drawing/graphics/isvisible/
 ---
 ## IsVisible(PointF) {#isvisible_5}
 
-Indikerar om den angivnaPointF strukturen är innesluten inom det synliga klämområdet av dennaGraphics .
+Anger om den angivna PointF-strukturen finns inom det synliga klippområdet för detta Graphics.
 
 ```csharp
 public bool IsVisible(PointF point)
@@ -16,24 +16,24 @@ public bool IsVisible(PointF point)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | PointF | PointF struktur för att testa för synlighet. |
+| punkt | PointF | PointF‑struktur för att testa synlighet. |
 
 ### Returvärde
 
-`Sann` om punkten som definieras av*point* parametern finns inom det synliga klippområdet av dennaGraphics ; annat,`falsk` .
+`true` om punkten som definieras av parametern *point* finns inom det synliga klippområdet för detta Graphics; annars `false`.
 
 ### Se även
 
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible_1}
 
-Indikerar om rektangeln som anges av ett par koordinater, en bredd och en höjd finns inom det synliga klippområdet för dettaGraphics .
+Anger om rektangeln som specificeras av ett koordinatpar, en bredd och en höjd finns inom det synliga klippområdet för detta Graphics.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
@@ -41,26 +41,26 @@ public bool IsVisible(int x, int y, int width, int height)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Int32 | X-koordinaten för rektangelns övre vänstra hörn för att testa för synlighet. |
-| y | Int32 | Y-koordinaten för rektangelns övre vänstra hörn för att testa synlighet. |
-| width | Int32 | Bredd på rektangeln för att testa för synlighet. |
-| height | Int32 | Rektangelns höjd för att testa sikten. |
+| x | Int32 | X‑koordinaten för det övre vänstra hörnet på rektangeln som ska testas för synlighet. |
+| y | Int32 | Y‑koordinaten för det övre vänstra hörnet på rektangeln som ska testas för synlighet. |
+| bredd | Int32 | Bredd på rektangeln som ska testas för synlighet. |
+| höjd | Int32 | Höjd på rektangeln som ska testas för synlighet. |
 
 ### Returvärde
 
-`Sann` om rektangeln definieras av*x* ,*y* ,*width* , och*height*parametrar finns inom det synliga klippområdet för dettaGraphics ; annat,`falsk` .
+`true` om rektangeln som definieras av parametrarna *x*, *y*, *width* och *height* finns inom det synliga klippområdet för detta Graphics; annars `false`.
 
 ### Se även
 
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_6}
 
-Indikerar om rektangeln specificerad av aRectangle strukturen är innesluten inom det synliga klämområdet av dennaGraphics .
+Anger om rektangeln som specificeras av en Rectangle-struktur finns inom det synliga klippområdet för detta Graphics.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
@@ -68,24 +68,24 @@ public bool IsVisible(Rectangle rect)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle struktur för att testa för synlighet. |
+| rect | Rectangle | Rectangle‑struktur för att testa synlighet. |
 
 ### Returvärde
 
-`Sann` om rektangeln som anges av*rect* parametern finns inom det synliga klippområdet av dennaGraphics ; annat,`falsk` .
+`true` om rektangeln som anges av parametern *rect* finns inom det synliga klippområdet för detta Graphics; annars `false`.
 
 ### Se även
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_3}
 
-Indikerar om rektangeln som anges av ett par koordinater, en bredd och en höjd finns inom det synliga klippområdet för dettaGraphics .
+Anger om rektangeln som specificeras av ett koordinatpar, en bredd och en höjd finns inom det synliga klippområdet för detta Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
@@ -93,26 +93,26 @@ public bool IsVisible(float x, float y, float width, float height)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Single | X-koordinaten för rektangelns övre vänstra hörn för att testa för synlighet. |
-| y | Single | Y-koordinaten för rektangelns övre vänstra hörn för att testa synlighet. |
-| width | Single | Bredd på rektangeln för att testa för synlighet. |
-| height | Single | Rektangelns höjd för att testa sikten. |
+| x | Single | X‑koordinaten för det övre vänstra hörnet på rektangeln som ska testas för synlighet. |
+| y | Single | Y‑koordinaten för det övre vänstra hörnet på rektangeln som ska testas för synlighet. |
+| bredd | Single | Bredd på rektangeln som ska testas för synlighet. |
+| höjd | Single | Höjd på rektangeln som ska testas för synlighet. |
 
 ### Returvärde
 
-`Sann` om rektangeln definieras av*x* ,*y* ,*width* , och*height*parametrar finns inom det synliga klippområdet för dettaGraphics ; annat,`falsk` .
+`true` om rektangeln som definieras av parametrarna *x*, *y*, *width* och *height* finns inom det synliga klippområdet för detta Graphics; annars `false`.
 
 ### Se även
 
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_7}
 
-Indikerar om rektangeln specificerad av aRectangleF strukturen är innesluten inom det synliga klämområdet av dennaGraphics .
+Anger om rektangeln som specificeras av en RectangleF-struktur finns inom det synliga klippområdet för detta Graphics.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
@@ -120,24 +120,24 @@ public bool IsVisible(RectangleF rect)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF struktur för att testa för synlighet. |
+| rect | RectangleF | RectangleF‑struktur för att testa synlighet. |
 
 ### Returvärde
 
-`Sann` om rektangeln som anges av*rect* parametern finns inom det synliga klippområdet av dennaGraphics ; annat,`falsk` .
+`true` om rektangeln som anges av parametern *rect* finns inom det synliga klippområdet för detta Graphics; annars `false`.
 
 ### Se även
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int) {#isvisible}
 
-Indikerar om punkten som anges av ett par koordinater finns inom det synliga klippområdet för dettaGraphics .
+Anger om punkten som specificeras av ett koordinatpar finns inom det synliga klippområdet för detta Graphics.
 
 ```csharp
 public bool IsVisible(int x, int y)
@@ -145,24 +145,24 @@ public bool IsVisible(int x, int y)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Int32 | X-koordinaten för punkten som ska testas för synlighet. |
-| y | Int32 | Y-koordinaten för punkten som ska testas för synlighet. |
+| x | Int32 | X‑koordinaten för punkten som ska testas för synlighet. |
+| y | Int32 | Y‑koordinaten för punkten som ska testas för synlighet. |
 
 ### Returvärde
 
-`Sann` om punkten som definieras av*x* och*y* parametrar finns inom det synliga klippområdet av dettaGraphics ; annat,`falsk` .
+`true` om punkten som definieras av parametrarna *x* och *y* finns inom det synliga klippområdet för detta Graphics; annars `false`.
 
 ### Se även
 
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_4}
 
-Indikerar om den angivnaPoint strukturen är innesluten inom det synliga klämområdet av dennaGraphics .
+Anger om den angivna Point-strukturen finns inom det synliga klippområdet för detta Graphics.
 
 ```csharp
 public bool IsVisible(Point point)
@@ -170,24 +170,24 @@ public bool IsVisible(Point point)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| point | Point | Point struktur för att testa för synlighet. |
+| punkt | Point | Point‑struktur för att testa synlighet. |
 
 ### Returvärde
 
-`Sann` om punkten finns inom det synliga klippområdet för dennaGraphics ; annat,`falsk` .
+`true` om punkten finns inom det synliga klippområdet för detta Graphics; annars `false`.
 
 ### Se även
 
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float) {#isvisible_2}
 
-Indikerar om punkten som anges av ett par koordinater finns inom det synliga klippområdet för dettaGraphics .
+Anger om punkten som specificeras av ett koordinatpar finns inom det synliga klippområdet för detta Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y)
@@ -195,17 +195,17 @@ public bool IsVisible(float x, float y)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| x | Single | X-koordinaten för punkten som ska testas för synlighet. |
-| y | Single | Y-koordinaten för punkten som ska testas för synlighet. |
+| x | Single | X‑koordinaten för punkten som ska testas för synlighet. |
+| y | Single | Y‑koordinaten för punkten som ska testas för synlighet. |
 
 ### Returvärde
 
-`Sann` om punkten som definieras av*x* och*y* parametrar finns inom det synliga klippområdet av dettaGraphics ; annat,`falsk` .
+`true` om punkten som definieras av parametrarna *x* och *y* finns inom det synliga klippområdet för detta Graphics; annars `false`.
 
 ### Se även
 
-* class [Graphics](../../graphics)
-* namnutrymme [System.Drawing](../../graphics)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

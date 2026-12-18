@@ -1,14 +1,14 @@
 ---
-title: AddCurve
-second_title: Aspose.Drawing för .NET API Referens
-description: Lägger till en splinekurva till den aktuella figuren. En kardinal splinekurva används eftersom kurvan går genom var och en av punkterna i arrayen.
+title: "GraphicsPath.AddCurve"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "GraphicsPath-metod. Lägger till en spline-kurva till den aktuella figuren. En kardinal spline-kurva används eftersom kurvan passerar genom varje punkt i arrayen."
 type: docs
 weight: 110
 url: /sv/net/system.drawing.drawing2d/graphicspath/addcurve/
 ---
 ## AddCurve(Point[]) {#addcurve_3}
 
-Lägger till en splinekurva till den aktuella figuren. En kardinal splinekurva används eftersom kurvan går genom var och en av punkterna i arrayen.
+Lägger till en spline-kurva till den aktuella figuren. En kardinal spline-kurva används eftersom kurvan passerar genom varje punkt i arrayen.
 
 ```csharp
 public void AddCurve(Point[] points)
@@ -16,20 +16,20 @@ public void AddCurve(Point[] points)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| points | Point[] | En uppställning avPoint strukturer som representerar de punkter som definierar kurvan. |
+| punkter | Point[] | En array av Point-strukturer som representerar de punkter som definierar kurvan. |
 
 ### Se även
 
-* struct [Point](../../../system.drawing/point)
-* class [GraphicsPath](../../graphicspath)
-* namnutrymme [System.Drawing.Drawing2D](../../graphicspath)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[]) {#addcurve}
 
-Lägger till en splinekurva till den aktuella figuren. En kardinal splinekurva används eftersom kurvan går genom var och en av punkterna i arrayen.
+Lägger till en spline-kurva till den aktuella figuren. En kardinal spline-kurva används eftersom kurvan passerar genom varje punkt i arrayen.
 
 ```csharp
 public void AddCurve(PointF[] points)
@@ -37,20 +37,20 @@ public void AddCurve(PointF[] points)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| points | PointF[] | En uppställning avPointF strukturer som representerar de punkter som definierar kurvan. |
+| punkter | PointF[] | En array av PointF-strukturer som representerar de punkter som definierar kurvan. |
 
 ### Se även
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* namnutrymme [System.Drawing.Drawing2D](../../graphicspath)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], float) {#addcurve_2}
 
-Lägger till en splinekurva till den aktuella figuren.
+Lägger till en spline-kurva till den aktuella figuren.
 
 ```csharp
 public void AddCurve(PointF[] points, float tension)
@@ -58,21 +58,21 @@ public void AddCurve(PointF[] points, float tension)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| points | PointF[] | En array av PointF-strukturer som representerar punkterna som definierar kurvan. |
-| tension | Single | Ett värde som anger hur mycket kurvan böjer sig mellan kontrollpunkter. Värden större än 1 ger oförutsägbara resultat. |
+| punkter | PointF[] | En array av PointF-strukturer som representerar de punkter som definierar kurvan. |
+| spänning | Single | Ett värde som anger hur mycket kurvan böjer sig mellan kontrollpunkterna. Värden större än 1 ger oförutsägbara resultat. |
 
 ### Se även
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* namnutrymme [System.Drawing.Drawing2D](../../graphicspath)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[], int, int, float) {#addcurve_1}
 
-Lägger till en splinekurva till den aktuella figuren.
+Lägger till en spline-kurva till den aktuella figuren.
 
 ```csharp
 public void AddCurve(PointF[] points, int offset, int numberOfSegments, float tension)
@@ -80,16 +80,16 @@ public void AddCurve(PointF[] points, int offset, int numberOfSegments, float te
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| points | PointF[] | En uppställning avPointF strukturer som representerar de punkter som definierar kurvan. |
-| offset | Int32 | Indexet för elementet i*points* array som används som första punkt i kurvan. |
-| numberOfSegments | Int32 | Antalet segment som används för att rita kurvan. Ett segment kan ses som en linje som förbinder två punkter. |
-| tension | Single | Ett värde som anger hur mycket kurvan böjer sig mellan kontrollpunkter. Värden större än 1 ger oförutsägbara resultat. |
+| punkter | PointF[] | En array av PointF-strukturer som representerar de punkter som definierar kurvan. |
+| offset | Int32 | Indexet för elementet i *points*-arrayen som används som den första punkten i kurvan. |
+| numberOfSegments | Int32 | Antalet segment som används för att rita kurvan. Ett segment kan betraktas som en linje som förbinder två punkter. |
+| spänning | Single | Ett värde som anger hur mycket kurvan böjer sig mellan kontrollpunkterna. Värden större än 1 ger oförutsägbara resultat. |
 
 ### Se även
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* namnutrymme [System.Drawing.Drawing2D](../../graphicspath)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

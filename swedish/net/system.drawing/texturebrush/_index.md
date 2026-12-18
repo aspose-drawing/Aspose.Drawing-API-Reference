@@ -1,14 +1,14 @@
 ---
-title: TextureBrush
-second_title: Aspose.Drawing för .NET API Referens
-description: Varje egenskap i klassen TextureBrush är ett Brushobjekt som använder en bild för att fylla det inre av en form. Den här klassen kan inte ärvas.
+title: "Klassen TextureBrush"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "System.Drawing.TextureBrush-klass. Varje egenskap i TextureBrush-klassen är ett Brush-objekt som använder en bild för att fylla insidan av en form. Denna klass kan inte ärvas"
 type: docs
-weight: 1260
+weight: 1210
 url: /sv/net/system.drawing/texturebrush/
 ---
 ## TextureBrush class
 
-Varje egenskap i klassen TextureBrush är ett Brush-objekt som använder en bild för att fylla det inre av en form. Den här klassen kan inte ärvas.
+Varje egenskap i klassen TextureBrush är ett Brush-objekt som använder en bild för att fylla insidan av en form. Denna klass kan inte ärvas.
 
 ```csharp
 public sealed class TextureBrush : Brush
@@ -16,42 +16,42 @@ public sealed class TextureBrush : Brush
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [TextureBrush](texturebrush#constructor)(Image) | Initierar en ny instans av[`TextureBrush`](../texturebrush) klass som använder den angivna bilden. |
-| [TextureBrush](texturebrush#constructor_3)(Image, RectangleF) | Initierar en ny instans av[`TextureBrush`](../texturebrush) klass som använder den angivna bilden och avgränsande rektangel. |
-| [TextureBrush](texturebrush#constructor_1)(Image, WrapMode) | Initierar en ny instans av[`TextureBrush`](../texturebrush) klass som använder den angivna bilden och radbrytningsläget. |
-| [TextureBrush](texturebrush#constructor_4)(Image, RectangleF, ImageAttributes) | Initierar en ny instans av[`TextureBrush`](../texturebrush) klass som använder den angivna bilden, begränsningsrektangeln och bildattributen. |
-| [TextureBrush](texturebrush#constructor_2)(Image, WrapMode, RectangleF) | Initierar en ny instans av[`TextureBrush`](../texturebrush) klass som använder den angivna bilden, radbrytningsläge och avgränsande rektangel. |
+| [TextureBrush](texturebrush/#constructor)(Image) | Initierar en ny instans av `TextureBrush`-klassen som använder den angivna bilden. |
+| [TextureBrush](texturebrush/#constructor_3)(Image, RectangleF) | Initierar en ny instans av `TextureBrush`-klassen som använder den angivna bilden och en avgränsande rektangel. |
+| [TextureBrush](texturebrush/#constructor_1)(Image, WrapMode) | Initierar en ny instans av `TextureBrush`-klassen som använder den angivna bilden och omslagsläget. |
+| [TextureBrush](texturebrush/#constructor_4)(Image, RectangleF, ImageAttributes) | Initierar en ny instans av `TextureBrush`-klassen som använder den angivna bilden, en avgränsande rektangel och bildattribut. |
+| [TextureBrush](texturebrush/#constructor_2)(Image, WrapMode, RectangleF) | Initierar en ny instans av `TextureBrush`-klassen som använder den angivna bilden, omslagsläget och en avgränsande rektangel. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Image](../../system.drawing/texturebrush/image) { get; } | Hämtar bildobjektet som är associerat med detta TextureBrush-objekt. |
-| [Transform](../../system.drawing/texturebrush/transform) { get; set; } | Hämtar eller ställer in en kopia av Matrix-objektet som definierar en lokal geometrisk transformation för image som är associerad med detta TextureBrush-objekt. |
-| [WrapMode](../../system.drawing/texturebrush/wrapmode) { get; set; } | Hämtar eller ställer in en WrapMode-uppräkning som anger radbrytningsläget för detta TextureBrush-objekt. |
+| [Image](../../system.drawing/texturebrush/image/) { get; } | Hämtar Image-objektet som är associerat med detta TextureBrush-objekt. |
+| [Transform](../../system.drawing/texturebrush/transform/) { get; set; } | Hämtar eller anger en kopia av Matrix-objektet som definierar en lokal geometrisk transformation för bilden som är associerad med detta TextureBrush-objekt. |
+| [WrapMode](../../system.drawing/texturebrush/wrapmode/) { get; set; } | Hämtar eller anger en WrapMode‑enumeration som anger omslagsläget för detta TextureBrush-objekt. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| override [Clone](../../system.drawing/texturebrush/clone)() | Skapar en exakt kopia av dettaTextureBrush objekt. |
-| [Dispose](../../system.drawing/brush/dispose)() | Frigör alla resurser som används av detta Brush-objekt. |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform#multiplytransform)(Matrix) | MultiplicerarMatrix objekt som representerar den lokala geometriska transformationen av dettaTextureBrush objekt av det angivnaMatrix objekt genom att prepending det angivnaMatrix objekt. |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform#multiplytransform_1)(Matrix, MatrixOrder) | MultiplicerarMatrix objekt som representerar den lokala geometriska transformationen av dettaTextureBrush objekt av det angivnaMatrix objekt i angiven ordning. |
-| [ResetTransform](../../system.drawing/texturebrush/resettransform)() | Återställer egenskapen Transform för dennaTextureBrush invända mot identitet. |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform#rotatetransform)(float) | Roterar den lokala geometriska transformationen av dennaTextureBrush objekt med det angivna beloppet. Den här metoden förutsätter rotationen till transformationen. |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform#rotatetransform_1)(float, MatrixOrder) | Roterar den lokala geometriska transformationen av dennaTextureBrush objekt med angivet belopp i angiven ordning. |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform#scaletransform)(float, float) | Skalar den lokala geometriska transformationen av dettaTextureBrush objekt med de angivna mängderna. Den här metoden lägger till skalningsmatrisen till transformationen. |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform#scaletransform_1)(float, float, MatrixOrder) | Skalar den lokala geometriska transformationen av dettaTextureBrush object med de angivna beloppen i den angivna ordningen. |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform#translatetransform)(float, float) | Översätter den lokala geometriska transformationen av dettaTextureBrushobjekt med de angivna dimensionerna. Denna metod lägger till översättningen till transformationen. |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform#translatetransform_1)(float, float, MatrixOrder) | Översätter den lokala geometriska transformationen av dettaTextureBrush objekt med de angivna dimensionerna i angiven ordning. |
+| override [Clone](../../system.drawing/texturebrush/clone/)() | Skapar en exakt kopia av detta TextureBrush-objekt. |
+| [Dispose](../../system.drawing/brush/dispose/)() | Frigör alla resurser som används av detta Brush-objekt. |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform)(Matrix) | Multiplicerar Matrix-objektet som representerar den lokala geometriska transformationen för detta TextureBrush-objekt med det angivna Matrix-objektet genom att föregå med det angivna Matrix-objektet. |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | Multiplicerar Matrix-objektet som representerar den lokala geometriska transformationen för detta TextureBrush-objekt med det angivna Matrix-objektet i den angivna ordningen. |
+| [ResetTransform](../../system.drawing/texturebrush/resettransform/)() | Återställer Transform-egenskapen för detta TextureBrush-objekt till identitet. |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform)(float) | Roterar den lokala geometriska transformationen för detta TextureBrush-objekt med den angivna mängden. Denna metod föregår rotationen till transformationen. |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | Roterar den lokala geometriska transformationen för detta TextureBrush-objekt med den angivna mängden i den angivna ordningen. |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform)(float, float) | Skalar den lokala geometriska transformationen för detta TextureBrush-objekt med de angivna värdena. Denna metod föregår skalningsmatrisen till transformationen. |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | Skalar den lokala geometriska transformationen för detta TextureBrush-objekt med de angivna värdena i den angivna ordningen. |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform)(float, float) | Översätter den lokala geometriska transformationen för detta TextureBrush-objekt med de angivna dimensionerna. Denna metod föregår översättningen till transformationen. |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | Översätter den lokala geometriska transformationen för detta TextureBrush-objekt med de angivna dimensionerna i den angivna ordningen. |
 
 ### Se även
 
-* class [Brush](../brush)
-* namnutrymme [System.Drawing](../../system.drawing)
-* hopsättning [Aspose.Drawing](../../)
+* class [Brush](../brush/)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: AdjustableArrowCap
-second_title: Aspose.Drawing för .NET API Referens
-description: Representerar ett justerbart pilformat linjelock. Denna klass kan inte ärvas.
+title: "Klass AdjustableArrowCap"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "System.Drawing.Drawing2D.AdjustableArrowCap klass. Representerar en justerbar pilformad linjeändpunkt. Denna klass kan inte ärvas"
 type: docs
 weight: 130
 url: /sv/net/system.drawing.drawing2d/adjustablearrowcap/
 ---
 ## AdjustableArrowCap class
 
-Representerar ett justerbart pilformat linjelock. Denna klass kan inte ärvas.
+Representerar en justerbar pilformad linjekap. Denna klass kan inte ärvas.
 
 ```csharp
 public sealed class AdjustableArrowCap : CustomLineCap
@@ -16,37 +16,37 @@ public sealed class AdjustableArrowCap : CustomLineCap
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AdjustableArrowCap](adjustablearrowcap#constructor)(float, float) | Initierar en ny instans av[`AdjustableArrowCap`](../adjustablearrowcap) class. |
-| [AdjustableArrowCap](adjustablearrowcap#constructor_1)(float, float, bool) | Initierar en ny instans av[`AdjustableArrowCap`](../adjustablearrowcap) class. |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor)(float, float) | Initierar en ny instans av klassen `AdjustableArrowCap`. |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor_1)(float, float, bool) | Initierar en ny instans av klassen `AdjustableArrowCap`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap) { get; set; } | Hämtar eller ställer inLineCap uppräkning på vilken dettaCustomLineCap är baserat. |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset) { get; set; } | Hämtar eller ställer in avståndet mellan locket och linjen. |
-| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled) { get; set; } | Hämtar eller ställer in ett värde som anger om pillocket är fyllt. |
-| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height) { get; set; } | Hämtar eller ställer in höjden på pilhatten. |
-| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset) { get; set; } | Hämtar eller ställer in antalet enheter mellan pilens kontur och fyllningen. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin) { get; set; } | Hämtar eller ställer inLineJoin uppräkning som bestämmer hur linjer som komponerar dettaCustomLineCap objekt är sammanfogade. |
-| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width) { get; set; } | Hämtar eller ställer in bredden på pilkapseln. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale) { get; set; } | Hämtar eller ställer in hur mycket detta ska skalas medCustomLineCap Class objekt med avseende på bredden påPen objekt. |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Hämtar eller anger LineCap‑enumerationen som denna CustomLineCap är baserad på. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Hämtar eller anger avståndet mellan kappen och linjen. |
+| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled/) { get; set; } | Hämtar eller anger ett värde som indikerar om piländpunkten är fylld. |
+| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height/) { get; set; } | Hämtar eller anger höjden på piländpunkten. |
+| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset/) { get; set; } | Hämtar eller anger antalet enheter mellan konturen på piländpunkten och fyllningen. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Hämtar eller anger LineJoin‑enumerationen som bestämmer hur linjer som utgör detta CustomLineCap‑objekt sammanfogas. |
+| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width/) { get; set; } | Hämtar eller anger bredden på piländpunkten. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Hämtar eller anger mängden som detta CustomLineCap‑klassobjekt ska skalas med avseende på bredden av Pen‑objektet. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone)() | Skapar en exakt kopia av dettaCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose)() | Frigör alla resurser som används av dettaCustomLineCap objekt. |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps)(out LineCap, out LineCap) | Används för att använda kepsarna för start- och slutlinjer som utgör denna anpassade keps. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps)(LineCap, LineCap) | Ställer in kapslarna som används för start- och slutlinjer som utgör denna anpassade cap. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Skapar en exakt kopia av detta CustomLineCap. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Frigör alla resurser som används av detta CustomLineCap‑objekt. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Hämtar de kapslar som används för att starta och avsluta linjer som utgör denna anpassade kapsel. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Ställer in de kapslar som används för att starta och avsluta linjer som utgör denna anpassade kapsel. |
 
 ### Se även
 
-* class [CustomLineCap](../customlinecap)
-* namnutrymme [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* hopsättning [Aspose.Drawing](../../)
+* class [CustomLineCap](../customlinecap/)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

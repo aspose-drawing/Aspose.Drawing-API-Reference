@@ -1,14 +1,14 @@
 ---
-title: Icon
-second_title: Aspose.Drawing för .NET API Referens
-description: Initierar en ny instans avIconsystem.drawing/icon klass från det angivna filnamnet.
+title: "Icon.Icon"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "Icon-konstruktor. Initierar en ny instans av Icon-klassen från det angivna filnamnet"
 type: docs
 weight: 10
 url: /sv/net/system.drawing/icon/icon/
 ---
 ## Icon(string) {#constructor_5}
 
-Initierar en ny instans av[`Icon`](../../icon) klass från det angivna filnamnet.
+Initierar en ny instans av [`Icon`](../)-klassen från det angivna filnamnet.
 
 ```csharp
 public Icon(string fileName)
@@ -16,19 +16,19 @@ public Icon(string fileName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fileName | String | Filen för att laddaIcon från. |
+| fileName | String | Filen att ladda Icon från. |
 
 ### Se även
 
-* class [Icon](../../icon)
-* namnutrymme [System.Drawing](../../icon)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream) {#constructor_2}
 
-Initierar en ny instans av[`Icon`](../../icon) klass från den angivna dataströmmen.
+Initierar en ny instans av [`Icon`](../)-klassen från den angivna datastreamen.
 
 ```csharp
 public Icon(Stream stream)
@@ -36,19 +36,19 @@ public Icon(Stream stream)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| stream | Stream | Dataströmmen från vilken du laddarIcon. |
+| stream | Stream | Datastreamen som Icon ska läsas in från. |
 
 ### Se även
 
-* class [Icon](../../icon)
-* namnutrymme [System.Drawing](../../icon)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, Size) {#constructor_7}
 
-Initierar en ny instans av[`Icon`](../../icon) klass av den angivna storleken från den angivna filen.
+Initierar en ny instans av [`Icon`](../)-klassen med den angivna storleken från den angivna filen.
 
 ```csharp
 public Icon(string fileName, Size size)
@@ -57,20 +57,20 @@ public Icon(string fileName, Size size)
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
 | fileName | String | Namnet och sökvägen till filen som innehåller ikondata. |
-| size | Size | Önskad storlek på ikonen. |
+| size | Size | Den önskade storleken på ikonen. |
 
 ### Se även
 
-* struct [Size](../../size)
-* class [Icon](../../icon)
-* namnutrymme [System.Drawing](../../icon)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, Size) {#constructor_1}
 
-Initierar en ny instans av[`Icon`](../../icon) klass och försöker hitta en version av ikonen som matchar den begärda storleken.
+Initierar en ny instans av [`Icon`](../)-klassen och försöker hitta en version av ikonen som matchar den begärda storleken.
 
 ```csharp
 public Icon(Icon original, Size size)
@@ -78,21 +78,21 @@ public Icon(Icon original, Size size)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| original | Icon | DeIcon varifrån den nya ikonen ska laddas. |
-| size | Size | ASizestruktur som anger höjden och bredden på det nyaIcon. |
+| original | Icon | Iconen som den nystorleksikonen ska läsas in från. |
+| size | Size | En Size-struktur som specificerar höjden och bredden på den nya Icon. |
 
 ### Se även
 
-* struct [Size](../../size)
-* class [Icon](../../icon)
-* namnutrymme [System.Drawing](../../icon)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Type, string) {#constructor_8}
 
-Initierar en ny instans av[`Icon`](../../icon) klass från en resurs i den angivna assembly.
+Initierar en ny instans av [`Icon`](../)-klassen från en resurs i den angivna samlingen.
 
 ```csharp
 public Icon(Type type, string resource)
@@ -100,20 +100,20 @@ public Icon(Type type, string resource)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| type | Type | AType som anger den sammansättning där man ska leta efter resursen. |
-| resource | String | Resursnamnet som ska laddas. |
+| typ | Typ | En Type som specificerar samlingen där resursen ska sökas. |
+| resource | String | Resursnamnet att ladda. |
 
 ### Se även
 
-* class [Icon](../../icon)
-* namnutrymme [System.Drawing](../../icon)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, Size) {#constructor_4}
 
-Initierar en ny instans av[`Icon`](../../icon) klass av den angivna storleken från den angivna strömmen.
+Initierar en ny instans av [`Icon`](../)-klassen med den angivna storleken från den angivna strömmen.
 
 ```csharp
 public Icon(Stream stream, Size size)
@@ -122,20 +122,20 @@ public Icon(Stream stream, Size size)
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
 | stream | Stream | Strömmen som innehåller ikondata. |
-| size | Size | Önskad storlek på ikonen. |
+| size | Size | Den önskade storleken på ikonen. |
 
 ### Se även
 
-* struct [Size](../../size)
-* class [Icon](../../icon)
-* namnutrymme [System.Drawing](../../icon)
-* hopsättning [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, int, int) {#constructor_6}
 
-Initierar en ny instans av[`Icon`](../../icon) klass med angiven bredd och höjd från den angivna filen.
+Initierar en ny instans av [`Icon`](../)-klassen med den angivna bredden och höjden från den angivna filen.
 
 ```csharp
 public Icon(string fileName, int width, int height)
@@ -143,21 +143,21 @@ public Icon(string fileName, int width, int height)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| fileName | String | Namnet och sökvägen till filen som innehållerIcon data. |
-| width | Int32 | Önskad bredd påIcon. |
-| height | Int32 | Den önskade höjden påIcon. |
+| fileName | String | Namnet och sökvägen till filen som innehåller Icon-data. |
+| bredd | Int32 | Den önskade bredden på Icon. |
+| höjd | Int32 | Den önskade höjden på Icon. |
 
 ### Se även
 
-* class [Icon](../../icon)
-* namnutrymme [System.Drawing](../../icon)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, int, int) {#constructor}
 
-Initierar en ny instans av[`Icon`](../../icon) klass och försöker hitta en version av ikonen som matchar den begärda storleken..
+Initierar en ny instans av [`Icon`](../)-klassen och försöker hitta en version av ikonen som matchar den begärda storleken..
 
 ```csharp
 public Icon(Icon original, int width, int height)
@@ -165,21 +165,21 @@ public Icon(Icon original, int width, int height)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| original | Icon | Ikonen för att ladda den olika storleken från. |
-| width | Int32 | Bredden på den nya ikonen. |
-| height | Int32 | Höjden på den nya ikonen. |
+| original | Icon | Ikonen att ladda den olika storleken från. |
+| bredd | Int32 | Bredden på den nya ikonen. |
+| höjd | Int32 | Höjden på den nya ikonen. |
 
 ### Se även
 
-* class [Icon](../../icon)
-* namnutrymme [System.Drawing](../../icon)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, int, int) {#constructor_3}
 
-Initierar en ny instans av[`Icon`](../../icon) klass från den angivna dataströmmen och med angiven bredd och höjd.
+Initierar en ny instans av klassen [`Icon`](../) från den angivna dataströmmen och med den angivna bredden och höjden.
 
 ```csharp
 public Icon(Stream stream, int width, int height)
@@ -187,14 +187,14 @@ public Icon(Stream stream, int width, int height)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| stream | Stream | Dataströmmen från vilken ikonen ska laddas. |
-| width | Int32 | Ikonens bredd i pixlar. |
-| height | Int32 | Höjden, i pixlar, på ikonen. |
+| stream | Stream | Dataströmmen som ikonen ska laddas från. |
+| bredd | Int32 | Bredden, i pixlar, för ikonen. |
+| höjd | Int32 | Höjden, i pixlar, för ikonen. |
 
 ### Se även
 
-* class [Icon](../../icon)
-* namnutrymme [System.Drawing](../../icon)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Icon](../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

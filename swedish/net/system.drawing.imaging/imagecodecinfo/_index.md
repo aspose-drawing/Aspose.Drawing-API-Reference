@@ -1,14 +1,14 @@
 ---
-title: ImageCodecInfo
-second_title: Aspose.Drawing för .NET API Referens
-description: DenImageCodecInfo klass tillhandahåller de nödvändiga lagringsmedlemmarna och metoderna för att hämta all relevant information om de installerade bildkodarna och avkodarna kallade codecs. Inte ärftlig.
+title: "Klass ImageCodecInfo"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "System.Drawing.Imaging.ImageCodecInfo klass. ImageCodecInfo‑klassen tillhandahåller de nödvändiga lagringsmedlemmarna och metoderna för att hämta all relevant information om de installerade bildkodarna och avkodarna som kallas codecs. Ej ärvbar."
 type: docs
-weight: 750
+weight: 740
 url: /sv/net/system.drawing.imaging/imagecodecinfo/
 ---
 ## ImageCodecInfo class
 
-DenImageCodecInfo klass tillhandahåller de nödvändiga lagringsmedlemmarna och metoderna för att hämta all relevant information om de installerade bildkodarna och avkodarna (kallade codecs). Inte ärftlig.
+Klassen ImageCodecInfo tillhandahåller de nödvändiga lagringsmedlemmarna och metoderna för att hämta all relevant information om de installerade bildkodarna och avkodarna (kallas codecs). Inte ärvbar.
 
 ```csharp
 public sealed class ImageCodecInfo
@@ -16,28 +16,28 @@ public sealed class ImageCodecInfo
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Clsid](../../system.drawing.imaging/imagecodecinfo/clsid) { get; set; } | Hämtar eller sätter enGuid struktur som innehåller en GUID som identifierar en specifik codec. |
-| [CodecName](../../system.drawing.imaging/imagecodecinfo/codecname) { get; set; } | Hämtar eller ställer in en sträng som innehåller namnet på codec. |
-| [FilenameExtension](../../system.drawing.imaging/imagecodecinfo/filenameextension) { get; set; } | Hämtar eller ställer in en sträng som innehåller filnamnstillägget som används i codec. Tilläggen separeras med semikolon. |
-| [FormatDescription](../../system.drawing.imaging/imagecodecinfo/formatdescription) { get; set; } | Hämtar eller ställer in en sträng som beskriver codecens filformat. |
-| [FormatID](../../system.drawing.imaging/imagecodecinfo/formatid) { get; set; } | Hämtar eller sätter enGuid struktur som innehåller en GUID som identifierar codecens format. |
-| [MimeType](../../system.drawing.imaging/imagecodecinfo/mimetype) { get; set; } | Hämtar eller ställer in en sträng som innehåller codecens MIME-typ (Multipurpose Internet Mail Extensions). |
-| [SignatureMasks](../../system.drawing.imaging/imagecodecinfo/signaturemasks) { get; set; } | Hämtar eller ställer in en tvådimensionell array av byte som kan användas som ett filter. |
-| [SignaturePatterns](../../system.drawing.imaging/imagecodecinfo/signaturepatterns) { get; set; } | Hämtar eller ställer in en tvådimensionell array av byte som representerar kodekens signatur. |
-| [Version](../../system.drawing.imaging/imagecodecinfo/version) { get; set; } | Hämtar eller ställer in versionsnumret för codec. |
+| [Clsid](../../system.drawing.imaging/imagecodecinfo/clsid/) { get; set; } | Hämtar eller anger en Guid-struktur som innehåller ett GUID som identifierar en specifik codec. |
+| [CodecName](../../system.drawing.imaging/imagecodecinfo/codecname/) { get; set; } | Hämtar eller anger en sträng som innehåller codecens namn. |
+| [FilenameExtension](../../system.drawing.imaging/imagecodecinfo/filenameextension/) { get; set; } | Hämtar eller anger en sträng som innehåller filnamnstillägget eller tilläggen som används i codecet. Tilläggen separeras med semikolon. |
+| [FormatDescription](../../system.drawing.imaging/imagecodecinfo/formatdescription/) { get; set; } | Hämtar eller anger en sträng som beskriver codecens filformat. |
+| [FormatID](../../system.drawing.imaging/imagecodecinfo/formatid/) { get; set; } | Hämtar eller anger en Guid-struktur som innehåller ett GUID som identifierar codecens format. |
+| [MimeType](../../system.drawing.imaging/imagecodecinfo/mimetype/) { get; set; } | Hämtar eller anger en sträng som innehåller codecens Multipurpose Internet Mail Extensions (MIME)-typ. |
+| [SignatureMasks](../../system.drawing.imaging/imagecodecinfo/signaturemasks/) { get; set; } | Hämtar eller anger en tvådimensionell byte-array som kan användas som ett filter. |
+| [SignaturePatterns](../../system.drawing.imaging/imagecodecinfo/signaturepatterns/) { get; set; } | Hämtar eller anger en tvådimensionell byte-array som representerar codecens signatur. |
+| [Version](../../system.drawing.imaging/imagecodecinfo/version/) { get; set; } | Hämtar eller anger codecens versionsnummer. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| static [GetImageDecoders](../../system.drawing.imaging/imagecodecinfo/getimagedecoders)() | Returnerar en matris medImageCodecInfo objekt som innehåller information om bildavkodarna inbyggda i GDI+. |
-| static [GetImageEncoders](../../system.drawing.imaging/imagecodecinfo/getimageencoders)() | Returnerar en matris medImageCodecInfoobjekt som innehåller information om bildkodarna inbyggda i GDI+. |
+| static [GetImageDecoders](../../system.drawing.imaging/imagecodecinfo/getimagedecoders/)() | Returnerar en matris av ImageCodecInfo-objekt som innehåller information om bildavkodare som är inbyggda i GDI+. |
+| static [GetImageEncoders](../../system.drawing.imaging/imagecodecinfo/getimageencoders/)() | Returnerar en matris av ImageCodecInfo-objekt som innehåller information om bildkodare som är inbyggda i GDI+. |
 
 ### Se även
 
-* namnutrymme [System.Drawing.Imaging](../../system.drawing.imaging)
-* hopsättning [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

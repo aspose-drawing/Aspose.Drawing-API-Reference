@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator
-second_title: Aspose.Drawing för .NET API Referens
-description: Ger möjlighet att iterera genom undersökvägar i enGraphicsPath och testa de typer av former som finns i varje undersökväg. Denna klass kan inte ärvas.
+title: "Klass GraphicsPathIterator"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "System.Drawing.Drawing2D.GraphicsPathIterator klass. Tillhandahåller möjligheten att iterera genom delvägar i en GraphicsPath och testa typerna av former som finns i varje delväg. Denna klass kan inte ärvas"
 type: docs
 weight: 270
 url: /sv/net/system.drawing.drawing2d/graphicspathiterator/
 ---
 ## GraphicsPathIterator class
 
-Ger möjlighet att iterera genom undersökvägar i enGraphicsPath och testa de typer av former som finns i varje undersökväg. Denna klass kan inte ärvas.
+Ger möjlighet att iterera genom delvägar i en GraphicsPath och testa formernas typer som finns i varje delväg. Klassen kan inte ärvas.
 
 ```csharp
 public sealed class GraphicsPathIterator : IDisposable
@@ -16,35 +16,35 @@ public sealed class GraphicsPathIterator : IDisposable
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [GraphicsPathIterator](graphicspathiterator)(GraphicsPath) | Initierar en ny instans av[`GraphicsPathIterator`](../graphicspathiterator) class. |
+| [GraphicsPathIterator](graphicspathiterator/)(GraphicsPath) | Initierar en ny instans av klassen `GraphicsPathIterator`. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Count](../../system.drawing.drawing2d/graphicspathiterator/count) { get; } | Får antalet punkter i banan. |
-| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount) { get; } | Hämtar antalet undersökvägar i sökvägen. |
+| [Count](../../system.drawing.drawing2d/graphicspathiterator/count/) { get; } | Hämtar antalet punkter i vägen. |
+| [SubpathCount](../../system.drawing.drawing2d/graphicspathiterator/subpathcount/) { get; } | Hämtar antalet delvägar i vägen. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata)(ref PointF[], ref byte[], int, int) | Kopierar egenskapen GraphicsPath.PathPoints och egenskapen GraphicsPath.PathTypes arrays för den associerade[`GraphicsPath`](../graphicspath) i de två angivna arrayerna. |
-| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose)() | Utför programdefinierade uppgifter associerade med att frigöra, frigöra eller återställa ohanterade resurser. |
-| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate)(ref PointF[], ref byte[]) | Kopierar egenskapen GraphicsPath.PathPoints och egenskapen GraphicsPath.PathTypes arrays för den associerade[`GraphicsPath`](../graphicspath) i de två angivna arrayerna. |
-| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve)() | Indikerar om sökvägen associerad med detta[`GraphicsPathIterator`](../graphicspathiterator) innehåller en kurva. |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker#nextmarker_1)(GraphicsPath) | Det här[`GraphicsPathIterator`](../graphicspathiterator) objektet har en[`GraphicsPath`](../graphicspath) objekt som är associerat med det. Denna metod ökar den associerade[`GraphicsPath`](../graphicspath) till nästa markör i dess path och kopierar alla punkter som finns mellan den aktuella markören och nästa markör (eller slutet av banan) till en andra[`GraphicsPath`](../graphicspath) objekt skickas in till parametern. |
-| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker#nextmarker)(out int, out int) | Ökar[`GraphicsPathIterator`](../graphicspathiterator)till nästa markör i path och returnerar start- och stoppindexen med hjälp av [out]-parametrarna. |
-| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype)(out byte, out int, out int) | Hämtar startindex och slutindex för nästa grupp av datapunkter som alla har samma typ. |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath#nextsubpath_1)(GraphicsPath, out bool) | Får nästa siffra (undersökväg) från den associerade sökvägen till denna[`GraphicsPathIterator`](../graphicspathiterator) . |
-| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath#nextsubpath)(out int, out int, out bool) | Flyttar[`GraphicsPathIterator`](../graphicspathiterator) till nästa delväg i banan. Startindexet och slutindexet för nästa delsökväg finns i [out]-parametrarna. |
-| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind)() | Spolar tillbaka detta[`GraphicsPathIterator`](../graphicspathiterator) till början av dess associerade sökväg. |
+| [CopyData](../../system.drawing.drawing2d/graphicspathiterator/copydata/)(ref PointF[], ref byte[], int, int) | Kopierar egenskapsarrayerna GraphicsPath.PathPoints och GraphicsPath.PathTypes för den associerade [`GraphicsPath`](../graphicspath/) till de två angivna arrayerna. |
+| [Dispose](../../system.drawing.drawing2d/graphicspathiterator/dispose/)() | Utför applikationsdefinierade uppgifter som är relaterade till att frigöra, släppa eller återställa ohanterade resurser. |
+| [Enumerate](../../system.drawing.drawing2d/graphicspathiterator/enumerate/)(ref PointF[], ref byte[]) | Kopierar egenskapsarrayerna GraphicsPath.PathPoints och GraphicsPath.PathTypes för den associerade [`GraphicsPath`](../graphicspath/) till de två angivna arrayerna. |
+| [HasCurve](../../system.drawing.drawing2d/graphicspathiterator/hascurve/)() | Anger om vägen som är associerad med denna `GraphicsPathIterator` innehåller en kurva. |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker_1)(GraphicsPath) | Detta `GraphicsPathIterator`-objekt har ett [`GraphicsPath`](../graphicspath/)‑objekt associerat med sig. Denna metod ökar det associerade [`GraphicsPath`](../graphicspath/) till nästa markör i dess bana och kopierar alla punkter som finns mellan den aktuella markören och nästa markör (eller slutet av banan) till ett andra [`GraphicsPath`](../graphicspath/)‑objekt som skickas in som parameter. |
+| [NextMarker](../../system.drawing.drawing2d/graphicspathiterator/nextmarker/#nextmarker)(out int, out int) | Ökar `GraphicsPathIterator` till nästa markör i banan och returnerar start‑ och stoppindex via [out]-parametrarna. |
+| [NextPathType](../../system.drawing.drawing2d/graphicspathiterator/nextpathtype/)(out byte, out int, out int) | Hämtar startindex och slutindex för nästa grupp datapunkter som alla har samma typ. |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath_1)(GraphicsPath, out bool) | Hämtar nästa figur (delväg) från den associerade banan för detta `GraphicsPathIterator`. |
+| [NextSubpath](../../system.drawing.drawing2d/graphicspathiterator/nextsubpath/#nextsubpath)(out int, out int, out bool) | Flyttar `GraphicsPathIterator` till nästa delväg i banan. Startindex och slutindex för nästa delväg finns i [out]-parametrarna. |
+| [Rewind](../../system.drawing.drawing2d/graphicspathiterator/rewind/)() | Spolar tillbaka detta `GraphicsPathIterator` till början av dess associerade bana. |
 
 ### Se även
 
-* namnutrymme [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* hopsättning [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

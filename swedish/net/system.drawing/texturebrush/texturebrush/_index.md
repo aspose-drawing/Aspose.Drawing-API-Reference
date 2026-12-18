@@ -1,14 +1,14 @@
 ---
-title: TextureBrush
-second_title: Aspose.Drawing för .NET API Referens
-description: Initierar en ny instans avTextureBrushsystem.drawing/texturebrush klass som använder den angivna bilden.
+title: "TextureBrush.TextureBrush"
+second_title: "Aspose.Drawing för .NET API-referens"
+description: "TextureBrush konstruktor. Initierar en ny instans av TextureBrush-klassen som använder den angivna bilden."
 type: docs
 weight: 10
 url: /sv/net/system.drawing/texturebrush/texturebrush/
 ---
 ## TextureBrush(Image) {#constructor}
 
-Initierar en ny instans av[`TextureBrush`](../../texturebrush) klass som använder den angivna bilden.
+Initierar en ny instans av [`TextureBrush`](../)-klassen som använder den angivna bilden.
 
 ```csharp
 public TextureBrush(Image bitmap)
@@ -16,26 +16,26 @@ public TextureBrush(Image bitmap)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| bitmap | Image | DeImage föremål med vilket dettaTextureBrush föremål fyller interiörer. |
+| bitmap | Image | Image‑objektet som detta TextureBrush‑objekt fyller interiörer med. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | De*bitmap* är inget. |
+| ArgumentNullException | Den *bitmap* är null. |
 
 ### Se även
 
-* class [Image](../../image)
-* class [TextureBrush](../../texturebrush)
-* namnutrymme [System.Drawing](../../texturebrush)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode) {#constructor_1}
 
-Initierar en ny instans av[`TextureBrush`](../../texturebrush) klass som använder den angivna bilden och radbrytningsläget.
+Initierar en ny instans av [`TextureBrush`](../)-klassen som använder den angivna bilden och wrap‑läget.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode)
@@ -43,28 +43,28 @@ public TextureBrush(Image image, WrapMode wrapMode)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| image | Image | Bilden. |
-| wrapMode | WrapMode | AWrapMode uppräkning som anger hur dettaTextureBrush föremålet är kaklat. |
+| bild | Image | Bilden. |
+| wrapMode | WrapMode | En WrapMode‑enumeration som specificerar hur detta TextureBrush‑objekt tile‑as. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | De*image* är inget. |
+| ArgumentNullException | Den *image* är null. |
 
 ### Se även
 
-* class [Image](../../image)
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* class [TextureBrush](../../texturebrush)
-* namnutrymme [System.Drawing](../../texturebrush)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, WrapMode, RectangleF) {#constructor_2}
 
-Initierar en ny instans av[`TextureBrush`](../../texturebrush) klass som använder den angivna bilden, radbrytningsläge och avgränsande rektangel.
+Initierar en ny instans av [`TextureBrush`](../)-klassen som använder den angivna bilden, wrap‑läget och den avgränsande rektangeln.
 
 ```csharp
 public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
@@ -72,30 +72,30 @@ public TextureBrush(Image image, WrapMode wrapMode, RectangleF dstRect)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| image | Image | Bilden. |
-| wrapMode | WrapMode | AWrapMode uppräkning som anger hur dettaTextureBrush föremålet är kaklat. |
-| dstRect | RectangleF | ARectangleF struktur som representerar den avgränsande rektangeln för dettaTextureBrush objekt. |
+| bild | Image | Bilden. |
+| wrapMode | WrapMode | En WrapMode‑enumeration som specificerar hur detta TextureBrush‑objekt tile‑as. |
+| dstRect | RectangleF | En RectangleF‑struktur som representerar den avgränsande rektangeln för detta TextureBrush‑objekt. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | De*image* är inget. |
+| ArgumentNullException | Den *image* är null. |
 
 ### Se även
 
-* class [Image](../../image)
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [RectangleF](../../rectanglef)
-* class [TextureBrush](../../texturebrush)
-* namnutrymme [System.Drawing](../../texturebrush)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [RectangleF](../../rectanglef/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF) {#constructor_3}
 
-Initierar en ny instans av[`TextureBrush`](../../texturebrush) klass som använder den angivna bilden och avgränsande rektangel.
+Initierar en ny instans av [`TextureBrush`](../)-klassen som använder den angivna bilden och den avgränsande rektangeln.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect)
@@ -103,28 +103,28 @@ public TextureBrush(Image image, RectangleF dstRect)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| image | Image | DeImage föremål med vilket dettaTextureBrush föremål fyller interiörer. |
-| dstRect | RectangleF | ARectangleF struktur som representerar den avgränsande rektangeln för dettaTextureBrush objekt. |
+| bild | Image | Image‑objektet som detta TextureBrush‑objekt fyller interiörer med. |
+| dstRect | RectangleF | En RectangleF‑struktur som representerar den avgränsande rektangeln för detta TextureBrush‑objekt. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | De*image* är inget. |
+| ArgumentNullException | Den *image* är null. |
 
 ### Se även
 
-* class [Image](../../image)
-* struct [RectangleF](../../rectanglef)
-* class [TextureBrush](../../texturebrush)
-* namnutrymme [System.Drawing](../../texturebrush)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [RectangleF](../../rectanglef/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TextureBrush(Image, RectangleF, ImageAttributes) {#constructor_4}
 
-Initierar en ny instans av[`TextureBrush`](../../texturebrush) klass som använder den angivna bilden, begränsningsrektangeln och bildattributen.
+Initierar en ny instans av [`TextureBrush`](../)-klassen som använder den angivna bilden, den avgränsande rektangeln och bildattributen.
 
 ```csharp
 public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
@@ -132,23 +132,23 @@ public TextureBrush(Image image, RectangleF dstRect, ImageAttributes imageAttr)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| image | Image | Bildobjektet med vilket detta TextureBrush-objekt fyller interiörer. |
-| dstRect | RectangleF | En RectangleF-struktur som representerar den avgränsande rektangeln för detta TextureBrush-objekt. |
-| imageAttr | ImageAttributes | Ett ImageAttributes-objekt som innehåller ytterligare information om image som används av detta TextureBrush-objekt. |
+| bild | Image | Image‑objektet som detta TextureBrush‑objekt fyller interiörer med. |
+| dstRect | RectangleF | En RectangleF‑struktur som representerar den avgränsande rektangeln för detta TextureBrush‑objekt. |
+| imageAttr | ImageAttributes | Ett ImageAttributes‑objekt som innehåller ytterligare information om bilden som används av detta TextureBrush‑objekt. |
 
 ### Undantag
 
-| undantag | skick |
+| undantag | villkor |
 | --- | --- |
-| ArgumentNullException | De*image* är inget. |
+| ArgumentNullException | Den *image* är null. |
 
 ### Se även
 
-* class [Image](../../image)
-* struct [RectangleF](../../rectanglef)
-* class [ImageAttributes](../../../system.drawing.imaging/imageattributes)
-* class [TextureBrush](../../texturebrush)
-* namnutrymme [System.Drawing](../../texturebrush)
-* hopsättning [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [RectangleF](../../rectanglef/)
+* class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
+* class [TextureBrush](../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
