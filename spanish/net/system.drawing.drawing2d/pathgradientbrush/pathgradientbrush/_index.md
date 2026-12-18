@@ -1,116 +1,116 @@
 ---
-title: PathGradientBrush
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Inicializa una nueva instancia delPathGradientBrushsystem.drawing.drawing2d/pathgradientbrush clase con los puntos especificados.
+title: "PathGradientBrush.PathGradientBrush"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Constructor PathGradientBrush. Inicializa una nueva instancia de la clase PathGradientBrush con los puntos especificados"
 type: docs
 weight: 10
 url: /es/net/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ---
 ## PathGradientBrush(PointF[]) {#constructor_1}
 
-Inicializa una nueva instancia del[`PathGradientBrush`](../../pathgradientbrush) clase con los puntos especificados.
+Inicializa una nueva instancia de la clase [`PathGradientBrush`](../) con los puntos especificados.
 
 ```csharp
 public PathGradientBrush(PointF[] points)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| points | PointF[] | una matriz dePointF estructuras que representa los puntos que forman los vértices del camino. |
+| puntos | PointF[] | Una matriz de estructuras PointF que representa los puntos que forman los vértices de la ruta. |
 
 ### Ver también
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [PathGradientBrush](../../pathgradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../pathgradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(PointF[], WrapMode) {#constructor_2}
 
-Inicializa una nueva instancia del[`PathGradientBrush`](../../pathgradientbrush) clase con los puntos especificados y modo de ajuste.
+Inicializa una nueva instancia de la clase [`PathGradientBrush`](../) con los puntos especificados y el modo de ajuste.
 
 ```csharp
 public PathGradientBrush(PointF[] points, WrapMode wrapMode)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| points | PointF[] | una matriz dePointF estructuras que representa los puntos que forman los vértices del camino. |
-| wrapMode | WrapMode | AWrapMode que especifica cómo se dibuja con estoPathGradientBrush están embaldosados. |
+| puntos | PointF[] | Una matriz de estructuras PointF que representa los puntos que forman los vértices de la ruta. |
+| wrapMode | WrapMode | Un WrapMode que especifica cómo se mosaican los rellenos dibujados con este PathGradientBrush. |
 
 ### Ver también
 
-* struct [PointF](../../../system.drawing/pointf)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../pathgradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[]) {#constructor_3}
 
-Inicializa una nueva instancia del[`PathGradientBrush`](../../pathgradientbrush) clase con los puntos especificados.
+Inicializa una nueva instancia de la clase [`PathGradientBrush`](../) con los puntos especificados.
 
 ```csharp
 public PathGradientBrush(Point[] points)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| points | Point[] | una matriz dePoint estructuras que representa los puntos que forman los vértices del camino. |
+| puntos | Point[] | Una matriz de estructuras Point que representa los puntos que forman los vértices de la ruta. |
 
 ### Ver también
 
-* struct [Point](../../../system.drawing/point)
-* class [PathGradientBrush](../../pathgradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../pathgradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[], WrapMode) {#constructor_4}
 
-Inicializa una nueva instancia del[`PathGradientBrush`](../../pathgradientbrush) clase con los puntos especificados y modo de ajuste.
+Inicializa una nueva instancia de la clase [`PathGradientBrush`](../) con los puntos especificados y el modo de ajuste.
 
 ```csharp
 public PathGradientBrush(Point[] points, WrapMode wrapMode)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| points | Point[] | una matriz dePoint estructuras que representan los puntos que forman los vértices del camino. |
-| wrapMode | WrapMode | AWrapMode que especifica cómo se dibuja con estoPathGradientBrush están embaldosados. |
+| puntos | Point[] | Una matriz de estructuras Point que representa los puntos que forman los vértices de la ruta. |
+| wrapMode | WrapMode | Un WrapMode que especifica cómo se mosaican los rellenos dibujados con este PathGradientBrush. |
 
 ### Ver también
 
-* struct [Point](../../../system.drawing/point)
-* enum [WrapMode](../../wrapmode)
-* class [PathGradientBrush](../../pathgradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../pathgradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* enum [WrapMode](../../wrapmode/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(GraphicsPath) {#constructor}
 
-Inicializa una nueva instancia del[`PathGradientBrush`](../../pathgradientbrush) clase con la ruta especificada.
+Inicializa una nueva instancia de la clase [`PathGradientBrush`](../) con la ruta especificada.
 
 ```csharp
 public PathGradientBrush(GraphicsPath path)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| path | GraphicsPath | losGraphicsPath que define el área ocupada por estePathGradientBrush. |
+| ruta | GraphicsPath | El GraphicsPath que define el área rellenada por este PathGradientBrush. |
 
 ### Ver también
 
-* class [GraphicsPath](../../graphicspath)
-* class [PathGradientBrush](../../pathgradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../pathgradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* class [PathGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

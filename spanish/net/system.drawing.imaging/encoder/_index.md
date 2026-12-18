@@ -1,14 +1,14 @@
 ---
-title: Encoder
-second_title: Referencia de Aspose.Drawing para .NET API
-description: UnEncoder El objeto encapsula un identificador único global GUID que identifica la categoría de un parámetro de codificador de imagen.
+title: "Clase Encoder"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Clase System.Drawing.Imaging.Encoder. Un objeto Encoder encapsula un identificador global único GUID que identifica la categoría de un parámetro de codificador de imagen."
 type: docs
-weight: 690
+weight: 680
 url: /es/net/system.drawing.imaging/encoder/
 ---
 ## Encoder class
 
-UnEncoder El objeto encapsula un identificador único global (GUID) que identifica la categoría de un parámetro de codificador de imagen.
+Un objeto Encoder encapsula un identificador global único (GUID) que identifica la categoría de un parámetro del codificador de imagen.
 
 ```csharp
 public sealed class Encoder
@@ -18,32 +18,32 @@ public sealed class Encoder
 
 | Nombre | Descripción |
 | --- | --- |
-| [Encoder](encoder)(Guid) | Inicializa una nueva instancia del[`Encoder`](../encoder) clase del identificador único global (GUID) especificado. El GUID especifica una categoría de parámetro de codificador de imagen. |
+| [Encoder](encoder/)(Guid) | Inicializa una nueva instancia de la clase `Encoder` a partir del identificador global único (GUID) especificado. El GUID especifica una categoría de parámetro de codificador de imagen. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
-| [Guid](../../system.drawing.imaging/encoder/guid) { get; } | Obtiene un identificador único global (GUID) que identifica una categoría de parámetro de codificador de imágenes. |
+| [Guid](../../system.drawing.imaging/encoder/guid/) { get; } | Obtiene un identificador global único (GUID) que identifica una categoría de parámetro de codificador de imagen. |
 
 ## Campos
 
 | Nombre | Descripción |
 | --- | --- |
-| static readonly [ChrominanceTable](../../system.drawing.imaging/encoder/chrominancetable) | UnEncoder objeto que se inicializa con el identificador único global para la categoría de parámetros de la tabla de crominancia. |
-| static readonly [ColorDepth](../../system.drawing.imaging/encoder/colordepth) | UnEncoder objeto que se inicializa con el identificador único global para la categoría del parámetro profundidad de color . |
-| static readonly [Compression](../../system.drawing.imaging/encoder/compression) | UnEncoder objeto que se inicializa con el identificador único global para la categoría de parámetro de compresión . |
-| static readonly [LuminanceTable](../../system.drawing.imaging/encoder/luminancetable) | Representa unEncoder objeto que se inicializa con el identificador único global para la categoría de parámetros de la tabla de luminancia. |
-| static readonly [Quality](../../system.drawing.imaging/encoder/quality) | Representa unEncoder objeto que se inicializa con el identificador único global para la categoría de parámetros de calidad. |
-| static readonly [RenderMethod](../../system.drawing.imaging/encoder/rendermethod) | Representa unEncoder objeto que se inicializa con el identificador único global para la categoría de parámetro del método de representación. |
-| static readonly [SaveFlag](../../system.drawing.imaging/encoder/saveflag) | Representa unEncoderobjeto que se inicializa con el identificador único global para la categoría de parámetro de indicador de guardar. |
-| static readonly [ScanMethod](../../system.drawing.imaging/encoder/scanmethod) | Representa unEncoder objeto que se inicializa con el identificador único global para el método de análisis categoría de parámetro. |
-| static readonly [Transformation](../../system.drawing.imaging/encoder/transformation) | Representa unEncoder objeto que se inicializa con el identificador único global para la categoría de parámetro de transformación. |
-| static readonly [Version](../../system.drawing.imaging/encoder/version) | Representa unEncoderobjeto que se inicializa con el identificador único global para la categoría del parámetro de versión. |
+| static readonly [ChrominanceTable](../../system.drawing.imaging/encoder/chrominancetable/) | Un objeto Encoder que se inicializa con el identificador global único para la categoría de parámetro de tabla de crominancia. |
+| static readonly [ColorDepth](../../system.drawing.imaging/encoder/colordepth/) | Un objeto Encoder que se inicializa con el identificador global único para la categoría de parámetro de profundidad de color. |
+| static readonly [Compression](../../system.drawing.imaging/encoder/compression/) | Un objeto Encoder que se inicializa con el identificador global único para la categoría de parámetro de compresión. |
+| static readonly [LuminanceTable](../../system.drawing.imaging/encoder/luminancetable/) | Representa un objeto Encoder que se inicializa con el identificador global único para la categoría de parámetro de tabla de luminancia. |
+| static readonly [Quality](../../system.drawing.imaging/encoder/quality/) | Representa un objeto Encoder que se inicializa con el identificador global único para la categoría de parámetro de calidad. |
+| static readonly [RenderMethod](../../system.drawing.imaging/encoder/rendermethod/) | Representa un objeto Encoder que se inicializa con el identificador único global para la categoría de parámetro del método de renderizado. |
+| static readonly [SaveFlag](../../system.drawing.imaging/encoder/saveflag/) | Representa un objeto Encoder que se inicializa con el identificador único global para la categoría de parámetro de la bandera de guardado. |
+| static readonly [ScanMethod](../../system.drawing.imaging/encoder/scanmethod/) | Representa un objeto Encoder que se inicializa con el identificador único global para la categoría de parámetro del método de escaneo. |
+| static readonly [Transformation](../../system.drawing.imaging/encoder/transformation/) | Representa un objeto Encoder que se inicializa con el identificador único global para la categoría de parámetro de transformación. |
+| static readonly [Version](../../system.drawing.imaging/encoder/version/) | Representa un objeto Encoder que se inicializa con el identificador único global para la categoría de parámetro de versión. |
 
 ### Ver también
 
-* espacio de nombres [System.Drawing.Imaging](../../system.drawing.imaging)
-* asamblea [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

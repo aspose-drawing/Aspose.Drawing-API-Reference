@@ -1,14 +1,14 @@
 ---
-title: Matrix
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Inicializa una nueva instancia de la clase Matrix como matriz de identidad.
+title: "Matrix.Matrix"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Constructor Matrix. Inicializa una nueva instancia de la clase Matrix como la matriz identidad"
 type: docs
 weight: 10
 url: /es/net/system.drawing.drawing2d/matrix/matrix/
 ---
 ## Matrix() {#constructor}
 
-Inicializa una nueva instancia de la clase Matrix como matriz de identidad.
+Inicializa una nueva instancia de la clase Matrix como la matriz identidad.
 
 ```csharp
 public Matrix()
@@ -16,9 +16,9 @@ public Matrix()
 
 ### Ver también
 
-* class [Matrix](../../matrix)
-* espacio de nombres [System.Drawing.Drawing2D](../../matrix)
-* asamblea [Aspose.Drawing](../../../)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -30,65 +30,65 @@ Inicializa una nueva instancia de la clase Matrix con los elementos especificado
 public Matrix(float m11, float m12, float m21, float m22, float dx, float dy)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| m11 | Single | El valor de la primera fila y la primera columna de la nueva matriz. |
-| m12 | Single | El valor de la primera fila y la segunda columna de la nueva matriz. |
-| m21 | Single | El valor de la segunda fila y la primera columna de la nueva matriz. |
-| m22 | Single | El valor de la segunda fila y la segunda columna de la nueva matriz. |
-| dx | Single | El valor en la tercera fila y primera columna de la nueva Matriz. |
-| dy | Single | El valor de la tercera fila y la segunda columna de la nueva matriz. |
+| m11 | Single | El valor en la primera fila y primera columna de la nueva Matrix. |
+| m12 | Single | El valor en la primera fila y segunda columna de la nueva Matrix. |
+| m21 | Single | El valor en la segunda fila y primera columna de la nueva Matrix. |
+| m22 | Single | El valor en la segunda fila y segunda columna de la nueva Matrix. |
+| dx | Single | El valor en la tercera fila y primera columna de la nueva Matrix. |
+| dy | Single | El valor en la tercera fila y segunda columna de la nueva Matrix. |
 
 ### Ver también
 
-* class [Matrix](../../matrix)
-* espacio de nombres [System.Drawing.Drawing2D](../../matrix)
-* asamblea [Aspose.Drawing](../../../)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(Rectangle, Point[]) {#constructor_2}
 
-Inicializa una nueva instancia del[`Matrix`](../../matrix) clase a la transformación geométrica definida por el rectángulo especificado y la matriz de puntos.
+Inicializa una nueva instancia de la clase [`Matrix`](../) al transformado geométrico definido por el rectángulo especificado y la matriz de puntos.
 
 ```csharp
 public Matrix(Rectangle rect, Point[] plgpts)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle estructura que representa el rectángulo a transformar. |
-| plgpts | Point[] | Una matriz de tresPoint estructuras que representan los puntos de un paralelogramo en el que se van a transformar las esquinas superior izquierda, superior derecha e inferior izquierda del rectángulo. La esquina inferior derecha del paralelogramo está implícita en las tres primeras esquinas. |
+| rect | Rectangle | Una estructura Rectangle que representa el rectángulo a transformar. |
+| plgpts | Point[] | Una matriz de tres estructuras Point que representa los puntos de un paralelogramo al que se transformarán las esquinas superior izquierda, superior derecha e inferior izquierda del rectángulo. La esquina inferior derecha del paralelogramo se deduce de las tres primeras esquinas. |
 
 ### Ver también
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Point](../../../system.drawing/point)
-* class [Matrix](../../matrix)
-* espacio de nombres [System.Drawing.Drawing2D](../../matrix)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Point](../../../system.drawing/point/)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Matrix(RectangleF, PointF[]) {#constructor_3}
 
-Inicializa una nueva instancia del[`Matrix`](../../matrix) clase a la transformación geométrica definida por el rectángulo especificado y la matriz de puntos.
+Inicializa una nueva instancia de la clase [`Matrix`](../) al transformado geométrico definido por el rectángulo especificado y la matriz de puntos.
 
 ```csharp
 public Matrix(RectangleF rect, PointF[] plgpts)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF estructura que representa el rectángulo a transformar. |
-| plgpts | PointF[] | Una matriz de tresPointF estructuras que representan los puntos de un paralelogramo en el que se van a transformar las esquinas superior izquierda, superior derecha e inferior izquierda del rectángulo. La esquina inferior derecha del paralelogramo está implícita en las tres primeras esquinas. |
+| rect | RectangleF | Una estructura RectangleF que representa el rectángulo a transformar. |
+| plgpts | PointF[] | Una matriz de tres estructuras PointF que representa los puntos de un paralelogramo al que se transformarán las esquinas superior izquierda, superior derecha e inferior izquierda del rectángulo. La esquina inferior derecha del paralelogramo se deduce de las tres primeras esquinas. |
 
 ### Ver también
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [PointF](../../../system.drawing/pointf)
-* class [Matrix](../../matrix)
-* espacio de nombres [System.Drawing.Drawing2D](../../matrix)
-* asamblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [Matrix](../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,109 +1,109 @@
 ---
-title: FromArgb
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Crea unColor estructura a partir de un valor ARGB de 32 bits.
+title: "Color.FromArgb"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Método Color. Crea una estructura Color a partir de un valor ARGB de 32 bits"
 type: docs
 weight: 1430
 url: /es/net/system.drawing/color/fromargb/
 ---
 ## FromArgb(int) {#fromargb}
 
-Crea unColor estructura a partir de un valor ARGB de 32 bits.
+Crea una estructura Color a partir de un valor ARGB de 32 bits.
 
 ```csharp
 public static Color FromArgb(int argb)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | argb | Int32 | Un valor que especifica el valor ARGB de 32 bits. |
 
-### Valor_devuelto
+### Valor de retorno
 
-losColor estructura que crea este método.
+La estructura Color que este método crea.
 
 ### Ver también
 
-* struct [Color](../../color)
-* espacio de nombres [System.Drawing](../../color)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, Color) {#fromargb_3}
 
-Crea unColor estructura de lo especificadoColorestructura, pero con el nuevo valor alfa especificado. Aunque este método permite pasar un valor de 32 bits para el valor alfa, el valor está limitado a 8 bits.
+Crea una estructura Color a partir de la estructura Color especificada, pero con el nuevo valor alfa especificado. Aunque este método permite pasar un valor de 32 bits para el valor alfa, el valor está limitado a 8 bits.
 
 ```csharp
 public static Color FromArgb(int alpha, Color baseColor)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| alpha | Int32 | El valor alfa para el nuevoColor. Los valores válidos son de 0 a 255. |
-| baseColor | Color | losColor a partir de la cual crear el nuevoColor. |
+| alpha | Int32 | El valor alfa para el nuevo Color. Los valores válidos son de 0 a 255. |
+| baseColor | Color | El Color del cual crear el nuevo Color. |
 
-### Valor_devuelto
+### Valor de retorno
 
-losColor que crea este método.
+El Color que este método crea.
 
 ### Ver también
 
-* struct [Color](../../color)
-* espacio de nombres [System.Drawing](../../color)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int) {#fromargb_1}
 
-Crea unColor estructura a partir de los valores de color de 8 bits especificados (rojo, verde y azul). El valor alfa es implícitamente 255 (totalmente opaco). Aunque este método permite pasar un valor de 32 bits para cada componente de color, el el valor de cada componente está limitado a 8 bits.
+Crea una estructura Color a partir de los valores de color de 8 bits especificados (rojo, verde y azul). El valor alfa es implícitamente 255 (totalmente opaco). Aunque este método permite pasar un valor de 32 bits para cada componente de color, el valor de cada componente está limitado a 8 bits.
 
 ```csharp
 public static Color FromArgb(int red, int green, int blue)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| red | Int32 | El valor del componente rojo para el nuevoColor. Los valores válidos son de 0 a 255. |
-| green | Int32 | El valor del componente verde para el nuevoColor. Los valores válidos son de 0 a 255. |
-| blue | Int32 | El valor del componente azul para el nuevoColor. Los valores válidos son de 0 a 255. |
+| red | Int32 | El valor del componente rojo para el nuevo Color. Los valores válidos son de 0 a 255. |
+| verde | Int32 | El valor del componente verde para el nuevo Color. Los valores válidos son de 0 a 255. |
+| azul | Int32 | El valor del componente azul para el nuevo Color. Los valores válidos son de 0 a 255. |
 
-### Valor_devuelto
+### Valor de retorno
 
-losColor que crea este método.
+El Color que este método crea.
 
 ### Ver también
 
-* struct [Color](../../color)
-* espacio de nombres [System.Drawing](../../color)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromArgb(int, int, int, int) {#fromargb_2}
 
-Crea una estructura de color a partir de los cuatro valores del componente ARGB (alfa, rojo, verde y azul). Aunque este método permite pasar un valor de 32 bits para cada componente, el valor de cada componente está limitado a 8 bits. .
+Crea una estructura Color a partir de los cuatro valores de componentes ARGB (alfa, rojo, verde y azul). Aunque este método permite pasar un valor de 32 bits para cada componente, el valor de cada componente está limitado a 8 bits.
 
 ```csharp
 public static Color FromArgb(int alpha, int red, int green, int blue)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
 | alpha | Int32 | El componente alfa. Los valores válidos son de 0 a 255. |
 | red | Int32 | El componente rojo. Los valores válidos son de 0 a 255. |
-| green | Int32 | El componente verde. Los valores válidos son de 0 a 255. |
-| blue | Int32 | El componente azul. Los valores válidos son de 0 a 255. |
+| verde | Int32 | El componente verde. Los valores válidos son de 0 a 255. |
+| azul | Int32 | El componente azul. Los valores válidos son de 0 a 255. |
 
-### Valor_devuelto
+### Valor de retorno
 
-El color que crea este método.
+El Color que este método crea.
 
 ### Ver también
 
-* struct [Color](../../color)
-* espacio de nombres [System.Drawing](../../color)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Color](../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

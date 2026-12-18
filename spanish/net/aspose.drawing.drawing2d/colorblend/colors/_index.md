@@ -1,0 +1,24 @@
+---
+title: "ColorBlend.Colors"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Propiedad ColorBlend. Obtiene o establece una matriz de colores que representa los colores a usar en posiciones correspondientes a lo largo de un degradado"
+type: docs
+weight: 20
+url: /es/net/aspose.drawing.drawing2d/colorblend/colors/
+---
+## ColorBlend.Colors property
+
+Obtiene o establece una matriz de colores que representa los colores a usar en las posiciones correspondientes a lo largo de un degradado.
+
+```csharp
+public Color[] Colors { get; set; }
+```
+
+### Ver también
+
+* struct [Color](../../../aspose.drawing/color/)
+* class [ColorBlend](../)
+* namespace [Aspose.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+
