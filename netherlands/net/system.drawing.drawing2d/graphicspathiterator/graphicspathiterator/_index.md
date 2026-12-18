@@ -1,14 +1,14 @@
 ---
-title: GraphicsPathIterator.GraphicsPathIterator
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPathIterator constructeur. Initialiseert een nieuw exemplaar van hetGraphicsPathIterator klasse.
+title: "GraphicsPathIterator.GraphicsPathIterator"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPathIterator constructor. Initialiseert een nieuw exemplaar van de GraphicsPathIterator-klasse"
 type: docs
 weight: 10
 url: /nl/net/system.drawing.drawing2d/graphicspathiterator/graphicspathiterator/
 ---
 ## GraphicsPathIterator constructor
 
-Initialiseert een nieuw exemplaar van het[`GraphicsPathIterator`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`GraphicsPathIterator`](../) klasse.
 
 ```csharp
 public GraphicsPathIterator(GraphicsPath path)
@@ -16,13 +16,13 @@ public GraphicsPathIterator(GraphicsPath path)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | GraphicsPath | DeGraphicsPath object waarvoor deze helperklasse moet worden geïnitialiseerd. |
+| pad | GraphicsPath | Het GraphicsPath-object waarvoor deze hulpprogrammaklasse moet worden geïnitialiseerd. |
 
 ### Zie ook
 
 * class [GraphicsPath](../../graphicspath/)
 * class [GraphicsPathIterator](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: StringFormat.Trimming
-second_title: Aspose.Drawing voor .NET API-referentie
-description: StringFormat eigendom. Haalt of stelt deStringTrimming opsomming hiervoorStringFormat object.
+title: "StringFormat.Trimming"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "StringFormat‑eigenschap. Haalt de StringTrimming‑enumeratie op of stelt deze in voor dit StringFormat‑object"
 type: docs
 weight: 100
 url: /nl/net/system.drawing/stringformat/trimming/
 ---
 ## StringFormat.Trimming property
 
-Haalt of stelt deStringTrimming opsomming hiervoorStringFormat object.
+Haalt op of stelt de StringTrimming-enumeratie in voor dit StringFormat-object.
 
 ```csharp
 public StringTrimming Trimming { get; set; }
@@ -18,7 +18,7 @@ public StringTrimming Trimming { get; set; }
 
 * enum [StringTrimming](../../stringtrimming/)
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

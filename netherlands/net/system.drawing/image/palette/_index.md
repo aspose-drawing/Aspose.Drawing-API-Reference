@@ -1,28 +1,28 @@
 ---
-title: Image.Palette
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image eigendom. Haalt of stelt het hiervoor gebruikte kleurenpalet inImage .
+title: "Image.Palette"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-eigenschap. Haalt de kleurenpalet op of stelt deze in die voor deze Image wordt gebruikt"
 type: docs
 weight: 80
 url: /nl/net/system.drawing/image/palette/
 ---
 ## Image.Palette property
 
-Haalt of stelt het hiervoor gebruikte kleurenpalet inImage .
+Haalt op of stelt het kleurenpalet in dat wordt gebruikt voor deze Image.
 
 ```csharp
 public abstract ColorPalette Palette { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColorPalette dat staat voor het kleurenpalet dat hiervoor wordt gebruiktImage.
+Een ColorPalette die het kleurenpalet vertegenwoordigt dat voor deze Image wordt gebruikt.
 
 ### Zie ook
 
 * class [ColorPalette](../../../system.drawing.imaging/colorpalette/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

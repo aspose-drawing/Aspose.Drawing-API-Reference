@@ -1,27 +1,27 @@
 ---
-title: Image.FrameDimensionsList
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image eigendom. Haalt een reeks GUIDs op die de afmetingen van frames hierin vertegenwoordigenImage .
+title: "Image.FrameDimensionsList"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-eigenschap. Haalt een array van GUID's op die de afmetingen van frames binnen deze Image weergeven."
 type: docs
 weight: 50
 url: /nl/net/system.drawing/image/framedimensionslist/
 ---
 ## Image.FrameDimensionsList property
 
-Haalt een reeks GUID's op die de afmetingen van frames hierin vertegenwoordigenImage .
+Haalt een array van GUID's op die de afmetingen van frames binnen deze Image vertegenwoordigen.
 
 ```csharp
 public abstract Guid[] FrameDimensionsList { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een reeks GUID's die de afmetingen van frames hierin specificerenImage van meest significant naar minst significant.
+Een array van GUID's die de afmetingen van frames binnen deze Image specificeren, van meest significant tot minst significant.
 
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

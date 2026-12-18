@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Intersect
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Geeft een derde terugRectangle structuur die de intersectie van twee andere vertegenwoordigtRectangle structuren. Als er geen kruising is een leegRectangle wordt geretourneerd.
+title: "Rectangle.Intersect"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle methode. Retourneert een derde Rectangle-structuur die de intersectie van twee andere Rectangle-structuren weergeeft. Als er geen intersectie is, wordt een lege Rectangle geretourneerd."
 type: docs
 weight: 60
 url: /nl/net/system.drawing/rectangle/intersect/
 ---
 ## Intersect(Rectangle, Rectangle)
 
-Geeft een derde terugRectangle structuur die de intersectie van twee andere vertegenwoordigtRectangle structuren. Als er geen kruising is, een leegRectangle wordt geretourneerd.
+Retourneert een derde Rectangle-structuur die de intersectie van twee andere Rectangle-structuren weergeeft. Als er geen intersectie is, wordt een lege Rectangle geretourneerd.
 
 ```csharp
 public static Rectangle Intersect(Rectangle a, Rectangle b)
@@ -16,24 +16,24 @@ public static Rectangle Intersect(Rectangle a, Rectangle b)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| a | Rectangle | Eerste rechthoek die elkaar snijdt. |
-| b | Rectangle | Tweede rechthoek om te snijden. |
+| a | Rectangle | Eerste rechthoek om te intersecteren. |
+| b | Rectangle | Tweede rechthoek om te intersecteren. |
 
-### Winstwaarde
+### Retourwaarde
 
-ARectangle dat vertegenwoordigt het snijpunt van*a* En*b*.
+Een Rectangle die de intersectie van *a* en *b* weergeeft.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Rectangle)
 
-Vervangt ditRectangle met het snijpunt van zichzelf en het gespecificeerdeRectangle .
+Vervangt deze Rectangle door de intersectie van zichzelf en de opgegeven Rectangle.
 
 ```csharp
 public void Intersect(Rectangle rect)
@@ -41,12 +41,12 @@ public void Intersect(Rectangle rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Rectangle | DeRectangle waarmee te kruisen. |
+| rect | Rectangle | De Rectangle waarmee moet worden geïntersecteerd. |
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

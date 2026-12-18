@@ -1,28 +1,28 @@
 ---
-title: Font.FontFamily
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt deFontFamily hiermee in verband gebrachtFont .
+title: "Font.FontFamily"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font property. Haalt de FontFamily op die aan deze Font is gekoppeld"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/font/fontfamily/
 ---
 ## Font.FontFamily property
 
-Krijgt deFontFamily hiermee in verband gebrachtFont .
+Geeft de FontFamily terug die aan dit Font is gekoppeld.
 
 ```csharp
 public FontFamily FontFamily { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-DeFontFamily hiermee in verband gebrachtFont.
+De FontFamily die aan deze Font is gekoppeld.
 
 ### Zie ook
 
 * class [FontFamily](../../fontfamily/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Bitmap.WriteArgb32Pixels
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap methode. Schrijft pixels naar de bitmap.
+title: "Bitmap.WriteArgb32Pixels"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap‑methode. Schrijft pixels naar de bitmap."
 type: docs
 weight: 220
 url: /nl/net/system.drawing/bitmap/writeargb32pixels/
@@ -16,12 +16,12 @@ public void WriteArgb32Pixels(int[] pixels)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pixels | Int32[] | Array met bronpixels in ARGB32-indeling. Moet voldoende lengte hebben. |
+| pixels | Int32[] | Array met bron‑pixels in ARGB32‑formaat. Moet voldoende lengte hebben. |
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

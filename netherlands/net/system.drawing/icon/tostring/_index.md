@@ -1,27 +1,27 @@
 ---
-title: Icon.ToString
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Icon methode. Haalt een door mensen leesbare tekenreeks op die deIcon .
+title: "Icon.ToString"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Icon-methode. Haalt een menselijk leesbare tekenreeks op die het Icon beschrijft."
 type: docs
 weight: 120
 url: /nl/net/system.drawing/icon/tostring/
 ---
 ## Icon.ToString method
 
-Haalt een door mensen leesbare tekenreeks op die deIcon .
+Haalt een menselijk leesbare tekenreeks op die het Icon beschrijft.
 
 ```csharp
 public override string ToString()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een tekenreeks die deIcon .
+Een tekenreeks die het Icon beschrijft.
 
 ### Zie ook
 
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

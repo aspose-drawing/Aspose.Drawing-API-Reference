@@ -1,27 +1,27 @@
 ---
-title: Metafile.GetHenhmetafile
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Metafile methode. Retourneert een Windowshandle naar een uitgebreidMetafile .
+title: "Metafile.GetHenhmetafile"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Metafile‑methode. Retourneert een Windows‑handle naar een verbeterde Metafile."
 type: docs
 weight: 100
 url: /nl/net/system.drawing.imaging/metafile/gethenhmetafile/
 ---
 ## Metafile.GetHenhmetafile method
 
-Retourneert een Windows-handle naar een uitgebreidMetafile .
+Retourneert een Windows‑handle naar een enhanced Metafile.
 
 ```csharp
 public IntPtr GetHenhmetafile()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een Windows-handvat om dit te verbeterenMetafile.
+Een Windows‑handle naar deze verbeterde Metafile.
 
 ### Zie ook
 
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PointF.op_Equality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PointF methode. Vergelijkt er tweePointFstructuren. Het resultaat geeft aan of de waarden van deX EnY properties van de tweePointF structuren zijn gelijk.
+title: "PointF.op_Equality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PointF methode. Vergelijkt twee PointF-structuren. Het resultaat specificeert of de waarden van de X- en Y-eigenschappen van de twee PointF-structuren gelijk zijn"
 type: docs
 weight: 120
 url: /nl/net/system.drawing/pointf/op_equality/
 ---
 ## PointF Equality operator
 
-Vergelijkt er tweePointFstructuren. Het resultaat geeft aan of de waarden van deX EnY properties van de tweePointF structuren zijn gelijk.
+Vergelijkt twee PointF-structuren. Het resultaat geeft aan of de waarden van de X- en Y-eigenschappen van de twee PointF-structuren gelijk zijn.
 
 ```csharp
 public static bool operator ==(PointF left, PointF right)
@@ -16,17 +16,17 @@ public static bool operator ==(PointF left, PointF right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | PointF | EerstPointF te vergelijken. |
-| right | PointF | SecondePointF te vergelijken. |
+| links | PointF | Eerste PointF om te vergelijken. |
+| rechts | PointF | Tweede PointF om te vergelijken. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als deX EnY waarden van links en rechts PointF structuren zijn gelijk; anders, vals.
+true als de X- en Y-waarden van de linker en rechter PointF-structuren gelijk zijn; anders false.
 
 ### Zie ook
 
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

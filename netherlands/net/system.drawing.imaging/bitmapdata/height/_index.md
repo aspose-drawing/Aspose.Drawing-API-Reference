@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Height
-second_title: Aspose.Drawing voor .NET API-referentie
-description: BitmapData eigendom. Haalt of stelt de pixelhoogte van hetBitmap object. Ook wel het aantal scanlijnen genoemd.
+title: "BitmapData.Height"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "BitmapData-eigenschap. Haalt of stelt de pixelhoogte van het Bitmap-object in. Wordt soms ook aangeduid als het aantal scanlijnen."
 type: docs
 weight: 20
 url: /nl/net/system.drawing.imaging/bitmapdata/height/
 ---
 ## BitmapData.Height property
 
-Haalt of stelt de pixelhoogte van hetBitmap object. Ook wel het aantal scanlijnen genoemd.
+Haalt of stelt de pixelhoogte van het Bitmap‑object in. Wordt soms ook aangeduid als het aantal scanlijnen
 
 ```csharp
 public int Height { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De pixelhoogte van deBitmap voorwerp.
+De pixelhoogte van het Bitmap-object.
 
 ### Zie ook
 
 * class [BitmapData](../)
-* naamruimte [System.Drawing.Imaging](../../bitmapdata/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

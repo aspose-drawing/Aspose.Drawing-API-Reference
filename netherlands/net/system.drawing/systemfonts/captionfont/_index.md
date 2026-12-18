@@ -1,14 +1,14 @@
 ---
-title: SystemFonts.CaptionFont
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemFonts eigendom. Krijgt eenFont dat wordt gebruikt om tekst weer te geven in de titelbalken van windows.
+title: "SystemFonts.CaptionFont"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemFonts-eigenschap. Haalt een Font op die wordt gebruikt om tekst weer te geven in de titelbalken van vensters."
 type: docs
 weight: 10
 url: /nl/net/system.drawing/systemfonts/captionfont/
 ---
 ## SystemFonts.CaptionFont property
 
-Krijgt eenFont dat wordt gebruikt om tekst weer te geven in de titelbalken van windows.
+Haalt een Font op die wordt gebruikt om tekst weer te geven in de titelbalken van vensters.
 
 ```csharp
 public static Font CaptionFont { get; }
@@ -18,7 +18,7 @@ public static Font CaptionFont { get; }
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* naamruimte [System.Drawing](../../systemfonts/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

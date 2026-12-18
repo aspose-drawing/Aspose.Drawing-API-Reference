@@ -1,14 +1,14 @@
 ---
-title: Enum EmfPlusRecordType
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Imaging.EmfPlusRecordType opsomming. Specificeert de methoden die beschikbaar zijn voor gebruik met een metabestand voor het lezen en schrijven van grafische opdrachten.
+title: "Enum EmfPlusRecordType"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Imaging.EmfPlusRecordType enum. Specificeert de methoden die beschikbaar zijn voor gebruik met een metafile om grafische opdrachten te lezen en te schrijven."
 type: docs
-weight: 670
+weight: 660
 url: /nl/net/system.drawing.imaging/emfplusrecordtype/
 ---
 ## EmfPlusRecordType enumeration
 
-Specificeert de methoden die beschikbaar zijn voor gebruik met een metabestand voor het lezen en schrijven van grafische opdrachten.
+Specificeert de methoden die beschikbaar zijn voor gebruik met een metafile om grafische opdrachten te lezen en te schrijven.
 
 ```csharp
 public enum EmfPlusRecordType
@@ -145,136 +145,136 @@ public enum EmfPlusRecordType
 | EmfPlusRecordBase | `16384` | Zie "Enhanced-Format Metafiles" in de GDI-sectie van de MSDN-bibliotheek. |
 | Invalid | `16384` | Geeft ongeldige gegevens aan. |
 | Header | `16385` | Identificeert een record dat de EMF+ header is. |
-| Min | `16385` | De minimumwaarde voor deze opsomming. |
-| EndOfFile | `16386` | Identificeert een record dat het laatste EMF+ record van een metabestand markeert. |
-| Comment | `16387` | ZieAddMetafileComment . |
-| GetDC | `16388` | ZieGetHdc . |
-| MultiFormatStart | `16389` | Markeert het begin van een sectie met meerdere formaten. |
-| MultiFormatSection | `16390` | Markeert een sectie met meerdere formaten. |
-| MultiFormatEnd | `16391` | Markeert het einde van een sectie met meerdere formaten. |
+| Min | `16385` | De minimumwaarde voor deze enumeratie. |
+| EndOfFile | `16386` | Identificeert een record dat het laatste EMF+ record van een metafile markeert. |
+| Comment | `16387` | Zie AddMetafileComment. |
+| GetDC | `16388` | Zie GetHdc. |
+| MultiFormatStart | `16389` | Markeert het begin van een meerdere-formaten sectie. |
+| MultiFormatSection | `16390` | Markeert een meerdere-formaten sectie. |
+| MultiFormatEnd | `16391` | Markeert het einde van een meerdere-formaten sectie. |
 | Object | `16392` | Markeert een object. |
-| Clear | `16393` | ZieClear . |
-| FillRects | `16394` | ZieFillRectangles methoden. |
-| DrawRects | `16395` | ZieDrawRectangles methoden. |
-| FillPolygon | `16396` | ZieFillPolygon methoden. |
-| DrawLines | `16397` | ZieDrawLines methoden. |
-| FillEllipse | `16398` | ZieFillEllipse methoden. |
-| DrawEllipse | `16399` | ZieDrawEllipse methoden. |
-| FillPie | `16400` | ZieFillPie methoden. |
-| DrawPie | `16401` | ZieDrawPie methoden. |
-| DrawArc | `16402` | ZieDrawArc methoden. |
-| FillRegion | `16403` | ZieFillRegion . |
-| FillPath | `16404` | ZieFillPath . |
-| DrawPath | `16405` | ZieDrawPath . |
-| FillClosedCurve | `16406` | ZieFillClosedCurve methoden. |
-| DrawClosedCurve | `16407` | ZieDrawClosedCurve methoden. |
-| DrawCurve | `16408` | ZieDrawCurve methoden. |
-| DrawBeziers | `16409` | ZieDrawBeziers methoden. |
-| DrawImage | `16410` | ZieDrawImage methoden. |
-| DrawImagePoints | `16411` | ZieDrawImagePoints methoden. |
-| DrawString | `16412` | ZieDrawString methoden. |
-| SetRenderingOrigin | `16413` | ZieRenderingOrigin . |
-| SetAntiAliasMode | `16414` | ZieSmoothingMode . |
-| SetTextRenderingHint | `16415` | ZieTextRenderingHint . |
-| SetTextContrast | `16416` | ZieTextContrast . |
-| SetInterpolationMode | `16417` | ZieInterpolationMode . |
-| SetPixelOffsetMode | `16418` | ZiePixelOffsetMode . |
-| SetCompositingMode | `16419` | ZieCompositingMode . |
-| SetCompositingQuality | `16420` | ZieCompositingQuality . |
-| Save | `16421` | ZieSave . |
-| Restore | `16422` | ZieRestore . |
-| BeginContainer | `16423` | ZieBeginContainer methoden. |
-| BeginContainerNoParams | `16424` | ZieBeginContainer methoden. |
-| EndContainer | `16425` | ZieEndContainer . |
-| SetWorldTransform | `16426` | ZieTransformPoints methoden. |
-| ResetWorldTransform | `16427` | ZieResetTransform . |
-| MultiplyWorldTransform | `16428` | ZieMultiplyTransform methoden. |
-| TranslateWorldTransform | `16429` | ZieTransformPoints methoden. |
-| ScaleWorldTransform | `16430` | ZieScaleTransform methoden. |
-| RotateWorldTransform | `16431` | ZieRotateTransform methoden. |
-| SetPageTransform | `16432` | ZieTransformPoints methoden. |
-| ResetClip | `16433` | ZieResetClip . |
-| SetClipRect | `16434` | ZieSetClip methoden. |
-| SetClipPath | `16435` | ZieSetClip methoden. |
-| SetClipRegion | `16436` | ZieSetClip methoden. |
-| OffsetClip | `16437` | ZieTranslateClip methoden. |
+| Clear | `16393` | Zie Clear. |
+| FillRects | `16394` | Zie FillRectangles-methoden. |
+| DrawRects | `16395` | Zie DrawRectangles-methoden. |
+| FillPolygon | `16396` | Zie FillPolygon-methoden. |
+| DrawLines | `16397` | Zie DrawLines-methoden. |
+| FillEllipse | `16398` | Zie FillEllipse-methoden. |
+| DrawEllipse | `16399` | Zie DrawEllipse-methoden. |
+| FillPie | `16400` | Zie FillPie-methoden. |
+| DrawPie | `16401` | Zie DrawPie-methoden. |
+| DrawArc | `16402` | Zie DrawArc-methoden. |
+| FillRegion | `16403` | Zie FillRegion. |
+| FillPath | `16404` | Zie FillPath. |
+| DrawPath | `16405` | Zie DrawPath. |
+| FillClosedCurve | `16406` | Zie FillClosedCurve-methoden. |
+| DrawClosedCurve | `16407` | Zie DrawClosedCurve-methoden. |
+| DrawCurve | `16408` | Zie DrawCurve-methoden. |
+| DrawBeziers | `16409` | Zie DrawBeziers-methoden. |
+| DrawImage | `16410` | Zie DrawImage-methoden. |
+| DrawImagePoints | `16411` | Zie DrawImagePoints-methoden. |
+| DrawString | `16412` | Zie DrawString-methoden. |
+| SetRenderingOrigin | `16413` | Zie RenderingOrigin. |
+| SetAntiAliasMode | `16414` | Zie SmoothingMode. |
+| SetTextRenderingHint | `16415` | Zie TextRenderingHint. |
+| SetTextContrast | `16416` | Zie TextContrast. |
+| SetInterpolationMode | `16417` | Zie InterpolationMode. |
+| SetPixelOffsetMode | `16418` | Zie PixelOffsetMode. |
+| SetCompositingMode | `16419` | Zie CompositingMode. |
+| SetCompositingQuality | `16420` | Zie CompositingQuality. |
+| Save | `16421` | Zie Save. |
+| Restore | `16422` | Zie Restore. |
+| BeginContainer | `16423` | Zie BeginContainer-methoden. |
+| BeginContainerNoParams | `16424` | Zie BeginContainer-methoden. |
+| EndContainer | `16425` | Zie EndContainer. |
+| SetWorldTransform | `16426` | Zie TransformPoints-methoden. |
+| ResetWorldTransform | `16427` | Zie ResetTransform. |
+| MultiplyWorldTransform | `16428` | Zie MultiplyTransform-methoden. |
+| TranslateWorldTransform | `16429` | Zie TransformPoints-methoden. |
+| ScaleWorldTransform | `16430` | Zie ScaleTransform-methoden. |
+| RotateWorldTransform | `16431` | Zie RotateTransform-methoden. |
+| SetPageTransform | `16432` | Zie TransformPoints-methoden. |
+| ResetClip | `16433` | Zie ResetClip. |
+| SetClipRect | `16434` | Zie SetClip-methoden. |
+| SetClipPath | `16435` | Zie SetClip-methoden. |
+| SetClipRegion | `16436` | Zie SetClip-methoden. |
+| OffsetClip | `16437` | Zie TranslateClip-methoden. |
 | DrawDriverString | `16438` | Specificeert een tekenreeks, een locatie en opmaakinformatie. |
-| Max | `16438` | De maximale waarde voor deze opsomming. |
-| Total | `16439` | Intern gebruikt. |
-| WmfRecordBase | `65536` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSaveDC | `65566` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfRealizePalette | `65589` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetPalEntries | `65591` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfCreatePalette | `65783` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetBkMode | `65794` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetMapMode | `65795` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetROP2 | `65796` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetRelAbs | `65797` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetPolyFillMode | `65798` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetStretchBltMode | `65799` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetTextCharExtra | `65800` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfRestoreDC | `65831` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfInvertRegion | `65834` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfPaintRegion | `65835` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSelectClipRegion | `65836` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSelectObject | `65837` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetTextAlign | `65838` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfResizePalette | `65849` | Vergroot of verkleint de grootte van een logisch palet op basis van de opgegeven waarde. |
-| WmfDibCreatePatternBrush | `65858` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetLayout | `65865` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfDeleteObject | `66032` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfCreatePatternBrush | `66041` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetBkColor | `66049` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetTextColor | `66057` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetTextJustification | `66058` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetWindowOrg | `66059` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetWindowExt | `66060` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetViewportOrg | `66061` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetViewportExt | `66062` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfOffsetWindowOrg | `66063` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfOffsetViewportOrg | `66065` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfLineTo | `66067` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfMoveTo | `66068` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfOffsetCilpRgn | `66080` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfFillRegion | `66088` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetMapperFlags | `66097` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSelectPalette | `66100` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfCreatePenIndirect | `66298` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfCreateFontIndirect | `66299` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfCreateBrushIndirect | `66300` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfPolygon | `66340` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfPolyline | `66341` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfScaleWindowExt | `66576` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfScaleViewportExt | `66578` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfExcludeClipRect | `66581` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfIntersectClipRect | `66582` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfEllipse | `66584` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfFloodFill | `66585` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfRectangle | `66587` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetPixel | `66591` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfFrameRegion | `66601` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfAnimatePalette | `66614` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfTextOut | `66849` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfPolyPolygon | `66872` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfExtFloodFill | `66888` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfRoundRect | `67100` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfPatBlt | `67101` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfEscape | `67110` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfCreateRegion | `67327` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfArc | `67607` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfPie | `67610` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfChord | `67632` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfBitBlt | `67874` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfDibBitBlt | `67904` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfExtTextOut | `68146` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfStretchBlt | `68387` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfDibStretchBlt | `68417` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfSetDibToDev | `68915` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
-| WmfStretchDib | `69443` | Zie "Windows-formaat metabestanden" in de GDI-sectie van de MSDN-bibliotheek. |
+| Max | `16438` | De maximale waarde voor deze enumeratie. |
+| Total | `16439` | Wordt intern gebruikt. |
+| WmfRecordBase | `65536` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSaveDC | `65566` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfRealizePalette | `65589` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetPalEntries | `65591` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfCreatePalette | `65783` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetBkMode | `65794` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetMapMode | `65795` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetROP2 | `65796` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetRelAbs | `65797` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetPolyFillMode | `65798` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetStretchBltMode | `65799` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetTextCharExtra | `65800` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfRestoreDC | `65831` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfInvertRegion | `65834` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfPaintRegion | `65835` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSelectClipRegion | `65836` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSelectObject | `65837` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetTextAlign | `65838` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfResizePalette | `65849` | Verhoogt of verlaagt de grootte van een logische palet op basis van de opgegeven waarde. |
+| WmfDibCreatePatternBrush | `65858` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetLayout | `65865` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfDeleteObject | `66032` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfCreatePatternBrush | `66041` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetBkColor | `66049` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetTextColor | `66057` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetTextJustification | `66058` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetWindowOrg | `66059` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetWindowExt | `66060` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetViewportOrg | `66061` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetViewportExt | `66062` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfOffsetWindowOrg | `66063` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfOffsetViewportOrg | `66065` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfLineTo | `66067` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfMoveTo | `66068` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfOffsetCilpRgn | `66080` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfFillRegion | `66088` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetMapperFlags | `66097` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSelectPalette | `66100` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfCreatePenIndirect | `66298` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfCreateFontIndirect | `66299` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfCreateBrushIndirect | `66300` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfPolygon | `66340` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfPolyline | `66341` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfScaleWindowExt | `66576` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfScaleViewportExt | `66578` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfExcludeClipRect | `66581` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfIntersectClipRect | `66582` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfEllipse | `66584` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfFloodFill | `66585` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfRectangle | `66587` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetPixel | `66591` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfFrameRegion | `66601` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfAnimatePalette | `66614` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfTextOut | `66849` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfPolyPolygon | `66872` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfExtFloodFill | `66888` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfRoundRect | `67100` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfPatBlt | `67101` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfEscape | `67110` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfCreateRegion | `67327` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfArc | `67607` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfPie | `67610` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfChord | `67632` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfBitBlt | `67874` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfDibBitBlt | `67904` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfExtTextOut | `68146` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfStretchBlt | `68387` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfDibStretchBlt | `68417` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfSetDibToDev | `68915` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
+| WmfStretchDib | `69443` | Zie "Windows-Format Metafiles" in de GDI-sectie van de MSDN Library. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

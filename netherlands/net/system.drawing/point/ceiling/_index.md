@@ -1,14 +1,14 @@
 ---
-title: Point.Ceiling
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Point methode. Converteert eenPointF naar eenPoint door een plafondbewerking uit te voeren op alle coördinaten.
+title: "Point.Ceiling"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Point-methode. Converteert een PointF naar een Point door een afrondingsoperatie naar boven uit te voeren op alle coördinaten."
 type: docs
 weight: 40
 url: /nl/net/system.drawing/point/ceiling/
 ---
 ## Point.Ceiling method
 
-Converteert een[`PointF`](../../pointf/) naar een[`Point`](../) door een plafondbewerking uit te voeren op alle coördinaten.
+Converteert een [`PointF`](../../pointf/) naar een [`Point`](../) door een afrondingsoperatie naar boven uit te voeren op alle coördinaten.
 
 ```csharp
 public static Point Ceiling(PointF value)
@@ -16,17 +16,17 @@ public static Point Ceiling(PointF value)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| value | PointF | De[`PointF`](../../pointf/) naar het plafond. |
+| value | PointF | De [`PointF`](../../pointf/) die wordt afgerond naar boven. |
 
-### Winstwaarde
+### Retourwaarde
 
-De[`Point`](../) dat is het resultaat van de plafondoperatie.
+Het [`Point`](../) dat het resultaat is van de afrondingsoperatie naar boven.
 
 ### Zie ook
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* naamruimte [System.Drawing](../../point/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ColorBlend.Positions
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorBlend eigendom. Haalt of stelt de posities in langs een verlooplijn.
+title: "ColorBlend.Positions"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorBlend eigenschap. Haalt de posities op of stelt ze in langs een kleurverlooplijn"
 type: docs
 weight: 30
 url: /nl/net/system.drawing.drawing2d/colorblend/positions/
 ---
 ## ColorBlend.Positions property
 
-Haalt of stelt de posities in langs een verlooplijn.
+Haalt de posities langs een gradientlijn op of stelt deze in.
 
 ```csharp
 public float[] Positions { get; set; }
@@ -17,7 +17,7 @@ public float[] Positions { get; set; }
 ### Zie ook
 
 * class [ColorBlend](../)
-* naamruimte [System.Drawing.Drawing2D](../../colorblend/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

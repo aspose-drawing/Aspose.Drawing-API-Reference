@@ -1,14 +1,14 @@
 ---
-title: Region.Transform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Transformeert ditRegion door de opgegevenMatrix .
+title: "Region.Transform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Transformeert deze Region met de opgegeven Matrix"
 type: docs
 weight: 160
 url: /nl/net/system.drawing/region/transform/
 ---
 ## Region.Transform method
 
-Transformeert ditRegion door de opgegevenMatrix .
+Transformeert dit Region met de opgegeven Matrix.
 
 ```csharp
 public void Transform(Matrix matrix)
@@ -16,13 +16,13 @@ public void Transform(Matrix matrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| matrix | Matrix | DeMatrix om dit te transformerenRegion. |
+| matrix | Matrix | De Matrix waarmee deze Region getransformeerd wordt. |
 
 ### Zie ook
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

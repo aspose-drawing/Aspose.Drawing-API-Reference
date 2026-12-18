@@ -1,28 +1,28 @@
 ---
-title: Pens.Black
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het zwartPen .
+title: "Pens.Black"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de zwarte pen op"
 type: docs
 weight: 80
 url: /nl/net/system.drawing/pens/black/
 ---
 ## Pens.Black property
 
-Krijgt het zwartPen .
+Haalt de black Pen op.
 
 ```csharp
 public static Pen Black { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het zwartPen .
+De zwarte Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

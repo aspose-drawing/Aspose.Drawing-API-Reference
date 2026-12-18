@@ -1,27 +1,27 @@
 ---
-title: Graphics.IsClipEmpty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Krijgt een waarde die aangeeft of het clippinggebied van ditGraphics is leeg.
+title: "Graphics.IsClipEmpty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Haalt een waarde op die aangeeft of de clipregio van deze Graphics leeg is."
 type: docs
 weight: 100
 url: /nl/net/system.drawing/graphics/isclipempty/
 ---
 ## Graphics.IsClipEmpty property
 
-Krijgt een waarde die aangeeft of het clipping-gebied van ditGraphics is leeg.
+Haalt een waarde op die aangeeft of het knipgebied van deze Graphics leeg is.
 
 ```csharp
 public bool IsClipEmpty { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`WAAR` als het uitknipgebied hiervanGraphics is leeg; anders,`vals` .
+`true` als de clipregio van deze Graphics leeg is; anders `false`.
 
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

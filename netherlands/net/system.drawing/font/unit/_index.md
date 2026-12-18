@@ -1,14 +1,14 @@
 ---
-title: Font.Unit
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt de maateenheid hiervoorFont .
+title: "Font.Unit"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font property. Haalt de meeteenheid op voor dit Font"
 type: docs
 weight: 170
 url: /nl/net/system.drawing/font/unit/
 ---
 ## Font.Unit property
 
-Krijgt de maateenheid hiervoorFont .
+Geeft de meeteenheid voor dit Font terug.
 
 ```csharp
 public GraphicsUnit Unit { get; }
@@ -18,7 +18,7 @@ public GraphicsUnit Unit { get; }
 
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

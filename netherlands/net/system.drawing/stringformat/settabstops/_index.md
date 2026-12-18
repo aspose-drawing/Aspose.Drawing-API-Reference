@@ -1,14 +1,14 @@
 ---
-title: StringFormat.SetTabStops
-second_title: Aspose.Drawing voor .NET API-referentie
-description: StringFormat methode. Stelt hiervoor tabstops inStringFormat object.
+title: "StringFormat.SetTabStops"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "StringFormat methode. Stelt tabstops in voor dit StringFormat-object"
 type: docs
 weight: 160
 url: /nl/net/system.drawing/stringformat/settabstops/
 ---
 ## StringFormat.SetTabStops method
 
-Stelt hiervoor tabstops inStringFormat object.
+Stelt tabstops in voor dit StringFormat-object.
 
 ```csharp
 public void SetTabStops(float firstTabOffset, float[] tabStops)
@@ -17,12 +17,12 @@ public void SetTabStops(float firstTabOffset, float[] tabStops)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | firstTabOffset | Single | Het aantal spaties tussen het begin van een regel tekst en de eerste tabstop. |
-| tabStops | Single[] | Een reeks afstanden tussen tabstops in de eenheden die zijn opgegeven door de eigenschap Graphics.PageUnit. |
+| tabStops | Single[] | Een array van afstanden tussen tabstops in de eenheden gespecificeerd door de Graphics.PageUnit eigenschap. |
 
 ### Zie ook
 
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

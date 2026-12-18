@@ -1,14 +1,14 @@
 ---
-title: Encoder.Encoder
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Encoder constructeur. Initialiseert een nieuw exemplaar van hetEncoder klasse van de opgegeven globally unique identifier GUID. De GUID specificeert een afbeeldingsencoderparametercategorie.
+title: "Encoder.Encoder"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Encoder-constructeur. Initialiseert een nieuw exemplaar van de Encoder-klasse met de opgegeven wereldwijd unieke identifier GUID. De GUID specificeert een afbeeldingsencoder-parametercategorie."
 type: docs
 weight: 10
 url: /nl/net/system.drawing.imaging/encoder/encoder/
 ---
 ## Encoder constructor
 
-Initialiseert een nieuw exemplaar van het[`Encoder`](../) klasse van de opgegeven globally unique identifier (GUID). De GUID specificeert een afbeeldingsencoderparametercategorie.
+Initialiseert een nieuw exemplaar van de [`Encoder`](../) klasse met de opgegeven wereldwijd unieke identifier (GUID). De GUID specificeert een afbeeldingsencoder-parametercategorie.
 
 ```csharp
 public Encoder(Guid guid)
@@ -16,12 +16,12 @@ public Encoder(Guid guid)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| guid | Guid | Een wereldwijd unieke identificatie die een parametercategorie voor een afbeeldingsencoder identificeert. |
+| guid | Guid | Een wereldwijd unieke identifier die een afbeeldingsencoder-parametercategorie identificeert. |
 
 ### Zie ook
 
 * class [Encoder](../)
-* naamruimte [System.Drawing.Imaging](../../encoder/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

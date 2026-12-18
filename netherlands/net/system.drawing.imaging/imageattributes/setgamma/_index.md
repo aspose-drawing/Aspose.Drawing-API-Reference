@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetGamma
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageAttributes methode. Stelt de gammawaarde in voor de standaardcategorie.
+title: "ImageAttributes.SetGamma"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageAttributes-methode. Stelt de gammawaarde in voor de standaardcategorie."
 type: docs
 weight: 180
 url: /nl/net/system.drawing.imaging/imageattributes/setgamma/
@@ -16,19 +16,19 @@ public void SetGamma(float gamma)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| gamma | Single | De gammacorrectiewaarde. |
+| gamma | Single | De gamma-correctiewaarde. |
 
 ### Zie ook
 
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetGamma(float, ColorAdjustType) {#setgamma_1}
 
-Stelt de gammawaarde in voor een gespecificeerde categorie.
+Stelt de gammawaarde in voor een opgegeven categorie.
 
 ```csharp
 public void SetGamma(float gamma, ColorAdjustType type)
@@ -36,14 +36,14 @@ public void SetGamma(float gamma, ColorAdjustType type)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| gamma | Single | De gammacorrectiewaarde. |
-| type | ColorAdjustType | Een onderdeel van deColorAdjustType opsomming die specificeert de categorie waarvoor de gammawaarde is ingesteld. |
+| gamma | Single | De gamma-correctiewaarde. |
+| type | ColorAdjustType | Een element van de ColorAdjustType-enumeratie dat de categorie specificeert waarvoor de gammawaarde wordt ingesteld. |
 
 ### Zie ook
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.DarkOrange
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFFF8C00.
+title: "Color.DarkOrange"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color eigenschap. Krijgt een systeemgedefinieerde kleur die een ARGB-waarde heeft van FFFF8C00"
 type: docs
 weight: 300
 url: /nl/net/system.drawing/color/darkorange/
 ---
 ## Color.DarkOrange property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFFF8C00.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFFF8C00.
 
 ```csharp
 public static Color DarkOrange { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

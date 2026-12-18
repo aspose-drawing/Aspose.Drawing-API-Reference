@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumAquamarine
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het medium aquamarijnPen .
+title: "Pens.MediumAquamarine"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de medium aquamarijn Pen op"
 type: docs
 weight: 820
 url: /nl/net/system.drawing/pens/mediumaquamarine/
 ---
 ## Pens.MediumAquamarine property
 
-Krijgt het medium aquamarijnPen .
+Haalt de middelmatige aquamarijn Pen op.
 
 ```csharp
 public static Pen MediumAquamarine { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het medium aquamarijnPen .
+De medium aquamarijn Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

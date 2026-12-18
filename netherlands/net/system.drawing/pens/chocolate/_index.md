@@ -1,28 +1,28 @@
 ---
-title: Pens.Chocolate
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de chocoladePen .
+title: "Pens.Chocolate"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens property. Haalt de chocoladekleurige Pen op"
 type: docs
 weight: 160
 url: /nl/net/system.drawing/pens/chocolate/
 ---
 ## Pens.Chocolate property
 
-Krijgt de chocoladePen .
+Haalt de chocolate Pen op.
 
 ```csharp
 public static Pen Chocolate { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De chocoladePen .
+De chocolade Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

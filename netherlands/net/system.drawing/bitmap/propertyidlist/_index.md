@@ -1,27 +1,27 @@
 ---
-title: Bitmap.PropertyIdList
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap eigendom. Haalt IDs op van de eigendomsitems die hierin zijn opgeslagenImage .
+title: "Bitmap.PropertyIdList"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap-eigenschap. Haalt de ID's op van de eigenschapselementen die in deze afbeelding zijn opgeslagen"
 type: docs
 weight: 60
 url: /nl/net/system.drawing/bitmap/propertyidlist/
 ---
 ## Bitmap.PropertyIdList property
 
-Haalt ID's op van de eigendomsitems die hierin zijn opgeslagenImage .
+Haalt de ID's op van de eigenschapselementen die in deze Image zijn opgeslagen.
 
 ```csharp
 public override int[] PropertyIdList { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een array van eigenschaps-ID's, één voor elk eigenschapsitem dat in deze afbeelding is opgeslagen.
+Een array van de eigenschap-ID's, één voor elk eigenschapselement dat in deze afbeelding is opgeslagen.
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

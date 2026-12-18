@@ -1,14 +1,14 @@
 ---
-title: Font.Name
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt de gezichtsnaam hiervanFont .
+title: "Font.Name"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font property. Haalt de weergavenaam van dit Font op"
 type: docs
 weight: 90
 url: /nl/net/system.drawing/font/name/
 ---
 ## Font.Name property
 
-Krijgt de gezichtsnaam hiervanFont .
+Geeft de gezichtsnaam van dit Font terug.
 
 ```csharp
 public string Name { get; }
@@ -17,7 +17,7 @@ public string Name { get; }
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.Version
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetafileHeader eigendom. Haalt het versienummer op van de bijbehorendeMetafile .
+title: "MetafileHeader.Version"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetafileHeader-eigenschap. Haalt het versienummer van de bijbehorende Metafile op."
 type: docs
 weight: 90
 url: /nl/net/system.drawing.imaging/metafileheader/version/
 ---
 ## MetafileHeader.Version property
 
-Haalt het versienummer op van de bijbehorende[`Metafile`](../../metafile/) .
+Haalt het versienummer van de bijbehorende [`Metafile`](../../metafile/) op.
 
 ```csharp
 public int Version { get; }
@@ -17,7 +17,7 @@ public int Version { get; }
 ### Zie ook
 
 * class [MetafileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metafileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

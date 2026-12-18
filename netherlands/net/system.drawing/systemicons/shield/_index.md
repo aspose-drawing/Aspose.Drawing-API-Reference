@@ -1,7 +1,7 @@
 ---
-title: SystemIcons.Shield
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemIcons eigendom. Haalt een Iconobject op dat het schildpictogram bevat.
+title: "SystemIcons.Shield"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemIcons eigenschap. Haalt een Icon-object op dat het schild‑icoon bevat"
 type: docs
 weight: 90
 url: /nl/net/system.drawing/systemicons/shield/
@@ -14,7 +14,7 @@ Haalt een Icon-object op dat het schildpictogram bevat.
 public static Icon Shield { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
 Een Icon-object dat het schildpictogram bevat.
 
@@ -22,7 +22,7 @@ Een Icon-object dat het schildpictogram bevat.
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* naamruimte [System.Drawing](../../systemicons/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

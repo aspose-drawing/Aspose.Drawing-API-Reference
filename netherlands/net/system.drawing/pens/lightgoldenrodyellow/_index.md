@@ -1,28 +1,28 @@
 ---
-title: Pens.LightGoldenrodYellow
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de lichte guldenroede geelPen .
+title: "Pens.LightGoldenrodYellow"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens property. Haalt de licht goudroodgele Pen op"
 type: docs
 weight: 670
 url: /nl/net/system.drawing/pens/lightgoldenrodyellow/
 ---
 ## Pens.LightGoldenrodYellow property
 
-Krijgt de lichte guldenroede geelPen .
+Haalt de licht goudsbloemgeel Pen op.
 
 ```csharp
 public static Pen LightGoldenrodYellow { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De lichte guldenroede geelPen .
+De licht goudroodgele Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

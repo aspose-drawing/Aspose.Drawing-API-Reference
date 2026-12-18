@@ -1,28 +1,28 @@
 ---
-title: BitmapData.PixelFormat
-second_title: Aspose.Drawing voor .NET API-referentie
-description: BitmapData eigendom. Haalt of stelt het formaat van de pixelinformatie in deBitmap object dat this retourneerdeBitmapData object.
+title: "BitmapData.PixelFormat"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "BitmapData property. Haalt op of stelt het formaat van de pixelinformatie in het Bitmap-object in dat dit BitmapData-object heeft geretourneerd"
 type: docs
 weight: 30
 url: /nl/net/system.drawing.imaging/bitmapdata/pixelformat/
 ---
 ## BitmapData.PixelFormat property
 
-Haalt of stelt het formaat van de pixelinformatie in deBitmap object dat this retourneerdeBitmapData object.
+Haalt of stelt het formaat van de pixelinformatie in het Bitmap‑object in dat dit BitmapData‑object heeft geretourneerd
 
 ```csharp
 public PixelFormat PixelFormat { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-APixelFormat die het formaat specificeert van de pixelinformatie in de bijbehorende Bitmap voorwerp.
+Een PixelFormat die het formaat van de pixelinformatie in het gekoppelde Bitmap-object specificeert.
 
 ### Zie ook
 
 * enum [PixelFormat](../../pixelformat/)
 * class [BitmapData](../)
-* naamruimte [System.Drawing.Imaging](../../bitmapdata/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

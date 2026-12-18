@@ -1,27 +1,27 @@
 ---
-title: FrameDimension.GetHashCode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FrameDimension methode. Retourneert hiervoor een hashcodeFrameDimension object.
+title: "FrameDimension.GetHashCode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FrameDimension-methode. Retourneert een hashcode voor dit FrameDimension-object"
 type: docs
 weight: 70
 url: /nl/net/system.drawing.imaging/framedimension/gethashcode/
 ---
 ## FrameDimension.GetHashCode method
 
-Retourneert hiervoor een hash-codeFrameDimension object.
+Retourneert een hashcode voor dit FrameDimension-object.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Retourneert een geheel getal dat de hashcode hiervan isFrameDimension voorwerp.
+Retourneert een geheel getal dat de hashcode van dit FrameDimension-object is.
 
 ### Zie ook
 
 * class [FrameDimension](../)
-* naamruimte [System.Drawing.Imaging](../../framedimension/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

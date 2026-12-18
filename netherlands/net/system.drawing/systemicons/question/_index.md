@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Question
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemIcons eigendom. Krijgt eenIcon object dat het systeemvraagpictogram bevat WIN32 IDI_QUESTION.
+title: "SystemIcons.Question"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemIcons eigenschap. Haalt een Icon-object op dat het systeem‑vraag‑icoon bevat WIN32 IDI_QUESTION"
 type: docs
 weight: 80
 url: /nl/net/system.drawing/systemicons/question/
 ---
 ## SystemIcons.Question property
 
-Krijgt eenIcon object dat het systeemvraagpictogram bevat (WIN32: IDI_QUESTION).
+Haalt een Icon-object op dat het systeem-vraagtekenpictogram bevat (WIN32: IDI_QUESTION).
 
 ```csharp
 public static Icon Question { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EenIconobject dat het systeemvraagpictogram bevat.
+Een Icon-object dat het systeem‑vraag‑icoon bevat.
 
 ### Zie ook
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* naamruimte [System.Drawing](../../systemicons/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

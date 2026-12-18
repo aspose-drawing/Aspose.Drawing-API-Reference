@@ -1,14 +1,14 @@
 ---
-title: Font.Underline
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt een waarde die aangeeft of ditFont is onderstreept.
+title: "Font.Underline"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font property. Haalt een waarde op die aangeeft of dit Font onderstreept is"
 type: docs
 weight: 160
 url: /nl/net/system.drawing/font/underline/
 ---
 ## Font.Underline property
 
-Krijgt een waarde die aangeeft of ditFont is onderstreept.
+Geeft een waarde die aangeeft of dit Font onderstreept is.
 
 ```csharp
 public bool Underline { get; }
@@ -17,7 +17,7 @@ public bool Underline { get; }
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Graphics.GetHdc
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Krijgt de ingang van de bijbehorende apparaatcontextGraphics .
+title: "Graphics.GetHdc"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Geeft de handle naar de apparaatcontext die aan deze Graphics is gekoppeld."
 type: docs
 weight: 570
 url: /nl/net/system.drawing/graphics/gethdc/
 ---
 ## Graphics.GetHdc method
 
-Krijgt de ingang van de bijbehorende apparaatcontextGraphics .
+Haalt de handle op van de apparaatcontext die aan deze Graphics is gekoppeld.
 
 ```csharp
 public IntPtr GetHdc()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Behandel de bijbehorende apparaatcontextGraphics.
+Handle naar de apparaatcontext die aan deze Graphics is gekoppeld.
 
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

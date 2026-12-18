@@ -1,14 +1,14 @@
 ---
-title: Image.GetFrameCount
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Retourneert het aantal frames van de opgegeven dimensie.
+title: "Image.GetFrameCount"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image methode. Retourneert het aantal frames van de opgegeven dimensie."
 type: docs
 weight: 210
 url: /nl/net/system.drawing/image/getframecount/
 ---
 ## Image.GetFrameCount method
 
-Retourneert het aantal frames van de opgegeven dimensie.
+Geeft het aantal frames van de opgegeven dimensie terug.
 
 ```csharp
 public int GetFrameCount(FrameDimension dimension)
@@ -16,9 +16,9 @@ public int GetFrameCount(FrameDimension dimension)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dimension | FrameDimension | AFrameDimension die de identiteit van het dimensietype specificeert. |
+| dimension | FrameDimension | Een FrameDimension die de identiteit van het dimensietype specificeert. |
 
-### Winstwaarde
+### Retourwaarde
 
 Het aantal frames in de opgegeven dimensie.
 
@@ -26,7 +26,7 @@ Het aantal frames in de opgegeven dimensie.
 
 * class [FrameDimension](../../../system.drawing.imaging/framedimension/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Font.IsSystemFont
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt een waarde die aangeeft of het lettertype lid is vanSystemFonts .
+title: "Font.IsSystemFont"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font-eigenschap. Haalt een waarde op die aangeeft of het lettertype een lid is van SystemFonts."
 type: docs
 weight: 70
 url: /nl/net/system.drawing/font/issystemfont/
 ---
 ## Font.IsSystemFont property
 
-Krijgt een waarde die aangeeft of het lettertype lid is vanSystemFonts .
+Geeft een waarde die aangeeft of het font lid is van SystemFonts.
 
 ```csharp
 public bool IsSystemFont { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`WAAR` als het lettertype lid is vanSystemFonts ; anders,`vals` .
+`true` als het lettertype een lid is van SystemFonts; anders `false`.
 
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

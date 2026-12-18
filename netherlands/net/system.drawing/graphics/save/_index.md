@@ -1,28 +1,28 @@
 ---
-title: Graphics.Save
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Slaat de huidige status hiervan opGraphics en identificeert de opgeslagen status met aGraphicsState .
+title: "Graphics.Save"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Slaat de huidige staat van deze Graphics op en identificeert de opgeslagen staat met een GraphicsState."
 type: docs
 weight: 690
 url: /nl/net/system.drawing/graphics/save/
 ---
 ## Graphics.Save method
 
-Slaat de huidige status hiervan op[`Graphics`](../) en identificeert de opgeslagen status met a[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+Slaat de huidige staat van deze [`Graphics`](../) op en identificeert de opgeslagen staat met een [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/).
 
 ```csharp
 public GraphicsState Save()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Retourneert een[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) dat vertegenwoordigt de opgeslagen staat hiervan[`Graphics`](../).
+Retourneert een [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) die de opgeslagen staat van deze [`Graphics`](../) weergeeft.
 
 ### Zie ook
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

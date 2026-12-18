@@ -1,14 +1,14 @@
 ---
-title: Bitmap.GetPropertyItem
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap methode. Haalt hieruit het opgegeven eigenschapsitem opImage .
+title: "Bitmap.GetPropertyItem"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap methode. Haalt het opgegeven eigenschap-item op van deze Image."
 type: docs
 weight: 120
 url: /nl/net/system.drawing/bitmap/getpropertyitem/
 ---
 ## Bitmap.GetPropertyItem method
 
-Haalt hieruit het opgegeven eigenschapsitem opImage .
+Haalt het opgegeven eigenschapselement op uit deze Image.
 
 ```csharp
 public override PropertyItem GetPropertyItem(int propid)
@@ -16,17 +16,17 @@ public override PropertyItem GetPropertyItem(int propid)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| propid | Int32 | De ID van het op te halen eigenschapsitem. |
+| propid | Int32 | De ID van het eigenschap-item om op te halen. |
 
-### Winstwaarde
+### Retourwaarde
 
-De[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) deze methode krijgt.
+De [`PropertyItem`](../../../system.drawing.imaging/propertyitem/) die deze methode ophaalt.
 
 ### Zie ook
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

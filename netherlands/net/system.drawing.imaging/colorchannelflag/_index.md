@@ -1,14 +1,14 @@
 ---
-title: Enum ColorChannelFlag
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Imaging.ColorChannelFlag opsomming. Specificeert individuele kanalen in de CMYKkleurruimte cyaan magenta geel zwart. Deze opsomming wordt gebruikt door deSetOutputChannel methoden.
+title: "Enum ColorChannelFlag"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Imaging.ColorChannelFlag enum. Specificeert individuele kanalen in de CMYK cyaan magenta geel zwart kleurenspace. Deze enumeratie wordt gebruikt door de SetOutputChannel-methoden."
 type: docs
-weight: 620
+weight: 610
 url: /nl/net/system.drawing.imaging/colorchannelflag/
 ---
 ## ColorChannelFlag enumeration
 
-Specificeert individuele kanalen in de CMYK-kleurruimte (cyaan, magenta, geel, zwart). Deze opsomming wordt gebruikt door de[`SetOutputChannel`](../imageattributes/setoutputchannel/) methoden.
+Specificeert individuele kanalen in de CMYK (cyaan, magenta, geel, zwart) kleurenspace. Deze enumeratie wordt gebruikt door de [`SetOutputChannel`](../imageattributes/setoutputchannel/) methoden.
 
 ```csharp
 public enum ColorChannelFlag
@@ -18,7 +18,7 @@ public enum ColorChannelFlag
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| ColorChannelC | `0` | Het cyaan kleurkanaal. |
+| ColorChannelC | `0` | Het cyaankanaal. |
 | ColorChannelM | `1` | Het magenta kleurkanaal. |
 | ColorChannelY | `2` | Het gele kleurkanaal. |
 | ColorChannelK | `3` | Het zwarte kleurkanaal. |
@@ -26,7 +26,7 @@ public enum ColorChannelFlag
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

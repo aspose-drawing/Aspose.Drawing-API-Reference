@@ -1,28 +1,28 @@
 ---
-title: Pens.BurlyWood
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het potige houtPen .
+title: "Pens.BurlyWood"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de burly houten Pen op."
 type: docs
 weight: 130
 url: /nl/net/system.drawing/pens/burlywood/
 ---
 ## Pens.BurlyWood property
 
-Krijgt het potige houtPen .
+Haalt de burly wood Pen op.
 
 ```csharp
 public static Pen BurlyWood { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het potige bosPen .
+De burly houten Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

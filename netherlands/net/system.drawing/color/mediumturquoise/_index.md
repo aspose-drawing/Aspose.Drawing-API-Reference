@@ -1,27 +1,27 @@
 ---
-title: Color.MediumTurquoise
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF48D1CC.
+title: "Color.MediumTurquoise"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF48D1CC"
 type: docs
 weight: 890
 url: /nl/net/system.drawing/color/mediumturquoise/
 ---
 ## Color.MediumTurquoise property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF48D1CC.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF48D1CC.
 
 ```csharp
 public static Color MediumTurquoise { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

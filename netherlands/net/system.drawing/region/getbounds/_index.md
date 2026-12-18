@@ -1,14 +1,14 @@
 ---
-title: Region.GetBounds
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Krijgt eenRectangleF structuur die een rechthoek vertegenwoordigt die dit begrenstRegion op het tekenoppervlak van eenGraphics object.
+title: "Region.GetBounds"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Haalt een RectangleF-structuur op die een rechthoek vertegenwoordigt die deze Region begrenst op het tekenoppervlak van een Graphics-object"
 type: docs
 weight: 70
 url: /nl/net/system.drawing/region/getbounds/
 ---
 ## Region.GetBounds method
 
-Krijgt eenRectangleF structuur die een rechthoek vertegenwoordigt die dit begrenstRegion op het tekenoppervlak van eenGraphics object.
+Haalt een RectangleF-structuur op die een rechthoek vertegenwoordigt die deze Region begrenst op het tekenoppervlak van een Graphics-object.
 
 ```csharp
 public RectangleF GetBounds(Graphics g)
@@ -16,18 +16,18 @@ public RectangleF GetBounds(Graphics g)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| g | Graphics | DeGraphics waarop ditRegion is getekend. |
+| g | Graphics | De Graphics waarop deze Region wordt getekend. |
 
-### Winstwaarde
+### Retourwaarde
 
-ARectangleF structuur die de begrenzende rechthoek vertegenwoordigt voor this Region op het opgegeven tekenoppervlak.
+Een RectangleF-structuur die de begrenzende rechthoek voor deze Region op het opgegeven tekenoppervlak vertegenwoordigt.
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

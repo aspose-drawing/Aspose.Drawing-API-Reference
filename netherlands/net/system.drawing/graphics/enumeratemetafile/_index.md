@@ -1,14 +1,14 @@
 ---
-title: Graphics.EnumerateMetafile
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Verzendt de records in de opgegevenMetafile  één voor één naar een callbackmethode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingsattributen.
+title: "Graphics.EnumerateMetafile"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Stuur de records in de opgegeven Metafile één voor één naar een callback‑methode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingsattributen."
 type: docs
 weight: 460
 url: /nl/net/system.drawing/graphics/enumeratemetafile/
 ---
 ## EnumerateMetafile(Metafile, PointF, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_8}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , één voor één, naar een callback-methode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingsattributen.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingsattributen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMetafileProc callback, 
@@ -17,11 +17,11 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMeta
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -30,14 +30,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMeta
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_7}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave op een bepaald punt.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMetafileProc callback, 
@@ -46,10 +46,10 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMeta
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -57,14 +57,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMeta
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], EnumerateMetafileProc) {#enumeratemetafile_12}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven parallellogram.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, 
@@ -73,9 +73,9 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | PointF[] | Reeks van drie[`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | PointF[] | Array van drie [`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van de getekende metafile bepaalt. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -83,14 +83,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints,
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, EnumerateMetafileProc) {#enumeratemetafile}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave op een bepaald punt.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetafileProc callback)
@@ -98,9 +98,9 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetaf
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -108,14 +108,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetaf
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_1}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave op een bepaald punt.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetafileProc callback, 
@@ -124,10 +124,10 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetaf
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -135,14 +135,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetaf
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_2}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) één voor één, naar een callback-methode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingskenmerken.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingsattributen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetafileProc callback, 
@@ -151,11 +151,11 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetaf
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -164,14 +164,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, EnumerateMetaf
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, EnumerateMetafileProc) {#enumeratemetafile_30}
 
-Verzendt de records van de gespecificeerde[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven rechthoek.
+Stuurt de records van de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, 
@@ -180,9 +180,9 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | RectangleF | `[RectangleF]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -190,14 +190,14 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect,
 * struct [RectangleF](../../rectanglef/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_31}
 
-Verzendt de records van de gespecificeerde[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven rechthoek.
+Stuurt de records van de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, 
@@ -206,10 +206,10 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | RectangleF | `[RectangleF]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -217,14 +217,14 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect,
 * struct [RectangleF](../../rectanglef/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_32}
 
-Verzendt de records van de gespecificeerde[`Metafile`](../../../system.drawing.imaging/metafile/) , één voor één, naar een callback-methode voor weergave in een opgegeven rechthoek met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records van het opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, 
@@ -233,11 +233,11 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | RectangleF | `[RectangleF]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -246,14 +246,14 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect,
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, EnumerateMetafileProc) {#enumeratemetafile_24}
 
-Verzendt de records van de gespecificeerde[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven rechthoek.
+Stuurt de records van de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, EnumerateMetafileProc callback)
@@ -261,9 +261,9 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, EnumerateMe
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | Rectangle | `[Rectangle]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -271,14 +271,14 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, EnumerateMe
 * struct [Rectangle](../../rectangle/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, EnumerateMetafileProc) {#enumeratemetafile_6}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave op een bepaald punt.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMetafileProc callback)
@@ -286,9 +286,9 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMeta
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -296,14 +296,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, EnumerateMeta
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], EnumerateMetafileProc, IntPtr) {#enumeratemetafile_13}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven parallellogram.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, 
@@ -312,10 +312,10 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | PointF[] | Reeks van drie[`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | PointF[] | Array van drie [`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van de getekende metafile bepaalt. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -323,14 +323,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints,
 * struct [PointF](../../pointf/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], EnumerateMetafileProc, IntPtr) {#enumeratemetafile_19}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven parallellogram.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, 
@@ -339,10 +339,10 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | Point[] | Reeks van drie[`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | Point[] | Array van drie [`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metafile bepaalt. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -350,14 +350,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints,
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], EnumerateMetafileProc) {#enumeratemetafile_18}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven parallellogram.
+Stuurt de records in de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, EnumerateMetafileProc callback)
@@ -365,9 +365,9 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, EnumerateMe
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | Point[] | Reeks van drie[`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | Point[] | Array van drie [`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metafile bepaalt. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -375,14 +375,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, EnumerateMe
 * struct [Point](../../point/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_23}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) , één voor één, naar een callback-methode voor weergave in een opgegeven parallellogram met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle srcRect, 
@@ -392,13 +392,13 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | Point[] | Reeks van drie[`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | Point[] | Array van drie [`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metafile bepaalt. |
+| srcRect | Rectangle | `[Rectangle]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -409,14 +409,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_22}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven parallellogram.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle srcRect, 
@@ -425,12 +425,12 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | Point[] | Reeks van drie[`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | Point[] | Array van drie [`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metafile bepaalt. |
+| srcRect | Rectangle | `[Rectangle]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -440,14 +440,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], Rectangle, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_21}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven parallellogram.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle srcRect, 
@@ -456,11 +456,11 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | Point[] | Reeks van drie[`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | Point[] | Array van drie [`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metafile bepaalt. |
+| srcRect | Rectangle | `[Rectangle]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -470,14 +470,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints, Rectangle s
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_17}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) , één voor één, naar een callback-methode voor weergave in een opgegeven parallellogram met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF srcRect, 
@@ -487,13 +487,13 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | PointF[] | Reeks van drie[`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | PointF[] | Array van drie [`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van de getekende metafile bepaalt. |
+| srcRect | RectangleF | `[RectangleF]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -504,14 +504,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_16}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven parallellogram.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF srcRect, 
@@ -520,12 +520,12 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | PointF[] | Reeks van drie[`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | PointF[] | Array van drie [`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van de getekende metafile bepaalt. |
+| srcRect | RectangleF | `[RectangleF]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -535,14 +535,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], RectangleF, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_15}
 
-Verzendt de records in een geselecteerde rechthoek vanuit een S[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven parallellogram.
+Verzendt de records in een geselecteerde rechthoek van een S[`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF srcRect, 
@@ -551,11 +551,11 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | PointF[] | Reeks van drie[`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | PointF[] | Array van drie [`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van de getekende metafile bepaalt. |
+| srcRect | RectangleF | `[RectangleF]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -565,14 +565,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, RectangleF
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_29}
 
-Verzendt de records van een geselecteerde rechthoek van een[`Metafile`](../../../system.drawing.imaging/metafile/) , één voor één, naar een callback-methode voor weergave in een opgegeven rechthoek met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records van een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle srcRect, 
@@ -582,13 +582,13 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | Rectangle | `[Rectangle]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| srcRect | Rectangle | `[Rectangle]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -598,14 +598,14 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_28}
 
-Verzendt de records van een geselecteerde rechthoek van een[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven rechthoek.
+Verzendt de records van een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle srcRect, 
@@ -614,12 +614,12 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | Rectangle | `[Rectangle]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| srcRect | Rectangle | `[Rectangle]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -628,14 +628,14 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, Rectangle, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_27}
 
-Verzendt de records van een geselecteerde rechthoek van een[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven rechthoek.
+Verzendt de records van een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle srcRect, 
@@ -644,11 +644,11 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | Rectangle | `[Rectangle]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| srcRect | Rectangle | `[Rectangle]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -657,14 +657,14 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect, Rectangle s
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF[], EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_14}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , één voor één, naar een callback-methode voor weergave in een opgegeven parallellogram met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records in het opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF[] destPoints, 
@@ -673,11 +673,11 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | PointF[] | Reeks van drie[`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | PointF[] | Array van drie [`PointF`](../../pointf/) structuren die een parallellogram definiëren dat de grootte en locatie van de getekende metafile bepaalt. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -686,14 +686,14 @@ public void EnumerateMetafile(Metafile metafile, PointF[] destPoints,
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_35}
 
-Verzendt de records van een geselecteerde rechthoek van een[`Metafile`](../../../system.drawing.imaging/metafile/) , één voor één, naar een callback-methode voor weergave in een opgegeven rechthoek met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records van een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF srcRect, 
@@ -703,13 +703,13 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | RectangleF | `[RectangleF]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| srcRect | RectangleF | `[RectangleF]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -719,14 +719,14 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_33}
 
-Verzendt de records van een geselecteerde rechthoek van een[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven rechthoek.
+Verzendt de records van een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF srcRect, 
@@ -735,11 +735,11 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | RectangleF | `[RectangleF]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| srcRect | RectangleF | `[RectangleF]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -748,14 +748,14 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_5}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) één voor één, naar een callback-methode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcRect, 
@@ -765,13 +765,13 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| srcRect | Rectangle | `[Rectangle]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -782,14 +782,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_4}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave op een bepaald punt.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcRect, 
@@ -798,12 +798,12 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| srcRect | Rectangle | `[Rectangle]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -813,14 +813,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point, Rectangle, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_3}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave op een bepaald punt.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcRect, 
@@ -829,11 +829,11 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| srcRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | Point | [`Point`](../../point/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| srcRect | Rectangle | `[Rectangle]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -843,14 +843,14 @@ public void EnumerateMetafile(Metafile metafile, Point destPoint, Rectangle srcR
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_25}
 
-Verzendt de records van de gespecificeerde[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven rechthoek.
+Stuurt de records van de opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, 
@@ -859,10 +859,10 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | Rectangle | [`RectangleF`](../../rectanglef/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | Rectangle | `[RectangleF]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -870,14 +870,14 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect,
 * struct [Rectangle](../../rectangle/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_11}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) één voor één, naar een callback-methode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF srcRect, 
@@ -887,13 +887,13 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| srcRect | RectangleF | `[RectangleF]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| unit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -904,14 +904,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_10}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave op een bepaald punt.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF srcRect, 
@@ -920,12 +920,12 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| srcRect | RectangleF | `[RectangleF]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -935,14 +935,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, PointF, RectangleF, GraphicsUnit, EnumerateMetafileProc) {#enumeratemetafile_9}
 
-Verzendt de records in een geselecteerde rechthoek van a[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave op een bepaald punt.
+Verzendt de records in een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave op een opgegeven punt.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF srcRect, 
@@ -951,11 +951,11 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van het getekende metabestand specificeert. |
-| srcRect | RectangleF | System.Drawing.RectangleF-structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoint | PointF | [`PointF`](../../pointf/) structuur die de locatie van de linkerbovenhoek van de getekende metafile specificeert. |
+| srcRect | RectangleF | System.Drawing.RectangleF structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
 
 ### Zie ook
 
@@ -965,14 +965,14 @@ public void EnumerateMetafile(Metafile metafile, PointF destPoint, RectangleF sr
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Point[], EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_20}
 
-Verzendt de records in de opgegeven[`Metafile`](../../../system.drawing.imaging/metafile/) , één voor één, naar een callback-methode voor weergave in een opgegeven parallellogram met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records in het opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven parallellogram met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Point[] destPoints, 
@@ -981,11 +981,11 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destPoints | Point[] | Reeks van drie[`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metabestand bepaalt. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destPoints | Point[] | Array van drie [`Point`](../../point/) structuren die een parallellogram definiëren dat de grootte en locatie van het getekende metafile bepaalt. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -994,14 +994,14 @@ public void EnumerateMetafile(Metafile metafile, Point[] destPoints,
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, RectangleF, RectangleF, GraphicsUnit, EnumerateMetafileProc, IntPtr) {#enumeratemetafile_34}
 
-Verzendt de records van een geselecteerde rechthoek van een[`Metafile`](../../../system.drawing.imaging/metafile/) , een voor een, naar een callback-methode voor weergave in een opgegeven rechthoek.
+Verzendt de records van een geselecteerde rechthoek van een [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF srcRect, 
@@ -1010,12 +1010,12 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| srcRect | RectangleF | [`RectangleF`](../../rectanglef/) structuur die aangeeft welk deel van het metabestand, relatief ten opzichte van de linkerbovenhoek, moet worden getekend. |
-| srcUnit | GraphicsUnit | Lid van de[`GraphicsUnit`](../../graphicsunit/) opsomming die de maateenheid specificeert die wordt gebruikt om het gedeelte van het metabestand te bepalen dat de rechthoek specificeert door de*srcRect* parameter bevat. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | RectangleF | `[RectangleF]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| srcRect | RectangleF | `[RectangleF]` structuur die het gedeelte van het metafile specificeert, relatief ten opzichte van de linkerbovenhoek, dat getekend moet worden. |
+| srcUnit | GraphicsUnit | Lid van de [`GraphicsUnit`](../../graphicsunit/) enumeratie die de meeteenheid specificeert die wordt gebruikt om het gedeelte van het metafile te bepalen dat de rechthoek gespecificeerd door de *srcRect*-parameter bevat. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
 
 ### Zie ook
 
@@ -1024,14 +1024,14 @@ public void EnumerateMetafile(Metafile metafile, RectangleF destRect, RectangleF
 * enum [GraphicsUnit](../../graphicsunit/)
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EnumerateMetafile(Metafile, Rectangle, EnumerateMetafileProc, IntPtr, ImageAttributes) {#enumeratemetafile_26}
 
-Verzendt de records van de gespecificeerde[`Metafile`](../../../system.drawing.imaging/metafile/) , één voor één, naar een callback-methode voor weergave in een opgegeven rechthoek met behulp van opgegeven afbeeldingskenmerken.
+Verzendt de records van het opgegeven [`Metafile`](../../../system.drawing.imaging/metafile/), één voor één, naar een callback‑methode voor weergave in een opgegeven rechthoek met behulp van opgegeven afbeeldingseigenschappen.
 
 ```csharp
 public void EnumerateMetafile(Metafile metafile, Rectangle destRect, 
@@ -1040,11 +1040,11 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) opsommen. |
-| destRect | Rectangle | [`Rectangle`](../../rectangle/) structuur die de locatie en grootte van het getekende metabestand specificeert. |
-| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) gedelegeerde die de methode specificeert waarnaar de metabestandsrecords worden verzonden. |
-| callbackData | IntPtr | Interne aanwijzer die vereist is, maar wordt genegeerd. Je kunt passerenZero voor deze parameter. |
-| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie specificeert voor de getekende afbeelding. |
+| metafile | Metafile | [`Metafile`](../../../system.drawing.imaging/metafile/) om te enumereren. |
+| destRect | Rectangle | `[Rectangle]` structuur die de locatie en grootte van het getekende metafile specificeert. |
+| callback | EnumerateMetafileProc | [`EnumerateMetafileProc`](../../graphics.enumeratemetafileproc/) delegate die de methode specificeert waarnaar de metafile‑records worden gestuurd. |
+| callbackData | IntPtr | Interne pointer die vereist is, maar wordt genegeerd. U kunt Zero doorgeven voor deze parameter. |
+| imageAttr | ImageAttributes | [`ImageAttributes`](../../../system.drawing.imaging/imageattributes/) die afbeeldingsattribuutinformatie voor de getekende afbeelding specificeert. |
 
 ### Zie ook
 
@@ -1053,7 +1053,7 @@ public void EnumerateMetafile(Metafile metafile, Rectangle destRect,
 * delegate [EnumerateMetafileProc](../../graphics.enumeratemetafileproc/)
 * class [ImageAttributes](../../../system.drawing.imaging/imageattributes/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

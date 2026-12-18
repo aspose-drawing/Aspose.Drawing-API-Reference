@@ -1,27 +1,27 @@
 ---
-title: Image.Dispose
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Geeft alle bronnen vrij die door deze afbeelding worden gebruikt.
+title: "Image.Dispose"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-methode. Vrijgeeft alle bronnen die door deze Image worden gebruikt"
 type: docs
 weight: 190
 url: /nl/net/system.drawing/image/dispose/
 ---
 ## Image.Dispose method
 
-Geeft alle bronnen vrij die door deze afbeelding worden gebruikt.
+Vrijgeeft alle bronnen die door deze Image worden gebruikt.
 
 ```csharp
 public virtual void Dispose()
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode doet eigenlijk niets. Het is alleen voor compatibiliteit met System.Drawing API.
+Deze methode doet eigenlijk niets. Hij is alleen voor compatibiliteit met de System.Drawing API.
 
 ### Zie ook
 
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

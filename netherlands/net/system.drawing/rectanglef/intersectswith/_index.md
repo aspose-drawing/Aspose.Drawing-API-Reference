@@ -1,14 +1,14 @@
 ---
-title: RectangleF.IntersectsWith
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF methode. Bepaalt of deze rechthoek snijdt metrect .
+title: "RectangleF.IntersectsWith"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-methode. Bepaalt of deze rechthoek intersecteert met rect"
 type: docs
 weight: 210
 url: /nl/net/system.drawing/rectanglef/intersectswith/
 ---
 ## RectangleF.IntersectsWith method
 
-Bepaalt of deze rechthoek snijdt met*rect* .
+Bepaalt of deze rechthoek intersecteert met *rect*.
 
 ```csharp
 public bool IntersectsWith(RectangleF rect)
@@ -16,16 +16,16 @@ public bool IntersectsWith(RectangleF rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | RectangleF | De rechthoek om te testen. |
+| rect | RectangleF | De te testen rechthoek. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert true als er een intersectie is.
+Deze methode retourneert true als er enige intersectie is.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

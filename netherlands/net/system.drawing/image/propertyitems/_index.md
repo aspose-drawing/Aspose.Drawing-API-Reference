@@ -1,28 +1,28 @@
 ---
-title: Image.PropertyItems
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image eigendom. Haalt alle eigendomsitems stukjes metadata op die hierin zijn opgeslagenImage .
+title: "Image.PropertyItems"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-eigenschap. Haalt alle property-itemonderdelen van metadata op die in deze Image zijn opgeslagen"
 type: docs
 weight: 120
 url: /nl/net/system.drawing/image/propertyitems/
 ---
 ## Image.PropertyItems property
 
-Haalt alle eigendomsitems (stukjes metadata) op die hierin zijn opgeslagenImage .
+Haalt alle eigenschapselementen (onderdelen van metadata) op die in deze Image zijn opgeslagen.
 
 ```csharp
 public abstract PropertyItem[] PropertyItems { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een reeks van[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) objecten, één voor elk eigenschapsitem dat is opgeslagen in de afbeelding.
+Een array van [`PropertyItem`](../../../system.drawing.imaging/propertyitem/) objecten, één voor elk property-item dat in de afbeelding is opgeslagen.
 
 ### Zie ook
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

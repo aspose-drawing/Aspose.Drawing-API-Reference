@@ -1,14 +1,14 @@
 ---
-title: Graphics.ExcludeClip
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Werkt het clipgebied hiervan bijGraphics om het gebied gespecificeerd door a uit te sluitenRegion .
+title: "Graphics.ExcludeClip"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Werkt de clipregio van deze Graphics bij om het gebied dat door een Region wordt gespecificeerd uit te sluiten."
 type: docs
 weight: 470
 url: /nl/net/system.drawing/graphics/excludeclip/
 ---
 ## ExcludeClip(Region) {#excludeclip_1}
 
-Werkt het clipgebied hiervan bijGraphics om het gebied gespecificeerd door a uit te sluitenRegion .
+Werk de clipregio van deze Graphics bij om het gebied dat wordt gespecificeerd door een Region uit te sluiten.
 
 ```csharp
 public void ExcludeClip(Region region)
@@ -16,20 +16,20 @@ public void ExcludeClip(Region region)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| region | Region | Region dat het gebied specificeert dat moet worden uitgesloten van het clipgebied. |
+| regio | Region | Region die de regio specificeert die uit de clipregio moet worden uitgesloten. |
 
 ### Zie ook
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ExcludeClip(Rectangle) {#excludeclip}
 
-Werkt het clipgebied hiervan bijGraphics om het gebied gespecificeerd door a uit te sluitenRectangle
+Werk de clipregio van deze Graphics bij om het gebied dat wordt gespecificeerd door een Rectangle uit te sluiten.
 
 ```csharp
 public void ExcludeClip(Rectangle rect)
@@ -37,13 +37,13 @@ public void ExcludeClip(Rectangle rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle dat de rechthoek specificeert die moet worden uitgesloten van het clipgebied. |
+| rect | Rectangle | Rectangle die de rechthoek specificeert die uit de clipregio moet worden uitgesloten. |
 
 ### Zie ook
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.AntiqueWhite
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFFAEBD7.
+title: "Color.AntiqueWhite"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color eigenschap. Krijgt een systeemgedefinieerde kleur die een ARGB-waarde heeft van FFFAEBD7"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/color/antiquewhite/
 ---
 ## Color.AntiqueWhite property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFFAEBD7.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde van #FFFAEBD7 heeft.
 
 ```csharp
 public static Color AntiqueWhite { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

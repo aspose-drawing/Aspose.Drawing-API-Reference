@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Hand
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemIcons eigendom. Krijgt eenIcon object dat het systeemhandpictogram bevat WIN32 IDI_HAND.
+title: "SystemIcons.Hand"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemIcons eigenschap. Haalt een Icon-object op dat het systeem‑hand‑icoon bevat WIN32 IDI_HAND"
 type: docs
 weight: 60
 url: /nl/net/system.drawing/systemicons/hand/
 ---
 ## SystemIcons.Hand property
 
-Krijgt eenIcon object dat het systeemhandpictogram bevat (WIN32: IDI_HAND).
+Haalt een Icon-object op dat het systeem-handpictogram bevat (WIN32: IDI_HAND).
 
 ```csharp
 public static Icon Hand { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EenIcon object dat het systeemhandpictogram bevat.
+Een Icon-object dat het systeem‑hand‑icoon bevat.
 
 ### Zie ook
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* naamruimte [System.Drawing](../../systemicons/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

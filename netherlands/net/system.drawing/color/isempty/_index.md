@@ -1,27 +1,27 @@
 ---
-title: Color.IsEmpty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een waarde die aangeeft of ditColor structuur is niet geïnitialiseerd.
+title: "Color.IsEmpty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Geeft een waarde die aangeeft of deze Kleur-structuur niet is geïnitialiseerd"
 type: docs
 weight: 1490
 url: /nl/net/system.drawing/color/isempty/
 ---
 ## Color.IsEmpty property
 
-Krijgt een waarde die aangeeft of ditColor structuur is niet geïnitialiseerd.
+Haalt een waarde op die aangeeft of deze Color‑structuur niet is geïnitialiseerd.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Deze eigenschap retourneert true als deze kleur niet is geïnitialiseerd; anders, false.
+Deze eigenschap retourneert true als deze kleur niet is geïnitialiseerd; anders false.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

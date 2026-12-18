@@ -1,14 +1,14 @@
 ---
-title: Font.Equals
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font methode. Geeft aan of het opgegeven object eenFont en heeft hetzelfdeFontFamily  GdiVerticalFont GdiCharSet Style Size  enUnit eigendomswaarden als dezeFont .
+title: "Font.Equals"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font-methode. Geeft aan of het opgegeven object een Font is en dezelfde FontFamily, GdiVerticalFont, GdiCharSet, Style, Size en Unit-eigabewaarden heeft als dit Font"
 type: docs
 weight: 200
 url: /nl/net/system.drawing/font/equals/
 ---
 ## Font.Equals method
 
-Geeft aan of het opgegeven object eenFont en heeft hetzelfdeFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , enUnit eigendomswaarden als dezeFont .
+Geeft aan of het opgegeven object een Font is en dezelfde FontFamily, GdiVerticalFont, GdiCharSet, Style, Size en Unit-eigenschapswaarden heeft als dit Font.
 
 ```csharp
 public override bool Equals(object obj)
@@ -18,14 +18,14 @@ public override bool Equals(object obj)
 | --- | --- | --- |
 | obj | Object | Het object om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-`WAAR` als de obj-parameter a isFont en heeft hetzelfdeFontFamily , GdiVerticalFont ,GdiCharSet ,Style ,Size , enUnit eigendomswaarden als dezeFont ; anders,`vals` .
+`true` als de obj-parameter een Font is en dezelfde FontFamily, GdiVerticalFont, GdiCharSet, Style, Size en Unit-eigabewaarden heeft als dit Font; anders `false`.
 
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.Violet
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFEE82EE.
+title: "Color.Violet"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFEE82EE"
 type: docs
 weight: 1360
 url: /nl/net/system.drawing/color/violet/
 ---
 ## Color.Violet property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFEE82EE.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFEE82EE.
 
 ```csharp
 public static Color Violet { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

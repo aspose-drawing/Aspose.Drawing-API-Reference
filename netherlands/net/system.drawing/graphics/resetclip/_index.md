@@ -1,14 +1,14 @@
 ---
-title: Graphics.ResetClip
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Reset het clipgebied hiervanGraphics naar een oneindig gebied.
+title: "Graphics.ResetClip"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Reset de clipregio van deze Graphics naar een oneindige regio."
 type: docs
 weight: 650
 url: /nl/net/system.drawing/graphics/resetclip/
 ---
 ## Graphics.ResetClip method
 
-Reset het clipgebied hiervanGraphics naar een oneindig gebied.
+Reset de clipregio van deze Graphics naar een oneindige regio.
 
 ```csharp
 public void ResetClip()
@@ -17,7 +17,7 @@ public void ResetClip()
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

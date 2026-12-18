@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Empty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle veld. Vertegenwoordigt eenRectangle structuur waarvan de eigenschappen niet zijn geïnitialiseerd.
+title: "Rectangle.Empty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle veld. Vertegenwoordigt een Rectangle-structuur waarvan de eigenschappen niet zijn geïnitialiseerd"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/rectangle/empty/
 ---
 ## Rectangle.Empty field
 
-Vertegenwoordigt eenRectangle structuur waarvan de eigenschappen niet zijn geïnitialiseerd.
+Stelt een Rectangle-structuur voor waarvan de eigenschappen niet zijn geïnitialiseerd.
 
 ```csharp
 public static readonly Rectangle Empty;
@@ -17,7 +17,7 @@ public static readonly Rectangle Empty;
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

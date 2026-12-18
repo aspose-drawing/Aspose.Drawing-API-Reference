@@ -1,14 +1,14 @@
 ---
-title: SizeF.op_Inequality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SizeF methode. Test of tweeSizeF structuren zijn anders.
+title: "SizeF.op_Inequality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SizeF-methode. Test of twee SizeF-structuren verschillend zijn."
 type: docs
 weight: 170
 url: /nl/net/system.drawing/sizef/op_inequality/
 ---
 ## SizeF Inequality operator
 
-Test of tweeSizeF structuren zijn anders.
+Test of twee SizeF-structuren verschillend zijn.
 
 ```csharp
 public static bool operator !=(SizeF sz1, SizeF sz2)
@@ -16,17 +16,17 @@ public static bool operator !=(SizeF sz1, SizeF sz2)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sz1 | SizeF | DeSizeF structuur aan de linkerkant van de ongelijkheidsoperator. |
-| sz2 | SizeF | DeSizeF structuur aan de rechterkant van de ongelijkheidsoperator. |
+| sz1 | SizeF | De SizeF-structuur aan de linkerkant van de ongelijkheidsoperator. |
+| sz2 | SizeF | De SizeF-structuur aan de rechterkant van de ongelijkheidsoperator. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze operator retourneert waar als*sz1* En*sz2* differ in breedte of hoogte; vals als*sz1* En*sz2* zijn gelijk.
+Deze operator geeft true terug als *sz1* en *sz2* verschillen in breedte of hoogte; false als *sz1* en *sz2* gelijk zijn.
 
 ### Zie ook
 
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

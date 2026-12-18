@@ -1,14 +1,14 @@
 ---
-title: Image.GetThumbnailImage
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Retourneert hiervoor een miniatuurImage .
+title: "Image.GetThumbnailImage"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image-methode. Retourneert een miniatuur voor deze Image"
 type: docs
 weight: 230
 url: /nl/net/system.drawing/image/getthumbnailimage/
 ---
 ## Image.GetThumbnailImage method
 
-Retourneert hiervoor een miniatuurImage .
+Geeft een miniatuur voor deze Image terug.
 
 ```csharp
 public Image GetThumbnailImage(int thumbWidth, int thumbHeight, GetThumbnailImageAbort callback, 
@@ -17,20 +17,20 @@ public Image GetThumbnailImage(int thumbWidth, int thumbHeight, GetThumbnailImag
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| thumbWidth | Int32 | De breedte, in pixels, van de gevraagde miniatuurafbeelding. |
-| thumbHeight | Int32 | De hoogte, in pixels, van de gevraagde miniatuurafbeelding. |
-| callback | GetThumbnailImageAbort | A[`GetThumbnailImageAbort`](../../image.getthumbnailimageabort/) delegeren. Opmerking U moet een gemachtigde maken en een verwijzing naar de gemachtigde doorgeven als de*callback* parameter, maar de gedelegeerde wordt niet gebruikt. |
-| callbackData | IntPtr | Moet zijnZero . |
+| thumbWidth | Int32 | De breedte, in pixels, van de aangevraagde miniatuurafbeelding. |
+| thumbHeight | Int32 | De hoogte, in pixels, van de aangevraagde miniatuurafbeelding. |
+| callback | GetThumbnailImageAbort | Een [`GetThumbnailImageAbort`](../../image.getthumbnailimageabort/) delegate. Opmerking: u moet een delegate maken en een referentie naar de delegate doorgeven als de *callback*-parameter, maar de delegate wordt niet gebruikt. |
+| callbackData | IntPtr | Moet nul zijn. |
 
-### Winstwaarde
+### Retourwaarde
 
-EenImage dat vertegenwoordigt de miniatuur.
+Een Image die de miniatuur vertegenwoordigt.
 
 ### Zie ook
 
 * delegate [GetThumbnailImageAbort](../../image.getthumbnailimageabort/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

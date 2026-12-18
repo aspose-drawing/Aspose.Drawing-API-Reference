@@ -1,27 +1,27 @@
 ---
-title: Color.OrangeRed
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFFF4500.
+title: "Color.OrangeRed"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFFF4500"
 type: docs
 weight: 1010
 url: /nl/net/system.drawing/color/orangered/
 ---
 ## Color.OrangeRed property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFFF4500.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFFF4500.
 
 ```csharp
 public static Color OrangeRed { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

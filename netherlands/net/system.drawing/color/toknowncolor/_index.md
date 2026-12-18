@@ -1,28 +1,28 @@
 ---
-title: Color.ToKnownColor
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color methode. Krijgt deKnownColor waarde hiervanColor structuur.
+title: "Color.ToKnownColor"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-methode. Haalt de KnownColor-waarde van deze Color-structuur op"
 type: docs
 weight: 1610
 url: /nl/net/system.drawing/color/toknowncolor/
 ---
 ## Color.ToKnownColor method
 
-Krijgt de[`KnownColor`](../../knowncolor/) waarde hiervanColor structuur.
+Haalt de [`KnownColor`](../../knowncolor/) waarde van deze Color-structuur op.
 
 ```csharp
 public KnownColor ToKnownColor()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een onderdeel van de[`KnownColor`](../../knowncolor/) opsomming, als deColor wordt gemaakt op basis van een vooraf gedefinieerde kleur met behulp van ofwel deString) methode of deFromKnownColor methode; anders, 0.
+Een element van de [`KnownColor`](../../knowncolor/) enumeratie, als de Color is gemaakt van een vooraf gedefinieerde kleur door gebruik te maken van de String-methode of de FromKnownColor-methode; anders, 0.
 
 ### Zie ook
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

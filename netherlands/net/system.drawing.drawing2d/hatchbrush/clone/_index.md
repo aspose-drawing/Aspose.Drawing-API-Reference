@@ -1,27 +1,27 @@
 ---
-title: HatchBrush.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: HatchBrush methode. Maakt hiervan een exacte kopieHatchBrush object.
+title: "HatchBrush.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "HatchBrush-methode. Maakt een exacte kopie van dit HatchBrush-object"
 type: docs
 weight: 50
 url: /nl/net/system.drawing.drawing2d/hatchbrush/clone/
 ---
 ## HatchBrush.Clone method
 
-Maakt hiervan een exacte kopieHatchBrush object.
+Maakt een exacte kopie van dit HatchBrush-object.
 
 ```csharp
 public override object Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-DeHatchBrush deze methode creëert, gegoten als een object.
+De HatchBrush die deze methode maakt, gecast als een object.
 
 ### Zie ook
 
 * class [HatchBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../hatchbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

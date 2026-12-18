@@ -1,14 +1,14 @@
 ---
-title: Bitmap.Width
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap eigendom. Krijgt de breedte in pixels van deze bitmap.
+title: "Bitmap.Width"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap‑eigenschap. Haalt de breedte in pixels van deze Bitmap op."
 type: docs
 weight: 90
 url: /nl/net/system.drawing/bitmap/width/
 ---
 ## Bitmap.Width property
 
-Krijgt de breedte, in pixels, van deze bitmap.
+Haalt de breedte, in pixels, van deze Bitmap op.
 
 ```csharp
 public override int Width { get; }
@@ -17,7 +17,7 @@ public override int Width { get; }
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

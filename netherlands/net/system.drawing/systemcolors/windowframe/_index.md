@@ -1,14 +1,14 @@
 ---
-title: SystemColors.WindowFrame
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de kleur heeft van een raamkozijn.
+title: "SystemColors.WindowFrame"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors-eigenschap. Haalt een Color-structuur op die de kleur van een vensterframe is."
 type: docs
 weight: 320
 url: /nl/net/system.drawing/systemcolors/windowframe/
 ---
 ## SystemColors.WindowFrame property
 
-Krijgt eenColor structuur die de kleur heeft van een raamkozijn.
+Haalt een Color-structuur op die de kleur van een vensterframe is.
 
 ```csharp
 public static Color WindowFrame { get; }
@@ -18,7 +18,7 @@ public static Color WindowFrame { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

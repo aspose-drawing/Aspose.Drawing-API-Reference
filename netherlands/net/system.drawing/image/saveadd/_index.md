@@ -1,14 +1,14 @@
 ---
-title: Image.SaveAdd
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Voegt een frame toe aan het bestand of de stream die is opgegeven in een eerdere aanroep van een van de methoden Image.Save.... Gebruik deze methode om geselecteerde frames van een afbeelding met meerdere frames op te slaan naar een andere afbeelding met meerdere frames.
+title: "Image.SaveAdd"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image methode. Voegt een frame toe aan het bestand of de stream die is opgegeven in een eerdere aanroep van een van de Image.Save... methoden. Gebruik deze methode om geselecteerde frames van een meervoudig-frame afbeelding op te slaan in een andere meervoudig-frame afbeelding."
 type: docs
 weight: 270
 url: /nl/net/system.drawing/image/saveadd/
 ---
 ## SaveAdd(EncoderParameters) {#saveadd_1}
 
-Voegt een frame toe aan het bestand of de stream die is opgegeven in een eerdere aanroep van een van de methoden Image.Save(...). Gebruik deze methode om geselecteerde frames van een afbeelding met meerdere frames op te slaan naar een andere afbeelding met meerdere frames.
+Voegt een frame toe aan het bestand of de stream die in een eerdere aanroep van een van de Image.Save(...)‑methoden is opgegeven. Gebruik deze methode om geselecteerde frames van een meer‑frame‑image op te slaan in een andere meer‑frame‑image.
 
 ```csharp
 public void SaveAdd(EncoderParameters encoderParams)
@@ -16,20 +16,20 @@ public void SaveAdd(EncoderParameters encoderParams)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| encoderParams | EncoderParameters | EenEncoderParameters die parameters bevat die vereist zijn door de afbeeldingsencoder die wordt gebruikt door de bewerking voor opslaan en toevoegen. |
+| encoderParams | EncoderParameters | Een EncoderParameters die parameters bevat die vereist zijn door de afbeeldingencoder die wordt gebruikt bij de save-add bewerking. |
 
 ### Zie ook
 
 * class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SaveAdd(Image, EncoderParameters) {#saveadd}
 
-Voegt een frame toe aan het bestand of de stream die is opgegeven in een eerdere aanroep van een van de Image.Save(...)-methoden.
+Voegt een frame toe aan het bestand of de stream die in een eerdere aanroep van een van de Image.Save(...)‑methoden is opgegeven.
 
 ```csharp
 public void SaveAdd(Image image, EncoderParameters encoderParams)
@@ -37,14 +37,14 @@ public void SaveAdd(Image image, EncoderParameters encoderParams)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| image | Image | EenImage dat het toe te voegen frame bevat. |
-| encoderParams | EncoderParameters | EenEncoderParameters die parameters bevat die vereist zijn door de afbeeldingsencoder die wordt gebruikt door de bewerking voor opslaan en toevoegen. |
+| afbeelding | Image | Een Image die het toe te voegen frame bevat. |
+| encoderParams | EncoderParameters | Een EncoderParameters die parameters bevat die vereist zijn door de afbeeldingencoder die wordt gebruikt bij de save-add bewerking. |
 
 ### Zie ook
 
 * class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

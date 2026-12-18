@@ -1,7 +1,7 @@
 ---
-title: StringFormat.SetDigitSubstitution
-second_title: Aspose.Drawing voor .NET API-referentie
-description: StringFormat methode. Specificeert de taal en methode die moeten worden gebruikt wanneer lokale cijfers worden vervangen door westerse cijfers.
+title: "StringFormat.SetDigitSubstitution"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "StringFormat methode. Specificeert de taal en methode die gebruikt worden wanneer lokale cijfers worden vervangen door westerse cijfers"
 type: docs
 weight: 140
 url: /nl/net/system.drawing/stringformat/setdigitsubstitution/
@@ -16,14 +16,14 @@ public void SetDigitSubstitution(int language, StringDigitSubstitute substitute)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| language | Int32 | Een National Language Support (NLS) taal-ID die de taal identificeert die zal worden gebruikt wanneer lokale cijfers worden vervangen door westerse cijfers. U kunt deLCID eigendom van a CultureInfo object als de NLS-taal-ID. Stel dat u bijvoorbeeld eenCultureInfo object door de string door te geven`"ar-EG"` naar eenCultureInfo constructor. Als u deLCID eigendom van that CultureInfo object samen met Traditional naar de Int32,StringDigitSubstitute) methode, dan zullen Arabisch-Indische cijfers worden vervangen door westerse cijfers tijdens weergave. |
-| substitute | StringDigitSubstitute | Een onderdeel van deStringDigitSubstitute opsomming die specificeert hoe cijfers worden weergegeven. |
+| language | Int32 | Een National Language Support (NLS) taalidentificatie die de taal aangeeft die wordt gebruikt wanneer lokale cijfers worden vervangen door westerse cijfers. Je kunt de LCID‑eigenschap van een CultureInfo‑object doorgeven als de NLS‑taalidentificatie. Bijvoorbeeld, stel dat je een CultureInfo‑object maakt door de tekenreeks `\"ar-EG\"` door te geven aan een CultureInfo‑constructor. Als je de LCID‑eigenschap van dat CultureInfo‑object samen met Traditional doorgeeft aan de Int32,StringDigitSubstitute)‑methode, dan worden Arabisch-Indic cijfers vervangen door westerse cijfers tijdens het weergeven. |
+| substitute | StringDigitSubstitute | Een element van de StringDigitSubstitute‑enumeratie dat aangeeft hoe cijfers worden weergegeven. |
 
 ### Zie ook
 
 * enum [StringDigitSubstitute](../../stringdigitsubstitute/)
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Matrix04
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorMatrix eigendom. Haalt of zet het element op rij 0 nul en vierde kolom hiervanColorMatrix .
+title: "ColorMatrix.Matrix04"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorMatrix eigenschap. Haalt het element op of stelt het in op de 0 nul rij en vierde kolom van deze ColorMatrix"
 type: docs
 weight: 70
 url: /nl/net/system.drawing.imaging/colormatrix/matrix04/
 ---
 ## ColorMatrix.Matrix04 property
 
-Haalt of zet het element op rij 0 (nul) en vierde kolom hiervanColorMatrix .
+Haalt op of stelt het element in op de 0 (nul) rij en vierde kolom van deze ColorMatrix.
 
 ```csharp
 public float Matrix04 { get; set; }
@@ -17,7 +17,7 @@ public float Matrix04 { get; set; }
 ### Zie ook
 
 * class [ColorMatrix](../)
-* naamruimte [System.Drawing.Imaging](../../colormatrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

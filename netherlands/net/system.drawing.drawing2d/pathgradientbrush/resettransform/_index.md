@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.ResetTransform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush methode. Reset deTransform eigendom tot identiteit.
+title: "PathGradientBrush.ResetTransform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush-methode. Reset de Transform-eigenschap naar de identiteit."
 type: docs
 weight: 130
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/resettransform/
 ---
 ## PathGradientBrush.ResetTransform method
 
-Reset deTransform eigendom tot identiteit.
+Reset de Transform-eigenschap naar de identiteit.
 
 ```csharp
 public void ResetTransform()
@@ -17,7 +17,7 @@ public void ResetTransform()
 ### Zie ook
 
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

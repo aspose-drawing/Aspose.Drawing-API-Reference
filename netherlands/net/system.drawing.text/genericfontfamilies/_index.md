@@ -1,14 +1,14 @@
 ---
-title: Enum GenericFontFamilies
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Text.GenericFontFamilies opsomming. Specificeert een generiekFontFamily object.
+title: "Enum GenericFontFamilies"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Text.GenericFontFamilies enum. Specificeert een generiek FontFamily-object"
 type: docs
-weight: 1200
+weight: 1160
 url: /nl/net/system.drawing.text/genericfontfamilies/
 ---
 ## GenericFontFamilies enumeration
 
-Specificeert een generiekFontFamily object.
+Specificeert een generiek FontFamily-object.
 
 ```csharp
 public enum GenericFontFamilies
@@ -18,13 +18,13 @@ public enum GenericFontFamilies
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Serif | `0` | Een generieke SerifFontFamily object. |
-| SansSerif | `1` | Een generieke Sans SerifFontFamily object. |
-| Monospace | `2` | Een generieke MonospaceFontFamily object. |
+| Serif | `0` | Een generiek Serif FontFamily‑object. |
+| SansSerif | `1` | Een generiek Sans Serif FontFamily‑object. |
+| Monospace | `2` | Een generiek Monospace FontFamily‑object. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Text](../../system.drawing.text/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PointF.op_Inequality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PointF methode. Bepaalt of de coördinaten van de opgegeven punten niet gelijk zijn.
+title: "PointF.op_Inequality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PointF methode. Bepaalt of de coördinaten van de opgegeven punten niet gelijk zijn"
 type: docs
 weight: 130
 url: /nl/net/system.drawing/pointf/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(PointF left, PointF right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | PointF | EerstPointF te vergelijken. |
-| right | PointF | SecondePointF te vergelijken. |
+| links | PointF | Eerste PointF om te vergelijken. |
+| rechts | PointF | Tweede PointF om te vergelijken. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar om de aan te gevenX EnY waarden van*left* En*right* zijn niet gelijk; anders, vals.
+true om aan te geven dat de X- en Y-waarden van *left* en *right* niet gelijk zijn; anders false.
 
 ### Zie ook
 
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Matrix20
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorMatrix eigendom. Haalt of zet het element op de tweede rij en 0 nul kolom hiervanColorMatrix .
+title: "ColorMatrix.Matrix20"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorMatrix eigenschap. Haalt het element op of stelt het in op de tweede rij en 0 nul kolom van deze ColorMatrix"
 type: docs
 weight: 130
 url: /nl/net/system.drawing.imaging/colormatrix/matrix20/
 ---
 ## ColorMatrix.Matrix20 property
 
-Haalt of zet het element op de tweede rij en 0 (nul) kolom hiervanColorMatrix .
+Haalt op of stelt het element in op de tweede rij en 0 (nul) kolom van deze ColorMatrix.
 
 ```csharp
 public float Matrix20 { get; set; }
@@ -17,7 +17,7 @@ public float Matrix20 { get; set; }
 ### Zie ook
 
 * class [ColorMatrix](../)
-* naamruimte [System.Drawing.Imaging](../../colormatrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

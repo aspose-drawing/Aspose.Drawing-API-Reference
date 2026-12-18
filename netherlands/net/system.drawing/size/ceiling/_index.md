@@ -1,14 +1,14 @@
 ---
-title: Size.Ceiling
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size methode. Converteert het gespecificeerdeSizeF structuur aan eenSize structuur door de waarden van deSize structuur naar de volgende hogere gehele waarden.
+title: "Size.Ceiling"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-methode. Converteert de opgegeven SizeF-structuur naar een Size-structuur door de waarden van de Size-structuur af te ronden naar de eerstvolgende hogere gehele getallen"
 type: docs
 weight: 40
 url: /nl/net/system.drawing/size/ceiling/
 ---
 ## Size.Ceiling method
 
-Converteert het gespecificeerdeSizeF structuur aan eenSize structuur door de waarden van deSize structuur naar de volgende hogere gehele waarden.
+Converteert de opgegeven SizeF‑structuur naar een Size‑structuur door de waarden van de Size‑structuur af te ronden naar het volgende hogere gehele getal.
 
 ```csharp
 public static Size Ceiling(SizeF value)
@@ -16,17 +16,17 @@ public static Size Ceiling(SizeF value)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| value | SizeF | DeSizeF structuur om te zetten. |
+| value | SizeF | De SizeF-structuur om te converteren. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeSize structuur waarnaar deze methode converteert.
+De Size-structuur waarnaar deze methode converteert.
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

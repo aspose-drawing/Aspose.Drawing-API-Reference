@@ -1,28 +1,28 @@
 ---
-title: Pens.DimGray
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het vage grijsPen .
+title: "Pens.DimGray"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de donkergrijs Pen op"
 type: docs
 weight: 410
 url: /nl/net/system.drawing/pens/dimgray/
 ---
 ## Pens.DimGray property
 
-Krijgt het vage grijsPen .
+Haalt de doffe grijze Pen.
 
 ```csharp
 public static Pen DimGray { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het vage grijsPen .
+De donkergrijs Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

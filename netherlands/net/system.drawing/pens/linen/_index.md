@@ -1,28 +1,28 @@
 ---
-title: Pens.Linen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het linnengoedPen .
+title: "Pens.Linen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de linnen Pen terug"
 type: docs
 weight: 790
 url: /nl/net/system.drawing/pens/linen/
 ---
 ## Pens.Linen property
 
-Krijgt het linnengoedPen .
+Haalt de linnen Pen op.
 
 ```csharp
 public static Pen Linen { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het linnengoedPen .
+De linnen Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

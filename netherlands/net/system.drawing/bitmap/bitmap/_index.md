@@ -1,14 +1,14 @@
 ---
-title: Bitmap.Bitmap
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap constructeur. Initialiseert een nieuw exemplaar van hetBitmap klasse met de opgegeven grootte.
+title: "Bitmap.Bitmap"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap-constructeur. Initialiseert een nieuw exemplaar van de Bitmap-klasse met de opgegeven grootte"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/bitmap/bitmap/
 ---
 ## Bitmap(int, int) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../) klasse met de opgegeven grootte.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse met de opgegeven grootte.
 
 ```csharp
 public Bitmap(int width, int height)
@@ -16,24 +16,24 @@ public Bitmap(int width, int height)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| width | Int32 | De breedte, in pixels, van de nieuwe bitmap. |
-| height | Int32 | De hoogte, in pixels, van de nieuwe bitmap. |
+| breedte | Int32 | De breedte, in pixels, van de nieuwe Bitmap. |
+| hoogte | Int32 | De hoogte, in pixels, van de nieuwe Bitmap. |
 
-### Opmerkingen
+## Opmerkingen
 
-Het enige ondersteunde interne bitmapformaat op dit moment is gelijk aan`PixelFormat.Format32bppPARgb` .
+Het enige momenteel ondersteunde interne bitmapformaat is gelijk aan `PixelFormat.Format32bppPArgb`.
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string) {#constructor_8}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../) klasse uit het opgegeven bestand.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse vanuit het opgegeven bestand.
 
 ```csharp
 public Bitmap(string filename)
@@ -41,19 +41,19 @@ public Bitmap(string filename)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| filename | String | De naam van het bitmapbestand. |
+| bestandsnaam | String | De naam van het bitmapbestand. |
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(string, bool) {#constructor_9}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../) klasse uit het opgegeven bestand.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse vanuit het opgegeven bestand.
 
 ```csharp
 public Bitmap(string filename, bool useIcm)
@@ -61,20 +61,20 @@ public Bitmap(string filename, bool useIcm)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| filename | String | De naam van het bitmapbestand. |
-| useIcm | Boolean | True om hiervoor kleurcorrectie te gebruikenBitmap; anders, vals. |
+| bestandsnaam | String | De naam van het bitmapbestand. |
+| useIcm | Boolean | true om kleuraanpassing voor deze Bitmap te gebruiken; anders false. |
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream) {#constructor_6}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../) klasse uit de opgegeven gegevensstroom.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse vanuit de opgegeven datastroom.
 
 ```csharp
 public Bitmap(Stream stream)
@@ -82,19 +82,19 @@ public Bitmap(Stream stream)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | De gegevensstroom die is gebruikt om de afbeelding te laden. |
+| stream | Stream | De datastroom die wordt gebruikt om de afbeelding te laden. |
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Stream, bool) {#constructor_7}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../) klasse uit de opgegeven gegevensstroom.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse vanuit de opgegeven datastroom.
 
 ```csharp
 public Bitmap(Stream stream, bool useIcm)
@@ -102,20 +102,20 @@ public Bitmap(Stream stream, bool useIcm)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | De gegevensstroom die is gebruikt om de afbeelding te laden. |
-| useIcm | Boolean | `WAAR` om hiervoor kleurcorrectie te gebruikenBitmap ; anders,`vals`. |
+| stream | Stream | De datastroom die wordt gebruikt om de afbeelding te laden. |
+| useIcm | Boolean | `true` om kleuraanpassing voor deze Bitmap te gebruiken; anders `false`. |
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, PixelFormat) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../) klasse met de opgegeven grootte en indeling.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse met de opgegeven grootte en indeling.
 
 ```csharp
 public Bitmap(int width, int height, PixelFormat format)
@@ -123,22 +123,22 @@ public Bitmap(int width, int height, PixelFormat format)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| width | Int32 | De breedte, in pixels, van de nieuweBitmap. |
-| height | Int32 | De hoogte, in pixels, van de nieuweBitmap. |
-| format | PixelFormat | DePixelFormat opsomming voor het nieuweBitmap. |
+| breedte | Int32 | De breedte, in pixels, van de nieuwe Bitmap. |
+| hoogte | Int32 | De hoogte, in pixels, van de nieuwe Bitmap. |
+| format | PixelFormat | De PixelFormat-enumeratie voor de nieuwe Bitmap. |
 
 ### Zie ook
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(int, int, int, PixelFormat, int[]) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../) klasse met de opgegeven grootte en pixelgegevens.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse met de opgegeven grootte en pixelgegevens.
 
 ```csharp
 public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
@@ -146,24 +146,24 @@ public Bitmap(int width, int height, int stride, PixelFormat format, int[] data)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| width | Int32 | De breedte, in pixels, van de nieuweBitmap. |
-| height | Int32 | De hoogte, in pixels, van de nieuweBitmap. |
-| stride | Int32 | De byte-offset tussen het begin van de ene scanregel en de volgende moet een veelvoud van vier zijn. |
-| format | PixelFormat | DePixelFormat opsomming voor het nieuweBitmap. |
+| breedte | Int32 | De breedte, in pixels, van de nieuwe Bitmap. |
+| hoogte | Int32 | De hoogte, in pixels, van de nieuwe Bitmap. |
+| stride | Int32 | De byte-offset tussen het begin van één scanlijn en de volgende, moet een veelvoud van vier zijn. |
+| format | PixelFormat | De PixelFormat-enumeratie voor de nieuwe Bitmap. |
 | data | Int32[] | De pixelgegevens. |
 
 ### Zie ook
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image) {#constructor_3}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../) klasse van de opgegeven bestaande afbeelding.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse vanuit de opgegeven bestaande afbeelding.
 
 ```csharp
 public Bitmap(Image original)
@@ -171,20 +171,20 @@ public Bitmap(Image original)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| original | Image | DeImage waaruit het nieuwe ontstaatBitmap. |
+| origineel | Image | De afbeelding waaruit de nieuwe Bitmap moet worden gemaakt. |
 
 ### Zie ook
 
 * class [Image](../../image/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, Size) {#constructor_5}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../)klasse van de opgegeven bestaande afbeelding, geschaald naar de opgegeven grootte.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse vanuit de opgegeven bestaande afbeelding, geschaald naar de opgegeven grootte.
 
 ```csharp
 public Bitmap(Image original, Size newSize)
@@ -192,22 +192,22 @@ public Bitmap(Image original, Size newSize)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| original | Image | DeImage waaruit het nieuwe ontstaatBitmap |
-| newSize | Size | DeSize structuur die de grootte van het nieuwe vertegenwoordigtBitmap. |
+| origineel | Image | De afbeelding waaruit de nieuwe Bitmap moet worden gemaakt |
+| newSize | Size | De Size-structuur die de grootte van de nieuwe Bitmap weergeeft. |
 
 ### Zie ook
 
 * class [Image](../../image/)
 * struct [Size](../../size/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Bitmap(Image, int, int) {#constructor_4}
 
-Initialiseert een nieuw exemplaar van het[`Bitmap`](../) klasse van de opgegeven bestaande afbeelding, geschaald naar de opgegeven grootte.
+Initialiseert een nieuw exemplaar van de [`Bitmap`](../) klasse vanuit de opgegeven bestaande afbeelding, geschaald naar de opgegeven grootte.
 
 ```csharp
 public Bitmap(Image original, int width, int height)
@@ -215,15 +215,15 @@ public Bitmap(Image original, int width, int height)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| original | Image | DeImage waaruit het nieuwe ontstaatBitmap. |
-| width | Int32 | De breedte, in pixels, van de nieuweBitmap. |
-| height | Int32 | De hoogte, in pixels, van de nieuweBitmap. |
+| origineel | Image | De afbeelding waaruit de nieuwe Bitmap moet worden gemaakt. |
+| breedte | Int32 | De breedte, in pixels, van de nieuwe Bitmap. |
+| hoogte | Int32 | De hoogte, in pixels, van de nieuwe Bitmap. |
 
 ### Zie ook
 
 * class [Image](../../image/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

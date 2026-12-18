@@ -1,14 +1,14 @@
 ---
-title: Enum StringAlignment
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.StringAlignment opsomming. Specificeert de uitlijning van een tekenreeks ten opzichte van de layoutrechthoek.
+title: "Enum StringAlignment"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.StringAlignment-enum. Specificeert de uitlijning van een tekstreeks ten opzichte van zijn lay-outrechthoek."
 type: docs
-weight: 1110
+weight: 1070
 url: /nl/net/system.drawing/stringalignment/
 ---
 ## StringAlignment enumeration
 
-Specificeert de uitlijning van een tekenreeks ten opzichte van de lay-outrechthoek.
+Specificeert de uitlijning van een tekstreeks ten opzichte van zijn lay-outrechthoek.
 
 ```csharp
 public enum StringAlignment
@@ -18,13 +18,13 @@ public enum StringAlignment
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Near | `0` | Geeft aan dat de tekst moet worden uitgelijnd in de buurt van de lay-out. In een lay-out van links naar rechts is de dichtstbijzijnde positie links. In een lay-out van rechts naar links is de dichtstbijzijnde positie rechts. |
-| Center | `1` | Geeft aan dat tekst wordt uitgelijnd in het midden van de lay-outrechthoek. |
-| Far | `2` | Geeft aan dat tekst ver van de oorspronkelijke positie van de lay-outrechthoek wordt uitgelijnd. In een lay-out van links naar rechts is de verste positie rechts. In een lay-out van rechts naar links is de verste positie links. |
+| Near | `0` | Specificeert dat de tekst dicht bij de lay-out wordt uitgelijnd. In een van links naar rechts lopende lay-out is de nabije positie links. In een van rechts naar links lopende lay-out is de nabije positie rechts. |
+| Center | `1` | Specificeert dat tekst in het midden van de lay-outrechthoek wordt uitgelijnd. |
+| Far | `2` | Specificeert dat tekst ver van de oorsprongpositie van de lay-outrechthoek wordt uitgelijnd. In een links-naar-rechts lay-out is de verre positie rechts. In een rechts-naar-links lay-out is de verre positie links. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

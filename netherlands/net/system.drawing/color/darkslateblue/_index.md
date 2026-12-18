@@ -1,27 +1,27 @@
 ---
-title: Color.DarkSlateBlue
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF483D8B.
+title: "Color.DarkSlateBlue"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF483D8B"
 type: docs
 weight: 350
 url: /nl/net/system.drawing/color/darkslateblue/
 ---
 ## Color.DarkSlateBlue property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF483D8B.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF483D8B.
 
 ```csharp
 public static Color DarkSlateBlue { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

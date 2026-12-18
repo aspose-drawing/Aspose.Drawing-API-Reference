@@ -1,14 +1,14 @@
 ---
-title: RectangleF.op_Equality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF methode. Test of tweeRectangleF structuren hebben dezelfde locatie en grootte.
+title: "RectangleF.op_Equality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-methode. Test of twee RectangleF-structuren dezelfde locatie en grootte hebben"
 type: docs
 weight: 240
 url: /nl/net/system.drawing/rectanglef/op_equality/
 ---
 ## RectangleF Equality operator
 
-Test of tweeRectangleF structuren hebben dezelfde locatie en grootte.
+Test of twee RectangleF-structuren dezelfde locatie en grootte hebben.
 
 ```csharp
 public static bool operator ==(RectangleF left, RectangleF right)
@@ -16,17 +16,17 @@ public static bool operator ==(RectangleF left, RectangleF right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | RectangleF | DeRectangleF structuur die zich links van de gelijkheidsoperator bevindt. |
-| right | RectangleF | DeRectangleF structuur die zich rechts van de gelijkheidsoperator bevindt. |
+| links | RectangleF | De RectangleF-structuur die zich links van de gelijkheidsoperator bevindt. |
+| rechts | RectangleF | De RectangleF-structuur die zich rechts van de gelijkheidsoperator bevindt. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze operator retourneert waar als de twee zijn opgegevenRectangleF structuren hebben equal X ,Y ,Width , enHeight eigenschappen.
+Deze operator retourneert true als de twee opgegeven RectangleF-structuren gelijke X-, Y-, Width- en Height-eigenschappen hebben.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Font.Strikeout
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt een waarde die aangeeft of ditFont specificeert een horizontale lijn door het lettertype.
+title: "Font.Strikeout"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font-eigenschap. Haalt een waarde op die aangeeft of dit Font een horizontale doorstreping door het lettertype specificeert"
 type: docs
 weight: 130
 url: /nl/net/system.drawing/font/strikeout/
 ---
 ## Font.Strikeout property
 
-Krijgt een waarde die aangeeft of ditFont specificeert een horizontale lijn door het lettertype.
+Geeft een waarde die aangeeft of dit Font een horizontale streep door het font specificeert.
 
 ```csharp
 public bool Strikeout { get; }
@@ -17,7 +17,7 @@ public bool Strikeout { get; }
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

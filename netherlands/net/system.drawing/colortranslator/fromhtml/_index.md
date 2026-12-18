@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.FromHtml
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorTranslator methode. Vertaalt een HTMLkleurrepresentatie naar een GDIColor structuur.
+title: "ColorTranslator.FromHtml"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorTranslator-methode. Zet een HTML-kleurrepresentatie om naar een GDI-kleurstructuur"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/colortranslator/fromhtml/
 ---
 ## ColorTranslator.FromHtml method
 
-Vertaalt een HTML-kleurrepresentatie naar een GDI+Color structuur.
+Converteert een HTML-kleurrepresentatie naar een GDI+‑Color‑structuur.
 
 ```csharp
 public static Color FromHtml(string htmlColor)
@@ -16,17 +16,17 @@ public static Color FromHtml(string htmlColor)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| htmlColor | String | De tekenreeksrepresentatie van de HTML-kleur die moet worden vertaald. |
+| htmlColor | String | De tekenreeksrepresentatie van de Html-kleur om te vertalen. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeColor structuur die de vertaalde HTML-kleur vertegenwoordigt ofEmpty als htmlColor null is.
+De Color-structuur die de vertaalde HTML-kleur vertegenwoordigt of Empty als htmlColor null is.
 
 ### Zie ook
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* naamruimte [System.Drawing](../../colortranslator/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

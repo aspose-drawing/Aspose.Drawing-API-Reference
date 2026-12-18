@@ -1,14 +1,14 @@
 ---
-title: Enum LineJoin
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.LineJoin opsomming. Geeft aan hoe opeenvolgende lijn of curvesegmenten moeten worden samengevoegd in een figuur subpad in een GraphicsPathobject.
+title: "Enum LineJoin"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.LineJoin enum. Specificeert hoe opeenvolgende lijn- of krommesegmenten in een figuur-subpad dat zich bevindt in een GraphicsPath-object worden samengevoegd."
 type: docs
 weight: 330
 url: /nl/net/system.drawing.drawing2d/linejoin/
 ---
 ## LineJoin enumeration
 
-Geeft aan hoe opeenvolgende lijn- of curvesegmenten moeten worden samengevoegd in een figuur (subpad) in een GraphicsPath-object.
+Specificeert hoe opeenvolgende lijn- of krommesegmenten in een figuur (subpad) die zich bevindt in een GraphicsPath-object worden samengevoegd.
 
 ```csharp
 public enum LineJoin
@@ -18,14 +18,14 @@ public enum LineJoin
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Miter | `0` | Specificeert een verstekverbinding. Dit levert een scherpe hoek of een afgekapte hoek op, , afhankelijk van of de lengte van het verstek de versteklimiet overschrijdt. |
-| Bevel | `1` | Specificeert een afgeschuinde verbinding. Dit levert een diagonale hoek op. |
-| Round | `2` | Specificeert een circulaire join. Dit produceert een vloeiende, cirkelvormige boog tussen de lijnen. |
-| MiterClipped | `3` | Specificeert een verstekverbinding. Dit levert een scherpe hoek of een afgeschuinde hoek op, afhankelijk van of de lengte van het verstek de versteklimiet overschrijdt. |
+| Miter | `0` | Specificeert een verstekverbinding. Dit resulteert in een scherpe hoek of een afgesneden hoek, afhankelijk van of de lengte van het verstek de versteklimiet overschrijdt. |
+| Bevel | `1` | Specificeert een afgeschuinde verbinding. Dit resulteert in een diagonale hoek. |
+| Round | `2` | Specificeert een ronde verbinding. Dit resulteert in een gladde, ronde boog tussen de lijnen. |
+| MiterClipped | `3` | Specificeert een verstekverbinding. Dit resulteert in een scherpe hoek of een afgeschuinde hoek, afhankelijk van of de lengte van het verstek de versteklimiet overschrijdt. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

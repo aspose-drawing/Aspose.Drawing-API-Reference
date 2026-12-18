@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Guid
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageFormat eigendom. Krijgt eenGuidstructuur die dit vertegenwoordigtImageFormat object.
+title: "ImageFormat.Guid"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageFormat eigenschap. Geeft een Guid-structuur die dit ImageFormat-object vertegenwoordigt terug"
 type: docs
 weight: 120
 url: /nl/net/system.drawing.imaging/imageformat/guid/
 ---
 ## ImageFormat.Guid property
 
-Krijgt eenGuidstructuur die dit vertegenwoordigtImageFormat object.
+Haalt een Guid-structuur op die dit ImageFormat-object vertegenwoordigt.
 
 ```csharp
 public Guid Guid { get; }
@@ -17,7 +17,7 @@ public Guid Guid { get; }
 ### Zie ook
 
 * class [ImageFormat](../)
-* naamruimte [System.Drawing.Imaging](../../imageformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: SystemFonts.DialogFont
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemFonts eigendom. Krijgt een lettertype dat toepassingen kunnen gebruiken voor dialoogvensters en formulieren.
+title: "SystemFonts.DialogFont"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemFonts-eigenschap. Haalt een lettertype op dat toepassingen kunnen gebruiken voor dialoogvensters en formulieren"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/systemfonts/dialogfont/
 ---
 ## SystemFonts.DialogFont property
 
-Krijgt een lettertype dat toepassingen kunnen gebruiken voor dialoogvensters en formulieren.
+Haalt een lettertype op dat toepassingen kunnen gebruiken voor dialoogvensters en formulieren.
 
 ```csharp
 public static Font DialogFont { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AFont die kan worden gebruikt voor dialoogvensters en formulieren, afhankelijk van het besturingssysteem en de lokale cultuurinstelling van het systeem.
+Een lettertype dat kan worden gebruikt voor dialoogvensters en formulieren, afhankelijk van het besturingssysteem en de lokale cultuursinstelling van het systeem.
 
 ### Zie ook
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* naamruimte [System.Drawing](../../systemfonts/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

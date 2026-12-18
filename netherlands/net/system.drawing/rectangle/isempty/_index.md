@@ -1,27 +1,27 @@
 ---
-title: Rectangle.IsEmpty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle eigendom. Krijgt een waarde die aangeeft of alle numerieke eigenschappen hiervanRectangle hebben waarden van nul.
+title: "Rectangle.IsEmpty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle eigenschap. Haalt een waarde op die aangeeft of alle numerieke eigenschappen van deze Rectangle de waarde nul hebben"
 type: docs
 weight: 120
 url: /nl/net/system.drawing/rectangle/isempty/
 ---
 ## Rectangle.IsEmpty property
 
-Krijgt een waarde die aangeeft of alle numerieke eigenschappen hiervan[`Rectangle`](../) hebben waarden van nul.
+Haalt een waarde op die aangeeft of alle numerieke eigenschappen van deze [`Rectangle`](../) de waarde nul hebben.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Deze eigenschap retourneert`WAAR` als deWidth ,Height ,X , enY eigenschappen hiervan[`Rectangle`](../) hebben allemaal waarden van nul; anders,`vals` .
+Deze eigenschap retourneert `true` als de Width-, Height-, X- en Y-eigenschappen van deze [`Rectangle`](../) allemaal de waarde nul hebben; anders `false`.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

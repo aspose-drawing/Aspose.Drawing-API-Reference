@@ -1,14 +1,14 @@
 ---
-title: ImageAttributes.Dispose
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageAttributes methode. Geeft alle bronnen vrij die hierdoor worden gebruiktImageAttributes object.
+title: "ImageAttributes.Dispose"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageAttributes methode. Geeft alle bronnen vrij die door dit ImageAttributes‑object worden gebruikt"
 type: docs
 weight: 120
 url: /nl/net/system.drawing.imaging/imageattributes/dispose/
 ---
 ## ImageAttributes.Dispose method
 
-Geeft alle bronnen vrij die hierdoor worden gebruiktImageAttributes object.
+Geeft alle bronnen vrij die door dit ImageAttributes-object worden gebruikt.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Zie ook
 
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

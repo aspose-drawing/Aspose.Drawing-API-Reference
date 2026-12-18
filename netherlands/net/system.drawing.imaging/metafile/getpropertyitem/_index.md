@@ -1,14 +1,14 @@
 ---
-title: Metafile.GetPropertyItem
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Metafile methode. Haalt hieruit het opgegeven eigenschapsitem opImage .
+title: "Metafile.GetPropertyItem"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Metafile-methode. Haalt het opgegeven property-item op uit deze Image."
 type: docs
 weight: 110
 url: /nl/net/system.drawing.imaging/metafile/getpropertyitem/
 ---
 ## Metafile.GetPropertyItem method
 
-Haalt hieruit het opgegeven eigenschapsitem opImage .
+Haalt het opgegeven eigenschapselement op uit deze Image.
 
 ```csharp
 public override PropertyItem GetPropertyItem(int propid)
@@ -16,17 +16,17 @@ public override PropertyItem GetPropertyItem(int propid)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| propid | Int32 | De ID van het op te halen eigenschapsitem. |
+| propid | Int32 | De ID van het eigenschap-item om op te halen. |
 
-### Winstwaarde
+### Retourwaarde
 
-De[`PropertyItem`](../../propertyitem/) deze methode krijgt.
+De [`PropertyItem`](../../propertyitem/) die deze methode ophaalt.
 
 ### Zie ook
 
 * class [PropertyItem](../../propertyitem/)
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

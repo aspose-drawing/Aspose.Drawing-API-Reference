@@ -1,14 +1,14 @@
 ---
-title: Delegate PlayRecordCallback
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Deze gemachtigde wordt niet gebruikt. Zie voor een voorbeeld van het opsommen van de records van een metabestandEnumerateMetafile .
+title: "Delegate PlayRecordCallback"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Deze delegate wordt niet gebruikt. Zie EnumerateMetafile voor een voorbeeld van het enumereren van de records van een metafile."
 type: docs
-weight: 860
+weight: 840
 url: /nl/net/system.drawing.imaging/playrecordcallback/
 ---
 ## PlayRecordCallback delegate
 
-Deze gemachtigde wordt niet gebruikt. Zie voor een voorbeeld van het opsommen van de records van een metabestand[`EnumerateMetafile`](../../system.drawing/graphics/enumeratemetafile/) .
+Deze delegate wordt niet gebruikt. Zie [`EnumerateMetafile`](../../system.drawing/graphics/enumeratemetafile/) voor een voorbeeld van het enumereren van de records van een metafile.
 
 ```csharp
 public delegate void PlayRecordCallback(EmfPlusRecordType recordType, int flags, int dataSize, 
@@ -25,7 +25,7 @@ public delegate void PlayRecordCallback(EmfPlusRecordType recordType, int flags,
 ### Zie ook
 
 * enum [EmfPlusRecordType](../emfplusrecordtype/)
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

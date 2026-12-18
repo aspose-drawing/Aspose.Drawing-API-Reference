@@ -1,14 +1,14 @@
 ---
-title: Matrix.OffsetX
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Matrix eigendom. Krijgt de xvertalingswaarde de dxwaarde of het element in de derde rij en eerste kolom van deze matrix.
+title: "Matrix.OffsetX"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Matrix-eigenschap. Haalt de x-translatiewaarde op, de dx-waarde of het element in de derde rij en eerste kolom van deze Matrix"
 type: docs
 weight: 50
 url: /nl/net/system.drawing.drawing2d/matrix/offsetx/
 ---
 ## Matrix.OffsetX property
 
-Krijgt de x-vertalingswaarde (de dx-waarde of het element in de derde rij en eerste kolom) van deze matrix.
+Haalt de x-translatiewaarde op (de dx-waarde, of het element in de derde rij en eerste kolom) van deze Matrix.
 
 ```csharp
 public float OffsetX { get; }
@@ -17,7 +17,7 @@ public float OffsetX { get; }
 ### Zie ook
 
 * class [Matrix](../)
-* naamruimte [System.Drawing.Drawing2D](../../matrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

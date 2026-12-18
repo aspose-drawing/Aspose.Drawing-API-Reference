@@ -1,28 +1,28 @@
 ---
-title: Pens.SaddleBrown
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het zadel bruinPen .
+title: "Pens.SaddleBrown"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de zadelbruine Pen op."
 type: docs
 weight: 1170
 url: /nl/net/system.drawing/pens/saddlebrown/
 ---
 ## Pens.SaddleBrown property
 
-Krijgt het zadel bruinPen .
+Haalt de zadelbruin Pen.
 
 ```csharp
 public static Pen SaddleBrown { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het zadelbruinPen .
+De zadelbruine Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

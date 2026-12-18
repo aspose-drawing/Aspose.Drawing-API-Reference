@@ -1,14 +1,14 @@
 ---
-title: Graphics.GetNearestColor
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Krijgt de kleur die het dichtst bij de opgegeven kleur ligtColor structuur.
+title: "Graphics.GetNearestColor"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Haalt de dichtstbijzijnde kleur op voor de opgegeven Color-structuur"
 type: docs
 weight: 580
 url: /nl/net/system.drawing/graphics/getnearestcolor/
 ---
 ## Graphics.GetNearestColor method
 
-Krijgt de kleur die het dichtst bij de opgegeven kleur ligtColor structuur.
+Haalt de dichtstbijzijnde kleur op van de opgegeven Color‑structuur.
 
 ```csharp
 public Color GetNearestColor(Color color)
@@ -16,17 +16,17 @@ public Color GetNearestColor(Color color)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| color | Color | Color structuur om een match voor te vinden. |
+| kleur | Color | Color-structuur waarvoor een overeenkomst moet worden gevonden. |
 
-### Winstwaarde
+### Retourwaarde
 
-AColor structuur die de kleur vertegenwoordigt die het dichtst in de buurt komt van de kleur die is opgegeven met de*color* parameter.
+Een Color-structuur die de dichtstbijzijnde kleur weergeeft ten opzichte van de kleur die is opgegeven met de *color*-parameter.
 
 ### Zie ook
 
 * struct [Color](../../color/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

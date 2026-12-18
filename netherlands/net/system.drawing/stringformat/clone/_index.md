@@ -1,27 +1,27 @@
 ---
-title: StringFormat.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: StringFormat methode. Maakt hiervan een exacte kopieStringFormat voorwerp.
+title: "StringFormat.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "StringFormat-methode. Maakt een exacte kopie van dit StringFormat-object."
 type: docs
 weight: 110
 url: /nl/net/system.drawing/stringformat/clone/
 ---
 ## StringFormat.Clone method
 
-Maakt hiervan een exacte kopie[`StringFormat`](../) voorwerp.
+Maakt een exacte kopie van dit [`StringFormat`](../) object.
 
 ```csharp
 public StringFormat Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De[`StringFormat`](../) object dat deze methode maakt.
+Het [`StringFormat`](../) object dat deze methode maakt.
 
 ### Zie ook
 
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

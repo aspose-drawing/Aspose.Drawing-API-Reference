@@ -1,27 +1,27 @@
 ---
-title: Color.DeepPink
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFFF1493.
+title: "Color.DeepPink"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFFF1493"
 type: docs
 weight: 390
 url: /nl/net/system.drawing/color/deeppink/
 ---
 ## Color.DeepPink property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFFF1493.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFFF1493.
 
 ```csharp
 public static Color DeepPink { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

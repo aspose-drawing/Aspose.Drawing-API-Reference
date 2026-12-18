@@ -1,35 +1,35 @@
 ---
-title: Class ColorMap
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Imaging.ColorMap klas. Definieert een kaart voor het converteren van kleuren. Verschillende methodes van deImageAttributes class adjust afbeeldingskleuren met behulp van een kleurremaptabel een array vanColorMap structuren. Niet overerfbaar.
+title: "Klasse ColorMap"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Imaging.ColorMap class. Definieert een kaart voor het converteren van kleuren. Diverse methoden van de ImageAttributes-klasse passen afbeeldingskleuren aan door gebruik te maken van een kleur-herkaarttabel, die een array van ColorMap-structuren is. Niet erfbaar"
 type: docs
-weight: 630
+weight: 620
 url: /nl/net/system.drawing.imaging/colormap/
 ---
 ## ColorMap class
 
-Definieert een kaart voor het converteren van kleuren. Verschillende methodes van deImageAttributes class adjust afbeeldingskleuren met behulp van een kleur-remap-tabel, een array vanColorMap structuren. Niet overerfbaar.
+Definieert een kaart voor het converteren van kleuren. Diverse methoden van de ImageAttributes class passen afbeeldingskleuren aan met behulp van een kleur-herkaarttabel, die een array van ColorMap‑structuren is. Niet erfbaar.
 
 ```csharp
 public sealed class ColorMap
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ColorMap](colormap/)() | Initialiseert een nieuw exemplaar van het`ColorMap` klas. |
+| [ColorMap](colormap/)() | De standaardconstructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [NewColor](../../system.drawing.imaging/colormap/newcolor/) { get; set; } | Haalt of stelt het nieuwe inColor structuur waarnaar moet worden geconverteerd. |
-| [OldColor](../../system.drawing.imaging/colormap/oldcolor/) { get; set; } | Haalt of stelt het bestaande inColor te converteren structuur. |
+| [NewColor](../../system.drawing.imaging/colormap/newcolor/) { get; set; } | Haalt op of stelt de nieuwe Color-structuur in waarnaar geconverteerd moet worden. |
+| [OldColor](../../system.drawing.imaging/colormap/oldcolor/) { get; set; } | Haalt op of stelt de bestaande Color-structuur in die moet worden geconverteerd. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

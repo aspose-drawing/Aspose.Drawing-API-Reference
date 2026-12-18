@@ -1,27 +1,27 @@
 ---
-title: Font.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font methode. Maakt hiervan een exacte kopieFont .
+title: "Font.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font method. Maakt een exacte kopie van dit Font"
 type: docs
 weight: 180
 url: /nl/net/system.drawing/font/clone/
 ---
 ## Font.Clone method
 
-Maakt hiervan een exacte kopieFont .
+Maakt een exacte kopie van dit Font.
 
 ```csharp
 public Font Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-DeFont deze methode creëert, gegoten als eenObject.
+Het Font dat deze methode maakt, gecast als een Object.
 
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

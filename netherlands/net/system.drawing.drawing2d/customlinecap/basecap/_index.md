@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap.BaseCap
-second_title: Aspose.Drawing voor .NET API-referentie
-description: CustomLineCap eigendom. Haalt of stelt deLineCap opsomming waarop ditCustomLineCap is gebaseerd.
+title: "CustomLineCap.BaseCap"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "CustomLineCap-eigenschap. Haalt op of stelt de LineCap-enumeratie in waarop dit CustomLineCap is gebaseerd."
 type: docs
 weight: 20
 url: /nl/net/system.drawing.drawing2d/customlinecap/basecap/
 ---
 ## CustomLineCap.BaseCap property
 
-Haalt of stelt deLineCap opsomming waarop ditCustomLineCap is gebaseerd.
+Geeft of stelt de LineCap-enumeratie in waarop deze CustomLineCap is gebaseerd.
 
 ```csharp
 public LineCap BaseCap { get; set; }
@@ -18,7 +18,7 @@ public LineCap BaseCap { get; set; }
 
 * enum [LineCap](../../linecap/)
 * class [CustomLineCap](../)
-* naamruimte [System.Drawing.Drawing2D](../../customlinecap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

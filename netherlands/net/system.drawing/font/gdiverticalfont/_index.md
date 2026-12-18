@@ -1,27 +1,27 @@
 ---
-title: Font.GdiVerticalFont
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt een waarde die aangeeft of ditFont is afgeleid van een verticaal GDIlettertype..
+title: "Font.GdiVerticalFont"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font-eigenschap. Haalt een waarde op die aangeeft of dit Font is afgeleid van een GDI vertical font"
 type: docs
 weight: 50
 url: /nl/net/system.drawing/font/gdiverticalfont/
 ---
 ## Font.GdiVerticalFont property
 
-Krijgt een waarde die aangeeft of ditFont is afgeleid van een verticaal GDI-lettertype..
+Geeft een waarde die aangeeft of dit Font is afgeleid van een GDI-verticaal font..
 
 ```csharp
 public bool GdiVerticalFont { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`WAAR` als ditFont is afgeleid van een GDI verticaal lettertype; anders,`vals` .
+`true` als dit Font is afgeleid van een GDI vertical font; anders `false`.
 
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

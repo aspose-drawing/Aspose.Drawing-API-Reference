@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.Transform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: TextureBrush eigendom. Haalt of stelt een kopie in van het Matrixobject dat een lokale geometrische transformatie definieert voor de image die is gekoppeld aan dit TextureBrushobject.
+title: "TextureBrush.Transform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "TextureBrush-eigenschap. Haalt een kopie op van of stelt een kopie in van het Matrix-object dat een lokale geometrische transformatie definieert voor de afbeelding die aan dit TextureBrush-object is gekoppeld."
 type: docs
 weight: 30
 url: /nl/net/system.drawing/texturebrush/transform/
 ---
 ## TextureBrush.Transform property
 
-Haalt of stelt een kopie in van het Matrix-object dat een lokale geometrische transformatie definieert voor de image die is gekoppeld aan dit TextureBrush-object.
+Haalt een kopie van het Matrix‑object op of stelt deze in, die een lokale geometrische transformatie definieert voor de afbeelding die aan dit TextureBrush‑object is gekoppeld.
 
 ```csharp
 public Matrix Transform { get; set; }
@@ -18,7 +18,7 @@ public Matrix Transform { get; set; }
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

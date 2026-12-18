@@ -1,28 +1,28 @@
 ---
-title: Graphics.Clip
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Haalt of zet aRegion dat beperkt het tekengebied hiervanGraphics .
+title: "Graphics.Clip"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Haalt een Region op of stelt deze in die het tekengebied van deze Graphics beperkt."
 type: docs
 weight: 30
 url: /nl/net/system.drawing/graphics/clip/
 ---
 ## Graphics.Clip property
 
-Haalt of zet aRegion dat beperkt het tekengebied hiervanGraphics .
+Haalt op of stelt een Region in die het tekengebied van deze Graphics beperkt.
 
 ```csharp
 public Region Clip { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-ARegion dat beperkt het deel hiervanGraphics dat is momenteel available voor tekenen.
+Een Region die het gedeelte van deze Graphics beperkt dat momenteel beschikbaar is voor tekenen.
 
 ### Zie ook
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

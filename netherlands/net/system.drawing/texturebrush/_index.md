@@ -1,57 +1,57 @@
 ---
-title: Class TextureBrush
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.TextureBrush klas. Elke eigenschap van de klasse TextureBrush is een Brushobject dat een afbeelding gebruikt om de binnenkant van een vorm te vullen. Deze klasse kan niet worden geërfd.
+title: "Klasse TextureBrush"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.TextureBrush klasse. Elke eigenschap van de TextureBrush‑klasse is een Brush‑object dat een afbeelding gebruikt om het binnenste van een vorm te vullen. Deze klasse kan niet worden geërfd."
 type: docs
-weight: 1260
+weight: 1210
 url: /nl/net/system.drawing/texturebrush/
 ---
 ## TextureBrush class
 
-Elke eigenschap van de klasse TextureBrush is een Brush-object dat een afbeelding gebruikt om de binnenkant van een vorm te vullen. Deze klasse kan niet worden geërfd.
+Elke eigenschap van de TextureBrush class is een Brush-object dat een afbeelding gebruikt om het interieur van een vorm te vullen. Deze class kan niet worden geërfd.
 
 ```csharp
 public sealed class TextureBrush : Brush
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [TextureBrush](texturebrush/#constructor)(Image) | Initialiseert een nieuw exemplaar van het`TextureBrush` klasse die de opgegeven afbeelding gebruikt. |
-| [TextureBrush](texturebrush/#constructor_3)(Image, RectangleF) | Initialiseert een nieuw exemplaar van het`TextureBrush` klasse die de opgegeven afbeelding en begrenzende rechthoek gebruikt. |
-| [TextureBrush](texturebrush/#constructor_1)(Image, WrapMode) | Initialiseert een nieuw exemplaar van het`TextureBrush` klasse die de opgegeven afbeelding en wrap-modus gebruikt. |
-| [TextureBrush](texturebrush/#constructor_4)(Image, RectangleF, ImageAttributes) | Initialiseert een nieuw exemplaar van het`TextureBrush` klasse die de opgegeven afbeelding, begrenzende rechthoek en afbeeldingsattributen gebruikt. |
-| [TextureBrush](texturebrush/#constructor_2)(Image, WrapMode, RectangleF) | Initialiseert een nieuw exemplaar van het`TextureBrush` klasse die de opgegeven afbeelding, omloopmodus en omsluitende rechthoek gebruikt. |
+| [TextureBrush](texturebrush/#constructor)(Image) | Initialiseert een nieuw exemplaar van de `TextureBrush`‑klasse dat de opgegeven afbeelding gebruikt. |
+| [TextureBrush](texturebrush/#constructor_3)(Image, RectangleF) | Initialiseert een nieuw exemplaar van de `TextureBrush`‑klasse dat de opgegeven afbeelding en begrenzende rechthoek gebruikt. |
+| [TextureBrush](texturebrush/#constructor_1)(Image, WrapMode) | Initialiseert een nieuw exemplaar van de `TextureBrush`‑klasse dat de opgegeven afbeelding en wrap‑modus gebruikt. |
+| [TextureBrush](texturebrush/#constructor_4)(Image, RectangleF, ImageAttributes) | Initialiseert een nieuw exemplaar van de `TextureBrush`‑klasse dat de opgegeven afbeelding, begrenzende rechthoek en afbeeldingseigenschappen gebruikt. |
+| [TextureBrush](texturebrush/#constructor_2)(Image, WrapMode, RectangleF) | Initialiseert een nieuw exemplaar van de `TextureBrush`‑klasse dat de opgegeven afbeelding, wrap‑modus en begrenzende rechthoek gebruikt. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Image](../../system.drawing/texturebrush/image/) { get; } | Haalt het Image-object op dat is gekoppeld aan dit TextureBrush-object. |
-| [Transform](../../system.drawing/texturebrush/transform/) { get; set; } | Haalt of stelt een kopie in van het Matrix-object dat een lokale geometrische transformatie definieert voor de image die is gekoppeld aan dit TextureBrush-object. |
-| [WrapMode](../../system.drawing/texturebrush/wrapmode/) { get; set; } | Haalt een WrapMode-opsomming op of stelt deze in die de wrap-modus voor dit TextureBrush-object aangeeft. |
+| [Image](../../system.drawing/texturebrush/image/) { get; } | Haalt het Image‑object op dat aan dit TextureBrush‑object is gekoppeld. |
+| [Transform](../../system.drawing/texturebrush/transform/) { get; set; } | Haalt een kopie van het Matrix‑object op of stelt deze in, die een lokale geometrische transformatie definieert voor de afbeelding die aan dit TextureBrush‑object is gekoppeld. |
+| [WrapMode](../../system.drawing/texturebrush/wrapmode/) { get; set; } | Haalt een WrapMode‑enumeratie op of stelt deze in, die de wrap‑modus voor dit TextureBrush‑object aangeeft. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| override [Clone](../../system.drawing/texturebrush/clone/)() | Maakt hiervan een exacte kopieTextureBrush object. |
+| override [Clone](../../system.drawing/texturebrush/clone/)() | Maakt een exacte kopie van dit TextureBrush‑object. |
 | [Dispose](../../system.drawing/brush/dispose/)() | Geeft alle bronnen vrij die door dit Brush-object worden gebruikt. |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform)(Matrix) | Vermenigvuldigt deMatrix object dat de lokale geometrische transformatie hiervan vertegenwoordigtTextureBrush object door de opgegevenMatrix object door prepending het gespecificeerdeMatrix object. |
-| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | Vermenigvuldigt deMatrix object dat de lokale geometrische transformatie hiervan vertegenwoordigtTextureBrush object door de opgegevenMatrix object in de opgegeven volgorde. |
-| [ResetTransform](../../system.drawing/texturebrush/resettransform/)() | Reset de eigenschap Transform hiervanTextureBrush bezwaar tegen identiteit. |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform)(float) | Roteert de lokale geometrische transformatie hiervanTextureBrush object met de opgegeven hoeveelheid. Deze methode voegt de rotatie toe aan de transformatie. |
-| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | Roteert de lokale geometrische transformatie hiervanTextureBrush object met de opgegeven hoeveelheid in de opgegeven volgorde. |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform)(float, float) | Schaalt de lokale geometrische transformatie hiervanTextureBrush object met de opgegeven hoeveelheden. Deze methode voegt de schaalmatrix toe aan de transformatie. |
-| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | Schaalt de lokale geometrische transformatie hiervanTextureBrush object door de opgegeven hoeveelheden in de opgegeven volgorde. |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform)(float, float) | Vertaalt de lokale geometrische transformatie hiervanTextureBrushobject door de gespecificeerde dimensies. Deze methode voegt de vertaling toe aan de transformatie. |
-| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | Vertaalt de lokale geometrische transformatie hiervanTextureBrush object door de opgegeven afmetingen in de opgegeven volgorde. |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform)(Matrix) | Vermenigvuldigt het Matrix-object dat de lokale geometrische transformatie van dit TextureBrush-object vertegenwoordigt met het opgegeven Matrix-object door het opgegeven Matrix-object voor te voegen. |
+| [MultiplyTransform](../../system.drawing/texturebrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | Vermenigvuldigt het Matrix-object dat de lokale geometrische transformatie van dit TextureBrush-object vertegenwoordigt met het opgegeven Matrix-object in de opgegeven volgorde. |
+| [ResetTransform](../../system.drawing/texturebrush/resettransform/)() | Stelt de Transform-eigenschap van dit TextureBrush-object in op de identiteit. |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform)(float) | Roteert de lokale geometrische transformatie van dit TextureBrush-object met de opgegeven hoeveelheid. Deze methode voegt de rotatie voor de transformatie toe. |
+| [RotateTransform](../../system.drawing/texturebrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | Roteert de lokale geometrische transformatie van dit TextureBrush-object met de opgegeven hoeveelheid in de opgegeven volgorde. |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform)(float, float) | Schaalt de lokale geometrische transformatie van dit TextureBrush-object met de opgegeven hoeveelheden. Deze methode voegt de schaalmatrix voor de transformatie toe. |
+| [ScaleTransform](../../system.drawing/texturebrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | Schaalt de lokale geometrische transformatie van dit TextureBrush-object met de opgegeven hoeveelheden in de opgegeven volgorde. |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform)(float, float) | Verschuift de lokale geometrische transformatie van dit TextureBrush-object met de opgegeven afmetingen. Deze methode voegt de translatie voor de transformatie toe. |
+| [TranslateTransform](../../system.drawing/texturebrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | Verschuift de lokale geometrische transformatie van dit TextureBrush-object met de opgegeven afmetingen in de opgegeven volgorde. |
 
 ### Zie ook
 
 * class [Brush](../brush/)
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

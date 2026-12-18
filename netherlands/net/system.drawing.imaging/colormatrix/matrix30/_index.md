@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Matrix30
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorMatrix eigendom. Haalt of zet het element op de derde rij en 0 nul kolom hiervanColorMatrix .
+title: "ColorMatrix.Matrix30"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorMatrix-eigenschap. Haalt het element op of stelt het in op de derde rij en 0e kolom van deze ColorMatrix"
 type: docs
 weight: 180
 url: /nl/net/system.drawing.imaging/colormatrix/matrix30/
 ---
 ## ColorMatrix.Matrix30 property
 
-Haalt of zet het element op de derde rij en 0 (nul) kolom hiervanColorMatrix .
+Haalt op of stelt het element in op de derde rij en 0 (nul) kolom van deze ColorMatrix.
 
 ```csharp
 public float Matrix30 { get; set; }
@@ -17,7 +17,7 @@ public float Matrix30 { get; set; }
 ### Zie ook
 
 * class [ColorMatrix](../)
-* naamruimte [System.Drawing.Imaging](../../colormatrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: MetafileHeader.IsDisplay
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetafileHeader methode. Retourneert een waarde die aangeeft of de gekoppeldeMetafile is apparaatafhankelijk.
+title: "MetafileHeader.IsDisplay"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetafileHeader-methode. Retourneert een waarde die aangeeft of de bijbehorende Metafile apparaatafhankelijk is"
 type: docs
 weight: 110
 url: /nl/net/system.drawing.imaging/metafileheader/isdisplay/
 ---
 ## MetafileHeader.IsDisplay method
 
-Retourneert een waarde die aangeeft of de gekoppelde[`Metafile`](../../metafile/) is apparaatafhankelijk.
+Retourneert een waarde die aangeeft of de bijbehorende [`Metafile`](../../metafile/) apparaatafhankelijk is.
 
 ```csharp
 public bool IsDisplay()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-True als de geassocieerde[`Metafile`](../../metafile/) is apparaatafhankelijk; anders, vals.
+True als de bijbehorende [`Metafile`](../../metafile/) apparaatafhankelijk is; anders false.
 
 ### Zie ook
 
 * class [MetafileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metafileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

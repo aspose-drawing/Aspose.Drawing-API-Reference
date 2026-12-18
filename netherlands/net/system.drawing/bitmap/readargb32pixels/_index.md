@@ -1,14 +1,14 @@
 ---
-title: Bitmap.ReadArgb32Pixels
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap methode. Leest bitmappixels in ARGB32formaat in gegeven array.
+title: "Bitmap.ReadArgb32Pixels"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap-methode. Leest bitmappixels in ARGB32-formaat in de opgegeven array"
 type: docs
 weight: 150
 url: /nl/net/system.drawing/bitmap/readargb32pixels/
 ---
 ## Bitmap.ReadArgb32Pixels method
 
-Leest bitmappixels in ARGB32-formaat in gegeven array.
+Leest bitmappixels in ARGB32-indeling in een gegeven array.
 
 ```csharp
 public void ReadArgb32Pixels(int[] pixels)
@@ -16,12 +16,12 @@ public void ReadArgb32Pixels(int[] pixels)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pixels | Int32[] | Array om bitmappixels te plaatsen. Moet voldoende capaciteit hebben. |
+| pixels | Int32[] | Array om bitmappixels in te plaatsen. Moet voldoende capaciteit hebben. |
 
 ### Zie ook
 
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

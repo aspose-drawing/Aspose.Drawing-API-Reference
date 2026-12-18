@@ -1,14 +1,14 @@
 ---
-title: ColorTranslator.ToHtml
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorTranslator methode. Vertaalt het gespecificeerdeColor structuur naar een HTMLtekenreekskleurrepresentatie.
+title: "ColorTranslator.ToHtml"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorTranslator-methode. Zet de opgegeven Color-structuur om naar een HTML-tekenreekskleurrepresentatie."
 type: docs
 weight: 50
 url: /nl/net/system.drawing/colortranslator/tohtml/
 ---
 ## ColorTranslator.ToHtml method
 
-Vertaalt het gespecificeerdeColor structuur naar een HTML-tekenreekskleurrepresentatie.
+Converteert de opgegeven Color‑structuur naar een HTML‑tekenreekskleurrepresentatie.
 
 ```csharp
 public static string ToHtml(Color c)
@@ -16,17 +16,17 @@ public static string ToHtml(Color c)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| c | Color | DeColor structuur te vertalen. |
+| c | Color | De Color-structuur om te vertalen. |
 
-### Winstwaarde
+### Retourwaarde
 
-De tekenreeks die de HTML-kleur vertegenwoordigt.
+De tekenreeks die de HTML-kleur weergeeft.
 
 ### Zie ook
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* naamruimte [System.Drawing](../../colortranslator/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

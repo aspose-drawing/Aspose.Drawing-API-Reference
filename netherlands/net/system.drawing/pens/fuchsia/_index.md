@@ -1,28 +1,28 @@
 ---
-title: Pens.Fuchsia
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de fuchsiaPen .
+title: "Pens.Fuchsia"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de fuchsia Pen op"
 type: docs
 weight: 460
 url: /nl/net/system.drawing/pens/fuchsia/
 ---
 ## Pens.Fuchsia property
 
-Krijgt de fuchsiaPen .
+Haalt de fuchsia Pen op.
 
 ```csharp
 public static Pen Fuchsia { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De fuchsiaPen .
+De fuchsia Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

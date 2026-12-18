@@ -1,27 +1,27 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Metered methode. Krijgt de bestandsgrootte van het verbruik.
+title: "Metered.GetConsumptionQuantity"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Metered-methode. Haalt de bestandsgrootte van het verbruik op"
 type: docs
 weight: 50
 url: /nl/net/aspose.drawing/metered/getconsumptionquantity/
 ---
 ## Metered.GetConsumptionQuantity method
 
-Krijgt de bestandsgrootte van het verbruik.
+Haalt de bestandsgrootte van het verbruik op.
 
 ```csharp
 public static decimal GetConsumptionQuantity()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Retourneert verbruikshoeveelheid
 
 ### Zie ook
 
 * class [Metered](../)
-* naamruimte [Aspose.Drawing](../../metered/)
-* montage [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

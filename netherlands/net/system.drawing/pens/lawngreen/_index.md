@@ -1,28 +1,28 @@
 ---
-title: Pens.LawnGreen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Maakt het gazon groenPen .
+title: "Pens.LawnGreen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de gazon groen Pen op"
 type: docs
 weight: 620
 url: /nl/net/system.drawing/pens/lawngreen/
 ---
 ## Pens.LawnGreen property
 
-Maakt het gazon groenPen .
+Haalt de gazon groen Pen op.
 
 ```csharp
 public static Pen LawnGreen { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het gazon groenPen .
+De gazon groen Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

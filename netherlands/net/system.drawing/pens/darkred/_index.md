@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkRed
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het donkerroodPen .
+title: "Pens.DarkRed"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de donkerrode Pen terug"
 type: docs
 weight: 320
 url: /nl/net/system.drawing/pens/darkred/
 ---
 ## Pens.DarkRed property
 
-Krijgt het donkerroodPen .
+Haalt de donkerrode Pen.
 
 ```csharp
 public static Pen DarkRed { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het donkerroodPen .
+De donkerrode Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum DashStyle
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.DashStyle opsomming. Specificeert de stijl van stippellijnen getekend met eenPen object.
+title: "Enum DashStyle"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.DashStyle enum. Specificeert de stijl van gestreepte lijnen die getekend worden met een Pen-object"
 type: docs
 weight: 220
 url: /nl/net/system.drawing.drawing2d/dashstyle/
 ---
 ## DashStyle enumeration
 
-Specificeert de stijl van stippellijnen getekend met eenPen object.
+Specificeert de stijl van gestreepte lijnen die met een Pen‑object worden getekend.
 
 ```csharp
 public enum DashStyle
@@ -18,16 +18,16 @@ public enum DashStyle
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Solid | `0` | Specificeert een ononderbroken lijn. |
-| Dash | `1` | Specificeert een lijn bestaande uit streepjes. |
+| Solid | `0` | Specificeert een doorlopende lijn. |
+| Dash | `1` | Specificeert een lijn bestaande uit strepen. |
 | Dot | `2` | Specificeert een lijn bestaande uit punten. |
-| DashDot | `3` | Specificeert een lijn die bestaat uit een herhalend patroon van streep-punt. |
-| DashDotDot | `4` | Specificeert een lijn die bestaat uit een herhalend patroon van streepje-punt-punt. |
-| Custom | `5` | Specificeert een door de gebruiker gedefinieerde aangepaste streepjesstijl. |
+| DashDot | `3` | Specificeert een lijn bestaande uit een herhalend patroon van streep-punt. |
+| DashDotDot | `4` | Specificeert een lijn bestaande uit een herhalend patroon van streep-punt-punt. |
+| Custom | `5` | Specificeert een door de gebruiker gedefinieerde aangepaste streepstijl. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

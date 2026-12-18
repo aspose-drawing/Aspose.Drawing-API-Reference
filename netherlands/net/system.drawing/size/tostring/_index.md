@@ -1,27 +1,27 @@
 ---
-title: Size.ToString
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size methode. Converteert de attributen hiervanSize naar een voor mensen leesbare string.
+title: "Size.ToString"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-methode. Converteert de attributen van deze Size naar een menselijk leesbare tekenreeks"
 type: docs
 weight: 130
 url: /nl/net/system.drawing/size/tostring/
 ---
 ## Size.ToString method
 
-Converteert de attributen hiervan[`Size`](../) naar een voor mensen leesbare string.
+Converteert de attributen van deze [`Size`](../) naar een menselijk leesbare tekenreeks.
 
 ```csharp
 public override string ToString()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert een voor mensen leesbare presentatie van dit object..
+Deze methode retourneert een leesbare weergave van dit object.
 
 ### Zie ook
 
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

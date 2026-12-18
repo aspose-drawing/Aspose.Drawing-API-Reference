@@ -1,28 +1,28 @@
 ---
-title: Image.PhysicalDimension
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image eigendom. Krijgt de breedte en hoogte van deze afbeelding.
+title: "Image.PhysicalDimension"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image eigenschap. Haalt de breedte en hoogte van deze image op."
 type: docs
 weight: 90
 url: /nl/net/system.drawing/image/physicaldimension/
 ---
 ## Image.PhysicalDimension property
 
-Krijgt de breedte en hoogte van deze afbeelding.
+Haalt de breedte en hoogte van deze afbeelding op.
 
 ```csharp
 public SizeF PhysicalDimension { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-EENSizeF structuur die de breedte en hoogte hiervan weergeeftImage .
+Een SizeF‑structuur die de breedte en hoogte van deze Image vertegenwoordigt.
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

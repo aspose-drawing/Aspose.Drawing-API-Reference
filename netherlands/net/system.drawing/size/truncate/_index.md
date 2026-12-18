@@ -1,14 +1,14 @@
 ---
-title: Size.Truncate
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Size methode. Converteert het gespecificeerdeSizeF structuur aan eenSize structure door de waarden van deSizeF structuur naar de volgende lagere gehele waarden.
+title: "Size.Truncate"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Size-methode. Converteert de opgegeven SizeF-structuur naar een Size-structuur door de waarden van de SizeF-structuur af te kappen tot de eerstvolgende lagere gehele getallen."
 type: docs
 weight: 70
 url: /nl/net/system.drawing/size/truncate/
 ---
 ## Size.Truncate method
 
-Converteert het gespecificeerdeSizeF structuur aan eenSize structure door de waarden van deSizeF structuur naar de volgende lagere gehele waarden.
+Converteert de opgegeven SizeF‑structuur naar een Size‑structuur door de waarden van de SizeF‑structuur af te kappen op het eerstvolgende lagere gehele getal.
 
 ```csharp
 public static Size Truncate(SizeF value)
@@ -16,17 +16,17 @@ public static Size Truncate(SizeF value)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| value | SizeF | DeSizeF structuur om te zetten. |
+| value | SizeF | De SizeF-structuur om te converteren. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeSize structuur waarnaar deze methode converteert.
+De Size-structuur waarnaar deze methode converteert.
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* naamruimte [System.Drawing](../../size/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

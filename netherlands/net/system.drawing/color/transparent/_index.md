@@ -1,27 +1,27 @@
 ---
-title: Color.Transparent
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur.
+title: "Color.Transparent"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color eigenschap. Krijgt een systeemgedefinieerde kleur"
 type: docs
 weight: 1340
 url: /nl/net/system.drawing/color/transparent/
 ---
 ## Color.Transparent property
 
-Krijgt een door het systeem gedefinieerde kleur.
+Haalt een systeemgedefinieerde kleur op.
 
 ```csharp
 public static Color Transparent { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Matrix.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Matrix methode. Maakt een exacte kopie van deze Matrix.
+title: "Matrix.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Matrix-methode. Maakt een exacte kopie van deze Matrix."
 type: docs
 weight: 70
 url: /nl/net/system.drawing.drawing2d/matrix/clone/
@@ -14,14 +14,14 @@ Maakt een exacte kopie van deze Matrix.
 public Matrix Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De matrix die deze methode creëert.
+De Matrix die deze methode maakt.
 
 ### Zie ook
 
 * class [Matrix](../)
-* naamruimte [System.Drawing.Drawing2D](../../matrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

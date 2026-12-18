@@ -1,14 +1,14 @@
 ---
-title: SystemColors.WindowText
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de kleur is van de tekst in het clientgedeelte van een venster.
+title: "SystemColors.WindowText"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de kleur is van de tekst in het clientgebied van een venster"
 type: docs
 weight: 330
 url: /nl/net/system.drawing/systemcolors/windowtext/
 ---
 ## SystemColors.WindowText property
 
-Krijgt eenColor structuur die de kleur is van de tekst in het clientgedeelte van een venster.
+Haalt een Color-structuur op die de kleur van de tekst in het clientgebied van een venster is.
 
 ```csharp
 public static Color WindowText { get; }
@@ -18,7 +18,7 @@ public static Color WindowText { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

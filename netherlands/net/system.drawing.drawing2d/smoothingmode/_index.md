@@ -1,14 +1,14 @@
 ---
-title: Enum SmoothingMode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.SmoothingMode opsomming. Specificeert of vloeiend maken antialiasing wordt toegepast op lijnen en curven en de randen van gevulde gebieden.
+title: "Enum SmoothingMode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.SmoothingMode-enum. Specificeert of anti-aliasing gladstrijken wordt toegepast op lijnen en krommen en op de randen van gevulde gebieden."
 type: docs
-weight: 460
+weight: 450
 url: /nl/net/system.drawing.drawing2d/smoothingmode/
 ---
 ## SmoothingMode enumeration
 
-Specificeert of vloeiend maken (antialiasing) wordt toegepast op lijnen en curven en de randen van gevulde gebieden.
+Specificeert of smoothing (antialiasing) wordt toegepast op lijnen en krommen en op de randen van gevulde gebieden.
 
 ```csharp
 public enum SmoothingMode
@@ -19,15 +19,15 @@ public enum SmoothingMode
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
 | Invalid | `-1` | Specificeert een ongeldige modus. |
-| Default | `0` | Specificeert geen antialiasing. |
-| HighSpeed | `1` | Specificeert geen antialiasing. |
-| HighQuality | `2` | Specificeert rendering met anti-aliasing. |
-| None | `3` | Specificeert geen antialiasing. |
-| AntiAlias | `4` | Specificeert rendering met anti-aliasing. |
+| Default | `0` | Specificeert geen anti-aliasing. |
+| HighSpeed | `1` | Specificeert geen anti-aliasing. |
+| HighQuality | `2` | Specificeert anti-aliased weergave. |
+| None | `3` | Specificeert geen anti-aliasing. |
+| AntiAlias | `4` | Specificeert anti-aliased weergave. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

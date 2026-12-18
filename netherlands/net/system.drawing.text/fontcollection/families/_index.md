@@ -1,28 +1,28 @@
 ---
-title: FontCollection.Families
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontCollection eigendom. Krijgt de matrix vanFontFamily objecten die hiermee verband houdenFontCollection .
+title: "FontCollection.Families"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontCollection-eigenschap. Haalt de array van FontFamily-objecten op die bij deze FontCollection horen"
 type: docs
 weight: 10
 url: /nl/net/system.drawing.text/fontcollection/families/
 ---
 ## FontCollection.Families property
 
-Krijgt de matrix vanFontFamily objecten die hiermee verband houdenFontCollection .
+Krijgt de array van FontFamily‑objecten die aan deze FontCollection zijn gekoppeld.
 
 ```csharp
 public FontFamily[] Families { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een reeks vanFontFamily voorwerpen.
+Een array van FontFamily-objecten.
 
 ### Zie ook
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * class [FontCollection](../)
-* naamruimte [System.Drawing.Text](../../fontcollection/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../fontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

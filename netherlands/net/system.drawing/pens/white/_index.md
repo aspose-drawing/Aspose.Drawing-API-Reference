@@ -1,28 +1,28 @@
 ---
-title: Pens.White
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het witPen .
+title: "Pens.White"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de witte Pen op"
 type: docs
 weight: 1380
 url: /nl/net/system.drawing/pens/white/
 ---
 ## Pens.White property
 
-Krijgt het witPen .
+Haalt de wit Pen.
 
 ```csharp
 public static Pen White { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het witPen .
+De witte Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

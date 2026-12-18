@@ -1,14 +1,14 @@
 ---
-title: FrameDimension.Equals
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FrameDimension methode. Retourneert een waarde die aangeeft of het opgegeven object eenFrameDimension gelijk aan ditFrameDimension object.
+title: "FrameDimension.Equals"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FrameDimension-methode. Retourneert een waarde die aangeeft of het opgegeven object een FrameDimension-equivalent is aan dit FrameDimension-object"
 type: docs
 weight: 60
 url: /nl/net/system.drawing.imaging/framedimension/equals/
 ---
 ## FrameDimension.Equals method
 
-Retourneert een waarde die aangeeft of het opgegeven object eenFrameDimension gelijk aan ditFrameDimension object.
+Retourneert een waarde die aangeeft of het opgegeven object een FrameDimension-equivalent is aan dit FrameDimension-object.
 
 ```csharp
 public override bool Equals(object o)
@@ -18,14 +18,14 @@ public override bool Equals(object o)
 | --- | --- | --- |
 | o | Object | Het object om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Retourneert waar als*o* is eenFrameDimension gelijk aan ditFrameDimension voorwerp; anders, vals.
+Retourneert true als *o* een FrameDimension-equivalent is aan dit FrameDimension-object; anders false.
 
 ### Zie ook
 
 * class [FrameDimension](../)
-* naamruimte [System.Drawing.Imaging](../../framedimension/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.op_Implicit
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Point methode. Converteert het gespecificeerdePoint structuur aan eenPointF structuur.
+title: "Point.op_Implicit"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Point-methode. Converteert de opgegeven Point-structuur naar een PointF-structuur"
 type: docs
 weight: 180
 url: /nl/net/system.drawing/point/op_implicit/
 ---
 ## Point Implicit operator
 
-Converteert het gespecificeerdePoint structuur aan eenPointF structuur.
+Converteert de opgegeven Point-structuur naar een PointF-structuur.
 
 ```csharp
 public static implicit operator PointF(Point p)
@@ -16,17 +16,17 @@ public static implicit operator PointF(Point p)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| p | Point | DePoint omgebouwd worden. |
+| p | Point | Het te converteren Point. |
 
-### Winstwaarde
+### Retourwaarde
 
-DePointF die voortvloeit uit de conversie.
+The PointF die voortkomt uit de conversie.
 
 ### Zie ook
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* naamruimte [System.Drawing](../../point/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

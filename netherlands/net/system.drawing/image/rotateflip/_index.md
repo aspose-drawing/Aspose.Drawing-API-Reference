@@ -1,14 +1,14 @@
 ---
-title: Image.RotateFlip
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Deze methode roteert spiegelt of roteert en draait deImage .
+title: "Image.RotateFlip"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image methode. Deze methode draait, spiegelt of draait en spiegelt de Image."
 type: docs
 weight: 250
 url: /nl/net/system.drawing/image/rotateflip/
 ---
 ## Image.RotateFlip method
 
-Deze methode roteert, spiegelt, of roteert en draait deImage .
+Deze methode roteert, spiegelt of roteert en spiegelt de Image.
 
 ```csharp
 public abstract void RotateFlip(RotateFlipType rotateFlipType)
@@ -16,13 +16,13 @@ public abstract void RotateFlip(RotateFlipType rotateFlipType)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rotateFlipType | RotateFlipType | ARotateFlipType lid dat het type rotatie specificeert en spiegelt om op de afbeelding toe te passen. |
+| rotateFlipType | RotateFlipType | Een RotateFlipType lid dat het type rotatie en spiegeling specificeert dat op de image moet worden toegepast. |
 
 ### Zie ook
 
 * enum [RotateFlipType](../../rotatefliptype/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

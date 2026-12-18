@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.PathData
-second_title: Aspose.Drawing voor .NET API-referentie
-description: GraphicsPath eigendom. Krijgt eenPathData die hiervoor arrays van punten en typen inkapseltGraphicsPath
+title: "GraphicsPath.PathData"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "GraphicsPath-eigenschap. Haalt een PathData op die arrays van punten en typen voor deze GraphicsPath omvat."
 type: docs
 weight: 30
 url: /nl/net/system.drawing.drawing2d/graphicspath/pathdata/
 ---
 ## GraphicsPath.PathData property
 
-Krijgt eenPathData die hiervoor arrays van punten en typen inkapseltGraphicsPath
+Haalt een PathData op die arrays van punten en types voor deze GraphicsPath omvat.
 
 ```csharp
 public PathData PathData { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EENPathDatadie arrays inkapselt voor zowel de punten als de typen hiervoorGraphicsPath .
+Een PathData die arrays voor zowel de punten als de typen voor deze GraphicsPath omvat.
 
 ### Zie ook
 
 * class [PathData](../../pathdata/)
 * class [GraphicsPath](../)
-* naamruimte [System.Drawing.Drawing2D](../../graphicspath/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

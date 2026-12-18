@@ -1,28 +1,28 @@
 ---
-title: Bitmap.PropertyItems
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap eigendom. Haalt alle eigendomsitems stukjes metadata op die hierin zijn opgeslagenImage .
+title: "Bitmap.PropertyItems"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap-eigenschap. Haalt alle eigenschapselementen (metadata) op die in deze afbeelding zijn opgeslagen"
 type: docs
 weight: 70
 url: /nl/net/system.drawing/bitmap/propertyitems/
 ---
 ## Bitmap.PropertyItems property
 
-Haalt alle eigendomsitems (stukjes metadata) op die hierin zijn opgeslagenImage .
+Haalt alle eigenschapselementen (onderdelen van metadata) op die in deze Image zijn opgeslagen.
 
 ```csharp
 public override PropertyItem[] PropertyItems { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een reeks van[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) objecten, één voor elk eigenschapsitem dat is opgeslagen in de afbeelding.
+Een array van [`PropertyItem`](../../../system.drawing.imaging/propertyitem/) objecten, één voor elk property-item dat in de afbeelding is opgeslagen.
 
 ### Zie ook
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: PrinterSettings.FromPage
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PrinterSettings eigendom. Haalt het paginanummer op van de eerste af te drukken pagina.
+title: "PrinterSettings.FromPage"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PrinterSettings-eigenschap. Haalt het paginanummer op van de eerste pagina die moet worden afgedrukt"
 type: docs
 weight: 30
 url: /nl/net/system.drawing.printing/printersettings/frompage/
 ---
 ## PrinterSettings.FromPage property
 
-Haalt het paginanummer op van de eerste af te drukken pagina.
+Haalt het paginanummer op van de eerste pagina die moet worden afgedrukt.
 
 ```csharp
 public static int FromPage { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Het paginanummer van de eerste pagina die moet worden afgedrukt.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
-| ArgumentException | De`FromPage` de waarde van het onroerend goed is kleiner dan nul. |
+| ArgumentException | De waarde van de `FromPage`-eigenschap is kleiner dan nul. |
 
 ### Zie ook
 
 * class [PrinterSettings](../)
-* naamruimte [System.Drawing.Printing](../../printersettings/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

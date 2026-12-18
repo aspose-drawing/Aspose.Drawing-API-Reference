@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkMagenta
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het donkere magentaPen .
+title: "Pens.DarkMagenta"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de donker magenta Pen op"
 type: docs
 weight: 280
 url: /nl/net/system.drawing/pens/darkmagenta/
 ---
 ## Pens.DarkMagenta property
 
-Krijgt het donkere magentaPen .
+Haalt de donkermagenta Pen.
 
 ```csharp
 public static Pen DarkMagenta { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het donkere magentaPen .
+De donker magenta Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

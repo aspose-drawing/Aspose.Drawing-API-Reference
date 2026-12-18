@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.DpiX
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetafileHeader eigendom. Krijgt de horizontale resolutie in dots per inch van de bijbehorendeMetafile .
+title: "MetafileHeader.DpiX"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetafileHeader-eigenschap. Haalt de horizontale resolutie in dots per inch op van de gekoppelde Metafile."
 type: docs
 weight: 20
 url: /nl/net/system.drawing.imaging/metafileheader/dpix/
 ---
 ## MetafileHeader.DpiX property
 
-Krijgt de horizontale resolutie, in dots per inch, van de bijbehorende[`Metafile`](../../metafile/) .
+Haalt de horizontale resolutie, in dots per inch, van de gekoppelde [`Metafile`](../../metafile/) op.
 
 ```csharp
 public float DpiX { get; }
@@ -17,7 +17,7 @@ public float DpiX { get; }
 ### Zie ook
 
 * class [MetafileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metafileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Equals
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Test of obj eenRectanglestructuur met dezelfde locatie en grootte hiervanRectangle structuur.
+title: "Rectangle.Equals"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle-methode. Test of obj een Rectangle-structuur is met dezelfde locatie en grootte als deze Rectangle-structuur."
 type: docs
 weight: 220
 url: /nl/net/system.drawing/rectangle/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Test of obj eenRectanglestructuur met dezelfde locatie en grootte hiervanRectangle structuur.
+Test of obj een Rectangle-structuur is met dezelfde locatie en grootte als deze Rectangle-structuur.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | DeObject testen. |
+| obj | Object | Het Object om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als obj eenRectangle structuur en de bijbehorende X-, Y-, Breedte- en Hoogte-eigenschappen zijn gelijk aan de overeenkomstige eigenschappen hiervanRectangle structuur; anders,`vals` .
+Deze methode retourneert `true` als obj een Rectangle-structuur is en zijn X-, Y-, Width- en Height-eigenschappen gelijk zijn aan de overeenkomstige eigenschappen van deze Rectangle-structuur; anders `false`.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(Rectangle) {#equals}
 
-Test of andere[`Rectangle`](../) structuur heeft dezelfde locatie en grootte hiervan[`Rectangle`](../) structuur.
+Test of een andere [`Rectangle`](../)-structuur dezelfde locatie en grootte heeft als deze [`Rectangle`](../)-structuur.
 
 ```csharp
 public bool Equals(Rectangle other)
@@ -42,14 +42,14 @@ public bool Equals(Rectangle other)
 | --- | --- | --- |
 | other | Rectangle | Andere rechthoek om te testen |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als anders[`Rectangle`](../) structuur en de bijbehorende X-, Y-, Breedte- en Hoogte-eigenschappen zijn gelijk aan de overeenkomstige eigenschappen hiervan[`Rectangle`](../) structuur; anders,`vals` .
+Deze methode retourneert `true` als een andere [`Rectangle`](../)-structuur en zijn X-, Y-, Width- en Height-eigenschappen gelijk zijn aan de overeenkomstige eigenschappen van deze [`Rectangle`](../)-structuur; anders `false`.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Peru
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de peruPen .
+title: "Pens.Peru"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de Peru Pen op"
 type: docs
 weight: 1090
 url: /nl/net/system.drawing/pens/peru/
 ---
 ## Pens.Peru property
 
-Krijgt de peruPen .
+Haalt de peru Pen.
 
 ```csharp
 public static Pen Peru { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De peruPen .
+De Peru Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

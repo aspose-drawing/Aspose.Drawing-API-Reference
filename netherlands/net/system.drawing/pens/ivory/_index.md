@@ -1,28 +1,28 @@
 ---
-title: Pens.Ivory
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het ivoorPen .
+title: "Pens.Ivory"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de ivoor Pen op"
 type: docs
 weight: 580
 url: /nl/net/system.drawing/pens/ivory/
 ---
 ## Pens.Ivory property
 
-Krijgt het ivoorPen .
+Haalt de ivoor Pen op.
 
 ```csharp
 public static Pen Ivory { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het ivoorPen .
+De ivoor Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

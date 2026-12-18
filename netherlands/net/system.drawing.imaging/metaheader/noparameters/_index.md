@@ -1,14 +1,14 @@
 ---
-title: MetaHeader.NoParameters
-second_title: Aspose.Drawing voor .NET API-referentie
-description: MetaHeader eigendom. Haalt of stelt het maximum aantal parameters in deMetafile voorwerp. Niet gebruikt. Retourneert altijd 0.
+title: "MetaHeader.NoParameters"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "MetaHeader property. Haalt op of stelt het maximale aantal parameters in het Metafile-object in. Niet gebruikt. Geeft altijd 0 terug"
 type: docs
 weight: 50
 url: /nl/net/system.drawing.imaging/metaheader/noparameters/
 ---
 ## MetaHeader.NoParameters property
 
-Haalt of stelt het maximum aantal parameters in de[`Metafile`](../../metafile/) voorwerp. Niet gebruikt. Retourneert altijd 0.
+Haalt op of stelt het maximale aantal parameters in het [`Metafile`](../../metafile/) object in. Niet gebruikt. Geeft altijd 0 terug.
 
 ```csharp
 public short NoParameters { get; set; }
@@ -17,7 +17,7 @@ public short NoParameters { get; set; }
 ### Zie ook
 
 * class [MetaHeader](../)
-* naamruimte [System.Drawing.Imaging](../../metaheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metaheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Color.FromKnownColor
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color methode. Creëert eenColor structuur van de opgegeven vooraf gedefinieerde kleur.
+title: "Color.FromKnownColor"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-methode. Maakt een Color-structuur aan vanuit de opgegeven vooraf gedefinieerde kleur"
 type: docs
 weight: 1440
 url: /nl/net/system.drawing/color/fromknowncolor/
 ---
 ## Color.FromKnownColor method
 
-Creëert eenColor structuur van de opgegeven vooraf gedefinieerde kleur.
+Maakt een Color-structuur aan van de opgegeven vooraf gedefinieerde kleur.
 
 ```csharp
 public static Color FromKnownColor(KnownColor color)
@@ -16,17 +16,17 @@ public static Color FromKnownColor(KnownColor color)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| color | KnownColor | Een onderdeel van deKnownColor opsomming. |
+| kleur | KnownColor | Een element van de KnownColor-enumeratie. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeColor die deze methode creëert.
+De Color die deze methode maakt.
 
 ### Zie ook
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

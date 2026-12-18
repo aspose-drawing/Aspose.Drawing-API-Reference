@@ -1,14 +1,14 @@
 ---
-title: Region.MakeEmpty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Initialiseert ditRegion naar een leeg interieur.
+title: "Region.MakeEmpty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Initialiseert deze Region tot een lege binnenkant"
 type: docs
 weight: 140
 url: /nl/net/system.drawing/region/makeempty/
 ---
 ## Region.MakeEmpty method
 
-Initialiseert ditRegion naar een leeg interieur.
+Initialiseert dit Region naar een lege binnenkant.
 
 ```csharp
 public void MakeEmpty()
@@ -17,7 +17,7 @@ public void MakeEmpty()
 ### Zie ook
 
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

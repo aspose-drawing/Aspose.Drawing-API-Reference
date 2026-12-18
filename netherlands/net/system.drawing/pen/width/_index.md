@@ -1,14 +1,14 @@
 ---
-title: Pen.Width
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Hiermee wordt de breedte van deze pen opgehaald of ingesteld in eenheden van het grafische object dat wordt gebruikt voor tekenen.
+title: "Pen.Width"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt op of stelt de breedte van deze Pen in in eenheden van het Graphics-object dat voor tekenen wordt gebruikt"
 type: docs
 weight: 180
 url: /nl/net/system.drawing/pen/width/
 ---
 ## Pen.Width property
 
-Hiermee wordt de breedte van deze pen opgehaald of ingesteld, in eenheden van het grafische object dat wordt gebruikt voor tekenen.
+Haalt de breedte op of stelt deze in van deze Pen, in eenheden van het Graphics-object dat wordt gebruikt voor tekenen.
 
 ```csharp
 public float Width { get; set; }
@@ -17,7 +17,7 @@ public float Width { get; set; }
 ### Zie ook
 
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

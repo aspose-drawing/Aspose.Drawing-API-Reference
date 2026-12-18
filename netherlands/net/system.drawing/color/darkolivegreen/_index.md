@@ -1,27 +1,27 @@
 ---
-title: Color.DarkOliveGreen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF556B2F.
+title: "Color.DarkOliveGreen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF556B2F"
 type: docs
 weight: 290
 url: /nl/net/system.drawing/color/darkolivegreen/
 ---
 ## Color.DarkOliveGreen property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF556B2F.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF556B2F.
 
 ```csharp
 public static Color DarkOliveGreen { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

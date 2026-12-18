@@ -1,28 +1,28 @@
 ---
-title: Pens.PaleVioletRed
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het bleek violetroodPen .
+title: "Pens.PaleVioletRed"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de pale violet red Pen op"
 type: docs
 weight: 1060
 url: /nl/net/system.drawing/pens/palevioletred/
 ---
 ## Pens.PaleVioletRed property
 
-Krijgt het bleek violetroodPen .
+Haalt de bleek violetrood Pen.
 
 ```csharp
 public static Pen PaleVioletRed { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het bleek violetroodPen .
+De pale violet red Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

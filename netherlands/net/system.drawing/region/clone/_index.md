@@ -1,27 +1,27 @@
 ---
-title: Region.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Maakt hiervan een exacte kopieRegion .
+title: "Region.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Maakt een exacte kopie van deze Region"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/region/clone/
 ---
 ## Region.Clone method
 
-Maakt hiervan een exacte kopieRegion .
+Maakt een exacte kopie van deze Region.
 
 ```csharp
 public Region Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-DeRegion die deze methode creëert.
+De Region die deze methode maakt.
 
 ### Zie ook
 
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

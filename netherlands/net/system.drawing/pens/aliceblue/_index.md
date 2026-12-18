@@ -1,28 +1,28 @@
 ---
-title: Pens.AliceBlue
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het aliceblauwPen .
+title: "Pens.AliceBlue"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de alice blue Pen op"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/pens/aliceblue/
 ---
 ## Pens.AliceBlue property
 
-Krijgt het alice-blauwPen .
+Haalt de alice blue Pen op.
 
 ```csharp
 public static Pen AliceBlue { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het alice-blauwPen .
+De alice blue Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

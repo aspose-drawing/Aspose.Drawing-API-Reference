@@ -1,14 +1,14 @@
 ---
-title: Graphics.AddMetafileComment
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Voegt een opmerking toe aan de huidigeMetafile .
+title: "Graphics.AddMetafileComment"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Voegt een opmerking toe aan het huidige Metafile."
 type: docs
 weight: 210
 url: /nl/net/system.drawing/graphics/addmetafilecomment/
 ---
 ## Graphics.AddMetafileComment method
 
-Voegt een opmerking toe aan de huidigeMetafile .
+Voegt een opmerking toe aan de huidige Metafile.
 
 ```csharp
 public void AddMetafileComment(byte[] data)
@@ -21,7 +21,7 @@ public void AddMetafileComment(byte[] data)
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

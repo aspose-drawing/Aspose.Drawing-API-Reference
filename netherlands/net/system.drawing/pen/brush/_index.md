@@ -1,14 +1,14 @@
 ---
-title: Pen.Brush
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Haalt of stelt het penseel in dat de kenmerken hiervan bepaaltPen .
+title: "Pen.Brush"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt op of stelt de Brush in die de attributen van deze Pen bepaalt"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/pen/brush/
 ---
 ## Pen.Brush property
 
-Haalt of stelt het penseel in dat de kenmerken hiervan bepaaltPen .
+Haalt op of stelt de Brush in die de attributen van deze Pen bepaalt.
 
 ```csharp
 public Brush Brush { get; set; }
@@ -18,7 +18,7 @@ public Brush Brush { get; set; }
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

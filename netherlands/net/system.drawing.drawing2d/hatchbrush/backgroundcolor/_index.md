@@ -1,14 +1,14 @@
 ---
-title: HatchBrush.BackgroundColor
-second_title: Aspose.Drawing voor .NET API-referentie
-description: HatchBrush eigendom. Krijgt de kleur van spaties tussen de arceerlijnen die hierdoor worden getekendHatchBrush object.
+title: "HatchBrush.BackgroundColor"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "HatchBrush eigenschap. Haalt de kleur op van de ruimtes tussen de hatchlijnen die door dit HatchBrush-object worden getekend."
 type: docs
 weight: 20
 url: /nl/net/system.drawing.drawing2d/hatchbrush/backgroundcolor/
 ---
 ## HatchBrush.BackgroundColor property
 
-Krijgt de kleur van spaties tussen de arceerlijnen die hierdoor worden getekendHatchBrush object.
+Haalt de kleur op van de ruimtes tussen de hatchlijnen die door dit HatchBrush-object worden getekend.
 
 ```csharp
 public Color BackgroundColor { get; }
@@ -18,7 +18,7 @@ public Color BackgroundColor { get; }
 
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../hatchbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

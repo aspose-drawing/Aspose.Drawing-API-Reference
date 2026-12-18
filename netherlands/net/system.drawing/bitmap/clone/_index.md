@@ -1,14 +1,14 @@
 ---
-title: Bitmap.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap methode. Maakt een kopie van de sectie hiervanBitmap gedefinieerd doorRectangle structure en met een opgegevenPixelFormat opsomming.
+title: "Bitmap.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap‑methode. Maakt een kopie van het gedeelte van deze Bitmap dat wordt gedefinieerd door de Rectangle‑structuur en met een opgegeven PixelFormat‑enumeratie."
 type: docs
 weight: 100
 url: /nl/net/system.drawing/bitmap/clone/
 ---
 ## Clone(Rectangle, PixelFormat) {#clone}
 
-Maakt een kopie van de sectie hiervanBitmap gedefinieerd doorRectangle structure en met een opgegevenPixelFormat opsomming.
+Maakt een kopie van het gedeelte van deze Bitmap gedefinieerd door de Rectangle-structuur en met een opgegeven PixelFormat-enumeratie.
 
 ```csharp
 public Bitmap Clone(Rectangle rect, PixelFormat format)
@@ -16,26 +16,26 @@ public Bitmap Clone(Rectangle rect, PixelFormat format)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Rectangle | Definieert het gedeelte hiervanBitmap kopiëren. Coördinaten zijn relatief ten opzichte hiervanBitmap. |
-| format | PixelFormat | Specificeert dePixelFormat opsomming voor de bestemming Bitmap. |
+| rect | Rectangle | Definieert het gedeelte van deze Bitmap dat gekopieerd moet worden. Coördinaten zijn relatief ten opzichte van deze Bitmap. |
+| format | PixelFormat | Specificeert de PixelFormat‑enumeratie voor de bestemmings‑Bitmap. |
 
-### Winstwaarde
+### Retourwaarde
 
-De nieuweBitmap die deze methode creëert.
+De nieuwe Bitmap die deze methode maakt.
 
 ### Zie ook
 
 * struct [Rectangle](../../rectangle/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Clone(RectangleF, PixelFormat) {#clone_1}
 
-Maakt een kopie van de sectie hiervanBitmap gedefinieerd met een opgegevenPixelFormat opsomming.
+Maakt een kopie van het gedeelte van deze Bitmap gedefinieerd met een opgegeven PixelFormat-enumeratie.
 
 ```csharp
 public Bitmap Clone(RectangleF rect, PixelFormat format)
@@ -43,26 +43,26 @@ public Bitmap Clone(RectangleF rect, PixelFormat format)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | RectangleF | Definieert het gedeelte hiervanBitmap kopiëren. |
-| format | PixelFormat | Specificeert dePixelFormat opsomming voor de bestemmingBitmap. |
+| rect | RectangleF | Definieert het gedeelte van deze Bitmap dat gekopieerd moet worden. |
+| format | PixelFormat | Specificeert de PixelFormat‑enumeratie voor de bestemmings‑Bitmap. |
 
-### Winstwaarde
+### Retourwaarde
 
-DeBitmap die deze methode creëert.
+De Bitmap die deze methode maakt.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
-| OutOfMemoryException | *rect* buiten de grenzen van de bronbitmap valt. |
-| ArgumentException | De hoogte of breedte van*rect* is 0. |
+| OutOfMemoryException | *rect* bevindt zich buiten de grenzen van de bronbitmap. |
+| ArgumentException | De hoogte of breedte van *rect* is 0. |
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

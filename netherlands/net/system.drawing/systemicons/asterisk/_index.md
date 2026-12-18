@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Asterisk
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemIcons eigendom. Krijgt eenIcon object dat het systeemsterretje bevat WIN32 IDI_ASTERISK.
+title: "SystemIcons.Asterisk"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemIcons eigenschap. Haalt een Icon-object op dat het systeem‑asterisk‑icoon bevat WIN32 IDI_ASTERISK"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/systemicons/asterisk/
 ---
 ## SystemIcons.Asterisk property
 
-Krijgt eenIcon object dat het systeemsterretje bevat (WIN32: IDI_ASTERISK).
+Haalt een Icon-object op dat het systeem-asterisk-pictogram bevat (WIN32: IDI_ASTERISK).
 
 ```csharp
 public static Icon Asterisk { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EenIcon object dat het systeemsterretje bevat.
+Een Icon-object dat het systeem‑asterisk‑icoon bevat.
 
 ### Zie ook
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* naamruimte [System.Drawing](../../systemicons/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

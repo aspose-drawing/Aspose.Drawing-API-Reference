@@ -1,28 +1,28 @@
 ---
-title: Icon.Size
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Icon eigendom. Krijgt de grootte hiervanIcon .
+title: "Icon.Size"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Icon-eigenschap. Haalt de grootte van dit Icon op"
 type: docs
 weight: 60
 url: /nl/net/system.drawing/icon/size/
 ---
 ## Icon.Size property
 
-Krijgt de grootte hiervanIcon .
+Haalt de grootte op van dit Icon.
 
 ```csharp
 public Size Size { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EENSize structuur die de breedte en hoogte hiervan specificeertIcon .
+Een Size-structuur die de breedte en hoogte van dit Icon specificeert.
 
 ### Zie ook
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* naamruimte [System.Drawing](../../icon/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

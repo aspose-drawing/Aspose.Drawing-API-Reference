@@ -1,14 +1,14 @@
 ---
-title: Color.op_Inequality
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color methode. Test of er twee zijn opgegevenColor structuren zijn anders.
+title: "Color.op_Inequality"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-methode. Test of twee opgegeven Kleur-structuren verschillend zijn"
 type: docs
 weight: 1640
 url: /nl/net/system.drawing/color/op_inequality/
 ---
 ## Color Inequality operator
 
-Test of er twee zijn opgegevenColor structuren zijn anders.
+Test of twee opgegeven Color-structuren verschillend zijn.
 
 ```csharp
 public static bool operator !=(Color left, Color right)
@@ -16,17 +16,17 @@ public static bool operator !=(Color left, Color right)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Color | DeColor dat is links van de ongelijkheidsoperator. |
-| right | Color | DeColor dat is rechts van de ongelijkheidsoperator. |
+| links | Color | De Kleur die links van de ongelijkheidsoperator staat. |
+| rechts | Color | De Kleur die rechts van de ongelijkheidsoperator staat. |
 
-### Winstwaarde
+### Retourwaarde
 
-`WAAR` als de tweeColor structuren zijn anders; anders,`vals` .
+`true` als de twee Kleur-structuren verschillend zijn; anders `false`.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

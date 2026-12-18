@@ -1,28 +1,28 @@
 ---
-title: Brushes.Green
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Brushes eigendom. Krijgt een door het systeem gedefinieerdBrush voorwerp.
+title: "Brushes.Groen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Brushes‑eigenschap. Haalt een systeem‑gedefinieerde Brush‑object op"
 type: docs
 weight: 520
 url: /nl/net/system.drawing/brushes/green/
 ---
 ## Brushes.Green property
 
-Krijgt een door het systeem gedefinieerd[`Brush`](../../brush/) voorwerp.
+Haalt een systeem‑gedefinieerd [`Brush`](../../brush/)-object op.
 
 ```csharp
 public static Brush Green { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-A[`Brush`](../../brush/) object ingesteld op een door het systeem gedefinieerde kleur.
+Een [`Brush`](../../brush/)-object ingesteld op een systeem‑gedefinieerde kleur.
 
 ### Zie ook
 
 * class [Brush](../../brush/)
 * class [Brushes](../)
-* naamruimte [System.Drawing](../../brushes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brushes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Brush.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Brush methode. Wanneer overschreven in een afgeleide klasse wordt hiervan een exacte kopie gemaaktBrush .
+title: "Brush.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Brush-methode. Wanneer overschreven in een afgeleide klasse maakt een exacte kopie van deze Brush"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/brush/clone/
 ---
 ## Brush.Clone method
 
-Wanneer overschreven in een afgeleide klasse, wordt hiervan een exacte kopie gemaaktBrush .
+Wanneer overschreven in een afgeleide klasse, maakt een exacte kopie van deze Brush.
 
 ```csharp
 public abstract object Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De nieuweBrush die deze methode creëert.
+De nieuwe Brush die deze methode maakt.
 
 ### Zie ook
 
 * class [Brush](../)
-* naamruimte [System.Drawing](../../brush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../brush/)
+* assembly [Aspose.Drawing](../../../)
 
 

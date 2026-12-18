@@ -1,14 +1,14 @@
 ---
-title: PointF.Empty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PointF veld. Vertegenwoordigt een nieuw exemplaar van hetPointF klasse met nietgeïnitialiseerde lidgegevens.
+title: "PointF.Empty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PointF veld. Vertegenwoordigt een nieuw exemplaar van de PointF-klasse met lidgegevens die niet geïnitialiseerd zijn"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/pointf/empty/
 ---
 ## PointF.Empty field
 
-Vertegenwoordigt een nieuw exemplaar van hetPointF klasse met niet-geïnitialiseerde lidgegevens.
+Stelt een nieuw exemplaar van de PointF-klasse voor met lidgegevens die niet zijn geïnitialiseerd.
 
 ```csharp
 public static readonly PointF Empty;
@@ -17,7 +17,7 @@ public static readonly PointF Empty;
 ### Zie ook
 
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

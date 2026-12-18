@@ -1,14 +1,14 @@
 ---
-title: SystemFonts.MenuFont
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemFonts eigendom. Krijgt eenFont dat wordt gebruikt voor menus.
+title: "SystemFonts.MenuFont"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemFonts-eigenschap. Haalt een lettertype op dat wordt gebruikt voor menu's"
 type: docs
 weight: 50
 url: /nl/net/system.drawing/systemfonts/menufont/
 ---
 ## SystemFonts.MenuFont property
 
-Krijgt eenFont dat wordt gebruikt voor menu's.
+Haalt een Font op die wordt gebruikt voor menu's.
 
 ```csharp
 public static Font MenuFont { get; }
@@ -18,7 +18,7 @@ public static Font MenuFont { get; }
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* naamruimte [System.Drawing](../../systemfonts/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

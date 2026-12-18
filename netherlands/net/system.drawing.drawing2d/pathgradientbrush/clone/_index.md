@@ -1,27 +1,27 @@
 ---
-title: PathGradientBrush.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PathGradientBrush methode. Maakt hiervan een exacte kopiePathGradientBrush .
+title: "PathGradientBrush.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PathGradientBrush-methode. Maakt een exacte kopie van deze PathGradientBrush."
 type: docs
 weight: 110
 url: /nl/net/system.drawing.drawing2d/pathgradientbrush/clone/
 ---
 ## PathGradientBrush.Clone method
 
-Maakt hiervan een exacte kopiePathGradientBrush .
+Maakt een exacte kopie van deze PathGradientBrush.
 
 ```csharp
 public override object Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-DePathGradientBrush deze methode creëert, gegoten als een object.
+De PathGradientBrush die deze methode maakt, gegoten als een object.
 
 ### Zie ook
 
 * class [PathGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

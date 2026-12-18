@@ -1,28 +1,28 @@
 ---
-title: Pens.RoyalBlue
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het koningsblauwPen .
+title: "Pens.RoyalBlue"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de koningsblauwe Pen terug"
 type: docs
 weight: 1160
 url: /nl/net/system.drawing/pens/royalblue/
 ---
 ## Pens.RoyalBlue property
 
-Krijgt het koningsblauwPen .
+Haalt de koningsblauw Pen.
 
 ```csharp
 public static Pen RoyalBlue { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het koningsblauwPen .
+De koningsblauwe Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

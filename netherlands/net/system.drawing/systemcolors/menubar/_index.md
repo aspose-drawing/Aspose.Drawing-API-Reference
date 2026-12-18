@@ -1,14 +1,14 @@
 ---
-title: SystemColors.MenuBar
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de kleur is van de achtergrond van een menubalk.
+title: "SystemColors.MenuBar"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de kleur van de achtergrond van een menubalk is."
 type: docs
 weight: 270
 url: /nl/net/system.drawing/systemcolors/menubar/
 ---
 ## SystemColors.MenuBar property
 
-Krijgt eenColor structuur die de kleur is van de achtergrond van een menubalk.
+Haalt een Color-structuur op die de kleur van de achtergrond van een menubalk is.
 
 ```csharp
 public static Color MenuBar { get; }
@@ -18,7 +18,7 @@ public static Color MenuBar { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

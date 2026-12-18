@@ -1,28 +1,28 @@
 ---
-title: Pens.Gold
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het goudPen .
+title: "Pens.Gold"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens property. Haalt de gouden Pen op"
 type: docs
 weight: 490
 url: /nl/net/system.drawing/pens/gold/
 ---
 ## Pens.Gold property
 
-Krijgt het goudPen .
+Haalt de goud Pen op.
 
 ```csharp
 public static Pen Gold { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het goudPen .
+De gouden Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

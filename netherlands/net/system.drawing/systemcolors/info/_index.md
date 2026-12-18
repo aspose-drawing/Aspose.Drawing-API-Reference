@@ -1,14 +1,14 @@
 ---
-title: SystemColors.Info
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de kleur heeft van de achtergrond van een ToolTip.
+title: "SystemColors.Info"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de kleur is van de achtergrond van een ToolTip"
 type: docs
 weight: 240
 url: /nl/net/system.drawing/systemcolors/info/
 ---
 ## SystemColors.Info property
 
-Krijgt eenColor structuur die de kleur heeft van de achtergrond van een ToolTip.
+Haalt een Color-structuur op die de kleur van de achtergrond van een ToolTip is.
 
 ```csharp
 public static Color Info { get; }
@@ -18,7 +18,7 @@ public static Color Info { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

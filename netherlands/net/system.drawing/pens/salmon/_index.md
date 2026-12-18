@@ -1,28 +1,28 @@
 ---
-title: Pens.Salmon
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de zalmPen .
+title: "Pens.Salmon"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de zalm Pen terug"
 type: docs
 weight: 1180
 url: /nl/net/system.drawing/pens/salmon/
 ---
 ## Pens.Salmon property
 
-Krijgt de zalmPen .
+Haalt de zalm Pen.
 
 ```csharp
 public static Pen Salmon { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De zalmPen .
+De zalm Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

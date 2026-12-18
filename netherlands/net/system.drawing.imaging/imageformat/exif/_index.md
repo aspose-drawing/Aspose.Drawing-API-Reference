@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Exif
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageFormat eigendom. Krijgt het Exchangeable Image File EXIF formaat.
+title: "ImageFormat.Exif"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageFormat eigenschap. Geeft het Exchangeable Image File EXIF-formaat terug"
 type: docs
 weight: 40
 url: /nl/net/system.drawing.imaging/imageformat/exif/
 ---
 ## ImageFormat.Exif property
 
-Krijgt het Exchangeable Image File (EXIF) formaat.
+Haalt het Exchangeable Image File (EXIF) formaat op.
 
 ```csharp
 public static ImageFormat Exif { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Exif { get; }
 ### Zie ook
 
 * class [ImageFormat](../)
-* naamruimte [System.Drawing.Imaging](../../imageformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

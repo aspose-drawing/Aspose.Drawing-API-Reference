@@ -1,28 +1,28 @@
 ---
-title: RectangleF.Size
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF eigendom. Haalt of stelt de grootte hiervan inRectangleF .
+title: "RectangleF.Size"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-eigenschap. Haalt de grootte op of stelt deze in voor deze RectangleF."
 type: docs
 weight: 130
 url: /nl/net/system.drawing/rectanglef/size/
 ---
 ## RectangleF.Size property
 
-Haalt of stelt de grootte hiervan inRectangleF .
+Haalt de grootte op of stelt deze in voor deze RectangleF.
 
 ```csharp
 public SizeF Size { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-ASizeFdat vertegenwoordigt de breedte en hoogte hiervanRectangleF structuur.
+Een SizeF die de breedte en hoogte van deze RectangleF-structuur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

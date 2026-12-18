@@ -1,14 +1,14 @@
 ---
-title: Enum PenAlignment
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.PenAlignment opsomming. Specificeert de uitlijning van eenPen object ten opzichte van de theoretische lijn met nulbreedte.
+title: "Enum PenAlignment"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.PenAlignment enum. Geeft de uitlijning van een Pen-object ten opzichte van de theoretische nulbreedtelijn aan."
 type: docs
-weight: 420
+weight: 410
 url: /nl/net/system.drawing.drawing2d/penalignment/
 ---
 ## PenAlignment enumeration
 
-Specificeert de uitlijning van eenPen object ten opzichte van de theoretische lijn met nulbreedte.
+Specificeert de uitlijning van een Pen‑object ten opzichte van de theoretische, nulbreedtelijn.
 
 ```csharp
 public enum PenAlignment
@@ -18,15 +18,15 @@ public enum PenAlignment
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Center | `0` | Specificeert dat dePen object is gecentreerd over de theoretische lijn. |
-| Inset | `1` | Specificeert dat dePen bevindt zich aan de binnenkant van de theoretische lijn. |
-| Outset | `2` | Specificeert dePen bevindt zich aan de buitenkant van de theoretische lijn. |
-| Left | `3` | Specificeert dePen bevindt zich links van de theoretische lijn. |
-| Right | `4` | Specificeert dePenbevindt zich rechts van de theoretische lijn. |
+| Center | `0` | Geeft aan dat het Pen-object gecentreerd is over de theoretische lijn. |
+| Inset | `1` | Geeft aan dat de Pen zich aan de binnenkant van de theoretische lijn bevindt. |
+| Outset | `2` | Geeft aan dat de Pen zich aan de buitenkant van de theoretische lijn bevindt. |
+| Left | `3` | Geeft aan dat de Pen zich links van de theoretische lijn bevindt. |
+| Right | `4` | Geeft aan dat de Pen zich rechts van de theoretische lijn bevindt. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

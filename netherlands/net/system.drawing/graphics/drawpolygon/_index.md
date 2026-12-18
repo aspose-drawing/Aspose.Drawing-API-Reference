@@ -1,14 +1,14 @@
 ---
-title: Graphics.DrawPolygon
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Tekent een polygoon gedefinieerd door een array vanPoint structuren.
+title: "Graphics.DrawPolygon"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Tekent een veelhoek gedefinieerd door een array van Point-structuren."
 type: docs
 weight: 410
 url: /nl/net/system.drawing/graphics/drawpolygon/
 ---
 ## DrawPolygon(Pen, Point[]) {#drawpolygon_1}
 
-Tekent een polygoon gedefinieerd door een array vanPoint structuren.
+Tekent een polygoon gedefinieerd door een array van Point-structuren.
 
 ```csharp
 public void DrawPolygon(Pen pen, Point[] points)
@@ -16,22 +16,22 @@ public void DrawPolygon(Pen pen, Point[] points)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pen | Pen | Pen die de kleur, breedte en stijl van de polygoon bepaalt. |
-| points | Point[] | Reeks vanPoint structuren die de hoekpunten van de veelhoek vertegenwoordigen. |
+| pen | Pen | Pen die de kleur, breedte en stijl van de veelhoek bepaalt. |
+| punten | Point[] | Array van Point-structuren die de hoekpunten van de veelhoek vertegenwoordigen. |
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawPolygon(Pen, PointF[]) {#drawpolygon}
 
-Tekent een polygoon gedefinieerd door een reeks PointF-structuren.
+Tekent een polygoon gedefinieerd door een array van PointF-structuren.
 
 ```csharp
 public void DrawPolygon(Pen pen, PointF[] points)
@@ -39,15 +39,15 @@ public void DrawPolygon(Pen pen, PointF[] points)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pen | Pen | Pen die de kleur, breedte en stijl van de polygoon bepaalt. |
-| points | PointF[] | Array van PointF-structuren die de hoekpunten van de polygoon vertegenwoordigen. |
+| pen | Pen | Pen die de kleur, breedte en stijl van de veelhoek bepaalt. |
+| punten | PointF[] | Array van PointF-structuren die de hoekpunten van de veelhoek vertegenwoordigen. |
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

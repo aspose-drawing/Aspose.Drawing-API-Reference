@@ -1,28 +1,28 @@
 ---
-title: Pens.Magenta
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt magentaPen .
+title: "Pens.Magenta"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de magenta Pen op"
 type: docs
 weight: 800
 url: /nl/net/system.drawing/pens/magenta/
 ---
 ## Pens.Magenta property
 
-Krijgt magentaPen .
+Haalt de magenta Pen op.
 
 ```csharp
 public static Pen Magenta { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het magentaPen .
+De magenta Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

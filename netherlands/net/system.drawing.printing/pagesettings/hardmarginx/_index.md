@@ -1,27 +1,27 @@
 ---
-title: PageSettings.HardMarginX
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PageSettings eigendom. Krijgt de xcoördinaat in honderdsten van een inch van de harde marge aan de linkerkant van de pagina.
+title: "PageSettings.HardMarginX"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PageSettings-eigenschap. Haalt de x-coördinaat in honderdsten van een inch van de harde marge aan de linkerkant van de pagina op"
 type: docs
 weight: 30
 url: /nl/net/system.drawing.printing/pagesettings/hardmarginx/
 ---
 ## PageSettings.HardMarginX property
 
-Krijgt de x-coördinaat, in honderdsten van een inch, van de harde marge aan de linkerkant van de pagina.
+Haalt de x-coördinaat, in honderdsten van een inch, van de harde marge aan de linkerkant van de pagina op.
 
 ```csharp
 public float HardMarginX { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De x-coördinaat, in honderdsten van een inch, van de linker harde marge.
+De x-coördinaat, in honderdsten van een inch, van de linkerharde marge.
 
 ### Zie ook
 
 * class [PageSettings](../)
-* naamruimte [System.Drawing.Printing](../../pagesettings/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

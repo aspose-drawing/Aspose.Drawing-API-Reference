@@ -1,32 +1,32 @@
 ---
-title: Class PrintEventArgs
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Printing.PrintEventArgs klas. Levert gegevens voor deBeginPrint EnEndPrint evenementen.
+title: "Klasse PrintEventArgs"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Printing.PrintEventArgs klasse. Biedt gegevens voor de BeginPrint- en EndPrint‑gebeurtenissen."
 type: docs
-weight: 980
+weight: 940
 url: /nl/net/system.drawing.printing/printeventargs/
 ---
 ## PrintEventArgs class
 
-Levert gegevens voor deBeginPrint EnEndPrint evenementen.
+Levert gegevens voor de BeginPrint- en EndPrint‑gebeurtenissen.
 
 ```csharp
 public class PrintEventArgs
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PrintEventArgs](printeventargs/)() | De standaard constructeur. |
+| [PrintEventArgs](printeventargs/)() | De standaardconstructor. |
 
-### Opmerkingen
+## Opmerkingen
 
-Nog niet geimplementeerd.
+Nog niet geïmplementeerd.
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Printing](../../system.drawing.printing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

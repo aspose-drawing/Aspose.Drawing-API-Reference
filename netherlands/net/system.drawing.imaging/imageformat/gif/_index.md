@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Gif
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageFormat eigendom. Haalt de afbeeldingsindeling Graphics Interchange Format GIF op.
+title: "ImageFormat.Gif"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageFormat eigenschap. Geeft het Graphics Interchange Format GIF-afbeeldingsformaat terug"
 type: docs
 weight: 50
 url: /nl/net/system.drawing.imaging/imageformat/gif/
 ---
 ## ImageFormat.Gif property
 
-Haalt de afbeeldingsindeling Graphics Interchange Format (GIF) op.
+Haalt het Graphics Interchange Format (GIF)-afbeeldingsformaat op.
 
 ```csharp
 public static ImageFormat Gif { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Gif { get; }
 ### Zie ook
 
 * class [ImageFormat](../)
-* naamruimte [System.Drawing.Imaging](../../imageformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

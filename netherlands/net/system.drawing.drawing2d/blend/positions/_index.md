@@ -1,14 +1,14 @@
 ---
-title: Blend.Positions
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Blend eigendom. Hiermee wordt een reeks overvloeiposities voor het verloop opgehaald of ingesteld.
+title: "Blend.Positions"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Blend eigenschap. Haalt een array op of stelt deze in van blend-posities voor het kleurverloop"
 type: docs
 weight: 30
 url: /nl/net/system.drawing.drawing2d/blend/positions/
 ---
 ## Blend.Positions property
 
-Hiermee wordt een reeks overvloeiposities voor het verloop opgehaald of ingesteld.
+Haalt een array met blendposities op of stelt deze in voor de gradient.
 
 ```csharp
 public float[] Positions { get; set; }
@@ -17,7 +17,7 @@ public float[] Positions { get; set; }
 ### Zie ook
 
 * class [Blend](../)
-* naamruimte [System.Drawing.Drawing2D](../../blend/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../blend/)
+* assembly [Aspose.Drawing](../../../)
 
 

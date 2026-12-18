@@ -1,14 +1,14 @@
 ---
-title: SystemColors.ControlDarkDark
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SystemColors eigendom. Krijgt eenColor structuur die de donkere schaduwkleur is van een 3Delement.
+title: "SystemColors.ControlDarkDark"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SystemColors eigenschap. Haalt een Color-structuur op die de donkere schaduwkleur van een 3D-element is."
 type: docs
 weight: 100
 url: /nl/net/system.drawing/systemcolors/controldarkdark/
 ---
 ## SystemColors.ControlDarkDark property
 
-Krijgt eenColor structuur die de donkere schaduwkleur is van een 3D-element.
+Haalt een Color-structuur op die de donkere schaduwkleur van een 3‑D‑element is.
 
 ```csharp
 public static Color ControlDarkDark { get; }
@@ -18,7 +18,7 @@ public static Color ControlDarkDark { get; }
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* naamruimte [System.Drawing](../../systemcolors/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

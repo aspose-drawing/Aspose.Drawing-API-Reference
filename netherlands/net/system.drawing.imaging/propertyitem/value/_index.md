@@ -1,27 +1,27 @@
 ---
-title: PropertyItem.Value
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PropertyItem eigendom. Haalt de waarde van het eigenschapsitem op of stelt deze in.
+title: "PropertyItem.Value"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PropertyItem-eigenschap. Haalt de waarde van het property-item op of stelt deze in."
 type: docs
 weight: 40
 url: /nl/net/system.drawing.imaging/propertyitem/value/
 ---
 ## PropertyItem.Value property
 
-Haalt de waarde van het eigenschapsitem op of stelt deze in.
+Haalt de waarde van het eigenschap‑item op of stelt deze in.
 
 ```csharp
 public byte[] Value { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een byte-array die de waarde vertegenwoordigt van de eigenschap itemю
+Een byte-array die de waarde van het property-item vertegenwoordigtю
 
 ### Zie ook
 
 * class [PropertyItem](../)
-* naamruimte [System.Drawing.Imaging](../../propertyitem/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

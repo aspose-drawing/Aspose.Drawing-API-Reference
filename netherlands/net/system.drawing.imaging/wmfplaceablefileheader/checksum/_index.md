@@ -1,27 +1,27 @@
 ---
-title: WmfPlaceableFileHeader.Checksum
-second_title: Aspose.Drawing voor .NET API-referentie
-description: WmfPlaceableFileHeader eigendom. Haalt de controlesomwaarde op of stelt deze in voor de vorige tien WORD s in de koptekst.
+title: "WmfPlaceableFileHeader.Checksum"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "WmfPlaceableFileHeader eigenschap. Haalt op of stelt de controlegetalwaarde in voor de vorige tien WORD's in de header."
 type: docs
 weight: 60
 url: /nl/net/system.drawing.imaging/wmfplaceablefileheader/checksum/
 ---
 ## WmfPlaceableFileHeader.Checksum property
 
-Haalt de controlesomwaarde op of stelt deze in voor de vorige tien WORD s in de koptekst.
+Haalt op of stelt de checksum-waarde in voor de vorige tien WORD s in de header.
 
 ```csharp
 public short Checksum { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De controlesomwaarde voor de vorige tien WORD s in de koptekst.
+De controlegetalwaarde voor de vorige tien WORD's in de header.
 
 ### Zie ook
 
 * class [WmfPlaceableFileHeader](../)
-* naamruimte [System.Drawing.Imaging](../../wmfplaceablefileheader/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../wmfplaceablefileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.Gold
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFFFD700.
+title: "Color.Gold"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFFFD700"
 type: docs
 weight: 490
 url: /nl/net/system.drawing/color/gold/
 ---
 ## Color.Gold property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFFFD700.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFFFD700.
 
 ```csharp
 public static Color Gold { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

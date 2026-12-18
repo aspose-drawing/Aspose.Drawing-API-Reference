@@ -1,14 +1,14 @@
 ---
-title: PointF.op_Addition
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PointF methode. Vertaalt eenPointF door een gegevenSize .
+title: "PointF.op_Addition"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PointF-methode. Vertaalt een PointF met een gegeven Size"
 type: docs
 weight: 110
 url: /nl/net/system.drawing/pointf/op_addition/
 ---
 ## operator + {#op_addition}
 
-Vertaalt een[`PointF`](../) door een gegeven[`Size`](../../size/) .
+Vertaalt een [`PointF`](../) met een gegeven [`Size`](../../size/) .
 
 ```csharp
 public static PointF operator +(PointF pt, Size sz)
@@ -16,25 +16,25 @@ public static PointF operator +(PointF pt, Size sz)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pt | PointF | De[`PointF`](../) toevoegen. |
-| sz | Size | De[`Size`](../../size/) toevoegen |
+| pt | PointF | De [`PointF`](../) om toe te voegen. |
+| sz | Size | De [`Size`](../../size/) om toe te voegen |
 
-### Winstwaarde
+### Retourwaarde
 
-De[`PointF`](../) dat is het resultaat van de optelbewerking.
+De [`PointF`](../) die het resultaat is van de optelling.
 
 ### Zie ook
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator + {#op_addition_1}
 
-Vertaalt een[`PointF`](../) door een gegeven[`SizeF`](../../sizef/) .
+Vertaalt een [`PointF`](../) met een gegeven [`SizeF`](../../sizef/) .
 
 ```csharp
 public static PointF operator +(PointF pt, SizeF sz)
@@ -42,18 +42,18 @@ public static PointF operator +(PointF pt, SizeF sz)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pt | PointF | De[`PointF`](../) toevoegen. |
-| sz | SizeF | De[`SizeF`](../../sizef/) toevoegen |
+| pt | PointF | De [`PointF`](../) om toe te voegen. |
+| sz | SizeF | De [`SizeF`](../../sizef/) om toe te voegen |
 
-### Winstwaarde
+### Retourwaarde
 
-De[`PointF`](../) dat is het resultaat van de optelbewerking.
+De [`PointF`](../) die het resultaat is van de optelling.
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

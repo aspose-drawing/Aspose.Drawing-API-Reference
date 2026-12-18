@@ -1,14 +1,14 @@
 ---
-title: Class SystemFonts
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.SystemFonts klas. Specificeert de lettertypen die worden gebruikt om tekst weer te geven in Windowsweergaveelementen.
+title: "Klasse SystemFonts"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.SystemFonts‑klasse. Specificeert de lettertypen die worden gebruikt om tekst weer te geven in Windows‑weergave‑elementen."
 type: docs
-weight: 1170
+weight: 1130
 url: /nl/net/system.drawing/systemfonts/
 ---
 ## SystemFonts class
 
-Specificeert de lettertypen die worden gebruikt om tekst weer te geven in Windows-weergave-elementen.
+Specificeert de lettertypen die worden gebruikt om tekst weer te geven in Windows-schermonderdelen.
 
 ```csharp
 public sealed class SystemFonts
@@ -18,24 +18,24 @@ public sealed class SystemFonts
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [CaptionFont](../../system.drawing/systemfonts/captionfont/) { get; } | Krijgt eenFont dat wordt gebruikt om tekst weer te geven in de titelbalken van windows. |
+| static [CaptionFont](../../system.drawing/systemfonts/captionfont/) { get; } | Haalt een Font op die wordt gebruikt om tekst weer te geven in de titelbalken van vensters. |
 | static [DefaultFont](../../system.drawing/systemfonts/defaultfont/) { get; } | Haalt het standaardlettertype op dat toepassingen kunnen gebruiken voor dialoogvensters en formulieren. |
-| static [DialogFont](../../system.drawing/systemfonts/dialogfont/) { get; } | Krijgt een lettertype dat toepassingen kunnen gebruiken voor dialoogvensters en formulieren. |
-| static [IconTitleFont](../../system.drawing/systemfonts/icontitlefont/) { get; } | Krijgt eenFont die wordt gebruikt voor pictogramtitels. |
-| static [MenuFont](../../system.drawing/systemfonts/menufont/) { get; } | Krijgt eenFont dat wordt gebruikt voor menu's. |
-| static [MessageBoxFont](../../system.drawing/systemfonts/messageboxfont/) { get; } | Krijgt eenFont dat wordt gebruikt voor berichtenboxen. |
-| static [SmallCaptionFont](../../system.drawing/systemfonts/smallcaptionfont/) { get; } | Krijgt eenFont dat wordt gebruikt om tekst weer te geven in de titelbalken van kleine vensters, zoals toolvensters. |
-| static [StatusFont](../../system.drawing/systemfonts/statusfont/) { get; } | Krijgt eenFont die wordt gebruikt om tekst in de statusbalk weer te geven. |
+| static [DialogFont](../../system.drawing/systemfonts/dialogfont/) { get; } | Haalt een lettertype op dat toepassingen kunnen gebruiken voor dialoogvensters en formulieren. |
+| static [IconTitleFont](../../system.drawing/systemfonts/icontitlefont/) { get; } | Haalt een Font op die wordt gebruikt voor pictogramtitels. |
+| static [MenuFont](../../system.drawing/systemfonts/menufont/) { get; } | Haalt een Font op die wordt gebruikt voor menu's. |
+| static [MessageBoxFont](../../system.drawing/systemfonts/messageboxfont/) { get; } | Haalt een Font op die wordt gebruikt voor berichtvensters. |
+| static [SmallCaptionFont](../../system.drawing/systemfonts/smallcaptionfont/) { get; } | Haalt een Font op die wordt gebruikt om tekst weer te geven in de titelbalken van kleine vensters, zoals tool‑vensters. |
+| static [StatusFont](../../system.drawing/systemfonts/statusfont/) { get; } | Haalt een Font op die wordt gebruikt om tekst weer te geven in de statusbalk. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [GetFontByName](../../system.drawing/systemfonts/getfontbyname/)(string) | Retourneert een lettertypeobject dat overeenkomt met de opgegeven naam van het systeemlettertype. |
+| static [GetFontByName](../../system.drawing/systemfonts/getfontbyname/)(string) | Retourneert een font‑object dat overeenkomt met de opgegeven systeemlettertype‑naam. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

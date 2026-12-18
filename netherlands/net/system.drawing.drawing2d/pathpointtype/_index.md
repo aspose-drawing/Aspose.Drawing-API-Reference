@@ -1,14 +1,14 @@
 ---
-title: Enum PathPointType
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.PathPointType opsomming. Specificeert het type punt in aGraphicsPath object.
+title: "Enum PathPointType"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.PathPointType enum. Specificeert het type punt in een GraphicsPath-object"
 type: docs
-weight: 410
+weight: 400
 url: /nl/net/system.drawing.drawing2d/pathpointtype/
 ---
 ## PathPointType enumeration
 
-Specificeert het type punt in aGraphicsPath object.
+Specificeert het type punt in een GraphicsPath‑object.
 
 ```csharp
 public enum PathPointType
@@ -18,18 +18,18 @@ public enum PathPointType
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Start | `0` | Het beginpunt van aGraphicsPath object. |
-| Line | `1` | Een lijnstuk. |
+| Start | `0` | Het startpunt van een GraphicsPath-object. |
+| Line | `1` | Een lijnsegment. |
 | Bezier | `3` | Een standaard Bézier-curve. |
 | PathTypeMask | `7` | Een maskerpunt. |
-| DashMode | `16` | Het corresponderende segment is onderbroken. |
+| DashMode | `16` | Het overeenkomstige segment is gestreept. |
 | PathMarker | `32` | Een padmarkering. |
 | CloseSubpath | `128` | Het eindpunt van een subpad. |
 | Bezier3 | `3` | Een kubieke Bézier-curve. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

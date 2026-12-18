@@ -1,28 +1,28 @@
 ---
-title: Pens.NavajoWhite
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de navajo witPen .
+title: "Pens.NavajoWhite"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Verkrijgt de navajo witte pen"
 type: docs
 weight: 950
 url: /nl/net/system.drawing/pens/navajowhite/
 ---
 ## Pens.NavajoWhite property
 
-Krijgt de navajo witPen .
+Haalt de navajo wit Pen.
 
 ```csharp
 public static Pen NavajoWhite { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het navajo-witPen .
+De navajo witte pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

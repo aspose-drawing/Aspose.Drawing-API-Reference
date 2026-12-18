@@ -1,28 +1,28 @@
 ---
-title: Pens.SeaShell
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de zeeschelpPen .
+title: "Pens.SeaShell"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de zeeschelp Pen op"
 type: docs
 weight: 1210
 url: /nl/net/system.drawing/pens/seashell/
 ---
 ## Pens.SeaShell property
 
-Krijgt de zeeschelpPen .
+Haalt de schelp Pen.
 
 ```csharp
 public static Pen SeaShell { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De zeeschelpPen .
+De zeeschelp Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

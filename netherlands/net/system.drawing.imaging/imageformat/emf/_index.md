@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Emf
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageFormat eigendom. Krijgt het verbeterde metabestand EMF afbeeldingsformaat.
+title: "ImageFormat.Emf"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageFormat eigenschap. Geeft het verbeterde metafile EMF-afbeeldingsformaat terug"
 type: docs
 weight: 30
 url: /nl/net/system.drawing.imaging/imageformat/emf/
 ---
 ## ImageFormat.Emf property
 
-Krijgt het verbeterde metabestand (EMF) afbeeldingsformaat.
+Haalt het enhanced metafile (EMF)-afbeeldingsformaat op.
 
 ```csharp
 public static ImageFormat Emf { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Emf { get; }
 ### Zie ook
 
 * class [ImageFormat](../)
-* naamruimte [System.Drawing.Imaging](../../imageformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Bottom
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF eigendom. Haalt de ycoördinaat op die de som is van Y en Hoogte van deze RectangleFstructuur.
+title: "RectangleF.Bottom"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-eigenschap. Haalt de y-coördinaat op die de som is van Y en Height van deze RectangleF-structuur."
 type: docs
 weight: 70
 url: /nl/net/system.drawing/rectanglef/bottom/
 ---
 ## RectangleF.Bottom property
 
-Haalt de y-coördinaat op die de som is van Y en Hoogte van deze RectangleF-structuur.
+Haalt de y‑coördinaat op die de som is van Y en Height van deze RectangleF‑structuur.
 
 ```csharp
 public float Bottom { get; }
@@ -17,7 +17,7 @@ public float Bottom { get; }
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

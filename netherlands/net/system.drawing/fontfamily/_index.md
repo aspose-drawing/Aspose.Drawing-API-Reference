@@ -1,53 +1,53 @@
 ---
-title: Class FontFamily
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.FontFamily klas. Definieert een groep lettervlakken met een vergelijkbaar basisontwerp en bepaalde variaties in stijlen. Deze klasse kan niet worden geërfd.
+title: "Klasse FontFamily"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.FontFamily-klasse. Definieert een groep lettertypen met een vergelijkbaar basisontwerp en bepaalde variaties in stijlen. Deze klasse kan niet worden geërfd."
 type: docs
-weight: 510
+weight: 500
 url: /nl/net/system.drawing/fontfamily/
 ---
 ## FontFamily class
 
-Definieert een groep lettervlakken met een vergelijkbaar basisontwerp en bepaalde variaties in stijlen. Deze klasse kan niet worden geërfd.
+Definieert een groep lettertypen met een vergelijkbaar basisontwerp en bepaalde variaties in stijlen. Deze klasse kan niet worden geërfd.
 
 ```csharp
 public sealed class FontFamily : IDisposable
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [FontFamily](fontfamily/#constructor)(string) | Initialiseert een nieuw exemplaar van het`FontFamily` klasse met de opgegeven naam. |
-| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | Initialiseert een nieuw exemplaar van het`FontFamily` klasse. |
+| [FontFamily](fontfamily/#constructor)(string) | Initialiseert een nieuw exemplaar van de `FontFamily` class met de opgegeven naam. |
+| [FontFamily](fontfamily/#constructor_1)(string, FontCollection) | Initialiseert een nieuw exemplaar van de `FontFamily` class. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | Krijgt een generieke monospaceFontFamily . |
-| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | Krijgt een generieke sans serifFontFamily object. |
-| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | Krijgt een generieke serifFontFamily . |
-| [Name](../../system.drawing/fontfamily/name/) { get; } | Krijgt de naam hiervanFontFamily . |
-| static [Families](../../system.drawing/fontfamily/families/) { get; } | Haalt een array op die alleFontFamily objecten die zijn gekoppeld aan de huidige grafische context. |
+| static [GenericMonospace](../../system.drawing/fontfamily/genericmonospace/) { get; } | Haalt een generieke monospace FontFamily op. |
+| static [GenericSansSerif](../../system.drawing/fontfamily/genericsansserif/) { get; } | Haalt een generiek sans serif FontFamily-object op. |
+| static [GenericSerif](../../system.drawing/fontfamily/genericserif/) { get; } | Haalt een generieke serif FontFamily op. |
+| [Name](../../system.drawing/fontfamily/name/) { get; } | Haalt de naam van deze FontFamily op. |
+| static [Families](../../system.drawing/fontfamily/families/) { get; } | Haalt een array op die alle FontFamily-objecten bevat die zijn gekoppeld aan de huidige grafische context. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Dispose](../../system.drawing/fontfamily/dispose/)() | Geeft alle bronnen vrij die hierdoor worden gebruiktFontFamily . |
-| override [Equals](../../system.drawing/fontfamily/equals/)(object) | Geeft aan of het opgegeven object eenFontFamily en is identiek hieraanFontFamily . |
-| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | Geeft als resultaat de celstijging, in ontwerpeenheden, van deFontFamily van de opgegeven stijl. |
-| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | Geeft als resultaat de celafstamming, in ontwerpeenheden, van deFontFamily van de opgegeven stijl. |
-| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | Krijgt de hoogte, in lettertype-ontwerpeenheden, van het EM-vierkant voor de opgegeven stijl. |
-| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | Krijgt hiervoor een hashcodeFontFamily . |
-| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | Geeft als resultaat de regelafstand, in ontwerpeenheden, van deFontFamily van de opgegeven stijl. De regelafstand is de verticale afstand tussen de basisregels van twee opeenvolgende regels tekst. |
-| [GetName](../../system.drawing/fontfamily/getname/)(int) | Retourneert de naam hiervan, in de opgegeven taalFontFamily . |
-| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | Geeft aan of de opgegevenFontStyle opsomming is beschikbaar. |
+| [Dispose](../../system.drawing/fontfamily/dispose/)() | Geeft alle resources vrij die door deze FontFamily worden gebruikt. |
+| override [Equals](../../system.drawing/fontfamily/equals/)(object) | Geeft aan of het opgegeven object een FontFamily is en identiek is aan deze FontFamily. |
+| [GetCellAscent](../../system.drawing/fontfamily/getcellascent/)(FontStyle) | Retourneert de celstijging, in ontwerpeenheden, van de FontFamily van de opgegeven stijl. |
+| [GetCellDescent](../../system.drawing/fontfamily/getcelldescent/)(FontStyle) | Retourneert de celafdaling, in ontwerpeenheden, van de FontFamily van de opgegeven stijl. |
+| [GetEmHeight](../../system.drawing/fontfamily/getemheight/)(FontStyle) | Haalt de hoogte, in lettertype-ontwerpeenheden, van het EM-kwadraat op voor de opgegeven stijl. |
+| override [GetHashCode](../../system.drawing/fontfamily/gethashcode/)() | Haalt een hashcode op voor deze FontFamily. |
+| [GetLineSpacing](../../system.drawing/fontfamily/getlinespacing/)(FontStyle) | Retourneert de regelafstand, in ontwerpeenheden, van de FontFamily van de opgegeven stijl. De regelafstand is de verticale afstand tussen de basislijnen van twee opeenvolgende tekstregels. |
+| [GetName](../../system.drawing/fontfamily/getname/)(int) | Retourneert de naam, in de opgegeven taal, van deze FontFamily. |
+| [IsStyleAvailable](../../system.drawing/fontfamily/isstyleavailable/)(FontStyle) | Geeft aan of de opgegeven FontStyle-enumeratie beschikbaar is. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

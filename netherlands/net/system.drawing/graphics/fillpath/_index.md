@@ -1,14 +1,14 @@
 ---
-title: Graphics.FillPath
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Vult het interieur van een GraphicsPath.
+title: "Graphics.FillPath"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Vult het binnenste van een GraphicsPath."
 type: docs
 weight: 500
 url: /nl/net/system.drawing/graphics/fillpath/
 ---
 ## Graphics.FillPath method
 
-Vult het interieur van een GraphicsPath.
+Vult het binnenste van een GraphicsPath.
 
 ```csharp
 public void FillPath(Brush brush, GraphicsPath path)
@@ -16,15 +16,15 @@ public void FillPath(Brush brush, GraphicsPath path)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| brush | Brush | Penseel dat de kenmerken van de vulling bepaalt. |
-| path | GraphicsPath | GraphicsPath dat het te vullen pad vertegenwoordigt. |
+| kwast | Kwast | Kwast die de kenmerken van de vulling bepaalt. |
+| pad | GraphicsPath | GraphicsPath die het pad vertegenwoordigt dat moet worden gevuld. |
 
 ### Zie ook
 
 * class [Brush](../../brush/)
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

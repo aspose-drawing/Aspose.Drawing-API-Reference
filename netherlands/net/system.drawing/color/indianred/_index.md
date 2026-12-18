@@ -1,27 +1,27 @@
 ---
-title: Color.IndianRed
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFCD5C5C.
+title: "Color.IndianRed"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color-eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFCD5C5C"
 type: docs
 weight: 560
 url: /nl/net/system.drawing/color/indianred/
 ---
 ## Color.IndianRed property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFCD5C5C.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFCD5C5C.
 
 ```csharp
 public static Color IndianRed { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

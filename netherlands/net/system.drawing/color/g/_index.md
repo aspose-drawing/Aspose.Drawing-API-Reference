@@ -1,27 +1,27 @@
 ---
-title: Color.G
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt de groene componentwaarde hiervanColor structuur.
+title: "Color.G"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color eigenschap. Krijgt de groencomponentwaarde van deze Color-structuur"
 type: docs
 weight: 1480
 url: /nl/net/system.drawing/color/g/
 ---
 ## Color.G property
 
-Krijgt de groene componentwaarde hiervanColor structuur.
+Haalt de groene componentwaarde van deze Color‑structuur op.
 
 ```csharp
 public byte G { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De groene componentwaarde hiervanColor.
+De groencomponentwaarde van deze Color.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

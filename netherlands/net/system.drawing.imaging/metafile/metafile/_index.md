@@ -1,14 +1,14 @@
 ---
-title: Metafile.Metafile
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Metafile constructeur. Initialiseert een nieuw exemplaar van hetMetafile klasse van de opgegeven handle.
+title: "Metafile.Metafile"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Metafile-constructeur. Initialiseert een nieuw exemplaar van de Metafile-klasse vanaf de opgegeven handle."
 type: docs
 weight: 10
 url: /nl/net/system.drawing.imaging/metafile/metafile/
 ---
 ## Metafile(IntPtr, bool) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`Metafile`](../) klasse van de opgegeven handle.
+Initialiseert een nieuw exemplaar van de [`Metafile`](../)-klasse vanaf de opgegeven handle.
 
 ```csharp
 public Metafile(IntPtr henhmetafile, bool deleteEmf)
@@ -16,20 +16,20 @@ public Metafile(IntPtr henhmetafile, bool deleteEmf)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| henhmetafile | IntPtr | Een handvat voor een verbeterd metabestand. |
-| deleteEmf | Boolean | true om de verbeterde metabestandshandle te verwijderen when theMetafile is verwijderd; anders, vals. |
+| henhmetafile | IntPtr | Een handle naar een verbeterde metafile. |
+| deleteEmf | Boolean | true om de enhanced metafile-handle te verwijderen wanneer de Metafile wordt verwijderd; anders false. |
 
 ### Zie ook
 
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(IntPtr, EmfType) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`Metafile`](../) klasse van de opgegeven ingang naar een apparaatcontext en eenEmfTypeopsomming die het formaat van deMetafile .
+Initialiseert een nieuw exemplaar van de [`Metafile`](../)-klasse vanaf de opgegeven handle naar een device context en een EmfType-enumeratie die het formaat van de Metafile specificeert.
 
 ```csharp
 public Metafile(IntPtr referenceHdc, EmfType emfType)
@@ -37,21 +37,21 @@ public Metafile(IntPtr referenceHdc, EmfType emfType)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| referenceHdc | IntPtr | De ingang van een apparaatcontext. |
-| emfType | EmfType | EenEmfType die het formaat van deMetafile. |
+| referenceHdc | IntPtr | De handle naar een apparaatcontext. |
+| emfType | EmfType | Een EmfType die het formaat van de Metafile specificeert. |
 
 ### Zie ook
 
 * enum [EmfType](../../emftype/)
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string) {#constructor_6}
 
-Initialiseert een nieuw exemplaar van het[`Metafile`](../) klasse van de opgegeven bestandsnaam.
+Initialiseert een nieuw exemplaar van de [`Metafile`](../)-klasse vanaf de opgegeven bestandsnaam.
 
 ```csharp
 public Metafile(string filename)
@@ -59,19 +59,19 @@ public Metafile(string filename)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| filename | String | AString dat staat voor de bestandsnaam van waaruit het nieuwe bestand moet worden gemaaktMetafile. |
+| bestandsnaam | String | Een String die de bestandsnaam weergeeft waaruit de nieuwe Metafile moet worden gemaakt. |
 
 ### Zie ook
 
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string, IntPtr) {#constructor_7}
 
-Initialiseert een nieuw exemplaar van het[`Metafile`](../) klasse van de opgegeven bestandsnaam.
+Initialiseert een nieuw exemplaar van de [`Metafile`](../)-klasse vanaf de opgegeven bestandsnaam.
 
 ```csharp
 public Metafile(string filename, IntPtr referenceHdc)
@@ -79,20 +79,20 @@ public Metafile(string filename, IntPtr referenceHdc)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| filename | String | AString dat staat voor de bestandsnaam van waaruit het nieuwe bestand moet worden gemaaktMetafile. |
-| referenceHdc | IntPtr | Een Windows-handle naar een apparaatcontext. |
+| bestandsnaam | String | Een String die de bestandsnaam weergeeft waaruit de nieuwe Metafile moet worden gemaakt. |
+| referenceHdc | IntPtr | Een Windows‑handle naar een apparaatcontext. |
 
 ### Zie ook
 
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`Metafile`](../) klasse uit de opgegeven gegevensstroom.
+Initialiseert een nieuw exemplaar van de [`Metafile`](../)-klasse vanaf de opgegeven datastroom.
 
 ```csharp
 public Metafile(Stream stream)
@@ -100,19 +100,19 @@ public Metafile(Stream stream)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | DeStream van waaruit create het nieuweMetafile. |
+| stream | Stream | De Stream waarvan de nieuwe Metafile moet worden gemaakt. |
 
 ### Zie ook
 
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr) {#constructor_3}
 
-Initialiseert een nieuw exemplaar van het[`Metafile`](../) class van de gegevensstroom specific en een Windows-handle naar een apparaatcontext. /&gt;.
+Initialiseert een nieuw exemplaar van de [`Metafile`](../)-klasse vanaf de opgegeven datastroom en een Windows-handle naar een device context. /&gt;.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc)
@@ -120,20 +120,20 @@ public Metafile(Stream stream, IntPtr referenceHdc)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | AStream dat de gegevens bevat voor ditMetafile. |
-| referenceHdc | IntPtr | Een Windows-handle naar een apparaatcontext van hetMetafile voorwerp. |
+| stream | Stream | Een Stream die de gegevens voor deze Metafile bevat. |
+| referenceHdc | IntPtr | Een Windows-handle naar een device context van het Metafile-object. |
 
 ### Zie ook
 
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, EmfType) {#constructor_4}
 
-Initialiseert een nieuw exemplaar van het[`Metafile`](../) class van de gegevensstroom specific , een Windows-handle naar een apparaatcontext en eenEmfType enumeration die het formaat specificeert van hetMetafile .
+Initialiseert een nieuw exemplaar van de [`Metafile`](../) klasse vanuit de opgegeven gegevensstroom, een Windows‑handle naar een apparaatcontext, en een EmfType‑enumeratie die het formaat van de Metafile specificeert.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
@@ -141,22 +141,22 @@ public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | AStream dat de gegevens bevat voor ditMetafile. |
-| referenceHdc | IntPtr | Een Windows-handle naar een apparaatcontext. |
-| type | EmfType | EenEmfType dat specificeert het formaat van hetMetafile. |
+| stream | Stream | Een Stream die de gegevens voor deze Metafile bevat. |
+| referenceHdc | IntPtr | Een Windows‑handle naar een apparaatcontext. |
+| type | EmfType | Een EmfType die het formaat van de Metafile specificeert. |
 
 ### Zie ook
 
 * enum [EmfType](../../emftype/)
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) {#constructor_5}
 
-Initialiseert een nieuw exemplaar van het[`Metafile`](../) class van de gegevensstroom specific , een Windows-handle naar een apparaatcontext en eenEmfType enumeration die het formaat specificeert van hetMetafile .
+Initialiseert een nieuw exemplaar van de [`Metafile`](../) klasse vanuit de opgegeven gegevensstroom, een Windows‑handle naar een apparaatcontext, en een EmfType‑enumeratie die het formaat van de Metafile specificeert.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect, 
@@ -165,11 +165,11 @@ public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | AStream dat de gegevens bevat voor ditMetafile. |
-| referenceHdc | IntPtr | Een Windows-handle naar een apparaatcontext. |
-| frameRect | RectangleF | ARectangle dat vertegenwoordigt de rechthoek die het nieuwe begrenstMetafile . |
-| frameUnit | MetafileFrameUnit | AMetafileFrameUnit dat specificeert de maateenheid voor frameRect. |
-| type | EmfType | EenEmfType dat specificeert het formaat van hetMetafile. |
+| stream | Stream | Een Stream die de gegevens voor deze Metafile bevat. |
+| referenceHdc | IntPtr | Een Windows‑handle naar een apparaatcontext. |
+| frameRect | RectangleF | Een Rectangle die de rechthoek weergeeft die de nieuwe Metafile begrenst. |
+| frameUnit | MetafileFrameUnit | Een MetafileFrameUnit die de meeteenheid voor frameRect specificeert. |
+| type | EmfType | Een EmfType die het formaat van de Metafile specificeert. |
 
 ### Zie ook
 
@@ -177,7 +177,7 @@ public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect,
 * enum [MetafileFrameUnit](../../metafileframeunit/)
 * enum [EmfType](../../emftype/)
 * class [Metafile](../)
-* naamruimte [System.Drawing.Imaging](../../metafile/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

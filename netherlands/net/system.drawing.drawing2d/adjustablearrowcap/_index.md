@@ -1,52 +1,52 @@
 ---
-title: Class AdjustableArrowCap
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Drawing2D.AdjustableArrowCap klas. Vertegenwoordigt een verstelbare pijlvormige lijndop. Deze klasse kan niet worden geërfd.
+title: "Klasse AdjustableArrowCap"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Drawing2D.AdjustableArrowCap-klasse. Vertegenwoordigt een verstelbare pijlvormige lijnkap. Deze klasse kan niet worden geërfd."
 type: docs
 weight: 130
 url: /nl/net/system.drawing.drawing2d/adjustablearrowcap/
 ---
 ## AdjustableArrowCap class
 
-Vertegenwoordigt een verstelbare pijlvormige lijndop. Deze klasse kan niet worden geërfd.
+Stelt een verstelbare pijlvormige lijncap voor. Deze klasse kan niet worden geërfd.
 
 ```csharp
 public sealed class AdjustableArrowCap : CustomLineCap
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AdjustableArrowCap](adjustablearrowcap/#constructor)(float, float) | Initialiseert een nieuw exemplaar van het`AdjustableArrowCap` klasse. |
-| [AdjustableArrowCap](adjustablearrowcap/#constructor_1)(float, float, bool) | Initialiseert een nieuw exemplaar van het`AdjustableArrowCap` klasse. |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor)(float, float) | Initialiseert een nieuw exemplaar van de `AdjustableArrowCap`-klasse. |
+| [AdjustableArrowCap](adjustablearrowcap/#constructor_1)(float, float, bool) | Initialiseert een nieuw exemplaar van de `AdjustableArrowCap`-klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Haalt of stelt deLineCap opsomming waarop ditCustomLineCap is gebaseerd. |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Haalt of stelt de afstand tussen de dop en de lijn in. |
-| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled/) { get; set; } | Haalt of stelt een waarde in die aangeeft of de pijldop gevuld is. |
-| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height/) { get; set; } | Haalt of stelt de hoogte van de pijldop in. |
-| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset/) { get; set; } | Hiermee wordt het aantal eenheden tussen de omtrek van de pijlkap en de vulling opgehaald of ingesteld. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Haalt of stelt deLineJoin opsomming die bepaalt hoe lijnen die dit samenstellen CustomLineCap object zijn samengevoegd. |
-| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width/) { get; set; } | Hiermee wordt de breedte van de pijldop opgehaald of ingesteld. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Hiermee wordt de hoeveelheid opgehaald of ingesteld waarmee dit moet worden geschaaldCustomLineCap Class object met betrekking tot de breedte van hetPen object. |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Geeft of stelt de LineCap-enumeratie in waarop deze CustomLineCap is gebaseerd. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Haalt op of stelt de afstand tussen de kap en de lijn in. |
+| [Filled](../../system.drawing.drawing2d/adjustablearrowcap/filled/) { get; set; } | Geeft of stelt een waarde in die aangeeft of de pijlkap is gevuld. |
+| [Height](../../system.drawing.drawing2d/adjustablearrowcap/height/) { get; set; } | Geeft of stelt de hoogte van de pijlkap in. |
+| [MiddleInset](../../system.drawing.drawing2d/adjustablearrowcap/middleinset/) { get; set; } | Geeft of stelt het aantal eenheden tussen de omtrek van de pijlkap en de vulling in. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Geeft of stelt de LineJoin-enumeratie in die bepaalt hoe lijnen die dit CustomLineCap-object vormen, worden samengevoegd. |
+| [Width](../../system.drawing.drawing2d/adjustablearrowcap/width/) { get; set; } | Geeft of stelt de breedte van de pijlkap in. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Geeft of stelt de hoeveelheid in waarmee dit CustomLineCap Class-object wordt geschaald ten opzichte van de breedte van het Pen-object. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Maakt hiervan een exacte kopieCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Geeft alle bronnen vrij die hierdoor worden gebruiktCustomLineCap object. |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Haalt de hoofdletters op die worden gebruikt om regels te starten en te beëindigen die deel uitmaken van deze aangepaste hoofdletter. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Stelt de limieten in die worden gebruikt om regels te starten en te beëindigen waaruit deze aangepaste limiet bestaat. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Maakt een exacte kopie van deze CustomLineCap. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Vrijgeeft alle bronnen die door dit CustomLineCap-object worden gebruikt. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Haalt de caps op die worden gebruikt om lijnen te starten en te beëindigen die deze aangepaste cap vormen. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Stelt de caps in die worden gebruikt om lijnen te starten en te beëindigen die deze aangepaste cap vormen. |
 
 ### Zie ook
 
 * class [CustomLineCap](../customlinecap/)
-* naamruimte [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

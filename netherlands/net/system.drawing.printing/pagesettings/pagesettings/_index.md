@@ -1,14 +1,14 @@
 ---
-title: PageSettings.PageSettings
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PageSettings constructeur. De standaard constructeur.
+title: "PageSettings.PageSettings"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PageSettings-constructeur. De standaardconstructor"
 type: docs
 weight: 10
 url: /nl/net/system.drawing.printing/pagesettings/pagesettings/
 ---
 ## PageSettings constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public PageSettings()
@@ -17,7 +17,7 @@ public PageSettings()
 ### Zie ook
 
 * class [PageSettings](../)
-* naamruimte [System.Drawing.Printing](../../pagesettings/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

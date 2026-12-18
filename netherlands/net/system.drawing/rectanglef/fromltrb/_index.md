@@ -1,14 +1,14 @@
 ---
-title: RectangleF.FromLTRB
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF methode. Creëert een RectangleFstructuur met een linkerbovenhoek en een rechteronderhoek op de opgegeven locaties.
+title: "RectangleF.FromLTRB"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-methode. Maakt een RectangleF-structuur met de linkerbovenhoek en rechteronderhoek op de opgegeven locaties."
 type: docs
 weight: 30
 url: /nl/net/system.drawing/rectanglef/fromltrb/
 ---
 ## RectangleF.FromLTRB method
 
-Creëert een RectangleF-structuur met een linkerbovenhoek en een rechteronderhoek op de opgegeven locaties.
+Maakt een RectangleF‑structuur met de linkerbovenhoek en rechteronderhoek op de opgegeven locaties.
 
 ```csharp
 public static RectangleF FromLTRB(float left, float top, float right, float bottom)
@@ -16,19 +16,19 @@ public static RectangleF FromLTRB(float left, float top, float right, float bott
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| left | Single | De x-coördinaat van de linkerbovenhoek van het rechthoekige gebied. |
-| top | Single | De y-coördinaat van de linkerbovenhoek van het rechthoekige gebied. |
-| right | Single | De x-coördinaat van de rechter benedenhoek van het rechthoekige gebied. |
-| bottom | Single | De y-coördinaat van de rechter benedenhoek van het rechthoekige gebied. |
+| links | Single | De x-coördinaat van de linkerbovenhoek van het rechthoekige gebied. |
+| boven | Single | De y-coördinaat van de linkerbovenhoek van het rechthoekige gebied. |
+| rechts | Single | De x-coördinaat van de rechteronderhoek van het rechthoekige gebied. |
+| onder | Single | De y-coördinaat van de rechteronderhoek van het rechthoekige gebied. |
 
-### Winstwaarde
+### Retourwaarde
 
 De nieuwe RectangleF die deze methode maakt.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

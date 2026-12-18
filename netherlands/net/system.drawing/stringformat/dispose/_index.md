@@ -1,14 +1,14 @@
 ---
-title: StringFormat.Dispose
-second_title: Aspose.Drawing voor .NET API-referentie
-description: StringFormat methode. Geeft alle bronnen vrij die hierdoor worden gebruiktStringFormat object.
+title: "StringFormat.Dispose"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "StringFormat methode. Vrijgeeft alle bronnen die door dit StringFormat-object worden gebruikt"
 type: docs
 weight: 120
 url: /nl/net/system.drawing/stringformat/dispose/
 ---
 ## StringFormat.Dispose method
 
-Geeft alle bronnen vrij die hierdoor worden gebruiktStringFormat object.
+Geeft alle bronnen vrij die door dit StringFormat-object worden gebruikt.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Zie ook
 
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

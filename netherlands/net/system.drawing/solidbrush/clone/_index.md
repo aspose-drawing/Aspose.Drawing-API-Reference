@@ -1,27 +1,27 @@
 ---
-title: SolidBrush.Clone
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SolidBrush methode. Maakt hiervan een exacte kopieSolidBrush object.
+title: "SolidBrush.Clone"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SolidBrush-methode. Maakt een exacte kopie van dit SolidBrush-object"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/solidbrush/clone/
 ---
 ## SolidBrush.Clone method
 
-Maakt hiervan een exacte kopieSolidBrush object.
+Maakt een exacte kopie van dit SolidBrush-object.
 
 ```csharp
 public override object Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-DeSolidBrush object dat deze methode maakt.
+Het SolidBrush-object dat deze methode maakt.
 
 ### Zie ook
 
 * class [SolidBrush](../)
-* naamruimte [System.Drawing](../../solidbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../solidbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

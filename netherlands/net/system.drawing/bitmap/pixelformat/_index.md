@@ -1,28 +1,28 @@
 ---
-title: Bitmap.PixelFormat
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Bitmap eigendom. Krijgt het pixelformaat hiervoorImage .
+title: "Bitmap.PixelFormat"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Bitmap‑eigenschap. Haalt het pixelformaat op voor deze Image."
 type: docs
 weight: 50
 url: /nl/net/system.drawing/bitmap/pixelformat/
 ---
 ## Bitmap.PixelFormat property
 
-Krijgt het pixelformaat hiervoorImage .
+Haalt het pixelformaat voor deze Image op.
 
 ```csharp
 public override PixelFormat PixelFormat { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-APixelFormat dat vertegenwoordigt het pixelformaat hiervoorImage.
+Een PixelFormat die de pixelindeling voor deze Image vertegenwoordigt.
 
 ### Zie ook
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Bitmap](../)
-* naamruimte [System.Drawing](../../bitmap/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

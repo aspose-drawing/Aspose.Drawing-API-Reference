@@ -1,27 +1,27 @@
 ---
-title: RegionData.Data
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RegionData eigendom. Haalt of stelt een reeks bytes in die deRegion object.
+title: "RegionData.Data"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RegionData eigenschap. Haalt op of stelt een array van bytes in die het Region-object specificeren"
 type: docs
 weight: 10
 url: /nl/net/system.drawing.drawing2d/regiondata/data/
 ---
 ## RegionData.Data property
 
-Haalt of stelt een reeks bytes in die deRegion object.
+Haalt een array van bytes op of stelt deze in die het Region-object specificeren.
 
 ```csharp
 public byte[] Data { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een reeks bytes die deRegion object.
+Een array van bytes die het Region-object specificeren.
 
 ### Zie ook
 
 * class [RegionData](../)
-* naamruimte [System.Drawing.Drawing2D](../../regiondata/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../regiondata/)
+* assembly [Aspose.Drawing](../../../)
 
 

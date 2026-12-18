@@ -1,27 +1,27 @@
 ---
-title: Rectangle.GetHashCode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle methode. Retourneert hiervoor de hashcodeRectangle structuur. Voor informatie over het gebruik van hashcodes zie GetHashCode .
+title: "Rectangle.GetHashCode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle-methode. Retourneert de hashcode voor deze Rectangle-structuur. Voor informatie over het gebruik van hashcodes zie GetHashCode."
 type: docs
 weight: 230
 url: /nl/net/system.drawing/rectangle/gethashcode/
 ---
 ## Rectangle.GetHashCode method
 
-Retourneert hiervoor de hash-codeRectangle structuur. Voor informatie over het gebruik van hashcodes, zie GetHashCode .
+Retourneert de hashcode voor deze Rectangle-structuur. Voor informatie over het gebruik van hashcodes, zie GetHashCode.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een geheel getal dat de hash-code voor deze rechthoek vertegenwoordigt.
+Een geheel getal dat de hashcode voor deze rechthoek vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Color.Turquoise
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF40E0D0.
+title: "Color.Turquoise"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Geeft een systeemgedefinieerde kleur met een ARGB-waarde van FF40E0D0"
 type: docs
 weight: 1350
 url: /nl/net/system.drawing/color/turquoise/
 ---
 ## Color.Turquoise property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF40E0D0.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF40E0D0.
 
 ```csharp
 public static Color Turquoise { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

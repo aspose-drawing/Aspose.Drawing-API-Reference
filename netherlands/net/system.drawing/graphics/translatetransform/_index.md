@@ -1,14 +1,14 @@
 ---
-title: Graphics.TranslateTransform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Verandert de oorsprong van het coördinatensysteem door de gespecificeerde vertaling toe te voegen aan de transformatiematrix hiervanGraphics .
+title: "Graphics.TranslateTransform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Wijzigt de oorsprong van het coördinatensysteem door de opgegeven translatie voor te voegen aan de transformatie-matrix van deze Graphics."
 type: docs
 weight: 740
 url: /nl/net/system.drawing/graphics/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-Verandert de oorsprong van het coördinatensysteem door de gespecificeerde vertaling toe te voegen aan de transformatiematrix hiervanGraphics .
+Wijzigt de oorsprong van het coördinatensysteem door de opgegeven translatie vóór de transformatie-matrix van deze Graphics te plaatsen.
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
@@ -16,20 +16,20 @@ public void TranslateTransform(float dx, float dy)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dx | Single | De x-coördinaat van de vertaling. |
-| dy | Single | De y-coördinaat van de vertaling. |
+| dx | Single | De x-coördinaat van de translatie. |
+| dy | Single | De y-coördinaat van de translatie. |
 
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-Wijzigt de oorsprong van het coördinatensysteem door de gespecificeerde vertaling toe te passen op de transformatiematrix hiervanGraphics in de opgegeven volgorde.
+Wijzigt de oorsprong van het coördinatensysteem door de opgegeven translatie toe te passen op de transformatie-matrix van deze Graphics in de opgegeven volgorde.
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
@@ -37,15 +37,15 @@ public void TranslateTransform(float dx, float dy, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dx | Single | De x-coördinaat van de vertaling. |
-| dy | Single | De y-coördinaat van de vertaling. |
-| order | MatrixOrder | Lid van deMatrixOrderopsomming die specificeert of translation wordt toegevoegd aan of toegevoegd aan de transformatiematrix. |
+| dx | Single | De x-coördinaat van de translatie. |
+| dy | Single | De y-coördinaat van de translatie. |
+| volgorde | MatrixOrder | Lid van de MatrixOrder-enumeratie die aangeeft of de translatie wordt voorgeplaatst of toegevoegd aan de transformatie-matrix. |
 
 ### Zie ook
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

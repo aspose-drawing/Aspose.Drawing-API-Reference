@@ -1,14 +1,14 @@
 ---
-title: FontFamily.IsStyleAvailable
-second_title: Aspose.Drawing voor .NET API-referentie
-description: FontFamily methode. Geeft aan of de opgegevenFontStyle opsomming is beschikbaar.
+title: "FontFamily.IsStyleAvailable"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "FontFamily-methode. Geeft aan of de opgegeven FontStyle-enumeratie beschikbaar is"
 type: docs
 weight: 140
 url: /nl/net/system.drawing/fontfamily/isstyleavailable/
 ---
 ## FontFamily.IsStyleAvailable method
 
-Geeft aan of de opgegevenFontStyle opsomming is beschikbaar.
+Geeft aan of de opgegeven FontStyle-enumeratie beschikbaar is.
 
 ```csharp
 public bool IsStyleAvailable(FontStyle style)
@@ -16,17 +16,17 @@ public bool IsStyleAvailable(FontStyle style)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| style | FontStyle | DeFontStyle testen. |
+| stijl | FontStyle | De FontStyle om te testen. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als de opgegevenFontStyle is beschikbaar; anders, vals.
+true als de opgegeven FontStyle beschikbaar is; anders false.
 
 ### Zie ook
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* naamruimte [System.Drawing](../../fontfamily/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

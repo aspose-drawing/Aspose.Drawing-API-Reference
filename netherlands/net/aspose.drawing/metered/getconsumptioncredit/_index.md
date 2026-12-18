@@ -1,27 +1,27 @@
 ---
-title: Metered.GetConsumptionCredit
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Metered methode. Krijgt consumptietegoed.
+title: "Metered.GetConsumptionCredit"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Metered-methode. Haalt verbruikskrediet op"
 type: docs
 weight: 40
 url: /nl/net/aspose.drawing/metered/getconsumptioncredit/
 ---
 ## Metered.GetConsumptionCredit method
 
-Krijgt consumptietegoed.
+Haalt verbruikskrediet op.
 
 ```csharp
 public static decimal GetConsumptionCredit()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Retourneert verbruikshoeveelheid
 
 ### Zie ook
 
 * class [Metered](../)
-* naamruimte [Aspose.Drawing](../../metered/)
-* montage [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../metered/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumOrchid
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de medium orchideePen .
+title: "Pens.MediumOrchid"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens-eigenschap. Haalt de mediumorchidee pen op"
 type: docs
 weight: 840
 url: /nl/net/system.drawing/pens/mediumorchid/
 ---
 ## Pens.MediumOrchid property
 
-Krijgt de medium orchideePen .
+Haalt de middelorchidee Pen op.
 
 ```csharp
 public static Pen MediumOrchid { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De middelgrote orchideePen .
+De mediumorchidee pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

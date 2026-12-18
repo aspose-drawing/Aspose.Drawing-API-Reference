@@ -1,28 +1,28 @@
 ---
-title: Pens.Crimson
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de karmozijnrode kleurPen .
+title: "Pens.Crimson"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de karmozijn Pen terug"
 type: docs
 weight: 200
 url: /nl/net/system.drawing/pens/crimson/
 ---
 ## Pens.Crimson property
 
-Krijgt de karmozijnrode kleurPen .
+Haalt de karmozijnrode Pen.
 
 ```csharp
 public static Pen Crimson { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De karmozijnrodePen .
+De karmozijn Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

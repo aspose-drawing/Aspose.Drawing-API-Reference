@@ -1,28 +1,28 @@
 ---
-title: Pens.Beige
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt het beigePen .
+title: "Pens.Beige"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de beige Pen op"
 type: docs
 weight: 60
 url: /nl/net/system.drawing/pens/beige/
 ---
 ## Pens.Beige property
 
-Krijgt het beigePen .
+Haalt de beige Pen op.
 
 ```csharp
 public static Pen Beige { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het beigePen .
+De beige Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Font.Style
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font eigendom. Krijgt hiervoor stijlinformatieFont .
+title: "Font.Style"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font property. Haalt stijlinformatie op voor dit Font"
 type: docs
 weight: 140
 url: /nl/net/system.drawing/font/style/
 ---
 ## Font.Style property
 
-Krijgt hiervoor stijlinformatieFont .
+Geeft stijlinformatie voor dit Font terug.
 
 ```csharp
 public FontStyle Style { get; }
@@ -18,7 +18,7 @@ public FontStyle Style { get; }
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

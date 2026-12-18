@@ -1,27 +1,27 @@
 ---
-title: SizeF.GetHashCode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: SizeF methode. Retourneert hiervoor een hashcodeSizeF structuur.
+title: "SizeF.GetHashCode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "SizeF-methode. Retourneert een hash‑code voor deze SizeF-structuur"
 type: docs
 weight: 90
 url: /nl/net/system.drawing/sizef/gethashcode/
 ---
 ## SizeF.GetHashCode method
 
-Retourneert hiervoor een hash-codeSizeF structuur.
+Retourneert een hashcode voor deze SizeF-structuur.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een geheel getal dat hiervoor een hash-waarde specificeertSizeF structuur.
+Een geheel getal dat een hash‑waarde voor deze SizeF-structuur specificeert.
 
 ### Zie ook
 
 * struct [SizeF](../)
-* naamruimte [System.Drawing](../../sizef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

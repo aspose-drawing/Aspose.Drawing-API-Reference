@@ -1,14 +1,14 @@
 ---
-title: Region.Union
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Region methode. Werkt dit bijRegion tot de vereniging van zichzelf en het gespecificeerdeRectangleF structuur.
+title: "Region.Union"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Region-methode. Werkt deze Region bij tot de unie van zichzelf en de opgegeven RectangleF-structuur"
 type: docs
 weight: 180
 url: /nl/net/system.drawing/region/union/
 ---
 ## Union(RectangleF) {#union_2}
 
-Werkt dit bijRegion tot de vereniging van zichzelf en het gespecificeerdeRectangleF structuur.
+Bijwerkt dit Region naar de unie van zichzelf en de opgegeven RectangleF-structuur.
 
 ```csharp
 public void Union(RectangleF rect)
@@ -16,24 +16,24 @@ public void Union(RectangleF rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | RectangleF | DeRectangleF structuur om zich hiermee te verenigenRegion. |
+| rect | RectangleF | De RectangleF-structuur om te verenigen met deze Region. |
 
-### Opmerkingen
+## Opmerkingen
 
-Unie verlaat oneindig gebied als oneindig.
+Unie laat oneindige regio oneindig.
 
 ### Zie ook
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Rectangle) {#union_1}
 
-Werkt dit bijRegion tot de vereniging van zichzelf en het gespecificeerdeRectangle structuur.
+Bijwerkt dit Region naar de unie van zichzelf en de opgegeven Rectangle-structuur.
 
 ```csharp
 public void Union(Rectangle rect)
@@ -41,24 +41,24 @@ public void Union(Rectangle rect)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Rectangle | DeRectangle structuur om zich hiermee te verenigenRegion. |
+| rect | Rectangle | De Rectangle-structuur om te verenigen met deze Region. |
 
-### Opmerkingen
+## Opmerkingen
 
-Unie verlaat oneindig gebied als oneindig.
+Unie laat oneindige regio oneindig.
 
 ### Zie ook
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(GraphicsPath) {#union}
 
-Werkt dit bijRegion tot de vereniging van zichzelf en het gespecificeerdeGraphicsPath .
+Bijwerkt dit Region naar de unie van zichzelf en de opgegeven GraphicsPath.
 
 ```csharp
 public void Union(GraphicsPath path)
@@ -66,24 +66,24 @@ public void Union(GraphicsPath path)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | GraphicsPath | DeGraphicsPath hiermee te verenigenRegion. |
+| pad | GraphicsPath | De GraphicsPath om te verenigen met deze Region. |
 
-### Opmerkingen
+## Opmerkingen
 
-Unie verlaat oneindig gebied als oneindig.
+Unie laat oneindige regio oneindig.
 
 ### Zie ook
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Union(Region) {#union_3}
 
-Werkt dit bijRegion tot de vereniging van zichzelf en het gespecificeerdeRegion .
+Bijwerkt dit Region naar de unie van zichzelf en de opgegeven Region.
 
 ```csharp
 public void Union(Region region)
@@ -91,16 +91,16 @@ public void Union(Region region)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| region | Region | DeRegion hiermee te verenigenRegion. |
+| regio | Region | De Region om te verenigen met deze Region. |
 
-### Opmerkingen
+## Opmerkingen
 
-Unie verlaat oneindig gebied als oneindig.
+Unie laat oneindige regio oneindig.
 
 ### Zie ook
 
 * class [Region](../)
-* naamruimte [System.Drawing](../../region/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

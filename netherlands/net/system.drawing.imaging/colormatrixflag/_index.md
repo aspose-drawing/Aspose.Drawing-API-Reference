@@ -1,14 +1,14 @@
 ---
-title: Enum ColorMatrixFlag
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.Imaging.ColorMatrixFlag opsomming. Hiermee geeft u de soorten afbeeldingen en kleuren op die worden beïnvloed door de instellingen voor kleur en grijswaardenaanpassing van eenImageAttributes .
+title: "Enum ColorMatrixFlag"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.Imaging.ColorMatrixFlag enum. Specificeert de typen afbeeldingen en kleuren die worden beïnvloed door de kleur- en grijstint-aanpassingsinstellingen van een ImageAttributes."
 type: docs
-weight: 650
+weight: 640
 url: /nl/net/system.drawing.imaging/colormatrixflag/
 ---
 ## ColorMatrixFlag enumeration
 
-Hiermee geeft u de soorten afbeeldingen en kleuren op die worden beïnvloed door de instellingen voor kleur- en grijswaardenaanpassing van eenImageAttributes .
+Specificeert de typen afbeeldingen en kleuren die worden beïnvloed door de kleur- en grijstintaanpassingsinstellingen van een ImageAttributes.
 
 ```csharp
 public enum ColorMatrixFlag
@@ -18,13 +18,13 @@ public enum ColorMatrixFlag
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Default | `0` | Alle kleurwaarden, inclusief grijstinten, worden aangepast door dezelfde kleuraanpassingsmatrix. |
-| SkipGrays | `1` | Alle kleuren worden aangepast, maar grijstinten worden niet aangepast. Een grijstint is elke kleur die dezelfde waarde heeft voor zijn rode, groene en blauwe componenten. |
+| Default | `0` | Alle kleurwaarden, inclusief grijstinten, worden aangepast door dezelfde kleurcorrectie-matrix. |
+| SkipGrays | `1` | Alle kleuren worden aangepast, maar grijstinten worden niet aangepast. Een grijstint is elke kleur die dezelfde waarde heeft voor de rode, groene en blauwe componenten. |
 | AltGrays | `2` | Alleen grijstinten worden aangepast. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing.Imaging](../../system.drawing.imaging/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

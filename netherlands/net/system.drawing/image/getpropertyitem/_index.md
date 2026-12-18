@@ -1,14 +1,14 @@
 ---
-title: Image.GetPropertyItem
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Haalt hieruit het opgegeven eigenschapsitem opImage .
+title: "Image.GetPropertyItem"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image methode. Haalt het opgegeven property item op uit deze Image."
 type: docs
 weight: 220
 url: /nl/net/system.drawing/image/getpropertyitem/
 ---
 ## Image.GetPropertyItem method
 
-Haalt hieruit het opgegeven eigenschapsitem opImage .
+Haalt het opgegeven eigenschapselement op uit deze Image.
 
 ```csharp
 public abstract PropertyItem GetPropertyItem(int propid)
@@ -16,17 +16,17 @@ public abstract PropertyItem GetPropertyItem(int propid)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| propid | Int32 | De ID van het op te halen eigenschapsitem. |
+| propid | Int32 | De ID van het eigenschap-item om op te halen. |
 
-### Winstwaarde
+### Retourwaarde
 
-De[`PropertyItem`](../../../system.drawing.imaging/propertyitem/) deze methode krijgt.
+De [`PropertyItem`](../../../system.drawing.imaging/propertyitem/) die deze methode ophaalt.
 
 ### Zie ook
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

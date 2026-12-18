@@ -1,14 +1,14 @@
 ---
-title: Point.Round
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Point methode. Converteert het gespecificeerdePointF naar een Pointobject door het af te rondenPoint waarden tot op het dichtstbijzijnde gehele getal.
+title: "Point.Round"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Point-methode. Converteert de opgegeven PointF naar een Point-object door de Point-waarden af te ronden op het dichtstbijzijnde gehele getal."
 type: docs
 weight: 50
 url: /nl/net/system.drawing/point/round/
 ---
 ## Point.Round method
 
-Converteert het gespecificeerdePointF naar een Point-object door het af te rondenPoint waarden tot op het dichtstbijzijnde gehele getal.
+Converteert de opgegeven PointF naar een Point-object door de Point-waarden af te ronden op het dichtstbijzijnde gehele getal.
 
 ```csharp
 public static Point Round(PointF value)
@@ -16,17 +16,17 @@ public static Point Round(PointF value)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| value | PointF | DePointF bekeren. |
+| value | PointF | De PointF om te converteren. |
 
-### Winstwaarde
+### Retourwaarde
 
-DePoint deze methode converteert naar.
+Het Point waar deze methode naartoe converteert.
 
 ### Zie ook
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* naamruimte [System.Drawing](../../point/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

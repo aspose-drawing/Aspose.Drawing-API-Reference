@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkOrchid
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de donkere orchideePen .
+title: "Pens.DarkOrchid"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Geeft de donkere orchidee Pen terug"
 type: docs
 weight: 310
 url: /nl/net/system.drawing/pens/darkorchid/
 ---
 ## Pens.DarkOrchid property
 
-Krijgt de donkere orchideePen .
+Haalt de donkerorchidee Pen.
 
 ```csharp
 public static Pen DarkOrchid { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De donkere orchideePen .
+De donkere orchidee Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

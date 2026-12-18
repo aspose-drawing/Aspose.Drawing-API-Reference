@@ -1,14 +1,14 @@
 ---
-title: Pen.Pen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen constructeur. Initialiseert een nieuw exemplaar van hetPen klasse met de gespecificeerdeColor .
+title: "Pen.Pen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-constructor. Initialiseert een nieuw exemplaar van de Pen-klasse met de opgegeven kleur."
 type: docs
 weight: 10
 url: /nl/net/system.drawing/pen/pen/
 ---
 ## Pen(Color) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`Pen`](../) klasse met de gespecificeerdeColor .
+Initialiseert een nieuw exemplaar van de [`Pen`](../)-klasse met de opgegeven kleur.
 
 ```csharp
 public Pen(Color color)
@@ -16,20 +16,20 @@ public Pen(Color color)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| color | Color | AColor dat bepaalt de vuleigenschappen hiervanPen. |
+| kleur | Color | Een kleur die de vul-eigenschappen van deze Pen bepaalt. |
 
 ### Zie ook
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Brush, float) {#constructor_1}
 
-Initialiseert een nieuwe instantie van de klasse Pen met het opgegeven penseel en de opgegeven breedte.
+Initialiseert een nieuw exemplaar van de Pen‑klasse met de opgegeven Brush en Width.
 
 ```csharp
 public Pen(Brush brush, float width)
@@ -37,21 +37,21 @@ public Pen(Brush brush, float width)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| brush | Brush | Een penseel dat de kenmerken van deze pen bepaalt. |
-| width | Single | De breedte van de nieuwe Pen. |
+| kwast | Kwast | Een Brush die de kenmerken van deze Pen bepaalt. |
+| breedte | Single | De breedte van de nieuwe Pen. |
 
 ### Zie ook
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Brush) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`Pen`](../) klasse met de gespecificeerdeBrush .
+Initialiseert een nieuw exemplaar van de [`Pen`](../) klasse met de opgegeven Brush.
 
 ```csharp
 public Pen(Brush brush)
@@ -59,20 +59,20 @@ public Pen(Brush brush)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| brush | Brush | ABrush dat bepaalt de vuleigenschappen hiervanPen. |
+| kwast | Kwast | Een Brush die de vul-eigenschappen van deze Pen bepaalt. |
 
 ### Zie ook
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Pen(Color, float) {#constructor_3}
 
-Initialiseert een nieuwe instantie van de klasse Pen met de opgegeven eigenschappen Kleur en Breedte.
+Initialiseert een nieuw exemplaar van de Pen‑klasse met de opgegeven Color‑ en Width‑eigenschappen.
 
 ```csharp
 public Pen(Color color, float width)
@@ -80,14 +80,14 @@ public Pen(Color color, float width)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| color | Color | Een kleurstructuur die de kleur van deze pen aangeeft. |
-| width | Single | Een waarde die de breedte van deze pen aangeeft. |
+| kleur | Color | Een Color-structuur die de kleur van deze Pen aangeeft. |
+| breedte | Single | Een waarde die de breedte van deze Pen aangeeft. |
 
 ### Zie ook
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

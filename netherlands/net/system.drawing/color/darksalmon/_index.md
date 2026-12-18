@@ -1,27 +1,27 @@
 ---
-title: Color.DarkSalmon
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FFE9967A.
+title: "Color.DarkSalmon"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleureigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FFE9967A"
 type: docs
 weight: 330
 url: /nl/net/system.drawing/color/darksalmon/
 ---
 ## Color.DarkSalmon property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FFE9967A.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FFE9967A.
 
 ```csharp
 public static Color DarkSalmon { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkKhaki
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de donkere kakiPen .
+title: "Pens.DarkKhaki"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de donker khaki Pen op"
 type: docs
 weight: 270
 url: /nl/net/system.drawing/pens/darkkhaki/
 ---
 ## Pens.DarkKhaki property
 
-Krijgt de donkere kakiPen .
+Haalt de donkerkhaki Pen.
 
 ```csharp
 public static Pen DarkKhaki { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De donkere kakiPen .
+De donker khaki Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Graphics.RenderingOrigin
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Haalt of stelt de oorsprong van de weergave hiervan inGraphics voor dithering en voor arceerborstels.
+title: "Graphics.RenderingOrigin"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Haalt de renderingsherkomst op of stelt deze in voor dithering en voor hatchpenselen."
 type: docs
 weight: 150
 url: /nl/net/system.drawing/graphics/renderingorigin/
 ---
 ## Graphics.RenderingOrigin property
 
-Haalt of stelt de oorsprong van de weergave hiervan inGraphics voor dithering en voor arceerborstels.
+Haalt op of stelt de renderingsherkomst van deze Graphics in voor dithering en voor hatchpenselen.
 
 ```csharp
 public Point RenderingOrigin { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-EENPoint structuur die de ditheroorsprong vertegenwoordigt voor 8-bits-per-pixel en 16-bits-per-pixel dithering en wordt ook gebruikt om de oorsprong in te stellen voor arceerborstels.
+Een Point-structuur die de dither-herkomst vertegenwoordigt voor 8-bits-per-pixel en 16-bits-per-pixel dithering en ook wordt gebruikt om de herkomst voor hatchpenselen in te stellen.
 
 ### Zie ook
 
 * struct [Point](../../point/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

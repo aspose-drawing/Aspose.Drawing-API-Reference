@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.GetHashCode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: CharacterRange methode. Retourneert de hashcode voor deze instantie.
+title: "CharacterRange.GetHashCode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "CharacterRange-methode. Retourneert de hashcode voor deze instantie."
 type: docs
 weight: 50
 url: /nl/net/system.drawing/characterrange/gethashcode/
 ---
 ## CharacterRange.GetHashCode method
 
-Retourneert de hash-code voor deze instantie.
+Retourneert de hashcode voor deze instantie.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een 32-bits geheel getal met teken dat de hash-code is voor deze instantie.
+Een 32-bits ondertekend geheel getal dat de hashcode voor deze instantie is.
 
 ### Zie ook
 
 * struct [CharacterRange](../)
-* naamruimte [System.Drawing](../../characterrange/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.Empty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Point veld. Vertegenwoordigt eenPoint dat heeftX EnY waarden ingesteld op nul.
+title: "Point.Empty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Point-veld. Stelt een Point voor dat X- en Y-waarden heeft die op nul zijn ingesteld"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/point/empty/
 ---
 ## Point.Empty field
 
-Vertegenwoordigt eenPoint dat heeftX EnY waarden ingesteld op nul.
+Stelt een Point voor waarvan de X- en Y-waarden op nul zijn gezet.
 
 ```csharp
 public static readonly Point Empty;
@@ -17,7 +17,7 @@ public static readonly Point Empty;
 ### Zie ook
 
 * struct [Point](../)
-* naamruimte [System.Drawing](../../point/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

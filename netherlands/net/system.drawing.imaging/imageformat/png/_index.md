@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Png
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageFormat eigendom. Krijgt het W3C Portable Network Graphics PNG beeldformaat.
+title: "ImageFormat.Png"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageFormat eigenschap. Geeft het W3C Portable Network Graphics PNG-afbeeldingsformaat terug"
 type: docs
 weight: 90
 url: /nl/net/system.drawing.imaging/imageformat/png/
 ---
 ## ImageFormat.Png property
 
-Krijgt het W3C Portable Network Graphics (PNG) beeldformaat.
+Haalt het W3C Portable Network Graphics (PNG)-afbeeldingsformaat op.
 
 ```csharp
 public static ImageFormat Png { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Png { get; }
 ### Zie ook
 
 * class [ImageFormat](../)
-* naamruimte [System.Drawing.Imaging](../../imageformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

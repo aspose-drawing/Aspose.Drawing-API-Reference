@@ -1,27 +1,27 @@
 ---
-title: Color.LightSeaGreen
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt een door het systeem gedefinieerde kleur met een ARGBwaarde van FF20B2AA.
+title: "Color.LightSeaGreen"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Color eigenschap. Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van FF20B2AA"
 type: docs
 weight: 720
 url: /nl/net/system.drawing/color/lightseagreen/
 ---
 ## Color.LightSeaGreen property
 
-Krijgt een door het systeem gedefinieerde kleur met een ARGB-waarde van #FF20B2AA.
+Haalt een systeemgedefinieerde kleur op die een ARGB-waarde heeft van #FF20B2AA.
 
 ```csharp
 public static Color LightSeaGreen { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-AColor vertegenwoordigt een door het systeem gedefinieerde kleur.
+Een Color die een systeem‑gedefinieerde kleur vertegenwoordigt.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

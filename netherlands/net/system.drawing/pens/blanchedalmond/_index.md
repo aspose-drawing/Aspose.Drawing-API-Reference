@@ -1,28 +1,28 @@
 ---
-title: Pens.BlanchedAlmond
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de geblancheerde amandelPen .
+title: "Pens.BlanchedAlmond"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Haalt de gebakken amandel Pen op"
 type: docs
 weight: 90
 url: /nl/net/system.drawing/pens/blanchedalmond/
 ---
 ## Pens.BlanchedAlmond property
 
-Krijgt de geblancheerde amandelPen .
+Haalt de blanched almond Pen op.
 
 ```csharp
 public static Pen BlanchedAlmond { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De geblancheerde amandelPen .
+De gebakken amandel Pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

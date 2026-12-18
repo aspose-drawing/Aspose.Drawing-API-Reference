@@ -1,27 +1,27 @@
 ---
-title: DrawingSettings.StrictMode
-second_title: Aspose.Drawing voor .NET API-referentie
-description: DrawingSettings eigendom. Haalt of stelt een waarde in die aangeeft of het striktere afvangen van nietgeïmplementeerde functies is ingeschakeld.
+title: "DrawingSettings.StrictMode"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "DrawingSettings-eigenschap. Haalt een waarde op of stelt deze in die aangeeft of het strengere opvangen van niet-ondersteunde functies is ingeschakeld"
 type: docs
 weight: 10
 url: /nl/net/system.drawing/drawingsettings/strictmode/
 ---
 ## DrawingSettings.StrictMode property
 
-Haalt of stelt een waarde in die aangeeft of het striktere afvangen van niet-geïmplementeerde functies is ingeschakeld.
+Haalt op of stelt een waarde in die aangeeft of het strengere opvangen van niet-implementeerde functies is ingeschakeld.
 
 ```csharp
 public static bool StrictMode { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Indien ingesteld op true, in het geval van het gebruik van functies/parameters die niet correct werken in de huidige implementatie zal de bibliotheek NotImplementedException genereren. Indien ingesteld op false, kunnen sommige parameters worden genegeerd om het gebruikersprogramma de kans te geven te werken. In dat geval tekenresultaten kunnen er anders uitzien in vergelijking met GDI+.
+Als dit op true wordt gezet, zal de bibliotheek bij het gebruik van functies/parameters die niet correct werken in de huidige implementatie een NotImplementedException gooien. Als dit op false wordt gezet, kunnen sommige parameters worden genegeerd om het gebruikersprogramma de kans te geven te werken. In dat geval kunnen de tekenresultaten er anders uitzien in vergelijking met GDI+.
 
 ### Zie ook
 
 * class [DrawingSettings](../)
-* naamruimte [System.Drawing](../../drawingsettings/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../drawingsettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

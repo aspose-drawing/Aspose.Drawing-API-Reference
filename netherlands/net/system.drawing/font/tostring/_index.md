@@ -1,27 +1,27 @@
 ---
-title: Font.ToString
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Font methode. Retourneert hiervan een door mensen leesbare tekenreeksrepresentatieFont .
+title: "Font.ToString"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Font-methode. Retourneert een menselijk leesbare tekenreeksrepresentatie van dit lettertype."
 type: docs
 weight: 230
 url: /nl/net/system.drawing/font/tostring/
 ---
 ## Font.ToString method
 
-Retourneert hiervan een door mensen leesbare tekenreeksrepresentatieFont .
+Geeft een menselijk leesbare tekenreeksrepresentatie van dit Lettertype terug.
 
 ```csharp
 public override string ToString()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een tekenreeks die dit vertegenwoordigtFont .
+Een tekenreeks die dit lettertype vertegenwoordigt.
 
 ### Zie ook
 
 * class [Font](../)
-* naamruimte [System.Drawing](../../font/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

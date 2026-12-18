@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Empty
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF veld. Vertegenwoordigt een instantie van deRectangleFklasse waarvan de leden niet zijn geïnitialiseerd.
+title: "RectangleF.Empty"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-veld. Vertegenwoordigt een instantie van de RectangleF-klasse met zijn leden niet geïnitialiseerd"
 type: docs
 weight: 20
 url: /nl/net/system.drawing/rectanglef/empty/
 ---
 ## RectangleF.Empty field
 
-Vertegenwoordigt een instantie van deRectangleFklasse waarvan de leden niet zijn geïnitialiseerd.
+Stelt een instantie van de RectangleF-klasse voor met zijn leden niet geïnitialiseerd.
 
 ```csharp
 public static readonly RectangleF Empty;
@@ -17,7 +17,7 @@ public static readonly RectangleF Empty;
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

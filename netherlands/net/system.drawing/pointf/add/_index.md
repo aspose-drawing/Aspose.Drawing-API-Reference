@@ -1,14 +1,14 @@
 ---
-title: PointF.Add
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PointF methode. Vertaalt een gegevenPointF door een opgegevenSizeF .
+title: "PointF.Add"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PointF-methode. Vertaalt een opgegeven PointF met een gespecificeerde SizeF"
 type: docs
 weight: 30
 url: /nl/net/system.drawing/pointf/add/
 ---
 ## Add(PointF, Size) {#add}
 
-Vertaalt een gegevenPointF door een opgegevenSizeF .
+Verschuift een gegeven PointF met een opgegeven SizeF.
 
 ```csharp
 public static PointF Add(PointF orig, Size size)
@@ -16,25 +16,25 @@ public static PointF Add(PointF orig, Size size)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| orig | PointF | DePointF vertalen. |
-| size | Size | DeSize dat specificeert de nummers die moeten worden toegevoegd aan de coördinaten van*orig*. |
+| orig | PointF | De PointF om te vertalen. |
+| size | Size | De Size die de getallen specificeert die aan de coördinaten van *orig* moeten worden toegevoegd. |
 
-### Winstwaarde
+### Retourwaarde
 
-De vertaaldePointF .
+De vertaalde PointF.
 
 ### Zie ook
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Add(PointF, SizeF) {#add_1}
 
-Vertaalt een gegevenPointF door een opgegevenSizeF .
+Verschuift een gegeven PointF met een opgegeven SizeF.
 
 ```csharp
 public static PointF Add(PointF orig, SizeF sizeF)
@@ -42,18 +42,18 @@ public static PointF Add(PointF orig, SizeF sizeF)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| orig | PointF | DePointF vertalen. |
-| sizeF | SizeF | DeSizeF dat specificeert de nummers die moeten worden toegevoegd aan de coördinaten van*orig*. |
+| orig | PointF | De PointF om te vertalen. |
+| sizeF | SizeF | De SizeF die de getallen specificeert die aan de coördinaten van *orig* moeten worden toegevoegd. |
 
-### Winstwaarde
+### Retourwaarde
 
-De vertaaldePointF .
+De vertaalde PointF.
 
 ### Zie ook
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* naamruimte [System.Drawing](../../pointf/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

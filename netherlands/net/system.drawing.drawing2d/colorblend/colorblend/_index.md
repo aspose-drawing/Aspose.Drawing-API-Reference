@@ -1,14 +1,14 @@
 ---
-title: ColorBlend.ColorBlend
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorBlend constructeur. Initialiseert een nieuw exemplaar van hetColorBlend klasse.
+title: "ColorBlend.ColorBlend"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorBlend constructor. Initialiseert een nieuw exemplaar van de ColorBlend-klasse"
 type: docs
 weight: 10
 url: /nl/net/system.drawing.drawing2d/colorblend/colorblend/
 ---
 ## ColorBlend() {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`ColorBlend`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`ColorBlend`](../) klasse.
 
 ```csharp
 public ColorBlend()
@@ -17,14 +17,14 @@ public ColorBlend()
 ### Zie ook
 
 * class [ColorBlend](../)
-* naamruimte [System.Drawing.Drawing2D](../../colorblend/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorBlend(int) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`ColorBlend`](../)klasse met het opgegeven aantal kleuren en posities.
+Initialiseert een nieuw exemplaar van de [`ColorBlend`](../) klasse met het opgegeven aantal kleuren en posities.
 
 ```csharp
 public ColorBlend(int count)
@@ -32,12 +32,12 @@ public ColorBlend(int count)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| count | Int32 | Het aantal kleuren en posities hierinColorBlend. |
+| count | Int32 | Het aantal kleuren en posities in deze ColorBlend. |
 
 ### Zie ook
 
 * class [ColorBlend](../)
-* naamruimte [System.Drawing.Drawing2D](../../colorblend/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

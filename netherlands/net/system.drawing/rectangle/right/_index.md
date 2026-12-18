@@ -1,14 +1,14 @@
 ---
-title: Rectangle.Right
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Rectangle eigendom. Haalt de xcoördinaat op die de som is van de eigenschapswaarden X en Breedte van deze rechthoekstructuur.
+title: "Rectangle.Right"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Rectangle-eigenschap. Haalt de x-coördinaat op die de som is van de X- en Width-eigenschapswaarden van deze Rectangle-structuur"
 type: docs
 weight: 150
 url: /nl/net/system.drawing/rectangle/right/
 ---
 ## Rectangle.Right property
 
-Haalt de x-coördinaat op die de som is van de eigenschapswaarden X en Breedte van deze rechthoekstructuur.
+Haalt de x-coördinaat op die de som is van de X- en Width-eigenschapswaarden van deze Rectangle-structuur.
 
 ```csharp
 public int Right { get; }
@@ -17,7 +17,7 @@ public int Right { get; }
 ### Zie ook
 
 * struct [Rectangle](../)
-* naamruimte [System.Drawing](../../rectangle/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

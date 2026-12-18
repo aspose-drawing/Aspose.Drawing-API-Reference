@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.RotateTransform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: LinearGradientBrush methode. Roteert de lokale geometrische transformatie met de gespecificeerde hoeveelheid. Deze methode voegt de rotatie toe aan de transformatie.
+title: "LinearGradientBrush.RotateTransform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "LinearGradientBrush methode. Roteert de lokale geometrische transformatie met de opgegeven hoeveelheid. Deze methode plaatst de rotatie vóór de transformatie."
 type: docs
 weight: 120
 url: /nl/net/system.drawing.drawing2d/lineargradientbrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Roteert de lokale geometrische transformatie met de gespecificeerde hoeveelheid. Deze methode voegt de rotatie toe aan de transformatie.
+Roteert de lokale geometrische transformatie met de opgegeven hoeveelheid. Deze methode plaatst de rotatiematrix vóór de transformatie.
 
 ```csharp
 public void RotateTransform(float angle)
@@ -16,13 +16,13 @@ public void RotateTransform(float angle)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| angle | Single | De rotatiehoek. |
+| hoek | Single | De rotatiehoek. |
 
 ### Zie ook
 
 * class [LinearGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -36,14 +36,14 @@ public void RotateTransform(float angle, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| angle | Single | De rotatiehoek. |
-| order | MatrixOrder | AMatrixOrder dat specificeert of de rotatiematrix moet worden toegevoegd of voorafgegaan. |
+| hoek | Single | De rotatiehoek. |
+| volgorde | MatrixOrder | Een MatrixOrder die aangeeft of de rotatiematrix moet worden toegevoegd of vóór de transformatie moet worden geplaatst. |
 
 ### Zie ook
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* naamruimte [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

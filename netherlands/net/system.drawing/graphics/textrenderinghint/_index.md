@@ -1,14 +1,14 @@
 ---
-title: Graphics.TextRenderingHint
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Haalt of stelt de weergavemodus in voor tekst die hieraan is gekoppeldGraphics .
+title: "Graphics.TextRenderingHint"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Haalt de weergavemodus op of stelt deze in voor tekst die aan deze Graphics is gekoppeld."
 type: docs
 weight: 180
 url: /nl/net/system.drawing/graphics/textrenderinghint/
 ---
 ## Graphics.TextRenderingHint property
 
-Haalt of stelt de weergavemodus in voor tekst die hieraan is gekoppeldGraphics .
+Haalt op of stelt de rendermodus in voor tekst die aan deze Graphics is gekoppeld.
 
 ```csharp
 public TextRenderingHint TextRenderingHint { get; set; }
@@ -18,7 +18,7 @@ public TextRenderingHint TextRenderingHint { get; set; }
 
 * enum [TextRenderingHint](../../../system.drawing.text/textrenderinghint/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

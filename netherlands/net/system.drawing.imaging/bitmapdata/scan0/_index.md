@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Scan0
-second_title: Aspose.Drawing voor .NET API-referentie
-description: BitmapData eigendom. Haalt of stelt het adres in van de eerste pixelgegevens in de bitmap. Dit kan ook worden gezien als de eerste scanregel in de bitmap.
+title: "BitmapData.Scan0"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "BitmapData-eigenschap. Haalt of stelt het adres van de eerste pixelgegevens in de bitmap in. Dit kan ook worden beschouwd als de eerste scanlijn in de bitmap."
 type: docs
 weight: 40
 url: /nl/net/system.drawing.imaging/bitmapdata/scan0/
 ---
 ## BitmapData.Scan0 property
 
-Haalt of stelt het adres in van de eerste pixelgegevens in de bitmap. Dit kan ook worden gezien als de eerste scanregel in de bitmap.
+Haalt of stelt het adres van de eerste pixelgegevens in de bitmap in. Dit kan ook worden gezien als de eerste scanlijn in de bitmap
 
 ```csharp
 public IntPtr Scan0 { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Het adres van de eerste pixelgegevens in de bitmap.
 
 ### Zie ook
 
 * class [BitmapData](../)
-* naamruimte [System.Drawing.Imaging](../../bitmapdata/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

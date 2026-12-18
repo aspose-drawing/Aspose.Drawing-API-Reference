@@ -1,27 +1,27 @@
 ---
-title: Color.A
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Color eigendom. Krijgt de alfacomponentwaarde hiervanColor structuur.
+title: "Color.A"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Kleur-eigenschap. Geeft de alfa-componentwaarde van deze Kleur-structuur"
 type: docs
 weight: 1460
 url: /nl/net/system.drawing/color/a/
 ---
 ## Color.A property
 
-Krijgt de alfacomponentwaarde hiervanColor structuur.
+Haalt de alfa‑componentwaarde van deze Color‑structuur op.
 
 ```csharp
 public byte A { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De waarde van de alfacomponent hiervanColor.
+De alfa-componentwaarde van deze Kleur.
 
 ### Zie ook
 
 * struct [Color](../)
-* naamruimte [System.Drawing](../../color/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

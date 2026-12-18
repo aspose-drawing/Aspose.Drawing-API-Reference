@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.Jpeg
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageFormat eigendom. Krijgt het JPEGbeeldformaat Joint Photographic Experts Group.
+title: "ImageFormat.Jpeg"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageFormat-eigenschap. Haalt het Joint Photographic Experts Group (JPEG) afbeeldingsformaat op"
 type: docs
 weight: 70
 url: /nl/net/system.drawing.imaging/imageformat/jpeg/
 ---
 ## ImageFormat.Jpeg property
 
-Krijgt het JPEG-beeldformaat (Joint Photographic Experts Group).
+Haalt het Joint Photographic Experts Group (JPEG)-afbeeldingsformaat op.
 
 ```csharp
 public static ImageFormat Jpeg { get; }
@@ -17,7 +17,7 @@ public static ImageFormat Jpeg { get; }
 ### Zie ook
 
 * class [ImageFormat](../)
-* naamruimte [System.Drawing.Imaging](../../imageformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

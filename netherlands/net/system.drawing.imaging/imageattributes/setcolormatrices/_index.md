@@ -1,7 +1,7 @@
 ---
-title: ImageAttributes.SetColorMatrices
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ImageAttributes methode. Stelt de kleuraanpassingsmatrix en de grijswaardenaanpassingsmatrix in voor de standaardcategorie.
+title: "ImageAttributes.SetColorMatrices"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ImageAttributes methode. Stelt de kleuraanpassingsmatrix en de grijstinten‑aanpassingsmatrix in voor de standaardcategorie."
 type: docs
 weight: 160
 url: /nl/net/system.drawing.imaging/imageattributes/setcolormatrices/
@@ -17,14 +17,14 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | newColorMatrix | ColorMatrix | De kleuraanpassingsmatrix. |
-| grayMatrix | ColorMatrix | De grijswaarden-aanpassingsmatrix. |
+| grayMatrix | ColorMatrix | De grijstint-aanpassingsmatrix. |
 
 ### Zie ook
 
 * class [ColorMatrix](../../colormatrix/)
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -40,22 +40,22 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | newColorMatrix | ColorMatrix | De kleuraanpassingsmatrix. |
-| grayMatrix | ColorMatrix | De grijswaarden-aanpassingsmatrix. |
-| flags | ColorMatrixFlag | Een onderdeel vanColorMatrixFlag dat specificeert het type afbeelding en de kleur die worden beïnvloed door de matrices voor kleuraanpassing en grijstintenaanpassing. |
+| grayMatrix | ColorMatrix | De grijstint-aanpassingsmatrix. |
+| flags | ColorMatrixFlag | Een element van ColorMatrixFlag dat het type afbeelding en kleur specificeert dat wordt beïnvloed door de kleurcorrectie- en grijswaardencorrectiematrices. |
 
 ### Zie ook
 
 * class [ColorMatrix](../../colormatrix/)
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetColorMatrices(ColorMatrix, ColorMatrix, ColorMatrixFlag, ColorAdjustType) {#setcolormatrices_2}
 
-Stelt de kleuraanpassingsmatrix en de grijswaardenaanpassingsmatrix in voor een gespecificeerde categorie.
+Stelt de kleuraanpassingsmatrix en de grijswaardenaanpassingsmatrix in voor een opgegeven categorie.
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix, 
@@ -65,9 +65,9 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | newColorMatrix | ColorMatrix | De kleuraanpassingsmatrix. |
-| grayMatrix | ColorMatrix | De grijswaarden-aanpassingsmatrix. |
-| mode | ColorMatrixFlag | Een onderdeel vanColorMatrixFlag dat het type afbeelding specificeert en de kleur die worden beïnvloed door de matrices voor kleuraanpassing en grijstintenaanpassing. |
-| type | ColorAdjustType | Een onderdeel vanColorAdjustType dat specificeert de categorie waarvoor de matrices voor kleuraanpassing en grijstintenaanpassing zijn ingesteld. |
+| grayMatrix | ColorMatrix | De grijstint-aanpassingsmatrix. |
+| modus | ColorMatrixFlag | Een element van ColorMatrixFlag dat het type afbeelding en kleur specificeert dat wordt beïnvloed door de kleurcorrectie- en grijswaardencorrectiematrices. |
+| type | ColorAdjustType | Een element van ColorAdjustType dat de categorie specificeert waarvoor de kleurcorrectie- en grijswaardencorrectiematrices worden ingesteld. |
 
 ### Zie ook
 
@@ -75,7 +75,7 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* naamruimte [System.Drawing.Imaging](../../imageattributes/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

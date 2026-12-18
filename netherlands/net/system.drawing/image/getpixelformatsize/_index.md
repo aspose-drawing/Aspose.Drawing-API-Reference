@@ -1,14 +1,14 @@
 ---
-title: Image.GetPixelFormatSize
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Image methode. Retourneert de kleurdiepte in aantal bits per pixel van de opgegeven pixelindeling.
+title: "Image.GetPixelFormatSize"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Image methode. Retourneert de kleurdiepte in aantal bits per pixel van het opgegeven pixelformaat"
 type: docs
 weight: 310
 url: /nl/net/system.drawing/image/getpixelformatsize/
 ---
 ## Image.GetPixelFormatSize method
 
-Retourneert de kleurdiepte, in aantal bits per pixel, van de opgegeven pixelindeling.
+Retourneert de kleurdiepte, in aantal bits per pixel, van het opgegeven pixelformaat.
 
 ```csharp
 public static int GetPixelFormatSize(PixelFormat pixfmt)
@@ -16,9 +16,9 @@ public static int GetPixelFormatSize(PixelFormat pixfmt)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| pixfmt | PixelFormat | DePixelFormat lid dat het formaat specificeert waarvoor de grootte moet worden gevonden. |
+| pixfmt | PixelFormat | De PixelFormat lid die het formaat specificeert waarvoor de grootte moet worden gevonden. |
 
-### Winstwaarde
+### Retourwaarde
 
 De kleurdiepte van het opgegeven pixelformaat.
 
@@ -26,7 +26,7 @@ De kleurdiepte van het opgegeven pixelformaat.
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* naamruimte [System.Drawing](../../image/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

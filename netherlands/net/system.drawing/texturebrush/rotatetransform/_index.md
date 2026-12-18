@@ -1,14 +1,14 @@
 ---
-title: TextureBrush.RotateTransform
-second_title: Aspose.Drawing voor .NET API-referentie
-description: TextureBrush methode. Roteert de lokale geometrische transformatie hiervanTextureBrush object met de opgegeven hoeveelheid. Deze methode voegt de rotatie toe aan de transformatie.
+title: "TextureBrush.RotateTransform"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "TextureBrush-methode. Roteert de lokale geometrische transformatie van dit TextureBrush-object met de opgegeven hoeveelheid. Deze methode plaatst de rotatie vóór de transformatie."
 type: docs
 weight: 80
 url: /nl/net/system.drawing/texturebrush/rotatetransform/
 ---
 ## RotateTransform(float) {#rotatetransform}
 
-Roteert de lokale geometrische transformatie hiervanTextureBrush object met de opgegeven hoeveelheid. Deze methode voegt de rotatie toe aan de transformatie.
+Roteert de lokale geometrische transformatie van dit TextureBrush-object met de opgegeven hoeveelheid. Deze methode voegt de rotatie voor de transformatie toe.
 
 ```csharp
 public void RotateTransform(float angle)
@@ -16,19 +16,19 @@ public void RotateTransform(float angle)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| angle | Single | De rotatiehoek. |
+| hoek | Single | De rotatiehoek. |
 
 ### Zie ook
 
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## RotateTransform(float, MatrixOrder) {#rotatetransform_1}
 
-Roteert de lokale geometrische transformatie hiervanTextureBrush object met de opgegeven hoeveelheid in de opgegeven volgorde.
+Roteert de lokale geometrische transformatie van dit TextureBrush-object met de opgegeven hoeveelheid in de opgegeven volgorde.
 
 ```csharp
 public void RotateTransform(float angle, MatrixOrder order)
@@ -36,14 +36,14 @@ public void RotateTransform(float angle, MatrixOrder order)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| angle | Single | De rotatiehoek. |
-| order | MatrixOrder | AMatrixOrder opsomming die aangeeft of de rotatiematrix moet worden toegevoegd of voorafgegaan. |
+| hoek | Single | De rotatiehoek. |
+| volgorde | MatrixOrder | Een MatrixOrder-enumeratie die aangeeft of de rotatiematrix moet worden toegevoegd of vóór de bestaande matrix moet worden geplaatst. |
 
 ### Zie ook
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* naamruimte [System.Drawing](../../texturebrush/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: StringFormat.DigitSubstitutionLanguage
-second_title: Aspose.Drawing voor .NET API-referentie
-description: StringFormat eigendom. Krijgt de taal die wordt gebruikt wanneer lokale cijfers worden vervangen door westerse cijfers.
+title: "StringFormat.DigitSubstitutionLanguage"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "StringFormat-eigenschap. Haalt de taal op die wordt gebruikt wanneer lokale cijfers worden vervangen door westerse cijfers."
 type: docs
 weight: 50
 url: /nl/net/system.drawing/stringformat/digitsubstitutionlanguage/
 ---
 ## StringFormat.DigitSubstitutionLanguage property
 
-Krijgt de taal die wordt gebruikt wanneer lokale cijfers worden vervangen door westerse cijfers.
+Haalt de taal op die wordt gebruikt wanneer lokale cijfers worden vervangen door westerse cijfers.
 
 ```csharp
 public int DigitSubstitutionLanguage { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een taal-ID (National Language Support) (NLS) die de taal identificeert die zal worden gebruikt wanneer lokale cijfers worden vervangen door westerse cijfers. U kunt deLCID eigendom van eenCultureInfo object als de NLS-taal-ID. Stel dat u eenCultureInfo object door de tekenreeks "ar-EG" door te geven aan aCultureInfo constructeur. Als je voorbij deLCID property daarvanCultureInfo bezwaar mee.Traditional naar de[`SetDigitSubstitution`](../setdigitsubstitution/) methode, dan worden Arabisch-Indische cijfers vervangen door westerse cijfers op het moment van weergave.
+Een National Language Support (NLS) taal‑identificatie die de taal aangeeft die wordt gebruikt wanneer lokale cijfers worden vervangen door westerse cijfers. U kunt de LCID‑eigenschap van een CultureInfo‑object doorgeven als de NLS‑taalidentificatie. Bijvoorbeeld, stel dat u een CultureInfo‑object maakt door de tekenreeks "ar-EG" door te geven aan een CultureInfo‑constructor. Als u de LCID‑eigenschap van dat CultureInfo‑object samen met .Traditional doorgeeft aan de [`SetDigitSubstitution`](../setdigitsubstitution/)‑methode, dan worden Arabisch‑Indiase cijfers vervangen door westerse cijfers tijdens het weergeven.
 
 ### Zie ook
 
 * class [StringFormat](../)
-* naamruimte [System.Drawing](../../stringformat/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

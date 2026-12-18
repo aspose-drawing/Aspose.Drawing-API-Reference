@@ -1,7 +1,7 @@
 ---
-title: PrinterSettings.PrintRange
-second_title: Aspose.Drawing voor .NET API-referentie
-description: PrinterSettings eigendom. Haalt de paginanummers op die de gebruiker heeft opgegeven om af te drukken.
+title: "PrinterSettings.PrintRange"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "PrinterSettings-eigenschap. Haalt de paginanummers op die de gebruiker heeft opgegeven om af te drukken"
 type: docs
 weight: 40
 url: /nl/net/system.drawing.printing/printersettings/printrange/
@@ -14,21 +14,21 @@ Haalt de paginanummers op die de gebruiker heeft opgegeven om af te drukken.
 public static PrintRange PrintRange { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een van de`PrintRange` waarden.
+Een van de `PrintRange`-waarden.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| exceptie | conditie |
 | --- | --- |
-| InvalidEnumArgumentException | De waarde van de`PrintRange` eigendom is niet een van de`PrintRange` waarden. |
+| InvalidEnumArgumentException | De waarde van de `PrintRange`-eigenschap is geen van de `PrintRange`-waarden. |
 
 ### Zie ook
 
 * enum [PrintRange](../../printrange/)
 * class [PrinterSettings](../)
-* naamruimte [System.Drawing.Printing](../../printersettings/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

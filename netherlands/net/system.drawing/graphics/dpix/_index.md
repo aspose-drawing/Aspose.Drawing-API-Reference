@@ -1,27 +1,27 @@
 ---
-title: Graphics.DpiX
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics eigendom. Krijgt de horizontale resolutie hiervanGraphics .
+title: "Graphics.DpiX"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-eigenschap. Geeft de horizontale resolutie van deze Graphics."
 type: docs
 weight: 70
 url: /nl/net/system.drawing/graphics/dpix/
 ---
 ## Graphics.DpiX property
 
-Krijgt de horizontale resolutie hiervanGraphics .
+Haalt de horizontale resolutie van deze Graphics op.
 
 ```csharp
 public float DpiX { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De waarde, in dots per inch, voor de horizontale resolutie ondersteund hierdoorGraphics.
+De waarde, in dots per inch, voor de horizontale resolutie die door deze Graphics wordt ondersteund.
 
 ### Zie ook
 
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

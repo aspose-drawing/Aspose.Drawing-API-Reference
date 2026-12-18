@@ -1,28 +1,28 @@
 ---
-title: Pens.OldLace
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pens eigendom. Krijgt de oude veterPen .
+title: "Pens.OldLace"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pens eigenschap. Verkrijgt de oude kant pen"
 type: docs
 weight: 970
 url: /nl/net/system.drawing/pens/oldlace/
 ---
 ## Pens.OldLace property
 
-Krijgt de oude veterPen .
+Haalt de oude kant Pen.
 
 ```csharp
 public static Pen OldLace { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De oude veterPen .
+De oude kant pen.
 
 ### Zie ook
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* naamruimte [System.Drawing](../../pens/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

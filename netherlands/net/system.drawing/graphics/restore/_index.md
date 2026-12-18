@@ -1,14 +1,14 @@
 ---
-title: Graphics.Restore
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Graphics methode. Herstelt de status hiervanGraphics aan de staat vertegenwoordigd door aGraphicsState .
+title: "Graphics.Restore"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Graphics-methode. Herstelt de status van deze Graphics naar de status die wordt weergegeven door een GraphicsState."
 type: docs
 weight: 670
 url: /nl/net/system.drawing/graphics/restore/
 ---
 ## Graphics.Restore method
 
-Herstelt de status hiervan[`Graphics`](../) aan de staat vertegenwoordigd door a[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+Herstelt de status van deze [`Graphics`](../) naar de status die wordt weergegeven door een [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/).
 
 ```csharp
 public void Restore(GraphicsState gstate)
@@ -16,13 +16,13 @@ public void Restore(GraphicsState gstate)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| gstate | GraphicsState | De staat. |
+| gstate | GraphicsState | De gstate. |
 
 ### Zie ook
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* naamruimte [System.Drawing](../../graphics/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum FontStyle
-second_title: Aspose.Drawing voor .NET API-referentie
-description: System.Drawing.FontStyle opsomming. Specificeert stijlinformatie toegepast op tekst.
+title: "Enum FontStyle"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "System.Drawing.FontStyle enum. Specificeert stijlinformatie die op tekst wordt toegepast"
 type: docs
-weight: 520
+weight: 510
 url: /nl/net/system.drawing/fontstyle/
 ---
 ## FontStyle enumeration
 
-Specificeert stijlinformatie toegepast op tekst.
+Specificeert stijlinformatie die op tekst wordt toegepast.
 
 ```csharp
 [Flags]
@@ -23,11 +23,11 @@ public enum FontStyle
 | Bold | `1` | Vette tekst. |
 | Italic | `2` | Cursieve tekst. |
 | Underline | `4` | Onderstreepte tekst. |
-| Strikeout | `8` | Tekst met een streep door het midden. |
+| Strikeout | `8` | Tekst met een doorstreepte lijn. |
 
 ### Zie ook
 
-* naamruimte [System.Drawing](../../system.drawing/)
-* montage [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

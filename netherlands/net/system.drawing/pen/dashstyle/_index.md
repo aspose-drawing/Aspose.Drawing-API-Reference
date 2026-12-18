@@ -1,28 +1,28 @@
 ---
-title: Pen.DashStyle
-second_title: Aspose.Drawing voor .NET API-referentie
-description: Pen eigendom. Hiermee wordt de stijl opgehaald of ingesteld die wordt gebruikt voor stippellijnen die hiermee worden getekendPen .
+title: "Pen.DashStyle"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "Pen-eigenschap. Haalt op of stelt de stijl in die wordt gebruikt voor gestippelde lijnen die met deze Pen zijn getekend"
 type: docs
 weight: 110
 url: /nl/net/system.drawing/pen/dashstyle/
 ---
 ## Pen.DashStyle property
 
-Hiermee wordt de stijl opgehaald of ingesteld die wordt gebruikt voor stippellijnen die hiermee worden getekendPen .
+Haalt de stijl op of stelt deze in die wordt gebruikt voor gestippelde lijnen die met deze Pen worden getekend.
 
 ```csharp
 public DashStyle DashStyle { get; set; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-ADashStyledat vertegenwoordigt hiermee de stijl die wordt gebruikt voor stippellijnen drawn Pen.
+Een DashStyle die de stijl vertegenwoordigt die wordt gebruikt voor gestippelde lijnen die met deze Pen zijn getekend.
 
 ### Zie ook
 
 * enum [DashStyle](../../../system.drawing.drawing2d/dashstyle/)
 * class [Pen](../)
-* naamruimte [System.Drawing](../../pen/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

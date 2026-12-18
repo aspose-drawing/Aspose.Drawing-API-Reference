@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Matrix10
-second_title: Aspose.Drawing voor .NET API-referentie
-description: ColorMatrix eigendom. Haalt of zet het element op de eerste rij en 0 nul kolom hiervanColorMatrix .
+title: "ColorMatrix.Matrix10"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "ColorMatrix eigenschap. Haalt of stelt het element op de eerste rij en 0 nul kolom van deze ColorMatrix"
 type: docs
 weight: 80
 url: /nl/net/system.drawing.imaging/colormatrix/matrix10/
 ---
 ## ColorMatrix.Matrix10 property
 
-Haalt of zet het element op de eerste rij en 0 (nul) kolom hiervanColorMatrix .
+Haalt op of stelt het element in op de eerste rij en 0 (nul) kolom van deze ColorMatrix.
 
 ```csharp
 public float Matrix10 { get; set; }
@@ -17,7 +17,7 @@ public float Matrix10 { get; set; }
 ### Zie ook
 
 * class [ColorMatrix](../)
-* naamruimte [System.Drawing.Imaging](../../colormatrix/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

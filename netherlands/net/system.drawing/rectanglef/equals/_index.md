@@ -1,14 +1,14 @@
 ---
-title: RectangleF.Equals
-second_title: Aspose.Drawing voor .NET API-referentie
-description: RectangleF methode. Bepaalt of de opgegevenObject  is gelijk aan deze instantie.
+title: "RectangleF.Equals"
+second_title: "Aspose.Drawing voor .NET API-referentie"
+description: "RectangleF-methode. Bepaalt of het opgegeven Object gelijk is aan deze instantie."
 type: docs
 weight: 190
 url: /nl/net/system.drawing/rectanglef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Bepaalt of de opgegevenObject , is gelijk aan deze instantie.
+Bepaalt of het opgegeven Object gelijk is aan deze instantie.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | DeObject te vergelijken met dit exemplaar. |
+| obj | Object | Het Object om te vergelijken met deze instantie. |
 
-### Winstwaarde
+### Retourwaarde
 
-`WAAR` als de opgegevenObject is gelijk aan deze instantie; anders,`vals` .
+`true` als het opgegeven Object gelijk is aan deze instantie; anders, `false`.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(RectangleF) {#equals}
 
-Test of andere[`RectangleF`](../) structuur heeft dezelfde locatie en grootte hiervan[`RectangleF`](../) structuur.
+Test of de andere [`RectangleF`](../)-structuur dezelfde locatie en grootte heeft als deze [`RectangleF`](../)-structuur.
 
 ```csharp
 public bool Equals(RectangleF other)
@@ -42,14 +42,14 @@ public bool Equals(RectangleF other)
 | --- | --- | --- |
 | other | RectangleF | Andere rechthoek om te testen |
 
-### Winstwaarde
+### Retourwaarde
 
-Deze methode retourneert`WAAR` als anders[`RectangleF`](../) structuur en de bijbehorende X-, Y-, Breedte- en Hoogte-eigenschappen zijn gelijk aan de overeenkomstige eigenschappen hiervan[`RectangleF`](../) structuur; anders,`vals` .
+Deze methode retourneert `true` als de andere [`RectangleF`](../) structuur en zijn X-, Y-, Breedte- en Hoogte‑eigenschappen gelijk zijn aan de overeenkomstige eigenschappen van deze [`RectangleF`](../) structuur; anders `false`.
 
 ### Zie ook
 
 * struct [RectangleF](../)
-* naamruimte [System.Drawing](../../rectanglef/)
-* montage [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 
