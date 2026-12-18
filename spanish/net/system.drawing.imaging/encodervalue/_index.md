@@ -1,14 +1,14 @@
 ---
-title: EncoderValue
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Se usa para especificar el valor del parámetro pasado a un codificador de imágenes JPEG o TIFF cuando se usa elEncoderParameters oEncoderParameters métodos.
+title: "Enumeración EncoderValue"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Enumeración System.Drawing.Imaging.EncoderValue. Se usa para especificar el valor del parámetro que se pasa a un codificador de imagen JPEG o TIFF al usar los métodos EncoderParameters o EncoderParameters."
 type: docs
-weight: 720
+weight: 710
 url: /es/net/system.drawing.imaging/encodervalue/
 ---
 ## EncoderValue enumeration
 
-Se usa para especificar el valor del parámetro pasado a un codificador de imágenes JPEG o TIFF cuando se usa elEncoderParameters) oEncoderParameters) métodos.
+Se usa para especificar el valor del parámetro pasado a un codificador de imagen JPEG o TIFF al usar los métodos EncoderParameters) o EncoderParameters).
 
 ```csharp
 public enum EncoderValue
@@ -18,34 +18,34 @@ public enum EncoderValue
 
 | Nombre | Valor | Descripción |
 | --- | --- | --- |
-| ColorTypeCMYK | `0` | No se usa en GDI+ versión 1.0. |
-| ColorTypeYCCK | `1` | No se usa en GDI+ versión 1.0. |
-| CompressionLZW | `2` | Especifica el esquema de compresión LZW. Se puede pasar al codificador TIFF como un parámetro que pertenece a la categoría Compresión. |
-| CompressionCCITT3 | `3` | Especifica el esquema de compresión CCITT3. Se puede pasar al codificador TIFF como un parámetro que pertenece a la categoría de compresión. |
-| CompressionCCITT4 | `4` | Especifica el esquema de compresión CCITT4. Se puede pasar al codificador TIFF como un parámetro que pertenece a la categoría de compresión. |
-| CompressionRle | `5` | Especifica el esquema de compresión RLE. Se puede pasar al codificador TIFF como un parámetro que pertenece a la categoría de compresión. |
-| CompressionNone | `6` | No especifica compresión. Se puede pasar al codificador TIFF como un parámetro que pertenece a la categoría de compresión. |
-| ScanMethodInterlaced | `7` | No se usa en GDI+ versión 1.0. |
-| ScanMethodNonInterlaced | `8` | No se usa en GDI+ versión 1.0. |
-| VersionGif87 | `9` | No se usa en GDI+ versión 1.0. |
-| VersionGif89 | `10` | No se usa en GDI+ versión 1.0. |
-| RenderProgressive | `11` | No se usa en GDI+ versión 1.0. |
-| RenderNonProgressive | `12` | No se usa en GDI+ versión 1.0. |
-| TransformRotate90 | `13` | Especifica que la imagen debe girarse 90 grados en el sentido de las agujas del reloj alrededor de su centro. Se puede pasar al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
-| TransformRotate180 | `14` | Especifica que la imagen debe girarse 180 grados sobre su centro. Se puede pasar al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
-| TransformRotate270 | `15` | Especifica que la imagen debe rotarse 270 grados en el sentido de las agujas del reloj alrededor de su centro. Se puede pasar al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
-| TransformFlipHorizontal | `16` | Especifica que la imagen se volteará horizontalmente (sobre el eje vertical). Se puede pasar al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
-| TransformFlipVertical | `17` | Especifica que la imagen se volteará verticalmente (sobre el eje horizontal). Se puede pasar al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
-| MultiFrame | `18` | Especifica que la imagen tiene más de un marco (página). Se puede pasar al codificador TIFF como un parámetro que pertenece a la categoría de marca de guardado. |
-| LastFrame | `19` | Especifica el último fotograma de una imagen de varios fotogramas. Se puede pasar al codificador TIFF como un parámetro que pertenece a la categoría de marca de guardado. |
-| Flush | `20` | Especifica que se debe cerrar un archivo o secuencia de varios fotogramas. Se puede pasar al codificador TIFF como un parámetro que pertenece a la categoría de marca de guardado. |
-| FrameDimensionTime | `21` | No se usa en GDI+ versión 1.0. |
-| FrameDimensionResolution | `22` | No se usa en GDI+ versión 1.0. |
-| FrameDimensionPage | `23` | Especifica que se agregará un marco a la dimensión de página de una imagen. Se puede pasar al codificador TIFF como un parámetro que pertenece a la categoría de marca de guardado. |
+| ColorTypeCMYK | `0` | No se usa en la versión 1.0 de GDI+. |
+| ColorTypeYCCK | `1` | No se usa en la versión 1.0 de GDI+. |
+| CompressionLZW | `2` | Especifica el esquema de compresión LZW. Puede pasarse al codificador TIFF como un parámetro que pertenece a la categoría Compresión. |
+| CompressionCCITT3 | `3` | Especifica el esquema de compresión CCITT3. Puede pasarse al codificador TIFF como un parámetro que pertenece a la categoría de compresión. |
+| CompressionCCITT4 | `4` | Especifica el esquema de compresión CCITT4. Puede pasarse al codificador TIFF como un parámetro que pertenece a la categoría de compresión. |
+| CompressionRle | `5` | Especifica el esquema de compresión RLE. Puede pasarse al codificador TIFF como un parámetro que pertenece a la categoría de compresión. |
+| CompressionNone | `6` | Especifica sin compresión. Puede pasarse al codificador TIFF como un parámetro que pertenece a la categoría de compresión. |
+| ScanMethodInterlaced | `7` | No se usa en la versión 1.0 de GDI+. |
+| ScanMethodNonInterlaced | `8` | No se usa en la versión 1.0 de GDI+. |
+| VersionGif87 | `9` | No se usa en la versión 1.0 de GDI+. |
+| VersionGif89 | `10` | No se usa en la versión 1.0 de GDI+. |
+| RenderProgressive | `11` | No se usa en la versión 1.0 de GDI+. |
+| RenderNonProgressive | `12` | No se usa en la versión 1.0 de GDI+. |
+| TransformRotate90 | `13` | Especifica que la imagen debe rotarse 90 grados en sentido horario alrededor de su centro. Puede pasarse al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
+| TransformRotate180 | `14` | Especifica que la imagen debe rotarse 180 grados alrededor de su centro. Puede pasarse al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
+| TransformRotate270 | `15` | Especifica que la imagen debe rotarse 270 grados en sentido horario alrededor de su centro. Puede pasarse al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
+| TransformFlipHorizontal | `16` | Especifica que la imagen debe volverse horizontalmente (sobre el eje vertical). Puede pasarse al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
+| TransformFlipVertical | `17` | Especifica que la imagen debe volverse verticalmente (sobre el eje horizontal). Puede pasarse al codificador JPEG como un parámetro que pertenece a la categoría de transformación. |
+| MultiFrame | `18` | Especifica que la imagen tiene más de un fotograma (página). Puede pasarse al codificador TIFF como un parámetro que pertenece a la categoría de bandera de guardado. |
+| LastFrame | `19` | Especifica el último fotograma en una imagen de varios fotogramas. Puede pasarse al codificador TIFF como un parámetro que pertenece a la categoría de bandera de guardado. |
+| Flush | `20` | Especifica que un archivo o flujo de varios fotogramas debe cerrarse. Puede pasarse al codificador TIFF como un parámetro que pertenece a la categoría de bandera de guardado. |
+| FrameDimensionTime | `21` | No se usa en la versión 1.0 de GDI+. |
+| FrameDimensionResolution | `22` | No se usa en la versión 1.0 de GDI+. |
+| FrameDimensionPage | `23` | Especifica que un fotograma debe añadirse a la dimensión de página de una imagen. Puede pasarse al codificador TIFF como un parámetro que pertenece a la categoría de bandera de guardado. |
 
 ### Ver también
 
-* espacio de nombres [System.Drawing.Imaging](../../system.drawing.imaging)
-* asamblea [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

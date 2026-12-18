@@ -1,214 +1,214 @@
 ---
-title: MeasureString
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Mide la cadena especificada cuando se dibuja con el especificadoFont .
+title: "Graphics.MeasureString"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Método Graphics. Mide la cadena especificada cuando se dibuja con la Font especificada."
 type: docs
 weight: 620
 url: /es/net/system.drawing/graphics/measurestring/
 ---
 ## MeasureString(string, Font) {#measurestring}
 
-Mide la cadena especificada cuando se dibuja con el especificadoFont .
+Mide la cadena especificada cuando se dibuja con la Font especificada.
 
 ```csharp
 public SizeF MeasureString(string text, Font font)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| text | String | Cuerda a medida. |
-| font | Font | Font que define el formato de texto de la cadena. |
+| text | Cadena | Cadena a medir. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
 
-### Valor_devuelto
+### Valor de retorno
 
-Este método devuelve unSizeF estructura que representa el tamaño, en las unidades especificadas por elPageUnit propiedad, de la cadena especificada por el*text* parámetro como se dibuja con el*font* parámetro.
+Este método devuelve una estructura SizeF que representa el tamaño, en las unidades especificadas por la propiedad PageUnit, de la cadena especificada por el parámetro *text* tal como se dibuja con el parámetro *font*.
 
 ### Ver también
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF) {#measurestring_4}
 
-Mide la cadena especificada cuando se dibuja con el especificadoFont .
+Mide la cadena especificada cuando se dibuja con la Font especificada.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| text | String | Cuerda a medida. |
-| font | Font | Font que define el formato de texto de la cadena. |
-| layoutArea | SizeF | SizeF estructura que especifica el área de diseño máxima para el texto. |
+| text | Cadena | Cadena a medir. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
+| layoutArea | SizeF | Estructura SizeF que especifica el área máxima de diseño para el texto. |
 
-### Valor_devuelto
+### Valor de retorno
 
-Este método devuelve unSizeF estructura que representa el tamaño, en las unidades especificadas por elPageUnit propiedad, de la cadena especificada por el*text* parámetro como se dibuja con el*font* parámetro.
+Este método devuelve una estructura SizeF que representa el tamaño, en las unidades especificadas por la propiedad PageUnit, de la cadena especificada por el parámetro *text* tal como se dibuja con el parámetro *font*.
 
 ### Ver también
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int) {#measurestring_1}
 
-Mide la cadena especificada cuando se dibuja con el especificadoFont .
+Mide la cadena especificada cuando se dibuja con la Font especificada.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| text | String | Cuerda a medida. |
-| font | Font | Font que define el formato de texto de la cadena. |
-| width | Int32 | Ancho máximo de la cadena en píxeles. |
+| text | Cadena | Cadena a medir. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
+| ancho | Int32 | Ancho máximo de la cadena en píxeles. |
 
-### Valor_devuelto
+### Valor de retorno
 
-Este método devuelve unSizeF estructura que representa el tamaño, en las unidades especificadas por elPageUnit propiedad, de la cadena especificada por el*text* parámetro como se dibuja con el*font* parámetro.
+Este método devuelve una estructura SizeF que representa el tamaño, en las unidades especificadas por la propiedad PageUnit, de la cadena especificada por el parámetro *text* tal como se dibuja con el parámetro *font*.
 
 ### Ver también
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, PointF, StringFormat) {#measurestring_3}
 
-Mide la cadena especificada cuando se dibuja con el especificadoFont y formatted con el especificadoStringFormat .
+Mide la cadena especificada cuando se dibuja con la Font especificada y se formatea con el StringFormat especificado.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, PointF origin, StringFormat stringFormat)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| text | String | Cuerda a medida. |
-| font | Font | Fontdefine el formato de texto de la cadena. |
-| origin | PointF | PointF estructura que representa la esquina superior izquierda de la cadena. |
-| stringFormat | StringFormat | StringFormat que representa información de formato, como el espacio entre líneas, para la cadena. |
+| text | Cadena | Cadena a medir. |
+| font | Font | Font define el formato de texto de la cadena. |
+| origin | PointF | Estructura PointF que representa la esquina superior izquierda de la cadena. |
+| stringFormat | StringFormat | StringFormat que representa información de formato, como el interlineado, para la cadena. |
 
-### Valor_devuelto
+### Valor de retorno
 
-Este método devuelve unSizeF estructura que representa el tamaño, en las unidades especificadas por elPageUnit propiedad, de la cadena especificada por el*text* parámetro como se dibuja con el*font* parámetro y el*stringFormat* parámetro.
+Este método devuelve una estructura SizeF que representa el tamaño, en las unidades especificadas por la propiedad PageUnit, de la cadena especificada por el parámetro *text* tal como se dibuja con los parámetros *font* y *stringFormat*.
 
 ### Ver también
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* struct [PointF](../../pointf)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* struct [PointF](../../pointf/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int, StringFormat) {#measurestring_2}
 
-Mide la cadena especificada cuando se dibuja con el especificadoFont y formatted con el especificadoStringFormat .
+Mide la cadena especificada cuando se dibuja con la Font especificada y se formatea con el StringFormat especificado.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width, StringFormat format)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| text | String | Cuerda a medida. |
-| font | Font | Font que define el formato de texto de la cadena. |
-| width | Int32 | Ancho máximo de la cuerda. |
-| format | StringFormat | StringFormat que representa información de formato, como el espacio entre líneas, para la cadena. |
+| text | Cadena | Cadena a medir. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
+| ancho | Int32 | Ancho máximo de la cadena. |
+| format | StringFormat | StringFormat que representa información de formato, como el interlineado, para la cadena. |
 
-### Valor_devuelto
+### Valor de retorno
 
-Este método devuelve unSizeF estructura que representa el tamaño, en las unidades especificadas por elPageUnit propiedad, de la cadena especificada en el*text* parámetro como se dibuja con el*font* parámetro y el*format* parámetro.
+Este método devuelve una estructura SizeF que representa el tamaño, en las unidades especificadas por la propiedad PageUnit, de la cadena especificada en el parámetro *text* tal como se dibuja con el parámetro *font* y el parámetro *format*.
 
 ### Ver también
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat) {#measurestring_5}
 
-Mide la cadena especificada cuando se dibuja con el especificadoFont y formatted con el especificadoStringFormat .
+Mide la cadena especificada cuando se dibuja con la Font especificada y se formatea con el StringFormat especificado.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| text | String | Cuerda a medida. |
-| font | Font | Fontdefine el formato de texto de la cadena. |
-| layoutArea | SizeF | SizeF estructura que especifica el área de diseño máxima para el texto. |
-| stringFormat | StringFormat | StringFormat que representa información de formato, como el espacio entre líneas, para la cadena. |
+| text | Cadena | Cadena a medir. |
+| font | Font | Font define el formato de texto de la cadena. |
+| layoutArea | SizeF | Estructura SizeF que especifica el área máxima de diseño para el texto. |
+| stringFormat | StringFormat | StringFormat que representa información de formato, como el interlineado, para la cadena. |
 
-### Valor_devuelto
+### Valor de retorno
 
-Este método devuelve unSizeF estructura que representa el tamaño, en las unidades especificadas por elPageUnit propiedad, de la cadena especificada en el*text* parámetro como se dibuja con el*font* parámetro y el*stringFormat* parámetro.
+Este método devuelve una estructura SizeF que representa el tamaño, en las unidades especificadas por la propiedad PageUnit, de la cadena especificada en el parámetro *text* tal como se dibuja con el parámetro *font* y el parámetro *stringFormat*.
 
 ### Ver también
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat, out int, out int) {#measurestring_6}
 
-Mide la cadena especificada cuando se dibuja con el especificadoFont y formatted con el especificadoStringFormat .
+Mide la cadena especificada cuando se dibuja con la Font especificada y se formatea con el StringFormat especificado.
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat, 
     out int charactersFitted, out int linesFilled)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| text | String | Cuerda a medida. |
-| font | Font | Fontdefine el formato de texto de la cadena. |
-| layoutArea | SizeF | SizeF estructura que especifica el área de diseño máxima para el texto. |
-| stringFormat | StringFormat | StringFormat que representa información de formato, como el espacio entre líneas, para la cadena. |
+| text | Cadena | Cadena a medir. |
+| font | Font | Font define el formato de texto de la cadena. |
+| layoutArea | SizeF | Estructura SizeF que especifica el área máxima de diseño para el texto. |
+| stringFormat | StringFormat | StringFormat que representa información de formato, como el interlineado, para la cadena. |
 | charactersFitted | Int32& | Número de caracteres en la cadena. |
 | linesFilled | Int32& | Número de líneas de texto en la cadena. |
 
-### Valor_devuelto
+### Valor de retorno
 
-Este método devuelve unSizeF estructura que representa el tamaño, en las unidades especificadas por elPageUnit propiedad, de la cadena especificada en el*text* parámetro como se dibuja con el*font* parámetro y el*stringFormat* parámetro.
+Este método devuelve una estructura SizeF que representa el tamaño, en las unidades especificadas por la propiedad PageUnit, de la cadena especificada en el parámetro *text* tal como se dibuja con el parámetro *font* y el parámetro *stringFormat*.
 
 ### Ver también
 
-* struct [SizeF](../../sizef)
-* class [Font](../../font)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* struct [SizeF](../../sizef/)
+* class [Font](../../font/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

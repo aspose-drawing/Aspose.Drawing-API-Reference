@@ -1,170 +1,170 @@
 ---
-title: DrawString
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Dibuja la cadena de texto especificada en el rectángulo especificado con elBrush yFont objetos usando los atributos de formato del especificadoStringFormat .
+title: "Graphics.DrawString"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Método Graphics. Dibuja la cadena de texto especificada en el rectángulo especificado con los objetos Brush y Font especificados usando los atributos de formato del StringFormat especificado"
 type: docs
 weight: 440
 url: /es/net/system.drawing/graphics/drawstring/
 ---
 ## DrawString(string, Font, Brush, RectangleF) {#drawstring_4}
 
-Dibuja la cadena de texto especificada en el rectángulo especificado con elBrush yFont objetos usando los atributos de formato del especificadoStringFormat .
+Dibuja la cadena de texto especificada en el rectángulo especificado con los objetos Brush y Font especificados usando los atributos de formato del StringFormat especificado.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| s | String | Cuerda para dibujar. |
-| font | Font | Font que define el formato de texto de la cadena. |
+| s | Cadena | Cadena a dibujar. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
 | brush | Brush | Brush que determina el color y la textura del texto dibujado. |
-| layoutRectangle | RectangleF | RectangleF estructura que especifica la ubicación del texto dibujado que se aplica al texto dibujado. |
+| layoutRectangle | RectangleF | Estructura RectangleF que especifica la ubicación del texto dibujado que se aplica al texto dibujado. |
 
 ### Ver también
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF) {#drawstring_2}
 
-Dibuja la cadena de texto especificada en la ubicación especificada con elBrush yFont objetos.
+Dibuja la cadena de texto especificada en la ubicación especificada con los objetos Brush y Font especificados.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| s | String | Cuerda para dibujar. |
-| font | Font | Font que define el formato de texto de la cadena. |
+| s | Cadena | Cadena a dibujar. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
 | brush | Brush | Brush que determina el color y la textura del texto dibujado. |
-| point | PointF | PointF estructura que especifica la esquina superior izquierda del texto dibujado. |
+| punto | PointF | Estructura PointF que especifica la esquina superior izquierda del texto dibujado. |
 
 ### Ver también
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF, StringFormat) {#drawstring_3}
 
-Dibuja la cadena de texto especificada en la ubicación especificada con elBrush y Font objetos usando los atributos de formato del especificadoStringFormat .
+Dibuja la cadena de texto especificada en la ubicación especificada con los objetos Brush y Font especificados usando los atributos de formato del StringFormat especificado.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point, StringFormat format)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| s | String | Cuerda para dibujar. |
-| font | Font | Font que define el formato de texto de la cadena. |
+| s | Cadena | Cadena a dibujar. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
 | brush | Brush | Brush que determina el color y la textura del texto dibujado. |
-| point | PointF | PointF estructura que especifica la esquina superior izquierda del texto dibujado. |
-| format | StringFormat | StringFormat que especifica los atributos de formato, como el espaciado entre líneas y la alineación, que se aplican al texto dibujado. |
+| punto | PointF | Estructura PointF que especifica la esquina superior izquierda del texto dibujado. |
+| format | StringFormat | StringFormat que especifica atributos de formato, como el interlineado y la alineación, que se aplican al texto dibujado. |
 
 ### Ver también
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float, StringFormat) {#drawstring_1}
 
-Dibuja la cadena de texto especificada en la ubicación especificada con elBrush y Font objetos usando los atributos de formato del especificadoStringFormat .
+Dibuja la cadena de texto especificada en la ubicación especificada con los objetos Brush y Font especificados usando los atributos de formato del StringFormat especificado.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y, StringFormat format)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| s | String | Cuerda para dibujar. |
-| font | Font | Font que define el formato de texto de la cadena. |
+| s | Cadena | Cadena a dibujar. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
 | brush | Brush | Brush que determina el color y la textura del texto dibujado. |
 | x | Single | La coordenada x de la esquina superior izquierda del texto dibujado. |
 | y | Single | La coordenada y de la esquina superior izquierda del texto dibujado. |
-| format | StringFormat | StringFormat que especifica los atributos de formato, como el espaciado entre líneas y la alineación, que se aplican al texto dibujado. |
+| format | StringFormat | StringFormat que especifica atributos de formato, como el interlineado y la alineación, que se aplican al texto dibujado. |
 
 ### Ver también
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float) {#drawstring}
 
-Dibuja la cadena de texto especificada en la ubicación especificada con elBrush yFont objetos.
+Dibuja la cadena de texto especificada en la ubicación especificada con los objetos Brush y Font especificados.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| s | String | Cuerda para dibujar. |
-| font | Font | Font que define el formato de texto de la cadena. |
+| s | Cadena | Cadena a dibujar. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
 | brush | Brush | Brush que determina el color y la textura del texto dibujado. |
 | x | Single | La coordenada x de la esquina superior izquierda del texto dibujado. |
 | y | Single | La coordenada y de la esquina superior izquierda del texto dibujado. |
 
 ### Ver también
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, RectangleF, StringFormat) {#drawstring_5}
 
-Dibuja la cadena de texto especificada en el rectángulo especificado con elBrush yFont objetos usando los atributos de formato del especificadoStringFormat .
+Dibuja la cadena de texto especificada en el rectángulo especificado con los objetos Brush y Font especificados usando los atributos de formato del StringFormat especificado.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle, 
     StringFormat format)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| s | String | Cuerda para dibujar. |
-| font | Font | Font que define el formato de texto de la cadena. |
+| s | Cadena | Cadena a dibujar. |
+| font | Font | Fuente que define el formato de texto de la cadena. |
 | brush | Brush | Brush que determina el color y la textura del texto dibujado. |
-| layoutRectangle | RectangleF | RectangleF estructura que especifica la ubicación del texto dibujado. |
-| format | StringFormat | StringFormat que especifica los atributos de formato, como el espaciado entre líneas y la alineación, que se aplican al texto dibujado. |
+| layoutRectangle | RectangleF | Estructura RectangleF que especifica la ubicación del texto dibujado. |
+| format | StringFormat | StringFormat que especifica atributos de formato, como el interlineado y la alineación, que se aplican al texto dibujado. |
 
 ### Ver también
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [RectangleF](../../rectanglef)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [RectangleF](../../rectanglef/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

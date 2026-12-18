@@ -1,51 +1,62 @@
 ---
-title: System.Drawing
-second_title: Referencia de Aspose.Drawing para .NET API
-description: ElDrawingEl espacio de nombres proporciona acceso a la funcionalidad gráfica básica de GDI. Se proporciona una funcionalidad más avanzada en elDrawing2D Imaging  yText espacios de nombres.
+title: "System.Drawing"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "El espacio de nombres Drawing proporciona acceso a la funcionalidad gráfica básica de GDI. Funcionalidades más avanzadas se ofrecen en los espacios de nombres Drawing2D, Imaging y Text."
 type: docs
-weight: 20
+weight: 10
 url: /es/net/system.drawing/
 ---
-ElDrawingEl espacio de nombres proporciona acceso a la funcionalidad gráfica básica de GDI+. Se proporciona una funcionalidad más avanzada en elDrawing2D ,Imaging , yText espacios de nombres.
+El espacio de nombres Drawing proporciona acceso a la funcionalidad gráfica básica de GDI+. Funcionalidades más avanzadas se ofrecen en los espacios de nombres Drawing2D, Imaging y Text.
 
 ## Clases
 
 | Clase | Descripción |
 | --- | --- |
-| [Bitmap](./bitmap) | Encapsula un mapa de bits, que consta de los datos de píxeles de una imagen gráfica y sus atributos. A[`Bitmap`](../system.drawing/bitmap) es un objeto que se utiliza para trabajar con imágenes definidas por datos de píxeles. |
-| [Brush](./brush) | Define objetos utilizados para rellenar el interior de formas gráficas como rectángulos, elipses, sectores, polígonos y trazados. |
-| [Brushes](./brushes) | Pinceles para todos los colores estándar. Esta clase no se puede heredar. |
-| [ColorConverter](./colorconverter) | Convierte colores de un tipo de datos a otro. |
-| [ColorTranslator](./colortranslator) | Traduce colores hacia y desde GDI+Color estructuras Esta clase no se puede heredar. |
-| [DrawingSettings](./drawingsettings) | Permite ajustar el comportamiento de la biblioteca de dibujos en caso de utilizar algunas funcionalidades que aún no están completamente implementadas. |
-| [Font](./font) | Define un formato particular para el texto, incluidos los atributos de fuente, tamaño y estilo. Esta clase no se puede heredar. |
-| [FontFamily](./fontfamily) | Define un grupo de tipos de letra que tienen un diseño básico similar y ciertas variaciones en los estilos. Esta clase no se puede heredar. |
-| [Graphics](./graphics) | Encapsula la superficie de dibujo. |
-| [Icon](./icon) | Representa un ícono de Windows, que es una pequeña imagen de mapa de bits que se usa para representar un objeto. Los íconos pueden considerarse mapas de bits transparentes, aunque su tamaño lo determina el sistema. |
-| [Image](./image) | Una clase base abstracta que proporciona funcionalidad para las clases descendientes de mapa de bits y metarchivo. |
-| [NamespaceDoc](./namespacedoc) | ElDrawingEl espacio de nombres proporciona acceso a la funcionalidad gráfica básica de GDI+. Se proporciona una funcionalidad más avanzada en elDrawing2D ,Imaging , yText espacios de nombres. |
-| [Pen](./pen) | Define un objeto utilizado para dibujar líneas y curvas. |
-| [Pens](./pens) | Bolígrafos para todos los colores estándar. Esta clase no se puede heredar. |
-| [Region](./region) | Describe el interior de una forma gráfica compuesta de rectángulos y caminos. Esta clase no se puede heredar. |
-| [SolidBrush](./solidbrush) | Define un pincel de un solo color. Los pinceles se utilizan para rellenar formas gráficas, como rectángulos, elipses, tartas, polígonos y trazados. |
-| [StringFormat](./stringformat) | Encapsula información de diseño de texto (como alineación, orientación y tabulaciones) manipulaciones de visualización (como inserción de puntos suspensivos y sustitución de dígitos nacionales) y funciones OpenType. Esta clase no se puede heredar. |
-| [SystemColors](./systemcolors) | Cada propiedad delSystemColors la clase es unColor estructura que es el color de un elemento de visualización de Windows. |
-| [SystemFonts](./systemfonts) | Especifica las fuentes utilizadas para mostrar texto en los elementos de visualización de Windows. |
-| [SystemIcons](./systemicons) | Cada propiedad de la clase SystemIcons es unaIcon objeto para los iconos de todo el sistema de Windows. Esta clase no se puede heredar. |
-| [TextureBrush](./texturebrush) | Cada propiedad de la clase TextureBrush es un objeto Brush que utiliza una imagen para rellenar el interior de una forma. Esta clase no se puede heredar. |
+| [Bitmap](./bitmap/) | Encapsula un bitmap, que consiste en los datos de píxeles de una imagen gráfica y sus atributos. Un [`Bitmap`](../system.drawing/bitmap/) es un objeto utilizado para trabajar con imágenes definidas por datos de píxeles. |
+| [Brush](./brush/) | Define objetos utilizados para rellenar el interior de formas gráficas como rectángulos, elipses, sectores, polígonos y rutas. |
+| [Brushes](./brushes/) | Pinceles para todos los colores estándar. Esta clase no puede heredarse. |
+| [ColorConverter](./colorconverter/) | Convierte colores de un tipo de datos a otro. |
+| [ColorTranslator](./colortranslator/) | Traduce colores a y desde estructuras GDI+ Color. Esta clase no puede heredarse. |
+| [DrawingSettings](./drawingsettings/) | Permite ajustar el comportamiento de la biblioteca de dibujo en caso de usar algunas funciones que aún no están implementadas completamente. |
+| [Font](./font/) | Define un formato particular para el texto, incluyendo la familia tipográfica, el tamaño y los atributos de estilo. Esta clase no puede heredarse. |
+| [FontFamily](./fontfamily/) | Define un grupo de tipografías que comparten un diseño básico similar y ciertas variaciones en los estilos. Esta clase no puede heredarse. |
+| [Graphics](./graphics/) | Encapsula la superficie de dibujo. |
+| [Icon](./icon/) | Representa un ícono de Windows, que es una pequeña imagen bitmap utilizada para representar un objeto. Los íconos pueden considerarse como bitmaps transparentes, aunque su tamaño lo determina el sistema. |
+| [Image](./image/) | Una clase base abstracta que proporciona funcionalidad para las clases derivadas de Bitmap y Metafile. |
+| [Pen](./pen/) | Define un objeto utilizado para dibujar líneas y curvas. |
+| [Pens](./pens/) | Plumas para todos los colores estándar. Esta clase no puede heredarse. |
+| [Region](./region/) | Describe el interior de una forma gráfica compuesta por rectángulos y rutas. Esta clase no puede heredarse. |
+| [SolidBrush](./solidbrush/) | Define un pincel de un solo color. Los pinceles se utilizan para rellenar formas gráficas, como rectángulos, elipses, sectores, polígonos y rutas. |
+| [StringFormat](./stringformat/) | Encapsula información de diseño de texto (como alineación, orientación y tabulaciones), manipulaciones de visualización (como inserción de elipsis y sustitución de dígitos nacionales) y características OpenType. Esta clase no puede heredarse. |
+| [SystemColors](./systemcolors/) | Cada propiedad de la clase SystemColors es una estructura Color que representa el color de un elemento de visualización de Windows. |
+| [SystemFonts](./systemfonts/) | Especifica las fuentes utilizadas para mostrar texto en los elementos de visualización de Windows. |
+| [SystemIcons](./systemicons/) | Cada propiedad de la clase SystemIcons es un objeto Icon para los íconos de todo el sistema de Windows. Esta clase no puede heredarse. |
+| [TextureBrush](./texturebrush/) | Cada propiedad de la clase TextureBrush es un objeto Brush que utiliza una imagen para rellenar el interior de una forma. Esta clase no puede heredarse. |
+## Structures
+
+| Estructura | Descripción |
+| --- | --- |
+| [CharacterRange](./characterrange/) | Especifica un rango de posiciones de caracteres dentro de una cadena. |
+| [Color](./color/) | Representa un color ARGB (alfa, rojo, verde, azul). |
+| [Point](./point/) | Representa un par ordenado de coordenadas x e y enteras que define un punto en un plano bidimensional. |
+| [PointF](./pointf/) | Representa un par ordenado de coordenadas x e y de punto flotante que define un punto en un plano bidimensional. |
+| [Rectangle](./rectangle/) | Almacena un conjunto de cuatro enteros que representan la ubicación y el tamaño de un rectángulo. |
+| [RectangleF](./rectanglef/) | Almacena un conjunto de cuatro números de punto flotante que representan la ubicación y el tamaño de un rectángulo. Para funciones de región más avanzadas, use un objeto Region. |
+| [Size](./size/) | Almacena un par ordenado de enteros, típicamente el ancho y la altura de un rectángulo. |
+| [SizeF](./sizef/) | Almacena un par ordenado de números de punto flotante, típicamente el ancho y la altura de un rectángulo. |
 ## Enumeración
 
 | Enumeración | Descripción |
 | --- | --- |
-| [ContentAlignment](./contentalignment) | Especifica la alineación del contenido en la superficie de dibujo. |
-| [CopyPixelOperation](./copypixeloperation) | Determina cómo se combina el color de origen en una operación de copia de píxeles con el color de destino para dar como resultado un color final. |
-| [FontStyle](./fontstyle) | Especifica la información de estilo aplicada al texto. |
-| [GraphicsUnit](./graphicsunit) | Especifica la unidad de medida para los datos dados. |
-| [KnownColor](./knowncolor) | Especifica los colores del sistema conocidos. |
-| [RotateFlipType](./rotatefliptype) | Especifica la dirección de rotación de una imagen y el eje utilizado para voltear la imagen. |
-| [StringAlignment](./stringalignment) | Especifica la alineación de una cadena de texto en relación con su rectángulo de diseño. |
-| [StringDigitSubstitute](./stringdigitsubstitute) | ElStringDigitSubstitute La enumeración especifica cómo sustituir los dígitos en una cadena según la configuración regional o el idioma del usuario. |
-| [StringFormatFlags](./stringformatflags) | Especifica la información de visualización y diseño para cadenas de texto. |
-| [StringTrimming](./stringtrimming) | Especifica cómo recortar caracteres de una cadena que no encaja completamente en una forma de diseño. |
+| [ContentAlignment](./contentalignment/) | Especifica la alineación del contenido en la superficie de dibujo. |
+| [CopyPixelOperation](./copypixeloperation/) | Determina cómo se combina el color de origen en una operación de copia de píxel con el color de destino para obtener un color final. |
+| [FontStyle](./fontstyle/) | Especifica la información de estilo aplicada al texto. |
+| [GraphicsUnit](./graphicsunit/) | Especifica la unidad de medida para los datos proporcionados. |
+| [KnownColor](./knowncolor/) | Especifica los colores del sistema conocidos. |
+| [RotateFlipType](./rotatefliptype/) | Especifica la dirección de la rotación de una imagen y el eje utilizado para voltear la imagen. |
+| [StringAlignment](./stringalignment/) | Especifica la alineación de una cadena de texto respecto a su rectángulo de diseño. |
+| [StringDigitSubstitute](./stringdigitsubstitute/) | La enumeración StringDigitSubstitute especifica cómo sustituir dígitos en una cadena según la configuración regional o el idioma del usuario. |
+| [StringFormatFlags](./stringformatflags/) | Especifica la información de visualización y diseño para cadenas de texto. |
+| [StringTrimming](./stringtrimming/) | Especifica cómo recortar caracteres de una cadena que no cabe completamente en una forma de diseño. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

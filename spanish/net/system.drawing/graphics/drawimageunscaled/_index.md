@@ -1,7 +1,7 @@
 ---
-title: DrawImageUnscaled
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Dibuja la imagen especificada usando su tamaño físico original en la ubicación especificada por un par de coordenadas.
+title: "Graphics.DrawImageUnscaled"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Método Graphics. Dibuja la imagen especificada usando su tamaño físico original en la ubicación especificada por un par de coordenadas."
 type: docs
 weight: 350
 url: /es/net/system.drawing/graphics/drawimageunscaled/
@@ -14,20 +14,20 @@ Dibuja la imagen especificada usando su tamaño físico original en la ubicació
 public void DrawImageUnscaled(Image image, int x, int y, int width, int height)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| image | Image | Image dibujar. |
+| imagen | Image | Imagen a dibujar. |
 | x | Int32 | La coordenada x de la esquina superior izquierda de la imagen dibujada. |
 | y | Int32 | La coordenada y de la esquina superior izquierda de la imagen dibujada. |
-| width | Int32 | El ancho de la imagen dibujada. |
-| height | Int32 | La altura de la imagen dibujada. |
+| ancho | Int32 | El ancho de la imagen dibujada. |
+| alto | Int32 | La altura de la imagen dibujada. |
 
 ### Ver también
 
-* class [Image](../../image)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -39,63 +39,63 @@ Dibuja la imagen especificada usando su tamaño físico original en la ubicació
 public void DrawImageUnscaled(Image image, int x, int y)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| image | Image | Image dibujar. |
+| imagen | Image | Imagen a dibujar. |
 | x | Int32 | La coordenada x de la esquina superior izquierda de la imagen dibujada. |
 | y | Int32 | La coordenada y de la esquina superior izquierda de la imagen dibujada. |
 
 ### Ver también
 
-* class [Image](../../image)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImageUnscaled(Image, Point) {#drawimageunscaled_2}
 
-Dibuja una imagen específica utilizando su tamaño físico original en una ubicación específica.
+Dibuja una imagen especificada usando su tamaño físico original en una ubicación especificada.
 
 ```csharp
 public void DrawImageUnscaled(Image image, Point point)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| image | Image | Image dibujar. |
-| point | Point | Point estructura que especifica la esquina superior izquierda de la imagen dibujada. |
+| imagen | Image | Imagen a dibujar. |
+| punto | Point | Estructura Point que especifica la esquina superior izquierda de la imagen dibujada. |
 
 ### Ver también
 
-* class [Image](../../image)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawImageUnscaled(Image, Rectangle) {#drawimageunscaled_3}
 
-Dibuja una imagen específica utilizando su tamaño físico original en una ubicación específica.
+Dibuja una imagen especificada usando su tamaño físico original en una ubicación especificada.
 
 ```csharp
 public void DrawImageUnscaled(Image image, Rectangle rect)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| image | Image | Image dibujar. |
-| rect | Rectangle | Rectangleque especifica la esquina superior izquierda de la imagen dibujada. Las propiedades X e Y del rectángulo especifican la esquina superior izquierda. Las propiedades Ancho y Alto se ignoran. |
+| imagen | Image | Imagen a dibujar. |
+| rect | Rectangle | Rectángulo que especifica la esquina superior izquierda de la imagen dibujada. Las propiedades X y Y del rectángulo especifican la esquina superior izquierda. Las propiedades Width y Height se ignoran. |
 
 ### Ver también
 
-* class [Image](../../image)
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* espacio de nombres [System.Drawing](../../graphics)
-* asamblea [Aspose.Drawing](../../../)
+* class [Image](../../image/)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,215 +1,215 @@
 ---
-title: LinearGradientBrush
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Inicializa una nueva instancia delLinearGradientBrushsystem.drawing.drawing2d/lineargradientbrush clase con los puntos y colores especificados.
+title: "LinearGradientBrush.LinearGradientBrush"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Constructor LinearGradientBrush. Inicializa una nueva instancia de la clase LinearGradientBrush con los puntos y colores especificados."
 type: docs
 weight: 10
 url: /es/net/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ---
 ## LinearGradientBrush(PointF, PointF, Color, Color) {#constructor_1}
 
-Inicializa una nueva instancia del[`LinearGradientBrush`](../../lineargradientbrush) clase con los puntos y colores especificados.
+Inicializa una nueva instancia de la clase [`LinearGradientBrush`](../) con los puntos y colores especificados.
 
 ```csharp
 public LinearGradientBrush(PointF point1, PointF point2, Color color1, Color color2)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| point1 | PointF | APointF estructura que representa el punto de partida del gradiente lineal. |
-| point2 | PointF | APointF estructura que representa el punto final del gradiente lineal. |
-| color1 | Color | AColor estructura que representa el color inicial del degradado lineal. |
-| color2 | Color | AColor estructura que representa el color final del degradado lineal. |
+| point1 | PointF | Una estructura PointF que representa el punto inicial del degradado lineal. |
+| point2 | PointF | Una estructura PointF que representa el punto final del degradado lineal. |
+| color1 | Color | Una estructura Color que representa el color inicial del degradado lineal. |
+| color2 | Color | Una estructura Color que representa el color final del degradado lineal. |
 
 ### Ver también
 
-* struct [PointF](../../../system.drawing/pointf)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../lineargradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Point, Point, Color, Color) {#constructor}
 
-Inicializa una nueva instancia del[`LinearGradientBrush`](../../lineargradientbrush) clase con los puntos y colores especificados.
+Inicializa una nueva instancia de la clase [`LinearGradientBrush`](../) con los puntos y colores especificados.
 
 ```csharp
 public LinearGradientBrush(Point point1, Point point2, Color color1, Color color2)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| point1 | Point | APoint estructura que representa el punto de partida del gradiente lineal. |
-| point2 | Point | APoint estructura que representa el punto final del gradiente lineal. |
-| color1 | Color | AColor estructura que representa el color inicial del degradado lineal. |
-| color2 | Color | AColor estructura que representa el color final del degradado lineal. |
+| point1 | Point | Una estructura Point que representa el punto inicial del degradado lineal. |
+| point2 | Point | Una estructura Point que representa el punto final del degradado lineal. |
+| color1 | Color | Una estructura Color que representa el color inicial del degradado lineal. |
+| color2 | Color | Una estructura Color que representa el color final del degradado lineal. |
 
 ### Ver también
 
-* struct [Point](../../../system.drawing/point)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../lineargradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, LinearGradientMode) {#constructor_7}
 
-Inicializa una nueva instancia del[`LinearGradientBrush`](../../lineargradientbrush) clase basada en un rectángulo, colores inicial y final, y un modo de orientación.
+Inicializa una nueva instancia de la clase [`LinearGradientBrush`](../) basada en un rectángulo, colores inicial y final, y un modo de orientación.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, 
     LinearGradientMode linearGradientMode)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF estructura que especifica los límites del gradiente lineal. |
-| color1 | Color | AColor estructura que representa el color inicial del degradado. |
-| color2 | Color | AColorestructura que representa el color final del degradado. |
-| linearGradientMode | LinearGradientMode | ALinearGradientMode elemento de enumeración que especifica la orientación del degradado. La orientación determina los puntos inicial y final del degradado. Por ejemplo, LinearGradientMode.ForwardDiagonal especifica que el punto inicial es la esquina superior izquierda del rectángulo y el punto final es la esquina inferior derecha del rectángulo. |
+| rect | RectangleF | Una estructura RectangleF que especifica los límites del degradado lineal. |
+| color1 | Color | Una estructura Color que representa el color inicial del degradado. |
+| color2 | Color | Una estructura Color que representa el color final del degradado. |
+| linearGradientMode | LinearGradientMode | Un elemento de enumeración LinearGradientMode que especifica la orientación del degradado. La orientación determina los puntos inicial y final del degradado. Por ejemplo, LinearGradientMode.ForwardDiagonal especifica que el punto inicial es la esquina superior izquierda del rectángulo y el punto final es la esquina inferior derecha del rectángulo. |
 
 ### Ver también
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [Color](../../../system.drawing/color)
-* enum [LinearGradientMode](../../lineargradientmode)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../lineargradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [Color](../../../system.drawing/color/)
+* enum [LinearGradientMode](../../lineargradientmode/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, LinearGradientMode) {#constructor_4}
 
-Inicializa una nueva instancia del[`LinearGradientBrush`](../../lineargradientbrush) clase basada en un rectángulo, colores inicial y final, y orientación.
+Inicializa una nueva instancia de la clase [`LinearGradientBrush`](../) basada en un rectángulo, colores inicial y final, y orientación.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, 
     LinearGradientMode linearGradientMode)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle estructura que especifica los límites del gradiente lineal. |
-| color1 | Color | AColor estructura que representa el color inicial del degradado. |
-| color2 | Color | AColorestructura que representa el color final del degradado. |
-| linearGradientMode | LinearGradientMode | ALinearGradientMode elemento de enumeración que especifica la orientación del degradado. La orientación determina los puntos inicial y final del degradado. Por ejemplo, LinearGradientMode.ForwardDiagonal especifica que el punto inicial es la esquina superior izquierda del rectángulo y el punto final es la esquina inferior derecha del rectángulo. |
+| rect | Rectangle | Una estructura Rectangle que especifica los límites del degradado lineal. |
+| color1 | Color | Una estructura Color que representa el color inicial del degradado. |
+| color2 | Color | Una estructura Color que representa el color final del degradado. |
+| linearGradientMode | LinearGradientMode | Un elemento de enumeración LinearGradientMode que especifica la orientación del degradado. La orientación determina los puntos inicial y final del degradado. Por ejemplo, LinearGradientMode.ForwardDiagonal especifica que el punto inicial es la esquina superior izquierda del rectángulo y el punto final es la esquina inferior derecha del rectángulo. |
 
 ### Ver también
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Color](../../../system.drawing/color)
-* enum [LinearGradientMode](../../lineargradientmode)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../lineargradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Color](../../../system.drawing/color/)
+* enum [LinearGradientMode](../../lineargradientmode/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float) {#constructor_5}
 
-Inicializa una nueva instancia del[`LinearGradientBrush`](../../lineargradientbrush)clase basada en un rectángulo, colores inicial y final, y un ángulo de orientación.
+Inicializa una nueva instancia de la clase [`LinearGradientBrush`](../) basada en un rectángulo, colores inicial y final, y un ángulo de orientación.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF estructura que especifica los límites del gradiente lineal. |
-| color1 | Color | AColor estructura que representa el color inicial del degradado. |
-| color2 | Color | AColorestructura que representa el color final del degradado. |
-| angle | Single | El ángulo, medido en grados en el sentido de las agujas del reloj desde el eje x, de la línea de orientación del degradado. |
+| rect | RectangleF | Una estructura RectangleF que especifica los límites del degradado lineal. |
+| color1 | Color | Una estructura Color que representa el color inicial del degradado. |
+| color2 | Color | Una estructura Color que representa el color final del degradado. |
+| angle | Single | El ángulo, medido en grados en sentido horario desde el eje x, de la línea de orientación del degradado. |
 
 ### Ver también
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../lineargradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(RectangleF, Color, Color, float, bool) {#constructor_6}
 
-Inicializa una nueva instancia del[`LinearGradientBrush`](../../lineargradientbrush)clase basada en un rectángulo, colores inicial y final, y un ángulo de orientación.
+Inicializa una nueva instancia de la clase [`LinearGradientBrush`](../) basada en un rectángulo, colores inicial y final, y un ángulo de orientación.
 
 ```csharp
 public LinearGradientBrush(RectangleF rect, Color color1, Color color2, float angle, 
     bool isAngleScaleable)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rect | RectangleF | ARectangleF estructura que especifica los límites del gradiente lineal. |
-| color1 | Color | AColor estructura que representa el color inicial del degradado. |
-| color2 | Color | AColorestructura que representa el color final del degradado. |
-| angle | Single | El ángulo, medido en grados en el sentido de las agujas del reloj desde el eje x, de la línea de orientación del degradado. |
-| isAngleScaleable | Boolean | Establézcalo en verdadero para especificar que el ángulo se ve afectado por transform asociado con esteLinearGradientBrush; en caso contrario, falso. |
+| rect | RectangleF | Una estructura RectangleF que especifica los límites del degradado lineal. |
+| color1 | Color | Una estructura Color que representa el color inicial del degradado. |
+| color2 | Color | Una estructura Color que representa el color final del degradado. |
+| angle | Single | El ángulo, medido en grados en sentido horario desde el eje x, de la línea de orientación del degradado. |
+| isAngleScaleable | Boolean | Establezca en true para especificar que el ángulo se ve afectado por la transformación asociada a este LinearGradientBrush; de lo contrario, false. |
 
 ### Ver también
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../lineargradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float) {#constructor_2}
 
-Inicializa una nueva instancia del[`LinearGradientBrush`](../../lineargradientbrush)clase basada en un rectángulo, colores inicial y final, y un ángulo de orientación.
+Inicializa una nueva instancia de la clase [`LinearGradientBrush`](../) basada en un rectángulo, colores inicial y final, y un ángulo de orientación.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle estructura que especifica los límites del gradiente lineal. |
-| color1 | Color | AColor estructura que representa el color inicial del degradado. |
-| color2 | Color | AColorestructura que representa el color final del degradado. |
-| angle | Single | El ángulo, medido en grados en el sentido de las agujas del reloj desde el eje x, de la línea de orientación del degradado. |
+| rect | Rectangle | Una estructura Rectangle que especifica los límites del degradado lineal. |
+| color1 | Color | Una estructura Color que representa el color inicial del degradado. |
+| color2 | Color | Una estructura Color que representa el color final del degradado. |
+| angle | Single | El ángulo, medido en grados en sentido horario desde el eje x, de la línea de orientación del degradado. |
 
 ### Ver también
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../lineargradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## LinearGradientBrush(Rectangle, Color, Color, float, bool) {#constructor_3}
 
-Inicializa una nueva instancia del[`LinearGradientBrush`](../../lineargradientbrush)clase basada en un rectángulo, colores inicial y final, y un ángulo de orientación.
+Inicializa una nueva instancia de la clase [`LinearGradientBrush`](../) basada en un rectángulo, colores inicial y final, y un ángulo de orientación.
 
 ```csharp
 public LinearGradientBrush(Rectangle rect, Color color1, Color color2, float angle, 
     bool isAngleScaleable)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| rect | Rectangle | ARectangle estructura que especifica los límites del gradiente lineal. |
-| color1 | Color | AColor estructura que representa el color inicial del degradado. |
-| color2 | Color | AColorestructura que representa el color final del degradado. |
-| angle | Single | El ángulo, medido en grados en el sentido de las agujas del reloj desde el eje x, de la línea de orientación del degradado. |
-| isAngleScaleable | Boolean | Establézcalo en verdadero para especificar que el ángulo se ve afectado por la transformación asociada con esteLinearGradientBrush; en caso contrario, falso. |
+| rect | Rectangle | Una estructura Rectangle que especifica los límites del degradado lineal. |
+| color1 | Color | Una estructura Color que representa el color inicial del degradado. |
+| color2 | Color | Una estructura Color que representa el color final del degradado. |
+| angle | Single | El ángulo, medido en grados en sentido horario desde el eje x, de la línea de orientación del degradado. |
+| isAngleScaleable | Boolean | Establezca en true para especificar que el ángulo se ve afectado por la transformación asociada a este LinearGradientBrush; de lo contrario, false. |
 
 ### Ver también
 
-* struct [Rectangle](../../../system.drawing/rectangle)
-* struct [Color](../../../system.drawing/color)
-* class [LinearGradientBrush](../../lineargradientbrush)
-* espacio de nombres [System.Drawing.Drawing2D](../../lineargradientbrush)
-* asamblea [Aspose.Drawing](../../../)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* struct [Color](../../../system.drawing/color/)
+* class [LinearGradientBrush](../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

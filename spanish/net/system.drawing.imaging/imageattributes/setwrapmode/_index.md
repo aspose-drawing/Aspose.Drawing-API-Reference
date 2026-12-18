@@ -1,75 +1,75 @@
 ---
-title: SetWrapMode
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Establece el modo de ajuste que se utiliza para decidir cómo colocar una textura en mosaico en una forma o en los límites de la forma. Una textura se coloca en mosaico en una forma para rellenarla cuando la textura es más pequeña que la forma que está rellenando.
+title: "ImageAttributes.SetWrapMode"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Método ImageAttributes. Establece el modo de ajuste que se usa para decidir cómo mosaicar una textura a lo largo de una forma o en los límites de la forma. Una textura se mosaica a lo largo de una forma para rellenarla cuando la textura es más pequeña que la forma que está rellenando."
 type: docs
 weight: 240
 url: /es/net/system.drawing.imaging/imageattributes/setwrapmode/
 ---
 ## SetWrapMode(WrapMode) {#setwrapmode}
 
-Establece el modo de ajuste que se utiliza para decidir cómo colocar una textura en mosaico en una forma o en los límites de la forma. Una textura se coloca en mosaico en una forma para rellenarla cuando la textura es más pequeña que la forma que está rellenando.
+Establece el modo de ajuste que se utiliza para decidir cómo mosaicar una textura a lo largo de una forma, o en los límites de la forma. Una textura se mosaica a lo largo de una forma para rellenarla cuando la textura es más pequeña que la forma que está rellenando.
 
 ```csharp
 public void SetWrapMode(WrapMode mode)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| mode | WrapMode | un elemento deWrapMode que especifica cómo se utilizan las copias repetidas de una imagen para colocar en mosaico un área. |
+| modo | WrapMode | Un elemento de WrapMode que especifica cómo se usan copias repetidas de una imagen para mosaicar un área. |
 
 ### Ver también
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* class [ImageAttributes](../../imageattributes)
-* espacio de nombres [System.Drawing.Imaging](../../imageattributes)
-* asamblea [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color) {#setwrapmode_1}
 
-Establece el modo de ajuste y el color utilizado para decidir cómo colocar una textura en mosaico en una forma o en los límites de la forma. Una textura se coloca en mosaico en una forma para rellenarla cuando la textura es más pequeña que la forma que está rellenando.
+Establece el modo de ajuste y el color utilizados para decidir cómo mosaicar una textura a lo largo de una forma, o en los límites de la forma. Una textura se mosaica a lo largo de una forma para rellenarla cuando la textura es más pequeña que la forma que está rellenando.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| mode | WrapMode | un elemento deWrapMode que especifica cómo se utilizan las copias repetidas de una imagen para colocar en mosaico un área. |
-| color | Color | UnColorobjeto que especifica el color de los píxeles fuera de una imagen renderizada. Este color es visible si el parámetro de modo se establece enClamp y el rectángulo de origen pasó a[`DrawImage`](../../../system.drawing/graphics/drawimage) es más grande que la imagen misma. |
+| modo | WrapMode | Un elemento de WrapMode que especifica cómo se usan copias repetidas de una imagen para mosaicar un área. |
+| color | Color | Un objeto Color que especifica el color de los píxeles fuera de una imagen renderizada. Este color es visible si el parámetro modo se establece en Clamp y el rectángulo de origen pasado a [`DrawImage`](../../../system.drawing/graphics/drawimage/) es más grande que la propia imagen. |
 
 ### Ver también
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* espacio de nombres [System.Drawing.Imaging](../../imageattributes)
-* asamblea [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color, bool) {#setwrapmode_2}
 
-Establece el modo de ajuste y el color utilizado para decidir cómo colocar una textura en mosaico en una forma o en los límites de la forma. Una textura se coloca en mosaico en una forma para rellenarla cuando la textura es más pequeña que la forma que está rellenando.
+Establece el modo de ajuste y el color utilizados para decidir cómo mosaicar una textura a lo largo de una forma, o en los límites de la forma. Una textura se mosaica a lo largo de una forma para rellenarla cuando la textura es más pequeña que la forma que está rellenando.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color, bool clamp)
 ```
 
-| Parámetro | Escribe | Descripción |
+| Parámetro | Tipo | Descripción |
 | --- | --- | --- |
-| mode | WrapMode | un elemento deWrapMode que especifica cómo se utilizan las copias repetidas de una imagen para colocar en mosaico un área. |
-| color | Color | Un objeto de color que especifica el color de los píxeles fuera de una imagen renderizada. Este color es visible si el parámetro de modo se establece enClamp y el rectángulo de origen pasado a[`DrawImage`](../../../system.drawing/graphics/drawimage) es más grande que la imagen misma. |
-| clamp | Boolean | Este parámetro no tiene efecto. Establézcalo en falso. |
+| modo | WrapMode | Un elemento de WrapMode que especifica cómo se usan copias repetidas de una imagen para mosaicar un área. |
+| color | Color | Un objeto de color que especifica el color de los píxeles fuera de una imagen renderizada. Este color es visible si el parámetro modo se establece en Clamp y el rectángulo de origen pasado a [`DrawImage`](../../../system.drawing/graphics/drawimage/) es más grande que la propia imagen. |
+| clamp | Boolean | Este parámetro no tiene efecto. Establécelo en false. |
 
 ### Ver también
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* espacio de nombres [System.Drawing.Imaging](../../imageattributes)
-* asamblea [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

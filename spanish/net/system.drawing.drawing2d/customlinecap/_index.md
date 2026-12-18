@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap
-second_title: Referencia de Aspose.Drawing para .NET API
-description: Encapsula un límite de línea personalizado definido por el usuario.
+title: "Clase CustomLineCap"
+second_title: "Referencia de API de Aspose.Drawing para .NET"
+description: "Clase System.Drawing.Drawing2D.CustomLineCap. Encapsula una tapa de línea personalizada definida por el usuario"
 type: docs
 weight: 200
 url: /es/net/system.drawing.drawing2d/customlinecap/
 ---
 ## CustomLineCap class
 
-Encapsula un límite de línea personalizado definido por el usuario.
+Encapsula una tapa de línea personalizada definida por el usuario.
 
 ```csharp
 public class CustomLineCap : ICloneable, IDisposable
@@ -18,31 +18,31 @@ public class CustomLineCap : ICloneable, IDisposable
 
 | Nombre | Descripción |
 | --- | --- |
-| [CustomLineCap](customlinecap#constructor)(GraphicsPath, GraphicsPath) | Inicializa una nueva instancia del[`CustomLineCap`](../customlinecap) clase con el contorno y el relleno especificados. |
-| [CustomLineCap](customlinecap#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Inicializa una nueva instancia del[`CustomLineCap`](../customlinecap) clase de la especificada existenteLineCap enumeración con el contorno y el relleno especificados. |
-| [CustomLineCap](customlinecap#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Inicializa una nueva instancia del[`CustomLineCap`](../customlinecap) clase de la especificada existenteLineCap enumeración con el contorno, el relleno y el recuadro especificados. |
+| [CustomLineCap](customlinecap/#constructor)(GraphicsPath, GraphicsPath) | Inicializa una nueva instancia de la clase `CustomLineCap` con el contorno y relleno especificados. |
+| [CustomLineCap](customlinecap/#constructor_1)(GraphicsPath, GraphicsPath, LineCap) | Inicializa una nueva instancia de la clase `CustomLineCap` a partir de la enumeración LineCap existente especificada con el contorno y relleno especificados. |
+| [CustomLineCap](customlinecap/#constructor_2)(GraphicsPath, GraphicsPath, LineCap, float) | Inicializa una nueva instancia de la clase `CustomLineCap` a partir de la enumeración LineCap existente especificada con el contorno, relleno y sangrado especificados. |
 
 ## Propiedades
 
 | Nombre | Descripción |
 | --- | --- |
-| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap) { get; set; } | Obtiene o establece elLineCap enumeración en la que se encuentraCustomLineCap se basa. |
-| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset) { get; set; } | Obtiene o establece la distancia entre el tope y la línea. |
-| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin) { get; set; } | Obtiene o establece elLineJoin enumeración que determina cómo las líneas que componen esteCustomLineCap se unen los objetos. |
-| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale) { get; set; } | Obtiene o establece la cantidad por la cual escalar esteCustomLineCap objeto Class con respecto al ancho delPen objeto. |
+| [BaseCap](../../system.drawing.drawing2d/customlinecap/basecap/) { get; set; } | Obtiene o establece la enumeración LineCap en la que se basa este CustomLineCap. |
+| [BaseInset](../../system.drawing.drawing2d/customlinecap/baseinset/) { get; set; } | Obtiene o establece la distancia entre la tapa y la línea. |
+| [StrokeJoin](../../system.drawing.drawing2d/customlinecap/strokejoin/) { get; set; } | Obtiene o establece la enumeración LineJoin que determina cómo se unen las líneas que componen este objeto CustomLineCap. |
+| [WidthScale](../../system.drawing.drawing2d/customlinecap/widthscale/) { get; set; } | Obtiene o establece la cantidad por la que escalar este objeto CustomLineCap Class con respecto al ancho del objeto Pen. |
 
 ## Métodos
 
 | Nombre | Descripción |
 | --- | --- |
-| [Clone](../../system.drawing.drawing2d/customlinecap/clone)() | Crea una copia exacta de esteCustomLineCap . |
-| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose)() | Libera todos los recursos utilizados por esteCustomLineCap objeto. |
-| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps)(out LineCap, out LineCap) | Obtiene las mayúsculas que se usan para comenzar y terminar las líneas que conforman esta mayúscula personalizada. |
-| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps)(LineCap, LineCap) | Establece las mayúsculas que se usan para comenzar y terminar las líneas que componen esta mayúscula personalizada. |
+| [Clone](../../system.drawing.drawing2d/customlinecap/clone/)() | Crea una copia exacta de este CustomLineCap. |
+| [Dispose](../../system.drawing.drawing2d/customlinecap/dispose/)() | Libera todos los recursos utilizados por este objeto CustomLineCap. |
+| [GetStrokeCaps](../../system.drawing.drawing2d/customlinecap/getstrokecaps/)(out LineCap, out LineCap) | Obtiene las tapas usadas para iniciar y terminar las líneas que forman esta tapa personalizada. |
+| [SetStrokeCaps](../../system.drawing.drawing2d/customlinecap/setstrokecaps/)(LineCap, LineCap) | Establece las tapas usadas para iniciar y terminar las líneas que forman esta tapa personalizada. |
 
 ### Ver también
 
-* espacio de nombres [System.Drawing.Drawing2D](../../system.drawing.drawing2d)
-* asamblea [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
