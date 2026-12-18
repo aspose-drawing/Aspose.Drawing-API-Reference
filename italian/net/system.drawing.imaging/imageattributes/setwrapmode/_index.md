@@ -1,14 +1,14 @@
 ---
-title: SetWrapMode
-second_title: Aspose.Drawing per .NET API Reference
-description: Imposta la modalità di avvolgimento utilizzata per decidere come affiancare una trama su una forma o ai limiti della forma. Una trama viene affiancata su una forma per riempirla quando la trama è più piccola della forma che sta riempiendo.
+title: "ImageAttributes.SetWrapMode"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo ImageAttributes. Imposta la modalità di avvolgimento utilizzata per decidere come ripetere una texture su una forma o ai bordi della forma. Una texture viene ripetuta su una forma per riempirla quando la texture è più piccola della forma da riempire"
 type: docs
 weight: 240
 url: /it/net/system.drawing.imaging/imageattributes/setwrapmode/
 ---
 ## SetWrapMode(WrapMode) {#setwrapmode}
 
-Imposta la modalità di avvolgimento utilizzata per decidere come affiancare una trama su una forma o ai limiti della forma. Una trama viene affiancata su una forma per riempirla quando la trama è più piccola della forma che sta riempiendo.
+Imposta la modalità di avvolgimento utilizzata per decidere come ripetere una texture su una forma, o ai bordi della forma. Una texture viene ripetuta su una forma per riempirla quando la texture è più piccola della forma da riempire.
 
 ```csharp
 public void SetWrapMode(WrapMode mode)
@@ -16,20 +16,20 @@ public void SetWrapMode(WrapMode mode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | WrapMode | Un elemento diWrapMode che specifica come le copie ripetute di un'immagine vengono utilizzate per affiancare un'area. |
+| mode | WrapMode | Un elemento di WrapMode che specifica come le copie ripetute di un'immagine vengano utilizzate per riempire un'area. |
 
-### Guarda anche
+### Vedi anche
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* class [ImageAttributes](../../imageattributes)
-* spazio dei nomi [System.Drawing.Imaging](../../imageattributes)
-* assemblea [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color) {#setwrapmode_1}
 
-Imposta la modalità di avvolgimento e il colore utilizzati per decidere come affiancare una trama su una forma o ai limiti della forma. Una trama viene affiancata su una forma per riempirla quando la trama è più piccola della forma che sta riempiendo.
+Imposta la modalità di avvolgimento e il colore utilizzati per decidere come ripetere una texture su una forma, o ai bordi della forma. Una texture viene ripetuta su una forma per riempirla quando la texture è più piccola della forma da riempire.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color)
@@ -37,22 +37,22 @@ public void SetWrapMode(WrapMode mode, Color color)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | WrapMode | Un elemento diWrapMode che specifica come le copie ripetute di un'immagine vengono utilizzate per affiancare un'area. |
-| color | Color | UnColoroggetto che specifica il colore dei pixel al di fuori di un'immagine renderizzata. Questo colore è visibile se il parametro mode è impostato suClamp e il rettangolo di origine passato a[`DrawImage`](../../../system.drawing/graphics/drawimage) è più grande dell'immagine stessa. |
+| mode | WrapMode | Un elemento di WrapMode che specifica come le copie ripetute di un'immagine vengano utilizzate per riempire un'area. |
+| color | Color | Un oggetto Color che specifica il colore dei pixel al di fuori di un'immagine renderizzata. Questo colore è visibile se il parametro mode è impostato su Clamp e il rettangolo di origine passato a [`DrawImage`](../../../system.drawing/graphics/drawimage/) è più grande dell'immagine stessa. |
 
-### Guarda anche
+### Vedi anche
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* spazio dei nomi [System.Drawing.Imaging](../../imageattributes)
-* assemblea [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color, bool) {#setwrapmode_2}
 
-Imposta la modalità di avvolgimento e il colore utilizzati per decidere come affiancare una trama su una forma o ai limiti della forma. Una trama viene affiancata su una forma per riempirla quando la trama è più piccola della forma che sta riempiendo.
+Imposta la modalità di avvolgimento e il colore utilizzati per decidere come ripetere una texture su una forma, o ai bordi della forma. Una texture viene ripetuta su una forma per riempirla quando la texture è più piccola della forma da riempire.
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color, bool clamp)
@@ -60,16 +60,16 @@ public void SetWrapMode(WrapMode mode, Color color, bool clamp)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | WrapMode | Un elemento diWrapMode che specifica come le copie ripetute di un'immagine vengono utilizzate per affiancare un'area. |
-| color | Color | Un oggetto colore che specifica il colore dei pixel al di fuori di un'immagine renderizzata. Questo colore è visibile se il parametro mode è impostato suClamp e il rettangolo di origine passato[`DrawImage`](../../../system.drawing/graphics/drawimage) è più grande dell'immagine stessa. |
-| clamp | Boolean | Questo parametro non ha effetto. Impostalo su falso. |
+| mode | WrapMode | Un elemento di WrapMode che specifica come le copie ripetute di un'immagine vengano utilizzate per riempire un'area. |
+| color | Color | Un oggetto colore che specifica il colore dei pixel al di fuori di un'immagine renderizzata. Questo colore è visibile se il parametro mode è impostato su Clamp e il rettangolo di origine passato a [`DrawImage`](../../../system.drawing/graphics/drawimage/) è più grande dell'immagine stessa. |
+| clamp | Boolean | Questo parametro non ha effetto. Impostalo su false. |
 
-### Guarda anche
+### Vedi anche
 
-* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode)
-* struct [Color](../../../system.drawing/color)
-* class [ImageAttributes](../../imageattributes)
-* spazio dei nomi [System.Drawing.Imaging](../../imageattributes)
-* assemblea [Aspose.Drawing](../../../)
+* enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
+* struct [Color](../../../system.drawing/color/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: CopyFromScreen
-second_title: Aspose.Drawing per .NET API Reference
-description: Esegue un trasferimento bitblock di dati colore corrispondenti a un rettangolo di pixel dallo schermo alla superficie di disegno delGraphics .
+title: "Graphics.CopyFromScreen"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Graphics. Esegue un trasferimento bitblock dei dati di colore corrispondenti a un rettangolo di pixel dallo schermo alla superficie di disegno del Graphics"
 type: docs
 weight: 240
 url: /it/net/system.drawing/graphics/copyfromscreen/
 ---
 ## CopyFromScreen(Point, Point, Size) {#copyfromscreen_1}
 
-Esegue un trasferimento bit-block di dati colore, corrispondenti a un rettangolo di pixel, dallo schermo alla superficie di disegno delGraphics .
+Esegue un trasferimento bit‑block dei dati di colore, corrispondente a un rettangolo di pixel, dallo schermo alla superficie di disegno del Graphics.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize)
@@ -16,23 +16,23 @@ public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Si
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| upperLeftSource | Point | Il punto nell'angolo superiore sinistro del rettangolo di origine. |
-| upperLeftDestination | Point | Il punto nell'angolo superiore sinistro del rettangolo di destinazione. |
+| upperLeftSource | Point | Il punto nell'angolo in alto a sinistra del rettangolo di origine. |
+| upperLeftDestination | Point | Il punto nell'angolo in alto a sinistra del rettangolo di destinazione. |
 | blockRegionSize | Size | La dimensione dell'area da trasferire. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [Point](../../point)
-* struct [Size](../../size)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* struct [Size](../../size/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(int, int, int, int, Size, CopyPixelOperation) {#copyfromscreen}
 
-Esegue un trasferimento bit-block dei dati colore, corrispondenti ad un rettangolo di pixel, dallo schermo alla superficie di disegno delGraphics .
+Esegue un trasferimento bit‑block dei dati di colore, corrispondente a un rettangolo di pixel, dallo schermo alla superficie di disegno del Graphics.
 
 ```csharp
 public void CopyFromScreen(int sourceX, int sourceY, int destinationX, int destinationY, 
@@ -41,26 +41,26 @@ public void CopyFromScreen(int sourceX, int sourceY, int destinationX, int desti
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sourceX | Int32 | La coordinata x del punto nell'angolo superiore sinistro del rettangolo di origine. |
-| sourceY | Int32 | La coordinata y del punto nell'angolo superiore sinistro del rettangolo di origine. |
-| destinationX | Int32 | La coordinata x del punto nell'angolo superiore sinistro del rettangolo di destinazione. |
-| destinationY | Int32 | La coordinata y del punto nell'angolo superiore sinistro del rettangolo di destinazione. |
+| sourceX | Int32 | La coordinata x del punto nell'angolo in alto a sinistra del rettangolo di origine. |
+| sourceY | Int32 | La coordinata y del punto nell'angolo in alto a sinistra del rettangolo di origine. |
+| destinationX | Int32 | La coordinata x del punto nell'angolo in alto a sinistra del rettangolo di destinazione. |
+| destinationY | Int32 | La coordinata y del punto nell'angolo in alto a sinistra del rettangolo di destinazione. |
 | blockRegionSize | Size | La dimensione dell'area da trasferire. |
-| copyPixelOperation | CopyPixelOperation | Uno di[`CopyPixelOperation`](../../copypixeloperation) i valori. |
+| copyPixelOperation | CopyPixelOperation | Uno dei valori di [`CopyPixelOperation`](../../copypixeloperation/). |
 
-### Guarda anche
+### Vedi anche
 
-* struct [Size](../../size)
-* enum [CopyPixelOperation](../../copypixeloperation)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Size](../../size/)
+* enum [CopyPixelOperation](../../copypixeloperation/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(Point, Point, Size, CopyPixelOperation) {#copyfromscreen_2}
 
-Esegue un trasferimento bit-block di dati colore, corrispondenti a un rettangolo di pixel, dallo schermo alla superficie di disegno delGraphics .
+Esegue un trasferimento bit‑block dei dati di colore, corrispondente a un rettangolo di pixel, dallo schermo alla superficie di disegno del Graphics.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize, 
@@ -69,18 +69,18 @@ public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Si
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| upperLeftSource | Point | Il punto nell'angolo superiore sinistro del rettangolo di origine. |
-| upperLeftDestination | Point | Il punto nell'angolo superiore sinistro del rettangolo di destinazione. |
+| upperLeftSource | Point | Il punto nell'angolo in alto a sinistra del rettangolo di origine. |
+| upperLeftDestination | Point | Il punto nell'angolo in alto a sinistra del rettangolo di destinazione. |
 | blockRegionSize | Size | La dimensione dell'area da trasferire.. |
-| copyPixelOperation | CopyPixelOperation | no del[`CopyPixelOperation`](../../copypixeloperation) i valori. |
+| copyPixelOperation | CopyPixelOperation | ne di [`CopyPixelOperation`](../../copypixeloperation/) valori. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [Point](../../point)
-* struct [Size](../../size)
-* enum [CopyPixelOperation](../../copypixeloperation)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* struct [Size](../../size/)
+* enum [CopyPixelOperation](../../copypixeloperation/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: IsVisible
-second_title: Aspose.Drawing per .NET API Reference
-description: Verifica se il punto specificato è contenuto allinterno di questoRegion .
+title: "Region.IsVisible"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Region. Verifica se il punto specificato è contenuto in questo Region"
 type: docs
 weight: 130
 url: /it/net/system.drawing/region/isvisible/
 ---
 ## IsVisible(float, float) {#isvisible_3}
 
-Verifica se il punto specificato è contenuto all'interno di questoRegion .
+Verifica se il punto specificato è contenuto all'interno di questa Region.
 
 ```csharp
 public bool IsVisible(float x, float y)
@@ -16,24 +16,24 @@ public bool IsVisible(float x, float y)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Single | La coordinata x del punto da verificare. |
-| y | Single | La coordinata y del punto da verificare. |
+| x | Single | La coordinata x del punto da testare. |
+| y | Single | La coordinata y del punto da testare. |
 
 ### Valore di ritorno
 
-true quando il punto specificato è contenuto all'interno di questoRegion; altrimenti falso.
+true quando il punto specificato è contenuto in questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF) {#isvisible_9}
 
-Verifica se è specificatoPointF la struttura è contenuta in questoRegion .
+Verifica se la struttura PointF specificata è contenuta all'interno di questa Region.
 
 ```csharp
 public bool IsVisible(PointF point)
@@ -41,24 +41,24 @@ public bool IsVisible(PointF point)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | PointF | IlPointF struttura da testare. |
+| punto | PointF | La struttura PointF da testare. |
 
 ### Valore di ritorno
 
-vero quando*point* è contenuto in questoRegion; altrimenti falso.
+true quando *point* è contenuto in questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* struct [PointF](../../pointf)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, Graphics) {#isvisible_6}
 
-Verifica se il punto specificato è contenuto all'interno di questoRegion quando disegnato usando il specificatoGraphics.
+Verifica se il punto specificato è contenuto in questa Region quando viene disegnata usando il Graphics specificato.
 
 ```csharp
 public bool IsVisible(float x, float y, Graphics g)
@@ -66,26 +66,26 @@ public bool IsVisible(float x, float y, Graphics g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Single | La coordinata x del punto da verificare. |
-| y | Single | La coordinata y del punto da verificare. |
-| g | Graphics | UNGraphics che rappresenta un contesto grafico. |
+| x | Single | La coordinata x del punto da testare. |
+| y | Single | La coordinata y del punto da testare. |
+| g | Graphics | Un Graphics che rappresenta un contesto grafico. |
 
 ### Valore di ritorno
 
-true quando il punto specificato è contenuto all'interno di questoRegion; altrimenti falso.
+true quando il punto specificato è contenuto in questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(PointF, Graphics) {#isvisible_10}
 
-Verifica se è specificatoPointF la struttura è contenuta in questoRegion quando disegnato utilizzando il specificatoGraphics .
+Verifica se la struttura PointF specificata è contenuta in questa Region quando viene disegnata usando il Graphics specificato.
 
 ```csharp
 public bool IsVisible(PointF point, Graphics g)
@@ -93,26 +93,26 @@ public bool IsVisible(PointF point, Graphics g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | PointF | IlPointF struttura da testare. |
-| g | Graphics | UNGraphics che rappresenta un contesto grafico. |
+| punto | PointF | La struttura PointF da testare. |
+| g | Graphics | Un Graphics che rappresenta un contesto grafico. |
 
 ### Valore di ritorno
 
-vero quando*point* è contenuto in questoRegion; altrimenti falso.
+true quando *point* è contenuto in questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_4}
 
-Verifica se una qualsiasi parte del rettangolo specificato è contenuta all'interno di questoRegion .
+Verifica se qualche parte del rettangolo specificato è contenuta in questa Region.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
@@ -120,26 +120,26 @@ public bool IsVisible(float x, float y, float width, float height)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Single | Coordinata x dell'angolo superiore sinistro del rettangolo da testare. |
+| x | Single | La coordinata x dell'angolo superiore sinistro del rettangolo da testare. |
 | y | Single | La coordinata y dell'angolo superiore sinistro del rettangolo da testare. |
-| width | Single | La larghezza del rettangolo da testare. |
-| height | Single | L'altezza del rettangolo da testare. |
+| larghezza | Single | La larghezza del rettangolo da testare. |
+| altezza | Single | L'altezza del rettangolo da testare. |
 
 ### Valore di ritorno
 
-true quando una qualsiasi parte del rettangolo specificato è contenuta all'interno di thisRegion oggetto; altrimenti falso.
+true quando qualsiasi parte del rettangolo specificato è contenuta all'interno di questo oggetto Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_13}
 
-Verifica se qualsiasi parte dell'oggetto specificatoRectangleF la struttura è contenuta all'interno di thisRegion .
+Verifica se qualche parte della struttura RectangleF specificata è contenuta all'interno di questa Region.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
@@ -147,24 +147,24 @@ public bool IsVisible(RectangleF rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | RectangleF | IlRectangleF struttura da testare. |
+| rect | RectangleF | La struttura RectangleF da testare. |
 
 ### Valore di ritorno
 
-vero quando qualsiasi parte di*rect* è contenuto in questoRegion; altrimenti falso.
+true quando qualsiasi parte di *rect* è contenuta all'interno di questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* struct [RectangleF](../../rectanglef)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float, Graphics) {#isvisible_5}
 
-Verifica se una qualsiasi parte del rettangolo specificato è contenuta all'interno di questoRegion quando disegnato utilizzando il specificatoGraphics .
+Verifica se qualche parte del rettangolo specificato è contenuta in questa Region quando viene disegnata usando il Graphics specificato.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height, Graphics g)
@@ -172,28 +172,28 @@ public bool IsVisible(float x, float y, float width, float height, Graphics g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Single | Coordinata x dell'angolo superiore sinistro del rettangolo da testare. |
+| x | Single | La coordinata x dell'angolo superiore sinistro del rettangolo da testare. |
 | y | Single | La coordinata y dell'angolo superiore sinistro del rettangolo da testare. |
-| width | Single | La larghezza del rettangolo da testare. |
-| height | Single | L'altezza del rettangolo da testare. |
-| g | Graphics | UNGraphics che rappresenta un contesto grafico. |
+| larghezza | Single | La larghezza del rettangolo da testare. |
+| altezza | Single | L'altezza del rettangolo da testare. |
+| g | Graphics | Un Graphics che rappresenta un contesto grafico. |
 
 ### Valore di ritorno
 
-true quando una qualsiasi parte del rettangolo specificato è contenuta all'interno di questoRegion; altrimenti falso.
+true quando qualsiasi parte del rettangolo specificato è contenuta all'interno di questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF, Graphics) {#isvisible_14}
 
-Verifica se qualsiasi parte dell'oggetto specificatoRectangleF la struttura è contenuta all'interno di thisRegion quando disegnato usando il specificatoGraphics .
+Verifica se qualche parte della struttura RectangleF specificata è contenuta in questa Region quando viene disegnata usando il Graphics specificato.
 
 ```csharp
 public bool IsVisible(RectangleF rect, Graphics g)
@@ -201,26 +201,26 @@ public bool IsVisible(RectangleF rect, Graphics g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | RectangleF | IlRectangleF struttura da testare. |
-| g | Graphics | UNGraphics che rappresenta un contesto grafico. |
+| rect | RectangleF | La struttura RectangleF da testare. |
+| g | Graphics | Un Graphics che rappresenta un contesto grafico. |
 
 ### Valore di ritorno
 
-vero quando*rect* è contenuto in questoRegion; altrimenti falso.
+true quando *rect* è contenuto all'interno di questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, Graphics) {#isvisible_2}
 
-Verifica se il punto specificato è contenuto all'interno di questoRegion oggetto quando disegnato utilizzando l'oggetto specificatoGraphics oggetto.
+Verifica se il punto specificato è contenuto in questo oggetto Region quando viene disegnato usando l'oggetto Graphics specificato.
 
 ```csharp
 public bool IsVisible(int x, int y, Graphics g)
@@ -228,26 +228,26 @@ public bool IsVisible(int x, int y, Graphics g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Int32 | La coordinata x del punto da verificare. |
-| y | Int32 | La coordinata y del punto da verificare. |
-| g | Graphics | UNGraphics che rappresenta un contesto grafico. |
+| x | Int32 | La coordinata x del punto da testare. |
+| y | Int32 | La coordinata y del punto da testare. |
+| g | Graphics | Un Graphics che rappresenta un contesto grafico. |
 
 ### Valore di ritorno
 
-true quando il punto specificato è contenuto all'interno di questoRegion; altrimenti falso.
+true quando il punto specificato è contenuto in questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_7}
 
-Verifica se è specificatoPoint la struttura è contenuta in questoRegion .
+Verifica se la struttura Point specificata è contenuta all'interno di questa Region.
 
 ```csharp
 public bool IsVisible(Point point)
@@ -255,24 +255,24 @@ public bool IsVisible(Point point)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | Point | IlPoint struttura da testare. |
+| punto | Point | La struttura Point da testare. |
 
 ### Valore di ritorno
 
-vero quando*point* è contenuto in questoRegion; altrimenti falso.
+true quando *point* è contenuto in questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* struct [Point](../../point)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point, Graphics) {#isvisible_8}
 
-Verifica se è specificatoPoint la struttura è contenuta in questoRegion quando disegnato utilizzando il specificatoGraphics .
+Verifica se la struttura Point specificata è contenuta in questa Region quando viene disegnata usando il Graphics specificato.
 
 ```csharp
 public bool IsVisible(Point point, Graphics g)
@@ -280,26 +280,26 @@ public bool IsVisible(Point point, Graphics g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | Point | IlPoint struttura da testare. |
-| g | Graphics | UNGraphics che rappresenta un contesto grafico. |
+| punto | Point | La struttura Point da testare. |
+| g | Graphics | Un Graphics che rappresenta un contesto grafico. |
 
 ### Valore di ritorno
 
-vero quando*point* è contenuto in questoRegion; altrimenti falso.
+true quando *point* è contenuto in questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible}
 
-Verifica se una qualsiasi parte del rettangolo specificato è contenuta all'interno di questoRegion .
+Verifica se qualche parte del rettangolo specificato è contenuta in questa Region.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
@@ -307,26 +307,26 @@ public bool IsVisible(int x, int y, int width, int height)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Int32 | Coordinata x dell'angolo superiore sinistro del rettangolo da testare. |
+| x | Int32 | La coordinata x dell'angolo superiore sinistro del rettangolo da testare. |
 | y | Int32 | La coordinata y dell'angolo superiore sinistro del rettangolo da testare. |
-| width | Int32 | La larghezza del rettangolo da testare. |
-| height | Int32 | L'altezza del rettangolo da testare. |
+| larghezza | Int32 | La larghezza del rettangolo da testare. |
+| altezza | Int32 | L'altezza del rettangolo da testare. |
 
 ### Valore di ritorno
 
-true quando una qualsiasi parte del rettangolo specificato è contenuta all'interno di questoRegion; altrimenti falso.
+true quando qualsiasi parte del rettangolo specificato è contenuta all'interno di questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_11}
 
-Verifica se qualsiasi parte dell'oggetto specificatoRectangle la struttura è contenuta all'interno di questo Region .
+Verifica se qualche parte della struttura Rectangle specificata è contenuta all'interno di questa Region.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
@@ -334,24 +334,24 @@ public bool IsVisible(Rectangle rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | Rectangle | IlRectangle struttura da testare. |
+| rect | Rectangle | La struttura Rectangle da testare. |
 
 ### Valore di ritorno
 
-Questo metodo restituisce true quando qualsiasi parte di*rect* è contenuto all'interno di questoRegion; altrimenti falso.
+Questo metodo restituisce true quando qualsiasi parte di *rect* è contenuta all'interno di questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* struct [Rectangle](../../rectangle)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int, Graphics) {#isvisible_1}
 
-Verifica se una qualsiasi parte del rettangolo specificato è contenuta all'interno di questoRegion quando disegnato utilizzando il specificatoGraphics .
+Verifica se qualche parte del rettangolo specificato è contenuta in questa Region quando viene disegnata usando il Graphics specificato.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height, Graphics g)
@@ -359,28 +359,28 @@ public bool IsVisible(int x, int y, int width, int height, Graphics g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Int32 | Coordinata x dell'angolo superiore sinistro del rettangolo da testare. |
+| x | Int32 | La coordinata x dell'angolo superiore sinistro del rettangolo da testare. |
 | y | Int32 | La coordinata y dell'angolo superiore sinistro del rettangolo da testare. |
-| width | Int32 | La larghezza del rettangolo da testare. |
-| height | Int32 | L'altezza del rettangolo da testare. |
-| g | Graphics | UNGraphics che rappresenta un contesto grafico. |
+| larghezza | Int32 | La larghezza del rettangolo da testare. |
+| altezza | Int32 | L'altezza del rettangolo da testare. |
+| g | Graphics | Un Graphics che rappresenta un contesto grafico. |
 
 ### Valore di ritorno
 
-true quando una qualsiasi parte del rettangolo specificato è contenuta all'interno di questoRegion; altrimenti falso.
+true quando qualsiasi parte del rettangolo specificato è contenuta all'interno di questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle, Graphics) {#isvisible_12}
 
-Verifica se qualsiasi parte dell'oggetto specificatoRectangle la struttura è contenuta all'interno di thisRegion quando disegnato usando il specificatoGraphics .
+Verifica se qualche parte della struttura Rectangle specificata è contenuta in questa Region quando viene disegnata usando il Graphics specificato.
 
 ```csharp
 public bool IsVisible(Rectangle rect, Graphics g)
@@ -388,19 +388,19 @@ public bool IsVisible(Rectangle rect, Graphics g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | Rectangle | IlRectangle struttura da testare. |
-| g | Graphics | UNGraphics che rappresenta un contesto grafico. |
+| rect | Rectangle | La struttura Rectangle da testare. |
+| g | Graphics | Un Graphics che rappresenta un contesto grafico. |
 
 ### Valore di ritorno
 
-true quando una qualsiasi parte del*rect* è contenuto all'interno di questoRegion; altrimenti falso.
+true quando qualsiasi parte del *rect* è contenuta all'interno di questo Region; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* class [Region](../../region)
-* spazio dei nomi [System.Drawing](../../region)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../../graphics/)
+* class [Region](../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

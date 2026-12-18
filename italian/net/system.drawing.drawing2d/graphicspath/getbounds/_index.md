@@ -1,14 +1,14 @@
 ---
-title: GetBounds
-second_title: Aspose.Drawing per .NET API Reference
-description: Restituisce un rettangolo che lo delimitaGraphicsPath .
+title: "GraphicsPath.GetBounds"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo GraphicsPath. Restituisce un rettangolo che delimita questo GraphicsPath"
 type: docs
 weight: 260
 url: /it/net/system.drawing.drawing2d/graphicspath/getbounds/
 ---
 ## GetBounds() {#getbounds}
 
-Restituisce un rettangolo che lo delimitaGraphicsPath .
+Restituisce un rettangolo che delimita questo GraphicsPath.
 
 ```csharp
 public RectangleF GetBounds()
@@ -16,20 +16,20 @@ public RectangleF GetBounds()
 
 ### Valore di ritorno
 
-UNRectangleF che rappresenta un rettangolo che delimita questoGraphicsPath.
+Un RectangleF che rappresenta un rettangolo che delimita questo GraphicsPath.
 
-### Guarda anche
+### Vedi anche
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetBounds(Matrix) {#getbounds_1}
 
-Restituisce un rettangolo che lo delimitaGraphicsPath quando questo percorso è trasformato dall'oggetto specificatoMatrix .
+Restituisce un rettangolo che delimita questo GraphicsPath quando questo percorso è trasformato dalla Matrix specificata.
 
 ```csharp
 public RectangleF GetBounds(Matrix matrix)
@@ -37,25 +37,25 @@ public RectangleF GetBounds(Matrix matrix)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| matrix | Matrix | IlMatrix che specifica una trasformazione da applicare a questo percorso prima che venga calcolato il rettangolo di delimitazione. Questo percorso non viene trasformato in modo permanente; la trasformazione viene utilizzata solo durante il processo di calcolo del rettangolo di delimitazione. |
+| matrice | Matrix | La Matrix che specifica una trasformazione da applicare a questo percorso prima che venga calcolato il rettangolo di delimitazione. Questo percorso non è trasformato permanentemente; la trasformazione è utilizzata solo durante il processo di calcolo del rettangolo di delimitazione. |
 
 ### Valore di ritorno
 
-UNRectangleF che rappresenta un rettangolo che delimita questoGraphicsPath.
+Un RectangleF che rappresenta un rettangolo che delimita questo GraphicsPath.
 
-### Guarda anche
+### Vedi anche
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetBounds(Matrix, Pen) {#getbounds_2}
 
-Restituisce un rettangolo che lo delimitaGraphicsPath quando il percorso corrente è trasformato da quello specificatoMatrix e disegnato con il specificatoPen .
+Restituisce un rettangolo che delimita questo GraphicsPath quando il percorso corrente è trasformato dalla Matrix specificata e disegnato con la Pen specificata.
 
 ```csharp
 public RectangleF GetBounds(Matrix matrix, Pen pen)
@@ -63,20 +63,20 @@ public RectangleF GetBounds(Matrix matrix, Pen pen)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| matrix | Matrix | IlMatrix che specifica una trasformazione da applicare a questo percorso prima del calcolo del rettangolo di delimitazione. Questo percorso non viene trasformato in modo permanente; la trasformazione viene utilizzata solo durante il processo di calcolo del rettangolo di delimitazione. |
-| pen | Pen | IlPen con cui disegnare ilGraphicsPath. |
+| matrice | Matrix | La Matrix che specifica una trasformazione da applicare a questo percorso prima che venga calcolato il rettangolo di delimitazione. Questo percorso non è trasformato permanentemente; la trasformazione è utilizzata solo durante il processo di calcolo del rettangolo di delimitazione. |
+| pen | Pen | La Pen con cui disegnare il GraphicsPath. |
 
 ### Valore di ritorno
 
-UNRectangleF che rappresenta un rettangolo che delimita questo GraphicsPath.
+Un RectangleF che rappresenta un rettangolo che delimita questo GraphicsPath.
 
-### Guarda anche
+### Vedi anche
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [Matrix](../../matrix)
-* class [Pen](../../../system.drawing/pen)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [Matrix](../../matrix/)
+* class [Pen](../../../system.drawing/pen/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

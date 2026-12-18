@@ -1,7 +1,7 @@
 ---
-title: AddString
-second_title: Aspose.Drawing per .NET API Reference
-description: Aggiunge una stringa di testo a questo percorso.
+title: "GraphicsPath.AddString"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo GraphicsPath. Aggiunge una stringa di testo a questa path"
 type: docs
 weight: 200
 url: /it/net/system.drawing.drawing2d/graphicspath/addstring/
@@ -17,21 +17,21 @@ public void AddString(string s, FontFamily family, int style, float emSize, Poin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | String | IlString aggiungere. |
-| family | FontFamily | UNFontFamily che rappresenta il nome del font con cui viene disegnata la prova. |
-| style | Int32 | UNFontStyle enumerazione che rappresenta le informazioni di stile sul testo (grassetto, corsivo e così via). Deve essere eseguito il cast come intero (vedere il codice di esempio più avanti in questa sezione). |
-| emSize | Single | L'altezza della casella quadrata EM che delimita il carattere. |
-| origin | Point | UNPoint che rappresenta il punto in cui inizia il testo. |
-| format | StringFormat | UNStringFormatche specifica le informazioni sulla formattazione del testo, come l'interlinea e l'allineamento. |
+| s | String | La stringa da aggiungere. |
+| family | FontFamily | Un FontFamily che rappresenta il nome del carattere con cui viene disegnato il testo. |
+| stile | Int32 | Un'enumerazione FontStyle che rappresenta le informazioni di stile del testo (grassetto, corsivo, ecc.). Deve essere convertita in intero (vedi il codice di esempio più avanti in questa sezione). |
+| emSize | Single | L'altezza del riquadro EM che delimita il carattere. |
+| origin | Point | Un Point che rappresenta il punto in cui inizia il testo. |
+| formato | StringFormat | Un StringFormat che specifica le informazioni di formattazione del testo, come l'interlinea e l'allineamento. |
 
-### Guarda anche
+### Vedi anche
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [Point](../../../system.drawing/point)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [Point](../../../system.drawing/point/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -46,21 +46,21 @@ public void AddString(string s, FontFamily family, int style, float emSize, Poin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | String | IlString aggiungere. |
-| family | FontFamily | UNFontFamily che rappresenta il nome del font con cui viene disegnata la prova. |
-| style | Int32 | UNFontStyle enumerazione che rappresenta le informazioni di stile sul testo (grassetto, corsivo e così via). Deve essere eseguito il cast come intero (vedere il codice di esempio più avanti in questa sezione). |
-| emSize | Single | L'altezza della casella quadrata EM che delimita il carattere. |
-| origin | PointF | UNPointF che rappresenta il punto in cui inizia il testo. |
-| format | StringFormat | UNStringFormatche specifica le informazioni sulla formattazione del testo, come l'interlinea e l'allineamento. |
+| s | String | La stringa da aggiungere. |
+| family | FontFamily | Un FontFamily che rappresenta il nome del carattere con cui viene disegnato il testo. |
+| stile | Int32 | Un'enumerazione FontStyle che rappresenta le informazioni di stile del testo (grassetto, corsivo, ecc.). Deve essere convertita in intero (vedi il codice di esempio più avanti in questa sezione). |
+| emSize | Single | L'altezza del riquadro EM che delimita il carattere. |
+| origin | PointF | Un PointF che rappresenta il punto in cui inizia il testo. |
+| formato | StringFormat | Un StringFormat che specifica le informazioni di formattazione del testo, come l'interlinea e l'allineamento. |
 
-### Guarda anche
+### Vedi anche
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [PointF](../../../system.drawing/pointf)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -75,21 +75,21 @@ public void AddString(string s, FontFamily family, int style, float emSize, Rect
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | String | IlString aggiungere. |
-| family | FontFamily | UNFontFamily che rappresenta il nome del font con cui viene disegnata la prova. |
-| style | Int32 | UNFontStyle enumerazione che rappresenta le informazioni di stile sul testo (grassetto, corsivo e così via). Deve essere eseguito il cast come intero (vedere il codice di esempio più avanti in questa sezione). |
-| emSize | Single | L'altezza della casella quadrata EM che delimita il carattere. |
-| layoutRect | Rectangle | UNRectangle che rappresenta il rettangolo che delimita il testo. |
-| format | StringFormat | UNStringFormatche specifica le informazioni sulla formattazione del testo, come l'interlinea e l'allineamento. |
+| s | String | La stringa da aggiungere. |
+| family | FontFamily | Un FontFamily che rappresenta il nome del carattere con cui viene disegnato il testo. |
+| stile | Int32 | Un'enumerazione FontStyle che rappresenta le informazioni di stile del testo (grassetto, corsivo, ecc.). Deve essere convertita in intero (vedi il codice di esempio più avanti in questa sezione). |
+| emSize | Single | L'altezza del riquadro EM che delimita il carattere. |
+| layoutRect | Rectangle | Un Rectangle che rappresenta il rettangolo che delimita il testo. |
+| formato | StringFormat | Un StringFormat che specifica le informazioni di formattazione del testo, come l'interlinea e l'allineamento. |
 
-### Guarda anche
+### Vedi anche
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [Rectangle](../../../system.drawing/rectangle)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [Rectangle](../../../system.drawing/rectangle/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -104,20 +104,20 @@ public void AddString(string s, FontFamily family, int style, float emSize, Rect
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | String | IlString aggiungere. |
-| family | FontFamily | UNFontFamily che rappresenta il nome del font con cui viene disegnata la prova. |
-| style | Int32 | UNFontStyle enumerazione che rappresenta le informazioni di stile sul testo (grassetto, corsivo e così via). Deve essere eseguito il cast come intero (vedere il codice di esempio più avanti in questa sezione). |
-| emSize | Single | L'altezza della casella quadrata EM che delimita il carattere. |
-| layoutRect | RectangleF | UNRectangleF che rappresenta il rettangolo che delimita il testo. |
-| format | StringFormat | UNStringFormatche specifica le informazioni sulla formattazione del testo, come l'interlinea e l'allineamento. |
+| s | String | La stringa da aggiungere. |
+| family | FontFamily | Un FontFamily che rappresenta il nome del carattere con cui viene disegnato il testo. |
+| stile | Int32 | Un'enumerazione FontStyle che rappresenta le informazioni di stile del testo (grassetto, corsivo, ecc.). Deve essere convertita in intero (vedi il codice di esempio più avanti in questa sezione). |
+| emSize | Single | L'altezza del riquadro EM che delimita il carattere. |
+| layoutRect | RectangleF | Un RectangleF che rappresenta il rettangolo che delimita il testo. |
+| formato | StringFormat | Un StringFormat che specifica le informazioni di formattazione del testo, come l'interlinea e l'allineamento. |
 
-### Guarda anche
+### Vedi anche
 
-* class [FontFamily](../../../system.drawing/fontfamily)
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* class [StringFormat](../../../system.drawing/stringformat)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* class [FontFamily](../../../system.drawing/fontfamily/)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* class [StringFormat](../../../system.drawing/stringformat/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

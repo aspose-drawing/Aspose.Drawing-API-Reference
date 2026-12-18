@@ -1,14 +1,14 @@
 ---
-title: SetColorMatrices
-second_title: Aspose.Drawing per .NET API Reference
-description: Imposta la matrice di regolazione del colore e la matrice di regolazione della scala di grigi per la categoria predefinita.
+title: "ImageAttributes.SetColorMatrices"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo ImageAttributes. Imposta la matrice di regolazione del colore e la matrice di regolazione della scala di grigi per la categoria predefinita"
 type: docs
 weight: 160
 url: /it/net/system.drawing.imaging/imageattributes/setcolormatrices/
 ---
 ## SetColorMatrices(ColorMatrix, ColorMatrix) {#setcolormatrices}
 
-Imposta la matrice di regolazione del colore e la matrice di regolazione della scala di grigi per la categoria predefinita.
+Imposta la matrice di regolazione colore e la matrice di regolazione in scala di grigi per la categoria predefinita.
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix)
@@ -19,18 +19,18 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix)
 | newColorMatrix | ColorMatrix | La matrice di regolazione del colore. |
 | grayMatrix | ColorMatrix | La matrice di regolazione della scala di grigi. |
 
-### Guarda anche
+### Vedi anche
 
-* class [ColorMatrix](../../colormatrix)
-* class [ImageAttributes](../../imageattributes)
-* spazio dei nomi [System.Drawing.Imaging](../../imageattributes)
-* assemblea [Aspose.Drawing](../../../)
+* class [ColorMatrix](../../colormatrix/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetColorMatrices(ColorMatrix, ColorMatrix, ColorMatrixFlag) {#setcolormatrices_1}
 
-Imposta la matrice di regolazione del colore e la matrice di regolazione della scala di grigi per la categoria predefinita.
+Imposta la matrice di regolazione colore e la matrice di regolazione in scala di grigi per la categoria predefinita.
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix, 
@@ -41,21 +41,21 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 | --- | --- | --- |
 | newColorMatrix | ColorMatrix | La matrice di regolazione del colore. |
 | grayMatrix | ColorMatrix | La matrice di regolazione della scala di grigi. |
-| flags | ColorMatrixFlag | Un elemento diColorMatrixFlag che specifica il tipo di immagine e il colore che sarà influenzato dalle matrici di regolazione del colore e di regolazione della scala di grigi. |
+| flag | ColorMatrixFlag | Un elemento di ColorMatrixFlag che specifica il tipo di immagine e colore che sarà influenzato dalle matrici di regolazione del colore e della scala di grigi. |
 
-### Guarda anche
+### Vedi anche
 
-* class [ColorMatrix](../../colormatrix)
-* enum [ColorMatrixFlag](../../colormatrixflag)
-* class [ImageAttributes](../../imageattributes)
-* spazio dei nomi [System.Drawing.Imaging](../../imageattributes)
-* assemblea [Aspose.Drawing](../../../)
+* class [ColorMatrix](../../colormatrix/)
+* enum [ColorMatrixFlag](../../colormatrixflag/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetColorMatrices(ColorMatrix, ColorMatrix, ColorMatrixFlag, ColorAdjustType) {#setcolormatrices_2}
 
-Imposta la matrice di regolazione del colore e la matrice di regolazione della scala di grigi per una categoria specificata.
+Imposta la matrice di regolazione colore e la matrice di regolazione in scala di grigi per una categoria specificata.
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix, 
@@ -66,16 +66,16 @@ public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix,
 | --- | --- | --- |
 | newColorMatrix | ColorMatrix | La matrice di regolazione del colore. |
 | grayMatrix | ColorMatrix | La matrice di regolazione della scala di grigi. |
-| mode | ColorMatrixFlag | Un elemento diColorMatrixFlag che specifica il tipo di immagine e color che saranno interessati dalle matrici di regolazione del colore e della scala di grigi. |
-| type | ColorAdjustType | Un elemento diColorAdjustType che specifica la categoria per la quale sono impostate le matrici di regolazione del colore e di regolazione della scala di grigi. |
+| mode | ColorMatrixFlag | Un elemento di ColorMatrixFlag che specifica il tipo di immagine e colore che sarà influenzato dalle matrici di regolazione del colore e della scala di grigi. |
+| tipo | ColorAdjustType | Un elemento di ColorAdjustType che specifica la categoria per la quale le matrici di regolazione del colore e della scala di grigi sono impostate. |
 
-### Guarda anche
+### Vedi anche
 
-* class [ColorMatrix](../../colormatrix)
-* enum [ColorMatrixFlag](../../colormatrixflag)
-* enum [ColorAdjustType](../../coloradjusttype)
-* class [ImageAttributes](../../imageattributes)
-* spazio dei nomi [System.Drawing.Imaging](../../imageattributes)
-* assemblea [Aspose.Drawing](../../../)
+* class [ColorMatrix](../../colormatrix/)
+* enum [ColorMatrixFlag](../../colormatrixflag/)
+* enum [ColorAdjustType](../../coloradjusttype/)
+* class [ImageAttributes](../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

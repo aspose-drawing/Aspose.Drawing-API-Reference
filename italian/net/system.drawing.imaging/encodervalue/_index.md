@@ -1,51 +1,51 @@
 ---
-title: EncoderValue
-second_title: Aspose.Drawing per .NET API Reference
-description: Utilizzato per specificare il valore del parametro passato a un codificatore di immagini JPEG o TIFF quando si utilizza ilEncoderParameters oEncoderParameters metodi.
+title: "Enum EncoderValue"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Enum System.Drawing.Imaging.EncoderValue. Utilizzato per specificare il valore del parametro passato a un encoder di immagine JPEG o TIFF quando si usano i metodi EncoderParameters o EncoderParameters."
 type: docs
-weight: 720
+weight: 710
 url: /it/net/system.drawing.imaging/encodervalue/
 ---
 ## EncoderValue enumeration
 
-Utilizzato per specificare il valore del parametro passato a un codificatore di immagini JPEG o TIFF quando si utilizza ilEncoderParameters) oEncoderParameters) metodi.
+Usato per specificare il valore del parametro passato a un codificatore di immagine JPEG o TIFF quando si usano i metodi EncoderParameters) o EncoderParameters).
 
 ```csharp
 public enum EncoderValue
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | ColorTypeCMYK | `0` | Non utilizzato in GDI+ versione 1.0. |
 | ColorTypeYCCK | `1` | Non utilizzato in GDI+ versione 1.0. |
-| CompressionLZW | `2` | Specifica lo schema di compressione LZW. Può essere passato all'encoder TIFF come parametro che appartiene alla categoria Compressione. |
-| CompressionCCITT3 | `3` | Specifica lo schema di compressione CCITT3. Può essere passato all'encoder TIFF come parametro che appartiene alla categoria di compressione. |
-| CompressionCCITT4 | `4` | Specifica lo schema di compressione CCITT4. Può essere passato all'encoder TIFF come parametro che appartiene alla categoria di compressione. |
-| CompressionRle | `5` | Specifica lo schema di compressione RLE. Può essere passato all'encoder TIFF come parametro che appartiene alla categoria di compressione. |
-| CompressionNone | `6` | Non specifica alcuna compressione. Può essere passato all'encoder TIFF come parametro che appartiene alla categoria di compressione. |
+| CompressionLZW | `2` | Specifica lo schema di compressione LZW. Può essere passato all'encoder TIFF come parametro appartenente alla categoria Compression. |
+| CompressionCCITT3 | `3` | Specifica lo schema di compressione CCITT3. Può essere passato all'encoder TIFF come parametro appartenente alla categoria compression. |
+| CompressionCCITT4 | `4` | Specifica lo schema di compressione CCITT4. Può essere passato all'encoder TIFF come parametro appartenente alla categoria compression. |
+| CompressionRle | `5` | Specifica lo schema di compressione RLE. Può essere passato all'encoder TIFF come parametro appartenente alla categoria compression. |
+| CompressionNone | `6` | Specifica nessuna compressione. Può essere passato all'encoder TIFF come parametro appartenente alla categoria compression. |
 | ScanMethodInterlaced | `7` | Non utilizzato in GDI+ versione 1.0. |
 | ScanMethodNonInterlaced | `8` | Non utilizzato in GDI+ versione 1.0. |
 | VersionGif87 | `9` | Non utilizzato in GDI+ versione 1.0. |
 | VersionGif89 | `10` | Non utilizzato in GDI+ versione 1.0. |
 | RenderProgressive | `11` | Non utilizzato in GDI+ versione 1.0. |
 | RenderNonProgressive | `12` | Non utilizzato in GDI+ versione 1.0. |
-| TransformRotate90 | `13` | Specifica che l'immagine deve essere ruotata in senso orario di 90 gradi rispetto al suo centro. Può essere passato all'encoder JPEG come parametro che appartiene alla categoria di trasformazione. |
-| TransformRotate180 | `14` | Specifica che l'immagine deve essere ruotata di 180 gradi rispetto al suo centro. Può essere passato all'encoder JPEG come parametro che appartiene alla categoria di trasformazione. |
-| TransformRotate270 | `15` | Specifica che l'immagine deve essere ruotata in senso orario di 270 gradi rispetto al suo centro. Può essere passato all'encoder JPEG come parametro che appartiene alla categoria di trasformazione. |
-| TransformFlipHorizontal | `16` | Specifica che l'immagine deve essere capovolta orizzontalmente (attorno all'asse verticale). Può essere passato all'encoder JPEG come parametro che appartiene alla categoria di trasformazione. |
-| TransformFlipVertical | `17` | Specifica che l'immagine deve essere capovolta verticalmente (attorno all'asse orizzontale). Può essere passato all'encoder JPEG come parametro che appartiene alla categoria di trasformazione. |
-| MultiFrame | `18` | Specifica che l'immagine ha più di un frame (pagina). Può essere passato all'encoder TIFF come parametro che appartiene alla categoria save flag. |
-| LastFrame | `19` | Specifica l'ultimo fotogramma in un'immagine a più fotogrammi. Può essere passato all'encoder TIFF come parametro che appartiene alla categoria save flag. |
-| Flush | `20` | Specifica che un file o un flusso con più fotogrammi deve essere chiuso. Può essere passato all'encoder TIFF come parametro che appartiene alla categoria save flag. |
+| TransformRotate90 | `13` | Specifica che l'immagine deve essere ruotata di 90 gradi in senso orario attorno al suo centro. Può essere passato all'encoder JPEG come parametro appartenente alla categoria transformation. |
+| TransformRotate180 | `14` | Specifica che l'immagine deve essere ruotata di 180 gradi attorno al suo centro. Può essere passato all'encoder JPEG come parametro appartenente alla categoria transformation. |
+| TransformRotate270 | `15` | Specifica che l'immagine deve essere ruotata di 270 gradi in senso orario attorno al suo centro. Può essere passato all'encoder JPEG come parametro appartenente alla categoria transformation. |
+| TransformFlipHorizontal | `16` | Specifica che l'immagine deve essere capovolta orizzontalmente (rispetto all'asse verticale). Può essere passato all'encoder JPEG come parametro appartenente alla categoria transformation. |
+| TransformFlipVertical | `17` | Specifica che l'immagine deve essere capovolta verticalmente (rispetto all'asse orizzontale). Può essere passato all'encoder JPEG come parametro appartenente alla categoria transformation. |
+| MultiFrame | `18` | Specifica che l'immagine ha più di un fotogramma (pagina). Può essere passato all'encoder TIFF come parametro appartenente alla categoria save flag. |
+| LastFrame | `19` | Specifica l'ultimo fotogramma in un'immagine a più fotogrammi. Può essere passato all'encoder TIFF come parametro appartenente alla categoria save flag. |
+| Flush | `20` | Specifica che un file o stream a più fotogrammi deve essere chiuso. Può essere passato all'encoder TIFF come parametro appartenente alla categoria save flag. |
 | FrameDimensionTime | `21` | Non utilizzato in GDI+ versione 1.0. |
 | FrameDimensionResolution | `22` | Non utilizzato in GDI+ versione 1.0. |
-| FrameDimensionPage | `23` | Specifica che una cornice deve essere aggiunta alla dimensione della pagina di un'immagine. Può essere passato all'encoder TIFF come parametro che appartiene alla categoria save flag. |
+| FrameDimensionPage | `23` | Specifica che un fotogramma deve essere aggiunto alla dimensione della pagina di un'immagine. Può essere passato all'encoder TIFF come parametro appartenente alla categoria save flag. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [System.Drawing.Imaging](../../system.drawing.imaging)
-* assemblea [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

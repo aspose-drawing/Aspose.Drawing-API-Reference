@@ -1,9 +1,9 @@
 ---
-title: KnownColor
-second_title: Aspose.Drawing per .NET API Reference
-description: Specifica i colori di sistema noti.
+title: "Enum KnownColor"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "System.Drawing.KnownColor enum. Specifica i colori di sistema noti"
 type: docs
-weight: 890
+weight: 870
 url: /it/net/system.drawing/knowncolor/
 ---
 ## KnownColor enumeration
@@ -14,35 +14,35 @@ Specifica i colori di sistema noti.
 public enum KnownColor
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | ActiveBorder | `1` | Il colore definito dal sistema del bordo della finestra attiva. |
 | ActiveCaption | `2` | Il colore definito dal sistema dello sfondo della barra del titolo della finestra attiva. |
 | ActiveCaptionText | `3` | Il colore definito dal sistema del testo nella barra del titolo della finestra attiva. |
-| AppWorkspace | `4` | Il colore definito dal sistema dell'area di lavoro dell'applicazione. L'area di lavoro dell'applicazione è l'area in una vista a più documenti che non è occupata da documenti. |
-| Control | `5` | Il colore della faccia definito dal sistema di un elemento 3D. |
-| ControlDark | `6` | Il colore dell'ombra definito dal sistema di un elemento 3D. Il colore dell'ombra viene applicato alle parti di un elemento 3D che sono rivolte in direzione opposta alla fonte di luce. |
-| ControlDarkDark | `7` | Il colore definito dal sistema che è il colore dell'ombra scura di un elemento 3D. Il colore dell'ombra scura viene applicato alle parti di un elemento 3D che presentano il colore più scuro. |
-| ControlLight | `8` | Il colore definito dal sistema che è il colore della luce di un elemento 3D. Il colore della luce viene applicato alle parti di un elemento 3D che si trovano di fronte alla sorgente luminosa. |
-| ControlLightLight | `9` | Il colore di evidenziazione definito dal sistema di un elemento 3D. Il colore di evidenziazione viene applicato alle parti di un elemento 3D che presentano il colore più chiaro. |
-| ControlText | `10` | Il colore del testo definito dal sistema in un elemento 3D. |
-| Desktop | `11` | Il colore del desktop definito dal sistema. |
-| GrayText | `12` | Il colore del testo in grigio definito dal sistema. Gli elementi in un elenco che sono disabilitati vengono visualizzati in grigio. |
-| Highlight | `13` | Il colore definito dal sistema dello sfondo degli elementi selezionati. Ciò include voci di menu selezionate e testo selezionato. |
+| AppWorkspace | `4` | Il colore definito dal sistema dell'area di lavoro dell'applicazione. L'area di lavoro dell'applicazione è la zona in una visualizzazione a più documenti che non è occupata da documenti. |
+| Control | `5` | Il colore di faccia definito dal sistema di un elemento 3‑D. |
+| ControlDark | `6` | Il colore di ombra definito dal sistema di un elemento 3‑D. Il colore di ombra è applicato alle parti di un elemento 3‑D che sono rivolte lontano dalla sorgente luminosa. |
+| ControlDarkDark | `7` | Il colore definito dal sistema che è il colore dell'ombra scura di un elemento 3-D. Il colore dell'ombra scura viene applicato alle parti di un elemento 3-D che hanno il colore più scuro. |
+| ControlLight | `8` | Il colore definito dal sistema che è il colore chiaro di un elemento 3-D. Il colore chiaro viene applicato alle parti di un elemento 3-D che sono rivolte verso la sorgente luminosa. |
+| ControlLightLight | `9` | Il colore di evidenziazione definito dal sistema di un elemento 3-D. Il colore di evidenziazione viene applicato alle parti di un elemento 3-D che hanno il colore più chiaro. |
+| ControlText | `10` | Il colore definito dal sistema del testo in un elemento 3-D. |
+| Desktop | `11` | Il colore definito dal sistema del desktop. |
+| GrayText | `12` | Il colore definito dal sistema del testo attenuato. Gli elementi in un elenco che sono disabilitati vengono visualizzati con testo attenuato. |
+| Highlight | `13` | Il colore definito dal sistema dello sfondo degli elementi selezionati. Include gli elementi di menu selezionati così come il testo selezionato. |
 | HighlightText | `14` | Il colore definito dal sistema del testo degli elementi selezionati. |
-| HotTrack | `15` | Il colore definito dal sistema utilizzato per designare un articolo tracciato a caldo. Facendo clic una volta su un elemento di tracciamento attivo, l'elemento viene eseguito. |
+| HotTrack | `15` | Il colore definito dal sistema usato per designare un elemento hot-tracked. Un clic singolo su un elemento hot-tracked esegue l'elemento. |
 | InactiveBorder | `16` | Il colore definito dal sistema del bordo di una finestra inattiva. |
 | InactiveCaption | `17` | Il colore definito dal sistema dello sfondo della barra del titolo di una finestra inattiva. |
 | InactiveCaptionText | `18` | Il colore definito dal sistema del testo nella barra del titolo di una finestra inattiva. |
-| Info | `19` | Il colore definito dal sistema dello sfondo di una descrizione comando. |
-| InfoText | `20` | Il colore definito dal sistema del testo di una descrizione comando. |
+| Info | `19` | Il colore definito dal sistema dello sfondo di un ToolTip. |
+| InfoText | `20` | Il colore definito dal sistema del testo di un ToolTip. |
 | Menu | `21` | Il colore definito dal sistema dello sfondo di un menu. |
 | MenuText | `22` | Il colore definito dal sistema del testo di un menu. |
 | ScrollBar | `23` | Il colore definito dal sistema dello sfondo di una barra di scorrimento. |
-| Window | `24` | Il colore dello sfondo definito dal sistema nell'area client di una finestra. |
-| WindowFrame | `25` | Il colore definito dal sistema di una cornice di una finestra. |
+| Window | `24` | Il colore definito dal sistema dello sfondo nell'area client di una finestra. |
+| WindowFrame | `25` | Il colore definito dal sistema della cornice di una finestra. |
 | WindowText | `26` | Il colore definito dal sistema del testo nell'area client di una finestra. |
 | Transparent | `27` | Un colore definito dal sistema. |
 | AliceBlue | `28` | Un colore definito dal sistema. |
@@ -185,17 +185,17 @@ public enum KnownColor
 | WhiteSmoke | `165` | Un colore definito dal sistema. |
 | Yellow | `166` | Un colore definito dal sistema. |
 | YellowGreen | `167` | Un colore definito dal sistema. |
-| ButtonFace | `168` | Il colore della faccia definito dal sistema di un elemento 3D. |
-| ButtonHighlight | `169` | Il colore definito dal sistema che è il colore di evidenziazione di un elemento 3D. Questo colore viene applicato alle parti di un elemento 3D che si trovano di fronte alla fonte di luce. |
-| ButtonShadow | `170` | Il colore definito dal sistema che è il colore dell'ombra di un elemento 3D. Questo colore viene applicato a parti di un elemento 3D rivolte verso la sorgente luminosa. |
-| GradientActiveCaption | `171` | Il colore definito dal sistema del colore più chiaro nella sfumatura di colore della barra del titolo di una finestra attiva. |
-| GradientInactiveCaption | `172` | Il colore definito dal sistema del colore più chiaro nella sfumatura di colore della barra del titolo di una finestra inattiva. |
+| ButtonFace | `168` | Il colore di faccia definito dal sistema di un elemento 3‑D. |
+| ButtonHighlight | `169` | Il colore definito dal sistema che è il colore di evidenziazione di un elemento 3-D. Questo colore viene applicato alle parti di un elemento 3-D che sono rivolte verso la sorgente luminosa. |
+| ButtonShadow | `170` | Il colore definito dal sistema che è il colore dell'ombra di un elemento 3-D. Questo colore viene applicato alle parti di un elemento 3-D che sono rivolte lontano dalla sorgente luminosa. |
+| GradientActiveCaption | `171` | Il colore definito dal sistema del colore più chiaro nella gradazione di colore della barra del titolo di una finestra attiva. |
+| GradientInactiveCaption | `172` | Il colore definito dal sistema del colore più chiaro nella gradazione di colore della barra del titolo di una finestra inattiva. |
 | MenuBar | `173` | Il colore definito dal sistema dello sfondo di una barra dei menu. |
-| MenuHighlight | `174` | Il colore definito dal sistema utilizzato per evidenziare le voci di menu quando il menu viene visualizzato come menu piatto. |
+| MenuHighlight | `174` | Il colore definito dal sistema usato per evidenziare gli elementi del menu quando il menu appare come un menu piatto. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [System.Drawing](../../system.drawing)
-* assemblea [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

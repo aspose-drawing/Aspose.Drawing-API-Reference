@@ -1,14 +1,14 @@
 ---
-title: DrawString
-second_title: Aspose.Drawing per .NET API Reference
-description: Disegna la stringa di testo specificata nel rettangolo specificato con loggetto specificatoBrush eFont oggetti che utilizzano gli attributi di formattazione delloggetto specificatoStringFormat .
+title: "Graphics.DrawString"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Graphics. Disegna la stringa di testo specificata nel rettangolo specificato con gli oggetti Brush e Font specificati utilizzando gli attributi di formattazione del StringFormat specificato"
 type: docs
 weight: 440
 url: /it/net/system.drawing/graphics/drawstring/
 ---
 ## DrawString(string, Font, Brush, RectangleF) {#drawstring_4}
 
-Disegna la stringa di testo specificata nel rettangolo specificato con l'oggetto specificatoBrush eFont oggetti che utilizzano gli attributi di formattazione dell'oggetto specificatoStringFormat .
+Disegna la stringa di testo specificata nel rettangolo specificato con gli oggetti Brush e Font specificati usando gli attributi di formattazione del StringFormat specificato.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle)
@@ -18,23 +18,23 @@ public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectan
 | --- | --- | --- |
 | s | String | Stringa da disegnare. |
 | font | Font | Font che definisce il formato del testo della stringa. |
-| brush | Brush | Brush che determina il colore e la consistenza del testo disegnato. |
-| layoutRectangle | RectangleF | RectangleF struttura che specifica la posizione del testo disegnato che viene applicato al testo disegnato. |
+| brush | Brush | Brush che determina il colore e la trama del testo disegnato. |
+| layoutRectangle | RectangleF | Struttura RectangleF che specifica la posizione del testo disegnato che viene applicata al testo disegnato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF) {#drawstring_2}
 
-Disegna la stringa di testo specificata nella posizione specificata con l'oggetto specificatoBrush eFont oggetti.
+Disegna la stringa di testo specificata nella posizione specificata con gli oggetti Brush e Font specificati.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point)
@@ -44,23 +44,23 @@ public void DrawString(string s, Font font, Brush brush, PointF point)
 | --- | --- | --- |
 | s | String | Stringa da disegnare. |
 | font | Font | Font che definisce il formato del testo della stringa. |
-| brush | Brush | Brush che determina il colore e la consistenza del testo disegnato. |
-| point | PointF | PointF struttura che specifica l'angolo superiore sinistro del testo disegnato. |
+| brush | Brush | Brush che determina il colore e la trama del testo disegnato. |
+| punto | PointF | Struttura PointF che specifica l'angolo superiore sinistro del testo disegnato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF, StringFormat) {#drawstring_3}
 
-Disegna la stringa di testo specificata nella posizione specificata con l'oggetto specificatoBrush e Font oggetti che utilizzano gli attributi di formattazione dell'oggetto specificatoStringFormat .
+Disegna la stringa di testo specificata nella posizione specificata con gli oggetti Brush e Font specificati usando gli attributi di formattazione del StringFormat specificato.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point, StringFormat format)
@@ -70,25 +70,25 @@ public void DrawString(string s, Font font, Brush brush, PointF point, StringFor
 | --- | --- | --- |
 | s | String | Stringa da disegnare. |
 | font | Font | Font che definisce il formato del testo della stringa. |
-| brush | Brush | Brush che determina il colore e la consistenza del testo disegnato. |
-| point | PointF | PointF struttura che specifica l'angolo superiore sinistro del testo disegnato. |
-| format | StringFormat | StringFormat che specifica gli attributi di formattazione, come l'interlinea e l'allineamento, che vengono applicati al testo disegnato. |
+| brush | Brush | Brush che determina il colore e la trama del testo disegnato. |
+| punto | PointF | Struttura PointF che specifica l'angolo superiore sinistro del testo disegnato. |
+| formato | StringFormat | StringFormat che specifica gli attributi di formattazione, come l'interlinea e l'allineamento, che vengono applicati al testo disegnato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float, StringFormat) {#drawstring_1}
 
-Disegna la stringa di testo specificata nella posizione specificata con l'oggetto specificatoBrush e Font oggetti che utilizzano gli attributi di formattazione dell'oggetto specificatoStringFormat .
+Disegna la stringa di testo specificata nella posizione specificata con gli oggetti Brush e Font specificati usando gli attributi di formattazione del StringFormat specificato.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y, StringFormat format)
@@ -98,25 +98,25 @@ public void DrawString(string s, Font font, Brush brush, float x, float y, Strin
 | --- | --- | --- |
 | s | String | Stringa da disegnare. |
 | font | Font | Font che definisce il formato del testo della stringa. |
-| brush | Brush | Brush che determina il colore e la consistenza del testo disegnato. |
+| brush | Brush | Brush che determina il colore e la trama del testo disegnato. |
 | x | Single | La coordinata x dell'angolo superiore sinistro del testo disegnato. |
 | y | Single | La coordinata y dell'angolo superiore sinistro del testo disegnato. |
-| format | StringFormat | StringFormat che specifica gli attributi di formattazione, come l'interlinea e l'allineamento, che vengono applicati al testo disegnato. |
+| formato | StringFormat | StringFormat che specifica gli attributi di formattazione, come l'interlinea e l'allineamento, che vengono applicati al testo disegnato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float) {#drawstring}
 
-Disegna la stringa di testo specificata nella posizione specificata con l'oggetto specificatoBrush eFont oggetti.
+Disegna la stringa di testo specificata nella posizione specificata con gli oggetti Brush e Font specificati.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y)
@@ -126,23 +126,23 @@ public void DrawString(string s, Font font, Brush brush, float x, float y)
 | --- | --- | --- |
 | s | String | Stringa da disegnare. |
 | font | Font | Font che definisce il formato del testo della stringa. |
-| brush | Brush | Brush che determina il colore e la consistenza del testo disegnato. |
+| brush | Brush | Brush che determina il colore e la trama del testo disegnato. |
 | x | Single | La coordinata x dell'angolo superiore sinistro del testo disegnato. |
 | y | Single | La coordinata y dell'angolo superiore sinistro del testo disegnato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, RectangleF, StringFormat) {#drawstring_5}
 
-Disegna la stringa di testo specificata nel rettangolo specificato con l'oggetto specificatoBrush eFont oggetti che utilizzano gli attributi di formattazione dell'oggetto specificatoStringFormat .
+Disegna la stringa di testo specificata nel rettangolo specificato con gli oggetti Brush e Font specificati usando gli attributi di formattazione del StringFormat specificato.
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle, 
@@ -153,18 +153,18 @@ public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectan
 | --- | --- | --- |
 | s | String | Stringa da disegnare. |
 | font | Font | Font che definisce il formato del testo della stringa. |
-| brush | Brush | Brush che determina il colore e la consistenza del testo disegnato. |
-| layoutRectangle | RectangleF | RectangleF struttura che specifica la posizione del testo disegnato. |
-| format | StringFormat | StringFormat che specifica gli attributi di formattazione, come l'interlinea e l'allineamento, che vengono applicati al testo disegnato. |
+| brush | Brush | Brush che determina il colore e la trama del testo disegnato. |
+| layoutRectangle | RectangleF | Struttura RectangleF che specifica la posizione del testo disegnato. |
+| formato | StringFormat | StringFormat che specifica gli attributi di formattazione, come l'interlinea e l'allineamento, che vengono applicati al testo disegnato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Font](../../font)
-* class [Brush](../../brush)
-* struct [RectangleF](../../rectanglef)
-* class [StringFormat](../../stringformat)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Font](../../font/)
+* class [Brush](../../brush/)
+* struct [RectangleF](../../rectanglef/)
+* class [StringFormat](../../stringformat/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: DrawClosedCurve
-second_title: Aspose.Drawing per .NET API Reference
-description: Disegna una spline cardinale chiusa definita da un array di strutture PointF utilizzando una tensione specificata.
+title: "Graphics.DrawClosedCurve"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Graphics. Disegna una spline cardinale chiusa definita da un array di strutture PointF usando una tensione specificata."
 type: docs
 weight: 290
 url: /it/net/system.drawing/graphics/drawclosedcurve/
 ---
 ## DrawClosedCurve(Pen, PointF[], float, FillMode) {#drawclosedcurve_1}
 
-Disegna una spline cardinale chiusa definita da un array di strutture PointF utilizzando una tensione specificata.
+Disegna una spline cardinal chiusa definita da un array di strutture PointF usando una tensione specificata.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fillmode)
@@ -17,24 +17,24 @@ public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fi
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | pen | Pen | Pen che determina il colore, la larghezza e l'altezza della curva. |
-| points | PointF[] | Matrice diPointF strutture che definiscono la spline. |
-| tension | Single | Valore maggiore o uguale a 0.0F che specifica la tensione della curva. |
-| fillmode | FillMode | Membro dell'enumerazione FillMode che determina la modalità di riempimento della curva. Questo parametro è obbligatorio ma viene ignorato. |
+| punti | PointF[] | Array di strutture PointF che definiscono la spline. |
+| tensione | Single | Valore maggiore o uguale a 0,0F che specifica la tensione della curva. |
+| fillmode | FillMode | Membro dell'enumerazione FillMode che determina come la curva viene riempita. Questo parametro è obbligatorio ma viene ignorato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, PointF[]) {#drawclosedcurve}
 
-Disegna una spline cardinale chiusa definita da un array diPointF strutture.
+Disegna una spline cardinal chiusa definita da un array di strutture PointF.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, PointF[] points)
@@ -42,22 +42,22 @@ public void DrawClosedCurve(Pen pen, PointF[] points)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen) che determina il colore, la larghezza e l'altezza della curva. |
-| points | PointF[] | Matrice diPointF strutture che definiscono la spline. |
+| pen | Pen | [`Pen`](../../pen/) che determina il colore, la larghezza e l'altezza della curva. |
+| punti | PointF[] | Array di strutture PointF che definiscono la spline. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Pen](../../pen)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[], float, FillMode) {#drawclosedcurve_3}
 
-Disegna una spline cardinale chiusa definita da un array diPoint strutture che utilizzano una tensione specificata.
+Disegna una spline cardinal chiusa definita da un array di strutture Point usando una tensione specificata.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fillmode)
@@ -66,24 +66,24 @@ public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fil
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | pen | Pen | Pen che determina il colore, la larghezza e l'altezza della curva. |
-| points | Point[] | Matrice diPoint strutture che definiscono la spline. |
-| tension | Single | Valore maggiore o uguale a 0.0F che specifica la tensione della curva. |
-| fillmode | FillMode | Membro dell'enumerazione FillMode che determina la modalità di riempimento della curva. Questo parametro è obbligatorio ma viene ignorato. |
+| punti | Point[] | Array di strutture Point che definiscono la spline. |
+| tensione | Single | Valore maggiore o uguale a 0,0F che specifica la tensione della curva. |
+| fillmode | FillMode | Membro dell'enumerazione FillMode che determina come la curva viene riempita. Questo parametro è obbligatorio ma viene ignorato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawClosedCurve(Pen, Point[]) {#drawclosedcurve_2}
 
-Disegna una spline cardinale chiusa definita da un array diPoint strutture.
+Disegna una spline cardinal chiusa definita da un array di strutture Point.
 
 ```csharp
 public void DrawClosedCurve(Pen pen, Point[] points)
@@ -91,15 +91,15 @@ public void DrawClosedCurve(Pen pen, Point[] points)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pen | Pen | [`Pen`](../../pen) che determina il colore, la larghezza e l'altezza della curva. |
-| points | Point[] | Matrice diPoint strutture che definiscono la spline. |
+| pen | Pen | [`Pen`](../../pen/) che determina il colore, la larghezza e l'altezza della curva. |
+| punti | Point[] | Array di strutture Point che definiscono la spline. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Pen](../../pen)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Pen](../../pen/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: IsVisible
-second_title: Aspose.Drawing per .NET API Reference
-description: Indica se è specificatoPointF struttura è contenuta allinterno della regione di clip visibile di questoGraphics .
+title: "Graphics.IsVisible"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Graphics. Indica se la struttura PointF specificata è contenuta nella regione di ritaglio visibile di questo Graphics."
 type: docs
 weight: 600
 url: /it/net/system.drawing/graphics/isvisible/
 ---
 ## IsVisible(PointF) {#isvisible_5}
 
-Indica se è specificatoPointF struttura è contenuta all'interno della regione di clip visibile di questoGraphics .
+Indica se la struttura PointF specificata è contenuta nella regione di ritaglio visibile di questo Graphics.
 
 ```csharp
 public bool IsVisible(PointF point)
@@ -16,24 +16,24 @@ public bool IsVisible(PointF point)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | PointF | PointF struttura per verificare la visibilità. |
+| punto | PointF | Struttura PointF da testare per la visibilità. |
 
 ### Valore di ritorno
 
-`VERO` se il punto definito dal*point* parametro è contenuto all'interno della clip visibile region di questoGraphics ; altrimenti,`falso` .
+`true` se il punto definito dal parametro *point* è contenuto nella regione di ritaglio visibile di questo Graphics; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int, int, int) {#isvisible_1}
 
-Indica se il rettangolo specificato da una coppia di coordinate, una larghezza e un'altezza è contenuto all'interno dell'area di clip visibile di questoGraphics .
+Indica se il rettangolo specificato da una coppia di coordinate, una larghezza e un'altezza è contenuto nella regione di ritaglio visibile di questo Graphics.
 
 ```csharp
 public bool IsVisible(int x, int y, int width, int height)
@@ -41,26 +41,26 @@ public bool IsVisible(int x, int y, int width, int height)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Int32 | La coordinata x dell'angolo superiore sinistro del rettangolo per verificare la visibilità. |
-| y | Int32 | La coordinata y dell'angolo superiore sinistro del rettangolo per verificare la visibilità. |
-| width | Int32 | Larghezza del rettangolo per verificare la visibilità. |
-| height | Int32 | Altezza del rettangolo per verificare la visibilità. |
+| x | Int32 | La coordinata x dell'angolo in alto a sinistra del rettangolo da testare per la visibilità. |
+| y | Int32 | La coordinata y dell'angolo in alto a sinistra del rettangolo da testare per la visibilità. |
+| larghezza | Int32 | Larghezza del rettangolo da testare per la visibilità. |
+| altezza | Int32 | Altezza del rettangolo da testare per la visibilità. |
 
 ### Valore di ritorno
 
-`VERO` se il rettangolo definito dal*x* ,*y* ,*width* , e*height*parametri è contenuto all'interno della regione di clip visibile di questoGraphics ; altrimenti,`falso` .
+`true` se il rettangolo definito dai parametri *x*, *y*, *width* e *height* è contenuto nella regione di ritaglio visibile di questo Graphics; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Rectangle) {#isvisible_6}
 
-Indica se il rettangolo specificato da aRectangle struttura è contenuta all'interno della regione di clip visibile di questoGraphics .
+Indica se il rettangolo specificato da una struttura Rectangle è contenuto nella regione di ritaglio visibile di questo Graphics.
 
 ```csharp
 public bool IsVisible(Rectangle rect)
@@ -68,24 +68,24 @@ public bool IsVisible(Rectangle rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle struttura per verificare la visibilità. |
+| rect | Rectangle | Struttura Rectangle da testare per la visibilità. |
 
 ### Valore di ritorno
 
-`VERO` se il rettangolo specificato dal*rect* parametro è contenuto all'interno della regione di clip visibile di questoGraphics ; altrimenti,`falso` .
+`true` se il rettangolo specificato dal parametro *rect* è contenuto nella regione di ritaglio visibile di questo Graphics; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float, float, float) {#isvisible_3}
 
-Indica se il rettangolo specificato da una coppia di coordinate, una larghezza e un'altezza è contenuto all'interno dell'area di clip visibile di questoGraphics .
+Indica se il rettangolo specificato da una coppia di coordinate, una larghezza e un'altezza è contenuto nella regione di ritaglio visibile di questo Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y, float width, float height)
@@ -93,26 +93,26 @@ public bool IsVisible(float x, float y, float width, float height)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Single | La coordinata x dell'angolo superiore sinistro del rettangolo per verificare la visibilità. |
-| y | Single | La coordinata y dell'angolo superiore sinistro del rettangolo per verificare la visibilità. |
-| width | Single | Larghezza del rettangolo per verificare la visibilità. |
-| height | Single | Altezza del rettangolo per verificare la visibilità. |
+| x | Single | La coordinata x dell'angolo in alto a sinistra del rettangolo da testare per la visibilità. |
+| y | Single | La coordinata y dell'angolo in alto a sinistra del rettangolo da testare per la visibilità. |
+| larghezza | Single | Larghezza del rettangolo da testare per la visibilità. |
+| altezza | Single | Altezza del rettangolo da testare per la visibilità. |
 
 ### Valore di ritorno
 
-`VERO` se il rettangolo definito dal*x* ,*y* ,*width* , e*height*parametri è contenuto all'interno della regione di clip visibile di questoGraphics ; altrimenti,`falso` .
+`true` se il rettangolo definito dai parametri *x*, *y*, *width* e *height* è contenuto nella regione di ritaglio visibile di questo Graphics; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(RectangleF) {#isvisible_7}
 
-Indica se il rettangolo specificato da aRectangleF struttura è contenuta all'interno della regione di clip visibile di questoGraphics .
+Indica se il rettangolo specificato da una struttura RectangleF è contenuto nella regione di ritaglio visibile di questo Graphics.
 
 ```csharp
 public bool IsVisible(RectangleF rect)
@@ -120,24 +120,24 @@ public bool IsVisible(RectangleF rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF struttura per verificare la visibilità. |
+| rect | RectangleF | Struttura RectangleF da testare per la visibilità. |
 
 ### Valore di ritorno
 
-`VERO` se il rettangolo specificato dal*rect* parametro è contenuto all'interno della regione di clip visibile di questoGraphics ; altrimenti,`falso` .
+`true` se il rettangolo specificato dal parametro *rect* è contenuto nella regione di ritaglio visibile di questo Graphics; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(int, int) {#isvisible}
 
-Indica se il punto specificato da una coppia di coordinate è contenuto all'interno dell'area di clip visibile di questoGraphics .
+Indica se il punto specificato da una coppia di coordinate è contenuto nella regione di ritaglio visibile di questo Graphics.
 
 ```csharp
 public bool IsVisible(int x, int y)
@@ -145,24 +145,24 @@ public bool IsVisible(int x, int y)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Int32 | La coordinata x del punto di cui verificare la visibilità. |
-| y | Int32 | La coordinata y del punto di cui verificare la visibilità. |
+| x | Int32 | La coordinata x del punto da testare per la visibilità. |
+| y | Int32 | La coordinata y del punto da testare per la visibilità. |
 
 ### Valore di ritorno
 
-`VERO` se il punto definito dal*x* e*y* parametri è contenuto all'interno della clip visibile region di questoGraphics ; altrimenti,`falso` .
+`true` se il punto definito dai parametri *x* e *y* è contenuto nella regione di ritaglio visibile di questo Graphics; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(Point) {#isvisible_4}
 
-Indica se è specificatoPoint struttura è contenuta all'interno della regione di clip visibile di questoGraphics .
+Indica se la struttura Point specificata è contenuta nella regione di ritaglio visibile di questo Graphics.
 
 ```csharp
 public bool IsVisible(Point point)
@@ -170,24 +170,24 @@ public bool IsVisible(Point point)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | Point | Point struttura per verificare la visibilità. |
+| punto | Point | Struttura Point da testare per la visibilità. |
 
 ### Valore di ritorno
 
-`VERO` se il punto è contenuto all'interno della regione di clip visibile di questoGraphics ; altrimenti,`falso` .
+`true` se il punto è contenuto nella regione di ritaglio visibile di questo Graphics; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IsVisible(float, float) {#isvisible_2}
 
-Indica se il punto specificato da una coppia di coordinate è contenuto all'interno dell'area di clip visibile di questoGraphics .
+Indica se il punto specificato da una coppia di coordinate è contenuto nella regione di ritaglio visibile di questo Graphics.
 
 ```csharp
 public bool IsVisible(float x, float y)
@@ -195,17 +195,17 @@ public bool IsVisible(float x, float y)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | Single | La coordinata x del punto di cui verificare la visibilità. |
-| y | Single | La coordinata y del punto di cui verificare la visibilità. |
+| x | Single | La coordinata x del punto da testare per la visibilità. |
+| y | Single | La coordinata y del punto da testare per la visibilità. |
 
 ### Valore di ritorno
 
-`VERO` se il punto definito dal*x* e*y* parametri è contenuto all'interno della clip visibile region di questoGraphics ; altrimenti,`falso` .
+`true` se il punto definito dai parametri *x* e *y* è contenuto nella regione di ritaglio visibile di questo Graphics; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

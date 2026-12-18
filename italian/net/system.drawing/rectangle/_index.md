@@ -1,14 +1,14 @@
 ---
-title: Rectangle
-second_title: Aspose.Drawing per .NET API Reference
-description: Memorizza un insieme di quattro numeri interi che rappresentano la posizione e la dimensione di un rettangolo.
+title: "Struct Rectangle"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "System.Drawing.Rectangle struct. Memorizza un insieme di quattro interi che rappresentano la posizione e le dimensioni di un rettangolo."
 type: docs
-weight: 1040
+weight: 1000
 url: /it/net/system.drawing/rectangle/
 ---
 ## Rectangle structure
 
-Memorizza un insieme di quattro numeri interi che rappresentano la posizione e la dimensione di un rettangolo.
+Memorizza un insieme di quattro interi che rappresentano la posizione e le dimensioni di un rettangolo.
 
 ```csharp
 public struct Rectangle : IEquatable<Rectangle>
@@ -18,61 +18,61 @@ public struct Rectangle : IEquatable<Rectangle>
 
 | Nome | Descrizione |
 | --- | --- |
-| [Rectangle](rectangle#constructor_1)(Point, Size) | Inizializza una nuova istanza di[`Rectangle`](../rectangle) struct con la posizione e la dimensione specificate. |
-| [Rectangle](rectangle#constructor)(int, int, int, int) | Inizializza una nuova istanza della struttura Rectangle con la posizione e la dimensione specificate. |
+| [Rectangle](rectangle/#constructor_1)(Point, Size) | Inizializza una nuova istanza della struct `Rectangle` con la posizione e le dimensioni specificate. |
+| [Rectangle](rectangle/#constructor)(int, int, int, int) | Inizializza una nuova istanza della struttura Rectangle con la posizione e le dimensioni specificate. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Bottom](../../system.drawing/rectangle/bottom) { get; } | Ottiene la coordinata y che è la somma dei valori delle proprietà Y e Altezza di questa struttura Rectangle. |
-| [Height](../../system.drawing/rectangle/height) { get; set; } | Ottiene o imposta l'altezza di questa struttura Rectangle. |
-| [IsEmpty](../../system.drawing/rectangle/isempty) { get; } | Ottiene un valore che indica se tutte le proprietà numeriche di questo[`Rectangle`](../rectangle) avere valori pari a zero. |
-| [Left](../../system.drawing/rectangle/left) { get; } | Ottiene la coordinata x del bordo sinistro di questa struttura Rectangle. |
-| [Location](../../system.drawing/rectangle/location) { get; set; } | Ottiene o imposta le coordinate dell'angolo superiore sinistro di questoRectangle struttura. |
-| [Right](../../system.drawing/rectangle/right) { get; } | Ottiene la coordinata x che è la somma dei valori delle proprietà X e Width di questa struttura Rectangle. |
-| [Size](../../system.drawing/rectangle/size) { get; set; } | Ottiene o imposta la dimensione di questoRectangle . |
-| [Top](../../system.drawing/rectangle/top) { get; } | Ottiene la coordinata y del bordo superiore di questa struttura Rectangle. |
-| [Width](../../system.drawing/rectangle/width) { get; set; } | Ottiene o imposta la larghezza di questa struttura Rectangle. |
-| [X](../../system.drawing/rectangle/x) { get; set; } | Ottiene o imposta la coordinata x dell'angolo superiore sinistro di questa struttura Rectangle. |
-| [Y](../../system.drawing/rectangle/y) { get; set; } | Ottiene o imposta la coordinata y dell'angolo superiore sinistro di questa struttura Rectangle. |
+| [Bottom](../../system.drawing/rectangle/bottom/) { get; } | Ottiene la coordinata y che è la somma dei valori delle proprietà Y e Height di questa struttura Rectangle. |
+| [Height](../../system.drawing/rectangle/height/) { get; set; } | Ottiene o imposta l'altezza di questa struttura Rectangle. |
+| [IsEmpty](../../system.drawing/rectangle/isempty/) { get; } | Restituisce un valore che indica se tutte le proprietà numeriche di questo `Rectangle` hanno valore zero. |
+| [Left](../../system.drawing/rectangle/left/) { get; } | Ottiene la coordinata x del bordo sinistro di questa struttura Rectangle. |
+| [Location](../../system.drawing/rectangle/location/) { get; set; } | Ottiene o imposta le coordinate dell'angolo superiore sinistro di questa struttura Rectangle. |
+| [Right](../../system.drawing/rectangle/right/) { get; } | Ottiene la coordinata x che è la somma dei valori delle proprietà X e Width di questa struttura Rectangle. |
+| [Size](../../system.drawing/rectangle/size/) { get; set; } | Ottiene o imposta la dimensione di questo Rectangle. |
+| [Top](../../system.drawing/rectangle/top/) { get; } | Ottiene la coordinata y del bordo superiore di questa struttura Rectangle. |
+| [Width](../../system.drawing/rectangle/width/) { get; set; } | Ottiene o imposta la larghezza di questa struttura Rectangle. |
+| [X](../../system.drawing/rectangle/x/) { get; set; } | Ottiene o imposta la coordinata x dell'angolo superiore sinistro di questa struttura Rectangle. |
+| [Y](../../system.drawing/rectangle/y/) { get; set; } | Ottiene o imposta la coordinata y dell'angolo superiore sinistro di questa struttura Rectangle. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| static [Ceiling](../../system.drawing/rectangle/ceiling)(RectangleF) | Converte l'oggetto specificatoRectangleF struttura ad aRectangle struttura arrotondando ilRectangleF valori ai successivi valori interi superiori. |
-| static [FromLTRB](../../system.drawing/rectangle/fromltrb)(int, int, int, int) | Crea aRectangle struttura con le posizioni perimetrali specificate. |
-| static [Inflate](../../system.drawing/rectangle/inflate)(Rectangle, int, int) | Crea a[`Rectangle`](../rectangle) che viene gonfiato dell'importo specificato. |
-| static [Intersect](../../system.drawing/rectangle/intersect)(Rectangle, Rectangle) | Restituisce un terzoRectangle struttura che rappresenta l'intersezione di altri dueRectangle strutture. Se non c'è incrocio, un vuotoRectangle viene restituito. |
-| static [Round](../../system.drawing/rectangle/round)(RectangleF) | Converte l'oggetto specificatoRectangleF ad unRectangle arrotondando ilRectangleFvalori ai valori interi più vicini. |
-| static [Truncate](../../system.drawing/rectangle/truncate)(RectangleF) | Converte l'oggetto specificatoRectangleF ad unRectangle troncando ilRectangleF valori. |
-| static [Union](../../system.drawing/rectangle/union)(Rectangle, Rectangle) | Ottiene aRectangle struttura che contiene l'unione di dueRectangle strutture. |
-| [Contains](../../system.drawing/rectangle/contains#contains_1)(Point) | Determina se il punto specificato è contenuto all'interno di questoRectangle struttura. |
-| [Contains](../../system.drawing/rectangle/contains#contains_2)(Rectangle) | Determina se la regione rettangolare rappresentata da*rect* è interamente contenuto all'interno della regione rettangolare rappresentata da questo[`Rectangle`](../rectangle) . |
-| [Contains](../../system.drawing/rectangle/contains#contains)(int, int) | Determina se il punto specificato è contenuto all'interno di questoRectangle struttura. |
-| override [Equals](../../system.drawing/rectangle/equals#equals_1)(object) | Verifica se obj è aRectangle struttura con la stessa posizione e dimensione di questaRectangle struttura. |
-| [Equals](../../system.drawing/rectangle/equals#equals)(Rectangle) | Verifica se altro[`Rectangle`](../rectangle) struttura ha la stessa posizione e dimensione di questo[`Rectangle`](../rectangle) struttura. |
-| override [GetHashCode](../../system.drawing/rectangle/gethashcode)() | Restituisce il codice hash per questoRectangle struttura. Per informazioni sull'uso dei codici hash, vedere GetHashCode . |
-| [Inflate](../../system.drawing/rectangle/inflate#inflate_1)(Size) | Ingrandisce questoRectangle per l'importo specificato. |
-| [Inflate](../../system.drawing/rectangle/inflate#inflate)(int, int) | Ingrandisce questoRectangle per l'importo specificato. |
-| [Intersect](../../system.drawing/rectangle/intersect)(Rectangle) | Sostituisce questoRectanglecon l'intersezione di se stesso e il specificatoRectangle . |
-| [IntersectsWith](../../system.drawing/rectangle/intersectswith)(Rectangle) | Determina se questo rettangolo si interseca con*rect* . |
-| [Offset](../../system.drawing/rectangle/offset#offset_1)(Point) | Regola la posizione di questo rettangolo della quantità specificata. |
-| [Offset](../../system.drawing/rectangle/offset#offset)(int, int) | Regola la posizione di questo rettangolo della quantità specificata. |
-| override [ToString](../../system.drawing/rectangle/tostring)() | Converte gli attributi di questo[`Rectangle`](../rectangle) in una stringa leggibile dall'uomo. |
-| [operator ==](../../system.drawing/rectangle/op_equality) | Verifica se dueRectangle le strutture hanno la stessa posizione e dimensione. |
-| [operator !=](../../system.drawing/rectangle/op_inequality) | Verifica se dueRectangle le strutture differiscono per posizione o dimensioni. |
+| static [Ceiling](../../system.drawing/rectangle/ceiling/)(RectangleF) | Converte la struttura RectangleF specificata in una struttura Rectangle arrotondando i valori di RectangleF al successivo valore intero più alto. |
+| static [FromLTRB](../../system.drawing/rectangle/fromltrb/)(int, int, int, int) | Crea una struttura Rectangle con le posizioni dei bordi specificate. |
+| static [Inflate](../../system.drawing/rectangle/inflate/)(Rectangle, int, int) | Crea un `Rectangle` che viene ingrandito dell'importo specificato. |
+| static [Intersect](../../system.drawing/rectangle/intersect/)(Rectangle, Rectangle) | Restituisce una terza struttura Rectangle che rappresenta l'intersezione di due altre strutture Rectangle. Se non c'è intersezione, viene restituito un Rectangle vuoto. |
+| static [Round](../../system.drawing/rectangle/round/)(RectangleF) | Converte il RectangleF specificato in un Rectangle arrotondando i valori di RectangleF al valore intero più vicino. |
+| static [Truncate](../../system.drawing/rectangle/truncate/)(RectangleF) | Converte il RectangleF specificato in un Rectangle troncando i valori di RectangleF. |
+| static [Union](../../system.drawing/rectangle/union/)(Rectangle, Rectangle) | Ottiene una struttura Rectangle che contiene l'unione di due strutture Rectangle. |
+| [Contains](../../system.drawing/rectangle/contains/#contains_1)(Point) | Determina se il punto specificato è contenuto all'interno di questa struttura Rectangle. |
+| [Contains](../../system.drawing/rectangle/contains/#contains_2)(Rectangle) | Determina se la regione rettangolare rappresentata da *rect* è interamente contenuta nella regione rettangolare rappresentata da questo `Rectangle`. |
+| [Contains](../../system.drawing/rectangle/contains/#contains)(int, int) | Determina se il punto specificato è contenuto all'interno di questa struttura Rectangle. |
+| override [Equals](../../system.drawing/rectangle/equals/#equals_1)(object) | Verifica se obj è una struttura Rectangle con la stessa posizione e dimensione di questa struttura Rectangle. |
+| [Equals](../../system.drawing/rectangle/equals/#equals)(Rectangle) | Verifica se l'altra struttura `Rectangle` ha la stessa posizione e dimensione di questa struttura `Rectangle`. |
+| override [GetHashCode](../../system.drawing/rectangle/gethashcode/)() | Restituisce il codice hash per questa struttura Rectangle. Per informazioni sull'uso dei codici hash, vedere GetHashCode. |
+| [Inflate](../../system.drawing/rectangle/inflate/#inflate_1)(Size) | Ingrandisce questo Rectangle dell'importo specificato. |
+| [Inflate](../../system.drawing/rectangle/inflate/#inflate)(int, int) | Ingrandisce questo Rectangle dell'importo specificato. |
+| [Intersect](../../system.drawing/rectangle/intersect/)(Rectangle) | Sostituisce questo Rectangle con l'intersezione di sé stesso e del Rectangle specificato. |
+| [IntersectsWith](../../system.drawing/rectangle/intersectswith/)(Rectangle) | Determina se questo rettangolo interseca con *rect*. |
+| [Offset](../../system.drawing/rectangle/offset/#offset_1)(Point) | Regola la posizione di questo rettangolo dell'importo specificato. |
+| [Offset](../../system.drawing/rectangle/offset/#offset)(int, int) | Regola la posizione di questo rettangolo dell'importo specificato. |
+| override [ToString](../../system.drawing/rectangle/tostring/)() | Converte gli attributi di questo `Rectangle` in una stringa leggibile dall'uomo. |
+| [operator ==](../../system.drawing/rectangle/op_equality/) | Verifica se due strutture Rectangle hanno la stessa posizione e dimensione. |
+| [operator !=](../../system.drawing/rectangle/op_inequality/) | Verifica se due strutture Rectangle differiscono per posizione o dimensione. |
 
 ## Campi
 
 | Nome | Descrizione |
 | --- | --- |
-| static readonly [Empty](../../system.drawing/rectangle/empty) | Rappresenta aRectangle struttura con le sue proprietà non inizializzate. |
+| static readonly [Empty](../../system.drawing/rectangle/empty/) | Rappresenta una struttura Rectangle con le sue proprietà lasciate non inizializzate. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [System.Drawing](../../system.drawing)
-* assemblea [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

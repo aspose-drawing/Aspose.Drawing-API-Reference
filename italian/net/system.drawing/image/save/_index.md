@@ -1,14 +1,14 @@
 ---
-title: Save
-second_title: Aspose.Drawing per .NET API Reference
-description: Salva questoImageal file o al flusso specificato.
+title: "Image.Save"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Image. Salva questa Image nel file o stream specificato."
 type: docs
 weight: 260
 url: /it/net/system.drawing/image/save/
 ---
 ## Save(string) {#save_2}
 
-Salva questoImageal file o al flusso specificato.
+Salva questa Image nel file o nello stream specificato.
 
 ```csharp
 public void Save(string filename)
@@ -16,19 +16,19 @@ public void Save(string filename)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | String | Una stringa che contiene il nome del file in cui salvarloImage . |
+| filename | String | Una stringa che contiene il nome del file in cui salvare questa Image. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Image](../../image)
-* spazio dei nomi [System.Drawing](../../image)
-* assemblea [Aspose.Drawing](../../../)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(string, ImageFormat) {#save_4}
 
-Salva questoImage al file specificato nel formato specificato.
+Salva questa Image nel file specificato nel formato specificato.
 
 ```csharp
 public void Save(string filename, ImageFormat format)
@@ -36,21 +36,21 @@ public void Save(string filename, ImageFormat format)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | String | Una stringa che contiene il nome del file in cui salvare questoImage. |
-| format | ImageFormat | IlImageFormat per questoImage. |
+| filename | String | Una stringa che contiene il nome del file in cui salvare questa Image. |
+| formato | ImageFormat | Il ImageFormat per questa Image. |
 
-### Guarda anche
+### Vedi anche
 
-* class [ImageFormat](../../../system.drawing.imaging/imageformat)
-* class [Image](../../image)
-* spazio dei nomi [System.Drawing](../../image)
-* assemblea [Aspose.Drawing](../../../)
+* class [ImageFormat](../../../system.drawing.imaging/imageformat/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(string, ImageCodecInfo, EncoderParameters) {#save_3}
 
-Salva questoImage al file specificato, con l'encoder specificato e i parametri dell'encoder di immagine.
+Salva questa Image nel file specificato, con l'encoder specificato e i parametri dell'encoder immagine.
 
 ```csharp
 public void Save(string filename, ImageCodecInfo encoder, EncoderParameters encoderParams)
@@ -58,23 +58,23 @@ public void Save(string filename, ImageCodecInfo encoder, EncoderParameters enco
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | String | Una stringa che contiene il nome del file in cui salvarloImage. |
-| encoder | ImageCodecInfo | IlImageCodecInfo per questoImage. |
-| encoderParams | EncoderParameters | UnEncoderParameters da usare per questoImage. |
+| filename | String | Una stringa che contiene il nome del file in cui salvare questa Image. |
+| encoder | ImageCodecInfo | Il ImageCodecInfo per questa Image. |
+| encoderParams | EncoderParameters | Un EncoderParameters da utilizzare per questa Image. |
 
-### Guarda anche
+### Vedi anche
 
-* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo)
-* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters)
-* class [Image](../../image)
-* spazio dei nomi [System.Drawing](../../image)
-* assemblea [Aspose.Drawing](../../../)
+* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo/)
+* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(Stream, ImageFormat) {#save_1}
 
-Salva questa immagine nel flusso specificato nel formato specificato.
+Salva questa immagine nello stream specificato nel formato specificato.
 
 ```csharp
 public void Save(Stream stream, ImageFormat format)
@@ -82,21 +82,21 @@ public void Save(Stream stream, ImageFormat format)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | Stream | IlStream dove verrà salvata l'immagine. |
-| format | ImageFormat | UnImageFormat che specifica il formato dell'immagine salvata. |
+| stream | Stream | Il Stream dove l'immagine verrà salvata. |
+| formato | ImageFormat | Un ImageFormat che specifica il formato dell'immagine salvata. |
 
-### Guarda anche
+### Vedi anche
 
-* class [ImageFormat](../../../system.drawing.imaging/imageformat)
-* class [Image](../../image)
-* spazio dei nomi [System.Drawing](../../image)
-* assemblea [Aspose.Drawing](../../../)
+* class [ImageFormat](../../../system.drawing.imaging/imageformat/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Save(Stream, ImageCodecInfo, EncoderParameters) {#save}
 
-Salva questa immagine nel flusso specificato, con i parametri del codificatore e del codificatore di immagine specificati.
+Salva questa immagine nello stream specificato, con l'encoder specificato e i parametri dell'encoder immagine.
 
 ```csharp
 public void Save(Stream stream, ImageCodecInfo encoder, EncoderParameters encoderParams)
@@ -104,16 +104,16 @@ public void Save(Stream stream, ImageCodecInfo encoder, EncoderParameters encode
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | Stream | IlStream dove verrà salvata l'immagine. |
-| encoder | ImageCodecInfo | IlImageCodecInfo per questoImage. |
-| encoderParams | EncoderParameters | UnEncoderParameters che specifica i parametri utilizzati dal codificatore di immagini. |
+| stream | Stream | Il Stream dove l'immagine verrà salvata. |
+| encoder | ImageCodecInfo | Il ImageCodecInfo per questa Image. |
+| encoderParams | EncoderParameters | Un EncoderParameters che specifica i parametri usati dal codificatore dell'immagine. |
 
-### Guarda anche
+### Vedi anche
 
-* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo)
-* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters)
-* class [Image](../../image)
-* spazio dei nomi [System.Drawing](../../image)
-* assemblea [Aspose.Drawing](../../../)
+* class [ImageCodecInfo](../../../system.drawing.imaging/imagecodecinfo/)
+* class [EncoderParameters](../../../system.drawing.imaging/encoderparameters/)
+* class [Image](../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
