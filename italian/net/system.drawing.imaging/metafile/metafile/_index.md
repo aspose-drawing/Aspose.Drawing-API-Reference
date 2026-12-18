@@ -1,14 +1,14 @@
 ---
-title: Metafile
-second_title: Aspose.Drawing per .NET API Reference
-description: Inizializza una nuova istanza diMetafilesystem.drawing.imaging/metafile classe dallhandle specificato.
+title: "Metafile.Metafile"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Costruttore Metafile. Inizializza una nuova istanza della classe Metafile dal handle specificato."
 type: docs
 weight: 10
 url: /it/net/system.drawing.imaging/metafile/metafile/
 ---
 ## Metafile(IntPtr, bool) {#constructor}
 
-Inizializza una nuova istanza di[`Metafile`](../../metafile) classe dall'handle specificato.
+Inizializza una nuova istanza della classe [`Metafile`](../) dal handle specificato.
 
 ```csharp
 public Metafile(IntPtr henhmetafile, bool deleteEmf)
@@ -16,20 +16,20 @@ public Metafile(IntPtr henhmetafile, bool deleteEmf)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| henhmetafile | IntPtr | Un handle per un metafile avanzato. |
-| deleteEmf | Boolean | true per eliminare l'handle avanzato del metafile quando ilMetafile viene cancellato; altrimenti falso. |
+| henhmetafile | IntPtr | Un handle a un metafile avanzato. |
+| deleteEmf | Boolean | true per eliminare il handle del metafile avanzato quando il Metafile viene eliminato; altrimenti, false. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Metafile](../../metafile)
-* spazio dei nomi [System.Drawing.Imaging](../../metafile)
-* assemblea [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(IntPtr, EmfType) {#constructor_1}
 
-Inizializza una nuova istanza di[`Metafile`](../../metafile) classe dall'handle specificato a un contesto di dispositivo e anEmfTypeenumerazione che specifica il formato delMetafile .
+Inizializza una nuova istanza della classe [`Metafile`](../) dal handle specificato a un contesto dispositivo e da un'enumerazione EmfType che specifica il formato del Metafile.
 
 ```csharp
 public Metafile(IntPtr referenceHdc, EmfType emfType)
@@ -37,21 +37,21 @@ public Metafile(IntPtr referenceHdc, EmfType emfType)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| referenceHdc | IntPtr | L'handle in un contesto di dispositivo. |
-| emfType | EmfType | UnEmfType che specifica il formato delMetafile. |
+| referenceHdc | IntPtr | Il handle a un contesto dispositivo. |
+| emfType | EmfType | Un EmfType che specifica il formato del Metafile. |
 
-### Guarda anche
+### Vedi anche
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* spazio dei nomi [System.Drawing.Imaging](../../metafile)
-* assemblea [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string) {#constructor_6}
 
-Inizializza una nuova istanza di[`Metafile`](../../metafile) classe dal nome file specificato.
+Inizializza una nuova istanza della classe [`Metafile`](../) dal nome file specificato.
 
 ```csharp
 public Metafile(string filename)
@@ -59,19 +59,19 @@ public Metafile(string filename)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | String | UNString che rappresenta il nome del file da cui creare il nuovoMetafile. |
+| filename | String | Una Stringa che rappresenta il nome file da cui creare il nuovo Metafile. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Metafile](../../metafile)
-* spazio dei nomi [System.Drawing.Imaging](../../metafile)
-* assemblea [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(string, IntPtr) {#constructor_7}
 
-Inizializza una nuova istanza di[`Metafile`](../../metafile) classe dal nome file specificato.
+Inizializza una nuova istanza della classe [`Metafile`](../) dal nome file specificato.
 
 ```csharp
 public Metafile(string filename, IntPtr referenceHdc)
@@ -79,20 +79,20 @@ public Metafile(string filename, IntPtr referenceHdc)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | String | UNString che rappresenta il nome del file da cui creare il nuovoMetafile. |
-| referenceHdc | IntPtr | Un handle di Windows per un contesto di dispositivo. |
+| filename | String | Una Stringa che rappresenta il nome file da cui creare il nuovo Metafile. |
+| referenceHdc | IntPtr | Un handle Windows a un contesto dispositivo. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Metafile](../../metafile)
-* spazio dei nomi [System.Drawing.Imaging](../../metafile)
-* assemblea [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream) {#constructor_2}
 
-Inizializza una nuova istanza di[`Metafile`](../../metafile) classe dal flusso di dati specificato.
+Inizializza una nuova istanza della classe [`Metafile`](../) dallo stream di dati specificato.
 
 ```csharp
 public Metafile(Stream stream)
@@ -100,19 +100,19 @@ public Metafile(Stream stream)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | Stream | IlStream da cui creare il nuovoMetafile. |
+| stream | Stream | Lo Stream da cui creare il nuovo Metafile. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Metafile](../../metafile)
-* spazio dei nomi [System.Drawing.Imaging](../../metafile)
-* assemblea [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr) {#constructor_3}
 
-Inizializza una nuova istanza di[`Metafile`](../../metafile) classe dal flusso di dati specificato e un handle di Windows in un contesto di dispositivo. /&gt;.
+Inizializza una nuova istanza della classe [`Metafile`](../) dal flusso di dati specificato e da un handle Windows a un contesto dispositivo. /&gt;.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc)
@@ -120,20 +120,20 @@ public Metafile(Stream stream, IntPtr referenceHdc)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | Stream | UNStream che contiene i dati per thisMetafile. |
-| referenceHdc | IntPtr | Un handle di Windows per un contesto di dispositivo diMetafile oggetto. |
+| stream | Stream | Uno Stream che contiene i dati per questo Metafile. |
+| referenceHdc | IntPtr | Un handle Windows a un contesto dispositivo dell'oggetto Metafile. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Metafile](../../metafile)
-* spazio dei nomi [System.Drawing.Imaging](../../metafile)
-* assemblea [Aspose.Drawing](../../../)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, EmfType) {#constructor_4}
 
-Inizializza una nuova istanza di[`Metafile`](../../metafile) classe dal flusso di dati specificato , un handle di Windows in un contesto di dispositivo e unEmfType enumeration che specifica il formato del fileMetafile .
+Inizializza una nuova istanza della classe [`Metafile`](../) dal flusso di dati specificato, un handle Windows a un contesto dispositivo e un'enumerazione EmfType che specifica il formato del Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
@@ -141,22 +141,22 @@ public Metafile(Stream stream, IntPtr referenceHdc, EmfType type)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | Stream | UNStream che contiene i dati per thisMetafile. |
-| referenceHdc | IntPtr | Un handle di Windows per un contesto di dispositivo. |
-| type | EmfType | UnEmfType che specifica il formato del fileMetafile. |
+| stream | Stream | Uno Stream che contiene i dati per questo Metafile. |
+| referenceHdc | IntPtr | Un handle Windows a un contesto dispositivo. |
+| tipo | EmfType | Un EmfType che specifica il formato del Metafile. |
 
-### Guarda anche
+### Vedi anche
 
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* spazio dei nomi [System.Drawing.Imaging](../../metafile)
-* assemblea [Aspose.Drawing](../../../)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Metafile(Stream, IntPtr, RectangleF, MetafileFrameUnit, EmfType) {#constructor_5}
 
-Inizializza una nuova istanza di[`Metafile`](../../metafile) classe dal flusso di dati specificato , un handle di Windows in un contesto di dispositivo e unEmfType enumeration che specifica il formato del fileMetafile .
+Inizializza una nuova istanza della classe [`Metafile`](../) dal flusso di dati specificato, un handle Windows a un contesto dispositivo e un'enumerazione EmfType che specifica il formato del Metafile.
 
 ```csharp
 public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect, 
@@ -165,19 +165,19 @@ public Metafile(Stream stream, IntPtr referenceHdc, RectangleF frameRect,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | Stream | UNStream che contiene i dati per thisMetafile. |
-| referenceHdc | IntPtr | Un handle di Windows per un contesto di dispositivo. |
-| frameRect | RectangleF | UNRectangle che rappresenta il rettangolo che delimita il nuovoMetafile . |
-| frameUnit | MetafileFrameUnit | UNMetafileFrameUnit che specifica l'unità di misura per frameRect. |
-| type | EmfType | UnEmfType che specifica il formato del fileMetafile. |
+| stream | Stream | Uno Stream che contiene i dati per questo Metafile. |
+| referenceHdc | IntPtr | Un handle Windows a un contesto dispositivo. |
+| frameRect | RectangleF | Un Rectangle che rappresenta il rettangolo che delimita il nuovo Metafile. |
+| frameUnit | MetafileFrameUnit | Un MetafileFrameUnit che specifica l'unità di misura per frameRect. |
+| tipo | EmfType | Un EmfType che specifica il formato del Metafile. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [RectangleF](../../../system.drawing/rectanglef)
-* enum [MetafileFrameUnit](../../metafileframeunit)
-* enum [EmfType](../../emftype)
-* class [Metafile](../../metafile)
-* spazio dei nomi [System.Drawing.Imaging](../../metafile)
-* assemblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../../system.drawing/rectanglef/)
+* enum [MetafileFrameUnit](../../metafileframeunit/)
+* enum [EmfType](../../emftype/)
+* class [Metafile](../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

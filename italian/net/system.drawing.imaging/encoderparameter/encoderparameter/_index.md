@@ -1,14 +1,14 @@
 ---
-title: EncoderParameter
-second_title: Aspose.Drawing per .NET API Reference
-description: Inizializza una nuova istanza diEncoderParametersystem.drawing.imaging/encoderparameter classe con il specificatoEncoder object e un intero a 8 bit senza segno. Imposta ilValueType proprietà aValueTypeByte  e imposta ilNumberOfValues proprietà a 1.
+title: "EncoderParameter.EncoderParameter"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Costruttore EncoderParameter. Inizializza una nuova istanza della classe EncoderParameter con l'oggetto Encoder specificato e un intero senza segno a 8 bit. Imposta la proprietà ValueType su ValueTypeByte e imposta la proprietà NumberOfValues su 1"
 type: docs
 weight: 10
 url: /it/net/system.drawing.imaging/encoderparameter/encoderparameter/
 ---
 ## EncoderParameter(Encoder, byte) {#constructor}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter) classe con il specificatoEncoder object e un intero a 8 bit senza segno. Imposta ilValueType proprietà aValueTypeByte , e imposta ilNumberOfValues proprietà a 1.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e un intero senza segno a 8 bit. Imposta la proprietà ValueType su ValueTypeByte e imposta la proprietà NumberOfValues su 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte value)
@@ -16,21 +16,21 @@ public EncoderParameter(Encoder encoder, byte value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| value | Byte | Un numero intero senza segno a 8 bit che specifica il valore stored nel fileEncoderParameter oggetto. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| value | Byte | Un intero senza segno a 8 bit che specifica il valore memorizzato nell'oggetto EncoderParameter. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, byte, bool) {#constructor_1}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e un valore a 8 bit. Imposta ilValueType proprietà aValueTypeUndefined oValueTypeByte , e imposta ilNumberOfValues proprietà a 1.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e un valore a 8 bit. Imposta la proprietà ValueType su ValueTypeUndefined o ValueTypeByte e imposta la proprietà NumberOfValues su 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte value, bool undefined)
@@ -38,22 +38,22 @@ public EncoderParameter(Encoder encoder, byte value, bool undefined)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| value | Byte | Un byte che specifica il valore archiviato inEncoderParameter oggetto. |
-| undefined | Boolean | Se vero, ilValueType la proprietà è impostata su ValueTypeUndefined ; in caso contrario, ilValueType La proprietà è impostata suValueTypeByte. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| value | Byte | Un byte che specifica il valore memorizzato nell'oggetto EncoderParameter. |
+| undefined | Boolean | Se true, la proprietà ValueType è impostata su ValueTypeUndefined; altrimenti, la proprietà ValueType è impostata su ValueTypeByte. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, short) {#constructor_4}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e un intero a 16 bit. Imposta ilValueType proprietà aValueTypeShort , e imposta ilNumberOfValues proprietà a 1.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e un intero a 16 bit. Imposta la proprietà ValueType su ValueTypeShort e imposta la proprietà NumberOfValues su 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, short value)
@@ -61,21 +61,21 @@ public EncoderParameter(Encoder encoder, short value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| value | Int16 | Un numero intero a 16 bit che specifica il valore archiviato in EncoderParameter oggetto. Deve essere non negativo. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| value | Int16 | Un intero a 16 bit che specifica il valore memorizzato nell'oggetto EncoderParameter. Deve essere non negativo. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long) {#constructor_11}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e un intero a 64 bit. Imposta ilValueType proprietà aValueTypeLong (32 bit) e imposta il NumberOfValues proprietà a 1.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e un intero a 64 bit. Imposta la proprietà ValueType su ValueTypeLong (32 bit) e imposta la proprietà NumberOfValues su 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, long value)
@@ -83,21 +83,21 @@ public EncoderParameter(Encoder encoder, long value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| value | Int64 | Un numero intero a 64 bit che specifica il valore archiviato inEncoderParameter oggetto. Deve essere non negativo. Questo parametro viene convertito in un intero a 32 bit prima di essere memorizzato nel fileEncoderParameter oggetto. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| value | Int64 | Un intero a 64 bit che specifica il valore memorizzato nell'oggetto EncoderParameter. Deve essere non negativo. Questo parametro viene convertito in un intero a 32 bit prima di essere memorizzato nell'oggetto EncoderParameter. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int, int) {#constructor_6}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoderoggetto e una coppia di numeri interi a 32 bit. La coppia di numeri interi rappresenta una frazione, il primo intero è il numeratore e il secondo intero è il denominatore. Imposta ilValueType proprietà aValueTypeRational , e imposta ilNumberOfValues proprietà a 1.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e una coppia di interi a 32 bit. La coppia di interi rappresenta una frazione, il primo intero è il numeratore e il secondo è il denominatore. Imposta la proprietà ValueType su ValueTypeRational e imposta la proprietà NumberOfValues su 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int numerator, int denominator)
@@ -105,22 +105,22 @@ public EncoderParameter(Encoder encoder, int numerator, int denominator)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| numerator | Int32 | Un numero intero a 32 bit che rappresenta il numeratore di una frazione. Deve essere non negativo. |
-| denominator | Int32 | Un intero a 32 bit che rappresenta il denominatore di una frazione. Deve essere non negativo. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| numeratore | Int32 | Un intero a 32 bit che rappresenta il numeratore di una frazione. Deve essere non negativo. |
+| denominatore | Int32 | Un intero a 32 bit che rappresenta il denominatore di una frazione. Deve essere non negativo. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long, long) {#constructor_12}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e una coppia di numeri interi a 64 bit. La coppia di numeri interi rappresenta un intervallo di interi, il primo intero è il numero più piccolo nell'intervallo e il secondo intero è il numero più grande nell'intervallo. Imposta ilValueType proprietà aValueTypeLongRange , e imposta ilNumberOfValues proprietà a 1.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e una coppia di interi a 64 bit. La coppia di interi rappresenta un intervallo di interi, il primo intero è il numero più piccolo dell'intervallo e il secondo intero è il numero più grande dell'intervallo. Imposta la proprietà ValueType su ValueTypeLongRange e imposta la proprietà NumberOfValues su 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, long rangebegin, long rangeend)
@@ -128,22 +128,22 @@ public EncoderParameter(Encoder encoder, long rangebegin, long rangeend)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| rangebegin | Int64 | Un numero intero a 64 bit che rappresenta il numero più piccolo in un intervallo di numeri interi. Deve essere non negativo. Questo parametro viene convertito in un intero a 32 bit prima di essere archiviato nelEncoderParameter oggetto. |
-| rangeend | Int64 | Un numero intero a 64 bit che rappresenta il numero più grande in un intervallo di numeri interi. Deve essere non negativo. Questo parametro viene convertito in un intero a 32 bit prima di essere archiviato nelEncoderParameter oggetto. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| rangebegin | Int64 | Un intero a 64 bit che rappresenta il numero più piccolo in un intervallo di interi. Deve essere non negativo. Questo parametro viene convertito in un intero a 32 bit prima di essere memorizzato nell'oggetto EncoderParameter. |
+| rangeend | Int64 | Un intero a 64 bit che rappresenta il numero più grande in un intervallo di interi. Deve essere non negativo. Questo parametro viene convertito in un intero a 32 bit prima di essere memorizzato nell'oggetto EncoderParameter. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int, int, int, int) {#constructor_8}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e quattro numeri interi a 32 bit. I quattro numeri interi rappresentano un intervallo di frazioni. I primi due interi rappresentano la frazione più piccola nell'intervallo e i restanti due interi rappresentano la frazione più grande nell'intervallo. Imposta ilValueType proprietà a ValueTypeRationalRange e imposta ilNumberOfValues proprietà a 1.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e quattro interi a 32 bit. I quattro interi rappresentano un intervallo di frazioni. I primi due interi rappresentano la frazione più piccola dell'intervallo, e i due interi rimanenti rappresentano la frazione più grande dell'intervallo. Imposta la proprietà ValueType su ValueTypeRationalRange e imposta la proprietà NumberOfValues su 1.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int numerator1, int demoninator1, int numerator2, 
@@ -152,24 +152,24 @@ public EncoderParameter(Encoder encoder, int numerator1, int demoninator1, int n
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| numerator1 | Int32 | Un numero intero a 32 bit che rappresenta il numeratore della frazione più piccola nell'intervallo. Deve essere non negativo. |
-| demoninator1 | Int32 | Un numero intero a 32 bit che rappresenta il denominatore della frazione più piccola nell'intervallo. Deve essere non negativo. |
-| numerator2 | Int32 | Un numero intero a 32 bit che rappresenta il numeratore della frazione più grande nell'intervallo. Deve essere non negativo. |
-| demoninator2 | Int32 | Un numero intero a 32 bit che rappresenta il denominatore della frazione più grande nell'intervallo. Deve essere non negativo. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| numerator1 | Int32 | Un intero a 32 bit che rappresenta il numeratore della frazione più piccola nell'intervallo. Deve essere non negativo. |
+| demoninator1 | Int32 | Un intero a 32 bit che rappresenta il denominatore della frazione più piccola nell'intervallo. Deve essere non negativo. |
+| numerator2 | Int32 | Un intero a 32 bit che rappresenta il numeratore della frazione più grande nell'intervallo. Deve essere non negativo. |
+| demoninator2 | Int32 | Un intero a 32 bit che rappresenta il denominatore della frazione più grande nell'intervallo. Deve essere non negativo. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, string) {#constructor_15}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e una stringa di caratteri. La stringa viene convertita in una stringa ASCII con terminazione null prima di viene archiviata inEncoderParameter oggetto. Imposta ilValueType proprietà aValueTypeAscii e imposta ilNumberOfValues proprietà alla lunghezza della stringa ASCII incluso il terminatore NULL.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e una stringa di caratteri. La stringa viene convertita in una stringa ASCII terminata da NULL prima di essere memorizzata nell'oggetto EncoderParameter. Imposta la proprietà ValueType su ValueTypeAscii e imposta la proprietà NumberOfValues sulla lunghezza della stringa ASCII includendo il terminatore NULL.
 
 ```csharp
 public EncoderParameter(Encoder encoder, string value)
@@ -177,21 +177,21 @@ public EncoderParameter(Encoder encoder, string value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| value | String | UNString che specifica il valore memorizzato nel fileEncoderParameter oggetto. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| value | String | Una stringa che specifica il valore memorizzato nell'oggetto EncoderParameter. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, byte[]) {#constructor_2}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e una matrice di interi a 8 bit senza segno. Imposta ilValueType proprietà aValueTypeByte , e imposta ilNumberOfValues proprietà al numero di elementi nell'array.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e un array di interi senza segno a 8 bit. Imposta la proprietà ValueType su ValueTypeByte e imposta la proprietà NumberOfValues sul numero di elementi nell'array.
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte[] value)
@@ -199,21 +199,21 @@ public EncoderParameter(Encoder encoder, byte[] value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| value | Byte[] | Una matrice di interi senza segno a 8 bit che specifica i valori memorizzati nelEncoderParameter oggetto. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| value | Byte[] | Un array di interi senza segno a 8 bit che specifica i valori memorizzati nell'oggetto EncoderParameter. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, byte[], bool) {#constructor_3}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e un array di byte. Imposta ilValueType proprietà aValueTypeUndefined o ValueTypeByte , e imposta ilNumberOfValues al numero di elementi nell'array.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e un array di byte. Imposta la proprietà ValueType su ValueTypeUndefined o ValueTypeByte e imposta la proprietà NumberOfValues sul numero di elementi nell'array.
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte[] value, bool undefined)
@@ -221,22 +221,22 @@ public EncoderParameter(Encoder encoder, byte[] value, bool undefined)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoderoggetto che incapsula l'identificatore globalmente univoco della categoria del parametro. |
-| value | Byte[] | Una matrice di byte che specifica i valori archiviati inEncoderParameter oggetto. |
-| undefined | Boolean | Se vero, ilValueType la proprietà è impostata su ValueTypeUndefined ; in caso contrario, ilValueType la proprietà è impostata suValueTypeByte. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| value | Byte[] | Un array di byte che specifica i valori memorizzati nell'oggetto EncoderParameter. |
+| undefined | Boolean | Se true, la proprietà ValueType è impostata su ValueTypeUndefined; altrimenti, la proprietà ValueType è impostata su ValueTypeByte. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, short[]) {#constructor_5}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e una matrice di numeri interi a 16 bit. Imposta ilValueType proprietà aValueTypeShort e imposta il NumberOfValues proprietà al numero di elementi nell'array.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e un array di interi a 16 bit. Imposta la proprietà ValueType su ValueTypeShort e imposta la proprietà NumberOfValues sul numero di elementi nell'array.
 
 ```csharp
 public EncoderParameter(Encoder encoder, short[] value)
@@ -244,21 +244,21 @@ public EncoderParameter(Encoder encoder, short[] value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| value | Int16[] | Una matrice di numeri interi a 16 bit che specifica i valori archiviati inEncoderParameter object. I numeri interi nell'array devono essere non negativi. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| value | Int16[] | Un array di interi a 16 bit che specifica i valori memorizzati nell'oggetto EncoderParameter. Gli interi nell'array devono essere non negativi. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long[]) {#constructor_13}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e una matrice di numeri interi a 64 bit. Imposta ilValueType proprietà aValueTypeLong (32 bit) e imposta ilNumberOfValues proprietà al numero di elementi nell'array.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e un array di interi a 64 bit. Imposta la proprietà ValueType su ValueTypeLong (32 bit) e imposta la proprietà NumberOfValues sul numero di elementi nell'array.
 
 ```csharp
 public EncoderParameter(Encoder encoder, long[] value)
@@ -266,21 +266,21 @@ public EncoderParameter(Encoder encoder, long[] value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| value | Int64[] | Una matrice di numeri interi a 64 bit che specifica i valori memorizzati inEncoderParameter oggetto. Gli interi nell'array devono essere non negativi. Gli interi a 64 bit vengono convertiti in interi a 32 bit prima di essere archiviati nelEncoderParameter oggetto. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| value | Int64[] | Un array di interi a 64 bit che specifica i valori memorizzati nell'oggetto EncoderParameter. Gli interi nell'array devono essere non negativi. Gli interi a 64 bit vengono convertiti in interi a 32 bit prima di essere memorizzati nell'oggetto EncoderParameter. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int[], int[]) {#constructor_9}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e due matrici di numeri interi a 32 bit. I due array rappresentano un array di frazioni. Imposta ilValueType proprietà aValueTypeRational , e imposta ilNumberOfValuesproprietà al numero di elementi nella*numerator* array, che deve essere uguale al numero di elementi nel file*denominator* Vettore.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e due array di interi a 32 bit. I due array rappresentano un array di frazioni. Imposta la proprietà ValueType su ValueTypeRational e imposta la proprietà NumberOfValues sul numero di elementi nell'array *numerator*, che deve essere lo stesso del numero di elementi nell'array *denominator*.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int[] numerator, int[] denominator)
@@ -288,22 +288,22 @@ public EncoderParameter(Encoder encoder, int[] numerator, int[] denominator)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| numerator | Int32[] | Una matrice di numeri interi a 32 bit che specifica i numeratori delle frazioni. Gli interi nella matrice devono essere non negativi. |
-| denominator | Int32[] | Una matrice di interi a 32 bit che specifica i denominatori delle frazioni. Gli interi nella matrice devono essere non negativi. Un denominatore di un dato indice è accoppiato al numeratore dello stesso indice. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| numeratore | Int32[] | Un array di interi a 32 bit che specifica i numeratori delle frazioni. Gli interi nell'array devono essere non negativi. |
+| denominatore | Int32[] | Un array di interi a 32 bit che specifica i denominatori delle frazioni. Gli interi nell'array devono essere non negativi. Un denominatore di un dato indice è associato al numeratore dello stesso indice. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long[], long[]) {#constructor_14}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e due matrici di numeri interi a 64 bit. I due array rappresentano un array intero ranges. Imposta ilValueType proprietà aValueTypeLongRange , e imposta ilNumberOfValuesproprietà al numero di elementi nella*rangebegin* array, che deve essere uguale al numero di elementi nel file*rangeend* matrice.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e due array di interi a 64 bit. I due array rappresentano un intervallo di interi. Imposta la proprietà ValueType su ValueTypeLongRange e imposta la proprietà NumberOfValues sul numero di elementi nell'array *rangebegin*, che deve essere lo stesso del numero di elementi nell'array *rangeend*.
 
 ```csharp
 public EncoderParameter(Encoder encoder, long[] rangebegin, long[] rangeend)
@@ -311,22 +311,22 @@ public EncoderParameter(Encoder encoder, long[] rangebegin, long[] rangeend)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro. |
-| rangebegin | Int64[] | Una matrice di interi a 64 bit che specifica i valori minimi per gli intervalli di interi. Gli interi nella matrice devono essere non negativi. Gli interi a 64 bit vengono convertiti in interi a 32 bit prima di essere archiviati nelEncoderParameter oggetto. |
-| rangeend | Int64[] | Una matrice di numeri interi a 64 bit che specifica i valori massimi per gli intervalli di interi. I numeri interi nella matrice devono essere non negativi. Gli interi a 64 bit vengono convertiti in interi a 32 bit prima di essere archiviati nelEncoderParameters oggetto. Un valore massimo di un determinato indice viene associato al valore minimo dello stesso indice. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| rangebegin | Int64[] | Un array di interi a 64 bit che specifica i valori minimi per gli intervalli di interi. Gli interi nell'array devono essere non negativi. Gli interi a 64 bit vengono convertiti in interi a 32 bit prima di essere memorizzati nell'oggetto EncoderParameter. |
+| rangeend | Int64[] | Un array di interi a 64 bit che specifica i valori massimi per gli intervalli di interi. Gli interi nell'array devono essere non negativi. Gli interi a 64 bit vengono convertiti in interi a 32 bit prima di essere memorizzati nell'oggetto EncoderParameters. Un valore massimo di un dato indice è associato al valore minimo dello stesso indice. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int[], int[], int[], int[]) {#constructor_10}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e quattro matrici di numeri interi a 32 bit. Le quattro matrici rappresentano una matrice di intervalli razionali. Un intervallo razionale è l'insieme di tutte le frazioni da un valore frazionario minimo a un valore frazionario massimo. Imposta ilValueType proprietà aValueTypeRationalRange , e imposta ilNumberOfValues proprietà al numero di elementi in the*numerator1* array, che deve essere uguale al numero di elementi negli altri tre array.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e quattro array di interi a 32 bit. I quattro array rappresentano un intervallo razionale. Un intervallo razionale è l'insieme di tutte le frazioni da un valore frazionario minimo a un valore frazionario massimo. Imposta la proprietà ValueType su ValueTypeRationalRange e imposta la proprietà NumberOfValues sul numero di elementi nell'array *numerator1*, che deve essere lo stesso del numero di elementi negli altri tre array.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int[] numerator1, int[] denominator1, int[] numerator2, 
@@ -335,24 +335,24 @@ public EncoderParameter(Encoder encoder, int[] numerator1, int[] denominator1, i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria parametro . |
-| numerator1 | Int32[] | Una matrice di numeri interi a 32 bit che specifica i numeratori dei valori minimi per gli intervalli. Gli interi nella matrice devono essere non negativi. |
-| denominator1 | Int32[] | Una matrice di numeri interi a 32 bit che specifica i denominatori dei valori minimi per gli intervalli. Gli interi nella matrice devono essere non negativi. |
-| numerator2 | Int32[] | Una matrice di numeri interi a 32 bit che specifica i numeratori dei valori massimi per gli intervalli. I numeri interi nella matrice devono essere non negativi. |
-| denominator2 | Int32[] | Una matrice di numeri interi a 32 bit che specifica i denominatori dei valori massimi per gli intervalli. Gli interi nella matrice devono essere non negativi. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| numerator1 | Int32[] | Un array di interi a 32 bit che specifica i numeratori dei valori minimi per gli intervalli. Gli interi nell'array devono essere non negativi. |
+| denominator1 | Int32[] | Un array di interi a 32 bit che specifica i denominatori dei valori minimi per gli intervalli. Gli interi nell'array devono essere non negativi. |
+| numerator2 | Int32[] | Un array di interi a 32 bit che specifica i numeratori dei valori massimi per gli intervalli. Gli interi nell'array devono essere non negativi. |
+| denominator2 | Int32[] | Un array di interi a 32 bit che specifica i denominatori dei valori massimi per gli intervalli. Gli interi nell'array devono essere non negativi. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int, int, int) {#constructor_7}
 
-Inizializza una nuova istanza di[`EncoderParameter`](../../encoderparameter)classe con il specificatoEncoder oggetto e tre numeri interi che specificano il numero di valori, il tipo di dati dei valori, e un puntatore ai valori memorizzati nelEncoderParameter oggetto.
+Inizializza una nuova istanza della classe [`EncoderParameter`](../) con l'oggetto Encoder specificato e tre interi che specificano il numero di valori, il tipo di dati dei valori e un puntatore ai valori memorizzati nell'oggetto EncoderParameter.
 
 ```csharp
 public EncoderParameter(Encoder encoder, int numberOfValues, int type, int value)
@@ -360,16 +360,16 @@ public EncoderParameter(Encoder encoder, int numberOfValues, int type, int value
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder | Encoder | UnEncoder oggetto che incapsula l'identificatore univoco globale della categoria del parametro . |
-| numberOfValues | Int32 | Un numero intero che specifica il numero di valori archiviati in theEncoderParameter oggetto. IlNumberOfValues la proprietà è impostata su questo valore. |
-| type | Int32 | Un membro delEncoderParameterValueType enumerazione che specifica il tipo di dati dei valori archiviati inEncoderParameter oggetto. IlType e ValueType le proprietà sono impostate su questo valore. |
-| value | Int32 | Un puntatore a una matrice di valori del tipo specificato da*type* parametro. |
+| encoder | Encoder | Un oggetto Encoder che incapsula l'identificatore univoco globale della categoria del parametro. |
+| numberOfValues | Int32 | Un intero che specifica il numero di valori memorizzati nell'oggetto EncoderParameter. La proprietà NumberOfValues è impostata su questo valore. |
+| tipo | Int32 | Un membro dell'enumerazione EncoderParameterValueType che specifica il tipo di dati dei valori memorizzati nell'oggetto EncoderParameter. Le proprietà Type e ValueType sono impostate su questo valore. |
+| value | Int32 | Un puntatore a un array di valori del tipo specificato dal parametro *type*. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Encoder](../../encoder)
-* class [EncoderParameter](../../encoderparameter)
-* spazio dei nomi [System.Drawing.Imaging](../../encoderparameter)
-* assemblea [Aspose.Drawing](../../../)
+* class [Encoder](../../encoder/)
+* class [EncoderParameter](../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

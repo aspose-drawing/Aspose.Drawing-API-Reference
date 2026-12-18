@@ -1,14 +1,14 @@
 ---
-title: FillClosedCurve
-second_title: Aspose.Drawing per .NET API Reference
-description: Riempie linterno di una curva spline cardinale chiusa definita da un array di strutture PointF utilizzando la modalità di riempimento e la tensione specificate.
+title: "Graphics.FillClosedCurve"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Graphics. Riempie l'interno di una curva spline cardinale chiusa definita da un array di strutture PointF usando la modalità di riempimento e la tensione specificate"
 type: docs
 weight: 480
 url: /it/net/system.drawing/graphics/fillclosedcurve/
 ---
 ## FillClosedCurve(Brush, PointF[], FillMode, float) {#fillclosedcurve_2}
 
-Riempie l'interno di una curva spline cardinale chiusa definita da un array di strutture PointF utilizzando la modalità di riempimento e la tensione specificate.
+Riempie l'interno di una curva spline cardinale chiusa definita da un array di strutture PointF utilizzando la modalità di riempimento specificata e la tensione
 
 ```csharp
 public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode, float tension)
@@ -16,25 +16,25 @@ public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode, flo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | Brush | Un Pennello che determina le caratteristiche del riempimento. |
-| points | PointF[] | Matrice di strutture PointF che definiscono la spline. |
-| fillmode | FillMode | Membro dell'enumerazione FillMode che determina la modalità di riempimento della curva. |
-| tension | Single | Valore maggiore o uguale a 0.0F che specifica la tensione della curva. |
+| brush | Brush | Un Brush che determina le caratteristiche del riempimento. |
+| punti | PointF[] | Array di strutture PointF che definiscono la spline. |
+| fillmode | FillMode | Membro dell'enumerazione FillMode che determina come viene riempita la curva. |
+| tensione | Single | Valore maggiore o uguale a 0,0F che specifica la tensione della curva. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, PointF[]) {#fillclosedcurve}
 
-Riempie l'interno di una curva spline cardinale chiusa definita da un array diPointF strutture.
+Riempie l'interno di una curva spline cardinale chiusa definita da un array di strutture PointF
 
 ```csharp
 public void FillClosedCurve(Brush brush, PointF[] points)
@@ -43,21 +43,21 @@ public void FillClosedCurve(Brush brush, PointF[] points)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | brush | Brush | Brush che determina le caratteristiche del riempimento. |
-| points | PointF[] | Matrice diPointF strutture che definiscono la spline. |
+| punti | PointF[] | Array di strutture PointF che definiscono la spline. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, PointF[], FillMode) {#fillclosedcurve_1}
 
-Riempie l'interno di una curva spline cardinale chiusa definita da un array diPointF strutture che utilizzano la modalità di riempimento specificata.
+Riempie l'interno di una curva spline cardinale chiusa definita da un array di strutture PointF utilizzando la modalità di riempimento specificata
 
 ```csharp
 public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode)
@@ -66,23 +66,23 @@ public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | brush | Brush | Brush che determina le caratteristiche del riempimento. |
-| points | PointF[] | Matrice diPointF strutture che definiscono la spline. |
-| fillmode | FillMode | Membro del[`FillMode`](../../../system.drawing.drawing2d/fillmode) enumerazione che determina come viene riempita la curva. |
+| punti | PointF[] | Array di strutture PointF che definiscono la spline. |
+| fillmode | FillMode | Membro dell'enumerazione [`FillMode`](../../../system.drawing.drawing2d/fillmode/) che determina come viene riempita la curva. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, Point[]) {#fillclosedcurve_3}
 
-Riempie l'interno di una curva spline cardinale chiusa definita da un array diPoint strutture.
+Riempie l'interno di una curva spline cardinale chiusa definita da un array di strutture Point
 
 ```csharp
 public void FillClosedCurve(Brush brush, Point[] points)
@@ -91,21 +91,21 @@ public void FillClosedCurve(Brush brush, Point[] points)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | brush | Brush | Brush che determina le caratteristiche del riempimento. |
-| points | Point[] | Matrice diPoint strutture che definiscono la spline. |
+| punti | Point[] | Array di strutture Point che definiscono la spline. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, Point[], FillMode) {#fillclosedcurve_4}
 
-Riempie l'interno di una curva spline cardinale chiusa definita da un array diPoint strutture che utilizzano la modalità di riempimento specificata.
+Riempie l'interno di una curva spline cardinale chiusa definita da un array di strutture Point utilizzando la modalità di riempimento specificata
 
 ```csharp
 public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode)
@@ -114,23 +114,23 @@ public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | brush | Brush | Brush che determina le caratteristiche del riempimento. |
-| points | Point[] | Matrice diPoint strutture che definiscono la spline. |
-| fillmode | FillMode | Membro del[`FillMode`](../../../system.drawing.drawing2d/fillmode) enumerazione che determina come viene riempita la curva. |
+| punti | Point[] | Array di strutture Point che definiscono la spline. |
+| fillmode | FillMode | Membro dell'enumerazione [`FillMode`](../../../system.drawing.drawing2d/fillmode/) che determina come viene riempita la curva. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillClosedCurve(Brush, Point[], FillMode, float) {#fillclosedcurve_5}
 
-Riempie l'interno di una curva spline cardinale chiusa definita da un array diPoint strutture che utilizzano la modalità di riempimento specificata.
+Riempie l'interno di una curva spline cardinale chiusa definita da un array di strutture Point utilizzando la modalità di riempimento specificata
 
 ```csharp
 public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode, float tension)
@@ -139,17 +139,17 @@ public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode, floa
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | brush | Brush | Brush che determina le caratteristiche del riempimento. |
-| points | Point[] | Matrice diPoint strutture che definiscono la spline. |
-| fillmode | FillMode | Membro del[`FillMode`](../../../system.drawing.drawing2d/fillmode) enumerazione che determina come viene riempita la curva. |
-| tension | Single | Valore maggiore o uguale a 0.0F che specifica la tensione della curva. |
+| punti | Point[] | Array di strutture Point che definiscono la spline. |
+| fillmode | FillMode | Membro dell'enumerazione [`FillMode`](../../../system.drawing.drawing2d/fillmode/) che determina come viene riempita la curva. |
+| tensione | Single | Valore maggiore o uguale a 0,0F che specifica la tensione della curva. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

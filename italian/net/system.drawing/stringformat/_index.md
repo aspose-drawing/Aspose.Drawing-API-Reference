@@ -1,14 +1,14 @@
 ---
-title: StringFormat
-second_title: Aspose.Drawing per .NET API Reference
-description: Incapsula le informazioni sul layout del testo come allineamento orientamento e tabulazioni manipolazioni di visualizzazione come linserimento di puntini di sospensione e la sostituzione di cifre nazionali e le funzionalità OpenType. Questa classe non può essere ereditata.
+title: "Classe StringFormat"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Classe System.Drawing.StringFormat. Incapsula informazioni di layout del testo come orientamento di allineamento e tabulazioni, manipolazioni di visualizzazione come l'inserimento di ellissi e la sostituzione di cifre nazionali e le funzionalità OpenType. Questa classe non può essere ereditata."
 type: docs
-weight: 1130
+weight: 1090
 url: /it/net/system.drawing/stringformat/
 ---
 ## StringFormat class
 
-Incapsula le informazioni sul layout del testo (come allineamento, orientamento e tabulazioni) manipolazioni di visualizzazione (come l'inserimento di puntini di sospensione e la sostituzione di cifre nazionali) e le funzionalità OpenType. Questa classe non può essere ereditata.
+Incapsula le informazioni di layout del testo (come allineamento, orientamento e tabulazioni), le manipolazioni di visualizzazione (come l'inserimento di ellissi e la sostituzione di cifre nazionali) e le funzionalità OpenType. Questa classe non può essere ereditata.
 
 ```csharp
 public sealed class StringFormat : IDisposable
@@ -18,39 +18,39 @@ public sealed class StringFormat : IDisposable
 
 | Nome | Descrizione |
 | --- | --- |
-| [StringFormat](stringformat#constructor)() | Inizializza una nuova istanza di[`StringFormat`](../stringformat) classe. |
-| [StringFormat](stringformat#constructor_1)(StringFormat) | Inizializza una nuova istanza di[`StringFormat`](../stringformat) class dall'esistente specificatoStringFormat oggetto. |
-| [StringFormat](stringformat#constructor_2)(StringFormatFlags) | Inizializza una nuova istanza di[`StringFormat`](../stringformat)classe con il specificatoStringFormatFlags enumerazione. |
-| [StringFormat](stringformat#constructor_3)(StringFormatFlags, int) | Inizializza una nuova istanza di[`StringFormat`](../stringformat) classe con il specificato[`StringFormatFlags`](../stringformatflags) enumerazione e lingua. |
+| [StringFormat](stringformat/#constructor)() | Inizializza una nuova istanza della classe `StringFormat`. |
+| [StringFormat](stringformat/#constructor_1)(StringFormat) | Inizializza una nuova istanza della classe `StringFormat` dall'oggetto StringFormat esistente specificato. |
+| [StringFormat](stringformat/#constructor_2)(StringFormatFlags) | Inizializza una nuova istanza della classe `StringFormat` con l'enumerazione StringFormatFlags specificata. |
+| [StringFormat](stringformat/#constructor_3)(StringFormatFlags, int) | Inizializza una nuova istanza della classe `StringFormat` con l'enumerazione [`StringFormatFlags`](../stringformatflags/) specificata e la lingua. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| static [GenericDefault](../../system.drawing/stringformat/genericdefault) { get; } | Ottiene un valore predefinito genericoStringFormat oggetto. |
-| static [GenericTypographic](../../system.drawing/stringformat/generictypographic) { get; } | Ottiene un tipografico genericoStringFormat oggetto. |
-| [Alignment](../../system.drawing/stringformat/alignment) { get; set; } | Ottiene o imposta le informazioni sull'allineamento del testo sul piano verticale. |
-| [DigitSubstitutionLanguage](../../system.drawing/stringformat/digitsubstitutionlanguage) { get; } | Ottiene la lingua utilizzata quando le cifre locali vengono sostituite con quelle occidentali. |
-| [DigitSubstitutionMethod](../../system.drawing/stringformat/digitsubstitutionmethod) { get; } | Ottiene il metodo da utilizzare per la sostituzione delle cifre. |
-| [FormatFlags](../../system.drawing/stringformat/formatflags) { get; set; } | Ottiene o imposta aStringFormatFlags enumerazione che contiene informazioni di formattazione. |
-| [HotkeyPrefix](../../system.drawing/stringformat/hotkeyprefix) { get; set; } | Ottiene o imposta ilHotkeyPrefix oggetto per questoStringFormat oggetto. |
-| [LineAlignment](../../system.drawing/stringformat/linealignment) { get; set; } | Ottiene o imposta l'allineamento della linea sul piano orizzontale. |
-| [Trimming](../../system.drawing/stringformat/trimming) { get; set; } | Ottiene o imposta ilStringTrimming enumerazione per questoStringFormat oggetto. |
+| static [GenericDefault](../../system.drawing/stringformat/genericdefault/) { get; } | Ottiene un oggetto StringFormat predefinito generico. |
+| static [GenericTypographic](../../system.drawing/stringformat/generictypographic/) { get; } | Ottiene un oggetto StringFormat tipografico generico. |
+| [Alignment](../../system.drawing/stringformat/alignment/) { get; set; } | Ottiene o imposta le informazioni di allineamento del testo sul piano verticale. |
+| [DigitSubstitutionLanguage](../../system.drawing/stringformat/digitsubstitutionlanguage/) { get; } | Ottiene la lingua utilizzata quando le cifre locali vengono sostituite con quelle occidentali. |
+| [DigitSubstitutionMethod](../../system.drawing/stringformat/digitsubstitutionmethod/) { get; } | Ottiene il metodo da utilizzare per la sostituzione delle cifre. |
+| [FormatFlags](../../system.drawing/stringformat/formatflags/) { get; set; } | Ottiene o imposta un'enumerazione StringFormatFlags che contiene le informazioni di formattazione. |
+| [HotkeyPrefix](../../system.drawing/stringformat/hotkeyprefix/) { get; set; } | Ottiene o imposta l'oggetto HotkeyPrefix per questo oggetto StringFormat. |
+| [LineAlignment](../../system.drawing/stringformat/linealignment/) { get; set; } | Ottiene o imposta l'allineamento della linea sul piano orizzontale. |
+| [Trimming](../../system.drawing/stringformat/trimming/) { get; set; } | Ottiene o imposta l'enumerazione StringTrimming per questo oggetto StringFormat. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [Clone](../../system.drawing/stringformat/clone)() | Crea una copia esatta di questo[`StringFormat`](../stringformat) oggetto. |
-| [Dispose](../../system.drawing/stringformat/dispose)() | Rilascia tutte le risorse utilizzate da questoStringFormat oggetto. |
-| [GetTabStops](../../system.drawing/stringformat/gettabstops)(out float) | Ottiene le tabulazioni per questoStringFormat oggetto. |
-| [SetDigitSubstitution](../../system.drawing/stringformat/setdigitsubstitution)(int, StringDigitSubstitute) | Specifica la lingua e il metodo da utilizzare quando le cifre locali vengono sostituite con quelle occidentali. |
-| [SetMeasurableCharacterRanges](../../system.drawing/stringformat/setmeasurablecharacterranges)(CharacterRange[]) | Specifica una matrice diCharacterRange strutture che rappresentano gli intervalli di caratteri misurati da una chiamata alMeasureCharacterRanges metodo. |
-| [SetTabStops](../../system.drawing/stringformat/settabstops)(float, float[]) | Imposta le tabulazioni per questoStringFormat oggetto. |
+| [Clone](../../system.drawing/stringformat/clone/)() | Crea una copia esatta di questo oggetto `StringFormat`. |
+| [Dispose](../../system.drawing/stringformat/dispose/)() | Rilascia tutte le risorse utilizzate da questo oggetto StringFormat. |
+| [GetTabStops](../../system.drawing/stringformat/gettabstops/)(out float) | Ottiene le tabulazioni per questo oggetto StringFormat. |
+| [SetDigitSubstitution](../../system.drawing/stringformat/setdigitsubstitution/)(int, StringDigitSubstitute) | Specifica la lingua e il metodo da utilizzare quando le cifre locali vengono sostituite con quelle occidentali. |
+| [SetMeasurableCharacterRanges](../../system.drawing/stringformat/setmeasurablecharacterranges/)(CharacterRange[]) | Specifica un array di strutture CharacterRange che rappresentano gli intervalli di caratteri misurati da una chiamata al metodo MeasureCharacterRanges. |
+| [SetTabStops](../../system.drawing/stringformat/settabstops/)(float, float[]) | Imposta le tabulazioni per questo oggetto StringFormat. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [System.Drawing](../../system.drawing)
-* assemblea [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

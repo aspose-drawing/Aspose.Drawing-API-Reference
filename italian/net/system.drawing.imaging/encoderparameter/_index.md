@@ -1,14 +1,14 @@
 ---
-title: EncoderParameter
-second_title: Aspose.Drawing per .NET API Reference
-description: Utilizzato per passare un valore o una matrice di valori a un codificatore di immagini.
+title: "Classe EncoderParameter"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "System.Drawing.Imaging.EncoderParameter classe. Utilizzato per passare un valore o un array di valori a un codificatore di immagini."
 type: docs
-weight: 700
+weight: 690
 url: /it/net/system.drawing.imaging/encoderparameter/
 ---
 ## EncoderParameter class
 
-Utilizzato per passare un valore, o una matrice di valori, a un codificatore di immagini.
+Utilizzato per passare un valore, o un array di valori, a un encoder di immagine.
 
 ```csharp
 public sealed class EncoderParameter : IDisposable
@@ -18,39 +18,39 @@ public sealed class EncoderParameter : IDisposable
 
 | Nome | Descrizione |
 | --- | --- |
-| [EncoderParameter](encoderparameter#constructor)(Encoder, byte) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter) classe con il specificatoEncoder object e un intero a 8 bit senza segno. Imposta ilValueType proprietà aValueTypeByte , e imposta ilNumberOfValues proprietà a 1. |
-| [EncoderParameter](encoderparameter#constructor_2)(Encoder, byte[]) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e una matrice di interi a 8 bit senza segno. Imposta ilValueType proprietà aValueTypeByte , e imposta ilNumberOfValues proprietà al numero di elementi nell'array. |
-| [EncoderParameter](encoderparameter#constructor_11)(Encoder, long) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e un intero a 64 bit. Imposta ilValueType proprietà aValueTypeLong (32 bit) e imposta il NumberOfValues proprietà a 1. |
-| [EncoderParameter](encoderparameter#constructor_13)(Encoder, long[]) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e una matrice di numeri interi a 64 bit. Imposta ilValueType proprietà aValueTypeLong (32 bit) e imposta ilNumberOfValues proprietà al numero di elementi nell'array. |
-| [EncoderParameter](encoderparameter#constructor_4)(Encoder, short) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e un intero a 16 bit. Imposta ilValueType proprietà aValueTypeShort , e imposta ilNumberOfValues proprietà a 1. |
-| [EncoderParameter](encoderparameter#constructor_5)(Encoder, short[]) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e una matrice di numeri interi a 16 bit. Imposta ilValueType proprietà aValueTypeShort e imposta il NumberOfValues proprietà al numero di elementi nell'array. |
-| [EncoderParameter](encoderparameter#constructor_15)(Encoder, string) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e una stringa di caratteri. La stringa viene convertita in una stringa ASCII con terminazione null prima di viene archiviata inEncoderParameter oggetto. Imposta ilValueType proprietà aValueTypeAscii e imposta ilNumberOfValues proprietà alla lunghezza della stringa ASCII incluso il terminatore NULL. |
-| [EncoderParameter](encoderparameter#constructor_1)(Encoder, byte, bool) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e un valore a 8 bit. Imposta ilValueType proprietà aValueTypeUndefined oValueTypeByte , e imposta ilNumberOfValues proprietà a 1. |
-| [EncoderParameter](encoderparameter#constructor_3)(Encoder, byte[], bool) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e un array di byte. Imposta ilValueType proprietà aValueTypeUndefined o ValueTypeByte , e imposta ilNumberOfValues al numero di elementi nell'array. |
-| [EncoderParameter](encoderparameter#constructor_6)(Encoder, int, int) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoderoggetto e una coppia di numeri interi a 32 bit. La coppia di numeri interi rappresenta una frazione, il primo intero è il numeratore e il secondo intero è il denominatore. Imposta ilValueType proprietà aValueTypeRational , e imposta ilNumberOfValues proprietà a 1. |
-| [EncoderParameter](encoderparameter#constructor_9)(Encoder, int[], int[]) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e due matrici di numeri interi a 32 bit. I due array rappresentano un array di frazioni. Imposta ilValueType proprietà aValueTypeRational , e imposta ilNumberOfValuesproprietà al numero di elementi nella*numerator* array, che deve essere uguale al numero di elementi nel file*denominator* Vettore. |
-| [EncoderParameter](encoderparameter#constructor_12)(Encoder, long, long) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e una coppia di numeri interi a 64 bit. La coppia di numeri interi rappresenta un intervallo di interi, il primo intero è il numero più piccolo nell'intervallo e il secondo intero è il numero più grande nell'intervallo. Imposta ilValueType proprietà aValueTypeLongRange , e imposta ilNumberOfValues proprietà a 1. |
-| [EncoderParameter](encoderparameter#constructor_14)(Encoder, long[], long[]) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e due matrici di numeri interi a 64 bit. I due array rappresentano un array intero ranges. Imposta ilValueType proprietà aValueTypeLongRange , e imposta ilNumberOfValuesproprietà al numero di elementi nella*rangebegin* array, che deve essere uguale al numero di elementi nel file*rangeend* matrice. |
-| [EncoderParameter](encoderparameter#constructor_7)(Encoder, int, int, int) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e tre numeri interi che specificano il numero di valori, il tipo di dati dei valori, e un puntatore ai valori memorizzati nelEncoderParameter oggetto. |
-| [EncoderParameter](encoderparameter#constructor_8)(Encoder, int, int, int, int) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e quattro numeri interi a 32 bit. I quattro numeri interi rappresentano un intervallo di frazioni. I primi due interi rappresentano la frazione più piccola nell'intervallo e i restanti due interi rappresentano la frazione più grande nell'intervallo. Imposta ilValueType proprietà a ValueTypeRationalRange e imposta ilNumberOfValues proprietà a 1. |
-| [EncoderParameter](encoderparameter#constructor_10)(Encoder, int[], int[], int[], int[]) | Inizializza una nuova istanza di[`EncoderParameter`](../encoderparameter)classe con il specificatoEncoder oggetto e quattro matrici di numeri interi a 32 bit. Le quattro matrici rappresentano una matrice di intervalli razionali. Un intervallo razionale è l'insieme di tutte le frazioni da un valore frazionario minimo a un valore frazionario massimo. Imposta ilValueType proprietà aValueTypeRationalRange , e imposta ilNumberOfValues proprietà al numero di elementi in the*numerator1* array, che deve essere uguale al numero di elementi negli altri tre array. |
+| [EncoderParameter](encoderparameter/#constructor)(Encoder, byte) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e un intero senza segno a 8 bit. Imposta la proprietà ValueType su ValueTypeByte e imposta la proprietà NumberOfValues su 1. |
+| [EncoderParameter](encoderparameter/#constructor_2)(Encoder, byte[]) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e un array di interi senza segno a 8 bit. Imposta la proprietà ValueType su ValueTypeByte e imposta la proprietà NumberOfValues sul numero di elementi nell'array. |
+| [EncoderParameter](encoderparameter/#constructor_11)(Encoder, long) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e un intero a 64 bit. Imposta la proprietà ValueType su ValueTypeLong (32 bit) e imposta la proprietà NumberOfValues su 1. |
+| [EncoderParameter](encoderparameter/#constructor_13)(Encoder, long[]) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e un array di interi a 64 bit. Imposta la proprietà ValueType su ValueTypeLong (32 bit) e imposta la proprietà NumberOfValues sul numero di elementi nell'array. |
+| [EncoderParameter](encoderparameter/#constructor_4)(Encoder, short) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e un intero a 16 bit. Imposta la proprietà ValueType su ValueTypeShort e imposta la proprietà NumberOfValues su 1. |
+| [EncoderParameter](encoderparameter/#constructor_5)(Encoder, short[]) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e un array di interi a 16 bit. Imposta la proprietà ValueType su ValueTypeShort e imposta la proprietà NumberOfValues sul numero di elementi nell'array. |
+| [EncoderParameter](encoderparameter/#constructor_15)(Encoder, string) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e una stringa di caratteri. La stringa viene convertita in una stringa ASCII terminata da null prima di essere memorizzata nell'oggetto EncoderParameter. Imposta la proprietà ValueType su ValueTypeAscii e imposta la proprietà NumberOfValues sulla lunghezza della stringa ASCII includendo il terminatore NULL. |
+| [EncoderParameter](encoderparameter/#constructor_1)(Encoder, byte, bool) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e un valore a 8 bit. Imposta la proprietà ValueType su ValueTypeUndefined o ValueTypeByte e imposta la proprietà NumberOfValues su 1. |
+| [EncoderParameter](encoderparameter/#constructor_3)(Encoder, byte[], bool) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e un array di byte. Imposta la proprietà ValueType su ValueTypeUndefined o ValueTypeByte e imposta la proprietà NumberOfValues sul numero di elementi nell'array. |
+| [EncoderParameter](encoderparameter/#constructor_6)(Encoder, int, int) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e una coppia di interi a 32 bit. La coppia di interi rappresenta una frazione, il primo intero è il numeratore e il secondo è il denominatore. Imposta la proprietà ValueType su ValueTypeRational e imposta la proprietà NumberOfValues su 1. |
+| [EncoderParameter](encoderparameter/#constructor_9)(Encoder, int[], int[]) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e due array di interi a 32 bit. I due array rappresentano un array di frazioni. Imposta la proprietà ValueType su ValueTypeRational e imposta la proprietà NumberOfValues sul numero di elementi nell'array *numerator*, che deve essere lo stesso del numero di elementi nell'array *denominator*. |
+| [EncoderParameter](encoderparameter/#constructor_12)(Encoder, long, long) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e una coppia di interi a 64 bit. La coppia di interi rappresenta un intervallo di interi, il primo intero è il numero più piccolo dell'intervallo e il secondo intero è il numero più grande dell'intervallo. Imposta la proprietà ValueType su ValueTypeLongRange e imposta la proprietà NumberOfValues a 1. |
+| [EncoderParameter](encoderparameter/#constructor_14)(Encoder, long[], long[]) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e due array di interi a 64 bit. I due array rappresentano un array di intervalli interi. Imposta la proprietà ValueType su ValueTypeLongRange e imposta la proprietà NumberOfValues sul numero di elementi nell'array *rangebegin*, che deve essere lo stesso del numero di elementi nell'array *rangeend*. |
+| [EncoderParameter](encoderparameter/#constructor_7)(Encoder, int, int, int) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e tre interi che specificano il numero di valori, il tipo di dati dei valori e un puntatore ai valori memorizzati nell'oggetto EncoderParameter. |
+| [EncoderParameter](encoderparameter/#constructor_8)(Encoder, int, int, int, int) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e quattro interi a 32 bit. I quattro interi rappresentano un intervallo di frazioni. I primi due interi rappresentano la frazione più piccola dell'intervallo, e i due interi rimanenti rappresentano la frazione più grande dell'intervallo. Imposta la proprietà ValueType su ValueTypeRationalRange e imposta la proprietà NumberOfValues a 1. |
+| [EncoderParameter](encoderparameter/#constructor_10)(Encoder, int[], int[], int[], int[]) | Inizializza una nuova istanza della classe `EncoderParameter` con l'oggetto Encoder specificato e quattro array di interi a 32 bit. I quattro array rappresentano un array di intervalli razionali. Un intervallo razionale è l'insieme di tutte le frazioni da un valore frazionario minimo a un valore frazionario massimo. Imposta la proprietà ValueType su ValueTypeRationalRange e imposta la proprietà NumberOfValues sul numero di elementi nell'array *numerator1*, che deve essere lo stesso del numero di elementi negli altri tre array. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Encoder](../../system.drawing.imaging/encoderparameter/encoder) { get; set; } | Ottiene o imposta ilEncoder oggetto associato a questoEncoderParameter oggetto. IlEncoder oggetto incapsula l'identificatore univoco globale (GUID) che specifica la categoria (ad esempioQuality ,ColorDepth , oCompression ) del parametro in esso memorizzatoEncoderParameter oggetto. |
-| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues) { get; } | Ottiene il numero di elementi nell'array di valori archiviati in questoEncoderParameter oggetto. |
+| [Encoder](../../system.drawing.imaging/encoderparameter/encoder/) { get; set; } | Ottiene o imposta l'oggetto Encoder associato a questo oggetto EncoderParameter. L'oggetto Encoder incapsula l'identificatore univoco globale (GUID) che specifica la categoria (ad esempio Quality, ColorDepth o Compression) del parametro memorizzato in questo oggetto EncoderParameter. |
+| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues/) { get; } | Ottiene il numero di elementi nell'array di valori memorizzato in questo oggetto EncoderParameter. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameter/dispose)() | Rilascia tutte le risorse utilizzate da questoEncoderParameter oggetto. |
+| [Dispose](../../system.drawing.imaging/encoderparameter/dispose/)() | Rilascia tutte le risorse utilizzate da questo oggetto EncoderParameter. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [System.Drawing.Imaging](../../system.drawing.imaging)
-* assemblea [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: FillPolygon
-second_title: Aspose.Drawing per .NET API Reference
-description: Riempie linterno di un poligono definito da una matrice di punti specificati dalle strutture PointF utilizzando la modalità di riempimento specificata.
+title: "Graphics.FillPolygon"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Graphics. Riempie l'interno di un poligono definito da un array di punti specificati da strutture PointF usando la modalità di riempimento specificata"
 type: docs
 weight: 520
 url: /it/net/system.drawing/graphics/fillpolygon/
 ---
 ## FillPolygon(Brush, PointF[], FillMode) {#fillpolygon_1}
 
-Riempie l'interno di un poligono definito da una matrice di punti specificati dalle strutture PointF utilizzando la modalità di riempimento specificata.
+Riempie l'interno di un poligono definito da un array di punti specificati da strutture PointF utilizzando la modalità di riempimento specificata
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
@@ -16,24 +16,24 @@ public void FillPolygon(Brush brush, PointF[] points, FillMode fillMode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | Brush | Pennello che determina le caratteristiche del riempimento. |
-| points | PointF[] | Matrice di strutture PointF che rappresentano i vertici del poligono da riempire. |
+| brush | Brush | Brush che determina le caratteristiche del riempimento. |
+| punti | PointF[] | Array di strutture PointF che rappresentano i vertici del poligono da riempire. |
 | fillMode | FillMode | Membro dell'enumerazione FillMode che determina lo stile del riempimento. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, PointF[]) {#fillpolygon}
 
-Riempie l'interno di un poligono definito da un array di punti specificato daPointF strutture.
+Riempie l'interno di un poligono definito da un array di punti specificati da strutture PointF
 
 ```csharp
 public void FillPolygon(Brush brush, PointF[] points)
@@ -42,21 +42,21 @@ public void FillPolygon(Brush brush, PointF[] points)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | brush | Brush | Brush che determina le caratteristiche del riempimento. |
-| points | PointF[] | Matrice diPointF strutture che rappresentano i vertici del poligono da riempire. |
+| punti | PointF[] | Array di strutture PointF che rappresentano i vertici del poligono da riempire. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [PointF](../../pointf)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [PointF](../../pointf/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[]) {#fillpolygon_2}
 
-Riempie l'interno di un poligono definito da un array di punti specificato daPoint strutture.
+Riempie l'interno di un poligono definito da un array di punti specificati da strutture Point
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points)
@@ -65,21 +65,21 @@ public void FillPolygon(Brush brush, Point[] points)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | brush | Brush | Brush che determina le caratteristiche del riempimento. |
-| points | Point[] | Matrice diPoint strutture che rappresentano i vertici del poligono da riempire. |
+| punti | Point[] | Array di strutture Point che rappresentano i vertici del poligono da riempire. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FillPolygon(Brush, Point[], FillMode) {#fillpolygon_3}
 
-Riempie l'interno di un poligono definito da un array di punti specificato daPoint strutture che utilizzano la modalità di riempimento specificata.
+Riempie l'interno di un poligono definito da un array di punti specificati da strutture Point utilizzando la modalità di riempimento specificata
 
 ```csharp
 public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
@@ -88,16 +88,16 @@ public void FillPolygon(Brush brush, Point[] points, FillMode fillMode)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | brush | Brush | Brush che determina le caratteristiche del riempimento. |
-| points | Point[] | Matrice diPointstrutture che rappresentano i vertici del poligono da riempire. |
+| punti | Point[] | Array di strutture Point che rappresentano i vertici del poligono da riempire. |
 | fillMode | FillMode | Membro dell'enumerazione FillMode che determina lo stile del riempimento. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Brush](../../brush)
-* struct [Point](../../point)
-* enum [FillMode](../../../system.drawing.drawing2d/fillmode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Brush](../../brush/)
+* struct [Point](../../point/)
+* enum [FillMode](../../../system.drawing.drawing2d/fillmode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

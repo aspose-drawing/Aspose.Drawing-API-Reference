@@ -1,14 +1,14 @@
 ---
-title: AddCurve
-second_title: Aspose.Drawing per .NET API Reference
-description: Aggiunge una curva spline alla figura corrente. Viene utilizzata una curva spline cardinale perché la curva viaggia attraverso ciascuno dei punti nellarray.
+title: "GraphicsPath.AddCurve"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo GraphicsPath. Aggiunge una curva spline alla figura corrente. Viene utilizzata una curva spline cardinale perché la curva passa attraverso ciascuno dei punti nell'array"
 type: docs
 weight: 110
 url: /it/net/system.drawing.drawing2d/graphicspath/addcurve/
 ---
 ## AddCurve(Point[]) {#addcurve_3}
 
-Aggiunge una curva spline alla figura corrente. Viene utilizzata una curva spline cardinale perché la curva viaggia attraverso ciascuno dei punti nell'array.
+Aggiunge una curva spline alla figura corrente. Viene utilizzata una curva spline cardinale perché la curva passa attraverso ciascuno dei punti nell'array.
 
 ```csharp
 public void AddCurve(Point[] points)
@@ -16,20 +16,20 @@ public void AddCurve(Point[] points)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| points | Point[] | Una matrice diPoint strutture che rappresentano i punti che definiscono la curva. |
+| punti | Point[] | Un array di strutture Point che rappresenta i punti che definiscono la curva. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [Point](../../../system.drawing/point)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Point](../../../system.drawing/point/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddCurve(PointF[]) {#addcurve}
 
-Aggiunge una curva spline alla figura corrente. Viene utilizzata una curva spline cardinale perché la curva viaggia attraverso ciascuno dei punti nell'array.
+Aggiunge una curva spline alla figura corrente. Viene utilizzata una curva spline cardinale perché la curva passa attraverso ciascuno dei punti nell'array.
 
 ```csharp
 public void AddCurve(PointF[] points)
@@ -37,14 +37,14 @@ public void AddCurve(PointF[] points)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| points | PointF[] | Una matrice diPointF strutture che rappresentano i punti che definiscono la curva. |
+| punti | PointF[] | Un array di strutture PointF che rappresenta i punti che definiscono la curva. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -58,15 +58,15 @@ public void AddCurve(PointF[] points, float tension)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| points | PointF[] | Una matrice di strutture PointF che rappresenta i punti che definiscono la curva. |
-| tension | Single | Un valore che specifica la quantità di piegatura della curva tra i punti di controllo. Valori maggiori di 1 producono risultati imprevedibili. |
+| punti | PointF[] | Un array di strutture PointF che rappresenta i punti che definiscono la curva. |
+| tensione | Single | Un valore che specifica la quantità di curvatura della curva tra i punti di controllo. Valori superiori a 1 producono risultati imprevedibili. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -80,16 +80,16 @@ public void AddCurve(PointF[] points, int offset, int numberOfSegments, float te
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| points | PointF[] | Una matrice diPointF strutture che rappresentano i punti che definiscono la curva. |
-| offset | Int32 | L'indice dell'elemento in*points* array utilizzato come primo punto della curva. |
-| numberOfSegments | Int32 | Il numero di segmenti utilizzati per disegnare la curva. Un segmento può essere pensato come una linea che collega due punti. |
-| tension | Single | Un valore che specifica la quantità di piegatura della curva tra i punti di controllo. Valori maggiori di 1 producono risultati imprevedibili. |
+| punti | PointF[] | Un array di strutture PointF che rappresenta i punti che definiscono la curva. |
+| offset | Int32 | L'indice dell'elemento nell'array *points* che viene usato come primo punto della curva. |
+| numberOfSegments | Int32 | Il numero di segmenti usati per disegnare la curva. Un segmento può essere considerato una linea che collega due punti. |
+| tensione | Single | Un valore che specifica la quantità di curvatura della curva tra i punti di controllo. Valori superiori a 1 producono risultati imprevedibili. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [PointF](../../../system.drawing/pointf)
-* class [GraphicsPath](../../graphicspath)
-* spazio dei nomi [System.Drawing.Drawing2D](../../graphicspath)
-* assemblea [Aspose.Drawing](../../../)
+* struct [PointF](../../../system.drawing/pointf/)
+* class [GraphicsPath](../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

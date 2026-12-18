@@ -1,14 +1,14 @@
 ---
-title: SetClip
-second_title: Aspose.Drawing per .NET API Reference
-description: Imposta larea di ritaglio di questoGraphicssystem.drawing/graphics alla proprietà Clip delloggetto specificatoGraphicssystem.drawing/graphics
+title: "Graphics.SetClip"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Graphics. Imposta la regione di ritaglio di questo Graphics sulla proprietà Clip del Graphics specificato."
 type: docs
 weight: 710
 url: /it/net/system.drawing/graphics/setclip/
 ---
 ## SetClip(Graphics) {#setclip_2}
 
-Imposta l'area di ritaglio di questo[`Graphics`](../../graphics) alla proprietà Clip dell'oggetto specificato[`Graphics`](../../graphics)
+Imposta la regione di ritaglio di questo [`Graphics`](../) sulla proprietà Clip del [`Graphics`](../) specificato.
 
 ```csharp
 public void SetClip(Graphics g)
@@ -16,19 +16,19 @@ public void SetClip(Graphics g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| g | Graphics | Il[`Graphics`](../../graphics) - per originare la proprietà Clip. |
+| g | Graphics | Il [`Graphics`](../) - per ottenere la proprietà Clip. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Graphics, CombineMode) {#setclip_3}
 
-Imposta l'area di ritaglio di questo[`Graphics`](../../graphics) al risultato dell'operazione di combinazione specificata della regione di clip corrente e della proprietà Clip di quella specificata[`Graphics`](../../graphics) .
+Imposta la regione di ritaglio di questo [`Graphics`](../) sul risultato dell'operazione di combinazione specificata tra la regione di ritaglio corrente e la proprietà Clip del [`Graphics`](../) specificato.
 
 ```csharp
 public void SetClip(Graphics g, CombineMode combineMode)
@@ -36,21 +36,21 @@ public void SetClip(Graphics g, CombineMode combineMode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| g | Graphics | Il[`Graphics`](../../graphics) che specifica la regione della clip da combinare. |
-| combineMode | CombineMode | Il membro del[`CombineMode`](../../../system.drawing.drawing2d/combinemode) enumerazione che specifica l'operazione di combinazione da utilizzare. |
+| g | Graphics | Il [`Graphics`](../) che specifica la regione di ritaglio da combinare. |
+| combineMode | CombineMode | Il membro dell'enumerazione [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) che specifica l'operazione di combinazione da utilizzare. |
 
-### Guarda anche
+### Vedi anche
 
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle) {#setclip_4}
 
-Imposta l'area di ritaglio di questo[`Graphics`](../../graphics) al risultato dell'operazione specificata che unisce la regione di clip corrente e il rettangolo specificato da a[`Rectangle`](../../rectangle) struttura.
+Imposta la regione di ritaglio di questo [`Graphics`](../) sul risultato dell'operazione specificata che combina la regione di ritaglio corrente e il rettangolo specificato da una struttura [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect)
@@ -58,20 +58,20 @@ public void SetClip(Rectangle rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | Rectangle | Il[`Rectangle`](../../rectangle) struttura da combinare. |
+| rect | Rectangle | La struttura [`Rectangle`](../../rectangle/) da combinare. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [Rectangle](../../rectangle)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Rectangle, CombineMode) {#setclip_5}
 
-Imposta l'area di ritaglio di questo[`Graphics`](../../graphics) al risultato dell'operazione specificata che unisce la regione di clip corrente e il rettangolo specificato da a[`Rectangle`](../../rectangle) struttura.
+Imposta la regione di ritaglio di questo [`Graphics`](../) sul risultato dell'operazione specificata che combina la regione di ritaglio corrente e il rettangolo specificato da una struttura [`Rectangle`](../../rectangle/).
 
 ```csharp
 public void SetClip(Rectangle rect, CombineMode combineMode)
@@ -79,22 +79,22 @@ public void SetClip(Rectangle rect, CombineMode combineMode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | Rectangle | Il[`Rectangle`](../../rectangle) struttura da combinare. |
-| combineMode | CombineMode | Il membro del[`CombineMode`](../../../system.drawing.drawing2d/combinemode) enumerazione che specifica l'operazione di combinazione da utilizzare. |
+| rect | Rectangle | La struttura [`Rectangle`](../../rectangle/) da combinare. |
+| combineMode | CombineMode | Il membro dell'enumerazione [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) che specifica l'operazione di combinazione da utilizzare. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [Rectangle](../../rectangle)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [Rectangle](../../rectangle/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF) {#setclip_6}
 
-Imposta l'area di ritaglio di questo[`Graphics`](../../graphics) al risultato dell'operazione specificata che unisce la regione di clip corrente e il rettangolo specificato da a[`RectangleF`](../../rectanglef) struttura.
+Imposta la regione di ritaglio di questo [`Graphics`](../) sul risultato dell'operazione specificata che combina la regione di ritaglio corrente e il rettangolo specificato da una struttura [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect)
@@ -102,20 +102,20 @@ public void SetClip(RectangleF rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | RectangleF | Il[`RectangleF`](../../rectanglef) struttura da combinare. |
+| rect | RectangleF | La struttura [`RectangleF`](../../rectanglef/) da combinare. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [RectangleF](../../rectanglef)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(RectangleF, CombineMode) {#setclip_7}
 
-Imposta l'area di ritaglio di questo[`Graphics`](../../graphics) al risultato dell'operazione specificata che unisce la regione di clip corrente e il rettangolo specificato da a[`RectangleF`](../../rectanglef) struttura.
+Imposta la regione di ritaglio di questo [`Graphics`](../) sul risultato dell'operazione specificata che combina la regione di ritaglio corrente e il rettangolo specificato da una struttura [`RectangleF`](../../rectanglef/).
 
 ```csharp
 public void SetClip(RectangleF rect, CombineMode combineMode)
@@ -123,22 +123,22 @@ public void SetClip(RectangleF rect, CombineMode combineMode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | RectangleF | Il[`Rectangle`](../../rectangle) struttura da combinare. |
-| combineMode | CombineMode | La modalità combinata. |
+| rect | RectangleF | La struttura [`Rectangle`](../../rectangle/) da combinare. |
+| combineMode | CombineMode | La modalità di combinazione. |
 
-### Guarda anche
+### Vedi anche
 
-* struct [RectangleF](../../rectanglef)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* struct [RectangleF](../../rectanglef/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath) {#setclip}
 
-Imposta l'area di ritaglio di questo[`Graphics`](../../graphics) allo specificato[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) .
+Imposta la regione di ritaglio di questo [`Graphics`](../) sul [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) specificato.
 
 ```csharp
 public void SetClip(GraphicsPath path)
@@ -146,20 +146,20 @@ public void SetClip(GraphicsPath path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | GraphicsPath | Il[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) che rappresenta la nuova regione di clip. |
+| path | GraphicsPath | Il [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) che rappresenta la nuova regione di ritaglio. |
 
-### Guarda anche
+### Vedi anche
 
-* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(GraphicsPath, CombineMode) {#setclip_1}
 
-Imposta l'area di ritaglio di questo[`Graphics`](../../graphics) al risultato dell'operazione specificata che combina la regione di clip corrente e quella specificata[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) .
+Imposta la regione di ritaglio di questo [`Graphics`](../) sul risultato dell'operazione specificata che combina la regione di ritaglio corrente e il [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) specificato.
 
 ```csharp
 public void SetClip(GraphicsPath path, CombineMode combineMode)
@@ -167,22 +167,22 @@ public void SetClip(GraphicsPath path, CombineMode combineMode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | GraphicsPath | Il[`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath) combinare.. |
-| combineMode | CombineMode | Il membro del[`CombineMode`](../../../system.drawing.drawing2d/combinemode) enumerazione che specifica l'operazione di combinazione da utilizzare.. |
+| path | GraphicsPath | Il [`GraphicsPath`](../../../system.drawing.drawing2d/graphicspath/) da combinare. |
+| combineMode | CombineMode | Il membro dell'enumerazione [`CombineMode`](../../../system.drawing.drawing2d/combinemode/) che specifica l'operazione di combinazione da utilizzare. |
 
-### Guarda anche
+### Vedi anche
 
-* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetClip(Region, CombineMode) {#setclip_8}
 
-Imposta l'area di ritaglio di questoGraphicsal risultato dell'operazione specificata che combina la regione di clip corrente e quella specificataRegion .
+Imposta la regione di ritaglio di questo Graphics al risultato dell'operazione specificata che combina la regione di ritaglio corrente e la Region specificata.
 
 ```csharp
 public void SetClip(Region region, CombineMode combineMode)
@@ -190,15 +190,15 @@ public void SetClip(Region region, CombineMode combineMode)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| region | Region | Region combinare. |
-| combineMode | CombineMode | Membro dalCombineMode enumerazione che specifica l'operazione di combinazione da utilizzare. |
+| region | Region | Regione da combinare. |
+| combineMode | CombineMode | Membro dell'enumerazione CombineMode che specifica l'operazione di combinazione da utilizzare. |
 
-### Guarda anche
+### Vedi anche
 
-* class [Region](../../region)
-* enum [CombineMode](../../../system.drawing.drawing2d/combinemode)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [Region](../../region/)
+* enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader
-second_title: Aspose.Drawing per .NET API Reference
-description: Contiene gli attributi di un associatoMetafile . Non ereditabile.
+title: "Classe MetafileHeader"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Classe System.Drawing.Imaging.MetafileHeader. Contiene gli attributi di un Metafile associato. Non ereditabile"
 type: docs
-weight: 820
+weight: 810
 url: /it/net/system.drawing.imaging/metafileheader/
 ---
 ## MetafileHeader class
 
-Contiene gli attributi di un associatoMetafile . Non ereditabile.
+Contiene gli attributi di un Metafile associato. Non ereditabile.
 
 ```csharp
 public sealed class MetafileHeader
@@ -18,33 +18,33 @@ public sealed class MetafileHeader
 
 | Nome | Descrizione |
 | --- | --- |
-| [Bounds](../../system.drawing.imaging/metafileheader/bounds) { get; } | Ottiene a[`Rectangle`](../../system.drawing/rectangle) che delimita l'associato[`Metafile`](../metafile) . |
-| [DpiX](../../system.drawing.imaging/metafileheader/dpix) { get; } | Ottiene la risoluzione orizzontale, in punti per pollice, dell'associato[`Metafile`](../metafile) . |
-| [DpiY](../../system.drawing.imaging/metafileheader/dpiy) { get; } | Ottiene la risoluzione verticale, in punti per pollice, dell'associato[`Metafile`](../metafile) . |
-| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize) { get; } | Ottiene la dimensione, in byte, del metafile avanzato più il file di intestazione. |
-| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix) { get; } | Ottiene la risoluzione orizzontale logica, in punti per pollice, dell'associato[`Metafile`](../metafile) . |
-| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy) { get; } | Ottiene la risoluzione verticale logica, in punti per pollice, dell'associato[`Metafile`](../metafile) . |
-| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize) { get; } | Ottiene la dimensione, in byte, dell'associato[`Metafile`](../metafile) . |
-| [Type](../../system.drawing.imaging/metafileheader/type) { get; } | Ottiene il tipo dell'associato[`Metafile`](../metafile) |
-| [Version](../../system.drawing.imaging/metafileheader/version) { get; } | Ottiene il numero di versione dell'associato[`Metafile`](../metafile) . |
-| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader) { get; } | Ottiene il file di intestazione del metafile di Windows (WMF) per l'associato[`Metafile`](../metafile) . |
+| [Bounds](../../system.drawing.imaging/metafileheader/bounds/) { get; } | Ottiene un [`Rectangle`](../../system.drawing/rectangle/) che delimita il [`Metafile`](../metafile/) associato. |
+| [DpiX](../../system.drawing.imaging/metafileheader/dpix/) { get; } | Ottiene la risoluzione orizzontale, in punti per pollice, del [`Metafile`](../metafile/) associato. |
+| [DpiY](../../system.drawing.imaging/metafileheader/dpiy/) { get; } | Ottiene la risoluzione verticale, in punti per pollice, del [`Metafile`](../metafile/) associato. |
+| [EmfPlusHeaderSize](../../system.drawing.imaging/metafileheader/emfplusheadersize/) { get; } | Ottiene la dimensione, in byte, del metafile avanzato più il file di intestazione. |
+| [LogicalDpiX](../../system.drawing.imaging/metafileheader/logicaldpix/) { get; } | Ottiene la risoluzione orizzontale logica, in punti per pollice, del [`Metafile`](../metafile/) associato. |
+| [LogicalDpiY](../../system.drawing.imaging/metafileheader/logicaldpiy/) { get; } | Ottiene la risoluzione verticale logica, in punti per pollice, del [`Metafile`](../metafile/) associato. |
+| [MetafileSize](../../system.drawing.imaging/metafileheader/metafilesize/) { get; } | Ottiene la dimensione, in byte, del [`Metafile`](../metafile/) associato. |
+| [Type](../../system.drawing.imaging/metafileheader/type/) { get; } | Ottiene il tipo del [`Metafile`](../metafile/) associato |
+| [Version](../../system.drawing.imaging/metafileheader/version/) { get; } | Ottiene il numero di versione del [`Metafile`](../metafile/) associato. |
+| [WmfHeader](../../system.drawing.imaging/metafileheader/wmfheader/) { get; } | Ottiene il file di intestazione del Windows metafile (WMF) per il [`Metafile`](../metafile/) associato. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay)() | Restituisce un valore che indica se è associato[`Metafile`](../metafile) dipende dal dispositivo. |
-| [IsEmf](../../system.drawing.imaging/metafileheader/isemf)() | Restituisce un valore che indica se è associato[`Metafile`](../metafile) è nel formato di metafile avanzato di Windows. |
-| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus)() | Restituisce un valore che indica se è associato[`Metafile`](../metafile) è nel formato del metafile avanzato di Windows o nel formato plus del metafile avanzato di Windows. |
-| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus)() | Restituisce un valore che indica se è associato[`Metafile`](../metafile) è nel metafile avanzato di Windows più il formato. |
-| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual)() | Restituisce un valore che indica se è associato[`Metafile`](../metafile) è nel formato di metafile avanzato Dual . Questo formato supporta sia il formato avanzato che quello avanzato plus. |
-| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly)() | Restituisce un valore che indica se è associato[`Metafile`](../metafile) supporta solo il metafile avanzato di Windows più il formato. |
-| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf)() | Restituisce un valore che indica se è associato[`Metafile`](../metafile) è nel formato del metafile di Windows. |
-| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable)() | Restituisce un valore che indica se è associato[`Metafile`](../metafile)è nel formato del metafile posizionabile di Windows. |
+| [IsDisplay](../../system.drawing.imaging/metafileheader/isdisplay/)() | Restituisce un valore che indica se il [`Metafile`](../metafile/) associato è dipendente dal dispositivo. |
+| [IsEmf](../../system.drawing.imaging/metafileheader/isemf/)() | Restituisce un valore che indica se il [`Metafile`](../metafile/) associato è nel formato Windows enhanced metafile. |
+| [IsEmfOrEmfPlus](../../system.drawing.imaging/metafileheader/isemforemfplus/)() | Restituisce un valore che indica se il [`Metafile`](../metafile/) associato è nel formato Windows enhanced metafile o nel formato Windows enhanced metafile plus. |
+| [IsEmfPlus](../../system.drawing.imaging/metafileheader/isemfplus/)() | Restituisce un valore che indica se il [`Metafile`](../metafile/) associato è nel formato Windows enhanced metafile plus. |
+| [IsEmfPlusDual](../../system.drawing.imaging/metafileheader/isemfplusdual/)() | Restituisce un valore che indica se il [`Metafile`](../metafile/) associato è nel formato Dual enhanced metafile. Questo formato supporta sia il formato enhanced sia il formato enhanced plus. |
+| [IsEmfPlusOnly](../../system.drawing.imaging/metafileheader/isemfplusonly/)() | Restituisce un valore che indica se il [`Metafile`](../metafile/) associato supporta solo il formato Windows enhanced metafile plus. |
+| [IsWmf](../../system.drawing.imaging/metafileheader/iswmf/)() | Restituisce un valore che indica se il [`Metafile`](../metafile/) associato è nel formato Windows metafile. |
+| [IsWmfPlaceable](../../system.drawing.imaging/metafileheader/iswmfplaceable/)() | Restituisce un valore che indica se il [`Metafile`](../metafile/) associato è nel formato Windows placeable metafile. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [System.Drawing.Imaging](../../system.drawing.imaging)
-* assemblea [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

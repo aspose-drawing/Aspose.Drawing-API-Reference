@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap
-second_title: Aspose.Drawing per .NET API Reference
-description: Inizializza una nuova istanza diCustomLineCapsystem.drawing.drawing2d/customlinecap classe con il contorno e il riempimento specificati.
+title: "CustomLineCap.CustomLineCap"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Costruttore CustomLineCap. Inizializza una nuova istanza della classe CustomLineCap con il contorno e il riempimento specificati."
 type: docs
 weight: 10
 url: /it/net/system.drawing.drawing2d/customlinecap/customlinecap/
 ---
 ## CustomLineCap(GraphicsPath, GraphicsPath) {#constructor}
 
-Inizializza una nuova istanza di[`CustomLineCap`](../../customlinecap) classe con il contorno e il riempimento specificati.
+Inizializza una nuova istanza della classe [`CustomLineCap`](../) con il contorno e il riempimento specificati.
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath)
@@ -16,21 +16,21 @@ public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fillPath | GraphicsPath | UNGraphicsPath oggetto che definisce il riempimento per il tappo personalizzato. |
-| strokePath | GraphicsPath | UNGraphicsPath oggetto che definisce il contorno del tappo personalizzato. |
+| fillPath | GraphicsPath | Un oggetto GraphicsPath che definisce il riempimento per il cap personalizzato. |
+| strokePath | GraphicsPath | Un oggetto GraphicsPath che definisce il contorno del cap personalizzato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [GraphicsPath](../../graphicspath)
-* class [CustomLineCap](../../customlinecap)
-* spazio dei nomi [System.Drawing.Drawing2D](../../customlinecap)
-* assemblea [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* class [CustomLineCap](../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CustomLineCap(GraphicsPath, GraphicsPath, LineCap) {#constructor_1}
 
-Inizializza una nuova istanza di[`CustomLineCap`](../../customlinecap) classe dalla specifica esistenteLineCap enumerazione con il contorno e il riempimento specificati.
+Inizializza una nuova istanza della classe [`CustomLineCap`](../) a partire dall'enumerazione LineCap esistente specificata, con il contorno e il riempimento specificati.
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap baseCap)
@@ -38,23 +38,23 @@ public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap bas
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fillPath | GraphicsPath | UNGraphicsPath oggetto che definisce il riempimento per il tappo personalizzato. |
-| strokePath | GraphicsPath | UNGraphicsPath oggetto che definisce il contorno del tappo personalizzato. |
-| baseCap | LineCap | Il limite di linea da cui creare il limite personalizzato. |
+| fillPath | GraphicsPath | Un oggetto GraphicsPath che definisce il riempimento per il cap personalizzato. |
+| strokePath | GraphicsPath | Un oggetto GraphicsPath che definisce il contorno del cap personalizzato. |
+| baseCap | LineCap | Il cap di linea da cui creare il cap personalizzato. |
 
-### Guarda anche
+### Vedi anche
 
-* class [GraphicsPath](../../graphicspath)
-* enum [LineCap](../../linecap)
-* class [CustomLineCap](../../customlinecap)
-* spazio dei nomi [System.Drawing.Drawing2D](../../customlinecap)
-* assemblea [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* enum [LineCap](../../linecap/)
+* class [CustomLineCap](../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CustomLineCap(GraphicsPath, GraphicsPath, LineCap, float) {#constructor_2}
 
-Inizializza una nuova istanza di[`CustomLineCap`](../../customlinecap) classe dalla specifica esistenteLineCap enumerazione con il contorno, il riempimento e l'inset specificati.
+Inizializza una nuova istanza della classe [`CustomLineCap`](../) a partire dall'enumerazione LineCap esistente specificata, con il contorno, il riempimento e l'inserimento specificati.
 
 ```csharp
 public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap baseCap, 
@@ -63,17 +63,17 @@ public CustomLineCap(GraphicsPath fillPath, GraphicsPath strokePath, LineCap bas
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fillPath | GraphicsPath | UNGraphicsPath oggetto che definisce il riempimento per il tappo personalizzato. |
-| strokePath | GraphicsPath | UNGraphicsPath oggetto che definisce il contorno del tappo personalizzato. |
-| baseCap | LineCap | Il limite di linea da cui creare il limite personalizzato. |
-| baseInset | Single | La distanza tra il cappuccio e la linea. |
+| fillPath | GraphicsPath | Un oggetto GraphicsPath che definisce il riempimento per il cap personalizzato. |
+| strokePath | GraphicsPath | Un oggetto GraphicsPath che definisce il contorno del cap personalizzato. |
+| baseCap | LineCap | Il cap di linea da cui creare il cap personalizzato. |
+| baseInset | Single | La distanza tra il cap e la linea. |
 
-### Guarda anche
+### Vedi anche
 
-* class [GraphicsPath](../../graphicspath)
-* enum [LineCap](../../linecap)
-* class [CustomLineCap](../../customlinecap)
-* spazio dei nomi [System.Drawing.Drawing2D](../../customlinecap)
-* assemblea [Aspose.Drawing](../../../)
+* class [GraphicsPath](../../graphicspath/)
+* enum [LineCap](../../linecap/)
+* class [CustomLineCap](../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+

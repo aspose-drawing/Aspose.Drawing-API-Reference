@@ -1,14 +1,14 @@
 ---
-title: BeginContainer
-second_title: Aspose.Drawing per .NET API Reference
-description: Salva un contenitore grafico con lo stato corrente di questoGraphics e apre e utilizza un nuovo contenitore grafico.
+title: "Graphics.BeginContainer"
+second_title: "Riferimento API di Aspose.Drawing per .NET"
+description: "Metodo Graphics. Salva un contenitore grafico con lo stato corrente di questo Graphics e apre e utilizza un nuovo contenitore grafico"
 type: docs
 weight: 220
 url: /it/net/system.drawing/graphics/begincontainer/
 ---
 ## BeginContainer() {#begincontainer}
 
-Salva un contenitore grafico con lo stato corrente di questoGraphics e apre e utilizza un nuovo contenitore grafico.
+Salva un contenitore grafico con lo stato corrente di questo Graphics e apre e utilizza un nuovo contenitore grafico.
 
 ```csharp
 public GraphicsContainer BeginContainer()
@@ -16,20 +16,20 @@ public GraphicsContainer BeginContainer()
 
 ### Valore di ritorno
 
-Questo metodo restituisce aGraphicsContainer che rappresenta lo stato di questoGraphics al momento della chiamata al metodo.
+Questo metodo restituisce un GraphicsContainer che rappresenta lo stato di questo Graphics al momento della chiamata del metodo.
 
-### Guarda anche
+### Vedi anche
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(Rectangle, Rectangle, GraphicsUnit) {#begincontainer_1}
 
-Salva un contenitore grafico con lo stato corrente di questoGraphics e apre e usa un nuovo contenitore grafico con la trasformazione di scala specificata.
+Salva un contenitore grafico con lo stato corrente di questo Graphics e apre e utilizza un nuovo contenitore grafico con la trasformazione di scala specificata.
 
 ```csharp
 public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, GraphicsUnit unit)
@@ -37,28 +37,28 @@ public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, Gr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dstrect | Rectangle | Rectangle struttura che, insieme al parametro srcrect, specifica una trasformazione di scala per il contenitore. |
-| srcrect | Rectangle | Rectangle struttura che, insieme al parametro dstrect, specifica una trasformazione di scala per il contenitore. |
-| unit | GraphicsUnit | Membro delGraphicsUnit enumerazione che specifica l'unità di misura per il contenitore. |
+| dstrect | Rectangle | Struttura Rectangle che, insieme al parametro srcrect, specifica una trasformazione di scala per il contenitore. |
+| srcrect | Rectangle | Struttura Rectangle che, insieme al parametro dstrect, specifica una trasformazione di scala per il contenitore. |
+| unit | GraphicsUnit | Membro dell'enumerazione GraphicsUnit che specifica l'unità di misura per il contenitore. |
 
 ### Valore di ritorno
 
-Questo metodo restituisce aGraphicsContainer che rappresenta lo stato di questoGraphics al momento della chiamata al metodo.
+Questo metodo restituisce un GraphicsContainer che rappresenta lo stato di questo Graphics al momento della chiamata del metodo.
 
-### Guarda anche
+### Vedi anche
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* struct [Rectangle](../../rectangle)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* struct [Rectangle](../../rectangle/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(RectangleF, RectangleF, GraphicsUnit) {#begincontainer_2}
 
-Salva un contenitore grafico con lo stato corrente di questoGraphics e apre e usa un nuovo contenitore grafico con la trasformazione di scala specificata.
+Salva un contenitore grafico con lo stato corrente di questo Graphics e apre e utilizza un nuovo contenitore grafico con la trasformazione di scala specificata.
 
 ```csharp
 public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, GraphicsUnit unit)
@@ -66,21 +66,21 @@ public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dstrect | RectangleF | RectangleF struttura che, insieme al parametro srcrect, specifica una trasformazione di scala per il contenitore. |
-| srcrect | RectangleF | RectangleF struttura che, insieme al parametro dstrect, specifica una trasformazione di scala per il contenitore. |
-| unit | GraphicsUnit | Membro delGraphicsUnit enumerazione che specifica l'unità di misura per il contenitore. |
+| dstrect | RectangleF | Struttura RectangleF che, insieme al parametro srcrect, specifica una trasformazione di scala per il contenitore. |
+| srcrect | RectangleF | Struttura RectangleF che, insieme al parametro dstrect, specifica una trasformazione di scala per il contenitore. |
+| unit | GraphicsUnit | Membro dell'enumerazione GraphicsUnit che specifica l'unità di misura per il contenitore. |
 
 ### Valore di ritorno
 
-Questo metodo restituisce aGraphicsContainer che rappresenta lo stato di questoGraphics al momento della chiamata al metodo.
+Questo metodo restituisce un GraphicsContainer che rappresenta lo stato di questo Graphics al momento della chiamata del metodo.
 
-### Guarda anche
+### Vedi anche
 
-* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer)
-* struct [RectangleF](../../rectanglef)
-* enum [GraphicsUnit](../../graphicsunit)
-* class [Graphics](../../graphics)
-* spazio dei nomi [System.Drawing](../../graphics)
-* assemblea [Aspose.Drawing](../../../)
+* class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
+* struct [RectangleF](../../rectanglef/)
+* enum [GraphicsUnit](../../graphicsunit/)
+* class [Graphics](../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Drawing.dll -->
+
