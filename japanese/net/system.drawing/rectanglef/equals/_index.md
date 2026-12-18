@@ -1,55 +1,55 @@
 ---
-title: RectangleF.Equals
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF 方法. 指定されたObjectこのインスタンスと等しい.
+title: "RectangleF.Equals"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF メソッド。指定された Object がこのインスタンスと等しいかどうかを判定します。"
 type: docs
 weight: 190
 url: /ja/net/system.drawing/rectanglef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-指定されたObject、このインスタンスと等しい.
+指定された Object がこのインスタンスと等しいかどうかを判断します。
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| obj | Object | のObjectこのインスタンスと比較します。 |
+| obj | Object | このインスタンスと比較する Object。 |
 
 ### 戻り値
 
-`真実`指定された場合Objectこのインスタンスと同じです。さもないと、`間違い`.
+`true` は、指定された Object がこのインスタンスと等しい場合を示し、そうでない場合は `false` です。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(RectangleF) {#equals}
 
-他の[`RectangleF`](../)構造体はこれと同じ位置とサイズを持っています[`RectangleF`](../)構造体.
+他の [`RectangleF`](../) 構造体がこの [`RectangleF`](../) 構造体と同じ位置とサイズを持つかどうかをテストします。
 
 ```csharp
 public bool Equals(RectangleF other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| other | RectangleF | テストする他の長方形 |
+| other | RectangleF | テストする他の矩形 |
 
 ### 戻り値
 
-このメソッドは`真実`その他の場合[`RectangleF`](../)構造体とその X、Y、Width、および Height プロパティは、この構造体の対応するプロパティと同じです[`RectangleF`](../)構造;さもないと、`間違い`.
+このメソッドは、他の [`RectangleF`](../) 構造体とその X、Y、Width、Height プロパティがこの [`RectangleF`](../) 構造体の対応するプロパティと等しい場合に `true` を返し、そうでない場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

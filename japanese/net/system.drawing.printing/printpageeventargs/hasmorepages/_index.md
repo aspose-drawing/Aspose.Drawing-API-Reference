@@ -1,14 +1,14 @@
 ---
-title: PrintPageEventArgs.HasMorePages
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrintPageEventArgs 財産. 追加のページを印刷するかどうかを示す値を取得または設定します.
+title: "PrintPageEventArgs.HasMorePages"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrintPageEventArgs プロパティ。追加のページを印刷すべきかどうかを示す値を取得または設定します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing.printing/printpageeventargs/hasmorepages/
 ---
 ## PrintPageEventArgs.HasMorePages property
 
-追加のページを印刷するかどうかを示す値を取得または設定します.
+追加ページを印刷するかどうかを示す値を取得または設定します。
 
 ```csharp
 public bool HasMorePages { get; set; }
@@ -16,12 +16,12 @@ public bool HasMorePages { get; set; }
 
 ### 戻り値
 
-`真実`追加のページを印刷する必要がある場合。それ以外の場合は false。デフォルトは`間違い`.
+`true` 追加のページを印刷すべき場合は true、そうでなければ false。デフォルトは `false` です。
 
-### 関連項目
+### 参照
 
 * class [PrintPageEventArgs](../)
-* 名前空間 [System.Drawing.Printing](../../printpageeventargs/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

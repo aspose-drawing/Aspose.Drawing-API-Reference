@@ -1,170 +1,170 @@
 ---
-title: Graphics.DrawString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. 指定されたテキスト文字列を指定された長方形内に指定された色で描画しますBrush とFont指定された書式設定属性を使用するオブジェクトStringFormat.
+title: "Graphics.DrawString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。指定された Brush と Font オブジェクトを使用し、指定された StringFormat の書式属性を用いて、指定された矩形内に指定されたテキスト文字列を描画します。"
 type: docs
 weight: 440
 url: /ja/net/system.drawing/graphics/drawstring/
 ---
 ## DrawString(string, Font, Brush, RectangleF) {#drawstring_4}
 
-指定されたテキスト文字列を、指定された長方形内に指定された色で描画します。Brush とFont指定された書式設定属性を使用するオブジェクトStringFormat.
+指定された StringFormat の書式属性を使用して、指定された Brush と Font オブジェクトで、指定された矩形内に指定されたテキスト文字列を描画します。
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | s | String | 描画する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| brush | Brush | Brush描画されるテキストの色とテクスチャを決定します。 |
-| layoutRectangle | RectangleF | RectangleF描画されたテキストに適用される描画された text の場所を指定する構造体。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| ブラシ | Brush | 描画されたテキストの色とテクスチャを決定する Brush。 |
+| layoutRectangle | RectangleF | 描画されたテキストの位置を指定する RectangleF 構造体。 |
 
-### 関連項目
+### 参照
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF) {#drawstring_2}
 
-指定した位置に指定した文字列を指定した文字列で描画します。Brush とFontオブジェクト.
+指定された Brush と Font オブジェクトを使用して、指定された位置に指定されたテキスト文字列を描画します。
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | s | String | 描画する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| brush | Brush | Brush描画されるテキストの色とテクスチャを決定します。 |
-| point | PointF | PointF描画されるテキストの左上隅を指定する構造体。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| ブラシ | Brush | 描画されたテキストの色とテクスチャを決定する Brush。 |
+| 点 | PointF | 描画されたテキストの左上隅を指定する PointF 構造体。 |
 
-### 関連項目
+### 参照
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, PointF, StringFormat) {#drawstring_3}
 
-指定した位置に指定した文字列を指定した文字列で描画します。Brushand Font指定された書式設定属性を使用するオブジェクトStringFormat.
+指定された StringFormat の書式属性を使用して、指定された Brush と Font オブジェクトで、指定された位置に指定されたテキスト文字列を描画します。
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, PointF point, StringFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | s | String | 描画する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| brush | Brush | Brush描画されるテキストの色とテクスチャを決定します。 |
-| point | PointF | PointF描画されるテキストの左上隅を指定する構造体。 |
-| format | StringFormat | StringFormatこれは、描画されたテキストに適用される行間や配置などの書式属性 を指定します。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| ブラシ | Brush | 描画されたテキストの色とテクスチャを決定する Brush。 |
+| 点 | PointF | 描画されたテキストの左上隅を指定する PointF 構造体。 |
+| format | StringFormat | 描画されたテキストに適用される行間や配置などの書式属性を指定する StringFormat。 |
 
-### 関連項目
+### 参照
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * struct [PointF](../../pointf/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float, StringFormat) {#drawstring_1}
 
-指定した位置に指定した文字列を指定した文字列で描画します。Brushand Font指定された書式設定属性を使用するオブジェクトStringFormat.
+指定された StringFormat の書式属性を使用して、指定された Brush と Font オブジェクトで、指定された位置に指定されたテキスト文字列を描画します。
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y, StringFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | s | String | 描画する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| brush | Brush | Brush描画されるテキストの色とテクスチャを決定します。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| ブラシ | Brush | 描画されたテキストの色とテクスチャを決定する Brush。 |
 | x | Single | 描画されたテキストの左上隅の x 座標。 |
-| y | Single | 描画されたテキストの左上隅の y 座標。 |
-| format | StringFormat | StringFormatこれは、描画されたテキストに適用される行間や配置などの書式属性 を指定します。 |
+| y | Single | 描画されたテキストの左上隅の y 座標です。 |
+| format | StringFormat | 描画されたテキストに適用される行間や配置などの書式属性を指定する StringFormat。 |
 
-### 関連項目
+### 参照
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, float, float) {#drawstring}
 
-指定した位置に指定した文字列を指定した文字列で描画します。BrushとFontオブジェクト.
+指定された Brush と Font オブジェクトを使用して、指定された位置に指定されたテキスト文字列を描画します。
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, float x, float y)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | s | String | 描画する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| brush | Brush | Brush描画されるテキストの色とテクスチャを決定します。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| ブラシ | Brush | 描画されたテキストの色とテクスチャを決定する Brush。 |
 | x | Single | 描画されたテキストの左上隅の x 座標。 |
-| y | Single | 描画されたテキストの左上隅の y 座標。 |
+| y | Single | 描画されたテキストの左上隅の y 座標です。 |
 
-### 関連項目
+### 参照
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawString(string, Font, Brush, RectangleF, StringFormat) {#drawstring_5}
 
-指定されたテキスト文字列を、指定された長方形内に指定された色で描画します。Brush とFont指定された書式設定属性を使用するオブジェクトStringFormat.
+指定された StringFormat の書式属性を使用して、指定された Brush と Font オブジェクトで、指定された矩形内に指定されたテキスト文字列を描画します。
 
 ```csharp
 public void DrawString(string s, Font font, Brush brush, RectangleF layoutRectangle, 
     StringFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | s | String | 描画する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| brush | Brush | Brush描画されるテキストの色とテクスチャを決定します。 |
-| layoutRectangle | RectangleF | RectangleF描画されるテキストの位置を指定する構造体。 |
-| format | StringFormat | StringFormatこれは、描画されたテキストに適用される行間隔や配置などの書式設定属性を指定します 。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| ブラシ | Brush | 描画されたテキストの色とテクスチャを決定する Brush。 |
+| layoutRectangle | RectangleF | 描画されたテキストの位置を指定する RectangleF 構造体です。 |
+| format | StringFormat | 描画されたテキストに適用される行間や配置などの書式属性を指定する StringFormat。 |
 
-### 関連項目
+### 参照
 
 * class [Font](../../font/)
 * class [Brush](../../brush/)
 * struct [RectangleF](../../rectanglef/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

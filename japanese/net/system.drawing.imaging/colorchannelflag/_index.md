@@ -1,14 +1,14 @@
 ---
-title: Enum ColorChannelFlag
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Imaging.ColorChannelFlag 列挙. CMYK シアンマゼンタイエローブラック 色空間の個々のチャネルを指定します この列挙はSetOutputChannelメソッド.
+title: "列挙体 ColorChannelFlag"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Imaging.ColorChannelFlag 列挙体。CMYK（シアン、マゼンタ、イエロー、ブラック）カラースペースの個々のチャンネルを指定します。この列挙体は SetOutputChannel メソッドで使用されます。"
 type: docs
-weight: 620
+weight: 610
 url: /ja/net/system.drawing.imaging/colorchannelflag/
 ---
 ## ColorChannelFlag enumeration
 
-CMYK (シアン、マゼンタ、イエロー、ブラック) 色空間の個々のチャネルを指定します。 この列挙は、[`SetOutputChannel`](../imageattributes/setoutputchannel/)メソッド.
+CMYK（シアン、マゼンタ、イエロー、ブラック）カラースペースの個々のチャンネルを指定します。この列挙体は [`SetOutputChannel`](../imageattributes/setoutputchannel/) メソッドで使用されます。
 
 ```csharp
 public enum ColorChannelFlag
@@ -16,17 +16,17 @@ public enum ColorChannelFlag
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| ColorChannelC | `0` | シアン カラー チャネル。 |
-| ColorChannelM | `1` | マゼンタ カラー チャネル。 |
-| ColorChannelY | `2` | 黄色のチャネル。 |
-| ColorChannelK | `3` | 黒色チャンネル。 |
-| ColorChannelLast | `4` | 最後に選択したチャンネルを使用する必要があります. |
+| ColorChannelC | `0` | シアン カラーチャンネルです。 |
+| ColorChannelM | `1` | マゼンタ カラーチャンネルです。 |
+| ColorChannelY | `2` | イエロー カラーチャンネルです。 |
+| ColorChannelK | `3` | ブラック カラーチャンネルです。 |
+| ColorChannelLast | `4` | 最後に選択されたチャンネルを使用する必要があります。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

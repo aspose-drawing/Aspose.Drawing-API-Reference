@@ -1,51 +1,51 @@
 ---
-title: LinearGradientBrush.TranslateTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: LinearGradientBrush 方法. 指定された次元でローカル ジオメトリック トランスフォームを変換します このメソッドはトランスフォームの前に変換を追加します
+title: "LinearGradientBrush.TranslateTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "LinearGradientBrush メソッド。指定された寸法だけローカル幾何変換を平行移動させます。このメソッドは平行移動を変換の先頭に追加します。"
 type: docs
 weight: 160
 url: /ja/net/system.drawing.drawing2d/lineargradientbrush/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-指定された次元でローカル ジオメトリック トランスフォームを変換します。 このメソッドはトランスフォームの前に変換を追加します。
+ローカル幾何変換を指定された寸法だけ平行移動します。このメソッドは平行移動を変換に前置します。
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dx | Single | x の平行移動の値。 |
-| dy | Single | y の平行移動の値。 |
+| dx | Single | x 軸の平行移動の値です。 |
+| dy | Single | y 軸の平行移動の値です。 |
 
-### 関連項目
+### 参照
 
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-指定された順序で、指定された次元でローカル ジオメトリック トランスフォームを変換します。
+ローカル幾何変換を指定された順序で指定された寸法だけ平行移動します。
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dx | Single | x の平行移動の値。 |
-| dy | Single | y の平行移動の値。 |
-| order | MatrixOrder | 翻訳を適用する順序 (先頭または末尾)。 |
+| dx | Single | x 軸の平行移動の値です。 |
+| dy | Single | y 軸の平行移動の値です。 |
+| order | MatrixOrder | 平行移動を適用する順序（先頭に追加または末尾に追加）です。 |
 
-### 関連項目
+### 参照
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

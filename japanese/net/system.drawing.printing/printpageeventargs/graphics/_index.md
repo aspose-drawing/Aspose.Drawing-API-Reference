@@ -1,14 +1,14 @@
 ---
-title: PrintPageEventArgs.Graphics
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrintPageEventArgs 財産. を取得しますGraphicsページの描画に使用されます
+title: "PrintPageEventArgs.Graphics"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrintPageEventArgs プロパティ。ページの描画に使用される Graphics を取得します"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.printing/printpageeventargs/graphics/
 ---
 ## PrintPageEventArgs.Graphics property
 
-を取得しますGraphicsページの描画に使用されます。
+ページを描画するために使用される Graphics を取得します。
 
 ```csharp
 public Graphics Graphics { get; }
@@ -16,13 +16,13 @@ public Graphics Graphics { get; }
 
 ### 戻り値
 
-Graphicsページの描画に使用されます。
+ページの描画に使用される Graphics。
 
-### 関連項目
+### 参照
 
 * class [Graphics](../../../system.drawing/graphics/)
 * class [PrintPageEventArgs](../)
-* 名前空間 [System.Drawing.Printing](../../printpageeventargs/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

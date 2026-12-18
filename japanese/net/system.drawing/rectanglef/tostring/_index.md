@@ -1,14 +1,14 @@
 ---
-title: RectangleF.ToString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF 方法. この属性を変換しますRectangle人間が読める文字列.
+title: "RectangleF.ToString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF メソッド。この Rectangle の属性を人間が読みやすい文字列に変換します"
 type: docs
 weight: 230
 url: /ja/net/system.drawing/rectanglef/tostring/
 ---
 ## RectangleF.ToString method
 
-この属性を変換します[`Rectangle`](../../rectangle/)人間が読める文字列.
+この [`Rectangle`](../../rectangle/) の属性を人間が読みやすい文字列に変換します。
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### 戻り値
 
-このメソッドは、このオブジェクトの人間が読める表現を返します..
+このメソッドはこのオブジェクトの人間が読みやすい表現を返します..
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

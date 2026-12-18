@@ -1,24 +1,24 @@
 ---
-title: SystemColors.InactiveCaption
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemColors 財産. を取得しますColor非アクティブなウィンドウのタイトル バーの背景色である構造
+title: "SystemColors.InactiveCaption"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemColors プロパティ。非アクティブ ウィンドウのタイトルバーの背景色である Color 構造体を取得します。"
 type: docs
 weight: 220
 url: /ja/net/system.drawing/systemcolors/inactivecaption/
 ---
 ## SystemColors.InactiveCaption property
 
-を取得しますColor非アクティブなウィンドウのタイトル バーの背景色である構造。
+取得する Color 構造体は、非アクティブ ウィンドウのタイトルバーの背景色です。
 
 ```csharp
 public static Color InactiveCaption { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* 名前空間 [System.Drawing](../../systemcolors/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,90 +1,90 @@
 ---
-title: Region.Exclude
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. これを更新しますRegion指定された と交差しない内部の部分のみを含むRectangleF構造体.
+title: "Region.Exclude"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。指定された RectangleF 構造体と交差しない内部領域のみを残すように、この Region を更新します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/region/exclude/
 ---
 ## Exclude(RectangleF) {#exclude_2}
 
-これを更新しますRegion指定された と交差しない内部の部分のみを含むRectangleF構造体.
+この Region を、指定された RectangleF 構造体と交差しない内部の部分のみを含むように更新します。
 
 ```csharp
 public void Exclude(RectangleF rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | のRectangleFこれから除外する構造Region. |
+| rect | RectangleF | この Region から除外する RectangleF 構造体です。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Rectangle) {#exclude_1}
 
-これを更新しますRegion指定された と交差しない内部の部分のみを含むRectangle構造体.
+この Region を、指定された Rectangle 構造体と交差しない内部の部分のみを含むように更新します。
 
 ```csharp
 public void Exclude(Rectangle rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | のRectangleこれから除外する構造Region. |
+| rect | Rectangle | この Region から除外する Rectangle 構造体です。 |
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(GraphicsPath) {#exclude}
 
-これを更新しますRegion指定された と交差しない内部の部分のみを含むGraphicsPath.
+この Region を更新し、内部のうち指定された GraphicsPath と交差しない部分だけを含めます。
 
 ```csharp
 public void Exclude(GraphicsPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| path | GraphicsPath | のGraphicsPathこれから除外するRegion. |
+| パス | GraphicsPath | この Region から除外する GraphicsPath です。 |
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Exclude(Region) {#exclude_3}
 
-これを更新しますRegion指定された と交差しない内部の部分のみを含むRegion.
+この Region を、指定された Region と交差しない内部の部分のみを含むように更新します。
 
 ```csharp
 public void Exclude(Region region)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| region | Region | のRegionこれから除外するRegion. |
+| 領域 | 領域 | この Region から除外する Region です。 |
 
-### 関連項目
+### 参照
 
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

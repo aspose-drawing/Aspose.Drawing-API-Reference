@@ -1,14 +1,14 @@
 ---
-title: Enum ColorMatrixFlag
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Imaging.ColorMatrixFlag 列挙. 色とグレースケールの調整 設定の影響を受ける画像と色の種類を指定しますImageAttributes.
+title: "列挙体 ColorMatrixFlag"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Imaging.ColorMatrixFlag 列挙体。ImageAttributes のカラーおよびグレースケール調整設定の影響を受ける画像とカラーのタイプを指定します。"
 type: docs
-weight: 650
+weight: 640
 url: /ja/net/system.drawing.imaging/colormatrixflag/
 ---
 ## ColorMatrixFlag enumeration
 
-色とグレースケールの調整 設定の影響を受ける画像と色の種類を指定します。ImageAttributes.
+ImageAttributes のカラーおよびグレースケール調整設定の影響を受ける画像と色のタイプを指定します。
 
 ```csharp
 public enum ColorMatrixFlag
@@ -16,15 +16,15 @@ public enum ColorMatrixFlag
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Default | `0` | 灰色の色合いを含むすべての色の値は、同じ色調整マトリックスによって調整されます. |
-| SkipGrays | `1` | すべての色が調整されますが、灰色の色合いは調整されません. 灰色の色合いは、赤、緑、青の成分が同じ値を持つ任意の色です. |
-| AltGrays | `2` | グレーの色合いのみが調整されます. |
+| Default | `0` | 灰色の色合いを含むすべてのカラー値が同じカラー調整マトリックスで調整されます。 |
+| SkipGrays | `1` | すべてのカラーは調整されますが、灰色の色合いは調整されません。灰色の色合いとは、赤・緑・青の各成分の値が同じである任意のカラーを指します。 |
+| AltGrays | `2` | 灰色の色合いのみが調整されます。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

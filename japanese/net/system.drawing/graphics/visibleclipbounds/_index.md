@@ -1,28 +1,28 @@
 ---
-title: Graphics.VisibleClipBounds
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. この可視クリッピング領域の境界矩形を取得しますGraphics.
+title: "Graphics.VisibleClipBounds"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。この Graphics の可視クリッピング領域の境界矩形を取得します。"
 type: docs
 weight: 200
 url: /ja/net/system.drawing/graphics/visibleclipbounds/
 ---
 ## Graphics.VisibleClipBounds property
 
-この可視クリッピング領域の境界矩形を取得しますGraphics.
+この Graphics の可視クリッピング領域の境界矩形を取得します。
 
 ```csharp
 public RectangleF VisibleClipBounds { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ARectangleFこの可視クリッピング領域の境界四角形を表す構造体Graphics.
+この Graphics の可視クリッピング領域の境界矩形を表す RectangleF 構造体です。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: InstalledFontCollection.InstalledFontCollection
-second_title: Aspose.Drawing for .NET API リファレンス
-description: InstalledFontCollection コンストラクタ. の新しいインスタンスを初期化しますInstalledFontCollectionclass.
+title: "InstalledFontCollection.InstalledFontCollection"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "InstalledFontCollection コンストラクタ。InstalledFontCollection クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.text/installedfontcollection/installedfontcollection/
 ---
 ## InstalledFontCollection constructor
 
-の新しいインスタンスを初期化しますInstalledFontCollectionclass.
+InstalledFontCollection クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InstalledFontCollection()
 ```
 
-### 関連項目
+### 参照
 
 * class [InstalledFontCollection](../)
-* 名前空間 [System.Drawing.Text](../../installedfontcollection/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../installedfontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

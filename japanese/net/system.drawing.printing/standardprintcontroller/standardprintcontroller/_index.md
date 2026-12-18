@@ -1,23 +1,23 @@
 ---
-title: StandardPrintController.StandardPrintController
-second_title: Aspose.Drawing for .NET API リファレンス
-description: StandardPrintController コンストラクタ. デフォルトのコンストラクター
+title: "StandardPrintController.StandardPrintController"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "StandardPrintController コンストラクタ。デフォルトコンストラクタ"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.printing/standardprintcontroller/standardprintcontroller/
 ---
 ## StandardPrintController constructor
 
-デフォルトのコンストラクター。
+デフォルト コンストラクタです。
 
 ```csharp
 public StandardPrintController()
 ```
 
-### 関連項目
+### 参照
 
 * class [StandardPrintController](../)
-* 名前空間 [System.Drawing.Printing](../../standardprintcontroller/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../standardprintcontroller/)
+* assembly [Aspose.Drawing](../../../)
 
 

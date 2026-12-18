@@ -1,32 +1,32 @@
 ---
-title: Region.IsInfinite
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. これがRegion指定された描画面に無限の内部があります.
+title: "Region.IsInfinite"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。指定された描画面上でこの Region が無限の内部を持つかどうかをテストします"
 type: docs
 weight: 120
 url: /ja/net/system.drawing/region/isinfinite/
 ---
 ## Region.IsInfinite method
 
-これがRegion指定された描画面に無限の内部があります.
+指定された描画面上でこの Region の内部が無限であるかどうかをテストします。
 
 ```csharp
 public bool IsInfinite(Graphics g)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| g | Graphics | あGraphics描画面を表します。 |
+| g | Graphics | 描画面を表す Graphics。 |
 
 ### 戻り値
 
-この内部の場合は trueRegion変換に関連付けられた が*g*適用されます。それ以外の場合は false。
+*g* に関連付けられた変換が適用されたときにこの Region の内部が無限である場合は true、そうでなければ false。
 
-### 関連項目
+### 参照
 
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

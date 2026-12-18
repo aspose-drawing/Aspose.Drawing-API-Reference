@@ -1,90 +1,90 @@
 ---
-title: Region.Xor
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. これを更新しますRegion指定された との和集合からそれ自体の交点を差し引いたものRectangleF構造体.
+title: "Region.Xor"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。指定された RectangleF 構造体との交差部分を除いた合併にこの Region を更新します"
 type: docs
 weight: 190
 url: /ja/net/system.drawing/region/xor/
 ---
 ## Xor(RectangleF) {#xor_2}
 
-これを更新しますRegion指定された との和集合からそれ自体の交点を差し引いたものRectangleF構造体.
+この Region を自身と指定された RectangleF 構造体の交差を除いた合併に更新します。
 
 ```csharp
 public void Xor(RectangleF rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | のRectangleFstructure からGraphicsPath)これとともにRegion. |
+| rect | RectangleF | この Region と GraphicsPath) の RectangleF 構造体。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Rectangle) {#xor_1}
 
-これを更新しますRegion指定された the との和集合からそれ自体の交点を差し引いたものRectangle構造体.
+この Region を自身と指定された Rectangle 構造体の交差を除いた合併に更新します。
 
 ```csharp
 public void Xor(Rectangle rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | のRectangleする構造Xorwith これRegion. |
+| rect | Rectangle | この Region と Xor する Rectangle 構造体。 |
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../rectangle/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(GraphicsPath) {#xor}
 
-これを更新しますRegion指定された the との和集合からそれ自体の交点を差し引いたものGraphicsPath.
+この Region を自身と指定された GraphicsPath の交差を除いた合併に更新します。
 
 ```csharp
 public void Xor(GraphicsPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| path | GraphicsPath | のGraphicsPathにXorwith これRegion. |
+| パス | GraphicsPath | この Region と Xor する GraphicsPath。 |
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Xor(Region) {#xor_3}
 
-これを更新しますRegion指定された the との和集合からそれ自体の交点を差し引いたものRegion.
+この Region を自身と指定された Region の交差を除いた合併に更新します。
 
 ```csharp
 public void Xor(Region region)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| region | Region | のRegionにXorwith これRegion. |
+| 領域 | 領域 | この領域とXORする領域。 |
 
-### 関連項目
+### 参照
 
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,43 +1,43 @@
 ---
-title: Class InstalledFontCollection
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Text.InstalledFontCollection クラス. システムにインストールされているフォントを表しますこのクラスは継承できません.
+title: "クラス InstalledFontCollection"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Text.InstalledFontCollection クラス。システムにインストールされているフォントを表します。このクラスは継承できません。"
 type: docs
-weight: 1220
+weight: 1180
 url: /ja/net/system.drawing.text/installedfontcollection/
 ---
 ## InstalledFontCollection class
 
-システムにインストールされているフォントを表します。このクラスは継承できません.
+システムにインストールされているフォントを表します。このクラスは継承できません。
 
 ```csharp
 public sealed class InstalledFontCollection : FontCollection
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InstalledFontCollection](installedfontcollection/)() | の新しいインスタンスを初期化しますInstalledFontCollectionclass. |
+| [InstalledFontCollection](installedfontcollection/)() | InstalledFontCollection クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | の配列を取得しますFontFamilyこれに関連付けられたオブジェクトFontCollection. |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | この FontCollection に関連付けられた FontFamily オブジェクトの配列を取得します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [AddFamilies](../../system.drawing.text/installedfontcollection/addfamilies/)(FontFamily[]) | ファミリをグローバル システム フォント コレクションに追加します。 |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | これによって使用されたすべてのリソースを解放しますFontCollection. |
-| [RemoveFamilies](../../system.drawing.text/installedfontcollection/removefamilies/)(FontFamily[]) | グローバル システム フォント コレクションからファミリを削除します。 |
+| [AddFamilies](../../system.drawing.text/installedfontcollection/addfamilies/)(FontFamily[]) | フォントファミリをグローバルシステムフォントコレクションに追加します。 |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | この FontCollection が使用しているすべてのリソースを解放します。 |
+| [RemoveFamilies](../../system.drawing.text/installedfontcollection/removefamilies/)(FontFamily[]) | フォントファミリをグローバルシステムフォントコレクションから削除します。 |
 
-### 関連項目
+### 参照
 
 * class [FontCollection](../fontcollection/)
-* 名前空間 [System.Drawing.Text](../../system.drawing.text/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

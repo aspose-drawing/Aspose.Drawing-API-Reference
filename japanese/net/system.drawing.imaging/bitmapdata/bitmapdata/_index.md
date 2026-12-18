@@ -1,23 +1,23 @@
 ---
-title: BitmapData.BitmapData
-second_title: Aspose.Drawing for .NET API リファレンス
-description: BitmapData コンストラクタ. デフォルトのコンストラクター
+title: "BitmapData.BitmapData"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "BitmapData コンストラクタ。デフォルトコンストラクタ。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.imaging/bitmapdata/bitmapdata/
 ---
 ## BitmapData constructor
 
-デフォルトのコンストラクター。
+デフォルト コンストラクタです。
 
 ```csharp
 public BitmapData()
 ```
 
-### 関連項目
+### 参照
 
 * class [BitmapData](../)
-* 名前空間 [System.Drawing.Imaging](../../bitmapdata/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,75 +1,75 @@
 ---
-title: ImageAttributes.SetWrapMode
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. シェイプ全体またはシェイプの境界でテクスチャをタイリングする方法を決定するために使用されるラップ モードを設定します
+title: "ImageAttributes.SetWrapMode"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。テクスチャを形状全体または形状の境界にタイル配置する方法を決定するために使用されるラップモードを設定します。テクスチャが対象の形状より小さい場合、テクスチャは形状全体にタイル配置されて埋められます。"
 type: docs
 weight: 240
 url: /ja/net/system.drawing.imaging/imageattributes/setwrapmode/
 ---
 ## SetWrapMode(WrapMode) {#setwrapmode}
 
-シェイプ全体またはシェイプの境界でテクスチャをタイリングする方法を決定するために使用されるラップ モードを設定します。
+テクスチャを形状全体または形状の境界でタイル配置する方法を決定するために使用されるラップモードを設定します。テクスチャが対象の形状より小さい場合、テクスチャは形状全体にタイル配置されて埋められます。
 
 ```csharp
 public void SetWrapMode(WrapMode mode)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| mode | WrapMode | の要素WrapMode image の繰り返しコピーを使用して領域をタイル化する方法を指定します。 |
+| モード | WrapMode | WrapMode の要素で、画像の繰り返しコピーを領域にタイル配置する方法を指定します。 |
 
-### 関連項目
+### 参照
 
 * enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color) {#setwrapmode_1}
 
-シェイプ全体またはシェイプ境界でテクスチャをタイル化する方法を決定するために使用されるラップ モードと色を設定します。
+テクスチャを形状全体または形状の境界でタイル配置する方法を決定するために使用されるラップモードとカラーを設定します。テクスチャが対象の形状より小さい場合、テクスチャは形状全体にタイル配置されて埋められます。
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| mode | WrapMode | の要素WrapMode image の繰り返しコピーを使用して領域をタイル化する方法を指定します。 |
-| color | Color | アンColorレンダリングされたイメージの外側のピクセルの色を指定するオブジェクト. この色は、モード パラメータがClampソース矩形は に渡されました[`DrawImage`](../../../system.drawing/graphics/drawimage/)画像自体よりも大きいです。 |
+| モード | WrapMode | WrapMode の要素で、画像の繰り返しコピーを領域にタイル配置する方法を指定します。 |
+| color | Color | レンダリングされた画像の外側のピクセルの色を指定する Color オブジェクトです。mode パラメーターが Clamp に設定され、[`DrawImage`](../../../system.drawing/graphics/drawimage/) に渡されるソース矩形が画像自体より大きい場合にこの色が表示されます。 |
 
-### 関連項目
+### 参照
 
 * enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
 * struct [Color](../../../system.drawing/color/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetWrapMode(WrapMode, Color, bool) {#setwrapmode_2}
 
-シェイプ全体またはシェイプ境界でテクスチャをタイル化する方法を決定するために使用されるラップ モードと色を設定します。
+テクスチャを形状全体または形状の境界でタイル配置する方法を決定するために使用されるラップモードとカラーを設定します。テクスチャが対象の形状より小さい場合、テクスチャは形状全体にタイル配置されて埋められます。
 
 ```csharp
 public void SetWrapMode(WrapMode mode, Color color, bool clamp)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| mode | WrapMode | の要素WrapMode image の繰り返しコピーを使用して領域をタイル化する方法を指定します。 |
-| color | Color | レンダリングされたイメージの外側のピクセルの色を指定する色オブジェクト. この色は、モード パラメータがClampソースのrectangle が渡されます[`DrawImage`](../../../system.drawing/graphics/drawimage/)画像自体よりも大きいです。 |
-| clamp | Boolean | このパラメータは無効です。 false に設定します。 |
+| モード | WrapMode | WrapMode の要素で、画像の繰り返しコピーを領域にタイル配置する方法を指定します。 |
+| color | Color | 画像の外側のピクセルの色を指定する Color オブジェクトです。mode パラメーターが Clamp に設定され、[`DrawImage`](../../../system.drawing/graphics/drawimage/) に渡されるソース矩形が画像自体より大きい場合にこの色が表示されます。 |
+| Clamp | Boolean | このパラメーターは効果がありません。false に設定してください。 |
 
-### 関連項目
+### 参照
 
 * enum [WrapMode](../../../system.drawing.drawing2d/wrapmode/)
 * struct [Color](../../../system.drawing/color/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

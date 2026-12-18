@@ -1,7 +1,7 @@
 ---
-title: AdjustableArrowCap.MiddleInset
-second_title: Aspose.Drawing for .NET API リファレンス
-description: AdjustableArrowCap 財産. 矢印キャップの輪郭と塗りつぶしの間の単位数を取得または設定します
+title: "AdjustableArrowCap.MiddleInset"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "AdjustableArrowCap プロパティ。矢印キャップの輪郭と塗りつぶしの間の単位数を取得または設定します"
 type: docs
 weight: 40
 url: /ja/net/system.drawing.drawing2d/adjustablearrowcap/middleinset/
@@ -14,14 +14,14 @@ url: /ja/net/system.drawing.drawing2d/adjustablearrowcap/middleinset/
 public float MiddleInset { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-矢印キャップのアウトラインと矢印キャップの塗りつぶしの間の単位数.
+矢印キャップの輪郭と塗りつぶしの間の単位数です。
 
-### 関連項目
+### 参照
 
 * class [AdjustableArrowCap](../)
-* 名前空間 [System.Drawing.Drawing2D](../../adjustablearrowcap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../adjustablearrowcap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Graphics.RenderingOrigin
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. このレンダリング原点を取得または設定しますGraphicsディザリングとハッチ ブラシ用
+title: "Graphics.RenderingOrigin"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。この Graphics のディザリングおよびハッチブラシ用のレンダリング原点を取得または設定します。"
 type: docs
 weight: 150
 url: /ja/net/system.drawing/graphics/renderingorigin/
 ---
 ## Graphics.RenderingOrigin property
 
-このレンダリング原点を取得または設定しますGraphicsディザリングとハッチ ブラシ用。
+この Graphics のレンダリング原点を取得または設定します（ディザリングおよびハッチブラシ用）。
 
 ```csharp
 public Point RenderingOrigin { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-APointピクセルあたり 8 ビットおよびピクセルあたり 16 ビットのディザリング のディザ原点を表し、ハッチ ブラシの原点を設定するためにも使用される構造体.
+8 ビット/ピクセルおよび 16 ビット/ピクセルのディザリングのディザ原点を表す Point 構造体で、ハッチブラシの原点を設定する際にも使用されます。
 
-### 関連項目
+### 参照
 
 * struct [Point](../../point/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PageSettings.Bounds
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PageSettings 財産. によって指定されたページの向きを考慮してページのサイズを取得しますPageSettings.Landscape property .
+title: "PageSettings.Bounds"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PageSettings プロパティ。PageSettings.Landscape プロパティで指定されたページの向きを考慮して、ページのサイズを取得します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.printing/pagesettings/bounds/
 ---
 ## PageSettings.Bounds property
 
-によって指定されたページの向きを考慮して、ページのサイズを取得します。!:PageSettings.Landscape property .
+ページのサイズを取得します。! :PageSettings.Landscape プロパティで指定されたページの向きを考慮します。
 
 ```csharp
 public Rectangle Bounds { get; }
@@ -16,13 +16,13 @@ public Rectangle Bounds { get; }
 
 ### 戻り値
 
-ARectangleページの長さと幅を 100 分の 1 インチで表します。
+ページの長さと幅（インチの百分の一単位）を表す Rectangle。
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [PageSettings](../)
-* 名前空間 [System.Drawing.Printing](../../pagesettings/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

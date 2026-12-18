@@ -1,0 +1,27 @@
+---
+title: "Color.GetHashCode"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color メソッド。このインスタンスのハッシュコードを返します"
+type: docs
+weight: 1570
+url: /ja/net/aspose.drawing/color/gethashcode/
+---
+## Color.GetHashCode method
+
+このインスタンスのハッシュコードを返します。
+
+```csharp
+public override int GetHashCode()
+```
+
+### 戻り値
+
+このインスタンスのハッシュコードで、ハッシュアルゴリズムやハッシュテーブルのようなデータ構造での使用に適しています。
+
+### 参照
+
+* struct [Color](../)
+* namespace [Aspose.Drawing](../../color/)
+* assembly [Aspose.Drawing.Common](../../../)
+
+

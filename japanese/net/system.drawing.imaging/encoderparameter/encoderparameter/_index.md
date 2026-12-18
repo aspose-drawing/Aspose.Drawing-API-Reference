@@ -1,375 +1,375 @@
 ---
-title: EncoderParameter.EncoderParameter
-second_title: Aspose.Drawing for .NET API リファレンス
-description: EncoderParameter コンストラクタ. の新しいインスタンスを初期化しますEncoderParameter指定されたクラスEncoder object と 1 つの符号なし 8 ビット整数を設定しますValueTypeproperty からValueTypeByteおよび設定しますNumberOfValues プロパティを 1. に
+title: "EncoderParameter.EncoderParameter"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "EncoderParameter コンストラクタ。指定された Encoder オブジェクトと 1 つの符号なし 8 ビット整数で EncoderParameter クラスの新しいインスタンスを初期化します。ValueType プロパティを ValueTypeByte に設定し、NumberOfValues プロパティを 1 に設定します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.imaging/encoderparameter/encoderparameter/
 ---
 ## EncoderParameter(Encoder, byte) {#constructor}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定されたクラスEncoder object と 1 つの符号なし 8 ビット整数。を設定しますValueTypeproperty からValueTypeByte、および設定しますNumberOfValues プロパティを 1. に
+[`EncoderParameter`](../) クラスの新しいインスタンスを、指定された Encoder オブジェクトと 1 つの符号なし 8 ビット整数で初期化します。ValueType プロパティを ValueTypeByte に設定し、NumberOfValues プロパティを 1 に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| value | Byte | 値 stored を指定する 8 ビットの符号なし整数EncoderParameter物体。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 値 | Byte | EncoderParameter オブジェクトに格納される値を指定する 8 ビット符号なし整数です。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, byte, bool) {#constructor_1}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 1 つの 8 ビット値。を設定しますValueTypeproperty からValueTypeUndefinedまたValueTypeByte, を設定し、NumberOfValuesプロパティを 1. に
+指定された Encoder オブジェクトと 1 つの 8 ビット値で [`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。ValueType プロパティを ValueTypeUndefined または ValueTypeByte に設定し、NumberOfValues プロパティを 1 に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte value, bool undefined)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| value | Byte | に格納されている値を指定するバイト。EncoderParameter物体。 |
-| undefined | Boolean | 本当なら、ValueTypeプロパティは に設定されていますValueTypeUndefined;そうでなければ、ValueType プロパティが設定されていますValueTypeByte. |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 値 | Byte | EncoderParameter オブジェクトに格納される値を指定するバイトです。 |
+| 未定義 | Boolean | true の場合、ValueType プロパティは ValueTypeUndefined に設定されます。false の場合、ValueType プロパティは ValueTypeByte に設定されます。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, short) {#constructor_4}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 1 つの 16 ビット整数。を設定しますValueTypeproperty からValueTypeShort、および設定しますNumberOfValues プロパティを 1. に
+指定された Encoder オブジェクトと 1 つの 16 ビット整数で [`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。ValueType プロパティを ValueTypeShort に設定し、NumberOfValues プロパティを 1 に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, short value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| value | Int16 | the に格納されている値を指定する 16 ビット整数EncoderParameter物体。非負でなければなりません。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 値 | Int16 | EncoderParameter オブジェクトに格納される値を指定する 16 ビット整数です。負の値は許可されません。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long) {#constructor_11}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 1 つの 64 ビット整数。を設定しますValueTypeproperty からValueTypeLong(32 ビット)、および the を設定します。NumberOfValuesプロパティを 1. に
+指定された Encoder オブジェクトと 1 つの 64 ビット整数で [`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。ValueType プロパティを ValueTypeLong (32 ビット) に設定し、NumberOfValues プロパティを 1 に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, long value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| value | Int64 | に格納されている値を指定する 64 ビット整数。EncoderParameter object. 負でない必要があります。このパラメーターは、32 ビット整数に変換されてから、 に格納されます。EncoderParameter物体。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 値 | Int64 | EncoderParameter オブジェクトに格納される値を指定する 64 ビット整数です。負の値は許可されません。このパラメータは EncoderParameter オブジェクトに格納される前に 32 ビット整数に変換されます。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int, int) {#constructor_6}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 32 ビット整数のペア。整数のペアは分数を表します 最初の整数が分子で、2 番目の整数が分母です. ValueTypeプロパティへValueTypeRational, を設定し、NumberOfValuesプロパティを 1. に
+指定された Encoder オブジェクトと 2 つの 32 ビット整数のペアで [`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。この整数のペアは分数を表し、最初の整数が分子、2 番目の整数が分母です。ValueType プロパティを ValueTypeRational に設定し、NumberOfValues プロパティを 1 に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, int numerator, int denominator)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| numerator | Int32 | 分数の分子を表す 32 ビット整数。非負でなければなりません。 |
-| denominator | Int32 | 分数の分母を表す 32 ビット整数。非負でなければなりません。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 分子 | Int32 | 分数の分子を表す 32 ビット整数です。負の値は許可されません。 |
+| 分母 | Int32 | 分数の分母を表す 32 ビット整数です。負の値は許可されません。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long, long) {#constructor_12}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 64 ビット整数のペア。整数のペアは、整数の範囲を表します。 最初の整数は範囲内の最小の数値で、2 番目の整数は範囲内の最大の数値です。 を設定しますValueTypeプロパティへValueTypeLongRange, を設定し、NumberOfValuesプロパティを 1. に
+指定された Encoder オブジェクトと 2 つの 64 ビット整数のペアで [`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。この整数のペアは整数の範囲を表し、最初の整数が範囲内の最小値、2 番目の整数が最大値です。ValueType プロパティを ValueTypeLongRange に設定し、NumberOfValues プロパティを 1 に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, long rangebegin, long rangeend)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| rangebegin | Int64 | 整数範囲の最小数を表す 64 ビット整数。負でない必要があります。 このパラメーターは、32 ビット整数に変換されてから、EncoderParameter物体。 |
-| rangeend | Int64 | 整数範囲の最大数を表す 64 ビット整数。負でない必要があります。 このパラメーターは、32 ビット整数に変換されてから、EncoderParameter物体。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 範囲開始 | Int64 | 整数の範囲内で最小の数を表す 64 ビット整数です。負の値は許可されません。このパラメータは EncoderParameter オブジェクトに格納される前に 32 ビット整数に変換されます。 |
+| 範囲終了 | Int64 | 整数の範囲内で最大の数を表す 64 ビット整数です。負の値は許可されません。このパラメータは EncoderParameter オブジェクトに格納される前に 32 ビット整数に変換されます。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int, int, int, int) {#constructor_8}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 4 つの 32 ビット整数。 4 つの整数は分数の範囲を表します。 最初の 2 つの整数は範囲内の最小の分数を表し、残りの 2 つの整数は範囲内の 最大の分数を表します。を設定しますValueTypeプロパティ to ValueTypeRationalRange 、sets NumberOfValuesプロパティを 1. に
+指定された Encoder オブジェクトと 4 つの 32 ビット整数で [`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。これらの 4 つの整数は分数の範囲を表し、最初の 2 つの整数が範囲内の最小分数、残りの 2 つの整数が最大分数を表します。ValueType プロパティを ValueTypeRationalRange に設定し、NumberOfValues プロパティを 1 に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, int numerator1, int demoninator1, int numerator2, 
     int demoninator2)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| numerator1 | Int32 | 範囲内の最小の分数の分子を表す 32 ビット整数。 負でない必要があります。 |
-| demoninator1 | Int32 | 範囲内の最小の分数の分母を表す 32 ビット整数。 負でない必要があります。 |
-| numerator2 | Int32 | 範囲内の最大の分数の分子を表す 32 ビット整数。 負でない必要があります。 |
-| demoninator2 | Int32 | 範囲内の最大の分数の分母を表す 32 ビット整数。 負でない必要があります。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 分子1 | Int32 | 範囲内で最小の分数の分子を表す 32 ビット整数です。負の値は許可されません。 |
+| demoninator1 | Int32 | 範囲内の最小分数の分母を表す 32 ビット整数です。非負である必要があります。 |
+| numerator2 | Int32 | 範囲内の最大分数の分子を表す 32 ビット整数です。非負である必要があります。 |
+| demoninator2 | Int32 | 範囲内の最大分数の分母を表す 32 ビット整数です。非負である必要があります。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, string) {#constructor_15}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと文字列。文字列は、 に格納される前に、null で終わる ASCII 文字列に変換されます。EncoderParameter物体。を設定しますValueType プロパティへValueTypeAscii 、sets NumberOfValuesプロパティを NULL ターミネータを含む ASCII 文字列の長さにします。
+指定された Encoder オブジェクトと文字列で、[`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。文字列は EncoderParameter オブジェクトに格納される前に、NULL 終端の ASCII 文字列に変換されます。ValueType プロパティを ValueTypeAscii に設定し、NumberOfValues プロパティを NULL 終端子を含む ASCII 文字列の長さに設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, string value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| value | String | あStringこれは、値 stored をEncoderParameter物体。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 値 | String | EncoderParameter オブジェクトに格納される値を指定する文字列です。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, byte[]) {#constructor_2}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと符号なし 8 ビット整数の配列. ValueTypeプロパティへValueTypeByte, を設定し、NumberOfValues配列内の要素数へのプロパティ.
+指定された Encoder オブジェクトと符号なし 8 ビット整数の配列で、[`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。ValueType プロパティを ValueTypeByte に設定し、NumberOfValues プロパティを配列の要素数に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte[] value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| value | Byte[] | 値を指定する 8 ビットの符号なし整数の配列。EncoderParameter物体。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 値 | Byte[] | EncoderParameter オブジェクトに格納される値を指定する 8 ビット符号なし整数の配列です。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, byte[], bool) {#constructor_3}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトとバイト配列。を設定しますValueType プロパティへValueTypeUndefinedor ValueTypeByte、および設定しますNumberOfValues プロパティを配列の要素数に変更します。
+指定された Encoder オブジェクトとバイト配列で、[`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。ValueType プロパティを ValueTypeUndefined または ValueTypeByte に設定し、NumberOfValues プロパティを配列の要素数に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, byte[] value, bool undefined)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルな unique 識別子をカプセル化するオブジェクト。 |
-| value | Byte[] | に格納されている値を指定するバイト配列。EncoderParameter物体。 |
-| undefined | Boolean | 本当なら、ValueTypeプロパティは に設定されていますValueTypeUndefined ;そうでなければ、 ValueTypeプロパティは set にValueTypeByte. |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 値 | Byte[] | EncoderParameter オブジェクトに格納される値を指定するバイト配列です。 |
+| 未定義 | Boolean | true の場合、ValueType プロパティは ValueTypeUndefined に設定されます。false の場合、ValueType プロパティは ValueTypeByte に設定されます。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, short[]) {#constructor_5}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 16 ビット整数の配列。を設定しますValueType プロパティへValueTypeShort、および the を設定しますNumberOfValues配列内の要素数へのプロパティ.
+指定された Encoder オブジェクトと 16 ビット整数の配列で、[`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。ValueType プロパティを ValueTypeShort に設定し、NumberOfValues プロパティを配列の要素数に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, short[] value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| value | Int16[] | に格納されている値を指定する 16 ビット整数の配列。EncoderParameter object. 配列内の整数は負でない必要があります。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 値 | Int16[] | EncoderParameter オブジェクトに格納される値を指定する 16 ビット整数の配列です。配列内の整数は非負である必要があります。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long[]) {#constructor_13}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 64 ビット整数の配列。を設定しますValueType プロパティへValueTypeLong(32 ビット)、sets NumberOfValues配列内の要素数へのプロパティ.
+指定された Encoder オブジェクトと 64 ビット整数の配列で、[`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。ValueType プロパティを ValueTypeLong (32 ビット) に設定し、NumberOfValues プロパティを配列の要素数に設定します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, long[] value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| value | Int64[] | 値を指定する 64 ビット整数の配列。EncoderParameter物体。配列内の整数は非負でなければなりません. 64 ビット整数は、 に格納される前に 32 ビット整数に変換されますEncoderParameter物体。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 値 | Int64[] | EncoderParameter オブジェクトに格納される値を指定する 64 ビット整数の配列です。配列内の整数は非負である必要があります。64 ビット整数は EncoderParameter オブジェクトに格納される前に 32 ビット整数に変換されます。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int[], int[]) {#constructor_9}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 32 ビット整数の 2 つの配列。 2 つの配列は分数の配列を表します。 ValueTypeプロパティへValueTypeRational, を設定し、NumberOfValuesプロパティを要素の数 に*numerator*配列の elements の数と同じでなければなりません。*denominator*配列。
+指定された Encoder オブジェクトと 32 ビット整数の 2 つの配列で、[`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。2 つの配列は分数の配列を表します。ValueType プロパティを ValueTypeRational に設定し、NumberOfValues プロパティを *numerator* 配列の要素数に設定します。この要素数は *denominator* 配列の要素数と同じである必要があります。
 
 ```csharp
 public EncoderParameter(Encoder encoder, int[] numerator, int[] denominator)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| numerator | Int32[] | 分数の分子を指定する 32 ビット整数の配列。 配列内の整数は非負でなければなりません。 |
-| denominator | Int32[] | 分数の分母を指定する 32 ビット整数の配列。 配列内の整数は負でない必要があります。特定のインデックスの分母は、同じインデックスの分子とペアになります。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 分子 | Int32[] | 分数の分子を指定する 32 ビット整数の配列です。配列内の整数は非負である必要があります。 |
+| 分母 | Int32[] | 分数の分母を指定する 32 ビット整数の配列です。配列内の整数は非負である必要があります。特定のインデックスの分母は同じインデックスの分子とペアになります。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, long[], long[]) {#constructor_14}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 64 ビット整数の 2 つの配列。 2 つの配列は、配列の整数範囲を表します。 ValueTypeプロパティへValueTypeLongRange, を設定し、NumberOfValuesプロパティを要素の数 に*rangebegin*配列の elements の数と同じでなければなりません。*rangeend*配列.
+指定された Encoder オブジェクトと 64 ビット整数の 2 つの配列で、[`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。2 つの配列は整数範囲の配列を表します。ValueType プロパティを ValueTypeLongRange に設定し、NumberOfValues プロパティを *rangebegin* 配列の要素数に設定します。この要素数は *rangeend* 配列の要素数と同じである必要があります。
 
 ```csharp
 public EncoderParameter(Encoder encoder, long[] rangebegin, long[] rangeend)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoderパラメータ カテゴリのグローバルに一意な identifier をカプセル化するオブジェクト。 |
-| rangebegin | Int64[] | 整数範囲の最小値を指定する 64 ビット整数の配列。 配列内の整数は負でない必要があります。 64 ビット整数は、 に格納される前に 32 ビット整数に変換されます。EncoderParameter物体。 |
-| rangeend | Int64[] | 整数範囲の最大値を指定する 64 ビット整数の配列。 配列内の整数は負でない必要があります。 64 ビット整数は、 に格納される前に 32 ビット整数に変換されます。EncoderParameters物体。特定のインデックスの最大値は、同じインデックスの minimum 値とペアになっています。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 範囲開始 | Int64[] | 整数範囲の最小値を指定する 64 ビット整数の配列です。配列内の整数は非負である必要があります。64 ビット整数は EncoderParameter オブジェクトに格納される前に 32 ビット整数に変換されます。 |
+| 範囲終了 | Int64[] | 整数範囲の最大値を指定する 64 ビット整数の配列です。配列内の整数は非負である必要があります。64 ビット整数は EncoderParameters オブジェクトに格納される前に 32 ビット整数に変換されます。特定のインデックスの最大値は同じインデックスの最小値とペアになります。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int[], int[], int[], int[]) {#constructor_10}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと 32 ビット整数の 4 つの配列。 4 つの配列は、配列の有理範囲を表します。 有理範囲は、最小小数値から最大小数値までのすべての小数値のセットです。 ValueTypeプロパティへValueTypeRationalRange, を設定し、NumberOfValuesプロパティを要素数 in に*numerator1*この配列は、他の 3 つの配列の要素数と同じでなければなりません.
+指定された Encoder オブジェクトと 32 ビット整数の 4 つの配列で、[`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。4 つの配列は有理数範囲の配列を表します。有理数範囲とは、最小分数値から最大分数値までのすべての分数の集合です。ValueType プロパティを ValueTypeRationalRange に設定し、NumberOfValues プロパティを *numerator1* 配列の要素数に設定します。この要素数は他の 3 つの配列の要素数と同じである必要があります。
 
 ```csharp
 public EncoderParameter(Encoder encoder, int[] numerator1, int[] denominator1, int[] numerator2, 
     int[] denominator2)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoder parameter カテゴリのグローバルに一意の識別子をカプセル化するオブジェクト。 |
-| numerator1 | Int32[] | 範囲の最小値の分子を指定する 32 ビット整数の配列。 配列内の整数は負でない必要があります。 |
-| denominator1 | Int32[] | 範囲の最小値の分母を指定する 32 ビット整数の配列。 配列内の整数は負でない必要があります。 |
-| numerator2 | Int32[] | 範囲の最大値の分子を指定する 32 ビット整数の配列。 配列内の整数は負でない必要があります。 |
-| denominator2 | Int32[] | 範囲の最大値の分母を指定する 32 ビット整数の配列。 配列内の整数は負でない必要があります。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| 分子1 | Int32[] | 範囲の最小値の分子を指定する 32 ビット整数の配列です。配列内の整数は負であってはなりません。 |
+| denominator1 | Int32[] | 範囲の最小値の分母を指定する 32 ビット整数の配列です。配列内の整数は負であってはなりません。 |
+| numerator2 | Int32[] | 範囲の最大値の分子を指定する 32 ビット整数の配列です。配列内の整数は負であってはなりません。 |
+| denominator2 | Int32[] | 範囲の最大値の分母を指定する 32 ビット整数の配列です。配列内の整数は負であってはなりません。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameter(Encoder, int, int, int) {#constructor_7}
 
-の新しいインスタンスを初期化します[`EncoderParameter`](../)指定された を持つクラスEncoderオブジェクトと、値の数を指定する 3 つの整数、値のデータ型、 、およびオブジェクトに格納されている値へのポインターEncoderParameterobject.
+指定された Encoder オブジェクトと、値の数、値のデータ型、および EncoderParameter オブジェクトに格納された値へのポインタを指定する 3 つの整数を使用して、[`EncoderParameter`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public EncoderParameter(Encoder encoder, int numberOfValues, int type, int value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| encoder | Encoder | アンEncoder パラメータ カテゴリのグローバルに一意の識別子をカプセル化するオブジェクト。 |
-| numberOfValues | Int32 | in に格納される値の数を指定する整数EncoderParameter物体。のNumberOfValuesプロパティは、この値に set されます。 |
-| type | Int32 | のメンバーEncoderParameterValueTypeに格納されている値のデータ type を指定する列挙EncoderParameter物体。のTypeand ValueTypeプロパティはこの値に設定されます。 |
-| value | Int32 | によって指定された型の値の配列へのポインター*type*パラメータ。 |
+| encoder | エンコーダ | パラメータ カテゴリのグローバルに一意な識別子をカプセル化する Encoder オブジェクトです。 |
+| numberOfValues | Int32 | EncoderParameter オブジェクトに格納されている値の数を指定する整数です。NumberOfValues プロパティはこの値に設定されます。 |
+| type | Int32 | EncoderParameter オブジェクトに格納された値のデータ型を指定する EncoderParameterValueType 列挙体のメンバーです。Type および ValueType プロパティはこの値に設定されます。 |
+| 値 | Int32 | *type* パラメータで指定された型の値の配列へのポインタです。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../../encoder/)
 * class [EncoderParameter](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameter/)
+* assembly [Aspose.Drawing](../../../)
 
 

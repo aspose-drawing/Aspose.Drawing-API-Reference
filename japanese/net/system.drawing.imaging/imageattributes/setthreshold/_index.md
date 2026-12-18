@@ -1,49 +1,49 @@
 ---
-title: ImageAttributes.SetThreshold
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. 既定のカテゴリのしきい値 透明度の範囲 を設定します
+title: "ImageAttributes.SetThreshold"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトカテゴリのしきい値透過範囲を設定します。"
 type: docs
 weight: 230
 url: /ja/net/system.drawing.imaging/imageattributes/setthreshold/
 ---
 ## SetThreshold(float) {#setthreshold}
 
-既定のカテゴリのしきい値 (透明度の範囲) を設定します。
+デフォルトカテゴリのしきい値（透明度範囲）を設定します。
 
 ```csharp
 public void SetThreshold(float threshold)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| threshold | Single | しきい値を指定する実数。 |
+| しきい値 | Single | しきい値を指定する実数です。 |
 
-### 関連項目
+### 参照
 
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetThreshold(float, ColorAdjustType) {#setthreshold_1}
 
-指定したカテゴリのしきい値 (透明度の範囲) を設定します。
+指定されたカテゴリのしきい値（透明度範囲）を設定します。
 
 ```csharp
 public void SetThreshold(float threshold, ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| threshold | Single | 最大値または最小値にマップされる colors をソートするためのブレークポイントとして使用される 0.0 から 1.0 までのしきい値。 |
-| type | ColorAdjustType | の要素ColorAdjustType色のしきい値が設定されている カテゴリを指定します。 |
+| しきい値 | Single | 0.0 から 1.0 の範囲のしきい値で、最大値または最小値にマッピングされる色を分類するブレークポイントとして使用されます。 |
+| type | ColorAdjustType | ColorAdjustType の要素で、色のしきい値が設定されるカテゴリを指定します。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

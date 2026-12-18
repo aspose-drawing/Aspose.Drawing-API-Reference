@@ -1,28 +1,28 @@
 ---
-title: GraphicsPath.PathData
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 財産. を取得しますPathDataこのためのポイントとタイプの配列をカプセル化するGraphicsPath
+title: "GraphicsPath.PathData"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath プロパティ。この GraphicsPath のポイントとタイプの配列をカプセル化する PathData を取得します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing.drawing2d/graphicspath/pathdata/
 ---
 ## GraphicsPath.PathData property
 
-を取得しますPathDataこのためのポイントとタイプの配列をカプセル化するGraphicsPath
+この GraphicsPath のポイントとタイプの配列をカプセル化する PathData を取得します。
 
 ```csharp
 public PathData PathData { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-APathDataこのためのポイントとタイプの両方の配列をカプセル化しますGraphicsPath.
+この GraphicsPath のポイントとタイプの両方の配列をカプセル化する PathData。
 
-### 関連項目
+### 参照
 
 * class [PathData](../../pathdata/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

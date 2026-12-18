@@ -1,23 +1,23 @@
 ---
-title: Graphics.ResetClip
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. このクリップ領域をリセットしますGraphics無限領域へ.
+title: "Graphics.ResetClip"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。 この Graphics のクリップ領域を無限領域にリセットします。"
 type: docs
 weight: 650
 url: /ja/net/system.drawing/graphics/resetclip/
 ---
 ## Graphics.ResetClip method
 
-このクリップ領域をリセットしますGraphics無限領域へ.
+この `Graphics` のクリップ領域を無限領域にリセットします。
 
 ```csharp
 public void ResetClip()
 ```
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

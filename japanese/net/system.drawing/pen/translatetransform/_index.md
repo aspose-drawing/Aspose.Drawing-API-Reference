@@ -1,51 +1,51 @@
 ---
-title: Pen.TranslateTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pen 方法. 指定された次元でローカル ジオメトリック変換を変換しますこのメソッドは変換を変換の先頭に追加します
+title: "Pen.TranslateTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pen メソッド。 指定された寸法でローカルの幾何変換を平行移動させます。このメソッドは平行移動を変換の先頭に追加します。"
 type: docs
 weight: 260
 url: /ja/net/system.drawing/pen/translatetransform/
 ---
 ## TranslateTransform(float, float) {#translatetransform}
 
-指定された次元でローカル ジオメトリック変換を変換します。このメソッドは、変換を変換の先頭に追加します。
+指定された寸法でローカル幾何変換を平行移動します。このメソッドは平行移動を変換の先頭に追加します。
 
 ```csharp
 public void TranslateTransform(float dx, float dy)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dx | Single | x の平行移動の値。 |
-| dy | Single | y の平行移動の値。 |
+| dx | Single | x 軸の平行移動の値です。 |
+| dy | Single | y 軸の平行移動の値です。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TranslateTransform(float, float, MatrixOrder) {#translatetransform_1}
 
-指定された順序で、指定された次元でローカル ジオメトリック変換を変換します。
+指定された順序で、指定された寸法によりローカル幾何変換を平行移動します。
 
 ```csharp
 public void TranslateTransform(float dx, float dy, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dx | Single | x の平行移動の値。 |
-| dy | Single | y の平行移動の値。 |
-| order | MatrixOrder | 翻訳を適用する順序 (先頭または末尾)。 |
+| dx | Single | x 軸の平行移動の値です。 |
+| dy | Single | y 軸の平行移動の値です。 |
+| order | MatrixOrder | 平行移動を適用する順序（先頭に追加または末尾に追加）です。 |
 
-### 関連項目
+### 参照
 
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

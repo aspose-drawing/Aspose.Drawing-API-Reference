@@ -1,28 +1,28 @@
 ---
-title: Pens.Purple
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 紫を取得しますPen.
+title: "Pens.Purple"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。紫のペンを取得します"
 type: docs
 weight: 1130
 url: /ja/net/system.drawing/pens/purple/
 ---
 ## Pens.Purple property
 
-紫を取得しますPen.
+パープルのペンを取得します。
 
 ```csharp
 public static Pen Purple { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-紫Pen.
+紫のペン。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

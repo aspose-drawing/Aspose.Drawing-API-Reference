@@ -1,28 +1,28 @@
 ---
-title: Pens.Linen
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. リネンを取得しますPen.
+title: "Pens.Linen"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。リネンペンを取得します"
 type: docs
 weight: 790
 url: /ja/net/system.drawing/pens/linen/
 ---
 ## Pens.Linen property
 
-リネンを取得しますPen.
+リネンのペンを取得します。
 
 ```csharp
 public static Pen Linen { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-リネンPen.
+リネンペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

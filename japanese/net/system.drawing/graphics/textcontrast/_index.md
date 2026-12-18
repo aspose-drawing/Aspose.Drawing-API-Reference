@@ -1,27 +1,27 @@
 ---
-title: Graphics.TextContrast
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. テキストをレンダリングするためのガンマ補正値を取得または設定します
+title: "Graphics.TextContrast"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。テキストのレンダリングに使用されるガンマ補正値を取得または設定します。"
 type: docs
 weight: 170
 url: /ja/net/system.drawing/graphics/textcontrast/
 ---
 ## Graphics.TextContrast property
 
-テキストをレンダリングするためのガンマ補正値を取得または設定します。
+テキストのレンダリングに対するガンマ補正値を取得または設定します。
 
 ```csharp
 public int TextContrast { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-アンチエイリアス処理された ClearType テキストのレンダリングに使用されるガンマ補正値。
+ガンマ補正値は、アンチエイリアスおよび ClearType テキストのレンダリングに使用されます。
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

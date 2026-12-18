@@ -1,51 +1,51 @@
 ---
-title: PathGradientBrush.MultiplyTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PathGradientBrush 方法. ブラシの変換マトリックスをブラシの変換マトリックス に別のマトリックスを掛けた積で更新します
+title: "PathGradientBrush.MultiplyTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PathGradientBrush メソッド。ブラシの変換行列を、ブラシの変換行列と別の行列との積で更新します。"
 type: docs
 weight: 120
 url: /ja/net/system.drawing.drawing2d/pathgradientbrush/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-ブラシの変換マトリックスを、ブラシの変換マトリックス に別のマトリックスを掛けた積で更新します。
+ブラシの変換行列に、ブラシの変換行列と別の行列を掛け合わせた積で更新します。
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | のMatrixブラシの現在の変換行列が乗算されます。 |
+| matrix | Matrix | ブラシの現在の変換行列と掛け合わされる行列。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../matrix/)
 * class [PathGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-ブラシの変換マトリックスを、ブラシの変換マトリックス に別のマトリックスを掛けた積で更新します。
+ブラシの変換行列に、ブラシの変換行列と別の行列を掛け合わせた積で更新します。
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | のMatrixブラシの現在の変換行列が乗算されます。 |
-| order | MatrixOrder | あMatrixOrder 2 つの行列を乗算する順序を指定します。 |
+| matrix | Matrix | ブラシの現在の変換行列と掛け合わされる行列。 |
+| order | MatrixOrder | 二つの行列を乗算する順序を指定する MatrixOrder。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../matrix/)
 * enum [MatrixOrder](../../matrixorder/)
 * class [PathGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

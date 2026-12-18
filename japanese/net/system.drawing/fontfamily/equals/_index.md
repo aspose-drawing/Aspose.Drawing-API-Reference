@@ -1,31 +1,31 @@
 ---
-title: FontFamily.Equals
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FontFamily 方法. 指定されたオブジェクトがFontFamilyそしてこれと同じですFontFamily.
+title: "FontFamily.Equals"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FontFamily メソッド。指定されたオブジェクトが FontFamily であり、この FontFamily と同一かどうかを示します"
 type: docs
 weight: 70
 url: /ja/net/system.drawing/fontfamily/equals/
 ---
 ## FontFamily.Equals method
 
-指定されたオブジェクトがFontFamilyそしてこれと同じですFontFamily.
+指定されたオブジェクトが FontFamily であり、この FontFamily と同一かどうかを示します。
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| obj | Object | テストするオブジェクト。 |
+| obj | Object | テスト対象のオブジェクトです。 |
 
 ### 戻り値
 
-`真実`もしも*obj*ですFontFamilyそしてこれと同じですFontFamily;さもないと、`間違い`.
+`true` は *obj* が FontFamily であり、この FontFamily と同一の場合です。そうでなければ `false`。
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../)
-* 名前空間 [System.Drawing](../../fontfamily/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

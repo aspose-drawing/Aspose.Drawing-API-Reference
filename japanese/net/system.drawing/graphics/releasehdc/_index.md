@@ -1,43 +1,43 @@
 ---
-title: Graphics.ReleaseHdc
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. への前回の呼び出しで取得したデバイス コンテキスト ハンドルを解放しますGetHdcこれの method Graphics.
+title: "Graphics.ReleaseHdc"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。以前の GetHdc メソッド呼び出しで取得したデバイス コンテキスト ハンドルを解放します。"
 type: docs
 weight: 640
 url: /ja/net/system.drawing/graphics/releasehdc/
 ---
 ## ReleaseHdc(IntPtr) {#releasehdc_1}
 
-への前回の呼び出しで取得したデバイス コンテキスト ハンドルを解放します。GetHdcこれの method Graphics.
+この `Graphics` の GetHdc メソッドの以前の呼び出しで取得したデバイスコンテキストハンドルを解放します。
 
 ```csharp
 public void ReleaseHdc(IntPtr hdc)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| hdc | IntPtr | 前の呼び出し to によって取得されたデバイス コンテキストへのハンドルGetHdcこの方法Graphics. |
+| hdc | IntPtr | この Graphics の GetHdc メソッドを以前に呼び出して取得したデバイス コンテキストのハンドル。 |
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ReleaseHdc() {#releasehdc}
 
-前回の 呼び出しで取得したデバイス コンテキスト ハンドルを解放します。GetHdcこの方法Graphics.
+この `Graphics` の GetHdc メソッドの以前の呼び出しで取得したデバイスコンテキストハンドルを解放します。
 
 ```csharp
 public void ReleaseHdc()
 ```
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

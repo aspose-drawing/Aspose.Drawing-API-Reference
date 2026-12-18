@@ -1,24 +1,24 @@
 ---
-title: SystemColors.ActiveBorder
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemColors 財産. を取得しますColorアクティブなウィンドウの境界の色である構造体
+title: "SystemColors.ActiveBorder"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemColors プロパティ。アクティブなウィンドウの境界線の色である Color 構造体を取得します"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/systemcolors/activeborder/
 ---
 ## SystemColors.ActiveBorder property
 
-を取得しますColorアクティブなウィンドウの境界の色である構造体。
+アクティブ ウィンドウの境界線の色を表す Color 構造体を取得します。
 
 ```csharp
 public static Color ActiveBorder { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* 名前空間 [System.Drawing](../../systemcolors/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

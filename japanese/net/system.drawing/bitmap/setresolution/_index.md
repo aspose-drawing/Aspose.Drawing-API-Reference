@@ -1,28 +1,28 @@
 ---
-title: Bitmap.SetResolution
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Bitmap 方法. この解像度を設定しますBitmap.
+title: "Bitmap.SetResolution"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Bitmap メソッド。この Bitmap の解像度を設定します。"
 type: docs
 weight: 200
 url: /ja/net/system.drawing/bitmap/setresolution/
 ---
 ## Bitmap.SetResolution method
 
-この解像度を設定しますBitmap.
+この Bitmap の解像度を設定します。
 
 ```csharp
 public void SetResolution(float xDpi, float yDpi)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| xDpi | Single | 水平方向の解像度 (インチあたりのドット数)。Bitmap. |
-| yDpi | Single | 1 インチあたりのドット数で表した垂直方向の解像度。Bitmap. |
+| xDpi | Single | Bitmap の水平解像度（ドット毎インチ）です。 |
+| yDpi | Single | Bitmap の垂直解像度（ドット毎インチ）です。 |
 
-### 関連項目
+### 参照
 
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

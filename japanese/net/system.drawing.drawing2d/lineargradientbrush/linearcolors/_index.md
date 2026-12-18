@@ -1,7 +1,7 @@
 ---
-title: LinearGradientBrush.LinearColors
-second_title: Aspose.Drawing for .NET API リファレンス
-description: LinearGradientBrush 財産. グラデーションの開始色と終了色を取得または設定します
+title: "LinearGradientBrush.LinearColors"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "LinearGradientBrush プロパティ。グラデーションの開始色と終了色を取得または設定します"
 type: docs
 weight: 50
 url: /ja/net/system.drawing.drawing2d/lineargradientbrush/linearcolors/
@@ -14,11 +14,11 @@ url: /ja/net/system.drawing.drawing2d/lineargradientbrush/linearcolors/
 public Color[] LinearColors { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Color](../../../system.drawing/color/)
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,51 +1,51 @@
 ---
-title: LinearGradientBrush.MultiplyTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: LinearGradientBrush 方法. を乗算しますMatrixこれはこのローカル ジオメトリック transform を表しますLinearGradientBrush指定されたMatrixprepending により指定されたMatrix.
+title: "LinearGradientBrush.MultiplyTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "LinearGradientBrush メソッド。この LinearGradientBrush のローカル幾何変換を表す Matrix を、指定された Matrix で前置して乗算します。"
 type: docs
 weight: 100
 url: /ja/net/system.drawing.drawing2d/lineargradientbrush/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-を乗算します。Matrixこれは、このローカル ジオメトリック transform を表しますLinearGradientBrush指定されたMatrixprepending により、指定されたMatrix.
+この LinearGradientBrush のローカル幾何変換を表す Matrix に、指定された Matrix を前置して掛け算します。
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | のMatrix幾何学的変換に掛ける値。 |
+| matrix | Matrix | 幾何変換に乗算する Matrix。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../matrix/)
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-を乗算します。Matrixこれは、このローカル ジオメトリック transform を表しますLinearGradientBrush指定されたMatrix指定された順序で.
+この LinearGradientBrush のローカル幾何変換を表す Matrix に、指定された順序で指定された Matrix を掛け算します。
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | のMatrix幾何学的変換に掛ける値。 |
-| order | MatrixOrder | あMatrixOrder 2 つの行列を乗算する順序を指定します。 |
+| matrix | Matrix | 幾何変換に乗算する Matrix。 |
+| order | MatrixOrder | 二つの行列を乗算する順序を指定する MatrixOrder。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../matrix/)
 * enum [MatrixOrder](../../matrixorder/)
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

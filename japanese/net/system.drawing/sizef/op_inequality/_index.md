@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Inequality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 方法. 2 つのSizeF構造が異なります.
+title: "SizeF.op_Inequality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF メソッド。2 つの SizeF 構造体が異なるかどうかをテストします。"
 type: docs
 weight: 170
 url: /ja/net/system.drawing/sizef/op_inequality/
 ---
 ## SizeF Inequality operator
 
-2 つのSizeF構造が異なります.
+2 つの SizeF 構造体が異なるかどうかをテストします。
 
 ```csharp
 public static bool operator !=(SizeF sz1, SizeF sz2)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| sz1 | SizeF | のSizeF不等式演算子の左側の構造。 |
-| sz2 | SizeF | のSizeF不等式演算子の右側の構造。 |
+| sz1 | SizeF | 不等号演算子の左側にある SizeF 構造体です。 |
+| sz2 | SizeF | 不等号演算子の右側にある SizeF 構造体です。 |
 
 ### 戻り値
 
-この演算子は、次の場合に true を返します。*sz1*と*sz2*幅または高さのいずれかが異なる ;偽の場合*sz1*と*sz2*は同じ。
+この演算子は、*sz1* と *sz2* が幅または高さのいずれかで異なる場合は true を返し、*sz1* と *sz2* が等しい場合は false を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

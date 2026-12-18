@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GenericMonospace
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FontFamily 財産. 汎用モノスペースを取得しますFontFamily.
+title: "FontFamily.GenericMonospace"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FontFamily プロパティ。ジェネリック等幅 FontFamily を取得します"
 type: docs
 weight: 20
 url: /ja/net/system.drawing/fontfamily/genericmonospace/
 ---
 ## FontFamily.GenericMonospace property
 
-汎用モノスペースを取得しますFontFamily.
+汎用の等幅 FontFamily を取得します。
 
 ```csharp
 public static FontFamily GenericMonospace { get; }
@@ -16,12 +16,12 @@ public static FontFamily GenericMonospace { get; }
 
 ### 戻り値
 
-あFontFamilyこれは一般的なモノスペース フォントを表します。
+ジェネリック等幅フォントを表す FontFamily。
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../)
-* 名前空間 [System.Drawing](../../fontfamily/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

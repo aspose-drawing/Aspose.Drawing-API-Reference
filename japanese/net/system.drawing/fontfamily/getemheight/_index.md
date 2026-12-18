@@ -1,32 +1,32 @@
 ---
-title: FontFamily.GetEmHeight
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FontFamily 方法. 指定されたスタイルの EM 正方形のフォント デザイン単位での高さを取得します
+title: "FontFamily.GetEmHeight"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FontFamily メソッド。指定されたスタイルの EM スクエアの高さ（フォント設計単位）を取得します"
 type: docs
 weight: 100
 url: /ja/net/system.drawing/fontfamily/getemheight/
 ---
 ## FontFamily.GetEmHeight method
 
-指定されたスタイルの EM 正方形のフォント デザイン単位での高さを取得します。
+指定されたスタイルの EM スクエアの高さ（フォントデザイン単位）を取得します。
 
 ```csharp
 public int GetEmHeight(FontStyle style)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| style | FontStyle | のFontStyle EM の高さを取得します。 |
+| style | FontStyle | EM の高さを取得する対象の FontStyle です。 |
 
 ### 戻り値
 
-EM 正方形の高さ。
+EM スクエアの高さです。
 
-### 関連項目
+### 参照
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* 名前空間 [System.Drawing](../../fontfamily/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

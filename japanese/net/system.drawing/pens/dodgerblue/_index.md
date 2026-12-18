@@ -1,28 +1,28 @@
 ---
-title: Pens.DodgerBlue
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. ドジャーブルーを取得しますPen.
+title: "Pens.DodgerBlue"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。ドジャーブルーのPenを取得します"
 type: docs
 weight: 420
 url: /ja/net/system.drawing/pens/dodgerblue/
 ---
 ## Pens.DodgerBlue property
 
-ドジャーブルーを取得しますPen.
+ドジャーブルーのペンを取得します。
 
 ```csharp
 public static Pen DodgerBlue { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ドジャーブルーPen.
+Dodger Blue ペン。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

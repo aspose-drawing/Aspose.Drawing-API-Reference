@@ -1,27 +1,27 @@
 ---
-title: Color.IsEmpty
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. かどうかを示す値を取得しますColor構造体が初期化されていません.
+title: "Color.IsEmpty"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。この Color 構造体が未初期化かどうかを示す値を取得します"
 type: docs
 weight: 1490
 url: /ja/net/system.drawing/color/isempty/
 ---
 ## Color.IsEmpty property
 
-かどうかを示す値を取得します。Color構造体が初期化されていません.
+この Color 構造体が未初期化かどうかを示す値を取得します。
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-この色が初期化されていない場合、このプロパティは true を返します。それ以外の場合は false.
+このプロパティは、このカラーが未初期化の場合は true を返し、そうでない場合は false を返します。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

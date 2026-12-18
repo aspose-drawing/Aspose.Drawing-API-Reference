@@ -1,86 +1,86 @@
 ---
-title: StringFormat.StringFormat
-second_title: Aspose.Drawing for .NET API リファレンス
-description: StringFormat コンストラクタ. の新しいインスタンスを初期化しますStringFormatclass.
+title: "StringFormat.StringFormat"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "StringFormat コンストラクタ。StringFormat クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/stringformat/stringformat/
 ---
 ## StringFormat() {#constructor}
 
-の新しいインスタンスを初期化します[`StringFormat`](../)class.
+[`StringFormat`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public StringFormat()
 ```
 
-### 関連項目
+### 参照
 
 * class [StringFormat](../)
-* 名前空間 [System.Drawing](../../stringformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormat) {#constructor_1}
 
-の新しいインスタンスを初期化します[`StringFormat`](../)指定された既存の class からStringFormatobject.
+指定された既存の StringFormat オブジェクトから、[`StringFormat`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public StringFormat(StringFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| format | StringFormat | のStringFormat新しいオブジェクトを初期化する object StringFormat物体。 |
+| format | StringFormat | 新しい StringFormat オブジェクトを初期化する元となる StringFormat オブジェクトです。 |
 
-### 関連項目
+### 参照
 
 * class [StringFormat](../)
-* 名前空間 [System.Drawing](../../stringformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormatFlags, int) {#constructor_3}
 
-の新しいインスタンスを初期化します[`StringFormat`](../)指定されたクラス[`StringFormatFlags`](../../stringformatflags/)列挙と言語.
+指定された [`StringFormatFlags`](../../stringformatflags/) 列挙体と language を使用して、[`StringFormat`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public StringFormat(StringFormatFlags options, int language)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| options | StringFormatFlags | の[`StringFormatFlags`](../../stringformatflags/) new の列挙[`StringFormat`](../)物体。 |
-| language | Int32 | テキストの言語を示す値。 |
+| options | StringFormatFlags | 新しい [`StringFormat`](../) オブジェクトのための [`StringFormatFlags`](../../stringformatflags/) 列挙体です。 |
+| language | Int32 | テキストの言語を示す値です。 |
 
-### 関連項目
+### 参照
 
 * enum [StringFormatFlags](../../stringformatflags/)
 * class [StringFormat](../)
-* 名前空間 [System.Drawing](../../stringformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## StringFormat(StringFormatFlags) {#constructor_2}
 
-の新しいインスタンスを初期化します[`StringFormat`](../)指定された を持つクラスStringFormatFlags列挙.
+指定された StringFormatFlags 列挙体を使用して、[`StringFormat`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public StringFormat(StringFormatFlags options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| options | StringFormatFlags | のStringFormatFlags new の列挙StringFormat物体。 |
+| options | StringFormatFlags | 新しい StringFormat オブジェクトの StringFormatFlags 列挙体です。 |
 
-### 関連項目
+### 参照
 
 * enum [StringFormatFlags](../../stringformatflags/)
 * class [StringFormat](../)
-* 名前空間 [System.Drawing](../../stringformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

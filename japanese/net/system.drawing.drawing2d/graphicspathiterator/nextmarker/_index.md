@@ -1,57 +1,57 @@
 ---
-title: GraphicsPathIterator.NextMarker
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPathIterator 方法. インクリメントGraphicsPathIteratorpath の次のマーカーに移動しout パラメータを介して開始インデックスと終了インデックスを返します
+title: "GraphicsPathIterator.NextMarker"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPathIterator メソッド。GraphicsPathIterator をパス内の次のマーカーへ進め、開始インデックスと終了インデックスを out パラメータで返します"
 type: docs
 weight: 80
 url: /ja/net/system.drawing.drawing2d/graphicspathiterator/nextmarker/
 ---
 ## NextMarker(out int, out int) {#nextmarker}
 
-インクリメント[`GraphicsPathIterator`](../)path の次のマーカーに移動し、[out] パラメータを介して開始インデックスと終了インデックスを返します。
+[`GraphicsPathIterator`](../) をパス内の次のマーカーへ進め、開始インデックスと終了インデックスを [out] パラメータで返します。
 
 ```csharp
 public int NextMarker(out int startIndex, out int endIndex)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| startIndex | Int32& | [アウト] このパラメーターに指定された整数参照 receive サブパスを開始するポイントのインデックス。 |
-| endIndex | Int32& | [アウト] このパラメーターに指定された整数参照 receive startIndex が指すサブパスを終了するポイントのインデックス。 |
+| startIndex | Int32& | [out] このパラメータに渡された整数参照は、サブパスの開始点のインデックスを受け取ります。 |
+| endIndex | Int32& | [out] このパラメータに渡された整数参照は、startIndex が指すサブパスの終了点のインデックスを受け取ります。 |
 
 ### 戻り値
 
 このマーカーと次のマーカーの間のポイント数。
 
-### 関連項目
+### 参照
 
 * class [GraphicsPathIterator](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## NextMarker(GraphicsPath) {#nextmarker_1}
 
-これ[`GraphicsPathIterator`](../)オブジェクトは[`GraphicsPath`](../../graphicspath/)それに関連付けられたオブジェクト. このメソッドは、関連付けられた[`GraphicsPath`](../../graphicspath/)path 内の次のマーカーにコピーし、現在のマーカーと次のマーカー (またはパスの終わり) の間に含まれるすべてのポイントを 1 秒にコピーします。[`GraphicsPath`](../../graphicspath/)パラメータに渡されたオブジェクト.
+この [`GraphicsPathIterator`](../) オブジェクトには関連付けられた [`GraphicsPath`](../../graphicspath/) オブジェクトがあります。このメソッドは、関連する [`GraphicsPath`](../../graphicspath/) をパス内の次のマーカーへ進め、現在のマーカーと次のマーカー（またはパスの終端）間に含まれるすべてのポイントを、パラメータとして渡された第2の [`GraphicsPath`](../../graphicspath/) オブジェクトにコピーします。
 
 ```csharp
 public int NextMarker(GraphicsPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| path | GraphicsPath | の[`GraphicsPath`](../../graphicspath/)ポイントがコピーされるオブジェクト。 |
+| path | GraphicsPath | ポイントがコピーされる対象の[`GraphicsPath`](../../graphicspath/)オブジェクトです。 |
 
 ### 戻り値
 
 このマーカーと次のマーカーの間のポイント数。
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../../graphicspath/)
 * class [GraphicsPathIterator](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Black
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 黒を取得しますPen.
+title: "Pens.Black"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。黒いペンを取得します"
 type: docs
 weight: 80
 url: /ja/net/system.drawing/pens/black/
 ---
 ## Pens.Black property
 
-黒を取得しますPen.
+black ペンを取得します。
 
 ```csharp
 public static Pen Black { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-黒Pen.
+黒いペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

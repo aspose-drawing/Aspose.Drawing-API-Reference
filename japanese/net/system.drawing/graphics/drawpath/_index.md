@@ -1,7 +1,7 @@
 ---
-title: Graphics.DrawPath
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. GraphicsPath を描画します
+title: "Graphics.DrawPath"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。GraphicsPath を描画します。"
 type: docs
 weight: 390
 url: /ja/net/system.drawing/graphics/drawpath/
@@ -14,17 +14,17 @@ GraphicsPath を描画します。
 public void DrawPath(Pen pen, GraphicsPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | Penパスの色、幅、およびスタイルを決定します。 |
-| path | GraphicsPath | 描画する GraphicsPath。 |
+| ペン | Pen | パスの色、幅、スタイルを決定する Pen。 |
+| パス | GraphicsPath | 描画する GraphicsPath。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

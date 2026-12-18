@@ -1,32 +1,32 @@
 ---
-title: Class PrintDocument
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Printing.PrintDocument クラス. Windows フォーム アプリケーションから印刷するときに出力をプリンターに送信する再利用可能なオブジェクトを定義します
+title: "クラス PrintDocument"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Printing.PrintDocument クラス。Windows Forms アプリケーションから印刷する際に出力をプリンターに送信する再利用可能なオブジェクトを定義します"
 type: docs
-weight: 970
+weight: 930
 url: /ja/net/system.drawing.printing/printdocument/
 ---
 ## PrintDocument class
 
-Windows フォーム アプリケーションから印刷するときに、出力をプリンターに送信する再利用可能なオブジェクトを定義します。
+Windows Forms アプリケーションから印刷する際に、プリンターへ出力を送信する再利用可能なオブジェクトを定義します。
 
 ```csharp
 public class PrintDocument : Component
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PrintDocument](printdocument/)() | デフォルトのコンストラクター。 |
+| [PrintDocument](printdocument/)() | デフォルト コンストラクタです。 |
 
-### 備考
+## 備考
 
-まだ実装されていません。すべての呼び出しは、NotImplementedException.
+まだ実装されていません。すべての呼び出しは NotImplementedException をスローします。
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Printing](../../system.drawing.printing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

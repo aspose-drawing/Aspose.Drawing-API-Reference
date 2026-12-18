@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.First
-second_title: Aspose.Drawing for .NET API リファレンス
-description: CharacterRange 財産. この文字列の最初の文字の文字列内の位置を取得または設定しますCharacterRange.
+title: "CharacterRange.First"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "CharacterRange プロパティ。この CharacterRange の最初の文字の文字列内位置を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing/characterrange/first/
 ---
 ## CharacterRange.First property
 
-この文字列の最初の文字の文字列内の位置を取得または設定しますCharacterRange.
+この CharacterRange の最初の文字の文字列内位置を取得または設定します。
 
 ```csharp
 public int First { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-この最初の位置CharacterRange.
+この CharacterRange の最初の位置。
 
-### 関連項目
+### 参照
 
 * struct [CharacterRange](../)
-* 名前空間 [System.Drawing](../../characterrange/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

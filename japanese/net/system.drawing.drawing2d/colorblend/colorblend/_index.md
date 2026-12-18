@@ -1,43 +1,43 @@
 ---
-title: ColorBlend.ColorBlend
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorBlend コンストラクタ. の新しいインスタンスを初期化しますColorBlendclass.
+title: "ColorBlend.ColorBlend"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorBlend コンストラクタ。ColorBlend クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.drawing2d/colorblend/colorblend/
 ---
 ## ColorBlend() {#constructor}
 
-の新しいインスタンスを初期化します[`ColorBlend`](../)class.
+[`ColorBlend`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ColorBlend()
 ```
 
-### 関連項目
+### 参照
 
 * class [ColorBlend](../)
-* 名前空間 [System.Drawing.Drawing2D](../../colorblend/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorBlend(int) {#constructor_1}
 
-の新しいインスタンスを初期化します[`ColorBlend`](../)指定された数の色と位置を持つクラス.
+[`ColorBlend`](../) クラスの新しいインスタンスを、指定された色数と位置数で初期化します。
 
 ```csharp
 public ColorBlend(int count)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| count | Int32 | この中の色と位置の数ColorBlend. |
+| count | Int32 | この ColorBlend の色数と位置数。 |
 
-### 関連項目
+### 参照
 
 * class [ColorBlend](../)
-* 名前空間 [System.Drawing.Drawing2D](../../colorblend/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 

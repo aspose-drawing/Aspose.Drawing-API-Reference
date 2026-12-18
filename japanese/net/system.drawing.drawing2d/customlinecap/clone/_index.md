@@ -1,14 +1,14 @@
 ---
-title: CustomLineCap.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: CustomLineCap 方法. これの正確なコピーを作成しますCustomLineCap.
+title: "CustomLineCap.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "CustomLineCap メソッド。 この CustomLineCap の正確なコピーを作成します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing.drawing2d/customlinecap/clone/
 ---
 ## CustomLineCap.Clone method
 
-これの正確なコピーを作成しますCustomLineCap.
+この CustomLineCap の正確なコピーを作成します。
 
 ```csharp
 public object Clone()
@@ -16,12 +16,12 @@ public object Clone()
 
 ### 戻り値
 
-のCustomLineCapこのメソッドは、オブジェクトとしてキャストして作成します。
+このメソッドが作成する CustomLineCap をオブジェクトとしてキャストしたもの。
 
-### 関連項目
+### 参照
 
 * class [CustomLineCap](../)
-* 名前空間 [System.Drawing.Drawing2D](../../customlinecap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ColorConverter.ColorConverter
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorConverter コンストラクタ. デフォルトのコンストラクター
+title: "ColorConverter.ColorConverter"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorConverter コンストラクタ。デフォルトコンストラクタ"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/colorconverter/colorconverter/
 ---
 ## ColorConverter constructor
 
-デフォルトのコンストラクター。
+デフォルト コンストラクタです。
 
 ```csharp
 public ColorConverter()
 ```
 
-### 関連項目
+### 参照
 
 * class [ColorConverter](../)
-* 名前空間 [System.Drawing](../../colorconverter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colorconverter/)
+* assembly [Aspose.Drawing](../../../)
 
 

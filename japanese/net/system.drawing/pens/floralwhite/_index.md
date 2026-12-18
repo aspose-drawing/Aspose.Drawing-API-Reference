@@ -1,28 +1,28 @@
 ---
-title: Pens.FloralWhite
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. フローラル ホワイトを取得しますPen.
+title: "Pens.FloralWhite"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。フローラルホワイトペンを取得します"
 type: docs
 weight: 440
 url: /ja/net/system.drawing/pens/floralwhite/
 ---
 ## Pens.FloralWhite property
 
-フローラル ホワイトを取得しますPen.
+フローラルホワイトのペンを取得します。
 
 ```csharp
 public static Pen FloralWhite { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-フローラル ホワイトPen.
+フローラルホワイトペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

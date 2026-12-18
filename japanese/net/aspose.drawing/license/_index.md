@@ -1,20 +1,20 @@
 ---
-title: Class License
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Aspose.Drawing.License クラス. コンポーネントのライセンスを取得する方法を提供します
+title: "クラス ライセンス"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Aspose.Drawing.License クラス。コンポーネントのライセンスを付与するメソッドを提供します。"
 type: docs
-weight: 10
+weight: 860
 url: /ja/net/aspose.drawing/license/
 ---
 ## License class
 
-コンポーネントのライセンスを取得する方法を提供します。
+コンポーネントをライセンスするためのメソッドを提供します。
 
 ```csharp
 public class License
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
@@ -24,12 +24,12 @@ public class License
 
 | 名前 | 説明 |
 | --- | --- |
-| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense)(Stream) | コンポーネントのライセンスを取得します。 |
-| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense_1)(string) | コンポーネントのライセンスを取得します。 |
+| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense)(Stream) | コンポーネントにライセンスを付与します。 |
+| [SetLicense](../../aspose.drawing/license/setlicense/#setlicense_1)(string) | コンポーネントにライセンスを付与します。 |
 
-### 例
+## 例
 
-この例では、 を含むフォルダーで MyLicense.lic という名前のライセンス ファイルを検索しようとします。 呼び出しアセンブリを含むフォルダー内のコンポーネント、 エントリ アセンブリのフォルダー内、および呼び出しアセンブリの埋め込みリソース内のコンポーネント.
+この例では、コンポーネントが含まれるフォルダー、呼び出し元アセンブリが含まれるフォルダー、エントリ アセンブリのフォルダー、そして呼び出し元アセンブリの埋め込みリソース内で、MyLicense.lic という名前のライセンス ファイルを検索しようとします。
 
 ```csharp
 [C#]
@@ -39,9 +39,9 @@ license.SetLicense("MyLicense.lic");
 
 ```
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Drawing](../../aspose.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [Aspose.Drawing](../../aspose.drawing/)
+* assembly [Aspose.Drawing.Common](../../)
 
 

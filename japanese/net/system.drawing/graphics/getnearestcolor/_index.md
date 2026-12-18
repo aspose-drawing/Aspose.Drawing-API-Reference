@@ -1,32 +1,32 @@
 ---
-title: Graphics.GetNearestColor
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. 指定された色に最も近い色を取得しますColor構造体.
+title: "Graphics.GetNearestColor"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。指定された Color 構造体に最も近い色を取得します。"
 type: docs
 weight: 580
 url: /ja/net/system.drawing/graphics/getnearestcolor/
 ---
 ## Graphics.GetNearestColor method
 
-指定された色に最も近い色を取得しますColor構造体.
+指定された Color 構造体に最も近い色を取得します。
 
 ```csharp
 public Color GetNearestColor(Color color)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| color | Color | Color一致を見つける構造。 |
+| 色 | Color | 一致を検索する対象の Color 構造体。 |
 
 ### 戻り値
 
-あColorで指定された色に最も近い色を表す構造体*color*パラメータ。
+*color* パラメーターで指定された色に最も近い色を表す Color 構造体。
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Enum GraphicsUnit
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.GraphicsUnit 列挙. 指定されたデータの測定単位を指定します
+title: "列挙体 GraphicsUnit"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.GraphicsUnit 列挙体。指定されたデータの測定単位を示します。"
 type: docs
-weight: 560
+weight: 550
 url: /ja/net/system.drawing/graphicsunit/
 ---
 ## GraphicsUnit enumeration
@@ -16,19 +16,19 @@ public enum GraphicsUnit
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| World | `0` | 測定単位としてワールド座標系の単位を指定します。 |
-| Display | `1` | ディスプレイ デバイスの測定単位を指定します。通常、ビデオ ディスプレイの場合はピクセル、プリンターの場合は 1/100 インチです。 |
-| Pixel | `2` | 測定単位としてデバイス ピクセルを指定します。 |
-| Point | `3` | 測定単位としてプリンターのポイント (1/72 インチ) を指定します。 |
-| Inch | `4` | 測定単位としてインチを指定します。 |
-| Document | `5` | 測定単位として文書単位 (1/300 インチ) を指定します。 |
-| Millimeter | `6` | 測定単位としてミリメートルを指定します。 |
+| World | `0` | 世界座標系の単位を測定単位として指定します。 |
+| Display | `1` | ディスプレイデバイスの測定単位を指定します。通常、ビデオディスプレイはピクセル、プリンターは 1/100 インチです。 |
+| Pixel | `2` | デバイスピクセルを測定単位として指定します。 |
+| Point | `3` | プリンターのポイント (1/72 インチ) を測定単位として指定します。 |
+| Inch | `4` | インチを測定単位として指定します。 |
+| Document | `5` | 文書単位 (1/300 インチ) を測定単位として指定します。 |
+| Millimeter | `6` | ミリメートルを測定単位として指定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

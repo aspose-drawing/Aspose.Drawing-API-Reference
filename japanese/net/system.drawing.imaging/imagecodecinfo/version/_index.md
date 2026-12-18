@@ -1,7 +1,7 @@
 ---
-title: ImageCodecInfo.Version
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageCodecInfo 財産. コーデックのバージョン番号を取得または設定します
+title: "ImageCodecInfo.Version"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageCodecInfo プロパティ。コーデックのバージョン番号を取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/system.drawing.imaging/imagecodecinfo/version/
@@ -14,10 +14,10 @@ url: /ja/net/system.drawing.imaging/imagecodecinfo/version/
 public int Version { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageCodecInfo](../)
-* 名前空間 [System.Drawing.Imaging](../../imagecodecinfo/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

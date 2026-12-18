@@ -1,57 +1,57 @@
 ---
-title: Class Icon
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Icon クラス. オブジェクトを表すために使用される小さなビットマップ イメージである Windows アイコンを表します アイコンは透明なビットマップと考えることができますがそのサイズはシステムによって決定されます
+title: "クラス Icon"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Icon クラス。オブジェクトを表すために使用される小さなビットマップ画像である Windows アイコンを表します。アイコンは透明ビットマップと考えることができますが、サイズはシステムによって決定されます。"
 type: docs
-weight: 570
+weight: 560
 url: /ja/net/system.drawing/icon/
 ---
 ## Icon class
 
-オブジェクトを表すために使用される小さなビットマップ イメージである Windows アイコンを表します。 アイコンは透明なビットマップと考えることができますが、そのサイズはシステムによって決定されます。
+Windows アイコンを表します。これはオブジェクトを表すために使用される小さなビットマップ画像です。アイコンは透明ビットマップと考えることができますが、サイズはシステムによって決定されます。
 
 ```csharp
 public sealed class Icon : ICloneable, IDisposable, ISerializable
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Icon](icon/#constructor_2)(Stream) | の新しいインスタンスを初期化します`Icon`指定されたデータストリームからのクラス. |
-| [Icon](icon/#constructor_5)(string) | の新しいインスタンスを初期化します`Icon`指定したファイル名からのクラス. |
-| [Icon](icon/#constructor_1)(Icon, Size) | の新しいインスタンスを初期化します`Icon`クラスと一致し、要求されたサイズに一致するアイコンのバージョンを見つけようとします. |
-| [Icon](icon/#constructor_4)(Stream, Size) | の新しいインスタンスを初期化します`Icon`指定されたストリームから指定されたサイズのクラス. |
-| [Icon](icon/#constructor_7)(string, Size) | の新しいインスタンスを初期化します`Icon`指定されたファイルから指定されたサイズのクラス. |
-| [Icon](icon/#constructor_8)(Type, string) | の新しいインスタンスを初期化します`Icon`指定されたアセンブリ内のリソースからのクラス. |
-| [Icon](icon/#constructor)(Icon, int, int) | の新しいインスタンスを初期化します`Icon`要求されたサイズに一致するアイコンのバージョンを見つけようとします.. |
-| [Icon](icon/#constructor_3)(Stream, int, int) | の新しいインスタンスを初期化します`Icon`指定されたデータストリームから、指定された幅と高さを持つクラス. |
-| [Icon](icon/#constructor_6)(string, int, int) | の新しいインスタンスを初期化します`Icon`指定されたファイルから指定された幅と高さを持つクラス. |
+| [Icon](icon/#constructor_2)(Stream) | 指定されたデータストリームから `Icon` クラスの新しいインスタンスを初期化します。 |
+| [Icon](icon/#constructor_5)(string) | 指定されたファイル名から `Icon` クラスの新しいインスタンスを初期化します。 |
+| [Icon](icon/#constructor_1)(Icon, Size) | `Icon` クラスの新しいインスタンスを初期化し、要求されたサイズに一致するアイコンのバージョンを検索しようとします。 |
+| [Icon](icon/#constructor_4)(Stream, Size) | 指定されたサイズで、指定されたストリームから `Icon` クラスの新しいインスタンスを初期化します。 |
+| [Icon](icon/#constructor_7)(string, Size) | 指定されたサイズで、指定されたファイルから `Icon` クラスの新しいインスタンスを初期化します。 |
+| [Icon](icon/#constructor_8)(Type, string) | 指定されたアセンブリ内のリソースから `Icon` クラスの新しいインスタンスを初期化します。 |
+| [Icon](icon/#constructor)(Icon, int, int) | `Icon` クラスの新しいインスタンスを初期化し、要求されたサイズに一致するアイコンのバージョンを検索しようとします。。 |
+| [Icon](icon/#constructor_3)(Stream, int, int) | 指定されたデータストリームから、指定された幅と高さで `Icon` クラスの新しいインスタンスを初期化します。 |
+| [Icon](icon/#constructor_6)(string, int, int) | 指定されたファイルから、指定された幅と高さで `Icon` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Handle](../../system.drawing/icon/handle/) { get; } | このハンドルを取得しますIcon.これはハンドルのコピーではありません。解放しないでください。 |
-| [Height](../../system.drawing/icon/height/) { get; } | この高さを取得しますIcon. |
-| [Size](../../system.drawing/icon/size/) { get; } | このサイズを取得しますIcon. |
-| [Width](../../system.drawing/icon/width/) { get; } | この幅を取得しますIcon. |
+| [Handle](../../system.drawing/icon/handle/) { get; } | この Icon のハンドルを取得します。これはハンドルのコピーではありません。解放しないでください。 |
+| [Height](../../system.drawing/icon/height/) { get; } | この Icon の高さを取得します。 |
+| [Size](../../system.drawing/icon/size/) { get; } | この Icon のサイズを取得します。 |
+| [Width](../../system.drawing/icon/width/) { get; } | この Icon の幅を取得します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| static [ExtractAssociatedIcon](../../system.drawing/icon/extractassociatedicon/)(string) | 指定されたファイルに含まれる画像のアイコン表現を返します. |
-| static [FromHandle](../../system.drawing/icon/fromhandle/)(IntPtr) | GDI+ を作成しますIcon指定された Windows ハンドルからアイコン (HICON). へ |
-| [Clone](../../system.drawing/icon/clone/)() | はIcon、複製画像を作成します. |
-| [Dispose](../../system.drawing/icon/dispose/)() | アンマネージ リソースの解放、解放、またはリセットに関連するアプリケーション定義のタスクを実行します。 |
-| [Save](../../system.drawing/icon/save/)(Stream) | これを保存しますIcon指定された出力へStream. |
-| [ToBitmap](../../system.drawing/icon/tobitmap/)() | これを変換Icon GDI+にBitmap. |
-| override [ToString](../../system.drawing/icon/tostring/)() | を説明する人間が読める文字列を取得します。Icon. |
+| static [ExtractAssociatedIcon](../../system.drawing/icon/extractassociatedicon/)(string) | 指定されたファイルに含まれる画像のアイコン表現を返します。 |
+| static [FromHandle](../../system.drawing/icon/fromhandle/)(IntPtr) | 指定された Windows のアイコンハンドル (HICON) から GDI+ アイコンを作成します。 |
+| [Clone](../../system.drawing/icon/clone/)() | Icon をクローンし、重複した画像を作成します。 |
+| [Dispose](../../system.drawing/icon/dispose/)() | アンマネージド リソースの解放、リリース、またはリセットに関連するアプリケーション定義のタスクを実行します。 |
+| [Save](../../system.drawing/icon/save/)(Stream) | この Icon を指定された出力ストリームに保存します。 |
+| [ToBitmap](../../system.drawing/icon/tobitmap/)() | この Icon を GDI+ ビットマップに変換します。 |
+| override [ToString](../../system.drawing/icon/tostring/)() | Icon を説明する人間が読める文字列を取得します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

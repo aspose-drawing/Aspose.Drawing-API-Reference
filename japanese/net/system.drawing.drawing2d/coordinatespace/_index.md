@@ -1,14 +1,14 @@
 ---
-title: Enum CoordinateSpace
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Drawing2D.CoordinateSpace 列挙. 座標を評価するときに使用するシステムを指定します
+title: "列挙体 CoordinateSpace"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Drawing2D.CoordinateSpace 列挙体。座標を評価する際に使用するシステムを指定します。"
 type: docs
 weight: 190
 url: /ja/net/system.drawing.drawing2d/coordinatespace/
 ---
 ## CoordinateSpace enumeration
 
-座標を評価するときに使用するシステムを指定します。
+座標を評価する際に使用するシステムを指定します。
 
 ```csharp
 public enum CoordinateSpace
@@ -16,15 +16,15 @@ public enum CoordinateSpace
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| World | `0` | 座標がワールド座標コンテキスト内にあることを指定します。ワールド座標 は、モデリング環境などの非物理的な環境で使用されます. |
-| Page | `1` | 座標がページ座標コンテキスト内にあることを指定します。それらの単位は、Graphics.PageUnit プロパティによって定義された であり、GraphicsUnit 列挙の要素の 1 つでなければなりません. |
-| Device | `2` | 座標がデバイス座標コンテキスト内にあることを指定します。 computer 画面では、デバイス座標は通常、ピクセル単位で測定されます. |
+| World | `0` | 座標がワールド座標コンテキストにあることを指定します。ワールド座標は、モデリング環境などの非物理的環境で使用されます。 |
+| Page | `1` | 座標がページ座標コンテキストにあることを指定します。その単位は Graphics.PageUnit プロパティで定義され、GraphicsUnit 列挙体の要素のいずれかでなければなりません。 |
+| Device | `2` | 座標がデバイス座標コンテキストにあることを指定します。コンピュータ画面ではデバイス座標は通常ピクセルで測定されます。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

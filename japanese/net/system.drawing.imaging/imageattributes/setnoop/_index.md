@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.SetNoOp
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリの色調整をオフにします を呼び出すことができますClearNoOp call の前にあった色調整設定を元に戻す メソッドSetNoOp method.
+title: "ImageAttributes.SetNoOp"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトのカテゴリに対してカラー調整をオフにします。`SetNoOp` メソッドを呼び出す前のカラー調整設定を復元するには、ClearNoOp メソッドを呼び出すことができます。"
 type: docs
 weight: 190
 url: /ja/net/system.drawing.imaging/imageattributes/setnoop/
 ---
 ## SetNoOp() {#setnoop}
 
-デフォルト カテゴリの色調整をオフにします。 を呼び出すことができます。[`ClearNoOp`](../clearnoop/) call の前にあった色調整設定を元に戻す メソッド`SetNoOp` method.
+デフォルトのカテゴリに対してカラー調整をオフにします。[`ClearNoOp`](../clearnoop/) メソッドを呼び出すことで、`SetNoOp` メソッドを呼び出す前に設定されていたカラー調整設定を復元できます。
 
 ```csharp
 public void SetNoOp()
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetNoOp(ColorAdjustType) {#setnoop_1}
 
-指定したカテゴリの色調整をオフにします。あなたは呼び出すことができます[`ClearNoOp`](../clearnoop/) メソッドを使用して、call の前に設定されていた色調整設定を`SetNoOp` method.
+指定されたカテゴリに対してカラー調整をオフにします。[`ClearNoOp`](../clearnoop/) メソッドを呼び出すことで、`SetNoOp` メソッドを呼び出す前に設定されていたカラー調整設定を復元できます。
 
 ```csharp
 public void SetNoOp(ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| type | ColorAdjustType | の要素ColorAdjustTypecolor correction がオフになっているカテゴリを指定します。 |
+| type | ColorAdjustType | ColorAdjustType の要素で、カラー補正がオフになるカテゴリを指定します。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

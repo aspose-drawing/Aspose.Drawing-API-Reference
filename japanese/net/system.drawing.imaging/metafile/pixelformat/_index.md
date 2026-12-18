@@ -1,14 +1,14 @@
 ---
-title: Metafile.PixelFormat
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 財産. このピクセル形式を取得しますImage.
+title: "Metafile.PixelFormat"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile プロパティ。 この Image のピクセル形式を取得します"
 type: docs
 weight: 50
 url: /ja/net/system.drawing.imaging/metafile/pixelformat/
 ---
 ## Metafile.PixelFormat property
 
-このピクセル形式を取得しますImage.
+この Image のピクセル形式を取得します。
 
 ```csharp
 public override PixelFormat PixelFormat { get; }
@@ -16,13 +16,13 @@ public override PixelFormat PixelFormat { get; }
 
 ### 戻り値
 
-あPixelFormatこれは、このピクセル形式を表しますImage.
+この Image のピクセル形式を表す PixelFormat。
 
-### 関連項目
+### 参照
 
 * enum [PixelFormat](../../pixelformat/)
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

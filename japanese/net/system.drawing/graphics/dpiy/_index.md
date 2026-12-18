@@ -1,14 +1,14 @@
 ---
-title: Graphics.DpiY
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. この垂直解像度を取得しますGraphics.
+title: "Graphics.DpiY"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。 この Graphics の垂直解像度を取得します。"
 type: docs
 weight: 80
 url: /ja/net/system.drawing/graphics/dpiy/
 ---
 ## Graphics.DpiY property
 
-この垂直解像度を取得しますGraphics.
+この Graphics の垂直解像度を取得します。
 
 ```csharp
 public float DpiY { get; }
@@ -16,12 +16,12 @@ public float DpiY { get; }
 
 ### 戻り値
 
-これによってサポートされる垂直解像度の値 (インチあたりのドット数) Graphics.
+この Graphics がサポートする垂直解像度（dpi）です。
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

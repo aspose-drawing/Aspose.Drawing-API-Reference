@@ -1,7 +1,7 @@
 ---
-title: Matrix.IsInvertible
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Matrix 財産. この Matrix が可逆かどうかを示す値を取得します
+title: "Matrix.IsInvertible"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Matrix property. この Matrix が可逆かどうかを示す値を取得します"
 type: docs
 weight: 40
 url: /ja/net/system.drawing.drawing2d/matrix/isinvertible/
@@ -14,10 +14,10 @@ url: /ja/net/system.drawing.drawing2d/matrix/isinvertible/
 public bool IsInvertible { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Asterisk
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons 財産. を取得しますIconシステム アスタリスク アイコンを含むオブジェクト WIN32 IDI_ASTERISK.
+title: "SystemIcons.Asterisk"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons プロパティ。 システムアスタリスクアイコン WIN32 IDI_ASTERISK を含む Icon オブジェクトを取得します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/systemicons/asterisk/
 ---
 ## SystemIcons.Asterisk property
 
-を取得しますIconシステム アスタリスク アイコンを含むオブジェクト (WIN32: IDI_ASTERISK).
+システムのアスタリスク アイコン (WIN32: IDI_ASTERISK) を含む Icon オブジェクトを取得します。
 
 ```csharp
 public static Icon Asterisk { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アンIconシステム アスタリスク アイコンを含むオブジェクト.
+システムアスタリスクアイコンを含む Icon オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

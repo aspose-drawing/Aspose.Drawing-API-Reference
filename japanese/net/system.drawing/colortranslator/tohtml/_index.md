@@ -1,32 +1,32 @@
 ---
-title: ColorTranslator.ToHtml
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorTranslator 方法. 指定されたColor構造を HTML 文字列の色表現に変換します
+title: "ColorTranslator.ToHtml"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorTranslator メソッド。指定された Color 構造体を HTML 文字列カラー表現に変換します。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/colortranslator/tohtml/
 ---
 ## ColorTranslator.ToHtml method
 
-指定されたColor構造を HTML 文字列の色表現に変換します。
+指定された Color 構造体を HTML 文字列のカラー表現に変換します。
 
 ```csharp
 public static string ToHtml(Color c)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| c | Color | のColor翻訳する構造。 |
+| c | Color | 変換する Color 構造体。 |
 
 ### 戻り値
 
-HTML の色を表す文字列。
+HTML カラーを表す文字列。
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* 名前空間 [System.Drawing](../../colortranslator/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 

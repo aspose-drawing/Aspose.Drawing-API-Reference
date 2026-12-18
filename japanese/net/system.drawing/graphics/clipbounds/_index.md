@@ -1,28 +1,28 @@
 ---
-title: Graphics.ClipBounds
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. を取得しますRectangleFこのクリッピング領域を境界付ける構造Graphics.
+title: "Graphics.ClipBounds"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics のプロパティです。この Graphics のクリッピング領域を囲む RectangleF 構造体を取得します。"
 type: docs
 weight: 40
 url: /ja/net/system.drawing/graphics/clipbounds/
 ---
 ## Graphics.ClipBounds property
 
-を取得します[`RectangleF`](../../rectanglef/)このクリッピング領域を境界付ける構造[`Graphics`](../).
+`[`RectangleF`](../../rectanglef/)` 構造体を取得し、この `[`Graphics`](../)` のクリッピング領域を囲みます。
 
 ```csharp
 public RectangleF ClipBounds { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-[`RectangleF`](../../rectanglef/)このクリッピング領域を境界付ける構造[`Graphics`](../).
+この `[`Graphics`](../)` のクリッピング領域を囲む `[`RectangleF`](../../rectanglef/)` 構造体。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

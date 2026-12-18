@@ -1,109 +1,109 @@
 ---
-title: Size.op_Multiply
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size 方法. を乗算しますSizeによってInt32生産Size.
+title: "Size.op_Multiply"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size メソッド。Size を Int32 で乗算し、Size を生成します。"
 type: docs
 weight: 200
 url: /ja/net/system.drawing/size/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-を乗算します[`Size`](../)によってInt32生産[`Size`](../).
+`[`Size`](../)` を Int32 で乗算し、[`Size`](../) を生成します。
 
 ```csharp
 public static Size operator *(int left, Size right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | Int32 | タイプの乗数Int32. |
-| right | Size | タイプの被乗数[`Size`](../). |
+| 左 | Int32 | Int32 型の乗数。 |
+| right | Size | `[`Size`](../)` 型の被乗数。 |
 
 ### 戻り値
 
-タイプの製品[`Size`](../).
+`[`Size`](../)` 型の積。
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-乗算[`Size`](../)によってInt32生産[`Size`](../).
+`[`Size`](../)` を Int32 で乗算し、[`Size`](../) を生成します。
 
 ```csharp
 public static Size operator *(Size left, int right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | Size | タイプの被乗数[`Size`](../). |
-| right | Int32 | タイプの乗数Int32. |
+| left | Size | `[`Size`](../)` 型の被乗数。 |
+| 右 | Int32 | Int32 型の乗数。 |
 
 ### 戻り値
 
-タイプの製品[`Size`](../).
+`[`Size`](../)` 型の積。
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_2}
 
-乗算[`Size`](../)によってSingle生産[`SizeF`](../../sizef/).
+`[`Size`](../)` を Single で乗算し、[`SizeF`](../../sizef/) を生成します。
 
 ```csharp
 public static SizeF operator *(float left, Size right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | Single | タイプの乗数Single. |
-| right | Size | タイプの被乗数[`Size`](../). |
+| 左 | Single | Single 型の乗数。 |
+| right | Size | `[`Size`](../)` 型の被乗数。 |
 
 ### 戻り値
 
-タイプの製品[`SizeF`](../../sizef/).
+`[`SizeF`](../../sizef/)` 型の積。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_3}
 
-乗算[`Size`](../)によってSingle生産[`SizeF`](../../sizef/).
+`[`Size`](../)` を Single で乗算し、[`SizeF`](../../sizef/) を生成します。
 
 ```csharp
 public static SizeF operator *(Size left, float right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | Size | タイプの被乗数[`Size`](../). |
-| right | Single | タイプの乗数Single. |
+| left | Size | `[`Size`](../)` 型の被乗数。 |
+| 右 | Single | Single 型の乗数。 |
 
 ### 戻り値
 
-タイプの製品[`SizeF`](../../sizef/).
+`[`SizeF`](../../sizef/)` 型の積。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

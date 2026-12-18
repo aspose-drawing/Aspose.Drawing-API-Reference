@@ -1,7 +1,7 @@
 ---
-title: RectangleF.RectangleF
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF コンストラクタ. 指定された位置とサイズで RectangleF 構造体の新しいインスタンスを初期化します
+title: "RectangleF.RectangleF"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF コンストラクタ。指定された位置とサイズで RectangleF 構造体の新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/rectanglef/rectanglef/
@@ -14,18 +14,18 @@ url: /ja/net/system.drawing/rectanglef/rectanglef/
 public RectangleF(PointF location, SizeF size)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| location | PointF | 四角形領域の左上隅を表す PointF。 |
-| size | SizeF | 四角形領域の幅と高さを表す SizeF。 |
+| 位置 | PointF | 矩形領域の左上隅を表す PointF。 |
+| サイズ | SizeF | 矩形領域の幅と高さを表す SizeF。 |
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,17 +37,17 @@ public RectangleF(PointF location, SizeF size)
 public RectangleF(float x, float y, float width, float height)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| x | Single | 四角形の左上隅の x 座標。 |
-| y | Single | 四角形の左上隅の y 座標。 |
-| width | Single | 長方形の幅。 |
-| height | Single | 長方形の高さ。 |
+| x | Single | 矩形の左上隅の x 座標。 |
+| y | Single | 矩形の左上隅の y 座標。 |
+| 幅 | Single | 矩形の幅。 |
+| 高さ | Single | 矩形の高さ。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

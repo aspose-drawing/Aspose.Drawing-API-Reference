@@ -1,32 +1,32 @@
 ---
-title: Color.FromKnownColor
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 方法. を作成しますColor指定された事前定義された color. からの構造
+title: "Color.FromKnownColor"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color メソッド。 指定された事前定義色から Color 構造体を作成します"
 type: docs
 weight: 1440
 url: /ja/net/system.drawing/color/fromknowncolor/
 ---
 ## Color.FromKnownColor method
 
-を作成しますColor指定された事前定義された color. からの構造
+指定された既定のカラーから Color 構造体を作成します。
 
 ```csharp
 public static Color FromKnownColor(KnownColor color)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| color | KnownColor | の要素KnownColor列挙。 |
+| 色 | KnownColor | KnownColor 列挙体の要素です。 |
 
 ### 戻り値
 
-のColorこのメソッドが作成するもの。
+このメソッドが作成する Color です。
 
-### 関連項目
+### 参照
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

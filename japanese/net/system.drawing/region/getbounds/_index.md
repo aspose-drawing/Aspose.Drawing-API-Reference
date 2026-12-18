@@ -1,33 +1,33 @@
 ---
-title: Region.GetBounds
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. を取得しますRectangleFこれを囲む長方形を表す構造体Region の描画面にGraphicsobject.
+title: "Region.GetBounds"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。Graphics オブジェクトの描画面上でこの Region を囲む矩形を表す RectangleF 構造体を取得します"
 type: docs
 weight: 70
 url: /ja/net/system.drawing/region/getbounds/
 ---
 ## Region.GetBounds method
 
-を取得しますRectangleFこれを囲む長方形を表す構造体Region の描画面にGraphicsobject.
+Graphics オブジェクトの描画面上でこの Region を囲む矩形を表す RectangleF 構造体を取得します。
 
 ```csharp
 public RectangleF GetBounds(Graphics g)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| g | Graphics | のGraphicsこれでRegion描かれています。 |
+| g | Graphics | この Region が描画される Graphics。 |
 
 ### 戻り値
 
-あRectangleFthis の外接する四角形を表す構造体Region指定された描画面で。
+指定された描画面上でこの Region の境界矩形を表す RectangleF 構造体。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../../graphics/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

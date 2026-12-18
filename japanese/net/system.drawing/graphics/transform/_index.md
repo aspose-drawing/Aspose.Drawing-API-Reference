@@ -1,14 +1,14 @@
 ---
-title: Graphics.Transform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. このジオメトリック ワールド変換のコピーを取得または設定しますGraphics.
+title: "Graphics.Transform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。 この Graphics の幾何学的ワールド変換のコピーを取得または設定します。"
 type: docs
 weight: 190
 url: /ja/net/system.drawing/graphics/transform/
 ---
 ## Graphics.Transform property
 
-このジオメトリック ワールド変換のコピーを取得または設定しますGraphics.
+この Graphics の幾何学的ワールド変換のコピーを取得または設定します。
 
 ```csharp
 public Matrix Transform { get; set; }
@@ -16,13 +16,13 @@ public Matrix Transform { get; set; }
 
 ### 戻り値
 
-のコピーMatrixこれは、このための幾何学的世界変換 を表しますGraphics.
+この Graphics の幾何学的ワールド変換を表す Matrix のコピーです。
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

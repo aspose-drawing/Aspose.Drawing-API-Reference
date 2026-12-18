@@ -1,14 +1,14 @@
 ---
-title: Color.ToKnownColor
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 方法. を取得しますKnownColorこれの価値Color構造体.
+title: "Color.ToKnownColor"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color メソッド。 この Color 構造体の KnownColor 値を取得します"
 type: docs
 weight: 1610
 url: /ja/net/system.drawing/color/toknowncolor/
 ---
 ## Color.ToKnownColor method
 
-を取得します[`KnownColor`](../../knowncolor/)これの価値Color構造体.
+この Color 構造体の [`KnownColor`](../../knowncolor/) 値を取得します。
 
 ```csharp
 public KnownColor ToKnownColor()
@@ -16,13 +16,13 @@ public KnownColor ToKnownColor()
 
 ### 戻り値
 
-の要素[`KnownColor`](../../knowncolor/)列挙、Color を使用して定義済みの色から作成されます。String)メソッドまたはFromKnownColor方法;それ以外の場合は 0.
+Color が事前定義された色から、String) メソッドまたは FromKnownColor メソッドのいずれかを使用して作成された場合の [`KnownColor`](../../knowncolor/) 列挙体の要素です。そうでない場合は 0 です。
 
-### 関連項目
+### 参照
 
 * enum [KnownColor](../../knowncolor/)
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

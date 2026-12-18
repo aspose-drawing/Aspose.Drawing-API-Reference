@@ -1,24 +1,24 @@
 ---
-title: HatchBrush.BackgroundColor
-second_title: Aspose.Drawing for .NET API リファレンス
-description: HatchBrush 財産. これによって描かれたハッチ線の間のスペースの色を取得しますHatchBrushobject.
+title: "HatchBrush.BackgroundColor"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "HatchBrush プロパティ。この HatchBrush オブジェクトが描画するハッチ線間の空白の色を取得します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.drawing2d/hatchbrush/backgroundcolor/
 ---
 ## HatchBrush.BackgroundColor property
 
-これによって描かれたハッチ線の間のスペースの色を取得しますHatchBrushobject.
+この HatchBrush オブジェクトが描画するハッチ線間のスペースの色を取得します。
 
 ```csharp
 public Color BackgroundColor { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Color](../../../system.drawing/color/)
 * class [HatchBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../hatchbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../hatchbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

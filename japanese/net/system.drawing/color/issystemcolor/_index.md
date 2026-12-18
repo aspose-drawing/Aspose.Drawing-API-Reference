@@ -1,27 +1,27 @@
 ---
-title: Color.IsSystemColor
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. かどうかを示す値を取得しますColor構造はシステムカラーです システム カラーはWindows 表示要素で使用される色です システム カラーはKnownColor列挙.
+title: "Color.IsSystemColor"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。この Color 構造体がシステムカラーかどうかを示す値を取得します。システムカラーとは Windows の表示要素で使用されるカラーです。システムカラーは KnownColor 列挙体の要素で表されます。"
 type: docs
 weight: 1520
 url: /ja/net/system.drawing/color/issystemcolor/
 ---
 ## Color.IsSystemColor property
 
-かどうかを示す値を取得します。Color構造はシステムカラーです。 システム カラーは、Windows 表示要素で使用される色です。 システム カラーは、[`KnownColor`](../../knowncolor/)列挙.
+この Color 構造体がシステムカラーかどうかを示す値を取得します。システムカラーとは Windows の表示要素で使用されるカラーです。システムカラーは [`KnownColor`](../../knowncolor/) 列挙体の要素で表されます。
 
 ```csharp
 public bool IsSystemColor { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`真実`これならColorのいずれかを使用して、システム カラーから作成されました。String) メソッドまたはKnownColor)方法;さもないと、`間違い`.
+`true` この Color がシステムカラーから String) メソッドまたは KnownColor) メソッドを使用して作成された場合; それ以外の場合は `false`。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

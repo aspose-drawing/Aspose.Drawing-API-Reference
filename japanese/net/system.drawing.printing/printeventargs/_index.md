@@ -1,32 +1,32 @@
 ---
-title: Class PrintEventArgs
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Printing.PrintEventArgs クラス. のデータを提供しますBeginPrintとEndPrintイベント
+title: "クラス PrintEventArgs"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Printing.PrintEventArgs クラス。BeginPrint と EndPrint イベントのデータを提供します"
 type: docs
-weight: 980
+weight: 940
 url: /ja/net/system.drawing.printing/printeventargs/
 ---
 ## PrintEventArgs class
 
-のデータを提供しますBeginPrintとEndPrintイベント。
+BeginPrint と EndPrint イベントのデータを提供します。
 
 ```csharp
 public class PrintEventArgs
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PrintEventArgs](printeventargs/)() | デフォルトのコンストラクター。 |
+| [PrintEventArgs](printeventargs/)() | デフォルト コンストラクタです。 |
 
-### 備考
+## 備考
 
 まだ実装されていません。
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Printing](../../system.drawing.printing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PathGradientBrush.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PathGradientBrush 方法. これの正確なコピーを作成しますPathGradientBrush.
+title: "PathGradientBrush.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PathGradientBrush メソッド。この PathGradientBrush の正確なコピーを作成します。"
 type: docs
 weight: 110
 url: /ja/net/system.drawing.drawing2d/pathgradientbrush/clone/
 ---
 ## PathGradientBrush.Clone method
 
-これの正確なコピーを作成しますPathGradientBrush.
+この `PathGradientBrush` の正確なコピーを作成します。
 
 ```csharp
 public override object Clone()
@@ -16,12 +16,12 @@ public override object Clone()
 
 ### 戻り値
 
-のPathGradientBrushこのメソッドは、オブジェクトとしてキャストして作成します。
+このメソッドが作成する PathGradientBrush を object としてキャストしたもの。
 
-### 関連項目
+### 参照
 
 * class [PathGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

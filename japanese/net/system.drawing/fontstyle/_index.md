@@ -1,9 +1,9 @@
 ---
-title: Enum FontStyle
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.FontStyle 列挙. テキストに適用されるスタイル情報を指定します
+title: "列挙体 FontStyle"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.FontStyle 列挙体。テキストに適用されるスタイル情報を指定します。"
 type: docs
-weight: 520
+weight: 510
 url: /ja/net/system.drawing/fontstyle/
 ---
 ## FontStyle enumeration
@@ -17,17 +17,17 @@ public enum FontStyle
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Regular | `0` | 通常のテキスト. |
-| Bold | `1` | 太字テキスト. |
-| Italic | `2` | 斜体テキスト. |
-| Underline | `4` | 下線付きテキスト. |
-| Strikeout | `8` | 真ん中に線があるテキスト. |
+| Regular | `0` | 標準テキスト。 |
+| Bold | `1` | 太字テキスト。 |
+| Italic | `2` | 斜体テキスト。 |
+| Underline | `4` | 下線付きテキスト。 |
+| Strikeout | `8` | 中央に線が引かれたテキスト。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

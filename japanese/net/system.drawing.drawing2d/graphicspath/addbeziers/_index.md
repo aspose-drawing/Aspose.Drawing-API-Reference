@@ -1,49 +1,49 @@
 ---
-title: GraphicsPath.AddBeziers
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. 接続された 3 次ベジエ曲線のシーケンスを現在の Figure に追加します
+title: "GraphicsPath.AddBeziers"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。現在の図形に連続した 3 次ベジエ曲線のシーケンスを追加します"
 type: docs
 weight: 90
 url: /ja/net/system.drawing.drawing2d/graphicspath/addbeziers/
 ---
 ## AddBeziers(Point[]) {#addbeziers_1}
 
-接続された 3 次ベジエ曲線のシーケンスを現在の Figure に追加します。
+現在の図形に接続された 3 次ベジエ曲線のシーケンスを追加します。
 
 ```csharp
 public void AddBeziers(Point[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| points | Point[] | ポイント。 |
+| points | Point[] | 点。 |
 
-### 関連項目
+### 参照
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## AddBeziers(PointF[]) {#addbeziers}
 
-接続された 3 次ベジエ曲線のシーケンスを現在の Figure に追加します。
+現在の図形に接続された 3 次ベジエ曲線のシーケンスを追加します。
 
 ```csharp
 public void AddBeziers(PointF[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| points | PointF[] | ポイント。 |
+| points | PointF[] | 点。 |
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

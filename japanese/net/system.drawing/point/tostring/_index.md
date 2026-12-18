@@ -1,14 +1,14 @@
 ---
-title: Point.ToString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. この属性を変換しますPoint人間が読める文字列.
+title: "Point.ToString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。 この Point の属性を人間が読める文字列に変換します"
 type: docs
 weight: 140
 url: /ja/net/system.drawing/point/tostring/
 ---
 ## Point.ToString method
 
-この属性を変換します[`Point`](../)人間が読める文字列.
+この [`Point`](../) の属性を人間が読める文字列に変換します。
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### 戻り値
 
-このメソッドは、このオブジェクトの人間が読める表現を返します..
+このメソッドはこのオブジェクトの人間が読みやすい表現を返します..
 
-### 関連項目
+### 参照
 
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

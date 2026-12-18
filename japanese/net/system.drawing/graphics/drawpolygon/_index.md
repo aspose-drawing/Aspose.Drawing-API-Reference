@@ -1,31 +1,31 @@
 ---
-title: Graphics.DrawPolygon
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. の配列で定義された多角形を描画しますPoint構造物.
+title: "Graphics.DrawPolygon"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。 Point 構造体の配列で定義されたポリゴンを描画します。"
 type: docs
 weight: 410
 url: /ja/net/system.drawing/graphics/drawpolygon/
 ---
 ## DrawPolygon(Pen, Point[]) {#drawpolygon_1}
 
-の配列で定義された多角形を描画しますPoint構造物.
+Point 構造体の配列で定義された多角形を描画します。
 
 ```csharp
 public void DrawPolygon(Pen pen, Point[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | Penポリゴンの色、幅、およびスタイルを決定します。 |
-| points | Point[] | の配列Pointポリゴンの頂点を表す構造。 |
+| ペン | Pen | ポリゴンの色、幅、スタイルを決定する Pen。 |
+| points | Point[] | ポリゴンの頂点を表す Point 構造体の配列。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -37,17 +37,17 @@ PointF 構造体の配列で定義された多角形を描画します。
 public void DrawPolygon(Pen pen, PointF[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | 多角形の色、幅、およびスタイルを決定するペン。 |
-| points | PointF[] | 多角形の頂点を表す PointF 構造体の配列。 |
+| ペン | Pen | ポリゴンの色、幅、スタイルを決定する Pen。 |
+| points | PointF[] | ポリゴンの頂点を表す PointF 構造体の配列。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,66 +1,66 @@
 ---
-title: GraphicsPath.Flatten
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. このパスの各曲線を一連の接続された線分に変換します
+title: "GraphicsPath.Flatten"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。このパス内の各曲線を連続した線分のシーケンスに変換します"
 type: docs
 weight: 250
 url: /ja/net/system.drawing.drawing2d/graphicspath/flatten/
 ---
 ## Flatten() {#flatten}
 
-このパスの各曲線を一連の接続された線分に変換します。
+このパス内の各曲線を接続された線分のシーケンスに変換します。
 
 ```csharp
 public void Flatten()
 ```
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Flatten(Matrix) {#flatten_1}
 
-指定された変換を適用してから、この中の各曲線を変換しますGraphicsPath.
+指定された変換を適用し、次にこの GraphicsPath の各曲線を変換します。
 
 ```csharp
 public void Flatten(Matrix matrix)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | あMatrixこれを変換する方法GraphicsPath平らにする前。 |
+| matrix | Matrix | 平坦化する前にこの GraphicsPath を変換するための Matrix |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Flatten(Matrix, float) {#flatten_2}
 
-この中の各曲線を変換しますGraphicsPath一連の接続された線分に変換します。
+この GraphicsPath の各曲線を接続された線分のシーケンスに変換します。
 
 ```csharp
 public void Flatten(Matrix matrix, float flatness)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | あMatrixこれを変換する方法GraphicsPath平らにする前。 |
-| flatness | Single | 曲線とその平坦化された近似値との間の最大許容誤差を指定します。デフォルト値は 0.25 です。平坦度の値を下げると、近似の線分の数が増えます。 |
+| matrix | Matrix | 平坦化する前にこの GraphicsPath を変換するための Matrix |
+| flatness | Single | 曲線とその平坦化された近似との間の許容最大誤差を指定します。デフォルト値は 0.25 です。フラットネス値を小さくすると、近似における線分の数が増加します |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

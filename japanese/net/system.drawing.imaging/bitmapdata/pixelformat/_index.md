@@ -1,14 +1,14 @@
 ---
-title: BitmapData.PixelFormat
-second_title: Aspose.Drawing for .NET API リファレンス
-description: BitmapData 財産. のピクセル情報の形式を取得または設定しますBitmap this を返したオブジェクトBitmapDataobject.
+title: "BitmapData.PixelFormat"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "BitmapData プロパティ。この BitmapData オブジェクトを返した Bitmap オブジェクト内のピクセル情報のフォーマットを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing.imaging/bitmapdata/pixelformat/
 ---
 ## BitmapData.PixelFormat property
 
-のピクセル情報の形式を取得または設定します。Bitmap this を返したオブジェクトBitmapDataobject.
+この BitmapData オブジェクトを返した Bitmap オブジェクト内のピクセル情報の形式を取得または設定します。
 
 ```csharp
 public PixelFormat PixelFormat { get; set; }
@@ -16,13 +16,13 @@ public PixelFormat PixelFormat { get; set; }
 
 ### 戻り値
 
-あPixelFormatassociated のピクセル情報の形式を指定するBitmap物体。
+関連付けられた Bitmap オブジェクトのピクセル情報のフォーマットを指定する PixelFormat。
 
-### 関連項目
+### 参照
 
 * enum [PixelFormat](../../pixelformat/)
 * class [BitmapData](../)
-* 名前空間 [System.Drawing.Imaging](../../bitmapdata/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

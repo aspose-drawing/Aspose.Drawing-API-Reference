@@ -1,32 +1,32 @@
 ---
-title: FontFamily.GetCellDescent
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FontFamily 方法. のセル降下を設計単位で返しますFontFamily指定されたスタイルの.
+title: "FontFamily.GetCellDescent"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FontFamily メソッド。 指定されたスタイルの FontFamily のセル降下量（デザイン単位）を返します。"
 type: docs
 weight: 90
 url: /ja/net/system.drawing/fontfamily/getcelldescent/
 ---
 ## FontFamily.GetCellDescent method
 
-のセル降下を設計単位で返します。FontFamily指定されたスタイルの.
+指定されたスタイルの FontFamily のセル下降量（デザイン単位）を返します。
 
 ```csharp
 public int GetCellDescent(FontStyle style)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| style | FontStyle | あFontStyleフォントのスタイル情報が含まれています。 |
+| style | FontStyle | フォントのスタイル情報を含む FontStyle。 |
 
 ### 戻り値
 
-このためのセル降下メトリックFontFamily指定された を使用するFontStyle.
+指定された FontStyle を使用するこの FontFamily のセル降下メトリック。
 
-### 関連項目
+### 参照
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* 名前空間 [System.Drawing](../../fontfamily/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Bitmap.GetPropertyItem
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Bitmap 方法. これから指定されたプロパティ項目を取得しますImage.
+title: "Bitmap.GetPropertyItem"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Bitmap method. この Image から指定されたプロパティ項目を取得します。"
 type: docs
 weight: 120
 url: /ja/net/system.drawing/bitmap/getpropertyitem/
 ---
 ## Bitmap.GetPropertyItem method
 
-これから指定されたプロパティ項目を取得しますImage.
+この Image から指定されたプロパティ項目を取得します。
 
 ```csharp
 public override PropertyItem GetPropertyItem(int propid)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| propid | Int32 | 取得するプロパティ アイテムの ID。 |
+| propid | Int32 | 取得するプロパティ項目の ID です。 |
 
 ### 戻り値
 
-の[`PropertyItem`](../../../system.drawing.imaging/propertyitem/)このメソッドは取得します。
+このメソッドが取得する [`PropertyItem`](../../../system.drawing.imaging/propertyitem/) です。
 
-### 関連項目
+### 参照
 
 * class [PropertyItem](../../../system.drawing.imaging/propertyitem/)
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

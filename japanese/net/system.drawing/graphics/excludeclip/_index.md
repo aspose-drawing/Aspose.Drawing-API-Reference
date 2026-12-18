@@ -1,49 +1,49 @@
 ---
-title: Graphics.ExcludeClip
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. このクリップ領域を更新しますGraphicsによって指定された領域を除外しますRegion.
+title: "Graphics.ExcludeClip"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。 指定された Region によって定義された領域を除外するように、この Graphics のクリップ領域を更新します。"
 type: docs
 weight: 470
 url: /ja/net/system.drawing/graphics/excludeclip/
 ---
 ## ExcludeClip(Region) {#excludeclip_1}
 
-このクリップ領域を更新しますGraphicsによって指定された領域を除外します。Region.
+この Graphics のクリップ領域を、Region で指定された領域を除外するように更新します。
 
 ```csharp
 public void ExcludeClip(Region region)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| region | Region | Regionクリップ領域から除外する領域を指定します。 |
+| 領域 | 領域 | クリップ領域から除外する領域を指定する Region。 |
 
-### 関連項目
+### 参照
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ExcludeClip(Rectangle) {#excludeclip}
 
-このクリップ領域を更新しますGraphicsによって指定された領域を除外します。Rectangle
+この Graphics のクリップ領域を、Rectangle で指定された領域を除外するように更新します。
 
 ```csharp
 public void ExcludeClip(Rectangle rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | Rectangleクリップ領域から除外する四角形を指定します。 |
+| rect | Rectangle | クリップ領域から除外する矩形を指定する Rectangle。 |
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum GenericFontFamilies
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Text.GenericFontFamilies 列挙. ジェネリックを指定しますFontFamilyobject.
+title: "列挙体 GenericFontFamilies"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Text.GenericFontFamilies enum. 汎用 FontFamily オブジェクトを指定します。"
 type: docs
-weight: 1200
+weight: 1160
 url: /ja/net/system.drawing.text/genericfontfamilies/
 ---
 ## GenericFontFamilies enumeration
 
-ジェネリックを指定しますFontFamilyobject.
+汎用的な FontFamily オブジェクトを指定します。
 
 ```csharp
 public enum GenericFontFamilies
@@ -16,15 +16,15 @@ public enum GenericFontFamilies
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Serif | `0` | 一般的なセリフFontFamilyobject. |
-| SansSerif | `1` | 一般的なサンセリフ体FontFamilyobject. |
-| Monospace | `2` | 一般的なモノスペースFontFamilyobject. |
+| Serif | `0` | 汎用 Serif FontFamily オブジェクト。 |
+| SansSerif | `1` | 汎用 Sans Serif FontFamily オブジェクト。 |
+| Monospace | `2` | 汎用 Monospace FontFamily オブジェクト。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Text](../../system.drawing.text/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

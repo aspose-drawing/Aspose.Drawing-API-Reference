@@ -1,7 +1,7 @@
 ---
-title: PointF.PointF
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PointF コンストラクタ. 指定された座標で PointF 構造体の新しいインスタンスを初期化します
+title: "PointF.PointF"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PointF コンストラクタ。指定された座標で PointF 構造体の新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/pointf/pointf/
@@ -14,15 +14,15 @@ url: /ja/net/system.drawing/pointf/pointf/
 public PointF(float x, float y)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| x | Single | ポイントの水平位置。 |
-| y | Single | ポイントの垂直位置。 |
+| x | Single | 点の水平位置。 |
+| y | Single | 点の垂直位置。 |
 
-### 関連項目
+### 参照
 
 * struct [PointF](../)
-* 名前空間 [System.Drawing](../../pointf/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

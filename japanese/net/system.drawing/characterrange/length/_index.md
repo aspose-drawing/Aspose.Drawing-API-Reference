@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.Length
-second_title: Aspose.Drawing for .NET API リファレンス
-description: CharacterRange 財産. この中の位置の数を取得または設定しますCharacterRange.
+title: "CharacterRange.Length"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "CharacterRange プロパティ。この CharacterRange の位置数を取得または設定します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/characterrange/length/
 ---
 ## CharacterRange.Length property
 
-この中の位置の数を取得または設定しますCharacterRange.
+この CharacterRange の位置数を取得または設定します。
 
 ```csharp
 public int Length { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-この中の位置の数CharacterRange.
+この CharacterRange の位置数です。
 
-### 関連項目
+### 参照
 
 * struct [CharacterRange](../)
-* 名前空間 [System.Drawing](../../characterrange/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

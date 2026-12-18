@@ -1,32 +1,32 @@
 ---
-title: Point.op_Inequality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. 2 つの比較Point objects. 結果はオブジェクトの値がXまたY つの properties Pointオブジェクトが等しくありません.
+title: "Point.op_Inequality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。 2 つの Point オブジェクトを比較します。 結果は、2 つの Point オブジェクトの X または Y プロパティの値が等しくないかどうかを示します"
 type: docs
 weight: 190
 url: /ja/net/system.drawing/point/op_inequality/
 ---
 ## Point Inequality operator
 
-2 つの比較Point objects. 結果は、オブジェクトの値がXまたY つの properties Pointオブジェクトが等しくありません.
+2 つの Point オブジェクトを比較します。結果は、2 つの Point オブジェクトの X または Y プロパティの値が等しくないかどうかを示します。
 
 ```csharp
 public static bool operator !=(Point left, Point right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| left | Point | 初めPoint比べる。 |
-| right | Point | 2番Point比べる。 |
+| 左 | Point | 比較する最初の Point。 |
+| 右 | Point | 比較する2番目の Point。 |
 
 ### 戻り値
 
-次のいずれかの値の場合は trueXプロパティまたはYproperties の*left*と*right*異なる;それ以外の場合は false。
+左と右の *left* と *right* の X プロパティまたは Y プロパティのいずれかの値が異なる場合は true、そうでなければ false。
 
-### 関連項目
+### 参照
 
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

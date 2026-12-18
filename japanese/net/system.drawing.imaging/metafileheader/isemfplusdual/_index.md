@@ -1,14 +1,14 @@
 ---
-title: MetafileHeader.IsEmfPlusDual
-second_title: Aspose.Drawing for .NET API リファレンス
-description: MetafileHeader 方法. 関連付けられているかどうかを示す値を返しますMetafile Dual 拡張メタファイル形式ですこのフォーマットは拡張フォーマットと拡張プラス フォーマットの両方をサポートします
+title: "MetafileHeader.IsEmfPlusDual"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "MetafileHeader メソッド。 関連付けられた Metafile が Dual 拡張メタファイル形式であるかどうかを示す値を返します。この形式は拡張形式と拡張プラス形式の両方をサポートします。"
 type: docs
 weight: 150
 url: /ja/net/system.drawing.imaging/metafileheader/isemfplusdual/
 ---
 ## MetafileHeader.IsEmfPlusDual method
 
-関連付けられているかどうかを示す値を返します。[`Metafile`](../../metafile/) Dual 拡張メタファイル形式です。このフォーマットは、拡張フォーマットと拡張プラス フォーマットの両方をサポートします。
+関連付けられた [`Metafile`](../../metafile/) が Dual 拡張メタファイル形式であるかどうかを示す値を返します。この形式は拡張形式と拡張プラス形式の両方をサポートします。
 
 ```csharp
 public bool IsEmfPlusDual()
@@ -16,12 +16,12 @@ public bool IsEmfPlusDual()
 
 ### 戻り値
 
-関連付けられている場合は true[`Metafile`](../../metafile/)デュアル拡張メタファイル形式です。それ以外の場合は false。
+関連付けられた [`Metafile`](../../metafile/) が Dual 拡張メタファイル形式である場合は true、そうでない場合は false。
 
-### 関連項目
+### 参照
 
 * class [MetafileHeader](../)
-* 名前空間 [System.Drawing.Imaging](../../metafileheader/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

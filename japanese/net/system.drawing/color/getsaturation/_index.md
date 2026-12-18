@@ -1,14 +1,14 @@
 ---
-title: Color.GetSaturation
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 方法. この色相彩度明度 HSB 彩度値を取得しますColor構造体.
+title: "Color.GetSaturation"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color メソッド。この Color 構造体の HSB (色相・彩度・明度) の彩度値を取得します。"
 type: docs
 weight: 1590
 url: /ja/net/system.drawing/color/getsaturation/
 ---
 ## Color.GetSaturation method
 
-この色相彩度明度 (HSB) 彩度値を取得しますColor構造体.
+この Color 構造体の色相-彩度-明度 (HSB) の彩度値を取得します。
 
 ```csharp
 public float GetSaturation()
@@ -16,12 +16,12 @@ public float GetSaturation()
 
 ### 戻り値
 
-これの飽和Color.彩度の範囲は 0.0 ～ 1.0 で、0.0 がグレースケールで、1.0 が最も彩度が高くなります。
+この Color の彩度。彩度は 0.0 から 1.0 の範囲で、0.0 はグレースケール、1.0 は最も彩度が高い状態です。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

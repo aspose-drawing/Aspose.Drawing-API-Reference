@@ -1,214 +1,214 @@
 ---
-title: Graphics.MeasureString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. 指定した文字列で描画したときに指定した文字列を測定しますFont.
+title: "Graphics.MeasureString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。指定された Font で描画された指定文字列を測定します。"
 type: docs
 weight: 620
 url: /ja/net/system.drawing/graphics/measurestring/
 ---
 ## MeasureString(string, Font) {#measurestring}
 
-指定した文字列で描画したときに指定した文字列を測定しますFont.
+指定されたフォントで描画された指定文字列のサイズを測定します。
 
 ```csharp
 public SizeF MeasureString(string text, Font font)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| text | String | 測定する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
+| text | String | 測定する文字列です。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
 
 ### 戻り値
 
-このメソッドはSizeFで指定された単位でサイズ を表す構造体PageUnitプロパティ、によって指定された文字列の *text*で描かれたパラメータ*font*パラメータ。
+このメソッドは、PageUnit プロパティで指定された単位で、*font* パラメータで描画された *text* パラメータで指定された文字列のサイズを表す SizeF 構造体を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF) {#measurestring_4}
 
-指定した文字列で描画したときに指定した文字列を測定しますFont.
+指定されたフォントで描画された指定文字列のサイズを測定します。
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| text | String | 測定する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| layoutArea | SizeF | SizeFテキストの最大レイアウト領域を指定する構造。 |
+| text | String | 測定する文字列です。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| layoutArea | SizeF | テキストの最大レイアウト領域を指定する SizeF 構造体です。 |
 
 ### 戻り値
 
-このメソッドはSizeFで指定された単位でサイズ を表す構造体PageUnitプロパティ、によって指定された文字列の *text*で描かれたパラメータ*font*パラメータ。
+このメソッドは、PageUnit プロパティで指定された単位で、*font* パラメータで描画された *text* パラメータで指定された文字列のサイズを表す SizeF 構造体を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int) {#measurestring_1}
 
-指定した文字列で描画したときに指定した文字列を測定しますFont.
+指定されたフォントで描画された指定文字列のサイズを測定します。
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| text | String | 測定する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| width | Int32 | 文字列の最大幅 (ピクセル単位)。 |
+| text | String | 測定する文字列です。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| 幅 | Int32 | 文字列の最大幅（ピクセル単位）です。 |
 
 ### 戻り値
 
-このメソッドはSizeFで指定された単位でサイズ を表す構造体PageUnitプロパティ、によって指定された文字列の *text*で描かれたパラメータ*font*パラメータ。
+このメソッドは、PageUnit プロパティで指定された単位で、*font* パラメータで描画された *text* パラメータで指定された文字列のサイズを表す SizeF 構造体を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, PointF, StringFormat) {#measurestring_3}
 
-指定した文字列で描画したときに指定した文字列を測定しますFontおよび指定されたformatted StringFormat.
+指定されたフォントで描画され、指定された StringFormat で書式設定された指定文字列のサイズを測定します。
 
 ```csharp
 public SizeF MeasureString(string text, Font font, PointF origin, StringFormat stringFormat)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| text | String | 測定する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| origin | PointF | PointF文字列の左上隅を表す構造体。 |
-| stringFormat | StringFormat | StringFormat文字列の行間隔などの書式設定情報を表します。 |
+| text | String | 測定する文字列です。 |
+| font | Font | Font は文字列のテキスト形式を定義します。 |
+| origin | PointF | 文字列の左上隅を表す PointF 構造体です。 |
+| stringFormat | StringFormat | 文字列の書式情報（行間など）を表す StringFormat。 |
 
 ### 戻り値
 
-このメソッドはSizeFで指定された単位でサイズ を表す構造体PageUnitプロパティ、によって指定された文字列の *text*で描かれたパラメータ*font*パラメータ と*stringFormat*パラメータ。
+このメソッドは、PageUnit プロパティで指定された単位で、*font* パラメータと *stringFormat* パラメータで描画された *text* パラメータで指定された文字列のサイズを表す SizeF 構造体を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * struct [PointF](../../pointf/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, int, StringFormat) {#measurestring_2}
 
-指定した文字列で描画したときに指定した文字列を測定しますFontおよび指定されたformatted StringFormat.
+指定されたフォントで描画され、指定された StringFormat で書式設定された指定文字列のサイズを測定します。
 
 ```csharp
 public SizeF MeasureString(string text, Font font, int width, StringFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| text | String | 測定する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| width | Int32 | 文字列の最大幅。 |
-| format | StringFormat | StringFormatこれは、文字列の行間隔などのフォーマット情報 を表します。 |
+| text | String | 測定する文字列です。 |
+| font | Font | 文字列のテキスト形式を定義するフォント。 |
+| 幅 | Int32 | 文字列の最大幅です。 |
+| format | StringFormat | 文字列の書式情報（行間など）を表す StringFormat。 |
 
 ### 戻り値
 
-このメソッドはSizeFで指定された単位でサイズ を表す構造体PageUnitで指定された文字列のプロパティ, *text*で描かれたパラメータ*font* parameter と*format*パラメータ。
+このメソッドは、PageUnit プロパティで指定された単位で、*font* パラメータと *format* パラメータで描画された *text* パラメータで指定された文字列のサイズを表す SizeF 構造体を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat) {#measurestring_5}
 
-指定した文字列で描画したときに指定した文字列を測定しますFontおよび指定されたformatted StringFormat.
+指定されたフォントで描画され、指定された StringFormat で書式設定された指定文字列のサイズを測定します。
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| text | String | 測定する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| layoutArea | SizeF | SizeFテキストの最大レイアウト領域を指定する構造。 |
-| stringFormat | StringFormat | StringFormatこれは、文字列の行間隔などのフォーマット情報 を表します。 |
+| text | String | 測定する文字列です。 |
+| font | Font | Font は文字列のテキスト形式を定義します。 |
+| layoutArea | SizeF | テキストの最大レイアウト領域を指定する SizeF 構造体です。 |
+| stringFormat | StringFormat | 文字列の書式情報（行間など）を表す StringFormat。 |
 
 ### 戻り値
 
-このメソッドはSizeFで指定された単位でサイズ を表す構造体PageUnitで指定された文字列のプロパティ, *text*で描かれたパラメータ*font* parameter と*stringFormat*パラメータ。
+このメソッドは、PageUnit プロパティで指定された単位で、*font* パラメータと *stringFormat* パラメータで描画された *text* パラメータで指定された文字列のサイズを表す SizeF 構造体を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MeasureString(string, Font, SizeF, StringFormat, out int, out int) {#measurestring_6}
 
-指定した文字列で描画したときに指定した文字列を測定しますFontおよび指定されたformatted StringFormat.
+指定されたフォントで描画され、指定された StringFormat で書式設定された指定文字列のサイズを測定します。
 
 ```csharp
 public SizeF MeasureString(string text, Font font, SizeF layoutArea, StringFormat stringFormat, 
     out int charactersFitted, out int linesFilled)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| text | String | 測定する文字列。 |
-| font | Font | Font文字列のテキスト形式を定義します。 |
-| layoutArea | SizeF | SizeFテキストの最大レイアウト領域を指定する構造。 |
-| stringFormat | StringFormat | StringFormatこれは、文字列の行間隔などのフォーマット情報 を表します。 |
-| charactersFitted | Int32& | 文字列の文字数。 |
-| linesFilled | Int32& | 文字列内のテキスト行数。 |
+| text | String | 測定する文字列です。 |
+| font | Font | Font は文字列のテキスト形式を定義します。 |
+| layoutArea | SizeF | テキストの最大レイアウト領域を指定する SizeF 構造体です。 |
+| stringFormat | StringFormat | 文字列の書式情報（行間など）を表す StringFormat。 |
+| charactersFitted | Int32& | 文字列内の文字数です。 |
+| linesFilled | Int32& | 文字列内のテキスト行数です。 |
 
 ### 戻り値
 
-このメソッドはSizeFで指定された単位でサイズ を表す構造体PageUnitで指定された文字列のプロパティ, *text*で描かれたパラメータ*font* parameter と*stringFormat*パラメータ。
+このメソッドは、PageUnit プロパティで指定された単位で、*font* パラメータと *stringFormat* パラメータで描画された *text* パラメータで指定された文字列のサイズを表す SizeF 構造体を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * class [Font](../../font/)
 * class [StringFormat](../../stringformat/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

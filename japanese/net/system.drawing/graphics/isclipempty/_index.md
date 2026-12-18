@@ -1,27 +1,27 @@
 ---
-title: Graphics.IsClipEmpty
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. このクリッピング領域かどうかを示す値を取得しますGraphics空です.
+title: "Graphics.IsClipEmpty"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。 この Graphics のクリップ領域が空かどうかを示す値を取得します。"
 type: docs
 weight: 100
 url: /ja/net/system.drawing/graphics/isclipempty/
 ---
 ## Graphics.IsClipEmpty property
 
-このクリッピング領域かどうかを示す値を取得しますGraphics空です.
+この Graphics のクリッピング領域が空かどうかを示す値を取得します。
 
 ```csharp
 public bool IsClipEmpty { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`真実`このクリッピング領域の場合Graphics空です。さもないと、`間違い`.
+`true` はこの Graphics のクリップ領域が空の場合です。そうでなければ、`false`。
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Color.LightSalmon
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. FFFFA07A の ARGB 値を持つシステム定義の色を取得します
+title: "Color.LightSalmon"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。システム定義の色を取得します。この色は ARGB 値 FFFFA07A を持ちます。"
 type: docs
 weight: 710
 url: /ja/net/system.drawing/color/lightsalmon/
 ---
 ## Color.LightSalmon property
 
-#FFFFA07A の ARGB 値を持つシステム定義の色を取得します。
+システム定義の色を取得します。ARGB 値は #FFFFA07A です。
 
 ```csharp
 public static Color LightSalmon { get; }
@@ -16,12 +16,12 @@ public static Color LightSalmon { get; }
 
 ### 戻り値
 
-あColorシステム定義の色を表します。
+システム定義カラーを表す Color。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

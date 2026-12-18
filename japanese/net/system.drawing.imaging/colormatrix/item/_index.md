@@ -1,14 +1,14 @@
 ---
-title: ColorMatrix.Item
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorMatrix 財産. の指定された行と列にある要素を取得または設定しますColorMatrix.
+title: "ColorMatrix.Item"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorMatrix プロパティ。 ColorMatrix 内の指定された行と列の要素を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.imaging/colormatrix/item/
 ---
 ## ColorMatrix indexer
 
-の指定された行と列にある要素を取得または設定しますColorMatrix.
+ColorMatrix の指定された行と列の要素を取得または設定します。
 
 ```csharp
 public float this[int row, int column] { get; set; }
@@ -16,17 +16,17 @@ public float this[int row, int column] { get; set; }
 
 | パラメータ | 説明 |
 | --- | --- |
-| row | 要素の行。 |
-| column | 要素の列。 |
+| 行 | 要素の行。 |
+| 列 | 要素の列。 |
 
 ### 戻り値
 
-指定された行と列にある要素。
+指定された行と列の要素。
 
-### 関連項目
+### 参照
 
 * class [ColorMatrix](../)
-* 名前空間 [System.Drawing.Imaging](../../colormatrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

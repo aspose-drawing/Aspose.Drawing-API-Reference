@@ -1,14 +1,14 @@
 ---
-title: Graphics.PageScale
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. このワールド単位とページ単位の間のスケーリングを取得または設定しますGraphics.
+title: "Graphics.PageScale"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。この Graphics の世界単位とページ単位間のスケーリングを取得または設定します。"
 type: docs
 weight: 120
 url: /ja/net/system.drawing/graphics/pagescale/
 ---
 ## Graphics.PageScale property
 
-このワールド単位とページ単位の間のスケーリングを取得または設定しますGraphics.
+この Graphics の世界単位とページ単位間のスケーリングを取得または設定します。
 
 ```csharp
 public float PageScale { get; set; }
@@ -16,12 +16,12 @@ public float PageScale { get; set; }
 
 ### 戻り値
 
-このプロパティは、ワールド単位とページ単位の間のスケーリングの値を指定します Graphics.
+このプロパティは、この Graphics の世界単位とページ単位間のスケーリング値を指定します。
 
-### 関連項目
+### 参照
 
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

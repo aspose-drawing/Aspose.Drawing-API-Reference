@@ -1,14 +1,14 @@
 ---
-title: Color.LightGray
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. FFD3D3D3 の ARGB 値を持つシステム定義の色を取得します
+title: "Color.LightGray"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。ARGB 値が FFD3D3D3 のシステム定義カラーを取得します"
 type: docs
 weight: 680
 url: /ja/net/system.drawing/color/lightgray/
 ---
 ## Color.LightGray property
 
-#FFD3D3D3 の ARGB 値を持つシステム定義の色を取得します。
+システム定義の色を取得します。ARGB 値は #FFD3D3D3 です。
 
 ```csharp
 public static Color LightGray { get; }
@@ -16,12 +16,12 @@ public static Color LightGray { get; }
 
 ### 戻り値
 
-あColorシステム定義の色を表します。
+システム定義カラーを表す Color。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

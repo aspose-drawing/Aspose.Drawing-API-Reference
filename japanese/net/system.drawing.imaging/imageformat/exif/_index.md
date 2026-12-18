@@ -1,23 +1,23 @@
 ---
-title: ImageFormat.Exif
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageFormat 財産. Exchangeable Image File EXIF 形式を取得します
+title: "ImageFormat.Exif"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageFormat プロパティ。Exchangeable Image File（EXIF）形式を取得します。"
 type: docs
 weight: 40
 url: /ja/net/system.drawing.imaging/imageformat/exif/
 ---
 ## ImageFormat.Exif property
 
-Exchangeable Image File (EXIF) 形式を取得します。
+交換可能画像ファイル (EXIF) 形式を取得します。
 
 ```csharp
 public static ImageFormat Exif { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageFormat](../)
-* 名前空間 [System.Drawing.Imaging](../../imageformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

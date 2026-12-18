@@ -1,59 +1,59 @@
 ---
-title: PointF.Add
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PointF 方法. 指定されたPointF指定によってSizeF.
+title: "PointF.Add"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PointF メソッド。指定された SizeF によって与えられた PointF を平行移動します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/pointf/add/
 ---
 ## Add(PointF, Size) {#add}
 
-指定されたPointF指定によってSizeF.
+指定された SizeF によって与えられた PointF を平行移動します。
 
 ```csharp
 public static PointF Add(PointF orig, Size size)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| orig | PointF | のPointF翻訳すること。 |
-| size | Size | のSizeの座標に追加する数値を指定します*orig*. |
+| 元 | PointF | 変換する PointF。 |
+| サイズ | Size | 座標 *orig* に加える数値を指定する Size。 |
 
 ### 戻り値
 
-翻訳されたPointF.
+変換された PointF。
 
-### 関連項目
+### 参照
 
 * struct [Size](../../size/)
 * struct [PointF](../)
-* 名前空間 [System.Drawing](../../pointf/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Add(PointF, SizeF) {#add_1}
 
-指定されたPointF指定によってSizeF.
+指定された SizeF によって与えられた PointF を平行移動します。
 
 ```csharp
 public static PointF Add(PointF orig, SizeF sizeF)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| orig | PointF | のPointF翻訳すること。 |
-| sizeF | SizeF | のSizeFの座標に追加する数値を指定します*orig*. |
+| 元 | PointF | 変換する PointF。 |
+| sizeF | SizeF | 座標 *orig* に加える数値を指定する SizeF。 |
 
 ### 戻り値
 
-翻訳されたPointF.
+変換された PointF。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * struct [PointF](../)
-* 名前空間 [System.Drawing](../../pointf/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pointf/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: FontFamily.Dispose
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FontFamily 方法. これによって使用されたすべてのリソースを解放しますFontFamily.
+title: "FontFamily.Dispose"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FontFamily メソッド。この FontFamily が使用しているすべてのリソースを解放します"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/fontfamily/dispose/
 ---
 ## FontFamily.Dispose method
 
-これによって使用されたすべてのリソースを解放しますFontFamily.
+この FontFamily が使用しているすべてのリソースを解放します。
 
 ```csharp
 public void Dispose()
 ```
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../)
-* 名前空間 [System.Drawing](../../fontfamily/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

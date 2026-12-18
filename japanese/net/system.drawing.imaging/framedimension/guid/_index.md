@@ -1,23 +1,23 @@
 ---
-title: FrameDimension.Guid
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FrameDimension 財産. これを表すグローバル一意識別子 GUID を取得しますFrameDimensionobject.
+title: "FrameDimension.Guid"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FrameDimension プロパティ。この FrameDimension オブジェクトを表すグローバルに一意な識別子 GUID を取得します。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing.imaging/framedimension/guid/
 ---
 ## FrameDimension.Guid property
 
-これを表すグローバル一意識別子 (GUID) を取得しますFrameDimensionobject.
+この FrameDimension オブジェクトを表すグローバル一意識別子 (GUID) を取得します。
 
 ```csharp
 public Guid Guid { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [FrameDimension](../)
-* 名前空間 [System.Drawing.Imaging](../../framedimension/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

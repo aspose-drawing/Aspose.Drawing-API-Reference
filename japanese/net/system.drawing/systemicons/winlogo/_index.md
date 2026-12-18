@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.WinLogo
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons 財産. を取得しますIcon Windows ロゴ アイコンを含むオブジェクト WIN32 IDI_WINLOGO.
+title: "SystemIcons.WinLogo"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons プロパティ。 Windows ロゴアイコン WIN32 IDI_WINLOGO を含む Icon オブジェクトを取得します"
 type: docs
 weight: 110
 url: /ja/net/system.drawing/systemicons/winlogo/
 ---
 ## SystemIcons.WinLogo property
 
-を取得しますIcon Windows ロゴ アイコンを含むオブジェクト (WIN32: IDI_WINLOGO).
+Windows ロゴ アイコン (WIN32: IDI_WINLOGO) を含む Icon オブジェクトを取得します。
 
 ```csharp
 public static Icon WinLogo { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アンIcon winlogo アイコンを含むオブジェクト.
+winlogo アイコンを含む Icon オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

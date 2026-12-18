@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.ClearRemapTable
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリのカラー リマップ テーブルをクリアします
+title: "ImageAttributes.ClearRemapTable"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトカテゴリの colorremap テーブルをクリアします。"
 type: docs
 weight: 90
 url: /ja/net/system.drawing.imaging/imageattributes/clearremaptable/
 ---
 ## ClearRemapTable() {#clearremaptable}
 
-デフォルト カテゴリのカラー リマップ テーブルをクリアします。
+デフォルトカテゴリのカラーリマップテーブルをクリアします。
 
 ```csharp
 public void ClearRemapTable()
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearRemapTable(ColorAdjustType) {#clearremaptable_1}
 
-指定したカテゴリのカラー リマップ テーブルをクリアします。
+指定されたカテゴリのカラーリマップテーブルをクリアします。
 
 ```csharp
 public void ClearRemapTable(ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| type | ColorAdjustType | の要素ColorAdjustType remap テーブルがクリアされるカテゴリを指定します。 |
+| type | ColorAdjustType | ColorAdjustType の要素で、リマップテーブルがクリアされるカテゴリを指定します。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

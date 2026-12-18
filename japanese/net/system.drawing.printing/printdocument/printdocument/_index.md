@@ -1,23 +1,23 @@
 ---
-title: PrintDocument.PrintDocument
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrintDocument コンストラクタ. デフォルトのコンストラクター
+title: "PrintDocument.PrintDocument"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrintDocument コンストラクタ。デフォルトコンストラクタ"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.printing/printdocument/printdocument/
 ---
 ## PrintDocument constructor
 
-デフォルトのコンストラクター。
+デフォルト コンストラクタです。
 
 ```csharp
 public PrintDocument()
 ```
 
-### 関連項目
+### 参照
 
 * class [PrintDocument](../)
-* 名前空間 [System.Drawing.Printing](../../printdocument/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printdocument/)
+* assembly [Aspose.Drawing](../../../)
 
 

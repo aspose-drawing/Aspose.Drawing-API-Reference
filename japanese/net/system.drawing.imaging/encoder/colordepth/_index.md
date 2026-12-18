@@ -1,23 +1,23 @@
 ---
-title: Encoder.ColorDepth
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Encoder 分野. アンEncoder color depth パラメータのグローバルに一意の識別子で初期化されたオブジェクト category.
+title: "Encoder.ColorDepth"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Encoder フィールド。カラー深度 パラメーター カテゴリのグローバル一意識別子で初期化された Encoder オブジェクトです。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing.imaging/encoder/colordepth/
 ---
 ## Encoder.ColorDepth field
 
-アンEncoder color depth パラメータのグローバルに一意の識別子で初期化されたオブジェクト category.
+カラーデプスパラメータカテゴリのグローバルに一意な識別子で初期化された Encoder オブジェクトです。
 
 ```csharp
 public static readonly Encoder ColorDepth;
 ```
 
-### 関連項目
+### 参照
 
 * class [Encoder](../)
-* 名前空間 [System.Drawing.Imaging](../../encoder/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

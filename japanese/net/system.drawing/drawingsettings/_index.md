@@ -1,14 +1,14 @@
 ---
-title: Class DrawingSettings
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.DrawingSettings クラス. まだ完全に実装されていない 機能を使用する場合に描画ライブラリの動作を調整できます.
+title: "クラス DrawingSettings"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.DrawingSettings クラス。まだ完全に実装されていない機能を使用する場合に、描画ライブラリの動作を調整できるようにします。"
 type: docs
-weight: 490
+weight: 480
 url: /ja/net/system.drawing/drawingsettings/
 ---
 ## DrawingSettings class
 
-まだ完全に実装されていない 機能を使用する場合に、描画ライブラリの動作を調整できます.
+まだ完全に実装されていない機能を使用する場合に、描画ライブラリの動作を調整できるようにします。
 
 ```csharp
 public static class DrawingSettings
@@ -18,11 +18,11 @@ public static class DrawingSettings
 
 | 名前 | 説明 |
 | --- | --- |
-| static [StrictMode](../../system.drawing/drawingsettings/strictmode/) { get; set; } | 実装されていない機能のより厳密なキャッチが有効かどうかを示す値を取得または設定します. |
+| static [StrictMode](../../system.drawing/drawingsettings/strictmode/) { get; set; } | 実装されていない機能のより厳格な捕捉が有効かどうかを示す値を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum ImageLockMode
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Imaging.ImageLockMode 列挙. の flags パラメータに渡されるフラグを指定しますLockBits method. のLockBitsメソッドは image の一部をロックしてピクセル データを読み書きできるようにします
+title: "列挙体 ImageLockMode"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Imaging.ImageLockMode 列挙体。LockBits メソッドの flags パラメーターに渡されるフラグを指定します。LockBits メソッドは画像の一部をロックし、ピクセルデータを読み書きできるようにします。"
 type: docs
-weight: 780
+weight: 770
 url: /ja/net/system.drawing.imaging/imagelockmode/
 ---
 ## ImageLockMode enumeration
 
-の flags パラメータに渡されるフラグを指定します。[`LockBits`](../../system.drawing/bitmap/lockbits/) method. の[`LockBits`](../../system.drawing/bitmap/lockbits/)メソッドは image の一部をロックして、ピクセル データを読み書きできるようにします。
+[`LockBits`](../../system.drawing/bitmap/lockbits/) メソッドの flags パラメーターに渡されるフラグを指定します。[`LockBits`](../../system.drawing/bitmap/lockbits/) メソッドは画像の一部をロックし、ピクセルデータを読み書きできるようにします。
 
 ```csharp
 public enum ImageLockMode
@@ -16,16 +16,16 @@ public enum ImageLockMode
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| ReadOnly | `1` | イメージの一部が読み取り用にロックされていることを指定します。 |
-| WriteOnly | `2` | イメージの一部を書き込み用にロックすることを指定します。 |
-| ReadWrite | `3` | イメージの一部が読み取りまたは書き込みのためにロックされていることを指定します。 |
-| UserInputBuffer | `4` | ピクセル データの読み取りまたは書き込みに使用されるバッファがユーザーによって割り当てられることを指定します。 このフラグが設定されている場合、*flags*のパラメータ[`LockBits`](../../system.drawing/bitmap/lockbits/) メソッドは、入力パラメーター (および場合によっては出力パラメーター) として機能します。 このフラグがクリアされている場合、*flags*パラメータは出力パラメータとしてのみ機能します. |
+| ReadOnly | `1` | 画像の一部が読み取り用にロックされていることを指定します。 |
+| WriteOnly | `2` | 画像の一部が書き込み用にロックされていることを指定します。 |
+| ReadWrite | `3` | 画像の一部が読み取りまたは書き込み用にロックされていることを指定します。 |
+| UserInputBuffer | `4` | ピクセルデータの読み取りまたは書き込みに使用されるバッファがユーザーによって割り当てられることを指定します。このフラグが設定されている場合、[`LockBits`](../../system.drawing/bitmap/lockbits/) メソッドの *flags* パラメーターは入力パラメーターとして機能します（場合によっては出力パラメーターとしても機能します）。このフラグがクリアされている場合、*flags* パラメーターは出力パラメーターとしてのみ機能します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

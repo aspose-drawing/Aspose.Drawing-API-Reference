@@ -1,14 +1,14 @@
 ---
-title: Color.CornflowerBlue
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. FF6495ED の ARGB 値を持つシステム定義の色を取得します
+title: "Color.CornflowerBlue"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。ARGB 値が FF6495ED のシステム定義カラーを取得します"
 type: docs
 weight: 180
 url: /ja/net/system.drawing/color/cornflowerblue/
 ---
 ## Color.CornflowerBlue property
 
-#FF6495ED の ARGB 値を持つシステム定義の色を取得します。
+ARGB 値が #FF6495ED のシステム定義色を取得します。
 
 ```csharp
 public static Color CornflowerBlue { get; }
@@ -16,12 +16,12 @@ public static Color CornflowerBlue { get; }
 
 ### 戻り値
 
-あColorシステム定義の色を表します。
+システム定義カラーを表す Color。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,55 +1,55 @@
 ---
-title: Color.Equals
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 方法. 指定された色がこの色と等しいかどうかをテストします.
+title: "Color.Equals"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color メソッド。指定された色がこの色と等価かどうかをテストします。"
 type: docs
 weight: 1550
 url: /ja/net/system.drawing/color/equals/
 ---
 ## Equals(Color) {#equals}
 
-指定された色がこの色と等しいかどうかをテストします.
+指定されたカラーがこのカラーと等しいかどうかをテストします。
 
 ```csharp
 public bool Equals(Color other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| other | Color | テストする色。 |
+| other | Color | テスト対象の色です。 |
 
 ### 戻り値
 
-`true`指定された色がこの色と等しい場合。さもないと、`false`.
+`true` は、指定された色がこの色と等価な場合です。そうでない場合は `false`。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(object) {#equals_1}
 
-指定されたオブジェクトがこの色と同等かどうかをテストします.
+指定されたオブジェクトがこのカラーと等しいかどうかをテストします。
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| obj | Object | テストするオブジェクト。 |
+| obj | Object | テスト対象のオブジェクトです。 |
 
 ### 戻り値
 
-`true`指定されたオブジェクトがこの色と等しい場合。さもないと、`false`.
+`true` は、指定されたオブジェクトがこの色と等価な場合です。そうでない場合は `false`。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

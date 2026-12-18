@@ -1,14 +1,14 @@
 ---
-title: Color.HotPink
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. FFFF69B4 の ARGB 値を持つシステム定義の色を取得します
+title: "Color.HotPink"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。 ARGB 値が FFFF69B4 のシステム定義色を取得します"
 type: docs
 weight: 550
 url: /ja/net/system.drawing/color/hotpink/
 ---
 ## Color.HotPink property
 
-#FFFF69B4 の ARGB 値を持つシステム定義の色を取得します。
+システム定義の色を取得します。ARGB 値は #FFFF69B4 です。
 
 ```csharp
 public static Color HotPink { get; }
@@ -16,12 +16,12 @@ public static Color HotPink { get; }
 
 ### 戻り値
 
-あColorシステム定義の色を表します。
+システム定義カラーを表す Color。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

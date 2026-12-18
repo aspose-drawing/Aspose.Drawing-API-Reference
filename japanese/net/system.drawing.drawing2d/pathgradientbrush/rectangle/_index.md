@@ -1,24 +1,24 @@
 ---
-title: PathGradientBrush.Rectangle
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PathGradientBrush 財産. この外接する四角形を取得しますPathGradientBrush.
+title: "PathGradientBrush.Rectangle"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PathGradientBrush プロパティ。 この PathGradientBrush の境界矩形を取得します"
 type: docs
 weight: 70
 url: /ja/net/system.drawing.drawing2d/pathgradientbrush/rectangle/
 ---
 ## PathGradientBrush.Rectangle property
 
-この外接する四角形を取得しますPathGradientBrush.
+この `PathGradientBrush` の境界矩形を取得します。
 
 ```csharp
 public RectangleF Rectangle { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [PathGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

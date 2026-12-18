@@ -1,24 +1,24 @@
 ---
-title: MetafileHeader.WmfHeader
-second_title: Aspose.Drawing for .NET API リファレンス
-description: MetafileHeader 財産. 関連付けられている Windows メタファイル WMF ヘッダー ファイルを取得しますMetafile.
+title: "MetafileHeader.WmfHeader"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "MetafileHeader プロパティ。関連付けられた Metafile の Windows メタファイル WMF ヘッダーファイルを取得します"
 type: docs
 weight: 100
 url: /ja/net/system.drawing.imaging/metafileheader/wmfheader/
 ---
 ## MetafileHeader.WmfHeader property
 
-関連付けられている Windows メタファイル (WMF) ヘッダー ファイルを取得します。[`Metafile`](../../metafile/).
+関連付けられた [`Metafile`](../../metafile/) の Windows メタファイル (WMF) ヘッダーファイルを取得します。
 
 ```csharp
 public MetaHeader WmfHeader { get; }
 ```
 
-### 関連項目
+### 参照
 
 * class [MetaHeader](../../metaheader/)
 * class [MetafileHeader](../)
-* 名前空間 [System.Drawing.Imaging](../../metafileheader/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Hand
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons 財産. を取得しますIconシステムの手のアイコンを含むオブジェクト WIN32 IDI_HAND.
+title: "SystemIcons.Hand"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons プロパティ。 システムハンドアイコン WIN32 IDI_HAND を含む Icon オブジェクトを取得します"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/systemicons/hand/
 ---
 ## SystemIcons.Hand property
 
-を取得しますIconシステムの手のアイコンを含むオブジェクト (WIN32: IDI_HAND).
+システムの手 アイコン (WIN32: IDI_HAND) を含む Icon オブジェクトを取得します。
 
 ```csharp
 public static Icon Hand { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アンIconシステムの手のアイコンを含むオブジェクト.
+システムハンドアイコンを含む Icon オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

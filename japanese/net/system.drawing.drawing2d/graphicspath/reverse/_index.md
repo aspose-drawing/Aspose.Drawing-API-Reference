@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.Reverse
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. 内のポイントの順序を逆にしますPathPointsこれの配列GraphicsPath.
+title: "GraphicsPath.Reverse"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。 この GraphicsPath の PathPoints 配列内の点の順序を逆にします。"
 type: docs
 weight: 310
 url: /ja/net/system.drawing.drawing2d/graphicspath/reverse/
 ---
 ## GraphicsPath.Reverse method
 
-内のポイントの順序を逆にします。[`PathPoints`](../pathpoints/)これの配列[`GraphicsPath`](../).
+この [`GraphicsPath`](../) の [`PathPoints`](../pathpoints/) 配列内の点の順序を逆にします。
 
 ```csharp
 public void Reverse()
 ```
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

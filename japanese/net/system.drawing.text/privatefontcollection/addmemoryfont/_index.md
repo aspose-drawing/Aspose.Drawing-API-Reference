@@ -1,28 +1,28 @@
 ---
-title: PrivateFontCollection.AddMemoryFont
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrivateFontCollection 方法. システムメモリに含まれるフォントをこれに追加しますPrivateFontCollection.
+title: "PrivateFontCollection.AddMemoryFont"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrivateFontCollection メソッド。システムメモリに格納されたフォントをこの PrivateFontCollection に追加します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing.text/privatefontcollection/addmemoryfont/
 ---
 ## PrivateFontCollection.AddMemoryFont method
 
-システムメモリに含まれるフォントをこれに追加しますPrivateFontCollection.
+システムメモリに含まれるフォントをこの PrivateFontCollection に追加します。
 
 ```csharp
 public void AddMemoryFont(IntPtr memory, int length)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| memory | IntPtr | 追加するフォントのメモリ アドレス。 |
-| length | Int32 | 追加するフォントのメモリ長。 |
+| メモリ | IntPtr | 追加するフォントのメモリ アドレス。 |
+| 長さ | Int32 | 追加するフォントのメモリ 長さ。 |
 
-### 関連項目
+### 参照
 
 * class [PrivateFontCollection](../)
-* 名前空間 [System.Drawing.Text](../../privatefontcollection/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

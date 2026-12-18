@@ -1,28 +1,28 @@
 ---
-title: Metafile.SetPropertyItem
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 方法. プロパティ アイテム メタデータの一部 をこの中に格納しますImage.
+title: "Metafile.SetPropertyItem"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile メソッド。この Image にプロパティ項目のメタデータを格納します。"
 type: docs
 weight: 150
 url: /ja/net/system.drawing.imaging/metafile/setpropertyitem/
 ---
 ## Metafile.SetPropertyItem method
 
-プロパティ アイテム (メタデータの一部) をこの中に格納しますImage.
+この Image にプロパティ項目（メタデータの一部）を格納します。
 
 ```csharp
 public override void SetPropertyItem(PropertyItem propitem)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| propitem | PropertyItem | の[`PropertyItem`](../../propertyitem/)保管する。 |
+| propitem | PropertyItem | 格納される [`PropertyItem`](../../propertyitem/)。 |
 
-### 関連項目
+### 参照
 
 * class [PropertyItem](../../propertyitem/)
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

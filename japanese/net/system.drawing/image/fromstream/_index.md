@@ -1,56 +1,56 @@
 ---
-title: Image.FromStream
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Image 方法. を作成しますImage指定されたデータ ストリームから.
+title: "Image.FromStream"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Image メソッド。指定されたデータストリームから Image を作成します。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/image/fromstream/
 ---
 ## FromStream(Stream) {#fromstream}
 
-を作成しますImage指定されたデータ ストリームから.
+指定されたデータストリームから Image を作成します。
 
 ```csharp
 public static Image FromStream(Stream stream)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| stream | Stream | あStreamこのためのデータを含むImage. |
+| stream | Stream | この Image のデータを含む Stream です。 |
 
 ### 戻り値
 
-のImageこのメソッドは作成します。
+このメソッドが作成する Image。
 
-### 関連項目
+### 参照
 
 * class [Image](../)
-* 名前空間 [System.Drawing](../../image/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromStream(Stream, bool) {#fromstream_1}
 
-を作成しますImage指定されたデータ ストリームから、必要に応じてそのストリーム内の embedded カラー管理情報を使用します。
+指定されたデータストリームから Image を作成します。そのストリームに埋め込まれたカラーマネジメント情報をオプションで使用します。
 
 ```csharp
 public static Image FromStream(Stream stream, bool useEmbeddedColorManagement)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| stream | Stream | あStreamこのためのデータを含むImage. |
-| useEmbeddedColorManagement | Boolean | データ ストリームに埋め込まれたカラー管理情報を使用する場合は true、それ以外の場合は false 。 |
+| stream | Stream | この Image のデータを含む Stream です。 |
+| useEmbeddedColorManagement | Boolean | データストリームに埋め込まれたカラーマネジメント情報を使用する場合は true、そうでない場合は false。 |
 
 ### 戻り値
 
-のImageこのメソッドは作成します。
+このメソッドが作成する Image。
 
-### 関連項目
+### 参照
 
 * class [Image](../)
-* 名前空間 [System.Drawing](../../image/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

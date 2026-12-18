@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.ClearColorKey
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリのカラー キー 透明度範囲 をクリアします
+title: "ImageAttributes.ClearColorKey"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトカテゴリの color key 透過範囲をクリアします。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing.imaging/imageattributes/clearcolorkey/
 ---
 ## ClearColorKey() {#clearcolorkey}
 
-デフォルト カテゴリのカラー キー (透明度範囲) をクリアします。
+デフォルト カテゴリのカラキー（透過範囲）をクリアします。
 
 ```csharp
 public void ClearColorKey()
 ```
 
-### 関連項目
+### 参照
 
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearColorKey(ColorAdjustType) {#clearcolorkey_1}
 
-指定したカテゴリのカラー キー (透明度範囲) をクリアします。
+指定されたカテゴリのカラキー（透過範囲）をクリアします。
 
 ```csharp
 public void ClearColorKey(ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| type | ColorAdjustType | の要素ColorAdjustTypeカラーキーがクリアされるカテゴリ を指定します。 |
+| type | ColorAdjustType | ColorAdjustType の要素で、color key がクリアされるカテゴリを指定します。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

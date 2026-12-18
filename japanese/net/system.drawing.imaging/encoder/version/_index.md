@@ -1,23 +1,23 @@
 ---
-title: Encoder.Version
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Encoder 分野. を表しますEncoderバージョン パラメーター category. のグローバルに一意の識別子 で初期化されるオブジェクト
+title: "Encoder.Version"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Encoder フィールド。バージョン パラメーター カテゴリのグローバル一意識別子で初期化された Encoder オブジェクトを表します。"
 type: docs
 weight: 110
 url: /ja/net/system.drawing.imaging/encoder/version/
 ---
 ## Encoder.Version field
 
-を表しますEncoderバージョン パラメーター category. のグローバルに一意の識別子 で初期化されるオブジェクト
+バージョンパラメータカテゴリのグローバルに一意な識別子で初期化された Encoder オブジェクトを表します。
 
 ```csharp
 public static readonly Encoder Version;
 ```
 
-### 関連項目
+### 参照
 
 * class [Encoder](../)
-* 名前空間 [System.Drawing.Imaging](../../encoder/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

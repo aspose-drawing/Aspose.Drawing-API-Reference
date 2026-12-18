@@ -1,327 +1,327 @@
 ---
-title: Font.Font
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font コンストラクタ. の新しいインスタンスを初期化しますFontクラスは指定された既存のものを使用しますFontとFontStyle列挙..
+title: "Font.Font"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font コンストラクター。指定された既存の Font と FontStyle 列挙体を使用して Font クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/font/font/
 ---
 ## Font(Font, FontStyle) {#constructor}
 
-の新しいインスタンスを初期化します[`Font`](../)クラスは指定された既存のものを使用しますFontとFontStyle列挙..
+指定された既存の Font と FontStyle 列挙体を使用して [`Font`](../) クラスの新しいインスタンスを初期化します..
 
 ```csharp
 public Font(Font prototype, FontStyle newStyle)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| prototype | Font | 既存のFontそこから新しいものを作成するFont. |
-| newStyle | FontStyle | のFontStyle新規に申し込むFont.の複数の値FontStyle列挙は OR 演算子と組み合わせることができます。 |
+| prototype | Font | 新しい Font を作成する元となる既存の Font。 |
+| newStyle | FontStyle | 新しい Font に適用する FontStyle。FontStyle 列挙体の複数の値は OR 演算子で組み合わせることができます。 |
 
-### 関連項目
+### 参照
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float) {#constructor_1}
 
-の新しいインスタンスを初期化します[`Font`](../)class.
+[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(FontFamily family, float emSize)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| family | FontFamily | のFontFamily新しいのFont. |
-| emSize | Single | 新しいフォントの em サイズ (ポイント単位)。 |
+| family | FontFamily | 新しい Font の FontFamilyです。 |
+| emSize | Single | 新しいフォントの em-size（ポイント）です。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../fontfamily/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle) {#constructor_2}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズとスタイルを使用するクラス..
+指定されたサイズとスタイルを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| family | FontFamily | のFontFamily新しいのFont. |
-| emSize | Single | 新しいフォントの em サイズ (ポイント単位)。 |
-| style | FontStyle | のFontStyle新しいフォントの。 |
+| family | FontFamily | 新しい Font の FontFamilyです。 |
+| emSize | Single | 新しいフォントの em-size（ポイント）です。 |
+| style | FontStyle | 新しいフォントの FontStyleです。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../fontfamily/)
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit) {#constructor_3}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズ、スタイル、および単位を使用するクラス.
+指定されたサイズ、スタイル、ユニットを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| family | FontFamily | のFontFamily新しいのFont. |
-| emSize | Single | によって指定された単位での新しいフォントの全角サイズ。*unit*パラメータ。 |
-| style | FontStyle | のFontStyle新しいフォントの。 |
-| unit | GraphicsUnit | のGraphicsUnit新しいフォントの。 |
+| family | FontFamily | 新しい Font の FontFamilyです。 |
+| emSize | Single | *unit* パラメータで指定された単位での新しいフォントの em-sizeです。 |
+| style | FontStyle | 新しいフォントの FontStyleです。 |
+| unit | GraphicsUnit | 新しいフォントの GraphicsUnitです。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../fontfamily/)
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte) {#constructor_4}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズ、スタイル、単位、および文字セットを使用するクラス..
+指定されたサイズ、スタイル、ユニット、文字セットを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| family | FontFamily | のFontFamily新しいのFont. |
-| emSize | Single | によって指定された単位での新しいフォントの全角サイズ。*unit*パラメータ。 |
-| style | FontStyle | のFontStyle新しいフォントの。 |
-| unit | GraphicsUnit | のGraphicsUnit新しいフォントの。 |
-| gdiCharSet | Byte | 新しいフォントに使用する GDI 文字セット。 |
+| family | FontFamily | 新しい Font の FontFamilyです。 |
+| emSize | Single | *unit* パラメータで指定された単位での新しいフォントの em-sizeです。 |
+| style | FontStyle | 新しいフォントの FontStyleです。 |
+| unit | GraphicsUnit | 新しいフォントの GraphicsUnitです。 |
+| gdiCharSet | Byte | 新しいフォントで使用する GDI 文字セットです。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../fontfamily/)
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_5}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズ、スタイル、単位、および文字セットを使用するクラス..
+指定されたサイズ、スタイル、ユニット、文字セットを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
     bool gdiVerticalFont)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| family | FontFamily | のFontFamily新しいのFont. |
-| emSize | Single | によって指定された単位での新しいフォントの全角サイズ。*unit*パラメータ。 |
-| style | FontStyle | のFontStyle新しいフォントの。 |
-| unit | GraphicsUnit | のGraphicsUnit新しいフォントの。 |
-| gdiCharSet | Byte | 新しいフォントに使用する GDI 文字セット。 |
-| gdiVerticalFont | Boolean | 新しいフォントが GDI 縦書きフォントから派生したものかどうかを示すブール値。 |
+| family | FontFamily | 新しい Font の FontFamilyです。 |
+| emSize | Single | *unit* パラメータで指定された単位での新しいフォントの em-sizeです。 |
+| style | FontStyle | 新しいフォントの FontStyleです。 |
+| unit | GraphicsUnit | 新しいフォントの GraphicsUnitです。 |
+| gdiCharSet | Byte | 新しいフォントで使用する GDI 文字セットです。 |
+| gdiVerticalFont | Boolean | 新しいフォントが GDI 垂直フォントから派生しているかどうかを示す Boolean 値です。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../fontfamily/)
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(FontFamily, float, GraphicsUnit) {#constructor_6}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズと単位を使用するクラス。スタイルをRegular.
+指定されたサイズとユニットを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。スタイルは Regular に設定されます。
 
 ```csharp
 public Font(FontFamily family, float emSize, GraphicsUnit unit)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| family | FontFamily | のFontFamily新しいのFont. |
-| emSize | Single | によって指定された単位での新しいフォントの全角サイズ。*unit*パラメータ。 |
-| unit | GraphicsUnit | のGraphicsUnit新しいフォントの。 |
+| family | FontFamily | 新しい Font の FontFamilyです。 |
+| emSize | Single | *unit* パラメータで指定された単位での新しいフォントの em-sizeです。 |
+| unit | GraphicsUnit | 新しいフォントの GraphicsUnitです。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../fontfamily/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float) {#constructor_7}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズを使用するクラス.
+指定されたサイズを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(string familyName, float emSize)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| familyName | String | 新しいの FontFamily の文字列表現Font. |
-| emSize | Single | 新しいフォントの em サイズ (ポイント単位)。 |
+| familyName | String | 新しい Font の FontFamily の文字列表現です。 |
+| emSize | Single | 新しいフォントの em-size（ポイント）です。 |
 
-### 関連項目
+### 参照
 
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle) {#constructor_8}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズとスタイルを使用するクラス.
+指定されたサイズとスタイルを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| familyName | String | 新しいの FontFamily の文字列表現Font. |
-| emSize | Single | 新しいフォントの em サイズ (ポイント単位)。 |
-| style | FontStyle | のFontStyle新しいフォントの。 |
+| familyName | String | 新しい Font の FontFamily の文字列表現です。 |
+| emSize | Single | 新しいフォントの em-size（ポイント）です。 |
+| style | FontStyle | 新しいフォントの FontStyleです。 |
 
-### 関連項目
+### 参照
 
 * enum [FontStyle](../../fontstyle/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit) {#constructor_9}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズ、スタイル、および単位を使用するクラス.
+指定されたサイズ、スタイル、ユニットを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| familyName | String | の文字列表現FontFamily新しいもののためにFont. |
-| emSize | Single | によって指定された単位での新しいフォントの全角サイズ。*unit*パラメータ。 |
-| style | FontStyle | のFontStyle新しいフォントの。 |
-| unit | GraphicsUnit | のGraphicsUnit新しいフォントの。 |
+| familyName | String | 新しい Font の FontFamily の文字列表現です。 |
+| emSize | Single | *unit* パラメータで指定された単位での新しいフォントの em-sizeです。 |
+| style | FontStyle | 新しいフォントの FontStyleです。 |
+| unit | GraphicsUnit | 新しいフォントの GraphicsUnitです。 |
 
-### 関連項目
+### 参照
 
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte) {#constructor_10}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズ、スタイル、単位、および文字セットを使用するクラス.
+指定されたサイズ、スタイル、ユニット、文字セットを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| familyName | String | 新しいの FontFamily の文字列表現Font. |
-| emSize | Single | によって指定された単位での新しいフォントの全角サイズ。*unit*パラメータ。 |
-| style | FontStyle | のFontStyle新しいフォントの。 |
-| unit | GraphicsUnit | のGraphicsUnit新しいフォントの。 |
-| gdiCharSet | Byte | あByteこのフォントに使用する GDI 文字セットを指定します。 |
+| familyName | String | 新しい Font の FontFamily の文字列表現です。 |
+| emSize | Single | *unit* パラメータで指定された単位での新しいフォントの em-sizeです。 |
+| style | FontStyle | 新しいフォントの FontStyleです。 |
+| unit | GraphicsUnit | 新しいフォントの GraphicsUnitです。 |
+| gdiCharSet | Byte | このフォントで使用する GDI 文字セットを指定する Byte です。 |
 
-### 関連項目
+### 参照
 
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, FontStyle, GraphicsUnit, byte, bool) {#constructor_11}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズ、スタイル、単位、および文字セットを使用するクラス.
+指定されたサイズ、スタイル、ユニット、文字セットを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Font(string familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, 
     bool gdiVerticalFont)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| familyName | String | 新しいの FontFamily の文字列表現Font. |
-| emSize | Single | によって指定された単位での新しいフォントの全角サイズ。*unit*パラメータ。 |
-| style | FontStyle | のFontStyle新しいフォントの。 |
-| unit | GraphicsUnit | のGraphicsUnit新しいフォントの。 |
-| gdiCharSet | Byte | あByteこのフォントに使用する GDI 文字セットを指定します。 |
-| gdiVerticalFont | Boolean | 新しいかどうかを示すブール値FontGDI 縦書きフォントから派生したものです。 |
+| familyName | String | 新しい Font の FontFamily の文字列表現です。 |
+| emSize | Single | *unit* パラメータで指定された単位での新しいフォントの em-sizeです。 |
+| style | FontStyle | 新しいフォントの FontStyleです。 |
+| unit | GraphicsUnit | 新しいフォントの GraphicsUnitです。 |
+| gdiCharSet | Byte | このフォントで使用する GDI 文字セットを指定する Byte です。 |
+| gdiVerticalFont | Boolean | 新しい Font が GDI 垂直フォントから派生しているかどうかを示す Boolean 値です。 |
 
-### 関連項目
+### 参照
 
 * enum [FontStyle](../../fontstyle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Font(string, float, GraphicsUnit) {#constructor_12}
 
-の新しいインスタンスを初期化します[`Font`](../)指定されたサイズと単位を使用するクラス。スタイルはRegular.
+指定されたサイズとユニットを使用して、[`Font`](../) クラスの新しいインスタンスを初期化します。スタイルは Regular に設定されます。
 
 ```csharp
 public Font(string familyName, float emSize, GraphicsUnit unit)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| familyName | String | 新しいの FontFamily の文字列表現Font. |
-| emSize | Single | によって指定された単位での新しいフォントの全角サイズ。*unit*パラメータ。 |
-| unit | GraphicsUnit | のGraphicsUnit新しいフォントの。 |
+| familyName | String | 新しい Font の FontFamily の文字列表現です。 |
+| emSize | Single | *unit* パラメータで指定された単位での新しいフォントの em-sizeです。 |
+| unit | GraphicsUnit | 新しいフォントの GraphicsUnitです。 |
 
-### 関連項目
+### 参照
 
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

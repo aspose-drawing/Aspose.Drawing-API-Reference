@@ -1,24 +1,24 @@
 ---
-title: LinearGradientBrush.Rectangle
-second_title: Aspose.Drawing for .NET API リファレンス
-description: LinearGradientBrush 財産. グラデーションの始点と終点を定義する四角形の領域を取得します
+title: "LinearGradientBrush.Rectangle"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "LinearGradientBrush プロパティ。グラデーションの開始点と終了点を定義する矩形領域を取得します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing.drawing2d/lineargradientbrush/rectangle/
 ---
 ## LinearGradientBrush.Rectangle property
 
-グラデーションの始点と終点を定義する四角形の領域を取得します。
+グラデーションの開始点と終了点を定義する矩形領域を取得します。
 
 ```csharp
 public RectangleF Rectangle { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

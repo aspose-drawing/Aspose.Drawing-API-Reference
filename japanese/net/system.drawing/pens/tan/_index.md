@@ -1,28 +1,28 @@
 ---
-title: Pens.Tan
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 日焼けを取得しますPen.
+title: "Pens.Tan"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。tan Pen を取得します"
 type: docs
 weight: 1300
 url: /ja/net/system.drawing/pens/tan/
 ---
 ## Pens.Tan property
 
-日焼けを取得しますPen.
+タンのペンを取得します。
 
 ```csharp
 public static Pen Tan { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-日焼けPen.
+tan Penです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

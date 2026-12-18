@@ -1,28 +1,28 @@
 ---
-title: Class StandardPrintController
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Printing.StandardPrintController クラス. プリンターに情報を送信するプリント コントローラーを指定します
+title: "クラス StandardPrintController"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Printing.StandardPrintController クラス。プリンターに情報を送信する印刷コントローラを指定します"
 type: docs
-weight: 1030
+weight: 990
 url: /ja/net/system.drawing.printing/standardprintcontroller/
 ---
 ## StandardPrintController class
 
-プリンターに情報を送信するプリント コントローラーを指定します。
+プリンターへ情報を送信する印刷コントローラを指定します。
 
 ```csharp
 public class StandardPrintController
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [StandardPrintController](standardprintcontroller/)() | デフォルトのコンストラクター。 |
+| [StandardPrintController](standardprintcontroller/)() | デフォルト コンストラクタです。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Printing](../../system.drawing.printing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

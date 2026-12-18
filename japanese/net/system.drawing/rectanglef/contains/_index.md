@@ -1,81 +1,81 @@
 ---
-title: RectangleF.Contains
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF 方法. 指定したポイントがこの範囲内に含まれているかどうかを判断しますRectangleF構造体.
+title: "RectangleF.Contains"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF メソッド。指定された点がこの RectangleF 構造体に含まれているかどうかを判定します。"
 type: docs
 weight: 180
 url: /ja/net/system.drawing/rectanglef/contains/
 ---
 ## Contains(float, float) {#contains}
 
-指定したポイントがこの範囲内に含まれているかどうかを判断しますRectangleF構造体.
+指定された点がこの RectangleF 構造体内に含まれるかどうかを判断します。
 
 ```csharp
 public bool Contains(float x, float y)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| x | Single | テストするポイントの x 座標。 |
-| y | Single | テストするポイントの y 座標。 |
+| x | Single | テストする点の x 座標。 |
+| y | Single | テストする点の y 座標。 |
 
 ### 戻り値
 
-このメソッドは`真実` x と y で定義される点がこの範囲内に含まれる場合RectangleF構造;さもないと`間違い`.
+このメソッドは、x と y で定義された点がこの RectangleF 構造体に含まれている場合は `true` を返し、そうでない場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(PointF) {#contains_1}
 
-指定したポイントがこの範囲内に含まれているかどうかを判断しますRectangleF構造体.
+指定された点がこの RectangleF 構造体内に含まれるかどうかを判断します。
 
 ```csharp
 public bool Contains(PointF pt)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pt | PointF | のPointFテストする。 |
+| pt | PointF | テストする PointF。 |
 
 ### 戻り値
 
-このメソッドは`真実`pt パラメータで表されるポイントがこの範囲内に含まれている場合RectangleF構造;さもないと`間違い`.
+このメソッドは、pt パラメータで表される点がこの RectangleF 構造体に含まれている場合は `true` を返し、そうでない場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Contains(RectangleF) {#contains_2}
 
-で表される長方形の領域が*rect*この中に完全に含まれていますRectangleF構造体.
+*rect* が表す矩形領域がこの RectangleF 構造体内に完全に含まれるかどうかを判断します。
 
 ```csharp
 public bool Contains(RectangleF rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | のRectangleFテストする。 |
+| rect | RectangleF | テストする RectangleF。 |
 
 ### 戻り値
 
-このメソッドは`真実`で表される長方形の領域の場合*rect*これで表される長方形の領域内に完全に含まれていますRectangleF;さもないと`間違い`.
+このメソッドは、*rect* で表される矩形領域がこの RectangleF で表される矩形領域に完全に含まれている場合は `true` を返し、そうでない場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

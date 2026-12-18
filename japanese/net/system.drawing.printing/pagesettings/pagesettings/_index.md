@@ -1,23 +1,23 @@
 ---
-title: PageSettings.PageSettings
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PageSettings コンストラクタ. デフォルトのコンストラクター
+title: "PageSettings.PageSettings"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PageSettings コンストラクタ。デフォルトコンストラクタです。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.printing/pagesettings/pagesettings/
 ---
 ## PageSettings constructor
 
-デフォルトのコンストラクター。
+デフォルト コンストラクタです。
 
 ```csharp
 public PageSettings()
 ```
 
-### 関連項目
+### 参照
 
 * class [PageSettings](../)
-* 名前空間 [System.Drawing.Printing](../../pagesettings/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

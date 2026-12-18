@@ -1,27 +1,27 @@
 ---
-title: Encoder.Encoder
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Encoder コンストラクタ. の新しいインスタンスを初期化しますEncoder指定されたグローバル一意識別子 GUID からのクラス. GUID はイメージ エンコーダー パラメーター カテゴリを指定します.
+title: "Encoder.Encoder"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Encoder コンストラクター。指定されたグローバル一意識別子 (GUID) から Encoder クラスの新しいインスタンスを初期化します。GUID は画像エンコーダー パラメーター カテゴリを指定します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.imaging/encoder/encoder/
 ---
 ## Encoder constructor
 
-の新しいインスタンスを初期化します[`Encoder`](../)指定されたグローバル一意識別子 (GUID) からのクラス. GUID は、イメージ エンコーダー パラメーター カテゴリを指定します.
+指定されたグローバル一意識別子 (GUID) から [`Encoder`](../) クラスの新しいインスタンスを初期化します。GUID は画像エンコーダー パラメーター カテゴリを指定します。
 
 ```csharp
 public Encoder(Guid guid)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| guid | Guid | イメージ エンコーダーのパラメーター カテゴリを識別するグローバルに一意の識別子。 |
+| guid | Guid | 画像エンコーダー パラメーター カテゴリを識別するグローバル一意識別子です。 |
 
-### 関連項目
+### 参照
 
 * class [Encoder](../)
-* 名前空間 [System.Drawing.Imaging](../../encoder/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

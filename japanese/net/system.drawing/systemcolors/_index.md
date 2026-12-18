@@ -1,14 +1,14 @@
 ---
-title: Class SystemColors
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.SystemColors クラス. の各プロパティSystemColorsクラスはColorWindows 表示要素の色である structure .
+title: "クラス SystemColors"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.SystemColors クラス。SystemColors クラスの各プロパティは、Windows の表示要素の色を表す Color 構造体です。"
 type: docs
-weight: 1160
+weight: 1120
 url: /ja/net/system.drawing/systemcolors/
 ---
 ## SystemColors class
 
-の各プロパティSystemColorsクラスはColorWindows 表示要素の色である structure .
+SystemColors クラスの各プロパティは、Windows の表示要素の色を表す Color 構造体です。
 
 ```csharp
 public sealed class SystemColors
@@ -18,43 +18,43 @@ public sealed class SystemColors
 
 | 名前 | 説明 |
 | --- | --- |
-| static [ActiveBorder](../../system.drawing/systemcolors/activeborder/) { get; } | を取得しますColorアクティブなウィンドウの境界の色である構造体。 |
-| static [ActiveCaption](../../system.drawing/systemcolors/activecaption/) { get; } | を取得しますColorアクティブなウィンドウのタイトル バーの背景色である構造体。 |
-| static [ActiveCaptionText](../../system.drawing/systemcolors/activecaptiontext/) { get; } | を取得しますColorアクティブなウィンドウのタイトル バーのテキストの色である構造体。 |
-| static [AppWorkspace](../../system.drawing/systemcolors/appworkspace/) { get; } | を取得しますColorアプリケーションワークスペースの色である構造。 |
-| static [ButtonFace](../../system.drawing/systemcolors/buttonface/) { get; } | を取得しますColor 3D 要素の面の色である構造。 |
-| static [ButtonHighlight](../../system.drawing/systemcolors/buttonhighlight/) { get; } | を取得しますColor 3D 要素のハイライト色である構造。 |
-| static [ButtonShadow](../../system.drawing/systemcolors/buttonshadow/) { get; } | を取得しますColor 3D 要素の影の色である構造。 |
-| static [Control](../../system.drawing/systemcolors/control/) { get; } | を取得しますColor 3D 要素の面の色である構造。 |
-| static [ControlDark](../../system.drawing/systemcolors/controldark/) { get; } | を取得しますColor 3D 要素の影の色である構造。 |
-| static [ControlDarkDark](../../system.drawing/systemcolors/controldarkdark/) { get; } | を取得しますColor 3D 要素の暗い影の色である構造。 |
-| static [ControlLight](../../system.drawing/systemcolors/controllight/) { get; } | を取得しますColor 3D 要素の明るい色である構造。 |
-| static [ControlLightLight](../../system.drawing/systemcolors/controllightlight/) { get; } | を取得しますColor 3D 要素のハイライト色である構造。 |
-| static [ControlText](../../system.drawing/systemcolors/controltext/) { get; } | を取得しますColor 3D 要素のテキストの色を表す構造。 |
-| static [Desktop](../../system.drawing/systemcolors/desktop/) { get; } | を取得しますColorデスクトップの色である構造。 |
-| static [GradientActiveCaption](../../system.drawing/systemcolors/gradientactivecaption/) { get; } | を取得しますColorアクティブなウィンドウのタイトル バーの色のグラデーションで最も明るい色である構造。 |
-| static [GradientInactiveCaption](../../system.drawing/systemcolors/gradientinactivecaption/) { get; } | を取得しますColor非アクティブなウィンドウのタイトル バーの色のグラデーションで最も明るい色である構造。 |
-| static [GrayText](../../system.drawing/systemcolors/graytext/) { get; } | を取得しますColor淡色表示されたテキストの色である構造。 |
-| static [Highlight](../../system.drawing/systemcolors/highlight/) { get; } | を取得しますColor選択されたアイテムの背景の色である構造。 |
-| static [HighlightText](../../system.drawing/systemcolors/highlighttext/) { get; } | を取得しますColor選択された項目のテキストの色である構造。 |
-| static [HotTrack](../../system.drawing/systemcolors/hottrack/) { get; } | を取得しますColorホット トラック アイテムを指定するために使用される色である構造。 |
-| static [InactiveBorder](../../system.drawing/systemcolors/inactiveborder/) { get; } | を取得しますColor非アクティブなウィンドウの境界の色である構造。 |
-| static [InactiveCaption](../../system.drawing/systemcolors/inactivecaption/) { get; } | を取得しますColor非アクティブなウィンドウのタイトル バーの背景色である構造。 |
-| static [InactiveCaptionText](../../system.drawing/systemcolors/inactivecaptiontext/) { get; } | を取得しますColor非アクティブなウィンドウのタイトル バーのテキストの色である構造。 |
-| static [Info](../../system.drawing/systemcolors/info/) { get; } | を取得しますColor ToolTip の背景の色である構造体。 |
-| static [InfoText](../../system.drawing/systemcolors/infotext/) { get; } | を取得しますColor ToolTip のテキストの色である構造。 |
-| static [Menu](../../system.drawing/systemcolors/menu/) { get; } | を取得しますColorメニューの背景の色である構造。 |
-| static [MenuBar](../../system.drawing/systemcolors/menubar/) { get; } | を取得しますColorメニューバーの背景の色である構造。 |
-| static [MenuHighlight](../../system.drawing/systemcolors/menuhighlight/) { get; } | を取得しますColorメニューがフラット メニューとして表示されるときに、メニュー項目を強調表示するために使用される色である構造。 |
-| static [MenuText](../../system.drawing/systemcolors/menutext/) { get; } | を取得しますColorメニューのテキストの色である構造。 |
-| static [ScrollBar](../../system.drawing/systemcolors/scrollbar/) { get; } | を取得しますColorスクロールバーの背景の色である構造。 |
-| static [Window](../../system.drawing/systemcolors/window/) { get; } | を取得しますColorウィンドウのクライアント領域の背景色である構造。 |
-| static [WindowFrame](../../system.drawing/systemcolors/windowframe/) { get; } | を取得しますColor窓枠の色である構造。 |
-| static [WindowText](../../system.drawing/systemcolors/windowtext/) { get; } | を取得しますColorウィンドウのクライアント領域のテキストの色である構造。 |
+| static [ActiveBorder](../../system.drawing/systemcolors/activeborder/) { get; } | アクティブ ウィンドウの境界線の色を表す Color 構造体を取得します。 |
+| static [ActiveCaption](../../system.drawing/systemcolors/activecaption/) { get; } | アクティブ ウィンドウのタイトルバーの背景色を表す Color 構造体を取得します。 |
+| static [ActiveCaptionText](../../system.drawing/systemcolors/activecaptiontext/) { get; } | アクティブ ウィンドウのタイトルバーのテキスト色を表す Color 構造体を取得します。 |
+| static [AppWorkspace](../../system.drawing/systemcolors/appworkspace/) { get; } | アプリケーションの作業領域の色を表す Color 構造体を取得します。 |
+| static [ButtonFace](../../system.drawing/systemcolors/buttonface/) { get; } | 3-D 要素の表面色を表す Color 構造体を取得します。 |
+| static [ButtonHighlight](../../system.drawing/systemcolors/buttonhighlight/) { get; } | 3-D 要素のハイライト色を表す Color 構造体を取得します。 |
+| static [ButtonShadow](../../system.drawing/systemcolors/buttonshadow/) { get; } | 3-D 要素の影色を表す Color 構造体を取得します。 |
+| static [Control](../../system.drawing/systemcolors/control/) { get; } | 3-D 要素の表面色を表す Color 構造体を取得します。 |
+| static [ControlDark](../../system.drawing/systemcolors/controldark/) { get; } | 3-D 要素の影色を表す Color 構造体を取得します。 |
+| static [ControlDarkDark](../../system.drawing/systemcolors/controldarkdark/) { get; } | 3-D 要素の濃い影色を表す Color 構造体を取得します。 |
+| static [ControlLight](../../system.drawing/systemcolors/controllight/) { get; } | 3-D 要素の明るい色を表す Color 構造体を取得します。 |
+| static [ControlLightLight](../../system.drawing/systemcolors/controllightlight/) { get; } | 3-D 要素のハイライト色を表す Color 構造体を取得します。 |
+| static [ControlText](../../system.drawing/systemcolors/controltext/) { get; } | 3-D 要素のテキスト色を表す Color 構造体を取得します。 |
+| static [Desktop](../../system.drawing/systemcolors/desktop/) { get; } | デスクトップの色を表す Color 構造体を取得します。 |
+| static [GradientActiveCaption](../../system.drawing/systemcolors/gradientactivecaption/) { get; } | アクティブ ウィンドウのタイトルバーのカラーレーダントで最も明るい色を表す Color 構造体を取得します。 |
+| static [GradientInactiveCaption](../../system.drawing/systemcolors/gradientinactivecaption/) { get; } | 非アクティブ ウィンドウのタイトルバーのカラーレーダントで最も明るい色を表す Color 構造体を取得します。 |
+| static [GrayText](../../system.drawing/systemcolors/graytext/) { get; } | 取得する Color 構造体は、薄暗いテキストの色です。 |
+| static [Highlight](../../system.drawing/systemcolors/highlight/) { get; } | 取得する Color 構造体は、選択された項目の背景色です。 |
+| static [HighlightText](../../system.drawing/systemcolors/highlighttext/) { get; } | 取得する Color 構造体は、選択された項目のテキストの色です。 |
+| static [HotTrack](../../system.drawing/systemcolors/hottrack/) { get; } | 取得する Color 構造体は、ホットトラックされた項目を示すために使用される色です。 |
+| static [InactiveBorder](../../system.drawing/systemcolors/inactiveborder/) { get; } | 取得する Color 構造体は、非アクティブ ウィンドウの境界線の色です。 |
+| static [InactiveCaption](../../system.drawing/systemcolors/inactivecaption/) { get; } | 取得する Color 構造体は、非アクティブ ウィンドウのタイトルバーの背景色です。 |
+| static [InactiveCaptionText](../../system.drawing/systemcolors/inactivecaptiontext/) { get; } | 取得する Color 構造体は、非アクティブ ウィンドウのタイトルバーのテキストの色です。 |
+| static [Info](../../system.drawing/systemcolors/info/) { get; } | 取得する Color 構造体は、ツールチップの背景色です。 |
+| static [InfoText](../../system.drawing/systemcolors/infotext/) { get; } | 取得する Color 構造体は、ツールチップのテキストの色です。 |
+| static [Menu](../../system.drawing/systemcolors/menu/) { get; } | 取得する Color 構造体は、メニューの背景色です。 |
+| static [MenuBar](../../system.drawing/systemcolors/menubar/) { get; } | 取得する Color 構造体は、メニューバーの背景色です。 |
+| static [MenuHighlight](../../system.drawing/systemcolors/menuhighlight/) { get; } | 取得する Color 構造体は、メニューがフラット メニューとして表示されるときにメニュー項目をハイライトするために使用される色です。 |
+| static [MenuText](../../system.drawing/systemcolors/menutext/) { get; } | 取得する Color 構造体は、メニューのテキストの色です。 |
+| static [ScrollBar](../../system.drawing/systemcolors/scrollbar/) { get; } | 取得する Color 構造体は、スクロールバーの背景色です。 |
+| static [Window](../../system.drawing/systemcolors/window/) { get; } | 取得する Color 構造体は、ウィンドウのクライアント領域の背景色です。 |
+| static [WindowFrame](../../system.drawing/systemcolors/windowframe/) { get; } | 取得する Color 構造体は、ウィンドウ枠の色です。 |
+| static [WindowText](../../system.drawing/systemcolors/windowtext/) { get; } | 取得する Color 構造体は、ウィンドウのクライアント領域のテキストの色です。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

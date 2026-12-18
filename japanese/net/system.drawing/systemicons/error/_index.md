@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Error
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons 財産. を取得しますIconシステム エラー アイコンを含むオブジェクト WIN32 IDI_ERROR.
+title: "SystemIcons.Error"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons プロパティ。 システムエラーアイコン WIN32 IDI_ERROR を含む Icon オブジェクトを取得します"
 type: docs
 weight: 40
 url: /ja/net/system.drawing/systemicons/error/
 ---
 ## SystemIcons.Error property
 
-を取得しますIconシステム エラー アイコンを含むオブジェクト (WIN32: IDI_ERROR).
+システムのエラー アイコン (WIN32: IDI_ERROR) を含む Icon オブジェクトを取得します。
 
 ```csharp
 public static Icon Error { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アンIconシステム エラー アイコンを含むオブジェクト.
+システムエラーアイコンを含む Icon オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

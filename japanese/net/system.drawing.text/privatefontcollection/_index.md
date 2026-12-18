@@ -1,43 +1,43 @@
 ---
-title: Class PrivateFontCollection
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Text.PrivateFontCollection クラス. クライアント アプリケーションによって提供されるフォント ファイルから構築されたフォント ファミリのコレクションを提供します
+title: "クラス PrivateFontCollection"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Text.PrivateFontCollection クラス。クライアント アプリケーションが提供するフォント ファイルから構築されたフォント ファミリのコレクションを提供します。"
 type: docs
-weight: 1240
+weight: 1190
 url: /ja/net/system.drawing.text/privatefontcollection/
 ---
 ## PrivateFontCollection class
 
-クライアント アプリケーションによって提供されるフォント ファイルから構築されたフォント ファミリのコレクションを提供します。
+クライアントアプリケーションが提供するフォントファイルから構築されたフォントファミリのコレクションを提供します。
 
 ```csharp
 public sealed class PrivateFontCollection : FontCollection
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PrivateFontCollection](privatefontcollection/)() | の新しいインスタンスを初期化します`PrivateFontCollection`class. |
+| [PrivateFontCollection](privatefontcollection/)() | デフォルト コンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | の配列を取得しますFontFamilyこれに関連付けられたオブジェクトFontCollection. |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | この FontCollection に関連付けられた FontFamily オブジェクトの配列を取得します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | 指定したファイルのフォントをこのファイルに追加しますPrivateFontCollection. |
-| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | システムメモリに含まれるフォントをこれに追加しますPrivateFontCollection. |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | これによって使用されたすべてのリソースを解放しますFontCollection. |
+| [AddFontFile](../../system.drawing.text/privatefontcollection/addfontfile/)(string) | 指定されたファイルからフォントをこの PrivateFontCollection に追加します。 |
+| [AddMemoryFont](../../system.drawing.text/privatefontcollection/addmemoryfont/)(IntPtr, int) | システムメモリに含まれるフォントをこの PrivateFontCollection に追加します。 |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | この FontCollection が使用しているすべてのリソースを解放します。 |
 
-### 関連項目
+### 参照
 
 * class [FontCollection](../fontcollection/)
-* 名前空間 [System.Drawing.Text](../../system.drawing.text/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

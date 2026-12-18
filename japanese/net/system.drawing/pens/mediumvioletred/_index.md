@@ -1,28 +1,28 @@
 ---
-title: Pens.MediumVioletRed
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. ミディアムバイオレットレッドを取得しますPen.
+title: "Pens.MediumVioletRed"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。 ミディアムバイオレットレッドの Pen を取得します"
 type: docs
 weight: 900
 url: /ja/net/system.drawing/pens/mediumvioletred/
 ---
 ## Pens.MediumVioletRed property
 
-ミディアムバイオレットレッドを取得しますPen.
+中バイオレットレッドのペンを取得します。
 
 ```csharp
 public static Pen MediumVioletRed { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ミディアムバイオレットレッドPen.
+ミディアムバイオレットレッドの Pen。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

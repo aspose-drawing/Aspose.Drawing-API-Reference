@@ -1,28 +1,28 @@
 ---
-title: Region.Transform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. これを変換しますRegion指定されたMatrix.
+title: "Region.Transform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。指定された Matrix によってこの Region を変換します。"
 type: docs
 weight: 160
 url: /ja/net/system.drawing/region/transform/
 ---
 ## Region.Transform method
 
-これを変換しますRegion指定されたMatrix.
+指定された Matrix によってこの Region を変換します。
 
 ```csharp
 public void Transform(Matrix matrix)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | のMatrixこれを変換する方法Region. |
+| matrix | Matrix | この領域を変換するためのマトリックス。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

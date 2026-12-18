@@ -1,23 +1,23 @@
 ---
-title: Region.Dispose
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Region 方法. これによって使用されたすべてのリソースを解放しますRegion.
+title: "Region.Dispose"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Region メソッド。 この領域が使用するすべてのリソースを解放します"
 type: docs
 weight: 40
 url: /ja/net/system.drawing/region/dispose/
 ---
 ## Region.Dispose method
 
-これによって使用されたすべてのリソースを解放しますRegion.
+この Region が使用しているすべてのリソースを解放します。
 
 ```csharp
 public void Dispose()
 ```
 
-### 関連項目
+### 参照
 
 * class [Region](../)
-* 名前空間 [System.Drawing](../../region/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../region/)
+* assembly [Aspose.Drawing](../../../)
 
 

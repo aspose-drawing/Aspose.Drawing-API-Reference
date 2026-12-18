@@ -1,31 +1,31 @@
 ---
-title: Delegate PlayRecordCallback
-second_title: Aspose.Drawing for .NET API リファレンス
-description: このデリゲートは使用されませんメタファイルのレコードを列挙する例については次を参照してくださいEnumerateMetafile.
+title: "デリゲート PlayRecordCallback"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "このデリゲートは使用されていません。メタファイルのレコードを列挙する例については EnumerateMetafile を参照してください。"
 type: docs
-weight: 860
+weight: 840
 url: /ja/net/system.drawing.imaging/playrecordcallback/
 ---
 ## PlayRecordCallback delegate
 
-このデリゲートは使用されません。メタファイルのレコードを列挙する例については、次を参照してください。[`EnumerateMetafile`](../../system.drawing/graphics/enumeratemetafile/).
+このデリゲートは使用されていません。メタファイルのレコードを列挙する例については、[`EnumerateMetafile`](../../system.drawing/graphics/enumeratemetafile/) を参照してください。
 
 ```csharp
 public delegate void PlayRecordCallback(EmfPlusRecordType recordType, int flags, int dataSize, 
     IntPtr recordData);
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| recordType | EmfPlusRecordType | 引数は使用されません。 |
-| flags | Int32 | 引数は使用されません。 |
-| dataSize | Int32 | 引数は使用されません。 |
-| recordData | IntPtr | 引数は使用されません。 |
+| recordType | EmfPlusRecordType | この引数は使用されません。 |
+| フラグ | Int32 | この引数は使用されません。 |
+| dataSize | Int32 | この引数は使用されません。 |
+| recordData | IntPtr | この引数は使用されません。 |
 
-### 関連項目
+### 参照
 
 * enum [EmfPlusRecordType](../emfplusrecordtype/)
-* 名前空間 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

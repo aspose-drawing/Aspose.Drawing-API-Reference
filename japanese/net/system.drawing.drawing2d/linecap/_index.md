@@ -1,14 +1,14 @@
 ---
-title: Enum LineCap
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Drawing2D.LineCap 列挙. Pen オブジェクトが線を終了できるキャップ スタイルを指定します
+title: "Enum LineCap"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Drawing2D.LineCap enum. ペンオブジェクトが線の終端に使用できる利用可能なキャップスタイルを指定します。"
 type: docs
 weight: 320
 url: /ja/net/system.drawing.drawing2d/linecap/
 ---
 ## LineCap enumeration
 
-Pen オブジェクトが線を終了できるキャップ スタイルを指定します。
+Pen オブジェクトが線を終端する際に使用できるキャップスタイルを指定します。
 
 ```csharp
 public enum LineCap
@@ -16,23 +16,23 @@ public enum LineCap
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Flat | `0` | フラット ライン キャップを指定します。 |
-| Square | `1` | 四角い線のキャップを指定します。 |
-| Round | `2` | ラウンド ライン キャップを指定します。 |
-| Triangle | `3` | 三角線キャップを指定します。 |
+| Flat | `0` | フラットなラインキャップを指定します。 |
+| Square | `1` | スクエアなラインキャップを指定します。 |
+| Round | `2` | ラウンドなラインキャップを指定します。 |
+| Triangle | `3` | 三角形のラインキャップを指定します。 |
 | NoAnchor | `16` | アンカーなしを指定します。 |
-| SquareAnchor | `17` | 正方形のアンカー ライン キャップを指定します。 |
-| RoundAnchor | `18` | 丸いアンカー キャップを指定します。 |
-| DiamondAnchor | `19` | ダイヤモンド アンカー キャップを指定します。 |
-| ArrowAnchor | `20` | 矢印形のアンカー キャップを指定します。 |
-| Custom | `255` | カスタム ライン キャップを指定します。 |
-| AnchorMask | `240` | ライン キャップがアンカー キャップかどうかをチェックするために使用するマスクを指定します。 |
+| SquareAnchor | `17` | 四角形のアンカーラインキャップを指定します。 |
+| RoundAnchor | `18` | 丸形のアンカーキャップを指定します。 |
+| DiamondAnchor | `19` | ダイヤモンド形のアンカーキャップを指定します。 |
+| ArrowAnchor | `20` | 矢印形のアンカーキャップを指定します。 |
+| Custom | `255` | カスタムラインキャップを指定します。 |
+| AnchorMask | `240` | ラインキャップがアンカーキャップかどうかを確認するために使用されるマスクを指定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

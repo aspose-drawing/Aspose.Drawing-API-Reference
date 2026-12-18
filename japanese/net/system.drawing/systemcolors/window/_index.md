@@ -1,24 +1,24 @@
 ---
-title: SystemColors.Window
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemColors 財産. を取得しますColorウィンドウのクライアント領域の背景色である構造
+title: "SystemColors.Window"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemColors プロパティ。ウィンドウのクライアント領域の背景色である Color 構造体を取得します"
 type: docs
 weight: 310
 url: /ja/net/system.drawing/systemcolors/window/
 ---
 ## SystemColors.Window property
 
-を取得しますColorウィンドウのクライアント領域の背景色である構造。
+取得する Color 構造体は、ウィンドウのクライアント領域の背景色です。
 
 ```csharp
 public static Color Window { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* 名前空間 [System.Drawing](../../systemcolors/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,53 +1,53 @@
 ---
-title: Graphics.DrawBeziers
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. の配列から一連のベジェ スプラインを描画しますPoint構造物.
+title: "Graphics.DrawBeziers"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。Point 構造体の配列から一連のベジェスプラインを描画します。"
 type: docs
 weight: 280
 url: /ja/net/system.drawing/graphics/drawbeziers/
 ---
 ## DrawBeziers(Pen, PointF[]) {#drawbeziers}
 
-の配列から一連のベジェ スプラインを描画します。Point構造物.
+Point 構造体の配列からベジェ スプラインの系列を描画します。
 
 ```csharp
 public void DrawBeziers(Pen pen, PointF[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | Pen曲線の色、幅、およびスタイルを決定します。 |
-| points | PointF[] | の配列Point曲線を決定するポイントを表す構造。 配列内のポイントの数は、4、7、または 10 など、3 に 1 を加えた倍数である必要があります。 |
+| ペン | Pen | 曲線の色、幅、スタイルを決定する Pen |
+| points | PointF[] | 曲線を決定する点を表す Point 構造体の配列。配列内の点の数は 3 の倍数に 1 を加えた数（例: 4、7、10）である必要があります。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawBeziers(Pen, Point[]) {#drawbeziers_1}
 
-の配列から一連のベジェ スプラインを描画します。PointF構造物.
+PointF 構造体の配列からベジェ スプラインの系列を描画します。
 
 ```csharp
 public void DrawBeziers(Pen pen, Point[] points)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | Pen曲線の色、幅、およびスタイルを決定します。 |
-| points | Point[] | の配列PointF曲線を決定する点を表す構造. 配列内の点の数は、4、7、または 10 など、3 と 1 の倍数である必要があります。 |
+| ペン | Pen | 曲線の色、幅、スタイルを決定する Pen |
+| points | Point[] | 曲線を決定する点を表す PointF 構造体の配列。配列内の点の数は 3 の倍数に 1 を加えた数（例: 4、7、10）である必要があります。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

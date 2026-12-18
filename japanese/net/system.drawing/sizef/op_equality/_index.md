@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Equality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 方法. 2 つのSizeF構造は等しい.
+title: "SizeF.op_Equality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF メソッド。2 つの SizeF 構造体が等しいかどうかをテストします。"
 type: docs
 weight: 150
 url: /ja/net/system.drawing/sizef/op_equality/
 ---
 ## SizeF Equality operator
 
-2 つのSizeF構造は等しい.
+2 つの SizeF 構造体が等しいかどうかをテストします。
 
 ```csharp
 public static bool operator ==(SizeF sz1, SizeF sz2)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| sz1 | SizeF | のSizeF等号演算子の左側の構造。 |
-| sz2 | SizeF | のSizeF等号演算子の右側の構造。 |
+| sz1 | SizeF | 等価演算子の左側にある SizeF 構造体です。 |
+| sz2 | SizeF | 等価演算子の右側にある SizeF 構造体です。 |
 
 ### 戻り値
 
-この演算子は、次の場合に true を返します。*sz1*と*sz2*幅と高さが等しい。 そうでない場合は false。
+この演算子は、*sz1* と *sz2* の幅と高さが等しい場合に true を返し、そうでない場合は false を返します。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

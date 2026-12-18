@@ -1,14 +1,14 @@
 ---
-title: FontFamily.GetHashCode
-second_title: Aspose.Drawing for .NET API リファレンス
-description: FontFamily 方法. このハッシュコードを取得しますFontFamily.
+title: "FontFamily.GetHashCode"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "FontFamily メソッド。この FontFamily のハッシュコードを取得します"
 type: docs
 weight: 110
 url: /ja/net/system.drawing/fontfamily/gethashcode/
 ---
 ## FontFamily.GetHashCode method
 
-このハッシュコードを取得しますFontFamily.
+この FontFamily のハッシュコードを取得します。
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### 戻り値
 
-このハッシュコードFontFamily.
+この FontFamily のハッシュコードです。
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../)
-* 名前空間 [System.Drawing](../../fontfamily/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

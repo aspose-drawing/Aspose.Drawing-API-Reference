@@ -1,28 +1,28 @@
 ---
-title: Pens.DarkOrange
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 濃いオレンジ色を取得しますPen.
+title: "Pens.DarkOrange"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。濃いオレンジのペンを取得します"
 type: docs
 weight: 300
 url: /ja/net/system.drawing/pens/darkorange/
 ---
 ## Pens.DarkOrange property
 
-濃いオレンジ色を取得しますPen.
+濃いオレンジのペンを取得します。
 
 ```csharp
 public static Pen DarkOrange { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ダークオレンジPen.
+濃いオレンジのペン。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

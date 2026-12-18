@@ -1,28 +1,28 @@
 ---
-title: Pens.SteelBlue
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. スチール ブルーを取得しますPen.
+title: "Pens.SteelBlue"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。スチールブルー ペンを取得します"
 type: docs
 weight: 1290
 url: /ja/net/system.drawing/pens/steelblue/
 ---
 ## Pens.SteelBlue property
 
-スチール ブルーを取得しますPen.
+スチールブルーのペンを取得します。
 
 ```csharp
 public static Pen SteelBlue { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-鋼の青Pen.
+スチールブルー ペン。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

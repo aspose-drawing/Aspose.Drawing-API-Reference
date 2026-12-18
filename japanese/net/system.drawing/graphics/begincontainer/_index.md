@@ -1,14 +1,14 @@
 ---
-title: Graphics.BeginContainer
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. グラフィックス コンテナを現在の状態で保存しますGraphics新しいグラフィックコンテナを開いて使用します.
+title: "Graphics.BeginContainer"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。現在のこの Graphics の状態を保持したグラフィックス コンテナを保存し、新しいグラフィックス コンテナを開いて使用します。"
 type: docs
 weight: 220
 url: /ja/net/system.drawing/graphics/begincontainer/
 ---
 ## BeginContainer() {#begincontainer}
 
-グラフィックス コンテナを現在の状態で保存しますGraphics新しいグラフィックコンテナを開いて使用します.
+この Graphics の現在の状態でグラフィック コンテナを保存し、新しいグラフィック コンテナを開いて使用します。
 
 ```csharp
 public GraphicsContainer BeginContainer()
@@ -16,71 +16,71 @@ public GraphicsContainer BeginContainer()
 
 ### 戻り値
 
-このメソッドはGraphicsContainerこの状態を表すものGraphicsメソッド呼び出し時。
+このメソッドは、呼び出し時点でのこの Graphics の状態を表す GraphicsContainer を返します。
 
-### 関連項目
+### 参照
 
 * class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(Rectangle, Rectangle, GraphicsUnit) {#begincontainer_1}
 
-グラフィックス コンテナを現在の状態で保存しますGraphics指定されたスケール変換で新しいグラフィックス コンテナを開いて使用します。
+この Graphics の現在の状態でグラフィック コンテナを保存し、指定されたスケール変換を持つ新しいグラフィック コンテナを開いて使用します。
 
 ```csharp
 public GraphicsContainer BeginContainer(Rectangle dstrect, Rectangle srcrect, GraphicsUnit unit)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dstrect | Rectangle | Rectangle srcrect パラメーターと共に、コンテナーのスケール変換を指定する構造体。 |
-| srcrect | Rectangle | Rectangle dstrect パラメーターと共に、コンテナーのスケール変換を指定する構造体。 |
-| unit | GraphicsUnit | のメンバーGraphicsUnitコンテナーの測定単位を指定する列挙。 |
+| dstrect | Rectangle | srcrect パラメータと組み合わせて、コンテナのスケール変換を指定する Rectangle 構造体。 |
+| srcrect | Rectangle | dstrect パラメータと組み合わせて、コンテナのスケール変換を指定する Rectangle 構造体。 |
+| unit | GraphicsUnit | コンテナの測定単位を指定する GraphicsUnit 列挙体のメンバー。 |
 
 ### 戻り値
 
-このメソッドはGraphicsContainerこの状態を表すものGraphicsメソッド呼び出し時。
+このメソッドは、呼び出し時点でのこの Graphics の状態を表す GraphicsContainer を返します。
 
-### 関連項目
+### 参照
 
 * class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
 * struct [Rectangle](../../rectangle/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## BeginContainer(RectangleF, RectangleF, GraphicsUnit) {#begincontainer_2}
 
-グラフィックス コンテナを現在の状態で保存しますGraphics指定されたスケール変換で新しいグラフィックス コンテナを開いて使用します。
+この Graphics の現在の状態でグラフィック コンテナを保存し、指定されたスケール変換を持つ新しいグラフィック コンテナを開いて使用します。
 
 ```csharp
 public GraphicsContainer BeginContainer(RectangleF dstrect, RectangleF srcrect, GraphicsUnit unit)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dstrect | RectangleF | RectangleF srcrect パラメーターと共に、コンテナーのスケール変換を指定する構造体。 |
-| srcrect | RectangleF | RectangleF dstrect パラメーターと共に、コンテナーのスケール変換を指定する構造体。 |
-| unit | GraphicsUnit | のメンバーGraphicsUnitコンテナーの測定単位を指定する列挙。 |
+| dstrect | RectangleF | srcrect パラメータと組み合わせて、コンテナのスケール変換を指定する RectangleF 構造体。 |
+| srcrect | RectangleF | dstrect パラメータと組み合わせて、コンテナのスケール変換を指定する RectangleF 構造体。 |
+| unit | GraphicsUnit | コンテナの測定単位を指定する GraphicsUnit 列挙体のメンバー。 |
 
 ### 戻り値
 
-このメソッドはGraphicsContainerこの状態を表すものGraphicsメソッド呼び出し時。
+このメソッドは、呼び出し時点でのこの Graphics の状態を表す GraphicsContainer を返します。
 
-### 関連項目
+### 参照
 
 * class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)
 * struct [RectangleF](../../rectanglef/)
 * enum [GraphicsUnit](../../graphicsunit/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

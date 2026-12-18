@@ -1,68 +1,68 @@
 ---
-title: Class LinearGradientBrush
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Drawing2D.LinearGradientBrush クラス. をカプセル化しますBrush線形グラデーションでこのクラスは継承できません.
+title: "クラス LinearGradientBrush"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Drawing2D.LinearGradientBrush クラス。線形グラデーションを持つ Brush をカプセル化します。このクラスは継承できません。"
 type: docs
 weight: 340
 url: /ja/net/system.drawing.drawing2d/lineargradientbrush/
 ---
 ## LinearGradientBrush class
 
-をカプセル化しますBrush線形グラデーションで。このクラスは継承できません.
+線形グラデーションを持つ Brush をカプセル化します。このクラスは継承できません。
 
 ```csharp
 public sealed class LinearGradientBrush : Brush
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [LinearGradientBrush](lineargradientbrush/#constructor)(Point, Point, Color, Color) | の新しいインスタンスを初期化します`LinearGradientBrush`指定されたポイントと色を持つクラス. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_1)(PointF, PointF, Color, Color) | の新しいインスタンスを初期化します`LinearGradientBrush`指定されたポイントと色を持つクラス. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_2)(Rectangle, Color, Color, float) | の新しいインスタンスを初期化します`LinearGradientBrush`長方形に基づくクラス、 開始色と終了色、および方向角度. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_4)(Rectangle, Color, Color, LinearGradientMode) | の新しいインスタンスを初期化します`LinearGradientBrush`長方形に基づくクラス、 開始色と終了色、および向き. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_5)(RectangleF, Color, Color, float) | の新しいインスタンスを初期化します`LinearGradientBrush`長方形に基づくクラス、 開始色と終了色、および方向角度. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_7)(RectangleF, Color, Color, LinearGradientMode) | の新しいインスタンスを初期化します`LinearGradientBrush`長方形に基づくクラス、 開始色と終了色、および方向モード. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_3)(Rectangle, Color, Color, float, bool) | の新しいインスタンスを初期化します`LinearGradientBrush`長方形に基づくクラス、 開始色と終了色、および方向角度. |
-| [LinearGradientBrush](lineargradientbrush/#constructor_6)(RectangleF, Color, Color, float, bool) | の新しいインスタンスを初期化します`LinearGradientBrush`長方形に基づくクラス、 開始色と終了色、および方向角度. |
+| [LinearGradientBrush](lineargradientbrush/#constructor)(Point, Point, Color, Color) | 指定されたポイントとカラーで `LinearGradientBrush` クラスの新しいインスタンスを初期化します。 |
+| [LinearGradientBrush](lineargradientbrush/#constructor_1)(PointF, PointF, Color, Color) | 指定されたポイントとカラーで `LinearGradientBrush` クラスの新しいインスタンスを初期化します。 |
+| [LinearGradientBrush](lineargradientbrush/#constructor_2)(Rectangle, Color, Color, float) | 矩形、開始色と終了色、および向き角度に基づいて `LinearGradientBrush` クラスの新しいインスタンスを初期化します。 |
+| [LinearGradientBrush](lineargradientbrush/#constructor_4)(Rectangle, Color, Color, LinearGradientMode) | 矩形、開始色と終了色、および向きに基づいて `LinearGradientBrush` クラスの新しいインスタンスを初期化します。 |
+| [LinearGradientBrush](lineargradientbrush/#constructor_5)(RectangleF, Color, Color, float) | 矩形、開始色と終了色、および向き角度に基づいて `LinearGradientBrush` クラスの新しいインスタンスを初期化します。 |
+| [LinearGradientBrush](lineargradientbrush/#constructor_7)(RectangleF, Color, Color, LinearGradientMode) | 矩形、開始色と終了色、および向きモードに基づいて `LinearGradientBrush` クラスの新しいインスタンスを初期化します。 |
+| [LinearGradientBrush](lineargradientbrush/#constructor_3)(Rectangle, Color, Color, float, bool) | 矩形、開始色と終了色、および向き角度に基づいて `LinearGradientBrush` クラスの新しいインスタンスを初期化します。 |
+| [LinearGradientBrush](lineargradientbrush/#constructor_6)(RectangleF, Color, Color, float, bool) | 矩形、開始色と終了色、および向き角度に基づいて `LinearGradientBrush` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Blend](../../system.drawing.drawing2d/lineargradientbrush/blend/) { get; set; } | を取得または設定しますBlendグラデーションの custom 減衰を定義する位置と係数を指定します。 |
-| [GammaCorrection](../../system.drawing.drawing2d/lineargradientbrush/gammacorrection/) { get; set; } | ガンマ補正が有効かどうかを示す値を取得または設定しますLinearGradientBrush. |
-| [InterpolationColors](../../system.drawing.drawing2d/lineargradientbrush/interpolationcolors/) { get; set; } | を取得または設定しますColorBlendマルチカラーの線形グラデーションを定義します. |
+| [Blend](../../system.drawing.drawing2d/lineargradientbrush/blend/) { get; set; } | Blend を取得または設定します。Blend は、グラデーションのカスタムフェールオフを定義する位置と係数を指定します。 |
+| [GammaCorrection](../../system.drawing.drawing2d/lineargradientbrush/gammacorrection/) { get; set; } | この LinearGradientBrush に対してガンマ補正が有効かどうかを示す値を取得または設定します。 |
+| [InterpolationColors](../../system.drawing.drawing2d/lineargradientbrush/interpolationcolors/) { get; set; } | ColorBlend を取得または設定します。ColorBlend は、マルチカラーの線形グラデーションを定義します。 |
 | [LinearColors](../../system.drawing.drawing2d/lineargradientbrush/linearcolors/) { get; set; } | グラデーションの開始色と終了色を取得または設定します。 |
-| [Rectangle](../../system.drawing.drawing2d/lineargradientbrush/rectangle/) { get; } | グラデーションの始点と終点を定義する四角形の領域を取得します。 |
-| [Transform](../../system.drawing.drawing2d/lineargradientbrush/transform/) { get; set; } | コピーを取得または設定しますMatrixこれは、このためのローカル ジオメトリック transform を定義しますLinearGradientBrush. |
-| [WrapMode](../../system.drawing.drawing2d/lineargradientbrush/wrapmode/) { get; set; } | を取得または設定しますWrapModeこのためのラップ mode を示す列挙LinearGradientBrush. |
+| [Rectangle](../../system.drawing.drawing2d/lineargradientbrush/rectangle/) { get; } | グラデーションの開始点と終了点を定義する矩形領域を取得します。 |
+| [Transform](../../system.drawing.drawing2d/lineargradientbrush/transform/) { get; set; } | この LinearGradientBrush のローカル幾何変換を定義するコピー Matrix を取得または設定します。 |
+| [WrapMode](../../system.drawing.drawing2d/lineargradientbrush/wrapmode/) { get; set; } | この LinearGradientBrush のラップモードを示す WrapMode 列挙体を取得または設定します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| override [Clone](../../system.drawing.drawing2d/lineargradientbrush/clone/)() | これの正確なコピーを作成しますLinearGradientBrush. |
-| [Dispose](../../system.drawing/brush/dispose/)() | このブラシ オブジェクトで使用されているすべてのリソースを解放します。 |
-| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform)(Matrix) | を乗算します。Matrixこれは、このローカル ジオメトリック transform を表しますLinearGradientBrush指定されたMatrixprepending により、指定されたMatrix. |
-| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | を乗算します。Matrixこれは、このローカル ジオメトリック transform を表しますLinearGradientBrush指定されたMatrix指定された順序で. |
-| [ResetTransform](../../system.drawing.drawing2d/lineargradientbrush/resettransform/)() | をリセットしますTransformプロパティからidentity. |
-| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform)(float) | 指定された量だけローカル ジオメトリック トランスフォームを回転させます。 このメソッドは、トランスフォームの前に回転を追加します。 |
-| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | 指定された順序で、指定された量だけローカル ジオメトリック トランスフォームを回転させます。 |
-| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform)(float, float) | 指定した量だけローカル ジオメトリック トランスフォームをスケーリングします。 このメソッドは、スケーリング マトリックスをトランスフォームの先頭に追加します。 |
-| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | 指定された順序で、指定された量だけローカル ジオメトリック トランスフォームをスケーリングします。 |
-| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape)(float) | 中央の色と両端の単一色への線形フォールオフを持つ線形グラデーションを作成します。 |
-| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape_1)(float, float) | 中央の色と両端の単一色への線形フォールオフを持つ線形グラデーションを作成します。 |
-| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape)(float) | ベル型の曲線に基づいてグラデーション フォールオフを作成します。 |
-| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape_1)(float, float) | ベル型の曲線に基づいてグラデーション フォールオフを作成します。 |
-| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform)(float, float) | 指定された次元でローカル ジオメトリック トランスフォームを変換します。 このメソッドはトランスフォームの前に変換を追加します。 |
-| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | 指定された順序で、指定された次元でローカル ジオメトリック トランスフォームを変換します。 |
+| override [Clone](../../system.drawing.drawing2d/lineargradientbrush/clone/)() | この LinearGradientBrush の正確なコピーを作成します。 |
+| [Dispose](../../system.drawing/brush/dispose/)() | この Brush オブジェクトが使用しているすべてのリソースを解放します。 |
+| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform)(Matrix) | この LinearGradientBrush のローカル幾何変換を表す Matrix に、指定された Matrix を前置して掛け算します。 |
+| [MultiplyTransform](../../system.drawing.drawing2d/lineargradientbrush/multiplytransform/#multiplytransform_1)(Matrix, MatrixOrder) | この LinearGradientBrush のローカル幾何変換を表す Matrix に、指定された順序で指定された Matrix を掛け算します。 |
+| [ResetTransform](../../system.drawing.drawing2d/lineargradientbrush/resettransform/)() | Transform プロパティを単位行列にリセットします。 |
+| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform)(float) | ローカル幾何変換を指定された量だけ回転させます。このメソッドは回転を変換に前置します。 |
+| [RotateTransform](../../system.drawing.drawing2d/lineargradientbrush/rotatetransform/#rotatetransform_1)(float, MatrixOrder) | ローカル幾何変換を指定された順序で指定された量だけ回転させます。 |
+| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform)(float, float) | ローカル幾何変換を指定された量だけ拡大縮小します。このメソッドは拡大縮小行列を変換に前置します。 |
+| [ScaleTransform](../../system.drawing.drawing2d/lineargradientbrush/scaletransform/#scaletransform_1)(float, float, MatrixOrder) | ローカル幾何変換を指定された順序で指定された量だけ拡大縮小します。 |
+| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape)(float) | 中心色と、両端が単一色へ向かう線形フェールオフを持つ線形グラデーションを作成します。 |
+| [SetBlendTriangularShape](../../system.drawing.drawing2d/lineargradientbrush/setblendtriangularshape/#setblendtriangularshape_1)(float, float) | 中心色と、両端が単一色へ向かう線形フェールオフを持つ線形グラデーションを作成します。 |
+| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape)(float) | 鐘形曲線に基づくグラデーションフェールオフを作成します。 |
+| [SetSigmaBellShape](../../system.drawing.drawing2d/lineargradientbrush/setsigmabellshape/#setsigmabellshape_1)(float, float) | 鐘形曲線に基づくグラデーションフェールオフを作成します。 |
+| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform)(float, float) | ローカル幾何変換を指定された寸法だけ平行移動します。このメソッドは平行移動を変換に前置します。 |
+| [TranslateTransform](../../system.drawing.drawing2d/lineargradientbrush/translatetransform/#translatetransform_1)(float, float, MatrixOrder) | ローカル幾何変換を指定された順序で指定された寸法だけ平行移動します。 |
 
-### 関連項目
+### 参照
 
 * class [Brush](../../system.drawing/brush/)
-* 名前空間 [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

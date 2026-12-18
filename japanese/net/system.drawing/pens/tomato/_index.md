@@ -1,28 +1,28 @@
 ---
-title: Pens.Tomato
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. トマトを取得しますPen.
+title: "Pens.Tomato"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。 tomato ペンを取得します"
 type: docs
 weight: 1330
 url: /ja/net/system.drawing/pens/tomato/
 ---
 ## Pens.Tomato property
 
-トマトを取得しますPen.
+トマトのペンを取得します。
 
 ```csharp
 public static Pen Tomato { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-トマトPen.
+tomato ペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

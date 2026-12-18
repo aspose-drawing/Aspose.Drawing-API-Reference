@@ -1,75 +1,75 @@
 ---
-title: Rectangle.Inflate
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Rectangle 方法. を作成しますRectangle指定された量だけ膨張します.
+title: "Rectangle.Inflate"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Rectangle メソッド。指定された量だけ膨らんだ Rectangle を作成します。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/rectangle/inflate/
 ---
 ## Inflate(Rectangle, int, int)
 
-を作成します[`Rectangle`](../)指定された量だけ膨張します.
+指定された量だけ膨らんだ [`Rectangle`](../) を作成します。
 
 ```csharp
 public static Rectangle Inflate(Rectangle rect, int x, int y)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | 膨らませる四角形。 |
-| x | Int32 | によって指定された長方形を膨らませる量*rect*水平に。 |
-| y | Int32 | によって指定された長方形を膨らませる量*rect*垂直に。 |
+| rect | Rectangle | 膨らませる矩形。 |
+| x | Int32 | *rect* で指定された矩形を水平方向に膨らませる量。 |
+| y | Int32 | *rect* で指定された矩形を垂直方向に膨らませる量。 |
 
 ### 戻り値
 
-を返します[`Rectangle`](../)指定された量だけ膨張します。
+指定された量だけ膨らんだ [`Rectangle`](../) を返します。
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../)
-* 名前空間 [System.Drawing](../../rectangle/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(int, int) {#inflate}
 
-これを拡大しますRectangle指定された量によって.
+この Rectangle を指定された量だけ拡大します。
 
 ```csharp
 public void Inflate(int width, int height)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| width | Int32 | これを膨らませる量Rectangle水平に。 |
-| height | Int32 | これを膨らませる量Rectangle垂直に。 |
+| 幅 | Int32 | この Rectangle を水平方向に膨らませる量。 |
+| 高さ | Int32 | この Rectangle を垂直方向に膨らませる量。 |
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../)
-* 名前空間 [System.Drawing](../../rectangle/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(Size) {#inflate_1}
 
-これを拡大しますRectangle指定された量によって.
+この Rectangle を指定された量だけ拡大します。
 
 ```csharp
 public void Inflate(Size size)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| size | Size | これを膨らませるサイズRectangle. |
+| サイズ | Size | この Rectangle を膨らませるサイズ。 |
 
-### 関連項目
+### 参照
 
 * struct [Size](../../size/)
 * struct [Rectangle](../)
-* 名前空間 [System.Drawing](../../rectangle/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

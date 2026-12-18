@@ -1,27 +1,27 @@
 ---
-title: Metafile.RemovePropertyItem
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 方法. 指定されたプロパティ項目をこれから削除しますImage.
+title: "Metafile.RemovePropertyItem"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile メソッド。 指定されたプロパティ アイテムをこの Image から削除します"
 type: docs
 weight: 130
 url: /ja/net/system.drawing.imaging/metafile/removepropertyitem/
 ---
 ## Metafile.RemovePropertyItem method
 
-指定されたプロパティ項目をこれから削除しますImage.
+この Image から指定されたプロパティ項目を削除します。
 
 ```csharp
 public override void RemovePropertyItem(int propid)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
 | propid | Int32 | 削除するプロパティ アイテムの ID。 |
 
-### 関連項目
+### 参照
 
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

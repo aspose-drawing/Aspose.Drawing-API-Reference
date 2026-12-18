@@ -1,23 +1,23 @@
 ---
-title: PrintEventArgs.PrintEventArgs
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrintEventArgs コンストラクタ. デフォルトのコンストラクター
+title: "PrintEventArgs.PrintEventArgs"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrintEventArgs コンストラクタ。デフォルトコンストラクタ"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.printing/printeventargs/printeventargs/
 ---
 ## PrintEventArgs constructor
 
-デフォルトのコンストラクター。
+デフォルト コンストラクタです。
 
 ```csharp
 public PrintEventArgs()
 ```
 
-### 関連項目
+### 参照
 
 * class [PrintEventArgs](../)
-* 名前空間 [System.Drawing.Printing](../../printeventargs/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

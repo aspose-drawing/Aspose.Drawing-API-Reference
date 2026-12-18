@@ -1,60 +1,60 @@
 ---
-title: Graphics.DrawPie
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. RectangleF 構造体で指定された楕円と 2 つの放射状の線で定義される円グラフを描画します
+title: "Graphics.DrawPie"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。RectangleF 構造体で指定された楕円と 2 本の放射線で定義されるパイ形状を描画します。"
 type: docs
 weight: 400
 url: /ja/net/system.drawing/graphics/drawpie/
 ---
 ## DrawPie(Pen, RectangleF, float, float) {#drawpie_1}
 
-RectangleF 構造体で指定された楕円と 2 つの放射状の線で定義される円グラフを描画します。
+RectangleF 構造体で指定された楕円と2本の放射線で定義された円弧形状を描画します。
 
 ```csharp
 public void DrawPie(Pen pen, RectangleF rect, float startAngle, float sweepAngle)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | パイの形の色、幅、スタイルを決定するペン。 |
-| rect | RectangleF | パイ形状の元になる楕円を定義する、境界のrectangle を表す RectangleF 構造体。 |
-| startAngle | Single | 軸から円グラフの最初の辺まで時計回りに測定された角度 (度単位)。 |
-| sweepAngle | Single | startAngle パラメータ から円グラフの 2 番目の辺まで時計回りに測定された角度。 |
+| ペン | Pen | パイ形状の色、幅、スタイルを決定する Pen。 |
+| rect | RectangleF | パイ形状の元になる楕円を定義する外接矩形を表す RectangleF 構造体。 |
+| startAngle | Single | x 軸からパイ形状の第一側まで、時計回りに測定した角度（度）です。 |
+| sweepAngle | Single | startAngle パラメーターからパイ形状の第二側まで、時計回りに測定した角度（度）です。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawPie(Pen, float, float, float, float, float, float) {#drawpie}
 
-座標ペア、幅、高さ、および 2 本の放射状線で指定された楕円によって定義されるパイ形状を描画します。
+座標ペア、幅、高さ、および2本の放射線で指定された楕円で定義された円弧形状を描画します。
 
 ```csharp
 public void DrawPie(Pen pen, float x, float y, float width, float height, float startAngle, 
     float sweepAngle)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pen | Pen | Penパイの形の色、幅、スタイルを決定します。 |
-| x | Single | パイ形状の元になる楕円を定義する外接する四角形の左上隅の x 座標。 |
-| y | Single | パイ形状の元となる楕円を定義する外接する四角形の左上隅の y 座標。 |
-| width | Single | パイ形状の元になる楕円を定義する外接する四角形の幅。 |
-| height | Single | パイ形状の元になる楕円を定義する外接する四角形の高さ。 |
-| startAngle | Single | X 軸から円グラフの最初の辺まで時計回りに測定された角度 (度単位)。 |
-| sweepAngle | Single | startAngle パラメーターから円グラフの 2 番目の辺までの角度 (度単位)。 |
+| ペン | Pen | パイ形状の色、幅、スタイルを決定する Pen。 |
+| x | Single | 楕円を定義するバウンディング矩形の左上隅の x 座標（パイ形状の元になる楕円）。 |
+| y | Single | 楕円を定義するバウンディング矩形の左上隅の y 座標（パイ形状の元になる楕円）。 |
+| 幅 | Single | 楕円を定義するバウンディング矩形の幅（パイ形状の元になる楕円）。 |
+| 高さ | Single | 楕円を定義するバウンディング矩形の高さ（パイ形状の元になる楕円）。 |
+| startAngle | Single | x 軸からパイ形状の第一側まで、時計回りに測定した角度（度）です。 |
+| sweepAngle | Single | startAngle パラメーターからパイ形状の第二側まで、時計回りに測定した角度（度）です。 |
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

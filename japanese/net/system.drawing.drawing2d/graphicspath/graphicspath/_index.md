@@ -1,144 +1,144 @@
 ---
-title: GraphicsPath.GraphicsPath
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath コンストラクタ. Alternate. の FillMode 値でGraphicsPath クラスの新しいインスタンスを初期化します
+title: "GraphicsPath.GraphicsPath"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath コンストラクタ。FillMode の値を Alternate に設定して GraphicsPath クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.drawing2d/graphicspath/graphicspath/
 ---
 ## GraphicsPath() {#constructor}
 
-Alternate. の FillMode 値で、GraphicsPath クラスの新しいインスタンスを初期化します。
+GraphicsPath クラスの新しいインスタンスを、FillMode 値 Alternate で初期化します。
 
 ```csharp
 public GraphicsPath()
 ```
 
-### 関連項目
+### 参照
 
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(FillMode) {#constructor_1}
 
-の新しいインスタンスを初期化します[`GraphicsPath`](../)指定された を持つクラスFillMode列挙.
+指定された FillMode 列挙体を使用して、[`GraphicsPath`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public GraphicsPath(FillMode fillMode)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| fillMode | FillMode | のFillModeこの interior がどのように取得されるかを決定する列挙GraphicsPath満たされています。 |
+| fillMode | FillMode | この GraphicsPath の内部がどのように塗りつぶされるかを決定する FillMode 列挙体です。 |
 
-### 関連項目
+### 参照
 
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[]) {#constructor_2}
 
-の新しいインスタンスを初期化します[`GraphicsPath`](../)指定されたクラス[`PathPointType`](../../pathpointtype/)とPointF配列.
+指定された [`PathPointType`](../../pathpointtype/) と PointF 配列を使用して、[`GraphicsPath`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pts | PointF[] | の配列PointFこれを構成する点の座標を定義する構造[`GraphicsPath`](../). |
-| types | Byte[] | の配列[`PathPointType`](../../pathpointtype/)の対応する各点のタイプを指定する列挙要素*pts*配列。 |
+| pts | PointF[] | この [`GraphicsPath`](../) を構成する点の座標を定義する PointF 構造体の配列です。 |
+| types | Byte[] | *pts* 配列の各対応点のタイプを指定する [`PathPointType`](../../pathpointtype/) 列挙体要素の配列です。 |
 
-### 備考
+## 備考
 
-このメソッドは実際には何もしません。 System.Drawing API. との互換性のためだけです。
+このメソッドは実際には何もしません。System.Drawing API との互換性のためだけに用意されています。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[]) {#constructor_4}
 
-の新しいインスタンスを初期化します[`GraphicsPath`](../)指定されたクラス[`PathPointType`](../../pathpointtype/)とPoint配列.
+指定された [`PathPointType`](../../pathpointtype/) と Point 配列を使用して、[`GraphicsPath`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pts | Point[] | の配列Pointこれを構成する点の座標を定義する構造[`GraphicsPath`](../). |
-| types | Byte[] | の配列[`PathPointType`](../../pathpointtype/)の対応する各点のタイプを指定する列挙要素*pts*配列。 |
+| pts | Point[] | この [`GraphicsPath`](../) を構成する点の座標を定義する Point 構造体の配列です。 |
+| types | Byte[] | *pts* 配列の各対応点のタイプを指定する [`PathPointType`](../../pathpointtype/) 列挙体要素の配列です。 |
 
-### 備考
+## 備考
 
-このメソッドは実際には何もしません。 System.Drawing API. との互換性のためだけです。
+このメソッドは実際には何もしません。System.Drawing API との互換性のためだけに用意されています。
 
-### 関連項目
+### 参照
 
 * struct [Point](../../../system.drawing/point/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(PointF[], byte[], FillMode) {#constructor_3}
 
-の新しいインスタンスを初期化します[`GraphicsPath`](../)指定されたクラスPathPointTypeとPointF配列と指定されたFillMode列挙要素..
+指定された PathPointType と PointF 配列、および指定された FillMode 列挙体要素を使用して、[`GraphicsPath`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public GraphicsPath(PointF[] pts, byte[] types, FillMode fillMode)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pts | PointF[] | の配列PointFこれを構成する点の座標を定義する構造GraphicsPath. |
-| types | Byte[] | の配列PathPointType pts 配列内の対応する各ポイントのタイプを指定する列挙要素。 |
-| fillMode | FillMode | あFillModeこの内の形状の内部をどのように指定するかを指定する列挙GraphicsPath満たされています。 |
+| pts | PointF[] | この GraphicsPath を構成する点の座標を定義する PointF 構造体の配列です。 |
+| タイプ | Byte[] | pts 配列の各対応点のタイプを指定する PathPointType 列挙体要素の配列です。 |
+| fillMode | FillMode | この GraphicsPath 内の形状の内部がどのように塗りつぶされるかを指定する FillMode 列挙体です。 |
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../../system.drawing/pointf/)
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GraphicsPath(Point[], byte[], FillMode) {#constructor_5}
 
-の新しいインスタンスを初期化します[`GraphicsPath`](../)指定されたクラスPathPointTypeとPoint配列と指定されたFillMode列挙要素..
+指定された PathPointType と Point 配列、および指定された FillMode 列挙体要素を使用して、[`GraphicsPath`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public GraphicsPath(Point[] pts, byte[] types, FillMode fillMode)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pts | Point[] | の配列Pointこれを構成する点の座標を定義する構造GraphicsPath. |
-| types | Byte[] | の配列PathPointType pts 配列内の対応する各ポイントのタイプを指定する列挙要素。 |
-| fillMode | FillMode | あFillModeこの内の形状の内部をどのように指定するかを指定する列挙GraphicsPath満たされています。 |
+| pts | Point[] | この GraphicsPath を構成する点の座標を定義する Point 構造体の配列です。 |
+| タイプ | Byte[] | pts 配列の各対応点のタイプを指定する PathPointType 列挙体要素の配列です。 |
+| fillMode | FillMode | この GraphicsPath 内の形状の内部がどのように塗りつぶされるかを指定する FillMode 列挙体です。 |
 
-### 関連項目
+### 参照
 
 * struct [Point](../../../system.drawing/point/)
 * enum [FillMode](../../fillmode/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

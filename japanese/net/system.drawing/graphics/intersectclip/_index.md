@@ -1,70 +1,70 @@
 ---
-title: Graphics.IntersectClip
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. このクリップ領域を更新しますGraphics現在のクリップ領域と指定された領域の交点Region.
+title: "Graphics.IntersectClip"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。現在のクリップ領域と指定された Region の交差部分にこの Graphics のクリップ領域を更新します。"
 type: docs
 weight: 590
 url: /ja/net/system.drawing/graphics/intersectclip/
 ---
 ## IntersectClip(Region) {#intersectclip_2}
 
-このクリップ領域を更新しますGraphics現在のクリップ領域と指定された領域の交点Region.
+この `Graphics` のクリップ領域を、現在のクリップ領域と指定された Region との交差に更新します。
 
 ```csharp
 public void IntersectClip(Region region)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| region | Region | Region現在のリージョンと交差します。 |
+| 領域 | 領域 | 現在の領域と交差させる Region です。 |
 
-### 関連項目
+### 参照
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IntersectClip(Rectangle) {#intersectclip}
 
-このクリップ領域を更新しますGraphics現在のクリップ領域と指定された領域の交点Rectangle構造体.
+この `Graphics` のクリップ領域を、現在のクリップ領域と指定された Rectangle 構造体との交差に更新します。
 
 ```csharp
 public void IntersectClip(Rectangle rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle現在のクリップ領域と交差する構造。 |
+| rect | Rectangle | 現在のクリップ領域と交差させる Rectangle 構造体です。 |
 
-### 関連項目
+### 参照
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## IntersectClip(RectangleF) {#intersectclip_1}
 
-このクリップ領域を更新しますGraphics現在のクリップ領域と指定された領域の交点RectangleF構造体.
+この `Graphics` のクリップ領域を、現在のクリップ領域と指定された RectangleF 構造体との交差に更新します。
 
 ```csharp
 public void IntersectClip(RectangleF rect)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rect | RectangleF | RectangleF現在のクリップ領域と交差する構造。 |
+| rect | RectangleF | 現在のクリップ領域と交差させる RectangleF 構造体です。 |
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

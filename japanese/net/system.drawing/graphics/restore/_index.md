@@ -1,28 +1,28 @@
 ---
-title: Graphics.Restore
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 方法. この状態を復元しますGraphicsによって表される状態にGraphicsState.
+title: "Graphics.Restore"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics メソッド。この Graphics の状態を GraphicsState が表す状態に復元します。"
 type: docs
 weight: 670
 url: /ja/net/system.drawing/graphics/restore/
 ---
 ## Graphics.Restore method
 
-この状態を復元します[`Graphics`](../)によって表される状態に[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/).
+この [`Graphics`](../) の状態を、[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) が表す状態に復元します。
 
 ```csharp
 public void Restore(GraphicsState gstate)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| gstate | GraphicsState | gstate。 |
+| gstate | GraphicsState | この gstate。 |
 
-### 関連項目
+### 参照
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

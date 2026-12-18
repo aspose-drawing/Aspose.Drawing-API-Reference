@@ -1,36 +1,36 @@
 ---
-title: Class PrintPageEventArgs
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Printing.PrintPageEventArgs クラス. のデータを提供しますPrintPageevent.
+title: "クラス PrintPageEventArgs"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Printing.PrintPageEventArgs クラス。PrintPage イベントのデータを提供します"
 type: docs
-weight: 990
+weight: 950
 url: /ja/net/system.drawing.printing/printpageeventargs/
 ---
 ## PrintPageEventArgs class
 
-のデータを提供しますPrintPageevent.
+PrintPage イベントのデータを提供します。
 
 ```csharp
 public class PrintPageEventArgs
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PrintPageEventArgs](printpageeventargs/)() | デフォルトのコンストラクター。 |
+| [PrintPageEventArgs](printpageeventargs/)() | デフォルト コンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Graphics](../../system.drawing.printing/printpageeventargs/graphics/) { get; } | を取得しますGraphicsページの描画に使用されます。 |
-| [HasMorePages](../../system.drawing.printing/printpageeventargs/hasmorepages/) { get; set; } | 追加のページを印刷するかどうかを示す値を取得または設定します. |
+| [Graphics](../../system.drawing.printing/printpageeventargs/graphics/) { get; } | ページを描画するために使用される Graphics を取得します。 |
+| [HasMorePages](../../system.drawing.printing/printpageeventargs/hasmorepages/) { get; set; } | 追加ページを印刷するかどうかを示す値を取得または設定します。 |
 | [PageSettings](../../system.drawing.printing/printpageeventargs/pagesettings/) { get; } | 現在のページのページ設定を取得します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Printing](../../system.drawing.printing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

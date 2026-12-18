@@ -1,69 +1,69 @@
 ---
-title: SizeF.SizeF
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF コンストラクタ. 指定された次元から SizeF 構造体の新しいインスタンスを初期化します
+title: "SizeF.SizeF"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF コンストラクタ。指定された寸法から新しい SizeF 構造体のインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/system.drawing/sizef/sizef/
 ---
 ## SizeF(float, float) {#constructor}
 
-指定された次元から SizeF 構造体の新しいインスタンスを初期化します。
+指定された寸法から SizeF 構造体の新しいインスタンスを初期化します。
 
 ```csharp
 public SizeF(float width, float height)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| width | Single | 新しい SizeF 構造体の幅コンポーネント。 |
-| height | Single | 新しい SizeF 構造体の高さコンポーネント。 |
+| 幅 | Single | 新しい SizeF 構造体の幅コンポーネントです。 |
+| 高さ | Single | 新しい SizeF 構造体の高さコンポーネントです。 |
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SizeF(PointF) {#constructor_1}
 
-の新しいインスタンスを初期化します[`SizeF`](../)構造体.
+[`SizeF`](../) 構造体の新しいインスタンスを初期化します。
 
 ```csharp
 public SizeF(PointF pt)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pt | PointF | のPointFこれを初期化する構造体SizeF構造。 |
+| pt | PointF | この SizeF 構造体を初期化する元となる PointF 構造体です。 |
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SizeF(SizeF) {#constructor_2}
 
-の新しいインスタンスを初期化します[`SizeF`](../)構造体.
+[`SizeF`](../) 構造体の新しいインスタンスを初期化します。
 
 ```csharp
 public SizeF(SizeF size)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| size | SizeF | のSizeF新しい を作成するための構造SizeF構造。 |
+| サイズ | SizeF | 新しい SizeF 構造体を作成する元になる SizeF 構造体です。 |
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

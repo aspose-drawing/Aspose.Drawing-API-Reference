@@ -1,14 +1,14 @@
 ---
-title: LinearGradientBrush.Clone
-second_title: Aspose.Drawing for .NET API リファレンス
-description: LinearGradientBrush 方法. これの正確なコピーを作成しますLinearGradientBrush.
+title: "LinearGradientBrush.Clone"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "LinearGradientBrush メソッド。この LinearGradientBrush の正確なコピーを作成します"
 type: docs
 weight: 90
 url: /ja/net/system.drawing.drawing2d/lineargradientbrush/clone/
 ---
 ## LinearGradientBrush.Clone method
 
-これの正確なコピーを作成しますLinearGradientBrush.
+この LinearGradientBrush の正確なコピーを作成します。
 
 ```csharp
 public override object Clone()
@@ -16,12 +16,12 @@ public override object Clone()
 
 ### 戻り値
 
-のLinearGradientBrushこのメソッドは、オブジェクトとしてキャストして作成します。
+このメソッドが作成する LinearGradientBrush を object にキャストしたものです。
 
-### 関連項目
+### 参照
 
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

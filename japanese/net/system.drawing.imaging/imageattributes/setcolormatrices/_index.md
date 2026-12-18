@@ -1,81 +1,81 @@
 ---
-title: ImageAttributes.SetColorMatrices
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリの色調整マトリックスとグレースケール調整マトリックスを設定します
+title: "ImageAttributes.SetColorMatrices"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトカテゴリのカラー調整マトリックスとグレースケール調整マトリックスを設定します。"
 type: docs
 weight: 160
 url: /ja/net/system.drawing.imaging/imageattributes/setcolormatrices/
 ---
 ## SetColorMatrices(ColorMatrix, ColorMatrix) {#setcolormatrices}
 
-デフォルト カテゴリの色調整マトリックスとグレースケール調整マトリックスを設定します。
+デフォルトカテゴリのカラー調整マトリックスとグレースケール調整マトリックスを設定します。
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | 色調整マトリックス。 |
-| grayMatrix | ColorMatrix | グレースケール調整マトリックス。 |
+| newColorMatrix | ColorMatrix | カラー調整マトリックスです。 |
+| grayMatrix | ColorMatrix | グレースケール調整マトリックスです。 |
 
-### 関連項目
+### 参照
 
 * class [ColorMatrix](../../colormatrix/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetColorMatrices(ColorMatrix, ColorMatrix, ColorMatrixFlag) {#setcolormatrices_1}
 
-デフォルト カテゴリの色調整マトリックスとグレースケール調整マトリックスを設定します。
+デフォルトカテゴリのカラー調整マトリックスとグレースケール調整マトリックスを設定します。
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix, 
     ColorMatrixFlag flags)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | 色調整マトリックス。 |
-| grayMatrix | ColorMatrix | グレースケール調整マトリックス。 |
-| flags | ColorMatrixFlag | の要素ColorMatrixFlag image のタイプと、カラー調整マトリックスとグレースケール調整マトリックスの影響を受ける色を指定します。 |
+| newColorMatrix | ColorMatrix | カラー調整マトリックスです。 |
+| grayMatrix | ColorMatrix | グレースケール調整マトリックスです。 |
+| フラグ | ColorMatrixFlag | カラー調整およびグレースケール調整マトリックスの影響を受ける画像と色のタイプを指定する ColorMatrixFlag の要素です。 |
 
-### 関連項目
+### 参照
 
 * class [ColorMatrix](../../colormatrix/)
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetColorMatrices(ColorMatrix, ColorMatrix, ColorMatrixFlag, ColorAdjustType) {#setcolormatrices_2}
 
-指定したカテゴリのカラー調整マトリックスとグレースケール調整マトリックスを設定します。
+指定されたカテゴリのカラー調整マトリックスとグレースケール調整マトリックスを設定します。
 
 ```csharp
 public void SetColorMatrices(ColorMatrix newColorMatrix, ColorMatrix grayMatrix, 
     ColorMatrixFlag mode, ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| newColorMatrix | ColorMatrix | 色調整マトリックス。 |
-| grayMatrix | ColorMatrix | グレースケール調整マトリックス。 |
-| mode | ColorMatrixFlag | の要素ColorMatrixFlagこれは、カラー調整マトリックスとグレースケール調整マトリックスの影響を受けるイメージと color のタイプを指定します。 |
-| type | ColorAdjustType | の要素ColorAdjustTypeこれは、色調整およびグレースケール調整マトリックスが設定されている category を指定します。 |
+| newColorMatrix | ColorMatrix | カラー調整マトリックスです。 |
+| grayMatrix | ColorMatrix | グレースケール調整マトリックスです。 |
+| モード | ColorMatrixFlag | カラー調整およびグレースケール調整マトリックスの影響を受ける画像と色のタイプを指定する ColorMatrixFlag の要素です。 |
+| type | ColorAdjustType | カラー調整およびグレースケール調整マトリックスが設定されるカテゴリを指定する ColorAdjustType の要素です。 |
 
-### 関連項目
+### 参照
 
 * class [ColorMatrix](../../colormatrix/)
 * enum [ColorMatrixFlag](../../colormatrixflag/)
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

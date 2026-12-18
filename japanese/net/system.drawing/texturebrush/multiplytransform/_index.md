@@ -1,51 +1,51 @@
 ---
-title: TextureBrush.MultiplyTransform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: TextureBrush 方法. を乗算しますMatrixこのローカル幾何変換 を表すオブジェクトTextureBrush指定されたオブジェクトMatrixprepending によるオブジェクトMatrixobject.
+title: "TextureBrush.MultiplyTransform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "TextureBrush のメソッドです。指定された Matrix オブジェクトを先頭に追加して、この TextureBrush オブジェクトのローカル幾何変換を表す Matrix オブジェクトと乗算します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/texturebrush/multiplytransform/
 ---
 ## MultiplyTransform(Matrix) {#multiplytransform}
 
-を乗算します。Matrixこのローカル幾何変換 を表すオブジェクトTextureBrush指定されたオブジェクトMatrixprepending によるオブジェクトMatrixobject.
+この TextureBrush オブジェクトのローカル幾何変換を表す Matrix オブジェクトに、指定された Matrix オブジェクトを前置して乗算します。
 
 ```csharp
 public void MultiplyTransform(Matrix matrix)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | のMatrix幾何学的変換を乗算するオブジェクト。 |
+| matrix | Matrix | 幾何変換を乗算する Matrix オブジェクトです。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [TextureBrush](../)
-* 名前空間 [System.Drawing](../../texturebrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MultiplyTransform(Matrix, MatrixOrder) {#multiplytransform_1}
 
-を乗算します。Matrixこのローカル幾何変換 を表すオブジェクトTextureBrush指定されたオブジェクトMatrix指定された順序のオブジェクト.
+この TextureBrush オブジェクトのローカル幾何変換を表す Matrix オブジェクトに、指定された順序で指定された Matrix オブジェクトを乗算します。
 
 ```csharp
 public void MultiplyTransform(Matrix matrix, MatrixOrder order)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| matrix | Matrix | のMatrix幾何学的変換を乗算するオブジェクト。 |
-| order | MatrixOrder | あMatrixOrder 2 つの行列を乗算する順序を指定する列挙。 |
+| matrix | Matrix | 幾何変換を乗算する Matrix オブジェクトです。 |
+| order | MatrixOrder | 2 つの行列を乗算する順序を指定する MatrixOrder 列挙体です。 |
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * enum [MatrixOrder](../../../system.drawing.drawing2d/matrixorder/)
 * class [TextureBrush](../)
-* 名前空間 [System.Drawing](../../texturebrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../texturebrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum PenAlignment
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Drawing2D.PenAlignment 列挙. の配置を指定しますPen理論上のゼロ幅の線に関連するオブジェクト.
+title: "列挙体 PenAlignment"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Drawing2D.PenAlignment 列挙体。ペン オブジェクトの理論上のゼロ幅線に対する配置を指定します"
 type: docs
-weight: 420
+weight: 410
 url: /ja/net/system.drawing.drawing2d/penalignment/
 ---
 ## PenAlignment enumeration
 
-の配置を指定しますPen理論上のゼロ幅の線に関連するオブジェクト.
+理論上のゼロ幅線に対する Pen オブジェクトの配置を指定します。
 
 ```csharp
 public enum PenAlignment
@@ -16,17 +16,17 @@ public enum PenAlignment
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Center | `0` | は、Penオブジェクトは理論上の線の中心にあります. |
-| Inset | `1` | は、Pen理論上の線の内側に配置されています. |
-| Outset | `2` | を指定しますPen理論上のラインの外側に配置されています. |
-| Left | `3` | を指定しますPen理論上の線の左側に配置されています. |
-| Right | `4` | を指定しますPen理論上の線の右側に配置されます. |
+| Center | `0` | ペン オブジェクトが理論上の線の中央に配置されることを指定します。 |
+| Inset | `1` | ペンが理論上の線の内側に配置されることを指定します。 |
+| Outset | `2` | ペンが理論上の線の外側に配置されることを指定します。 |
+| Left | `3` | ペンが理論上の線の左側に配置されることを指定します。 |
+| Right | `4` | ペンが理論線の右側に配置されていることを指定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

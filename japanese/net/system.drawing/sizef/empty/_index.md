@@ -1,23 +1,23 @@
 ---
-title: SizeF.Empty
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 分野. を取得しますSizeFを持つ構造Height とWidth0. の値
+title: "SizeF.Empty"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF フィールド。高さと幅が 0 の SizeF 構造体を取得します。"
 type: docs
 weight: 20
 url: /ja/net/system.drawing/sizef/empty/
 ---
 ## SizeF.Empty field
 
-を取得しますSizeFを持つ構造Height とWidth0. の値
+高さと幅の値が 0 の SizeF 構造体を取得します。
 
 ```csharp
 public static readonly SizeF Empty;
 ```
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

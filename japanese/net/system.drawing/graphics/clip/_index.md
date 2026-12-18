@@ -1,14 +1,14 @@
 ---
-title: Graphics.Clip
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Graphics 財産. を取得または設定しますRegionこの描画領域を制限するGraphics.
+title: "Graphics.Clip"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Graphics プロパティ。この Graphics の描画領域を制限する Region を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/graphics/clip/
 ---
 ## Graphics.Clip property
 
-を取得または設定しますRegionこの描画領域を制限するGraphics.
+この Graphics の描画領域を制限する Region を取得または設定します。
 
 ```csharp
 public Region Clip { get; set; }
@@ -16,13 +16,13 @@ public Region Clip { get; set; }
 
 ### 戻り値
 
-あRegionこの部分を制限するGraphicsこれは現在、描画に使用できる です。
+この Graphics で現在描画可能な領域を制限する Region。
 
-### 関連項目
+### 参照
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* 名前空間 [System.Drawing](../../graphics/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

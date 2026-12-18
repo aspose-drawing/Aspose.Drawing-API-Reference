@@ -1,32 +1,32 @@
 ---
-title: Size.op_Explicit
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size 方法. 指定されたSizeにPoint.
+title: "Size.op_Explicit"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size メソッド。指定された Size を Point に変換します。"
 type: docs
 weight: 170
 url: /ja/net/system.drawing/size/op_explicit/
 ---
 ## Size Explicit operator
 
-指定されたSizeにPoint.
+指定された Size を Point に変換します。
 
 ```csharp
 public static explicit operator Point(Size size)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| size | Size | のSize変換する。 |
+| サイズ | Size | 変換対象の Size。 |
 
 ### 戻り値
 
-のPointこの演算子が変換する構造。
+この演算子が変換する先の Point 構造体。
 
-### 関連項目
+### 参照
 
 * struct [Point](../../point/)
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

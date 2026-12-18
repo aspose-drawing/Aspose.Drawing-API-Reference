@@ -1,7 +1,7 @@
 ---
-title: PropertyItem.Value
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PropertyItem 財産. プロパティ項目の値を取得または設定します
+title: "PropertyItem.Value"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PropertyItem プロパティ。 プロパティ項目の値を取得または設定します"
 type: docs
 weight: 40
 url: /ja/net/system.drawing.imaging/propertyitem/value/
@@ -16,12 +16,12 @@ public byte[] Value { get; set; }
 
 ### 戻り値
 
-プロパティ itemю の値を表すバイト配列
+プロパティ項目の値を表すバイト配列ю
 
-### 関連項目
+### 参照
 
 * class [PropertyItem](../)
-* 名前空間 [System.Drawing.Imaging](../../propertyitem/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

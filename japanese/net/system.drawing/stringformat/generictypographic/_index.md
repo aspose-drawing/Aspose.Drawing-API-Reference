@@ -1,14 +1,14 @@
 ---
-title: StringFormat.GenericTypographic
-second_title: Aspose.Drawing for .NET API リファレンス
-description: StringFormat 財産. 一般的なタイポグラフィを取得しますStringFormatobject.
+title: "StringFormat.GenericTypographic"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "StringFormat プロパティ。汎用タイポグラフィック StringFormat オブジェクトを取得します。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/stringformat/generictypographic/
 ---
 ## StringFormat.GenericTypographic property
 
-一般的なタイポグラフィを取得しますStringFormatobject.
+汎用の組版用 StringFormat オブジェクトを取得します。
 
 ```csharp
 public static StringFormat GenericTypographic { get; }
@@ -16,12 +16,12 @@ public static StringFormat GenericTypographic { get; }
 
 ### 戻り値
 
-一般的なタイポグラフィStringFormat物体。
+汎用タイポグラフィック StringFormat オブジェクト。
 
-### 関連項目
+### 参照
 
 * class [StringFormat](../)
-* 名前空間 [System.Drawing](../../stringformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

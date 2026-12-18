@@ -1,7 +1,7 @@
 ---
-title: License.License
-second_title: Aspose.Drawing for .NET API リファレンス
-description: License コンストラクタ. このクラスの新しいインスタンスを初期化します
+title: "License.License"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ライセンスコンストラクタ。 このクラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.drawing/license/license/
@@ -14,9 +14,9 @@ url: /ja/net/aspose.drawing/license/license/
 public License()
 ```
 
-### 例
+## 例
 
-この例では、 を含むフォルダーで MyLicense.lic という名前のライセンス ファイルを検索しようとします。 呼び出しアセンブリを含むフォルダー内のコンポーネント、 エントリ アセンブリのフォルダー内、および呼び出しアセンブリの埋め込みリソース内のコンポーネント.
+この例では、コンポーネントが含まれるフォルダー、呼び出し元アセンブリが含まれるフォルダー、エントリ アセンブリのフォルダー、そして呼び出し元アセンブリの埋め込みリソース内で、MyLicense.lic という名前のライセンス ファイルを検索しようとします。
 
 ```csharp
 [C#]
@@ -38,10 +38,10 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-### 関連項目
+### 参照
 
 * class [License](../)
-* 名前空間 [Aspose.Drawing](../../license/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [Aspose.Drawing](../../license/)
+* assembly [Aspose.Drawing.Common](../../../)
 
 

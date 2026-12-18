@@ -1,23 +1,23 @@
 ---
-title: Color.Name
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. この名前を取得しますColor.
+title: "Color.Name"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。 この Color の名前を取得します"
 type: docs
 weight: 1530
 url: /ja/net/system.drawing/color/name/
 ---
 ## Color.Name property
 
-この名前を取得しますColor.
+この Color の名前を取得します。
 
 ```csharp
 public string Name { get; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

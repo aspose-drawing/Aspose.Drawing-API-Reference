@@ -1,14 +1,14 @@
 ---
-title: RectangleF.IsEmpty
-second_title: Aspose.Drawing for .NET API リファレンス
-description: RectangleF 財産. かどうかを示す値を取得しますWidthまたHeightこれの property RectangleFゼロの値を持っています.
+title: "RectangleF.IsEmpty"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "RectangleF プロパティ。Width または Height プロパティが 0 の値を持つかどうかを示す値を取得します。"
 type: docs
 weight: 90
 url: /ja/net/system.drawing/rectanglef/isempty/
 ---
 ## RectangleF.IsEmpty property
 
-かどうかを示す値を取得します。WidthまたHeightこれの property RectangleFゼロの値を持っています.
+この RectangleF の Width または Height プロパティがゼロであるかどうかを示す値を取得します。
 
 ```csharp
 public bool IsEmpty { get; }
@@ -16,12 +16,12 @@ public bool IsEmpty { get; }
 
 ### 戻り値
 
-このプロパティは、次の場合に true を返します。WidthまたHeightこれの property RectangleF値がゼロです。それ以外の場合は false。
+このプロパティは、RectangleF の Width または Height プロパティが 0 の場合に true を返し、そうでない場合は false を返します。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../)
-* 名前空間 [System.Drawing](../../rectanglef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

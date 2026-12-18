@@ -1,28 +1,28 @@
 ---
-title: Pens.Peru
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. ペルーを取得しますPen.
+title: "Pens.Peru"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens プロパティ。ペルーのペンを取得します。"
 type: docs
 weight: 1090
 url: /ja/net/system.drawing/pens/peru/
 ---
 ## Pens.Peru property
 
-ペルーを取得しますPen.
+ペルーのペンを取得します。
 
 ```csharp
 public static Pen Peru { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ペルーPen.
+ペルーのペンです。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,81 +1,81 @@
 ---
-title: Class Image
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Image クラス. Bitmap および Metafile の下位クラスに機能を提供する抽象基本クラス
+title: "クラス Image"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Image クラス。Bitmap と Metafile の派生クラスに機能を提供する抽象基底クラスです。"
 type: docs
-weight: 580
+weight: 570
 url: /ja/net/system.drawing/image/
 ---
 ## Image class
 
-Bitmap および Metafile の下位クラスに機能を提供する抽象基本クラス。
+Bitmap と Metafile の派生クラスに機能を提供する抽象基底クラスです。
 
 ```csharp
 public abstract class Image : IDisposable
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Image](image/)() | の新しいインスタンスを初期化します`Image`class. |
+| [Image](image/)() | `Image` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Flags](../../system.drawing/image/flags/) { get; } | のビット単位の組み合わせを表す整数を取得します[`ImageFlags`](../../system.drawing.imaging/imageflags/)この画像の. |
-| abstract [FrameDimensionsList](../../system.drawing/image/framedimensionslist/) { get; } | このフレーム内のフレームの寸法を表す GUID の配列を取得しますImage. |
-| abstract [Height](../../system.drawing/image/height/) { get; } | この高さをピクセル単位で取得しますImage. |
-| [HorizontalResolution](../../system.drawing/image/horizontalresolution/) { get; } | 水平方向の解像度 (インチあたりのピクセル数) を取得します。Image. |
-| abstract [Palette](../../system.drawing/image/palette/) { get; set; } | これに使用されるカラー パレットを取得または設定しますImage. |
-| [PhysicalDimension](../../system.drawing/image/physicaldimension/) { get; } | この画像の幅と高さを取得します. |
-| abstract [PixelFormat](../../system.drawing/image/pixelformat/) { get; } | このピクセル形式を取得しますImage. |
-| abstract [PropertyIdList](../../system.drawing/image/propertyidlist/) { get; } | これに格納されているプロパティ アイテムの ID を取得しますImage. |
-| abstract [PropertyItems](../../system.drawing/image/propertyitems/) { get; } | に格納されているすべてのプロパティ アイテム (メタデータの一部) を取得しますImage. |
-| abstract [RawFormat](../../system.drawing/image/rawformat/) { get; } | このファイル形式を取得しますImage. |
-| [Size](../../system.drawing/image/size/) { get; } | この画像の幅と高さをピクセル単位で取得します。 |
+| [Flags](../../system.drawing/image/flags/) { get; } | この Image の [`ImageFlags`](../../system.drawing.imaging/imageflags/) のビット単位の組み合わせを表す整数を取得します。 |
+| abstract [FrameDimensionsList](../../system.drawing/image/framedimensionslist/) { get; } | この Image 内のフレームの次元を表す GUID の配列を取得します。 |
+| abstract [Height](../../system.drawing/image/height/) { get; } | この Image の高さ（ピクセル単位）を取得します。 |
+| [HorizontalResolution](../../system.drawing/image/horizontalresolution/) { get; } | この Image の水平解像度（インチあたりピクセル数）を取得します。 |
+| abstract [Palette](../../system.drawing/image/palette/) { get; set; } | この Image に使用されるカラーパレットを取得または設定します。 |
+| [PhysicalDimension](../../system.drawing/image/physicaldimension/) { get; } | この画像の幅と高さを取得します。 |
+| abstract [PixelFormat](../../system.drawing/image/pixelformat/) { get; } | この Image のピクセル形式を取得します。 |
+| abstract [PropertyIdList](../../system.drawing/image/propertyidlist/) { get; } | この Image に保存されているプロパティ項目の ID を取得します。 |
+| abstract [PropertyItems](../../system.drawing/image/propertyitems/) { get; } | この Image に保存されているすべてのプロパティ項目（メタデータの一部）を取得します。 |
+| abstract [RawFormat](../../system.drawing/image/rawformat/) { get; } | この Image のファイル形式を取得します。 |
+| [Size](../../system.drawing/image/size/) { get; } | この画像の幅と高さ（ピクセル単位）を取得します。 |
 | [Tag](../../system.drawing/image/tag/) { get; set; } | 画像に関する追加データを提供するオブジェクトを取得または設定します。 |
-| [VerticalResolution](../../system.drawing/image/verticalresolution/) { get; } | 垂直方向の解像度 (インチあたりのピクセル数) を取得します。Image. |
-| abstract [Width](../../system.drawing/image/width/) { get; } | この幅をピクセル単位で取得しますImage. |
+| [VerticalResolution](../../system.drawing/image/verticalresolution/) { get; } | この Image の垂直解像度（インチあたりピクセル数）を取得します。 |
+| abstract [Width](../../system.drawing/image/width/) { get; } | この Image の幅（ピクセル単位）を取得します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| static [FromFile](../../system.drawing/image/fromfile/)(string) | を作成しますImage指定されたファイルから. |
-| static [FromStream](../../system.drawing/image/fromstream/#fromstream)(Stream) | を作成しますImage指定されたデータ ストリームから. |
-| static [FromStream](../../system.drawing/image/fromstream/#fromstream_1)(Stream, bool) | を作成しますImage指定されたデータ ストリームから、必要に応じてそのストリーム内の embedded カラー管理情報を使用します。 |
-| [Clone](../../system.drawing/image/clone/)() | これの正確なコピーを作成しますImage. |
-| virtual [Dispose](../../system.drawing/image/dispose/)() | このイメージで使用されているすべてのリソースを解放します。 |
-| [GetBounds](../../system.drawing/image/getbounds/)(ref GraphicsUnit) | 指定された単位でイメージの境界を取得します。 |
+| static [FromFile](../../system.drawing/image/fromfile/)(string) | 指定されたファイルから Image を作成します。 |
+| static [FromStream](../../system.drawing/image/fromstream/#fromstream)(Stream) | 指定されたデータストリームから Image を作成します。 |
+| static [FromStream](../../system.drawing/image/fromstream/#fromstream_1)(Stream, bool) | 指定されたデータストリームから Image を作成します。そのストリームに埋め込まれたカラーマネジメント情報をオプションで使用します。 |
+| [Clone](../../system.drawing/image/clone/)() | この Image の正確なコピーを作成します。 |
+| virtual [Dispose](../../system.drawing/image/dispose/)() | この Image が使用しているすべてのリソースを解放します。 |
+| [GetBounds](../../system.drawing/image/getbounds/)(ref GraphicsUnit) | 指定された単位で画像の境界を取得します。 |
 | [GetFrameCount](../../system.drawing/image/getframecount/)(FrameDimension) | 指定された次元のフレーム数を返します。 |
-| abstract [GetPropertyItem](../../system.drawing/image/getpropertyitem/)(int) | これから指定されたプロパティ項目を取得しますImage. |
-| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage/)(int, int, GetThumbnailImageAbort, IntPtr) | このサムネイルを返しますImage. |
-| abstract [RemovePropertyItem](../../system.drawing/image/removepropertyitem/)(int) | 指定されたプロパティ項目をこれから削除しますImage. |
-| abstract [RotateFlip](../../system.drawing/image/rotateflip/)(RotateFlipType) | このメソッドは、Image. |
-| [Save](../../system.drawing/image/save/#save_2)(string) | これを保存しますImage指定したファイルまたはストリームに. |
-| [Save](../../system.drawing/image/save/#save_1)(Stream, ImageFormat) | この画像を指定された形式で指定されたストリームに保存します。 |
-| [Save](../../system.drawing/image/save/#save_4)(string, ImageFormat) | これを保存しますImage指定された形式で指定されたファイルに. |
-| [Save](../../system.drawing/image/save/#save)(Stream, ImageCodecInfo, EncoderParameters) | 指定されたエンコーダーおよびイメージ エンコーダー パラメーターを使用して、指定されたストリームにこのイメージを保存します。 |
-| [Save](../../system.drawing/image/save/#save_3)(string, ImageCodecInfo, EncoderParameters) | これを保存しますImage指定されたエンコーダーおよびイメージ エンコーダー パラメーターを使用して、指定されたファイルにコピーします。 |
-| [SaveAdd](../../system.drawing/image/saveadd/#saveadd_1)(EncoderParameters) | Image.Save(...) メソッドの 1 つに対する以前の呼び出しで指定されたファイルまたはストリームにフレームを追加します。 |
-| [SaveAdd](../../system.drawing/image/saveadd/#saveadd)(Image, EncoderParameters) | Image.Save(...) メソッドのいずれかへの前回の呼び出しで指定されたファイルまたはストリームにフレームを追加します。 |
+| abstract [GetPropertyItem](../../system.drawing/image/getpropertyitem/)(int) | この Image から指定されたプロパティ項目を取得します。 |
+| [GetThumbnailImage](../../system.drawing/image/getthumbnailimage/)(int, int, GetThumbnailImageAbort, IntPtr) | この Image のサムネイルを返します。 |
+| abstract [RemovePropertyItem](../../system.drawing/image/removepropertyitem/)(int) | この Image から指定されたプロパティ項目を削除します。 |
+| abstract [RotateFlip](../../system.drawing/image/rotateflip/)(RotateFlipType) | このメソッドは Image を回転、反転、または回転と反転を行います。 |
+| [Save](../../system.drawing/image/save/#save_2)(string) | この Image を指定されたファイルまたはストリームに保存します。 |
+| [Save](../../system.drawing/image/save/#save_1)(Stream, ImageFormat) | この image を指定された形式で指定されたストリームに保存します。 |
+| [Save](../../system.drawing/image/save/#save_4)(string, ImageFormat) | この Image を指定された形式で指定されたファイルに保存します。 |
+| [Save](../../system.drawing/image/save/#save)(Stream, ImageCodecInfo, EncoderParameters) | この image を指定されたストリームに、指定されたエンコーダーと画像エンコーダーパラメータを使用して保存します。 |
+| [Save](../../system.drawing/image/save/#save_3)(string, ImageCodecInfo, EncoderParameters) | この Image を指定されたファイルに、指定されたエンコーダーと画像エンコーダーパラメータを使用して保存します。 |
+| [SaveAdd](../../system.drawing/image/saveadd/#saveadd_1)(EncoderParameters) | 以前の Image.Save(...) メソッドの呼び出しで指定されたファイルまたはストリームにフレームを追加します。このメソッドを使用して、複数フレーム画像から選択したフレームを別の複数フレーム画像に保存します。 |
+| [SaveAdd](../../system.drawing/image/saveadd/#saveadd)(Image, EncoderParameters) | 以前の Image.Save(...) メソッドの呼び出しで指定されたファイルまたはストリームにフレームを追加します。 |
 | [SelectActiveFrame](../../system.drawing/image/selectactiveframe/)(FrameDimension, int) | 次元とインデックスで指定されたフレームを選択します。 |
-| abstract [SetPropertyItem](../../system.drawing/image/setpropertyitem/)(PropertyItem) | プロパティ アイテム (メタデータの一部) をこの中に格納しますImage. |
-| static [FromHbitmap](../../system.drawing/image/fromhbitmap/)(IntPtr) | を作成しますBitmapハンドルから GDI ビットマップへ. |
-| static [GetPixelFormatSize](../../system.drawing/image/getpixelformatsize/)(PixelFormat) | 指定されたピクセル形式の色深度をピクセルあたりのビット数で返します. |
-| static [IsAlphaPixelFormat](../../system.drawing/image/isalphapixelformat/)(PixelFormat) | このピクセル形式が正しいかどうかを示す値を返します。Imageアルファ情報が含まれています. |
+| abstract [SetPropertyItem](../../system.drawing/image/setpropertyitem/)(PropertyItem) | この Image にプロパティ項目（メタデータの一部）を格納します。 |
+| static [FromHbitmap](../../system.drawing/image/fromhbitmap/)(IntPtr) | GDI ビットマップへのハンドルから Bitmap を作成します。 |
+| static [GetPixelFormatSize](../../system.drawing/image/getpixelformatsize/)(PixelFormat) | 指定されたピクセル形式の、1 ピクセルあたりのビット数で表される色深度を返します。 |
+| static [IsAlphaPixelFormat](../../system.drawing/image/isalphapixelformat/)(PixelFormat) | この Image のピクセル形式がアルファ情報を含むかどうかを示す値を返します。 |
 
 ## その他のメンバー
 
 | 名前 | 説明 |
 | --- | --- |
-| delegate [GetThumbnailImageAbort](image.getthumbnailimageabort/) | を決定するためのコールバック メソッドを提供します。[`GetThumbnailImage`](./getthumbnailimage/)メソッドは実行を途中でキャンセルする必要があります. |
+| delegate [GetThumbnailImageAbort](../../system.drawing/image.getthumbnailimageabort) | [`GetThumbnailImage`](./getthumbnailimage/) メソッドが実行を早期にキャンセルすべきかを判断するためのコールバックメソッドを提供します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

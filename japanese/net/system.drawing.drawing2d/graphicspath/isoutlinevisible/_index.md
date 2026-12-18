@@ -1,34 +1,34 @@
 ---
-title: GraphicsPath.IsOutlineVisible
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. 指定されたポイントがこのアウトライン内 下 に含まれているかどうかを示しますGraphicsPath指定で描画した場合Pen.
+title: "GraphicsPath.IsOutlineVisible"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。 指定された Pen で描画したときに、この GraphicsPath の輪郭内に指定された点が含まれるかどうかを示します。"
 type: docs
 weight: 280
 url: /ja/net/system.drawing.drawing2d/graphicspath/isoutlinevisible/
 ---
 ## GraphicsPath.IsOutlineVisible method
 
-指定されたポイントがこのアウトライン内 (下) に含まれているかどうかを示しますGraphicsPath指定で描画した場合Pen.
+指定されたペンで描画されたときに、この GraphicsPath の輪郭（内部）に指定された点が含まれるかどうかを示します。
 
 ```csharp
 public bool IsOutlineVisible(PointF point, Pen pen)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| point | PointF | あPointFテストする場所を指定します。 |
-| pen | Pen | のPenテストする。 |
+| 点 | PointF | テストする位置を指定する PointF。 |
+| ペン | Pen | テストに使用する Pen。 |
 
 ### 戻り値
 
-このメソッドは`真実`指定されたポイントがこのアウトライン内に含まれている場合GraphicsPath指定で描画した場合Pen;さもないと、`間違い`.
+このメソッドは、指定された Pen で描画したときに、指定された点がこの GraphicsPath の輪郭内に含まれる場合は `true` を返し、そうでない場合は `false` を返します。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

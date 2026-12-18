@@ -1,34 +1,34 @@
 ---
-title: PrivateFontCollection.AddFontFile
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PrivateFontCollection 方法. 指定したファイルのフォントをこのファイルに追加しますPrivateFontCollection.
+title: "PrivateFontCollection.AddFontFile"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PrivateFontCollection メソッド。指定されたファイルからフォントをこの PrivateFontCollection に追加します"
 type: docs
 weight: 20
 url: /ja/net/system.drawing.text/privatefontcollection/addfontfile/
 ---
 ## PrivateFontCollection.AddFontFile method
 
-指定したファイルのフォントをこのファイルに追加しますPrivateFontCollection.
+指定されたファイルからフォントをこの PrivateFontCollection に追加します。
 
 ```csharp
 public void AddFontFile(string filename)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| filename | String | あString追加するフォントのファイル名が含まれています。 |
+| filename | String | 追加するフォントのファイル名を含む文字列。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | ファイル名を null または空にすることはできません。 |
-| FileNotFoundException | 指定されたフォントはサポートされていないか、フォント ファイルが見つかりません。 |
+| ArgumentNullException | ファイル名は null または空文字列であってはなりません。 |
+| FileNotFoundException | 指定されたフォントはサポートされていないか、フォントファイルが見つかりません。 |
 
-### 関連項目
+### 参照
 
 * class [PrivateFontCollection](../)
-* 名前空間 [System.Drawing.Text](../../privatefontcollection/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../privatefontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

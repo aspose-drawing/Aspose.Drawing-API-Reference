@@ -1,32 +1,32 @@
 ---
-title: Point.Ceiling
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 方法. を変換しますPointFにPointすべての座標でシーリング操作を実行することによって.
+title: "Point.Ceiling"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point メソッド。 すべての座標に対して切り上げ操作を行い、PointF を Point に変換します"
 type: docs
 weight: 40
 url: /ja/net/system.drawing/point/ceiling/
 ---
 ## Point.Ceiling method
 
-を変換します[`PointF`](../../pointf/)に[`Point`](../)すべての座標でシーリング操作を実行することによって.
+すべての座標に対して切り上げ操作を行い、[`PointF`](../../pointf/) を [`Point`](../) に変換します。
 
 ```csharp
 public static Point Ceiling(PointF value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| value | PointF | の[`PointF`](../../pointf/)天井へ。 |
+| value | PointF | 切り上げ対象の [`PointF`](../../pointf/) |
 
 ### 戻り値
 
-の[`Point`](../)それはシーリング操作の結果です。
+切り上げ操作の結果となる [`Point`](../)
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

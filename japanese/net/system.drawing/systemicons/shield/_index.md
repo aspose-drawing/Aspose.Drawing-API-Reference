@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Shield
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemIcons 財産. 盾のアイコンを含む Icon オブジェクトを取得します
+title: "SystemIcons.Shield"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemIcons プロパティ。シールドアイコンを含む Icon オブジェクトを取得します"
 type: docs
 weight: 90
 url: /ja/net/system.drawing/systemicons/shield/
 ---
 ## SystemIcons.Shield property
 
-盾のアイコンを含む Icon オブジェクトを取得します。
+シールド アイコンを含む Icon オブジェクトを取得します。
 
 ```csharp
 public static Icon Shield { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-盾のアイコンを含む Icon オブジェクト。
+シールドアイコンを含む Icon オブジェクトです。
 
-### 関連項目
+### 参照
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 名前空間 [System.Drawing](../../systemicons/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

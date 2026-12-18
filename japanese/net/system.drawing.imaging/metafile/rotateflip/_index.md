@@ -1,28 +1,28 @@
 ---
-title: Metafile.RotateFlip
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 方法. このメソッドはImage.
+title: "Metafile.RotateFlip"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile メソッド。このメソッドは Image を回転・反転、または回転と反転を行います。"
 type: docs
 weight: 140
 url: /ja/net/system.drawing.imaging/metafile/rotateflip/
 ---
 ## Metafile.RotateFlip method
 
-このメソッドは、Image.
+このメソッドは Image を回転、反転、または回転と反転を行います。
 
 ```csharp
 public override void RotateFlip(RotateFlipType rotateFlipType)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rotateFlipType | RotateFlipType | あRotateFlipType画像に適用するrotation とflipのタイプを指定するメンバー。 |
+| rotateFlipType | RotateFlipType | 画像に適用する回転と反転のタイプを指定する RotateFlipType メンバーです。 |
 
-### 関連項目
+### 参照
 
 * enum [RotateFlipType](../../../system.drawing/rotatefliptype/)
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

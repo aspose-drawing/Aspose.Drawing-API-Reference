@@ -1,32 +1,32 @@
 ---
-title: Size.Round
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size 方法. 指定されたSizeFへの構造Sizestructure の値を丸めることによってSizeF最も近い整数値への構造.
+title: "Size.Round"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size メソッド。指定された SizeF 構造体の値を最も近い整数に丸めて Size 構造体に変換します。"
 type: docs
 weight: 50
 url: /ja/net/system.drawing/size/round/
 ---
 ## Size.Round method
 
-指定されたSizeFへの構造Sizestructure の値を丸めることによってSizeF最も近い整数値への構造.
+指定された SizeF 構造体を、Size 構造体に変換します。SizeF の値を最も近い整数に丸めてから変換します。
 
 ```csharp
 public static Size Round(SizeF value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| value | SizeF | のSizeF変換する構造。 |
+| 値 | SizeF | 変換する SizeF 構造体。 |
 
 ### 戻り値
 
-のSizeこのメソッドが変換する構造。
+このメソッドが変換先とする Size 構造体。
 
-### 関連項目
+### 参照
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

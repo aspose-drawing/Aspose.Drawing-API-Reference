@@ -1,28 +1,28 @@
 ---
-title: Matrix.TransformVectors
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Matrix 方法. 配列内の各ベクトルに行列を掛けますこの行列の変換要素 3 行目 は無視されます.
+title: "Matrix.TransformVectors"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Matrix method. 配列内の各ベクトルにこの matrix を掛け算します。この matrix の第3行の平行移動要素は無視されます"
 type: docs
 weight: 170
 url: /ja/net/system.drawing.drawing2d/matrix/transformvectors/
 ---
 ## Matrix.TransformVectors method
 
-配列内の各ベクトルに行列を掛けます。この行列の変換要素 (3 行目) は無視されます.
+配列内の各ベクトルを行列で乗算します。この行列の平行移動要素（第3行）は無視されます。
 
 ```csharp
 public void TransformVectors(PointF[] pts)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| pts | PointF[] | の配列PointF変換するポイントを表す構造。 |
+| pts | PointF[] | 変換対象の点を表す PointF 構造体の配列です。 |
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* 名前空間 [System.Drawing.Drawing2D](../../matrix/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

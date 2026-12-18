@@ -1,31 +1,31 @@
 ---
-title: Delegate Graphics.DrawImageAbort
-second_title: Aspose.Drawing for .NET API リファレンス
-description: を決定するためのコールバック メソッドを提供しますDrawImageメソッドは実行を途中でキャンセルし画像の描画を停止する必要があります
+title: "デリゲート Graphics.DrawImageAbort"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "DrawImage メソッドを早期にキャンセルし、画像の描画を停止すべきタイミングを決定するコールバック メソッドを提供します"
 type: docs
-weight: 540
+weight: 530
 url: /ja/net/system.drawing/graphics.drawimageabort/
 ---
 ## Graphics.DrawImageAbort delegate
 
-を決定するためのコールバック メソッドを提供します。[`DrawImage`](../graphics/drawimage/)メソッドは実行を途中でキャンセルし、画像の描画を停止する必要があります。
+[`DrawImage`](../graphics/drawimage/) メソッドを早期にキャンセルし、画像の描画を停止すべきタイミングを決定するコールバック メソッドを提供します。
 
 ```csharp
 public delegate bool DrawImageAbort(IntPtr callbackdata);
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| callbackdata | IntPtr | コールバック メソッドのデータを指定する内部ポインター。このパラメーターは、すべてによって渡されるわけではありません[`DrawImage`](../graphics/drawimage/)過負荷。値を確認することで、その不在をテストできますZero. |
+| callbackdata | IntPtr | コールバック メソッド用のデータを指定する内部ポインタです。このパラメータはすべての [`DrawImage`](../graphics/drawimage/) オーバーロードで渡されるわけではありません。値が Zero であるか確認することで、存在しないことをテストできます。 |
 
 ### 戻り値
 
-このメソッドは、[`DrawImage`](../graphics/drawimage/)メソッドは途中で実行を停止する必要があります。それ以外の場合は false を返し、[`DrawImage`](../graphics/drawimage/)メソッドは実行を継続する必要があります。
+このメソッドは、[`DrawImage`](../graphics/drawimage/) メソッドを早期に停止すべきと判断した場合に true を返します。そうでない場合は、[`DrawImage`](../graphics/drawimage/) メソッドを継続すべきことを示す false を返します。
 
-### 関連項目
+### 参照
 
 * class [Graphics](../graphics/)
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

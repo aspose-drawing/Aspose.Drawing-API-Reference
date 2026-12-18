@@ -1,7 +1,7 @@
 ---
-title: Image.GetFrameCount
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Image 方法. 指定された次元のフレーム数を返します
+title: "Image.GetFrameCount"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Image メソッド。指定された次元のフレーム数を返します。"
 type: docs
 weight: 210
 url: /ja/net/system.drawing/image/getframecount/
@@ -14,19 +14,19 @@ url: /ja/net/system.drawing/image/getframecount/
 public int GetFrameCount(FrameDimension dimension)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| dimension | FrameDimension | あFrameDimensionディメンション タイプの ID を指定します。 |
+| 次元 | FrameDimension | 次元タイプの識別子を指定する FrameDimension です。 |
 
 ### 戻り値
 
 指定された次元のフレーム数。
 
-### 関連項目
+### 参照
 
 * class [FrameDimension](../../../system.drawing.imaging/framedimension/)
 * class [Image](../)
-* 名前空間 [System.Drawing](../../image/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

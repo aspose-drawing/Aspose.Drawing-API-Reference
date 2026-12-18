@@ -1,28 +1,28 @@
 ---
-title: Pen.Transform
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pen 財産. この幾何学的変換のコピーを取得または設定しますPen.
+title: "Pen.Transform"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pen プロパティ。この Pen の幾何変換のコピーを取得または設定します。"
 type: docs
 weight: 170
 url: /ja/net/system.drawing/pen/transform/
 ---
 ## Pen.Transform property
 
-この幾何学的変換のコピーを取得または設定しますPen.
+このペンの幾何変換のコピーを取得または設定します。
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-のコピーMatrixこれは、この幾何学的変換を表しますPen.
+この Pen の幾何変換を表す Matrix のコピーです。
 
-### 関連項目
+### 参照
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Pen](../)
-* 名前空間 [System.Drawing](../../pen/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

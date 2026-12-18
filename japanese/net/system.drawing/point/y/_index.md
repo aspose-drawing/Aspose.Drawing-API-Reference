@@ -1,7 +1,7 @@
 ---
-title: Point.Y
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Point 財産. この Point の y 座標を取得または設定します
+title: "Point.Y"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Point プロパティ。 この Point の y座標を取得または設定します"
 type: docs
 weight: 100
 url: /ja/net/system.drawing/point/y/
@@ -14,10 +14,10 @@ url: /ja/net/system.drawing/point/y/
 public int Y { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * struct [Point](../)
-* 名前空間 [System.Drawing](../../point/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

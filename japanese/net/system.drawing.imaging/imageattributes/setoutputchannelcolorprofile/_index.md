@@ -1,49 +1,49 @@
 ---
-title: ImageAttributes.SetOutputChannelColorProfile
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageAttributes 方法. デフォルト カテゴリの出力チャネル カラー プロファイル ファイルを設定します
+title: "ImageAttributes.SetOutputChannelColorProfile"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageAttributes メソッド。デフォルトのカテゴリ用に出力チャンネルのカラープロファイル ファイルを設定します。"
 type: docs
 weight: 210
 url: /ja/net/system.drawing.imaging/imageattributes/setoutputchannelcolorprofile/
 ---
 ## SetOutputChannelColorProfile(string) {#setoutputchannelcolorprofile}
 
-デフォルト カテゴリの出力チャネル カラー プロファイル ファイルを設定します。
+デフォルトカテゴリの出力チャンネルのカラープロファイルファイルを設定します。
 
 ```csharp
 public void SetOutputChannelColorProfile(string colorProfileFilename)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| colorProfileFilename | String | カラー プロファイル ファイルのパス名。 カラー プロファイル ファイルが %SystemRoot%\System32\Spool\Drivers\Color ディレクトリにある場合、 このパラメーターはファイル名になります。それ以外の場合、このパラメーターは完全修飾パス名でなければなりません。 |
+| colorProfileFilename | String | カラープロファイル ファイルのパス名です。カラープロファイル ファイルが %SystemRoot%\System32\Spool\Drivers\Color ディレクトリにある場合、このパラメーターはファイル名を指定できます。それ以外の場合は、完全修飾パス名を指定する必要があります。 |
 
-### 関連項目
+### 参照
 
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetOutputChannelColorProfile(string, ColorAdjustType) {#setoutputchannelcolorprofile_1}
 
-指定したカテゴリの出力チャネル カラー プロファイル ファイルを設定します。
+指定されたカテゴリの出力チャンネルのカラープロファイルファイルを設定します。
 
 ```csharp
 public void SetOutputChannelColorProfile(string colorProfileFilename, ColorAdjustType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| colorProfileFilename | String | カラー プロファイル ファイルのパス名。 カラー プロファイル ファイルが %SystemRoot%\System32\Spool\Drivers\Color ディレクトリにある場合、 このパラメーターはファイル名になります。それ以外の場合、このパラメーターは完全修飾パス名でなければなりません。 |
-| type | ColorAdjustType | の要素ColorAdjustTypeこれは、出力チャネル カラー プロファイル ファイルが設定されているカテゴリ を指定します。 |
+| colorProfileFilename | String | カラープロファイル ファイルのパス名です。カラープロファイル ファイルが %SystemRoot%\System32\Spool\Drivers\Color ディレクトリにある場合、このパラメーターはファイル名を指定できます。それ以外の場合は、完全修飾パス名を指定する必要があります。 |
+| type | ColorAdjustType | ColorAdjustType の要素で、出力チャンネルのカラープロファイル ファイルが設定されるカテゴリを指定します。 |
 
-### 関連項目
+### 参照
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 名前空間 [System.Drawing.Imaging](../../imageattributes/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,43 +1,43 @@
 ---
-title: EncoderParameters.EncoderParameters
-second_title: Aspose.Drawing for .NET API リファレンス
-description: EncoderParameters コンストラクタ. の新しいインスタンスを初期化しますEncoderParameters指定されたnumber のを含むことができるクラスEncoderParameterオブジェクト.
+title: "EncoderParameters.EncoderParameters"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "EncoderParameters コンストラクタ。指定された数の EncoderParameter オブジェクトを保持できる EncoderParameters クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.imaging/encoderparameters/encoderparameters/
 ---
 ## EncoderParameters(int) {#constructor_1}
 
-の新しいインスタンスを初期化します[`EncoderParameters`](../)指定されたnumber のを含むことができるクラスEncoderParameterオブジェクト.
+指定された数の EncoderParameter オブジェクトを保持できる [`EncoderParameters`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public EncoderParameters(int count)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| count | Int32 | 数を指定する整数EncoderParameterオブジェクト that EncoderParametersオブジェクトに含めることができます。 |
+| count | Int32 | EncoderParameters オブジェクトが保持できる EncoderParameter オブジェクトの数を指定する整数です。 |
 
-### 関連項目
+### 参照
 
 * class [EncoderParameters](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameters/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## EncoderParameters() {#constructor}
 
-の新しいインスタンスを初期化します[`EncoderParameters`](../) one を含むことができるクラスEncoderParameterobject.
+1 つの EncoderParameter オブジェクトを保持できる [`EncoderParameters`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public EncoderParameters()
 ```
 
-### 関連項目
+### 参照
 
 * class [EncoderParameters](../)
-* 名前空間 [System.Drawing.Imaging](../../encoderparameters/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoderparameters/)
+* assembly [Aspose.Drawing](../../../)
 
 

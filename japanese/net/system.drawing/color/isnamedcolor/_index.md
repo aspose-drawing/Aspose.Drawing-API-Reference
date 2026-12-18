@@ -1,27 +1,27 @@
 ---
-title: Color.IsNamedColor
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. かどうかを示す値を取得しますColor構造体は名前付きの色またはのメンバーですKnownColor列挙.
+title: "Color.IsNamedColor"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。この Color 構造体が名前付きカラーか、KnownColor 列挙体のメンバーであるかを示す値を取得します"
 type: docs
 weight: 1510
 url: /ja/net/system.drawing/color/isnamedcolor/
 ---
 ## Color.IsNamedColor property
 
-かどうかを示す値を取得します。Color構造体は、名前付きの色またはのメンバーです[`KnownColor`](../../knowncolor/)列挙.
+この Color 構造体が名前付きカラーか、[`KnownColor`](../../knowncolor/) 列挙体のメンバーであるかを示す値を取得します。
 
 ```csharp
 public bool IsNamedColor { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`真実`これならColorのいずれかを使用して作成されました。String) メソッドまたはKnownColor)方法;さもないと、`間違い`.
+`true` この Color が String メソッドまたは KnownColor メソッドのいずれかを使用して作成された場合; それ以外の場合は `false`。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

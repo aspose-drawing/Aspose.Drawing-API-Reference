@@ -1,32 +1,32 @@
 ---
-title: CharacterRange.op_Equality
-second_title: Aspose.Drawing for .NET API リファレンス
-description: CharacterRange 方法. 2 つの比較CharacterRangeオブジェクト 2 つの First 値と Length 値のどちらであるかを示す値を取得しますCharacterRangeオブジェクトは等しい.
+title: "CharacterRange.op_Equality"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "CharacterRange メソッド。2 つの CharacterRange オブジェクトを比較します。2 つの CharacterRange オブジェクトの First と Length の値が等しいかどうかを示す値を取得します。"
 type: docs
 weight: 60
 url: /ja/net/system.drawing/characterrange/op_equality/
 ---
 ## CharacterRange Equality operator
 
-2 つの比較CharacterRangeオブジェクト。 2 つの First 値と Length 値のどちらであるかを示す値を取得しますCharacterRangeオブジェクトは等しい.
+2つの CharacterRange オブジェクトを比較します。2つの CharacterRange オブジェクトの First と Length の値が等しいかどうかを示す値を取得します。
 
 ```csharp
 public static bool operator ==(CharacterRange cr1, CharacterRange cr2)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| cr1 | CharacterRange | あCharacterRange平等に比較します。 |
-| cr2 | CharacterRange | あCharacterRange平等に比較します。 |
+| cr1 | CharacterRange | 等価比較に使用する CharacterRange。 |
+| cr2 | CharacterRange | 等価比較に使用する CharacterRange。 |
 
 ### 戻り値
 
-`真実` 2 つの CharacterRange オブジェクトの First 値と Length 値が同じであることを示します。さもないと、`間違い`.
+`true` は、2 つの CharacterRange オブジェクトが同じ First と Length の値を持つことを示します。そうでなければ、`false`。
 
-### 関連項目
+### 参照
 
 * struct [CharacterRange](../)
-* 名前空間 [System.Drawing](../../characterrange/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

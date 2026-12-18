@@ -1,14 +1,14 @@
 ---
-title: Delegate Image.GetThumbnailImageAbort
-second_title: Aspose.Drawing for .NET API リファレンス
-description: を決定するためのコールバック メソッドを提供しますGetThumbnailImageメソッドは実行を途中でキャンセルする必要があります.
+title: "デリゲート Image.GetThumbnailImageAbort"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GetThumbnailImage メソッドが実行を早期にキャンセルすべき時期を判断するコールバック メソッドを提供します。"
 type: docs
-weight: 590
+weight: 580
 url: /ja/net/system.drawing/image.getthumbnailimageabort/
 ---
 ## Image.GetThumbnailImageAbort delegate
 
-を決定するためのコールバック メソッドを提供します。[`GetThumbnailImage`](../image/getthumbnailimage/)メソッドは実行を途中でキャンセルする必要があります.
+[`GetThumbnailImage`](../image/getthumbnailimage/) メソッドが実行を早期にキャンセルすべき時期を判断するコールバック メソッドを提供します。
 
 ```csharp
 public delegate bool GetThumbnailImageAbort();
@@ -16,12 +16,12 @@ public delegate bool GetThumbnailImageAbort();
 
 ### 戻り値
 
-このメソッドは、[`GetThumbnailImage`](../image/getthumbnailimage/)メソッドは途中で実行を停止する必要があります。それ以外の場合は false. を返します。
+このメソッドは、[`GetThumbnailImage`](../image/getthumbnailimage/) メソッドを実行を早期に停止すべきと判断した場合に true を返し、そうでない場合は false を返します。
 
-### 関連項目
+### 参照
 
 * class [Image](../image/)
-* 名前空間 [System.Drawing](../../system.drawing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing](../../system.drawing/)
+* assembly [Aspose.Drawing](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SizeF.ToPointF
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SizeF 方法. を変換しますSizeFへの構造PointF構造体.
+title: "SizeF.ToPointF"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SizeF メソッド。SizeF 構造体を PointF 構造体に変換します。"
 type: docs
 weight: 100
 url: /ja/net/system.drawing/sizef/topointf/
 ---
 ## SizeF.ToPointF method
 
-を変換しますSizeFへの構造PointF構造体.
+SizeF 構造体を PointF 構造体に変換します。
 
 ```csharp
 public PointF ToPointF()
@@ -16,13 +16,13 @@ public PointF ToPointF()
 
 ### 戻り値
 
-を返しますPointF構造。
+PointF 構造体を返します。
 
-### 関連項目
+### 参照
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* 名前空間 [System.Drawing](../../sizef/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

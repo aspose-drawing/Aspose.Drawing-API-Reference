@@ -1,14 +1,14 @@
 ---
-title: ImageFormat.ToString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ImageFormat 方法. これを変換ImageFormat人間が読める文字列へのオブジェクト.
+title: "ImageFormat.ToString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ImageFormat メソッド。この ImageFormat オブジェクトを人間が読みやすい文字列に変換します。"
 type: docs
 weight: 150
 url: /ja/net/system.drawing.imaging/imageformat/tostring/
 ---
 ## ImageFormat.ToString method
 
-これを変換ImageFormat人間が読める文字列へのオブジェクト.
+この ImageFormat オブジェクトを人間が読みやすい文字列に変換します。
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### 戻り値
 
-これを表す文字列ImageFormat物体。
+この ImageFormat オブジェクトを表す文字列です。
 
-### 関連項目
+### 参照
 
 * class [ImageFormat](../)
-* 名前空間 [System.Drawing.Imaging](../../imageformat/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

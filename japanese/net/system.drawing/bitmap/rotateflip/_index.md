@@ -1,28 +1,28 @@
 ---
-title: Bitmap.RotateFlip
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Bitmap 方法. このメソッドはImage.
+title: "Bitmap.RotateFlip"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Bitmap method. このメソッドは Image を回転させたり、反転させたり、または回転と反転を行います。"
 type: docs
 weight: 170
 url: /ja/net/system.drawing/bitmap/rotateflip/
 ---
 ## Bitmap.RotateFlip method
 
-このメソッドは、Image.
+このメソッドは Image を回転、反転、または回転と反転を行います。
 
 ```csharp
 public override void RotateFlip(RotateFlipType rotateFlipType)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| rotateFlipType | RotateFlipType | あRotateFlipType画像に適用するrotation とflipのタイプを指定するメンバー。 |
+| rotateFlipType | RotateFlipType | 画像に適用する回転と反転のタイプを指定する RotateFlipType メンバーです。 |
 
-### 関連項目
+### 参照
 
 * enum [RotateFlipType](../../rotatefliptype/)
 * class [Bitmap](../)
-* 名前空間 [System.Drawing](../../bitmap/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

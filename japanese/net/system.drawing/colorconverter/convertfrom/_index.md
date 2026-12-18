@@ -1,36 +1,36 @@
 ---
-title: ColorConverter.ConvertFrom
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorConverter 方法. から変換.
+title: "ColorConverter.ConvertFrom"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorConverter メソッド。変換元"
 type: docs
 weight: 20
 url: /ja/net/system.drawing/colorconverter/convertfrom/
 ---
 ## ColorConverter.ConvertFrom method
 
-から変換.
+変換元。
 
 ```csharp
 public static object ConvertFrom(CultureInfo culture, object value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| culture | CultureInfo | 文化。 |
-| value | Object | 値。 |
+| カルチャー | CultureInfo | カルチャーです。 |
+| 値 | Object | 値です。 |
 
 ### 戻り値
 
 変換された色を返します。
 
-### 備考
+## 備考
 
-メソッドは簡略化されています。
+メソッドは簡略化されています..
 
-### 関連項目
+### 参照
 
 * class [ColorConverter](../)
-* 名前空間 [System.Drawing](../../colorconverter/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colorconverter/)
+* assembly [Aspose.Drawing](../../../)
 
 

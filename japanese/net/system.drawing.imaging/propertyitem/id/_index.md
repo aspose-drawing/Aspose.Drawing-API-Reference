@@ -1,7 +1,7 @@
 ---
-title: PropertyItem.Id
-second_title: Aspose.Drawing for .NET API リファレンス
-description: PropertyItem 財産. プロパティの ID を取得または設定します
+title: "PropertyItem.Id"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "PropertyItem プロパティ。 プロパティの ID を取得または設定します"
 type: docs
 weight: 10
 url: /ja/net/system.drawing.imaging/propertyitem/id/
@@ -16,12 +16,12 @@ public int Id { get; set; }
 
 ### 戻り値
 
-プロパティの ID を表す整数。
+プロパティの ID を表す整数です。
 
-### 関連項目
+### 参照
 
 * class [PropertyItem](../)
-* 名前空間 [System.Drawing.Imaging](../../propertyitem/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../propertyitem/)
+* assembly [Aspose.Drawing](../../../)
 
 

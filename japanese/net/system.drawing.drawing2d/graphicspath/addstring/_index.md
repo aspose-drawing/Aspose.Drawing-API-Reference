@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: GraphicsPath 方法. このパスにテキスト文字列を追加します
+title: "GraphicsPath.AddString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "GraphicsPath メソッド。このパスにテキスト文字列を追加します。"
 type: docs
 weight: 200
 url: /ja/net/system.drawing.drawing2d/graphicspath/addstring/
@@ -15,23 +15,23 @@ public void AddString(string s, FontFamily family, int style, float emSize, Poin
     StringFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| s | String | のStringたす。 |
-| family | FontFamily | あFontFamilyこれは、テストが描画されるフォントの名前を表します。 |
-| style | Int32 | あFontStyleテキストに関するスタイル情報 (太字、斜体など) を表す列挙。これは、integer としてキャストする必要があります (このセクションで後述するサンプル コードを参照してください)。 |
+| s | String | 追加する String。 |
+| family | FontFamily | テキストが描画されるフォントの名前を表す FontFamily。 |
+| style | Int32 | テキストのスタイル情報（太字、斜体など）を表す FontStyle 列挙体。この値は整数にキャストする必要があります（このセクション後半のサンプルコードを参照）。 |
 | emSize | Single | 文字を囲む EM 正方形ボックスの高さ。 |
-| origin | Point | あPointこれは、テキストの開始点を表します。 |
-| format | StringFormat | あStringFormat行間隔や配置などのテキスト書式情報 を指定します。 |
+| origin | Point | テキストの開始位置を表す Point。 |
+| format | StringFormat | 行間や配置などのテキスト書式情報を指定する StringFormat。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * struct [Point](../../../system.drawing/point/)
 * class [StringFormat](../../../system.drawing/stringformat/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -44,23 +44,23 @@ public void AddString(string s, FontFamily family, int style, float emSize, Poin
     StringFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| s | String | のStringたす。 |
-| family | FontFamily | あFontFamilyこれは、テストが描画されるフォントの名前を表します。 |
-| style | Int32 | あFontStyleテキストに関するスタイル情報 (太字、斜体など) を表す列挙。これは、integer としてキャストする必要があります (このセクションで後述するサンプル コードを参照してください)。 |
+| s | String | 追加する String。 |
+| family | FontFamily | テキストが描画されるフォントの名前を表す FontFamily。 |
+| style | Int32 | テキストのスタイル情報（太字、斜体など）を表す FontStyle 列挙体。この値は整数にキャストする必要があります（このセクション後半のサンプルコードを参照）。 |
 | emSize | Single | 文字を囲む EM 正方形ボックスの高さ。 |
-| origin | PointF | あPointFこれは、テキストの開始点を表します。 |
-| format | StringFormat | あStringFormat行間隔や配置などのテキスト書式情報 を指定します。 |
+| origin | PointF | テキストの開始位置を表す PointF。 |
+| format | StringFormat | 行間や配置などのテキスト書式情報を指定する StringFormat。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * struct [PointF](../../../system.drawing/pointf/)
 * class [StringFormat](../../../system.drawing/stringformat/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -73,23 +73,23 @@ public void AddString(string s, FontFamily family, int style, float emSize, Rect
     StringFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| s | String | のStringたす。 |
-| family | FontFamily | あFontFamilyこれは、テストが描画されるフォントの名前を表します。 |
-| style | Int32 | あFontStyle text に関するスタイル情報を表す列挙 (太字、斜体など)。これは整数としてキャストする必要があります (このセクションで後述するコード例を参照してください)。 |
+| s | String | 追加する String。 |
+| family | FontFamily | テキストが描画されるフォントの名前を表す FontFamily。 |
+| style | Int32 | テキストのスタイル情報（太字、斜体など）を表す FontStyle 列挙体。この値は整数にキャストする必要があります（このセクション後半のサンプルコードを参照）。 |
 | emSize | Single | 文字を囲む EM 正方形ボックスの高さ。 |
-| layoutRect | Rectangle | あRectangleテキストを囲む四角形を表します。 |
-| format | StringFormat | あStringFormat行間隔や配置などのテキスト書式情報 を指定します。 |
+| layoutRect | Rectangle | テキストを囲む矩形を表す Rectangle。 |
+| format | StringFormat | 行間や配置などのテキスト書式情報を指定する StringFormat。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [StringFormat](../../../system.drawing/stringformat/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -102,22 +102,22 @@ public void AddString(string s, FontFamily family, int style, float emSize, Rect
     StringFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| s | String | のStringたす。 |
-| family | FontFamily | あFontFamilyこれは、テストが描画されるフォントの名前を表します。 |
-| style | Int32 | あFontStyle text に関するスタイル情報を表す列挙 (太字、斜体など)。これは整数としてキャストする必要があります (このセクションで後述するコード例を参照してください)。 |
+| s | String | 追加する String。 |
+| family | FontFamily | テキストが描画されるフォントの名前を表す FontFamily。 |
+| style | Int32 | テキストのスタイル情報（太字、斜体など）を表す FontStyle 列挙体。この値は整数にキャストする必要があります（このセクション後半のサンプルコードを参照）。 |
 | emSize | Single | 文字を囲む EM 正方形ボックスの高さ。 |
-| layoutRect | RectangleF | あRectangleFテキストを囲む四角形を表します。 |
-| format | StringFormat | あStringFormat行間隔や配置などのテキスト書式情報 を指定します。 |
+| layoutRect | RectangleF | テキストを囲む矩形を表す RectangleF。 |
+| format | StringFormat | 行間や配置などのテキスト書式情報を指定する StringFormat。 |
 
-### 関連項目
+### 参照
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [StringFormat](../../../system.drawing/stringformat/)
 * class [GraphicsPath](../)
-* 名前空間 [System.Drawing.Drawing2D](../../graphicspath/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

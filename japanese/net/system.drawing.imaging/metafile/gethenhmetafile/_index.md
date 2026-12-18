@@ -1,14 +1,14 @@
 ---
-title: Metafile.GetHenhmetafile
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Metafile 方法. Windows ハンドルを拡張Metafile.
+title: "Metafile.GetHenhmetafile"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Metafile のメソッドです。拡張 Metafile への Windows ハンドルを返します。"
 type: docs
 weight: 100
 url: /ja/net/system.drawing.imaging/metafile/gethenhmetafile/
 ---
 ## Metafile.GetHenhmetafile method
 
-Windows ハンドルを拡張Metafile.
+拡張メタファイルへの Windows ハンドルを返します。
 
 ```csharp
 public IntPtr GetHenhmetafile()
@@ -16,12 +16,12 @@ public IntPtr GetHenhmetafile()
 
 ### 戻り値
 
-この拡張への Windows ハンドルMetafile.
+この拡張 Metafile への Windows ハンドルです。
 
-### 関連項目
+### 参照
 
 * class [Metafile](../)
-* 名前空間 [System.Drawing.Imaging](../../metafile/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

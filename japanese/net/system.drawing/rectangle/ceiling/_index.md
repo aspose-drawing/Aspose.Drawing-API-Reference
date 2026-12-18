@@ -1,32 +1,32 @@
 ---
-title: Rectangle.Ceiling
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Rectangle 方法. 指定されたRectangleFへの構造Rectangleを丸めた構造RectangleF値から次に高い整数値へ.
+title: "Rectangle.Ceiling"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Rectangle メソッド。指定された RectangleF 構造体を、RectangleF の値を次の整数に切り上げて Rectangle 構造体に変換します。"
 type: docs
 weight: 30
 url: /ja/net/system.drawing/rectangle/ceiling/
 ---
 ## Rectangle.Ceiling method
 
-指定されたRectangleFへの構造Rectangleを丸めた構造RectangleF値から次に高い整数値へ.
+指定された RectangleF 構造体を、RectangleF の値を次の整数に切り上げて Rectangle 構造体に変換します。
 
 ```csharp
 public static Rectangle Ceiling(RectangleF value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| value | RectangleF | のRectangleF変換する構造。 |
+| 値 | RectangleF | 変換対象の RectangleF 構造体。 |
 
 ### 戻り値
 
-を返しますRectangle.
+Rectangle を返します。
 
-### 関連項目
+### 参照
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* 名前空間 [System.Drawing](../../rectangle/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

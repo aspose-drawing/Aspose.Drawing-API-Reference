@@ -1,14 +1,14 @@
 ---
-title: Color.ToString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 方法. を返しますStringこのインスタンスを表す.
+title: "Color.ToString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color メソッド。このインスタンスを表す String を返します"
 type: docs
 weight: 1620
 url: /ja/net/system.drawing/color/tostring/
 ---
 ## Color.ToString method
 
-を返しますStringこのインスタンスを表す.
+このインスタンスを表す文字列を返します。
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### 戻り値
 
-AStringこのインスタンスを表す.
+このインスタンスを表す String です。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

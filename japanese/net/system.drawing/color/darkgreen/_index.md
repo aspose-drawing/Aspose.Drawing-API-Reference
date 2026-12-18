@@ -1,14 +1,14 @@
 ---
-title: Color.DarkGreen
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Color 財産. FF006400 の ARGB 値を持つシステム定義の色を取得します
+title: "Color.DarkGreen"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Color プロパティ。システム定義の色を取得します。ARGB 値は FF006400 です。"
 type: docs
 weight: 260
 url: /ja/net/system.drawing/color/darkgreen/
 ---
 ## Color.DarkGreen property
 
-#FF006400 の ARGB 値を持つシステム定義の色を取得します。
+ARGB 値が #FF006400 のシステム定義色を取得します。
 
 ```csharp
 public static Color DarkGreen { get; }
@@ -16,12 +16,12 @@ public static Color DarkGreen { get; }
 
 ### 戻り値
 
-あColorシステム定義の色を表します。
+システム定義カラーを表す Color。
 
-### 関連項目
+### 参照
 
 * struct [Color](../)
-* 名前空間 [System.Drawing](../../color/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

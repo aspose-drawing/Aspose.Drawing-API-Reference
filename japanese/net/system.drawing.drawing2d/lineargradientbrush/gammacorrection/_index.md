@@ -1,23 +1,23 @@
 ---
-title: LinearGradientBrush.GammaCorrection
-second_title: Aspose.Drawing for .NET API リファレンス
-description: LinearGradientBrush 財産. ガンマ補正が有効かどうかを示す値を取得または設定しますLinearGradientBrush.
+title: "LinearGradientBrush.GammaCorrection"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "LinearGradientBrush プロパティ。この LinearGradientBrush でガンマ補正が有効かどうかを示す値を取得または設定します"
 type: docs
 weight: 30
 url: /ja/net/system.drawing.drawing2d/lineargradientbrush/gammacorrection/
 ---
 ## LinearGradientBrush.GammaCorrection property
 
-ガンマ補正が有効かどうかを示す値を取得または設定しますLinearGradientBrush.
+この LinearGradientBrush に対してガンマ補正が有効かどうかを示す値を取得または設定します。
 
 ```csharp
 public bool GammaCorrection { get; set; }
 ```
 
-### 関連項目
+### 参照
 
 * class [LinearGradientBrush](../)
-* 名前空間 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

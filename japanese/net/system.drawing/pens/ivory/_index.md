@@ -1,28 +1,28 @@
 ---
-title: Pens.Ivory
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Pens 財産. 象牙を取得しますPen.
+title: "Pens.Ivory"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Pens property. 象牙色のペンを取得します"
 type: docs
 weight: 580
 url: /ja/net/system.drawing/pens/ivory/
 ---
 ## Pens.Ivory property
 
-象牙を取得しますPen.
+アイボリーのペンを取得します。
 
 ```csharp
 public static Pen Ivory { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-アイボリーPen.
+象牙色のペン。
 
-### 関連項目
+### 参照
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 名前空間 [System.Drawing](../../pens/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

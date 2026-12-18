@@ -1,14 +1,14 @@
 ---
-title: Font.ToString
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Font 方法. これの人間が読める文字列表現を返しますFont.
+title: "Font.ToString"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Font メソッド。 このフォントの人間が読みやすい文字列表現を返します。"
 type: docs
 weight: 230
 url: /ja/net/system.drawing/font/tostring/
 ---
 ## Font.ToString method
 
-これの人間が読める文字列表現を返しますFont.
+このフォントの人間が読みやすい文字列表現を返します。
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### 戻り値
 
-これを表す文字列Font.
+このフォントを表す文字列。
 
-### 関連項目
+### 参照
 
 * class [Font](../)
-* 名前空間 [System.Drawing](../../font/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

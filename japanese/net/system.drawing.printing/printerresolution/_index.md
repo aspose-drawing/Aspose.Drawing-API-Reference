@@ -1,9 +1,9 @@
 ---
-title: Class PrinterResolution
-second_title: Aspose.Drawing for .NET API リファレンス
-description: System.Drawing.Printing.PrinterResolution クラス. プリンターがサポートする解像度を表します
+title: "クラス PrinterResolution"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "System.Drawing.Printing.PrinterResolution クラス。プリンターがサポートする解像度を表します"
 type: docs
-weight: 1010
+weight: 970
 url: /ja/net/system.drawing.printing/printerresolution/
 ---
 ## PrinterResolution class
@@ -14,22 +14,22 @@ url: /ja/net/system.drawing.printing/printerresolution/
 public class PrinterResolution
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PrinterResolution](printerresolution/)() | デフォルトのコンストラクター。 |
+| [PrinterResolution](printerresolution/)() | デフォルト コンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [X](../../system.drawing.printing/printerresolution/x/) { get; set; } | プリンターの水平解像度を取得または設定します (ドット/インチ)。 |
-| [Y](../../system.drawing.printing/printerresolution/y/) { get; set; } | プリンターの垂直解像度を取得または設定します (ドット/インチ)。 |
+| [X](../../system.drawing.printing/printerresolution/x/) { get; set; } | 水平プリンター解像度（dpi）を取得または設定します。 |
+| [Y](../../system.drawing.printing/printerresolution/y/) { get; set; } | 垂直プリンター解像度（dpi）を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [System.Drawing.Printing](../../system.drawing.printing/)
-* 組み立て [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

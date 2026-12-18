@@ -1,14 +1,14 @@
 ---
-title: Size.GetHashCode
-second_title: Aspose.Drawing for .NET API リファレンス
-description: Size 方法. このハッシュコードを返しますSize構造体.
+title: "Size.GetHashCode"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "Size メソッド。この Size 構造体のハッシュコードを返します。"
 type: docs
 weight: 120
 url: /ja/net/system.drawing/size/gethashcode/
 ---
 ## Size.GetHashCode method
 
-このハッシュコードを返しますSize構造体.
+この Size 構造体のハッシュコードを返します。
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### 戻り値
 
-このハッシュ値を指定する整数値Size構造。
+この Size 構造体のハッシュ値を指定する整数値です。
 
-### 関連項目
+### 参照
 
 * struct [Size](../)
-* 名前空間 [System.Drawing](../../size/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

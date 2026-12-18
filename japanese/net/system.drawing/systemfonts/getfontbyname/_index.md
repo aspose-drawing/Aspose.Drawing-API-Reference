@@ -1,7 +1,7 @@
 ---
-title: SystemFonts.GetFontByName
-second_title: Aspose.Drawing for .NET API リファレンス
-description: SystemFonts 方法. 指定されたシステム フォント名に対応するフォント オブジェクトを返します
+title: "SystemFonts.GetFontByName"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "SystemFonts メソッド。指定されたシステム フォント名に対応するフォント オブジェクトを返します"
 type: docs
 weight: 90
 url: /ja/net/system.drawing/systemfonts/getfontbyname/
@@ -14,19 +14,19 @@ url: /ja/net/system.drawing/systemfonts/getfontbyname/
 public static Font GetFontByName(string systemFontName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| systemFontName | String | フォント オブジェクトが必要なシステム フォントの名前。 |
+| systemFontName | String | フォント オブジェクトが必要なシステム フォントの名前です。 |
 
 ### 戻り値
 
-あFont指定された名前が値と一致する場合SystemFonts; それ以外の場合は null。
+指定された名前が SystemFonts の値と一致する場合は Font、そうでない場合は null。
 
-### 関連項目
+### 参照
 
 * class [Font](../../font/)
 * class [SystemFonts](../)
-* 名前空間 [System.Drawing](../../systemfonts/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemfonts/)
+* assembly [Aspose.Drawing](../../../)
 
 

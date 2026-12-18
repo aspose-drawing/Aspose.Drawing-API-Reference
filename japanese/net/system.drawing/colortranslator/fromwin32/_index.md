@@ -1,32 +1,32 @@
 ---
-title: ColorTranslator.FromWin32
-second_title: Aspose.Drawing for .NET API リファレンス
-description: ColorTranslator 方法. Windows の色の値を GDI に変換しますColor構造体.
+title: "ColorTranslator.FromWin32"
+second_title: "Aspose.Drawing（.NET 用）API リファレンス"
+description: "ColorTranslator メソッド。Windows カラー値を GDI Color 構造体に変換します。"
 type: docs
 weight: 40
 url: /ja/net/system.drawing/colortranslator/fromwin32/
 ---
 ## ColorTranslator.FromWin32 method
 
-Windows の色の値を GDI+ に変換しますColor構造体.
+Windows カラー値を GDI+ の Color 構造体に変換します。
 
 ```csharp
 public static Color FromWin32(int win32Color)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメータ | 型 | 説明 |
 | --- | --- | --- |
-| win32Color | Int32 | 変換する Windows の色。 |
+| win32Color | Int32 | 変換する Windows カラー。 |
 
 ### 戻り値
 
-のColor変換された Windows の色を表す構造体。
+変換された Windows カラーを表す Color 構造体。
 
-### 関連項目
+### 参照
 
 * struct [Color](../../color/)
 * class [ColorTranslator](../)
-* 名前空間 [System.Drawing](../../colortranslator/)
-* 組み立て [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colortranslator/)
+* assembly [Aspose.Drawing](../../../)
 
 
