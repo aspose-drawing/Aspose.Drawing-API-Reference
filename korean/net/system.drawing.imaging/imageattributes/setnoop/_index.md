@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.SetNoOp
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageAttributes 방법. 기본 범주에 대한 색상 조정을 끕니다. ClearNoOp call 이전에 있었던 색상 조정 설정을 복원하는 방법 SetNoOp 방법.
+title: "ImageAttributes.SetNoOp"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageAttributes 메서드. 기본 카테고리에 대한 색상 보정을 끕니다. SetNoOp 메서드를 호출하기 전에 적용되어 있던 색상 보정 설정을 복원하려면 ClearNoOp 메서드를 호출할 수 있습니다."
 type: docs
 weight: 190
 url: /ko/net/system.drawing.imaging/imageattributes/setnoop/
 ---
 ## SetNoOp() {#setnoop}
 
-기본 범주에 대한 색상 조정을 끕니다. [`ClearNoOp`](../clearnoop/) call 이전에 있었던 색상 조정 설정을 복원하는 방법 `SetNoOp` 방법.
+기본 카테고리에 대한 색상 보정을 끕니다. [`ClearNoOp`](../clearnoop/) 메서드를 호출하면 `SetNoOp` 메서드를 호출하기 전에 적용되어 있던 색상 보정 설정을 복원할 수 있습니다.
 
 ```csharp
 public void SetNoOp()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ImageAttributes](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageattributes/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## SetNoOp(ColorAdjustType) {#setnoop_1}
 
-지정된 범주에 대한 색상 조정을 끕니다. 당신은 전화 할 수 있습니다[`ClearNoOp`](../clearnoop/) 메서드는 call 이전에 있었던 색상 조정 설정을`SetNoOp` 방법.
+지정된 카테고리에 대한 색상 보정을 끕니다. [`ClearNoOp`](../clearnoop/) 메서드를 호출하면 `SetNoOp` 메서드를 호출하기 전에 적용되어 있던 색상 보정 설정을 복원할 수 있습니다.
 
 ```csharp
 public void SetNoOp(ColorAdjustType type)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| type | ColorAdjustType | 의 요소ColorAdjustType color 보정이 꺼지는 범주를 지정합니다. |
+| type | ColorAdjustType | ColorAdjustType 요소로, 색상 보정이 꺼지는 카테고리를 지정합니다. |
 
-### 또한보십시오
+### See Also
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageattributes/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

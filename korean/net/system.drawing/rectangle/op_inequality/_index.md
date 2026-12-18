@@ -1,32 +1,32 @@
 ---
-title: Rectangle.op_Inequality
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 방법. 두Rectangle 구조는 위치나 크기가 다릅니다.
+title: "Rectangle.op_Inequality"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 메서드. 두 Rectangle 구조가 위치 또는 크기가 다른지 테스트합니다"
 type: docs
 weight: 280
 url: /ko/net/system.drawing/rectangle/op_inequality/
 ---
 ## Rectangle Inequality operator
 
-두Rectangle 구조는 위치나 크기가 다릅니다.
+두 Rectangle 구조가 위치나 크기에서 다른지 테스트합니다.
 
 ```csharp
 public static bool operator !=(Rectangle left, Rectangle right)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| left | Rectangle | 그만큼Rectangle부등식 연산자의 왼쪽에 있는 구조입니다. |
-| right | Rectangle | 그만큼Rectangle 부등식 연산자 오른쪽에 있는 구조입니다. |
+| 왼쪽 | Rectangle | 부등호 연산자 왼쪽에 있는 Rectangle 구조. |
+| 오른쪽 | Rectangle | 부등호 연산자 오른쪽에 있는 Rectangle 구조. |
 
-### 반환 값
+### Return Value
 
-이 연산자는 다음을 반환합니다.`진실` 둘 중 X, Y, 너비 또는 높이 속성 중 하나라도Rectangle 구조가 같지 않습니다. 그렇지 않으면`거짓` .
+이 연산자는 두 Rectangle 구조의 X, Y, Width 또는 Height 속성 중 하나라도 같지 않으면 `true`를 반환하고, 그렇지 않으면 `false`를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

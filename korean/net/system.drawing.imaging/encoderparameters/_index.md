@@ -1,41 +1,41 @@
 ---
-title: Class EncoderParameters
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.Imaging.EncoderParameters 수업. 배열을 캡슐화합니다.EncoderParameter 객체.
+title: "클래스 EncoderParameters"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.Imaging.EncoderParameters 클래스. EncoderParameter 객체 배열을 캡슐화합니다."
 type: docs
-weight: 710
+weight: 700
 url: /ko/net/system.drawing.imaging/encoderparameters/
 ---
 ## EncoderParameters class
 
-배열을 캡슐화합니다.EncoderParameter 객체.
+EncoderParameter 객체 배열을 캡슐화합니다.
 
 ```csharp
 public sealed class EncoderParameters : IDisposable
 ```
 
-## 생성자
+## Constructors
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [EncoderParameters](encoderparameters/#constructor)() | 의 새 인스턴스를 초기화합니다.`EncoderParameters` 하나를 포함할 수 있는 클래스EncoderParameter object. |
-| [EncoderParameters](encoderparameters/#constructor_1)(int) | 의 새 인스턴스를 초기화합니다.`EncoderParameters` 지정된 number 를 포함할 수 있는 클래스EncoderParameter 객체. |
+| [EncoderParameters](encoderparameters/#constructor)() | `EncoderParameters` 클래스의 새 인스턴스를 초기화합니다. 이 인스턴스는 하나의 EncoderParameter 객체를 포함할 수 있습니다. |
+| [EncoderParameters](encoderparameters/#constructor_1)(int) | `EncoderParameters` 클래스의 새 인스턴스를 초기화합니다. 이 인스턴스는 지정된 수의 EncoderParameter 객체를 포함할 수 있습니다. |
 
-## 속성
+## Properties
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | 배열을 가져오거나 설정합니다.EncoderParameter 객체. |
+| [Param](../../system.drawing.imaging/encoderparameters/param/) { get; set; } | EncoderParameter 객체 배열을 가져오거나 설정합니다. |
 
-## 행동 양식
+## 메서드
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | 이에서 사용하는 모든 리소스를 해제합니다.EncoderParameters object. |
+| [Dispose](../../system.drawing.imaging/encoderparameters/dispose/)() | 이 EncoderParameters 객체가 사용한 모든 리소스를 해제합니다. |
 
-### 또한보십시오
+### See Also
 
-* 네임스페이스 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

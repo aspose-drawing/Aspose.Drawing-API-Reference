@@ -1,28 +1,28 @@
 ---
-title: Pen.DashCap
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pen 재산. this 로 그린 파선을 구성하는 대시 끝에 사용되는 캡 스타일을 가져오거나 설정합니다.Pen .
+title: "Pen.DashCap"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pen 속성. 이 Pen으로 그린 점선의 대시 끝에 사용되는 캡 스타일을 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing/pen/dashcap/
 ---
 ## Pen.DashCap property
 
-this 로 그린 파선을 구성하는 대시 끝에 사용되는 캡 스타일을 가져오거나 설정합니다.Pen .
+이 펜으로 그린 점선의 대시 끝에 사용되는 캡 스타일을 가져오거나 설정합니다.
 
 ```csharp
 public DashCap DashCap { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-중 하나DashCap 이 값으로 그려지는 파선을 구성하는 대시의 begining 및 끝에 사용되는 캡 스타일을 나타내는 값Pen.
+이 Pen으로 그린 점선의 대시 시작 및 끝에 사용되는 캡 스타일을 나타내는 DashCap 값 중 하나입니다.
 
-### 또한보십시오
+### See Also
 
 * enum [DashCap](../../../system.drawing.drawing2d/dashcap/)
 * class [Pen](../)
-* 네임스페이스 [System.Drawing](../../pen/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

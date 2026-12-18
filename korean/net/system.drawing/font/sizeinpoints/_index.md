@@ -1,27 +1,27 @@
 ---
-title: Font.SizeInPoints
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 재산. 이것의 전각 크기포인트를 가져옵니다.Font .
+title: "Font.SizeInPoints"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 속성. 이 Font의 포인트 단위 em 크기를 가져옵니다"
 type: docs
 weight: 120
 url: /ko/net/system.drawing/font/sizeinpoints/
 ---
 ## Font.SizeInPoints property
 
-이것의 전각 크기(포인트)를 가져옵니다.Font .
+이 Font의 em 크기(포인트)를 가져옵니다.
 
 ```csharp
 public float SizeInPoints { get; }
 ```
 
-### 반환 값
+### Return Value
 
-em-크기(포인트 단위)Font.
+이 Font의 포인트 단위 em 크기.
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

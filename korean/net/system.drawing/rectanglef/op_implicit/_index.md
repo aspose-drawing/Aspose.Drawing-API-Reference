@@ -1,7 +1,7 @@
 ---
-title: RectangleF.op_Implicit
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 방법. 지정된 Rectangle 구조를 RectangleF 구조로 변환합니다.
+title: "RectangleF.op_Implicit"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 메서드. 지정된 Rectangle 구조를 RectangleF 구조로 변환합니다"
 type: docs
 weight: 250
 url: /ko/net/system.drawing/rectanglef/op_implicit/
@@ -14,19 +14,19 @@ url: /ko/net/system.drawing/rectanglef/op_implicit/
 public static implicit operator RectangleF(Rectangle r)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| r | Rectangle | 변환할 Rectangle 구조체입니다. |
+| r | Rectangle | 변환할 Rectangle 구조. |
 
-### 반환 값
+### Return Value
 
-지정된 Rectangle 구조체에서 변환되는 RectangleF 구조체입니다.
+지정된 Rectangle 구조에서 변환된 RectangleF 구조.
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../../rectangle/)
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

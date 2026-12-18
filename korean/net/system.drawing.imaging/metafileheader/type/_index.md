@@ -1,24 +1,24 @@
 ---
-title: MetafileHeader.Type
-second_title: .NET API 참조용 Aspose.Drawing
-description: MetafileHeader 재산. 연결된 유형을 가져옵니다.Metafile
+title: "MetafileHeader.Type"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "MetafileHeader 속성. 연결된 Metafile의 유형을 가져옵니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing.imaging/metafileheader/type/
 ---
 ## MetafileHeader.Type property
 
-연결된 유형을 가져옵니다.[`Metafile`](../../metafile/)
+연결된 [`Metafile`](../../metafile/)의 유형을 가져옵니다.
 
 ```csharp
 public MetafileType Type { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * enum [MetafileType](../../metafiletype/)
 * class [MetafileHeader](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafileheader/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

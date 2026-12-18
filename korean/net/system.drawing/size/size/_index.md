@@ -1,49 +1,49 @@
 ---
-title: Size.Size
-second_title: .NET API 참조용 Aspose.Drawing
-description: Size 건설자. 의 새 인스턴스를 초기화합니다.Size 지정된 구조체Point .
+title: "Size.Size"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Size 생성자. 지정된 Point에서 Size 구조의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing/size/size/
 ---
 ## Size(Point) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`Size`](../) 지정된 구조체Point .
+지정된 Point에서 [`Size`](../) 구조의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Size(Point pt)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pt | Point | 그만큼Point 이것을 초기화하기 위해Size. |
+| pt | Point | 이 Size를 초기화하는 Point. |
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../../point/)
 * struct [Size](../)
-* 네임스페이스 [System.Drawing](../../size/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Size(int, int) {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`Size`](../) 지정된 차원의 구조체.
+지정된 차원에서 [`Size`](../) 구조의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Size(int width, int height)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| width | Int32 | 새로운 너비 구성 요소Size. |
-| height | Int32 | 새로운 높이 구성 요소Size. |
+| 너비 | Int32 | 새 Size의 너비 구성 요소. |
+| 높이 | Int32 | 새 Size의 높이 구성 요소. |
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../)
-* 네임스페이스 [System.Drawing](../../size/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

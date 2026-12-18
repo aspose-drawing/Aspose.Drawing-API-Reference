@@ -1,32 +1,32 @@
 ---
-title: Class PrintDocument
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.Printing.PrintDocument 수업. Windows Forms 응용 프로그램에서 인쇄할 때 출력을 프린터로 보내는 재사용 가능한 개체를 정의합니다.
+title: "클래스 PrintDocument"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.Printing.PrintDocument 클래스. Windows Forms 애플리케이션에서 인쇄할 때 출력물을 프린터로 전송하는 재사용 가능한 객체를 정의합니다."
 type: docs
-weight: 970
+weight: 930
 url: /ko/net/system.drawing.printing/printdocument/
 ---
 ## PrintDocument class
 
-Windows Forms 응용 프로그램에서 인쇄할 때 출력을 프린터로 보내는 재사용 가능한 개체를 정의합니다.
+Windows Forms 애플리케이션에서 인쇄할 때 프린터로 출력을 보내는 재사용 가능한 개체를 정의합니다.
 
 ```csharp
 public class PrintDocument : Component
 ```
 
-## 생성자
+## Constructors
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
 | [PrintDocument](printdocument/)() | 기본 생성자입니다. |
 
-### 비고
+## 비고
 
-아직 구현되지 않았습니다. 모든 호출은NotImplementedException.
+아직 구현되지 않았습니다. 모든 호출은 NotImplementedException을 발생시킵니다.
 
-### 또한보십시오
+### See Also
 
-* 네임스페이스 [System.Drawing.Printing](../../system.drawing.printing/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Printing](../../system.drawing.printing/)
+* assembly [Aspose.Drawing](../../)
 
 

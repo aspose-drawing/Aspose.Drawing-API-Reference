@@ -1,28 +1,28 @@
 ---
-title: Pens.MistyRose
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 안개가 자욱한 장미를 얻습니다.Pen .
+title: "Pens.MistyRose"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens property. 미스티 로즈 Pen을 가져옵니다"
 type: docs
 weight: 930
 url: /ko/net/system.drawing/pens/mistyrose/
 ---
 ## Pens.MistyRose property
 
-안개가 자욱한 장미를 얻습니다.Pen .
+안개 장미 펜을 가져옵니다.
 
 ```csharp
 public static Pen MistyRose { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-미스티 로즈Pen .
+미스티 로즈 Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

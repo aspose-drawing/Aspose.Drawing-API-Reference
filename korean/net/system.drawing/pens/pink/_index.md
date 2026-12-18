@@ -1,28 +1,28 @@
 ---
-title: Pens.Pink
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 핑크를 얻는다Pen .
+title: "Pens.Pink"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens property. pink Pen을 가져옵니다"
 type: docs
 weight: 1100
 url: /ko/net/system.drawing/pens/pink/
 ---
 ## Pens.Pink property
 
-핑크를 얻는다Pen .
+핑크 펜을 가져옵니다.
 
 ```csharp
 public static Pen Pink { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-더 핑크Pen .
+그 pink Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

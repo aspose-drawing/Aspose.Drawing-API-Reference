@@ -1,27 +1,27 @@
 ---
-title: ImageCodecInfo.GetImageDecoders
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageCodecInfo 방법. 배열을 반환합니다.ImageCodecInfo GDI. 에 내장된 이미지 디코더에 대한 정보를 포함하는 개체
+title: "ImageCodecInfo.GetImageDecoders"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageCodecInfo 메서드. GDI에 내장된 이미지 디코더에 대한 정보를 포함하는 ImageCodecInfo 객체 배열을 반환합니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing.imaging/imagecodecinfo/getimagedecoders/
 ---
 ## ImageCodecInfo.GetImageDecoders method
 
-배열을 반환합니다.ImageCodecInfo GDI+. 에 내장된 이미지 디코더에 대한 정보를 포함하는 개체
+GDI+에 내장된 이미지 디코더에 대한 정보를 포함하는 ImageCodecInfo 객체 배열을 반환합니다.
 
 ```csharp
 public static ImageCodecInfo[] GetImageDecoders()
 ```
 
-### 반환 값
+### Return Value
 
-배열ImageCodecInfo objects. 각ImageCodecInfo 배열의 객체는 내장 이미지 디코더 중 하나에 대한 정보를 포함합니다.
+ImageCodecInfo 객체 배열. 배열의 각 ImageCodecInfo 객체는 내장된 이미지 디코더 중 하나에 대한 정보를 포함합니다.
 
-### 또한보십시오
+### See Also
 
 * class [ImageCodecInfo](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imagecodecinfo/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imagecodecinfo/)
+* assembly [Aspose.Drawing](../../../)
 
 

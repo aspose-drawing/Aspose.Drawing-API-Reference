@@ -1,23 +1,23 @@
 ---
-title: Matrix.OffsetX
-second_title: .NET API 참조용 Aspose.Drawing
-description: Matrix 재산. 이 매트릭스의 x 변환 값dx 값 또는 세 번째 행과 첫 번째 열의 요소을 가져옵니다.
+title: "Matrix.OffsetX"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Matrix 속성. 이 Matrix의 x 변환값(dx 값) 또는 3번째 행 1번째 열에 해당하는 요소를 가져옵니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing.drawing2d/matrix/offsetx/
 ---
 ## Matrix.OffsetX property
 
-이 매트릭스의 x 변환 값(dx 값 또는 세 번째 행과 첫 번째 열의 요소)을 가져옵니다.
+이 Matrix의 x 변환 값(dx 값 또는 3번째 행 1번째 열의 요소)을 가져옵니다.
 
 ```csharp
 public float OffsetX { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../matrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

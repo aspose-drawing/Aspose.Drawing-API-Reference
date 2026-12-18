@@ -1,28 +1,28 @@
 ---
-title: Graphics.Save
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 현재 상태를 저장합니다.Graphics 저장된 상태를GraphicsState .
+title: "Graphics.Save"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 현재 Graphics의 상태를 저장하고 저장된 상태를 GraphicsState로 식별합니다."
 type: docs
 weight: 690
 url: /ko/net/system.drawing/graphics/save/
 ---
 ## Graphics.Save method
 
-현재 상태를 저장합니다.[`Graphics`](../) 저장된 상태를[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) .
+현재 이 [`Graphics`](../)의 상태를 저장하고 저장된 상태를 [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/)로 식별합니다.
 
 ```csharp
 public GraphicsState Save()
 ```
 
-### 반환 값
+### Return Value
 
-반환[`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/) 이것은 저장된 상태를 나타냅니다.[`Graphics`](../).
+이 [`Graphics`](../)의 저장된 상태를 나타내는 [`GraphicsState`](../../../system.drawing.drawing2d/graphicsstate/)를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

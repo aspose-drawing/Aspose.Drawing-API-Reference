@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Explicit
-second_title: .NET API 참조용 Aspose.Drawing
-description: SizeF 방법. 지정된SizeF 에게PointF .
+title: "SizeF.op_Explicit"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SizeF 메서드. 지정된 SizeF를 PointF로 변환합니다."
 type: docs
 weight: 160
 url: /ko/net/system.drawing/sizef/op_explicit/
 ---
 ## SizeF Explicit operator
 
-지정된[`SizeF`](../) ~에게[`PointF`](../../pointf/) .
+지정된 [`SizeF`](../)를 [`PointF`](../../pointf/)으로 변환합니다.
 
 ```csharp
 public static explicit operator PointF(SizeF size)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| size | SizeF | 유형의 값[`SizeF`](../). |
+| size | SizeF | 형식 [`SizeF`](../)의 값입니다. |
 
-### 반환 값
+### Return Value
 
-유형의 결과[`PointF`](../../pointf/).
+형식 [`PointF`](../../pointf/)의 결과입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* 네임스페이스 [System.Drawing](../../sizef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

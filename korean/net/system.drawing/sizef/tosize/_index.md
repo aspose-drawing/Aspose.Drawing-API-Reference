@@ -1,28 +1,28 @@
 ---
-title: SizeF.ToSize
-second_title: .NET API 참조용 Aspose.Drawing
-description: SizeF 방법. 변환SizeF 에 구조Size 구조.
+title: "SizeF.ToSize"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SizeF 메서드. SizeF 구조를 Size 구조로 변환합니다."
 type: docs
 weight: 110
 url: /ko/net/system.drawing/sizef/tosize/
 ---
 ## SizeF.ToSize method
 
-변환SizeF 에 구조Size 구조.
+SizeF 구조체를 Size 구조체로 변환합니다.
 
 ```csharp
 public Size ToSize()
 ```
 
-### 반환 값
+### Return Value
 
-반환Size 구조.
+Size 구조를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * struct [SizeF](../)
-* 네임스페이스 [System.Drawing](../../sizef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: PrinterSettings.FromPage
-second_title: .NET API 참조용 Aspose.Drawing
-description: PrinterSettings 재산. 인쇄할 첫 번째 페이지의 페이지 번호를 가져옵니다.
+title: "PrinterSettings.FromPage"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PrinterSettings 속성. 인쇄할 첫 번째 페이지 번호를 가져옵니다"
 type: docs
 weight: 30
 url: /ko/net/system.drawing.printing/printersettings/frompage/
 ---
 ## PrinterSettings.FromPage property
 
-인쇄할 첫 번째 페이지의 페이지 번호를 가져옵니다.
+인쇄할 첫 번째 페이지 번호를 가져옵니다.
 
 ```csharp
 public static int FromPage { get; }
 ```
 
-### 반환 값
+### Return Value
 
-인쇄할 첫 번째 페이지의 페이지 번호.
+인쇄할 첫 번째 페이지 번호.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | `FromPage` 속성 값이 0보다 작습니다. |
+| ArgumentException | `FromPage` 속성의 값이 0보다 작습니다. |
 
-### 또한보십시오
+### See Also
 
 * class [PrinterSettings](../)
-* 네임스페이스 [System.Drawing.Printing](../../printersettings/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

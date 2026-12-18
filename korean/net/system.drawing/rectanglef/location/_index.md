@@ -1,28 +1,28 @@
 ---
-title: RectangleF.Location
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 재산. 왼쪽 위 모서리의 좌표를 가져오거나 설정합니다.RectangleF 구조.
+title: "RectangleF.Location"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 속성. 이 RectangleF 구조의 왼쪽 위 모서리 좌표를 가져오거나 설정합니다"
 type: docs
 weight: 110
 url: /ko/net/system.drawing/rectanglef/location/
 ---
 ## RectangleF.Location property
 
-왼쪽 위 모서리의 좌표를 가져오거나 설정합니다.RectangleF 구조.
+이 RectangleF 구조체의 좌상단 모서리 좌표를 가져오거나 설정합니다.
 
 ```csharp
 public PointF Location { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏPointF 왼쪽 상단 모서리를 나타내는RectangleF 구조.
+이 RectangleF 구조의 왼쪽 위 모서리를 나타내는 PointF.
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

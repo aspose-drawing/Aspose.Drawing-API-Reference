@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.DpiX
-second_title: .NET API 참조용 Aspose.Drawing
-description: MetafileHeader 재산. 관련된 수평 해상도인치당 도트 수를 가져옵니다.Metafile .
+title: "MetafileHeader.DpiX"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "MetafileHeader 속성. 연결된 Metafile의 가로 해상도를 인치당 도트 수로 가져옵니다"
 type: docs
 weight: 20
 url: /ko/net/system.drawing.imaging/metafileheader/dpix/
 ---
 ## MetafileHeader.DpiX property
 
-관련된 수평 해상도(인치당 도트 수)를 가져옵니다.[`Metafile`](../../metafile/) .
+연결된 [`Metafile`](../../metafile/)의 가로 해상도를 인치당 도트 수로 가져옵니다.
 
 ```csharp
 public float DpiX { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [MetafileHeader](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafileheader/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ImageFormat.Guid
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageFormat 재산. 가져오기Guid이를 나타내는 구조ImageFormat object.
+title: "ImageFormat.Guid"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageFormat 속성. Guid 구조체를 가져와서 이 ImageFormat 객체를 나타냅니다."
 type: docs
 weight: 120
 url: /ko/net/system.drawing.imaging/imageformat/guid/
 ---
 ## ImageFormat.Guid property
 
-가져오기Guid이를 나타내는 구조ImageFormat object.
+이 ImageFormat 객체를 나타내는 Guid 구조를 가져옵니다.
 
 ```csharp
 public Guid Guid { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ImageFormat](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageformat/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

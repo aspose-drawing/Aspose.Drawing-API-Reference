@@ -1,7 +1,7 @@
 ---
-title: GraphicsPath.AddRectangle
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPath 방법. 이 경로에 사각형을 추가합니다.
+title: "GraphicsPath.AddRectangle"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPath 메서드. 이 경로에 사각형을 추가합니다."
 type: docs
 weight: 180
 url: /ko/net/system.drawing.drawing2d/graphicspath/addrectangle/
@@ -14,16 +14,16 @@ url: /ko/net/system.drawing.drawing2d/graphicspath/addrectangle/
 public void AddRectangle(Rectangle rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | Rectangle | ㅏRectangle 추가할 사각형을 나타냅니다. |
+| rect | Rectangle | 추가할 사각형을 나타내는 Rectangle. |
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../../../system.drawing/rectangle/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -35,15 +35,15 @@ public void AddRectangle(Rectangle rect)
 public void AddRectangle(RectangleF rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | RectangleF | ㅏRectangleF 추가할 사각형을 나타냅니다. |
+| rect | RectangleF | 추가할 사각형을 나타내는 RectangleF. |
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

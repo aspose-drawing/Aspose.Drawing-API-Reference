@@ -1,28 +1,28 @@
 ---
-title: StringFormat.SetMeasurableCharacterRanges
-second_title: .NET API 참조용 Aspose.Drawing
-description: StringFormat 방법. 배열을 지정합니다.CharacterRange 에 대한 호출로 측정된 문자 범위를 나타내는 구조MeasureCharacterRanges 방법.
+title: "StringFormat.SetMeasurableCharacterRanges"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "StringFormat 메서드. MeasureCharacterRanges 메서드 호출로 측정된 문자 범위를 나타내는 CharacterRange 구조체 배열을 지정합니다."
 type: docs
 weight: 150
 url: /ko/net/system.drawing/stringformat/setmeasurablecharacterranges/
 ---
 ## StringFormat.SetMeasurableCharacterRanges method
 
-배열을 지정합니다.CharacterRange 에 대한 호출로 측정된 문자 범위를 나타내는 구조MeasureCharacterRanges 방법.
+MeasureCharacterRanges 메서드 호출로 측정된 문자 범위를 나타내는 CharacterRange 구조체 배열을 지정합니다.
 
 ```csharp
 public void SetMeasurableCharacterRanges(CharacterRange[] ranges)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| ranges | CharacterRange[] | 배열CharacterRange에 대한 호출로 측정된 문자 범위를 지정하는 구조MeasureCharacterRanges 방법. |
+| ranges | CharacterRange[] | MeasureCharacterRanges 메서드 호출로 측정된 문자 범위를 지정하는 CharacterRange 구조체 배열입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [CharacterRange](../../characterrange/)
 * class [StringFormat](../)
-* 네임스페이스 [System.Drawing](../../stringformat/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Graphics.CompositingMode
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 재산. 합성된 이미지가 여기에 그려지는 방법을 지정하는 값을 가져오거나 설정합니다.Graphics .
+title: "Graphics.CompositingMode"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 속성. 합성된 이미지가 이 Graphics에 그려지는 방식을 지정하는 값을 가져오거나 설정합니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing/graphics/compositingmode/
 ---
 ## Graphics.CompositingMode property
 
-합성된 이미지가 여기에 그려지는 방법을 지정하는 값을 가져오거나 설정합니다.Graphics .
+합성된 이미지가 이 Graphics에 그려지는 방식을 지정하는 값을 가져오거나 설정합니다.
 
 ```csharp
 public CompositingMode CompositingMode { get; set; }
 ```
 
-### 자산 가치
+### Property Value
 
-이 속성은CompositingMode 열거. 기본값은SourceOver .
+이 속성은 CompositingMode 열거형의 멤버를 지정합니다. 기본값은 SourceOver입니다.
 
-### 또한보십시오
+### See Also
 
 * enum [CompositingMode](../../../system.drawing.drawing2d/compositingmode/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: MetafileHeader.LogicalDpiX
-second_title: .NET API 참조용 Aspose.Drawing
-description: MetafileHeader 재산. 관련된 논리적 수평 해상도인치당 도트 수를 가져옵니다.Metafile .
+title: "MetafileHeader.LogicalDpiX"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "MetafileHeader 속성. 연관된 Metafile의 논리적 수평 해상도를 인치당 도트 수로 가져옵니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing.imaging/metafileheader/logicaldpix/
 ---
 ## MetafileHeader.LogicalDpiX property
 
-관련된 논리적 수평 해상도(인치당 도트 수)를 가져옵니다.[`Metafile`](../../metafile/) .
+연관된 [`Metafile`](../../metafile/)의 논리적 수평 해상도를 인치당 도트 수로 가져옵니다.
 
 ```csharp
 public int LogicalDpiX { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [MetafileHeader](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafileheader/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafileheader/)
+* assembly [Aspose.Drawing](../../../)
 
 

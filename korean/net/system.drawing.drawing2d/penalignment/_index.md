@@ -1,32 +1,32 @@
 ---
-title: Enum PenAlignment
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.Drawing2D.PenAlignment 열거형. 정렬을 지정합니다.Pen 너비가 0인 이론적 선과 관련된 객체.
+title: "Enum PenAlignment"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.Drawing2D.PenAlignment 열거형. 이론적인 무폭선(zero-width) 라인에 대한 Pen 객체의 정렬을 지정합니다."
 type: docs
-weight: 420
+weight: 410
 url: /ko/net/system.drawing.drawing2d/penalignment/
 ---
 ## PenAlignment enumeration
 
-정렬을 지정합니다.Pen 너비가 0인 이론적 선과 관련된 객체.
+이론적인 무폭선에 대한 Pen 객체의 정렬을 지정합니다.
 
 ```csharp
 public enum PenAlignment
 ```
 
-### 가치
+### 값
 
-| 이름 | 값 | 설명 |
+| Name | 값 | 설명 |
 | --- | --- | --- |
-| Center | `0` | 는Pen 개체가 이론적인 라인의 중심에 있습니다. |
-| Inset | `1` | 는Pen 이론적 선의 안쪽에 위치합니다. |
-| Outset | `2` | 지정합니다Pen 이론적 선의 바깥쪽에 위치합니다. |
-| Left | `3` | 지정합니다Pen 이론적 선의 왼쪽에 위치합니다. |
-| Right | `4` | 지정합니다Pen이론적 선의 오른쪽에 위치합니다. |
+| Center | `0` | Pen 객체가 이론적인 라인 중앙에 위치하도록 지정합니다. |
+| Inset | `1` | Pen이 이론적인 라인의 내부에 배치되도록 지정합니다. |
+| Outset | `2` | Pen이 이론적인 라인의 외부에 배치되도록 지정합니다. |
+| Left | `3` | Pen이 이론적인 라인의 왼쪽에 배치되도록 지정합니다. |
+| Right | `4` | 펜이 이론적인 선의 오른쪽에 위치하도록 지정합니다. |
 
-### 또한보십시오
+### See Also
 
-* 네임스페이스 [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Drawing2D](../../system.drawing.drawing2d/)
+* assembly [Aspose.Drawing](../../)
 
 

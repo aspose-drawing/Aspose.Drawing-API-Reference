@@ -1,9 +1,9 @@
 ---
-title: Class EncoderParameter
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.Imaging.EncoderParameter 수업. 이미지 인코더에 값 또는 값 배열을 전달하는 데 사용됩니다.
+title: "클래스 EncoderParameter"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.Imaging.EncoderParameter 클래스. 이미지 인코더에 값 또는 값 배열을 전달하는 데 사용됩니다."
 type: docs
-weight: 700
+weight: 690
 url: /ko/net/system.drawing.imaging/encoderparameter/
 ---
 ## EncoderParameter class
@@ -14,43 +14,43 @@ url: /ko/net/system.drawing.imaging/encoderparameter/
 public sealed class EncoderParameter : IDisposable
 ```
 
-## 생성자
+## Constructors
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [EncoderParameter](encoderparameter/#constructor)(Encoder, byte) | 의 새 인스턴스를 초기화합니다.`EncoderParameter` 지정된 클래스Encoder object 및 하나의 부호 없는 8비트 정수. 설정ValueType property ~에ValueTypeByte , 그리고 설정NumberOfValues 속성을 1. 로 |
-| [EncoderParameter](encoderparameter/#constructor_2)(Encoder, byte[]) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 개체 및 부호 없는 8비트 정수의 배열입니다. 다음을 설정합니다.ValueType 재산ValueTypeByte , 및 설정NumberOfValues array. 의 요소 수에 대한 속성 |
-| [EncoderParameter](encoderparameter/#constructor_11)(Encoder, long) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체와 하나의 64비트 정수. 설정ValueType property ~에ValueTypeLong (32비트), the 를 설정합니다.NumberOfValues 속성을 1. 로 |
-| [EncoderParameter](encoderparameter/#constructor_13)(Encoder, long[]) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체 및 64비트 정수 배열. 설정ValueType 속성을ValueTypeLong (32비트) 및 sets NumberOfValues array. 의 요소 수에 대한 속성 |
-| [EncoderParameter](encoderparameter/#constructor_4)(Encoder, short) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체와 하나의 16비트 정수. 설정ValueType property ~에ValueTypeShort , 그리고 설정NumberOfValues 속성을 1. 로 |
-| [EncoderParameter](encoderparameter/#constructor_5)(Encoder, short[]) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체 및 16비트 정수 배열. 설정ValueType 속성을ValueTypeShort , the 를 설정합니다.NumberOfValues array. 의 요소 수에 대한 속성 |
-| [EncoderParameter](encoderparameter/#constructor_15)(Encoder, string) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체와 문자열. 문자열은 에 저장되기 전에 null로 끝나는 ASCII 문자열로 변환됩니다.EncoderParameter 물체. 설정ValueType 속성을ValueTypeAscii , 그리고 sets 는NumberOfValues NULL 종료자를 포함하는 ASCII 문자열의 길이에 대한 속성입니다. |
-| [EncoderParameter](encoderparameter/#constructor_1)(Encoder, byte, bool) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체와 하나의 8비트 값. 설정ValueType property ~에ValueTypeUndefined 또는ValueTypeByte , 및 설정NumberOfValues 속성을 1. 로 |
-| [EncoderParameter](encoderparameter/#constructor_3)(Encoder, byte[], bool) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체와 바이트 배열. 설정ValueType 속성을ValueTypeUndefined or ValueTypeByte , 그리고 설정NumberOfValues 속성을 array. 의 요소 수로 |
-| [EncoderParameter](encoderparameter/#constructor_6)(Encoder, int, int) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder객체와 32비트 정수 쌍. 정수 쌍은 분수를 나타냅니다. 첫 번째 정수는 분자이고 두 번째 정수는 분모입니다. ValueType 재산ValueTypeRational , 및 설정NumberOfValues 속성을 1. 로 |
-| [EncoderParameter](encoderparameter/#constructor_9)(Encoder, int[], int[]) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체 및 32비트 정수의 두 배열. 두 배열은 분수의 배열을 나타냅니다. 다음을 설정합니다.ValueType 재산ValueTypeRational , 및 설정NumberOfValues속성의 elements 수에*numerator* 배열의 elements 수와 동일해야 합니다.*denominator* 정렬. |
-| [EncoderParameter](encoderparameter/#constructor_12)(Encoder, long, long) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체와 한 쌍의 64비트 정수. 정수 쌍은 정수 범위를 나타냅니다. 첫 번째 정수는 범위에서 가장 작은 숫자이고 두 번째 정수는 범위에서 가장 큰 숫자입니다. 설정ValueType 재산ValueTypeLongRange , 및 설정NumberOfValues 속성을 1. 로 |
-| [EncoderParameter](encoderparameter/#constructor_14)(Encoder, long[], long[]) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체와 64비트 정수의 두 배열. 두 배열은 배열 정수 범위를 나타냅니다. ValueType 재산ValueTypeLongRange , 및 설정NumberOfValues속성의 elements 수에*rangebegin* 배열의 elements 수와 동일해야 합니다.*rangeend* 배열. |
-| [EncoderParameter](encoderparameter/#constructor_7)(Encoder, int, int, int) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 개체 및 값의 수, 값의 데이터 유형, 및 저장된 값에 대한 포인터를 지정하는 세 개의 정수EncoderParameter object. |
-| [EncoderParameter](encoderparameter/#constructor_8)(Encoder, int, int, int, int) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체 및 4개의 32비트 정수. 4개의 정수는 분수 범위를 나타냅니다. 처음 두 정수는 범위에서 가장 작은 분수를 나타내고 나머지 두 정수는 범위에서 가장 큰 분수를 나타냅니다. 설정ValueType 속성 to ValueTypeRationalRange , 그리고 sets 는NumberOfValues 속성을 1. 로 |
-| [EncoderParameter](encoderparameter/#constructor_10)(Encoder, int[], int[], int[], int[]) | 의 새 인스턴스를 초기화합니다.`EncoderParameter`지정된 가 있는 클래스Encoder 객체 및 32비트 정수의 4개 배열. 4개의 배열은 배열 유리수 범위를 나타냅니다. 유리수 범위는 최소 분수 값에서 최대 분수 값까지의 모든 분수 집합입니다. 다음을 설정합니다.ValueType 재산ValueTypeRationalRange , 및 설정NumberOfValues in 요소 수에 대한 속성*numerator1* 배열, 다른 세 배열의 요소 수와 같아야 합니다. |
+| [EncoderParameter](encoderparameter/#constructor)(Encoder, byte) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 하나의 부호 없는 8비트 정수로 초기화합니다. ValueType 속성을 ValueTypeByte로 설정하고, NumberOfValues 속성을 1로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_2)(Encoder, byte[]) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 부호 없는 8비트 정수 배열로 초기화합니다. ValueType 속성을 ValueTypeByte로 설정하고, NumberOfValues 속성을 배열의 요소 수로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_11)(Encoder, long) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 하나의 64비트 정수로 초기화합니다. ValueType 속성을 ValueTypeLong(32비트)으로 설정하고, NumberOfValues 속성을 1로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_13)(Encoder, long[]) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 64비트 정수 배열로 초기화합니다. ValueType 속성을 ValueTypeLong(32비트)으로 설정하고, NumberOfValues 속성을 배열의 요소 수로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_4)(Encoder, short) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 하나의 16비트 정수로 초기화합니다. ValueType 속성을 ValueTypeShort로 설정하고, NumberOfValues 속성을 1로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_5)(Encoder, short[]) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 16비트 정수 배열로 초기화합니다. ValueType 속성을 ValueTypeShort로 설정하고, NumberOfValues 속성을 배열의 요소 수로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_15)(Encoder, string) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 문자 문자열로 초기화합니다. 문자열은 EncoderParameter 객체에 저장되기 전에 널 종료 ASCII 문자열로 변환됩니다. ValueType 속성을 ValueTypeAscii로 설정하고, NumberOfValues 속성을 NULL 종료자를 포함한 ASCII 문자열 길이로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_1)(Encoder, byte, bool) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 하나의 8비트 값으로 초기화합니다. ValueType 속성을 ValueTypeUndefined 또는 ValueTypeByte로 설정하고, NumberOfValues 속성을 1로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_3)(Encoder, byte[], bool) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 바이트 배열로 초기화합니다. ValueType 속성을 ValueTypeUndefined 또는 ValueTypeByte로 설정하고, NumberOfValues 속성을 배열의 요소 수로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_6)(Encoder, int, int) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 32비트 정수 한 쌍으로 초기화합니다. 이 정수 쌍은 분수를 나타내며, 첫 번째 정수가 분자이고 두 번째 정수가 분모입니다. ValueType 속성을 ValueTypeRational로 설정하고, NumberOfValues 속성을 1로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_9)(Encoder, int[], int[]) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 32비트 정수 두 배열로 초기화합니다. 두 배열은 분수 배열을 나타냅니다. ValueType 속성을 ValueTypeRational로 설정하고, NumberOfValues 속성을 *numerator* 배열의 요소 수로 설정합니다. 이 수는 *denominator* 배열의 요소 수와 동일해야 합니다. |
+| [EncoderParameter](encoderparameter/#constructor_12)(Encoder, long, long) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 64비트 정수 한 쌍으로 초기화합니다. 이 정수 쌍은 정수 범위를 나타내며, 첫 번째 정수가 범위의 최소값이고 두 번째 정수가 최대값입니다. ValueType 속성을 ValueTypeLongRange로 설정하고, NumberOfValues 속성을 1로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_14)(Encoder, long[], long[]) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 64비트 정수 두 배열로 초기화합니다. 두 배열은 정수 범위 배열을 나타냅니다. ValueType 속성을 ValueTypeLongRange로 설정하고, NumberOfValues 속성을 *rangebegin* 배열의 요소 수로 설정합니다. 이 수는 *rangeend* 배열의 요소 수와 동일해야 합니다. |
+| [EncoderParameter](encoderparameter/#constructor_7)(Encoder, int, int, int) | `EncoderParameter` 클래스의 새 인스턴스를 지정된 Encoder 객체와 값의 개수, 값의 데이터 유형, 그리고 EncoderParameter 객체에 저장된 값에 대한 포인터를 지정하는 세 정수로 초기화합니다. |
+| [EncoderParameter](encoderparameter/#constructor_8)(Encoder, int, int, int, int) | 지정된 Encoder 객체와 네 개의 32비트 정수를 사용하여 `EncoderParameter` 클래스의 새 인스턴스를 초기화합니다. 네 개의 정수는 분수 범위를 나타냅니다. 처음 두 정수는 범위 내 가장 작은 분수를 나타내고, 나머지 두 정수는 가장 큰 분수를 나타냅니다. ValueType 속성을 ValueTypeRationalRange로 설정하고, NumberOfValues 속성을 1로 설정합니다. |
+| [EncoderParameter](encoderparameter/#constructor_10)(Encoder, int[], int[], int[], int[]) | 지정된 Encoder 객체와 네 개의 32비트 정수 배열을 사용하여 `EncoderParameter` 클래스의 새 인스턴스를 초기화합니다. 네 개의 배열은 배열 형태의 유리 범위를 나타냅니다. 유리 범위는 최소 분수값부터 최대 분수값까지의 모든 분수 집합입니다. ValueType 속성을 ValueTypeRationalRange로 설정하고, NumberOfValues 속성을 *numerator1* 배열의 요소 수로 설정합니다. 이 요소 수는 다른 세 배열의 요소 수와 동일해야 합니다. |
 
-## 속성
+## Properties
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [Encoder](../../system.drawing.imaging/encoderparameter/encoder/) { get; set; } | 가져오거나 설정합니다.Encoder 이것과 관련된 객체EncoderParameter object. Encoder object는 category 를 지정하는 GUID(Globally Unique Identifier)를 캡슐화합니다(예:Quality ,ColorDepth , 또는Compression )에 저장된 매개변수의EncoderParameter object. |
-| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues/) { get; } | 여기에 저장된 값 배열의 요소 수를 가져옵니다.EncoderParameter object. |
+| [Encoder](../../system.drawing.imaging/encoderparameter/encoder/) { get; set; } | 이 `EncoderParameter` 객체와 연결된 Encoder 객체를 가져오거나 설정합니다. Encoder 객체는 이 `EncoderParameter` 객체에 저장된 매개변수의 카테고리(예: Quality, ColorDepth, Compression)를 지정하는 전역 고유 식별자(GUID)를 포함합니다. |
+| [NumberOfValues](../../system.drawing.imaging/encoderparameter/numberofvalues/) { get; } | 이 `EncoderParameter` 객체에 저장된 값 배열의 요소 개수를 가져옵니다. |
 
-## 행동 양식
+## 메서드
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [Dispose](../../system.drawing.imaging/encoderparameter/dispose/)() | 이에서 사용하는 모든 리소스를 해제합니다.EncoderParameter object. |
+| [Dispose](../../system.drawing.imaging/encoderparameter/dispose/)() | 이 `EncoderParameter` 객체가 사용한 모든 리소스를 해제합니다. |
 
-### 또한보십시오
+### See Also
 
-* 네임스페이스 [System.Drawing.Imaging](../../system.drawing.imaging/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Imaging](../../system.drawing.imaging/)
+* assembly [Aspose.Drawing](../../)
 
 

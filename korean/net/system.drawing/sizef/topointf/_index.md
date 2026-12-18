@@ -1,28 +1,28 @@
 ---
-title: SizeF.ToPointF
-second_title: .NET API 참조용 Aspose.Drawing
-description: SizeF 방법. 변환SizeF 에 구조PointF 구조.
+title: "SizeF.ToPointF"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SizeF 메서드. SizeF 구조를 PointF 구조로 변환합니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing/sizef/topointf/
 ---
 ## SizeF.ToPointF method
 
-변환SizeF 에 구조PointF 구조.
+SizeF 구조체를 PointF 구조체로 변환합니다.
 
 ```csharp
 public PointF ToPointF()
 ```
 
-### 반환 값
+### Return Value
 
-반환PointF 구조.
+PointF 구조를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../pointf/)
 * struct [SizeF](../)
-* 네임스페이스 [System.Drawing](../../sizef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

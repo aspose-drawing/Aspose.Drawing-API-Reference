@@ -1,23 +1,23 @@
 ---
-title: Font.Size
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 재산. 이것의 전각 크기를 얻습니다.Font the 에서 지정한 단위로 측정Unit 속성.
+title: "Font.Size"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 속성. Unit 속성에서 지정한 단위로 측정된 이 Font의 em 크기를 가져옵니다."
 type: docs
 weight: 110
 url: /ko/net/system.drawing/font/size/
 ---
 ## Font.Size property
 
-이것의 전각 크기를 얻습니다.Font the 에서 지정한 단위로 측정Unit 속성.
+Unit 속성에 지정된 단위로 측정된 이 Font의 em 크기를 가져옵니다.
 
 ```csharp
 public float Size { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Graphics.FillRegion
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. Region. 의 내부를 채웁니다.
+title: "Graphics.FillRegion"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. Region의 내부를 채웁니다."
 type: docs
 weight: 550
 url: /ko/net/system.drawing/graphics/fillregion/
 ---
 ## Graphics.FillRegion method
 
-Region. 의 내부를 채웁니다.
+Region의 내부를 채웁니다.
 
 ```csharp
 public void FillRegion(Brush brush, Region region)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| brush | Brush | 채우기의 특성을 결정하는 브러시입니다. |
-| region | Region | 채울 영역을 나타내는 영역입니다. |
+| 브러시 | Brush | 채우기의 특성을 결정하는 Brush. |
+| 지역 | 지역 | 채워야 할 영역을 나타내는 Region. |
 
-### 또한보십시오
+### See Also
 
 * class [Brush](../../brush/)
 * class [Region](../../region/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

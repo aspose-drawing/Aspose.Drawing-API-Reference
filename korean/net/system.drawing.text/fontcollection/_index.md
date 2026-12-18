@@ -1,34 +1,34 @@
 ---
-title: Class FontCollection
-second_title: .NET API 참조용 Aspose.Drawing
-description: System.Drawing.Text.FontCollection 수업. 설치 및 비공개 글꼴 모음에 대한 기본 클래스를 제공합니다.
+title: "클래스 FontCollection"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "System.Drawing.Text.FontCollection 클래스. 설치된 및 개인 글꼴 컬렉션을 위한 기본 클래스를 제공합니다."
 type: docs
-weight: 1190
+weight: 1150
 url: /ko/net/system.drawing.text/fontcollection/
 ---
 ## FontCollection class
 
-설치 및 비공개 글꼴 모음에 대한 기본 클래스를 제공합니다.
+설치된 및 개인 폰트 컬렉션에 대한 기본 클래스를 제공합니다.
 
 ```csharp
 public abstract class FontCollection : IDisposable
 ```
 
-## 속성
+## Properties
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [Families](../../system.drawing.text/fontcollection/families/) { get; } | 배열을 가져옵니다.FontFamily 이것과 관련된 객체FontCollection . |
+| [Families](../../system.drawing.text/fontcollection/families/) { get; } | 이 FontCollection과 연결된 FontFamily 객체 배열을 가져옵니다. |
 
-## 행동 양식
+## 메서드
 
-| 이름 | 설명 |
+| Name | 설명 |
 | --- | --- |
-| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | 이에서 사용하는 모든 리소스를 해제합니다.FontCollection . |
+| [Dispose](../../system.drawing.text/fontcollection/dispose/)() | 이 FontCollection이 사용한 모든 리소스를 해제합니다. |
 
-### 또한보십시오
+### See Also
 
-* 네임스페이스 [System.Drawing.Text](../../system.drawing.text/)
-* 집회 [Aspose.Drawing](../../)
+* namespace [System.Drawing.Text](../../system.drawing.text/)
+* assembly [Aspose.Drawing](../../)
 
 

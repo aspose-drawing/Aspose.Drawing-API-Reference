@@ -1,27 +1,27 @@
 ---
-title: Image.Clone
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 방법. 이것의 정확한 복사본을 만듭니다.Image .
+title: "Image.Clone"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 메서드. 이 Image의 정확한 복사본을 생성합니다."
 type: docs
 weight: 180
 url: /ko/net/system.drawing/image/clone/
 ---
 ## Image.Clone method
 
-이것의 정확한 복사본을 만듭니다.Image .
+이 Image의 정확한 복사본을 생성합니다.
 
 ```csharp
 public object Clone()
 ```
 
-### 반환 값
+### Return Value
 
-그만큼Image 이 메서드는 객체로 생성하고 캐스팅합니다.
+이 메서드가 생성하는 Image를 객체로 캐스팅한 것입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,116 +1,116 @@
 ---
-title: PathGradientBrush.PathGradientBrush
-second_title: .NET API 참조용 Aspose.Drawing
-description: PathGradientBrush 건설자. 의 새 인스턴스를 초기화합니다.PathGradientBrush 지정된 포인트가 있는 클래스.
+title: "PathGradientBrush.PathGradientBrush"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PathGradientBrush 생성자. 지정된 포인트로 PathGradientBrush 클래스의 새 인스턴스를 초기화합니다"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ---
 ## PathGradientBrush(PointF[]) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`PathGradientBrush`](../) 지정된 포인트가 있는 클래스.
+지정된 포인트로 [`PathGradientBrush`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PathGradientBrush(PointF[] points)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| points | PointF[] | 배열PointF 경로의 정점을 구성하는 points 를 나타내는 구조. |
+| points | PointF[] | 경로의 정점을 구성하는 포인트를 나타내는 PointF 구조체 배열입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [PathGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(PointF[], WrapMode) {#constructor_2}
 
-의 새 인스턴스를 초기화합니다.[`PathGradientBrush`](../) 지정된 포인트와 랩 모드가 있는 클래스.
+지정된 포인트와 랩 모드로 [`PathGradientBrush`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PathGradientBrush(PointF[] points, WrapMode wrapMode)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| points | PointF[] | 배열PointF 경로의 정점을 구성하는 points 를 나타내는 구조. |
-| wrapMode | WrapMode | ㅏWrapMode 그려지는 방법을 지정하는 thisPathGradientBrush 타일입니다. |
+| points | PointF[] | 경로의 정점을 구성하는 포인트를 나타내는 PointF 구조체 배열입니다. |
+| wrapMode | WrapMode | 이 PathGradientBrush로 그린 채우기가 어떻게 타일링되는지를 지정하는 WrapMode입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../../system.drawing/pointf/)
 * enum [WrapMode](../../wrapmode/)
 * class [PathGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[]) {#constructor_3}
 
-의 새 인스턴스를 초기화합니다.[`PathGradientBrush`](../) 지정된 포인트가 있는 클래스.
+지정된 포인트로 [`PathGradientBrush`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PathGradientBrush(Point[] points)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| points | Point[] | 배열Point 경로의 정점을 구성하는 points 를 나타내는 구조. |
+| points | Point[] | 경로의 정점을 구성하는 포인트를 나타내는 Point 구조체 배열입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../../../system.drawing/point/)
 * class [PathGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(Point[], WrapMode) {#constructor_4}
 
-의 새 인스턴스를 초기화합니다.[`PathGradientBrush`](../) 지정된 포인트와 랩 모드가 있는 클래스.
+지정된 포인트와 랩 모드로 [`PathGradientBrush`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PathGradientBrush(Point[] points, WrapMode wrapMode)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| points | Point[] | 배열Point up 경로의 정점을 구성하는 점을 나타내는 구조. |
-| wrapMode | WrapMode | ㅏWrapMode 그려지는 방법을 지정하는 thisPathGradientBrush 타일입니다. |
+| points | Point[] | 경로의 정점을 구성하는 포인트를 나타내는 Point 구조체 배열입니다. |
+| wrapMode | WrapMode | 이 PathGradientBrush로 그린 채우기가 어떻게 타일링되는지를 지정하는 WrapMode입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../../../system.drawing/point/)
 * enum [WrapMode](../../wrapmode/)
 * class [PathGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## PathGradientBrush(GraphicsPath) {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`PathGradientBrush`](../) 지정된 경로가 있는 클래스.
+지정된 경로로 [`PathGradientBrush`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PathGradientBrush(GraphicsPath path)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| path | GraphicsPath | 그만큼GraphicsPath this로 채워진 영역을 정의합니다.PathGradientBrush. |
+| path | GraphicsPath | 이 PathGradientBrush가 채우는 영역을 정의하는 GraphicsPath입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsPath](../../graphicspath/)
 * class [PathGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

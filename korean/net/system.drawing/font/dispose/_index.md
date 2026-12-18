@@ -1,23 +1,23 @@
 ---
-title: Font.Dispose
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 방법. 이에서 사용하는 모든 리소스를 해제합니다.Font .
+title: "Font.Dispose"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 메서드. 이 Font이 사용한 모든 리소스를 해제합니다."
 type: docs
 weight: 190
 url: /ko/net/system.drawing/font/dispose/
 ---
 ## Font.Dispose method
 
-이에서 사용하는 모든 리소스를 해제합니다.Font .
+이 Font이 사용한 모든 리소스를 해제합니다.
 
 ```csharp
 public void Dispose()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

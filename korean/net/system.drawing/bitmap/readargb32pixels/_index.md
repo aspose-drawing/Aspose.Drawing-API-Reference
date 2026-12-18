@@ -1,27 +1,27 @@
 ---
-title: Bitmap.ReadArgb32Pixels
-second_title: .NET API 참조용 Aspose.Drawing
-description: Bitmap 방법. 지정된 배열로 ARGB32 형식의 비트맵 픽셀을 읽습니다.
+title: "Bitmap.ReadArgb32Pixels"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Bitmap 메서드. ARGB32 형식의 비트맵 픽셀을 지정된 배열에 읽어옵니다"
 type: docs
 weight: 150
 url: /ko/net/system.drawing/bitmap/readargb32pixels/
 ---
 ## Bitmap.ReadArgb32Pixels method
 
-지정된 배열로 ARGB32 형식의 비트맵 픽셀을 읽습니다.
+ARGB32 형식의 비트맵 픽셀을 주어진 배열로 읽어들입니다.
 
 ```csharp
 public void ReadArgb32Pixels(int[] pixels)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pixels | Int32[] | 비트맵 픽셀을 배치할 배열입니다. 용량이 충분해야 합니다. |
+| 픽셀 | Int32[] | 비트맵 픽셀을 저장할 배열입니다. 충분한 용량이 있어야 합니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Bitmap](../)
-* 네임스페이스 [System.Drawing](../../bitmap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

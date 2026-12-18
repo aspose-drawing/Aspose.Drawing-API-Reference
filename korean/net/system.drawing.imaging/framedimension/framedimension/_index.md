@@ -1,27 +1,27 @@
 ---
-title: FrameDimension.FrameDimension
-second_title: .NET API 참조용 Aspose.Drawing
-description: FrameDimension 건설자. 의 새 인스턴스를 초기화합니다.FrameDimension 지정된 GUID 구조를 사용하는 클래스.
+title: "FrameDimension.FrameDimension"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FrameDimension 생성자. 지정된 GUID 구조체를 사용하여 FrameDimension 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing.imaging/framedimension/framedimension/
 ---
 ## FrameDimension constructor
 
-의 새 인스턴스를 초기화합니다.[`FrameDimension`](../) 지정된 GUID 구조를 사용하는 클래스.
+지정된 GUID 구조체를 사용하여 [`FrameDimension`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public FrameDimension(Guid guid)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| guid | Guid | 이에 대한 GUID를 포함하는 GUID 구조FrameDimension 물체. |
+| guid | Guid | 이 FrameDimension 객체에 대한 GUID를 포함하는 GUID 구조체입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [FrameDimension](../)
-* 네임스페이스 [System.Drawing.Imaging](../../framedimension/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../framedimension/)
+* assembly [Aspose.Drawing](../../../)
 
 

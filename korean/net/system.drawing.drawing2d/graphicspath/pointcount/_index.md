@@ -1,27 +1,27 @@
 ---
-title: GraphicsPath.PointCount
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPath 재산. 에 있는 요소의 수를 가져옵니다.PathPoints 아니면 그PathTypes 배열.
+title: "GraphicsPath.PointCount"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPath 속성. PathPoints 또는 PathTypes 배열의 요소 개수를 가져옵니다."
 type: docs
 weight: 60
 url: /ko/net/system.drawing.drawing2d/graphicspath/pointcount/
 ---
 ## GraphicsPath.PointCount property
 
-에 있는 요소의 수를 가져옵니다.PathPoints 아니면 그PathTypes 배열.
+PathPoints 또는 PathTypes 배열의 요소 개수를 가져옵니다.
 
 ```csharp
 public int PointCount { get; }
 ```
 
-### 반환 값
+### Return Value
 
-의 요소 수를 지정하는 정수PathPoints 또는 PathTypes 정렬.
+PathPoints 또는 PathTypes 배열의 요소 개수를 지정하는 정수입니다.
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

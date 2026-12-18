@@ -1,7 +1,7 @@
 ---
-title: PrinterSettings.PrinterSettings
-second_title: .NET API 참조용 Aspose.Drawing
-description: PrinterSettings 건설자. 기본 생성자입니다.
+title: "PrinterSettings.PrinterSettings"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PrinterSettings 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.printing/printersettings/printersettings/
@@ -14,10 +14,10 @@ url: /ko/net/system.drawing.printing/printersettings/printersettings/
 public PrinterSettings()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [PrinterSettings](../)
-* 네임스페이스 [System.Drawing.Printing](../../printersettings/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

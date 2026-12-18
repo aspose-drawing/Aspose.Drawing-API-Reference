@@ -1,32 +1,32 @@
 ---
-title: SizeF.op_Division
-second_title: .NET API 참조용 Aspose.Drawing
-description: SizeF 방법. 나누기SizeF 에 의해Single 생산SizeF .
+title: "SizeF.op_Division"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SizeF 메서드. Single으로 SizeF를 나누어 SizeF를 생성합니다."
 type: docs
 weight: 140
 url: /ko/net/system.drawing/sizef/op_division/
 ---
 ## SizeF Division operator
 
-나누기[`SizeF`](../) 에 의해Single 생산[`SizeF`](../) .
+Single으로 [`SizeF`](../)를 나누어 [`SizeF`](../)를 생성합니다.
 
 ```csharp
 public static SizeF operator /(SizeF left, float right)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| left | SizeF | 유형의 배당금[`SizeF`](../). |
-| right | Single | 유형의 제수Int32. |
+| left | SizeF | `[`SizeF`](../)` 유형의 피제수. |
+| 오른쪽 | Single | Int32 유형의 제수입니다. |
 
-### 반환 값
+### Return Value
 
-유형의 결과[`SizeF`](../).
+`[`SizeF`](../)` 유형의 결과.
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../)
-* 네임스페이스 [System.Drawing](../../sizef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../sizef/)
+* assembly [Aspose.Drawing](../../../)
 
 

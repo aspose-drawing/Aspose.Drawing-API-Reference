@@ -1,56 +1,56 @@
 ---
-title: Image.FromStream
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 방법. 생성Image지정된 데이터 스트림에서.
+title: "Image.FromStream"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 메서드. 지정된 데이터 스트림에서 Image를 생성합니다."
 type: docs
 weight: 30
 url: /ko/net/system.drawing/image/fromstream/
 ---
 ## FromStream(Stream) {#fromstream}
 
-생성Image지정된 데이터 스트림에서.
+지정된 데이터 스트림에서 Image를 생성합니다.
 
 ```csharp
 public static Image FromStream(Stream stream)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| stream | Stream | ㅏStream 이것에 대한 데이터를 포함하는Image. |
+| stream | Stream | 이 Image의 데이터를 포함하는 Stream입니다. |
 
-### 반환 값
+### Return Value
 
-그만큼Image 이 방법은 생성합니다.
+이 메서드가 생성하는 Image입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## FromStream(Stream, bool) {#fromstream_1}
 
-생성Image 지정된 데이터 스트림에서 선택적으로 해당 스트림의 embedded 색상 관리 정보를 사용합니다.
+지정된 데이터 스트림에서 Image를 생성하며, 필요에 따라 해당 스트림에 포함된 색상 관리 정보를 사용할 수 있습니다.
 
 ```csharp
 public static Image FromStream(Stream stream, bool useEmbeddedColorManagement)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| stream | Stream | ㅏStream 이것에 대한 데이터를 포함하는Image. |
-| useEmbeddedColorManagement | Boolean | 데이터 스트림에 포함된 색상 관리 정보를 사용하려면 true이고, 그렇지 않으면 false입니다. |
+| stream | Stream | 이 Image의 데이터를 포함하는 Stream입니다. |
+| useEmbeddedColorManagement | Boolean | 데이터 스트림에 포함된 색 관리 정보를 사용하려면 true; 그렇지 않으면 false. |
 
-### 반환 값
+### Return Value
 
-그만큼Image 이 방법은 생성합니다.
+이 메서드가 생성하는 Image입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

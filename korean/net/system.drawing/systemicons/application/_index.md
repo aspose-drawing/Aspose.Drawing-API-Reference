@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Application
-second_title: .NET API 참조용 Aspose.Drawing
-description: SystemIcons 재산. 가져오기Icon 기본 응용 프로그램 아이콘을 포함하는 개체WIN32 IDI_APPLICATION.
+title: "SystemIcons.Application"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SystemIcons 속성. 기본 애플리케이션 아이콘 WIN32 IDI_APPLICATION을 포함하는 Icon 객체를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/systemicons/application/
 ---
 ## SystemIcons.Application property
 
-가져오기Icon 기본 응용 프로그램 아이콘을 포함하는 개체(WIN32: IDI_APPLICATION).
+기본 애플리케이션 아이콘을 포함하는 Icon 객체를 가져옵니다 (WIN32: IDI_APPLICATION).
 
 ```csharp
 public static Icon Application { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-안Icon기본 응용 프로그램 아이콘을 포함하는 개체입니다.
+기본 애플리케이션 아이콘을 포함하는 Icon 객체.
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 네임스페이스 [System.Drawing](../../systemicons/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

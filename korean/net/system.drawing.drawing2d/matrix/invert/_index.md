@@ -1,23 +1,23 @@
 ---
-title: Matrix.Invert
-second_title: .NET API 참조용 Aspose.Drawing
-description: Matrix 방법. 반전할 수 있는 경우 이 매트릭스를 반전시킵니다.
+title: "Matrix.Invert"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Matrix 메서드. 이 Matrix가 역행 가능하면 역행시킵니다."
 type: docs
 weight: 90
 url: /ko/net/system.drawing.drawing2d/matrix/invert/
 ---
 ## Matrix.Invert method
 
-반전할 수 있는 경우 이 매트릭스를 반전시킵니다.
+이 Matrix가 역행 가능하면 역전시킵니다.
 
 ```csharp
 public void Invert()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../matrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: Size.op_Subtraction
-second_title: .NET API 참조용 Aspose.Drawing
-description: Size 방법. 너비와 높이를 뺍니다.Size 다른 너비와 높이의 구조Size 구조.
+title: "Size.op_Subtraction"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Size 메서드. 하나의 Size 구조의 너비와 높이를 다른 Size 구조의 너비와 높이에서 빼습니다."
 type: docs
 weight: 210
 url: /ko/net/system.drawing/size/op_subtraction/
 ---
 ## Size Subtraction operator
 
-너비와 높이를 뺍니다.Size 다른 너비와 높이의 구조Size 구조.
+한 Size 구조체의 너비와 높이를 다른 Size 구조체의 너비와 높이에서 빼습니다.
 
 ```csharp
 public static Size operator -(Size sz1, Size sz2)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| sz1 | Size | 그만큼Size 빼기 연산자의 왼쪽에 있는 구조입니다. |
-| sz2 | Size | 그만큼Size 빼기 연산자의 오른쪽에 있는 구조입니다. |
+| sz1 | Size | 뺄셈 연산자 왼쪽에 있는 Size 구조. |
+| sz2 | Size | 뺄셈 연산자 오른쪽에 있는 Size 구조. |
 
-### 반환 값
+### Return Value
 
-ㅏSize 빼기 연산의 결과인 구조입니다.
+뺄셈 연산의 결과인 Size 구조.
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../)
-* 네임스페이스 [System.Drawing](../../size/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

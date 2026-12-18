@@ -1,27 +1,27 @@
 ---
-title: Font.IsSystemFont
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 재산. 글꼴이 의 구성원인지 여부를 나타내는 값을 가져옵니다.SystemFonts .
+title: "Font.IsSystemFont"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 속성. 이 폰트가 SystemFonts에 속하는지 여부를 나타내는 값을 가져옵니다"
 type: docs
 weight: 70
 url: /ko/net/system.drawing/font/issystemfont/
 ---
 ## Font.IsSystemFont property
 
-글꼴이 의 구성원인지 여부를 나타내는 값을 가져옵니다.SystemFonts .
+글꼴이 SystemFonts의 멤버인지 여부를 나타내는 값을 가져옵니다.
 
 ```csharp
 public bool IsSystemFont { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-`진실` 글꼴이SystemFonts ; 그렇지 않으면,`거짓` .
+`true`는 폰트가 SystemFonts에 속할 경우이며, 그렇지 않으면 `false`입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

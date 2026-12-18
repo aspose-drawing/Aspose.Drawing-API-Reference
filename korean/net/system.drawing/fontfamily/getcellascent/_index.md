@@ -1,32 +1,32 @@
 ---
-title: FontFamily.GetCellAscent
-second_title: .NET API 참조용 Aspose.Drawing
-description: FontFamily 방법. 디자인 단위의 셀 상승을 반환합니다.FontFamily 지정된 style.
+title: "FontFamily.GetCellAscent"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FontFamily 메서드. 지정된 스타일의 FontFamily에 대한 디자인 단위의 셀 상승값을 반환합니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing/fontfamily/getcellascent/
 ---
 ## FontFamily.GetCellAscent method
 
-디자인 단위의 셀 상승을 반환합니다.FontFamily 지정된 style.
+지정된 스타일의 FontFamily에 대한 셀 상승값을 디자인 단위로 반환합니다.
 
 ```csharp
 public int GetCellAscent(FontStyle style)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| style | FontStyle | ㅏFontStyle글꼴에 대한 스타일 정보를 포함합니다. |
+| style | FontStyle | 글꼴에 대한 스타일 정보를 포함하는 FontStyle. |
 
-### 반환 값
+### Return Value
 
-이에 대한 셀 상승FontFamily 지정된 것을 사용하는FontStyle.
+지정된 FontStyle을 사용하는 이 FontFamily의 셀 상승값.
 
-### 또한보십시오
+### See Also
 
 * enum [FontStyle](../../fontstyle/)
 * class [FontFamily](../)
-* 네임스페이스 [System.Drawing](../../fontfamily/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

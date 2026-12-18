@@ -1,33 +1,33 @@
 ---
-title: Image.Flags
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 재산. 다음의 비트 조합을 나타내는 정수를 가져옵니다.ImageFlags 이 이미지에 대해.
+title: "Image.Flags"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 속성. 이 Image에 대한 ImageFlags의 비트 조합을 나타내는 정수를 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing/image/flags/
 ---
 ## Image.Flags property
 
-다음의 비트 조합을 나타내는 정수를 가져옵니다.[`ImageFlags`](../../../system.drawing.imaging/imageflags/) 이 이미지에 대해.
+이 Image에 대한 [`ImageFlags`](../../../system.drawing.imaging/imageflags/)의 비트 조합을 나타내는 정수를 가져옵니다.
 
 ```csharp
 public int Flags { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-이 메서드에서 반환된 정수 값은[`ImageFlags`](../../../system.drawing.imaging/imageflags/) .
+이 메서드가 반환하는 정수 값은 [`ImageFlags`](../../../system.drawing.imaging/imageflags/)의 합에 해당합니다.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| NotImplementedException | 기능이 아직 구현되지 않았습니다. |
+| NotImplementedException | 이 기능은 아직 구현되지 않았습니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

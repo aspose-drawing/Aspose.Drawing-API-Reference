@@ -1,23 +1,23 @@
 ---
-title: Image.Image
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 건설자. 의 새 인스턴스를 초기화합니다.Image 클래스.
+title: "Image.Image"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 생성자. Image 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing/image/image/
 ---
 ## Image constructor
 
-의 새 인스턴스를 초기화합니다.[`Image`](../) 클래스.
+`[`Image`](../)` 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Image()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

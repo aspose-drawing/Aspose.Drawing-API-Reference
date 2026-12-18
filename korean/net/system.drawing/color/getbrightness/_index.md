@@ -1,27 +1,27 @@
 ---
-title: Color.GetBrightness
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 방법. 이에 대한 HSBhuesaturationbrightness 밝기 값을 가져옵니다.Color 구조.
+title: "Color.GetBrightness"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 메서드. 이 Color 구조체에 대한 색조-채도-밝기(HSB) 밝기 값을 가져옵니다"
 type: docs
 weight: 1560
 url: /ko/net/system.drawing/color/getbrightness/
 ---
 ## Color.GetBrightness method
 
-이에 대한 HSB(hue-saturation-brightness) 밝기 값을 가져옵니다.Color 구조.
+이 Color 구조체에 대한 색조-채도-명도(HSB) 밝기 값을 가져옵니다.
 
 ```csharp
 public float GetBrightness()
 ```
 
-### 반환 값
+### Return Value
 
-이것의 밝기Color . 밝기 범위는 0.0에서 1.0까지이며, 여기서 0.0은 검은색을 나타내고 1.0은 흰색을 나타냅니다.
+이 Color의 밝기. 밝기는 0.0부터 1.0까지이며, 0.0은 검은색을, 1.0은 흰색을 나타냅니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

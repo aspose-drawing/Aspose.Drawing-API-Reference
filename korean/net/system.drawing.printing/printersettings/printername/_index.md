@@ -1,7 +1,7 @@
 ---
-title: PrinterSettings.PrinterName
-second_title: .NET API 참조용 Aspose.Drawing
-description: PrinterSettings 재산. 사용할 프린터의 이름을 가져오거나 설정합니다.
+title: "PrinterSettings.PrinterName"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PrinterSettings 속성. 사용할 프린터의 이름을 가져오거나 설정합니다"
 type: docs
 weight: 20
 url: /ko/net/system.drawing.printing/printersettings/printername/
@@ -14,14 +14,14 @@ url: /ko/net/system.drawing.printing/printersettings/printername/
 public string PrinterName { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-사용할 프린터 이름입니다.
+사용할 프린터의 이름.
 
-### 또한보십시오
+### See Also
 
 * class [PrinterSettings](../)
-* 네임스페이스 [System.Drawing.Printing](../../printersettings/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printersettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

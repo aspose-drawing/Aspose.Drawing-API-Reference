@@ -1,28 +1,28 @@
 ---
-title: Bitmap.UnlockBits
-second_title: .NET API 참조용 Aspose.Drawing
-description: Bitmap 방법. 이것을 잠금 해제합니다.Bitmap 시스템 메모리에서.
+title: "Bitmap.UnlockBits"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Bitmap method. 시스템 메모리에서 이 비트맵의 잠금을 해제합니다."
 type: docs
 weight: 210
 url: /ko/net/system.drawing/bitmap/unlockbits/
 ---
 ## Bitmap.UnlockBits method
 
-이것을 잠금 해제합니다.Bitmap 시스템 메모리에서.
+시스템 메모리에서 이 Bitmap의 잠금을 해제합니다.
 
 ```csharp
 public void UnlockBits(BitmapData bitmapData)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| bitmapData | BitmapData | ㅏBitmapData 잠금 작업에 대한 정보를 지정합니다. |
+| bitmapData | BitmapData | 잠금 작업에 대한 정보를 지정하는 BitmapData입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [BitmapData](../../../system.drawing.imaging/bitmapdata/)
 * class [Bitmap](../)
-* 네임스페이스 [System.Drawing](../../bitmap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

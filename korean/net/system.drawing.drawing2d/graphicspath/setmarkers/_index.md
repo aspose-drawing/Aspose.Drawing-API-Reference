@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.SetMarkers
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPath 방법. 이것에 마커를 설정합니다.GraphicsPath .
+title: "GraphicsPath.SetMarkers"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPath 메서드. 이 GraphicsPath에 마커를 설정합니다."
 type: docs
 weight: 320
 url: /ko/net/system.drawing.drawing2d/graphicspath/setmarkers/
 ---
 ## GraphicsPath.SetMarkers method
 
-이것에 마커를 설정합니다.[`GraphicsPath`](../) .
+이 [`GraphicsPath`](../)에 마커를 설정합니다.
 
 ```csharp
 public void SetMarkers()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PrintPageEventArgs.PageSettings
-second_title: .NET API 참조용 Aspose.Drawing
-description: PrintPageEventArgs 재산. 현재 페이지에 대한 페이지 설정을 가져옵니다.
+title: "PrintPageEventArgs.PageSettings"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PrintPageEventArgs 속성. 현재 페이지의 페이지 설정을 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing.printing/printpageeventargs/pagesettings/
@@ -14,15 +14,15 @@ url: /ko/net/system.drawing.printing/printpageeventargs/pagesettings/
 public PageSettings PageSettings { get; }
 ```
 
-### 반환 값
+### Return Value
 
-현재 페이지의 페이지 설정입니다.
+현재 페이지의 페이지 설정.
 
-### 또한보십시오
+### See Also
 
 * class [PageSettings](../../pagesettings/)
 * class [PrintPageEventArgs](../)
-* 네임스페이스 [System.Drawing.Printing](../../printpageeventargs/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printpageeventargs/)
+* assembly [Aspose.Drawing](../../../)
 
 

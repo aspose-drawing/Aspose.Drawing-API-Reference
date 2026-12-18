@@ -1,32 +1,32 @@
 ---
-title: ColorMatrix.Item
-second_title: .NET API 참조용 Aspose.Drawing
-description: ColorMatrix 재산. 파일의 지정된 행과 열에 있는 요소를 가져오거나 설정합니다.ColorMatrix .
+title: "ColorMatrix.Item"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ColorMatrix 속성. ColorMatrix에서 지정된 행과 열에 있는 요소를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing.imaging/colormatrix/item/
 ---
 ## ColorMatrix indexer
 
-파일의 지정된 행과 열에 있는 요소를 가져오거나 설정합니다.ColorMatrix .
+ColorMatrix에서 지정된 행과 열에 있는 요소를 가져오거나 설정합니다.
 
 ```csharp
 public float this[int row, int column] { get; set; }
 ```
 
-| 모수 | 설명 |
+| Parameter | 설명 |
 | --- | --- |
-| row | 요소의 행입니다. |
-| column | 요소의 열입니다. |
+| 행 | 요소의 행. |
+| 열 | 요소의 열. |
 
-### 반환 값
+### Return Value
 
-지정된 행과 열에 있는 요소입니다.
+지정된 행과 열에 있는 요소.
 
-### 또한보십시오
+### See Also
 
 * class [ColorMatrix](../)
-* 네임스페이스 [System.Drawing.Imaging](../../colormatrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

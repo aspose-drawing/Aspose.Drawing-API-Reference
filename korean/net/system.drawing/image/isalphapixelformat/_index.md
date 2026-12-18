@@ -1,32 +1,32 @@
 ---
-title: Image.IsAlphaPixelFormat
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 방법. 이 픽셀 형식이Image 알파 정보를 포함합니다.
+title: "Image.IsAlphaPixelFormat"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 메서드. 이 Image의 픽셀 형식에 알파 정보가 포함되어 있는지 여부를 나타내는 값을 반환합니다."
 type: docs
 weight: 320
 url: /ko/net/system.drawing/image/isalphapixelformat/
 ---
 ## Image.IsAlphaPixelFormat method
 
-이 픽셀 형식이Image 알파 정보를 포함합니다.
+이 Image의 픽셀 형식에 알파 정보가 포함되어 있는지 여부를 나타내는 값을 반환합니다.
 
 ```csharp
 public static bool IsAlphaPixelFormat(PixelFormat pixfmt)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pixfmt | PixelFormat | 그만큼PixelFormat 테스트합니다. |
+| pixfmt | PixelFormat | 테스트할 PixelFormat입니다. |
 
-### 반환 값
+### Return Value
 
-참이면*pixfmt* 알파 정보를 포함합니다. 그렇지 않으면 거짓입니다.
+*pixfmt*에 알파 정보가 포함되어 있으면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### See Also
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

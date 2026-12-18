@@ -1,27 +1,27 @@
 ---
-title: Point.GetHashCode
-second_title: .NET API 참조용 Aspose.Drawing
-description: Point 방법. 이에 대한 해시 코드를 반환합니다.Point .
+title: "Point.GetHashCode"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Point 메서드. 이 Point에 대한 해시 코드를 반환합니다."
 type: docs
 weight: 120
 url: /ko/net/system.drawing/point/gethashcode/
 ---
 ## Point.GetHashCode method
 
-이에 대한 해시 코드를 반환합니다.Point .
+이 Point에 대한 해시 코드를 반환합니다.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### 반환 값
+### Return Value
 
-이에 대한 해시 값을 지정하는 정수 값Point .
+이 Point에 대한 해시 값을 지정하는 정수 값입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

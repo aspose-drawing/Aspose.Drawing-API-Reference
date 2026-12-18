@@ -1,23 +1,23 @@
 ---
-title: Matrix.Reset
-second_title: .NET API 참조용 Aspose.Drawing
-description: Matrix 방법. 이것을 재설정합니다.Matrix 항등 행렬의 요소를 갖기 위해.
+title: "Matrix.Reset"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Matrix 메서드. 이 Matrix를 단위 행렬의 요소로 재설정합니다."
 type: docs
 weight: 110
 url: /ko/net/system.drawing.drawing2d/matrix/reset/
 ---
 ## Matrix.Reset method
 
-이것을 재설정합니다.Matrix 항등 행렬의 요소를 갖기 위해.
+이 Matrix를 단위 행렬의 요소를 갖도록 재설정합니다.
 
 ```csharp
 public void Reset()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../matrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

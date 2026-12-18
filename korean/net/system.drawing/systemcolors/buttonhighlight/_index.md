@@ -1,24 +1,24 @@
 ---
-title: SystemColors.ButtonHighlight
-second_title: .NET API 참조용 Aspose.Drawing
-description: SystemColors 재산. 가져옵니다Color 3차원 요소의 강조 색상인 구조입니다.
+title: "SystemColors.ButtonHighlight"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SystemColors 속성. Color 구조체를 가져오며, 이는 3D 요소의 강조 색상입니다."
 type: docs
 weight: 60
 url: /ko/net/system.drawing/systemcolors/buttonhighlight/
 ---
 ## SystemColors.ButtonHighlight property
 
-가져옵니다Color 3차원 요소의 강조 색상인 구조입니다.
+3D 요소의 강조 색상을 나타내는 Color 구조체를 가져옵니다.
 
 ```csharp
 public static Color ButtonHighlight { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../../color/)
 * class [SystemColors](../)
-* 네임스페이스 [System.Drawing](../../systemcolors/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemcolors/)
+* assembly [Aspose.Drawing](../../../)
 
 

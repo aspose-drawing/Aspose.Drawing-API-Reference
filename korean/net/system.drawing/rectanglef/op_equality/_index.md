@@ -1,32 +1,32 @@
 ---
-title: RectangleF.op_Equality
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 방법. 두RectangleF 구조는 위치와 크기가 동일합니다.
+title: "RectangleF.op_Equality"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 메서드. 두 RectangleF 구조가 동일한 위치와 크기를 갖는지 테스트합니다."
 type: docs
 weight: 240
 url: /ko/net/system.drawing/rectanglef/op_equality/
 ---
 ## RectangleF Equality operator
 
-두RectangleF 구조는 위치와 크기가 동일합니다.
+두 RectangleF 구조가 동일한 위치와 크기를 가지고 있는지 테스트합니다.
 
 ```csharp
 public static bool operator ==(RectangleF left, RectangleF right)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| left | RectangleF | 그만큼RectangleF 항등 연산자의 왼쪽에 있는 구조입니다. |
-| right | RectangleF | 그만큼RectangleF 항등 연산자 오른쪽에 있는 구조입니다. |
+| 왼쪽 | RectangleF | 동등 연산자 왼쪽에 있는 RectangleF 구조. |
+| 오른쪽 | RectangleF | 동등 연산자 오른쪽에 있는 RectangleF 구조. |
 
-### 반환 값
+### Return Value
 
-이 연산자는 두 항목이 지정된 경우 true를 반환합니다.RectangleF 구조에는 equal 가 있습니다.X ,Y ,Width , 및Height 속성.
+두 지정된 RectangleF 구조가 X, Y, Width, Height 속성이 동일하면 이 연산자는 true를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: ImageAttributes.Clone
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageAttributes 방법. 이것의 정확한 복사본을 만듭니다.ImageAttributes object.
+title: "ImageAttributes.Clone"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageAttributes 메서드. 이 ImageAttributes 객체의 정확한 복사본을 생성합니다."
 type: docs
 weight: 110
 url: /ko/net/system.drawing.imaging/imageattributes/clone/
 ---
 ## ImageAttributes.Clone method
 
-이것의 정확한 복사본을 만듭니다.ImageAttributes object.
+이 ImageAttributes 객체의 정확한 복사본을 생성합니다.
 
 ```csharp
 public object Clone()
 ```
 
-### 반환 값
+### Return Value
 
-그만큼ImageAttributes 이 클래스가 생성하는 개체를 개체로 캐스팅합니다.
+이 클래스가 생성하는 ImageAttributes 객체를 object로 캐스팅한 것입니다.
 
-### 또한보십시오
+### See Also
 
 * class [ImageAttributes](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageattributes/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

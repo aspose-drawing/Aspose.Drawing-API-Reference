@@ -1,32 +1,32 @@
 ---
-title: Graphics.FromImage
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 지정된 이미지에서 새 그래픽을 만듭니다.
+title: "Graphics.FromImage"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 지정된 Image에서 새로운 Graphics를 생성합니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/graphics/fromimage/
 ---
 ## Graphics.FromImage method
 
-지정된 이미지에서 새 그래픽을 만듭니다.
+지정된 Image에서 새 Graphics를 생성합니다.
 
 ```csharp
 public static Graphics FromImage(Image image)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| image | Image | 새 Graphics를 만들 이미지입니다. |
+| 이미지 | Image | 새로운 Graphics를 생성할 Image. |
 
-### 반환 값
+### Return Value
 
-지정된 Image의 새 Graphics입니다.
+지정된 Image에 대한 새로운 Graphics.
 
-### 또한보십시오
+### See Also
 
 * class [Image](../../image/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

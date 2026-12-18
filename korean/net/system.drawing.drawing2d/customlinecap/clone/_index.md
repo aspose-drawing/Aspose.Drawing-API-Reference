@@ -1,27 +1,27 @@
 ---
-title: CustomLineCap.Clone
-second_title: .NET API 참조용 Aspose.Drawing
-description: CustomLineCap 방법. 이것의 정확한 복사본을 만듭니다.CustomLineCap .
+title: "CustomLineCap.Clone"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "CustomLineCap 메서드. 이 CustomLineCap의 정확한 복사본을 생성합니다."
 type: docs
 weight: 60
 url: /ko/net/system.drawing.drawing2d/customlinecap/clone/
 ---
 ## CustomLineCap.Clone method
 
-이것의 정확한 복사본을 만듭니다.CustomLineCap .
+이 CustomLineCap의 정확한 복사본을 생성합니다.
 
 ```csharp
 public object Clone()
 ```
 
-### 반환 값
+### Return Value
 
-그만큼CustomLineCap 이 메서드는 객체로 생성하고 캐스팅합니다.
+이 메서드가 생성하는 CustomLineCap을 객체로 캐스팅한 것입니다.
 
-### 또한보십시오
+### See Also
 
 * class [CustomLineCap](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../customlinecap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../customlinecap/)
+* assembly [Aspose.Drawing](../../../)
 
 

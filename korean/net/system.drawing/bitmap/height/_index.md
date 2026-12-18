@@ -1,23 +1,23 @@
 ---
-title: Bitmap.Height
-second_title: .NET API 참조용 Aspose.Drawing
-description: Bitmap 재산. 이 비트맵의 높이픽셀를 가져옵니다.
+title: "Bitmap.Height"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Bitmap 속성. 이 Bitmap의 픽셀 단위 높이를 가져옵니다"
 type: docs
 weight: 30
 url: /ko/net/system.drawing/bitmap/height/
 ---
 ## Bitmap.Height property
 
-이 비트맵의 높이(픽셀)를 가져옵니다.
+이 Bitmap의 높이(픽셀)를 가져옵니다.
 
 ```csharp
 public override int Height { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Bitmap](../)
-* 네임스페이스 [System.Drawing](../../bitmap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

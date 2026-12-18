@@ -1,32 +1,32 @@
 ---
-title: Rectangle.Union
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 방법. 가져오기Rectangle 2개의 합집합을 포함하는 구조체Rectangle 구조.
+title: "Rectangle.Union"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 메서드. 두 Rectangle 구조의 합집합을 포함하는 Rectangle 구조를 가져옵니다"
 type: docs
 weight: 90
 url: /ko/net/system.drawing/rectangle/union/
 ---
 ## Rectangle.Union method
 
-가져오기Rectangle 2개의 합집합을 포함하는 구조체Rectangle 구조.
+두 개의 Rectangle 구조의 합집합을 포함하는 Rectangle 구조를 가져옵니다.
 
 ```csharp
 public static Rectangle Union(Rectangle a, Rectangle b)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| a | Rectangle | 합집합할 첫 번째 사각형입니다. |
-| b | Rectangle | 결합할 두 번째 직사각형. |
+| a | Rectangle | 합집합에 사용할 첫 번째 Rectangle. |
+| b | Rectangle | 합집합에 사용할 두 번째 Rectangle. |
 
-### 반환 값
+### Return Value
 
-ARectangle 둘의 합집합을 제한하는 구조[`Rectangle`](../) 구조.
+두 [`Rectangle`](../) 구조의 합집합을 둘러싸는 Rectangle 구조.
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

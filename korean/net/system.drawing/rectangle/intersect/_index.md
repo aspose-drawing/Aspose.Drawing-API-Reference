@@ -1,52 +1,52 @@
 ---
-title: Rectangle.Intersect
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 방법. 세 번째 반환Rectangle 두 개의 다른 교차점 를 나타내는 구조Rectangle 구조. 교차가 없으면 빈Rectangle 반환됩니다.
+title: "Rectangle.Intersect"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 메서드. 두 개의 다른 Rectangle 구조의 교차점을 나타내는 세 번째 Rectangle 구조를 반환합니다. 교차점이 없으면 빈 Rectangle이 반환됩니다."
 type: docs
 weight: 60
 url: /ko/net/system.drawing/rectangle/intersect/
 ---
 ## Intersect(Rectangle, Rectangle)
 
-세 번째 반환Rectangle 두 개의 다른 교차점 를 나타내는 구조Rectangle 구조. 교차가 없으면 빈Rectangle 반환됩니다.
+두 개의 다른 Rectangle 구조의 교차점을 나타내는 세 번째 Rectangle 구조를 반환합니다. 교차점이 없으면 빈 Rectangle이 반환됩니다.
 
 ```csharp
 public static Rectangle Intersect(Rectangle a, Rectangle b)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| a | Rectangle | 교차할 첫 번째 직사각형. |
-| b | Rectangle | 교차할 두 번째 직사각형. |
+| a | Rectangle | 첫 번째 교차 사각형. |
+| b | Rectangle | 두 번째 교차 사각형. |
 
-### 반환 값
+### Return Value
 
-ㅏRectangle 의 교차점을 나타내는*a* 그리고*b*.
+*a*와 *b*의 교차점을 나타내는 Rectangle입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Intersect(Rectangle)
 
-이것을 대체합니다.Rectangle 자체와 지정된 교차로Rectangle .
+이 Rectangle를 자체와 지정된 Rectangle의 교차점으로 교체합니다.
 
 ```csharp
 public void Intersect(Rectangle rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | Rectangle | 그만큼Rectangle 교차하는 것. |
+| rect | Rectangle | 교차할 Rectangle입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

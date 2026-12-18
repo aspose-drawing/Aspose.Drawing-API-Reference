@@ -1,24 +1,24 @@
 ---
-title: Pen.Brush
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pen 재산. 이 속성을 결정하는 Brush를 가져오거나 설정합니다.Pen .
+title: "Pen.Brush"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pen 속성. 이 Pen의 속성을 결정하는 Brush를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/system.drawing/pen/brush/
 ---
 ## Pen.Brush property
 
-이 속성을 결정하는 Brush를 가져오거나 설정합니다.Pen .
+이 펜의 속성을 결정하는 브러시를 가져오거나 설정합니다.
 
 ```csharp
 public Brush Brush { get; set; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Brush](../../brush/)
 * class [Pen](../)
-* 네임스페이스 [System.Drawing](../../pen/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

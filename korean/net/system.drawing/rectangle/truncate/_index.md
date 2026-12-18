@@ -1,32 +1,32 @@
 ---
-title: Rectangle.Truncate
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 방법. 지정된RectangleF 에게Rectangle 잘라서RectangleF 값.
+title: "Rectangle.Truncate"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 메서드. 지정된 RectangleF 값을 잘라내어 Rectangle로 변환합니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing/rectangle/truncate/
 ---
 ## Rectangle.Truncate method
 
-지정된RectangleF ~에게Rectangle 잘라서RectangleF 값.
+지정된 RectangleF를 Rectangle로 변환합니다. 이때 RectangleF 값들을 잘라내어 정수값으로 만듭니다.
 
 ```csharp
 public static Rectangle Truncate(RectangleF value)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| value | RectangleF | 그만큼RectangleF 전환할 수 있습니다. |
+| 값 | RectangleF | 변환될 RectangleF. |
 
-### 반환 값
+### Return Value
 
-잘린 값Rectangle .
+잘라낸 Rectangle 값입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../rectanglef/)
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

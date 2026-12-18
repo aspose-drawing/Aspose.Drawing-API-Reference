@@ -1,28 +1,28 @@
 ---
-title: SystemIcons.Question
-second_title: .NET API 참조용 Aspose.Drawing
-description: SystemIcons 재산. 가져오기Icon 시스템 질문 아이콘이 포함된 개체WIN32 IDI_QUESTION.
+title: "SystemIcons.Question"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "SystemIcons 속성. 시스템 질문 아이콘 WIN32 IDI_QUESTION를 포함하는 Icon 객체를 가져옵니다"
 type: docs
 weight: 80
 url: /ko/net/system.drawing/systemicons/question/
 ---
 ## SystemIcons.Question property
 
-가져오기Icon 시스템 질문 아이콘이 포함된 개체(WIN32: IDI_QUESTION).
+시스템 질문 아이콘을 포함하는 Icon 객체를 가져옵니다 (WIN32: IDI_QUESTION).
 
 ```csharp
 public static Icon Question { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-안Icon시스템 질문 아이콘이 포함된 개체.
+시스템 질문 아이콘을 포함하는 Icon 객체입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../../icon/)
 * class [SystemIcons](../)
-* 네임스페이스 [System.Drawing](../../systemicons/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../systemicons/)
+* assembly [Aspose.Drawing](../../../)
 
 

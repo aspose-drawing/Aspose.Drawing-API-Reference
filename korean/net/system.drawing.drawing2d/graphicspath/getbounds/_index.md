@@ -1,82 +1,82 @@
 ---
-title: GraphicsPath.GetBounds
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPath 방법. 이것을 경계하는 사각형을 반환합니다.GraphicsPath .
+title: "GraphicsPath.GetBounds"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPath 메서드. 이 GraphicsPath를 둘러싸는 사각형을 반환합니다."
 type: docs
 weight: 260
 url: /ko/net/system.drawing.drawing2d/graphicspath/getbounds/
 ---
 ## GetBounds() {#getbounds}
 
-이것을 경계하는 사각형을 반환합니다.GraphicsPath .
+이 GraphicsPath를 둘러싼 사각형을 반환합니다.
 
 ```csharp
 public RectangleF GetBounds()
 ```
 
-### 반환 값
+### Return Value
 
-ㅏRectangleF bounds this 인 직사각형을 나타냅니다.GraphicsPath.
+이 GraphicsPath를 둘러싸는 사각형을 나타내는 RectangleF입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetBounds(Matrix) {#getbounds_1}
 
-이것을 경계하는 사각형을 반환합니다.GraphicsPath 이 경로가 지정된 경로에 의해 변환될 때Matrix .
+지정된 매트릭스로 이 경로가 변환될 때 이 GraphicsPath를 둘러싼 사각형을 반환합니다.
 
 ```csharp
 public RectangleF GetBounds(Matrix matrix)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | 그만큼Matrix 경계 사각형이 계산되기 전에 이 경로에 적용할 transformation 를 지정합니다. 이 경로는 영구적으로 변환되지 않습니다. 변환은 경계 사각형을 계산하는 process 동안에만 사용됩니다. |
+| matrix | Matrix | 경계 사각형이 계산되기 전에 이 경로에 적용될 변환을 지정하는 Matrix입니다. 이 경로는 영구적으로 변환되지 않으며, 변환은 경계 사각형을 계산하는 과정에서만 사용됩니다. |
 
-### 반환 값
+### Return Value
 
-ㅏRectangleF bounds this 인 직사각형을 나타냅니다.GraphicsPath.
+이 GraphicsPath를 둘러싸는 사각형을 나타내는 RectangleF입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [Matrix](../../matrix/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## GetBounds(Matrix, Pen) {#getbounds_2}
 
-이것을 경계하는 사각형을 반환합니다.GraphicsPath 현재 경로가 지정된 경로에 의해 변환된 경우Matrix 그리고 지정된Pen .
+지정된 매트릭스로 현재 경로가 변환되고 지정된 펜으로 그려질 때 이 GraphicsPath를 둘러싼 사각형을 반환합니다.
 
 ```csharp
 public RectangleF GetBounds(Matrix matrix, Pen pen)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | 그만큼Matrix 경계 사각형이 계산되기 전에 이 path 에 적용할 변환을 지정합니다. 이 경로는 영구적으로 변환되지 않습니다. 변환은 경계 사각형을 계산하는 동안에만 사용됩니다. |
-| pen | Pen | 그만큼Pen 를 그리는 것으로GraphicsPath. |
+| matrix | Matrix | 경계 사각형이 계산되기 전에 이 경로에 적용될 변환을 지정하는 Matrix입니다. 이 경로는 영구적으로 변환되지 않으며, 변환은 경계 사각형을 계산하는 과정에서만 사용됩니다. |
+| pen | Pen | GraphicsPath를 그리는 데 사용할 Pen입니다. |
 
-### 반환 값
+### Return Value
 
-ㅏRectangleF this 를 경계로 하는 직사각형을 나타냅니다.GraphicsPath.
+이 GraphicsPath를 둘러싸는 사각형을 나타내는 RectangleF입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../../../system.drawing/rectanglef/)
 * class [Matrix](../../matrix/)
 * class [Pen](../../../system.drawing/pen/)
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

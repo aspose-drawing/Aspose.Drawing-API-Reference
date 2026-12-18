@@ -1,28 +1,28 @@
 ---
-title: Metafile.RawFormat
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metafile 재산. 이 파일 형식을 가져옵니다.Image .
+title: "Metafile.RawFormat"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metafile 속성. 이 이미지의 파일 형식을 가져옵니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing.imaging/metafile/rawformat/
 ---
 ## Metafile.RawFormat property
 
-이 파일 형식을 가져옵니다.Image .
+이 Image의 파일 형식을 가져옵니다.
 
 ```csharp
 public override ImageFormat RawFormat { get; }
 ```
 
-### 반환 값
+### Return Value
 
-그만큼ImageFormat 이 파일 형식을 나타내는Image.
+이 Image의 파일 형식을 나타내는 ImageFormat입니다.
 
-### 또한보십시오
+### See Also
 
 * class [ImageFormat](../../imageformat/)
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

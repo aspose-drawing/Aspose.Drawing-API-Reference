@@ -1,27 +1,27 @@
 ---
-title: ImageFormat.ToString
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageFormat 방법. 이것을 변환ImageFormat 사람이 읽을 수 있는 문자열에 대한 개체입니다.
+title: "ImageFormat.ToString"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageFormat 메서드. 이 ImageFormat 객체를 사람이 읽을 수 있는 문자열로 변환합니다."
 type: docs
 weight: 150
 url: /ko/net/system.drawing.imaging/imageformat/tostring/
 ---
 ## ImageFormat.ToString method
 
-이것을 변환ImageFormat 사람이 읽을 수 있는 문자열에 대한 개체입니다.
+이 ImageFormat 객체를 사람이 읽을 수 있는 문자열로 변환합니다.
 
 ```csharp
 public override string ToString()
 ```
 
-### 반환 값
+### Return Value
 
-이것을 나타내는 문자열ImageFormat 물체.
+이 ImageFormat 객체를 나타내는 문자열입니다.
 
-### 또한보십시오
+### See Also
 
 * class [ImageFormat](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageformat/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

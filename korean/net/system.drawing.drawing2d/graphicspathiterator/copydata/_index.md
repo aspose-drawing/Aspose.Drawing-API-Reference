@@ -1,35 +1,35 @@
 ---
-title: GraphicsPathIterator.CopyData
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPathIterator 방법. 연결된 GraphicsPath.PathPoints 속성 및 GraphicsPath.PathTypes 속성 arrays 를 복사합니다.GraphicsPath 두 개의 지정된 배열로.
+title: "GraphicsPathIterator.CopyData"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPathIterator 메서드. 연결된 GraphicsPath의 GraphicsPath.PathPoints 속성 및 GraphicsPath.PathTypes 속성 배열을 지정된 두 배열에 복사합니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing.drawing2d/graphicspathiterator/copydata/
 ---
 ## GraphicsPathIterator.CopyData method
 
-연결된 GraphicsPath.PathPoints 속성 및 GraphicsPath.PathTypes 속성 arrays 를 복사합니다.[`GraphicsPath`](../../graphicspath/) 두 개의 지정된 배열로.
+연결된 [`GraphicsPath`](../../graphicspath/)의 GraphicsPath.PathPoints 속성 및 GraphicsPath.PathTypes 속성 배열을 지정된 두 배열에 복사합니다.
 
 ```csharp
 public int CopyData(ref PointF[] points, ref byte[] types, int startIndex, int endIndex)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| points | PointF[]& | 반환 시 경로의 점을 나타내는 System.Drawing.PointF 구조의 배열을 포함합니다. |
-| types | Byte[]& | 반환 시 경로의 점 유형을 나타내는 바이트 배열을 포함합니다. |
+| points | PointF[]& | 반환 시, 경로의 포인트를 나타내는 System.Drawing.PointF 구조체 배열을 포함합니다. |
+| 유형 | Byte[]& | 반환 시, 경로의 포인트 유형을 나타내는 바이트 배열을 포함합니다. |
 | startIndex | Int32 | 배열의 시작 인덱스를 지정합니다. |
 | endIndex | Int32 | 배열의 끝 인덱스를 지정합니다. |
 
-### 반환 값
+### Return Value
 
-복사된 점의 수입니다.
+복사된 포인트 수.
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [GraphicsPathIterator](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspathiterator/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspathiterator/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.ClearThreshold
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageAttributes 방법. 기본 범주에 대한 임계값을 지웁니다.
+title: "ImageAttributes.ClearThreshold"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageAttributes 메서드. 기본 범주의 임계값을 지웁니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing.imaging/imageattributes/clearthreshold/
 ---
 ## ClearThreshold() {#clearthreshold}
 
-기본 범주에 대한 임계값을 지웁니다.
+기본 카테고리에 대한 임계값을 지웁니다.
 
 ```csharp
 public void ClearThreshold()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ImageAttributes](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageattributes/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearThreshold(ColorAdjustType) {#clearthreshold_1}
 
-지정된 범주에 대한 임계값을 지웁니다.
+지정된 카테고리에 대한 임계값을 지웁니다.
 
 ```csharp
 public void ClearThreshold(ColorAdjustType type)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| type | ColorAdjustType | 의 요소ColorAdjustType which 임계값이 지워지는 범주를 지정합니다. |
+| type | ColorAdjustType | ColorAdjustType의 요소로, 임계값이 지워지는 범주를 지정합니다. |
 
-### 또한보십시오
+### See Also
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageattributes/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

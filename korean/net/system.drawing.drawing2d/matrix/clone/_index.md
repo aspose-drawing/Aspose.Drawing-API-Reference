@@ -1,27 +1,27 @@
 ---
-title: Matrix.Clone
-second_title: .NET API 참조용 Aspose.Drawing
-description: Matrix 방법. 이 매트릭스의 정확한 복사본을 만듭니다.
+title: "Matrix.Clone"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Matrix 메서드. 이 Matrix의 정확한 복사본을 생성합니다."
 type: docs
 weight: 70
 url: /ko/net/system.drawing.drawing2d/matrix/clone/
 ---
 ## Matrix.Clone method
 
-이 매트릭스의 정확한 복사본을 만듭니다.
+이 Matrix의 정확한 복사본을 생성합니다.
 
 ```csharp
 public Matrix Clone()
 ```
 
-### 반환 값
+### Return Value
 
-이 메서드가 만드는 Matrix입니다.
+이 메서드가 생성하는 Matrix입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../matrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

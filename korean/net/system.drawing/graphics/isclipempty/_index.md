@@ -1,27 +1,27 @@
 ---
-title: Graphics.IsClipEmpty
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 재산. 이 클리핑 영역이Graphics 비어 있습니다.
+title: "Graphics.IsClipEmpty"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 속성. 이 Graphics의 클립 영역이 비어 있는지 여부를 나타내는 값을 가져옵니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing/graphics/isclipempty/
 ---
 ## Graphics.IsClipEmpty property
 
-이 클리핑 영역이Graphics 비어 있습니다.
+이 Graphics의 클리핑 영역이 비어 있는지 여부를 나타내는 값을 가져옵니다.
 
 ```csharp
 public bool IsClipEmpty { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-`진실` 이 클리핑 영역이Graphics 비었다; 그렇지 않으면,`거짓` .
+`true`는 이 Graphics의 클립 영역이 비어 있으면; 그렇지 않으면 `false`입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

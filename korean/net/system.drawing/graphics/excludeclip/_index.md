@@ -1,49 +1,49 @@
 ---
-title: Graphics.ExcludeClip
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 이 클립 영역을 업데이트합니다.Graphics a로 지정된 영역을 제외하려면Region .
+title: "Graphics.ExcludeClip"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 지정된 Region에 의해 정의된 영역을 제외하도록 이 Graphics의 클립 영역을 업데이트합니다."
 type: docs
 weight: 470
 url: /ko/net/system.drawing/graphics/excludeclip/
 ---
 ## ExcludeClip(Region) {#excludeclip_1}
 
-이 클립 영역을 업데이트합니다.Graphics a로 지정된 영역을 제외하려면Region .
+이 Graphics의 클립 영역을 Region으로 지정된 영역을 제외하도록 업데이트합니다.
 
 ```csharp
 public void ExcludeClip(Region region)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| region | Region | Region 클립 영역에서 제외할 영역을 지정합니다. |
+| 지역 | 지역 | 클립 영역에서 제외할 영역을 지정하는 Region. |
 
-### 또한보십시오
+### See Also
 
 * class [Region](../../region/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ExcludeClip(Rectangle) {#excludeclip}
 
-이 클립 영역을 업데이트합니다.Graphics a로 지정된 영역을 제외하려면Rectangle
+이 Graphics의 클립 영역을 Rectangle로 지정된 영역을 제외하도록 업데이트합니다.
 
 ```csharp
 public void ExcludeClip(Rectangle rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | Rectangle | Rectangle 클립 영역에서 제외할 사각형을 지정합니다. |
+| rect | Rectangle | 클립 영역에서 제외할 사각형을 지정하는 Rectangle. |
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: LinearGradientBrush.Transform
-second_title: .NET API 참조용 Aspose.Drawing
-description: LinearGradientBrush 재산. 복사본을 가져오거나 설정합니다.Matrix 이에 대한 로컬 기하학적 transform 를 정의합니다.LinearGradientBrush .
+title: "LinearGradientBrush.Transform"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "LinearGradientBrush 속성. 이 LinearGradientBrush에 대한 로컬 기하 변환을 정의하는 복사 Matrix를 가져오거나 설정합니다."
 type: docs
 weight: 70
 url: /ko/net/system.drawing.drawing2d/lineargradientbrush/transform/
 ---
 ## LinearGradientBrush.Transform property
 
-복사본을 가져오거나 설정합니다.Matrix 이에 대한 로컬 기하학적 transform 를 정의합니다.LinearGradientBrush .
+이 LinearGradientBrush에 대한 로컬 기하 변환을 정의하는 복사 Matrix를 가져오거나 설정합니다.
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../../matrix/)
 * class [LinearGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../lineargradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../lineargradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

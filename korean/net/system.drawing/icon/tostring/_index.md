@@ -1,27 +1,27 @@
 ---
-title: Icon.ToString
-second_title: .NET API 참조용 Aspose.Drawing
-description: Icon 방법. 다음을 설명하는 사람이 읽을 수 있는 문자열을 가져옵니다.Icon .
+title: "Icon.ToString"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Icon 메서드. 아이콘을 설명하는 사람이 읽을 수 있는 문자열을 반환합니다."
 type: docs
 weight: 120
 url: /ko/net/system.drawing/icon/tostring/
 ---
 ## Icon.ToString method
 
-다음을 설명하는 사람이 읽을 수 있는 문자열을 가져옵니다.Icon .
+Icon을 설명하는 사람이 읽을 수 있는 문자열을 가져옵니다.
 
 ```csharp
 public override string ToString()
 ```
 
-### 반환 값
+### Return Value
 
-다음을 설명하는 문자열Icon .
+아이콘을 설명하는 문자열.
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

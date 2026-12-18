@@ -1,28 +1,28 @@
 ---
-title: Pens.SeaGreen
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 바다를 녹색으로 가져옵니다.Pen .
+title: "Pens.SeaGreen"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 바다 초록 펜을 가져옵니다"
 type: docs
 weight: 1200
 url: /ko/net/system.drawing/pens/seagreen/
 ---
 ## Pens.SeaGreen property
 
-바다를 녹색으로 가져옵니다.Pen .
+시 그린 펜을 가져옵니다.
 
 ```csharp
 public static Pen SeaGreen { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-더 씨 그린Pen .
+바다 초록 펜.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

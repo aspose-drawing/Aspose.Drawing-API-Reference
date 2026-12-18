@@ -1,32 +1,32 @@
 ---
-title: Point.Ceiling
-second_title: .NET API 참조용 Aspose.Drawing
-description: Point 방법. 변환PointF 에게Point 모든 좌표에 천장 작업을 수행하여.
+title: "Point.Ceiling"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Point 메서드. 모든 좌표에 천장 연산을 수행하여 PointF를 Point로 변환합니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing/point/ceiling/
 ---
 ## Point.Ceiling method
 
-변환[`PointF`](../../pointf/) ~에게[`Point`](../) 모든 좌표에 천장 작업을 수행하여.
+모든 좌표에 천장 연산을 수행하여 [`PointF`](../../pointf/)를 [`Point`](../)로 변환합니다.
 
 ```csharp
 public static Point Ceiling(PointF value)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| value | PointF | 그만큼[`PointF`](../../pointf/) 천장에. |
+| value | PointF | 천장 연산을 적용할 [`PointF`](../../pointf/). |
 
-### 반환 값
+### Return Value
 
-그만큼[`Point`](../) 그것이 천장 작업의 결과입니다.
+천장 연산 결과인 [`Point`](../).
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

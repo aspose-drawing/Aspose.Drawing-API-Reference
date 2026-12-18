@@ -1,43 +1,43 @@
 ---
-title: Graphics.ReleaseHdc
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 에 대한 이전 호출에서 얻은 장치 컨텍스트 핸들을 해제합니다.GetHdc 이것의 method Graphics .
+title: "Graphics.ReleaseHdc"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 이 Graphics의 GetHdc 메서드를 이전에 호출하여 얻은 장치 컨텍스트 핸들을 해제합니다."
 type: docs
 weight: 640
 url: /ko/net/system.drawing/graphics/releasehdc/
 ---
 ## ReleaseHdc(IntPtr) {#releasehdc_1}
 
-에 대한 이전 호출에서 얻은 장치 컨텍스트 핸들을 해제합니다.GetHdc 이것의 method Graphics .
+이 `Graphics`의 GetHdc 메서드를 이전에 호출하여 얻은 장치 컨텍스트 핸들을 해제합니다.
 
 ```csharp
 public void ReleaseHdc(IntPtr hdc)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| hdc | IntPtr | 에 대한 이전 호출에서 얻은 장치 컨텍스트에 대한 핸들GetHdc 이것의 방법Graphics. |
+| hdc | IntPtr | 이 Graphics의 GetHdc 메서드를 이전에 호출하여 얻은 장치 컨텍스트에 대한 핸들. |
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ReleaseHdc() {#releasehdc}
 
-에 대한 이전 호출에서 얻은 장치 컨텍스트 핸들을 해제합니다.GetHdc 이것의 방법Graphics .
+이 `Graphics`의 GetHdc 메서드를 이전에 호출하여 얻은 장치 컨텍스트 핸들을 해제합니다.
 
 ```csharp
 public void ReleaseHdc()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

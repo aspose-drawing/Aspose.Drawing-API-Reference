@@ -1,7 +1,7 @@
 ---
-title: RectangleF.Offset
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 방법. 지정된 양만큼 이 사각형의 위치를 조정합니다.
+title: "RectangleF.Offset"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 메서드. 지정된 양만큼 이 사각형의 위치를 조정합니다."
 type: docs
 weight: 220
 url: /ko/net/system.drawing/rectanglef/offset/
@@ -14,16 +14,16 @@ url: /ko/net/system.drawing/rectanglef/offset/
 public void Offset(PointF pos)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pos | PointF | 위치를 오프셋할 양입니다. |
+| 위치 | PointF | 위치를 오프셋하는 양입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../pointf/)
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
@@ -35,15 +35,15 @@ public void Offset(PointF pos)
 public void Offset(float x, float y)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| x | Single | 위치를 가로로 오프셋할 양입니다. |
-| y | Single | 위치를 수직으로 오프셋할 양입니다. |
+| x | Single | 위치를 수평으로 오프셋하는 양입니다. |
+| y | Single | 위치를 수직으로 오프셋하는 양입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Pens.Aqua
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 아쿠아를 얻습니다.Pen .
+title: "Pens.Aqua"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 그 aqua Pen을 가져옵니다"
 type: docs
 weight: 30
 url: /ko/net/system.drawing/pens/aqua/
 ---
 ## Pens.Aqua property
 
-아쿠아를 얻습니다.Pen .
+aqua Pen을 가져옵니다.
 
 ```csharp
 public static Pen Aqua { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-아쿠아Pen .
+그 aqua Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

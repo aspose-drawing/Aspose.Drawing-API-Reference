@@ -1,23 +1,23 @@
 ---
-title: Image.HorizontalResolution
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 재산. 수평 해상도인치당 픽셀 수를 가져옵니다.Image .
+title: "Image.HorizontalResolution"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 속성. 이 Image의 인치당 픽셀 수로 표시되는 가로 해상도를 가져옵니다."
 type: docs
 weight: 70
 url: /ko/net/system.drawing/image/horizontalresolution/
 ---
 ## Image.HorizontalResolution property
 
-수평 해상도(인치당 픽셀 수)를 가져옵니다.Image .
+이 Image의 수평 해상도(인치당 픽셀)를 가져옵니다.
 
 ```csharp
 public float HorizontalResolution { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

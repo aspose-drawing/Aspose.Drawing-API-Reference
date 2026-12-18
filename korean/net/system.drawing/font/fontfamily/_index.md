@@ -1,28 +1,28 @@
 ---
-title: Font.FontFamily
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 재산. 가져오기FontFamily 이와 관련된Font .
+title: "Font.FontFamily"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 속성. 이 Font과 연결된 FontFamily를 가져옵니다."
 type: docs
 weight: 30
 url: /ko/net/system.drawing/font/fontfamily/
 ---
 ## Font.FontFamily property
 
-가져오기FontFamily 이와 관련된Font .
+이 Font와 연결된 FontFamily를 가져옵니다.
 
 ```csharp
 public FontFamily FontFamily { get; }
 ```
 
-### 반환 값
+### Return Value
 
-그만큼FontFamily 이와 관련된Font.
+이 Font과 연결된 FontFamily입니다.
 
-### 또한보십시오
+### See Also
 
 * class [FontFamily](../../fontfamily/)
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

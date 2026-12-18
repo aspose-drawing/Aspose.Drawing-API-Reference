@@ -1,31 +1,31 @@
 ---
-title: Rectangle.IntersectsWith
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 방법. 이 사각형이rect .
+title: "Rectangle.IntersectsWith"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 메서드. 이 Rectangle가 rect와 교차하는지 판단합니다"
 type: docs
 weight: 240
 url: /ko/net/system.drawing/rectangle/intersectswith/
 ---
 ## Rectangle.IntersectsWith method
 
-이 사각형이*rect* .
+이 사각형이 *rect*와 교차하는지 확인합니다.
 
 ```csharp
 public bool IntersectsWith(Rectangle rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | Rectangle | 테스트할 사각형입니다. |
+| rect | Rectangle | 테스트할 사각형. |
 
-### 반환 값
+### Return Value
 
-이 메서드는 교차점이 있으면 true를 반환하고 그렇지 않으면 false를 반환합니다.
+교차가 하나라도 있으면 true를 반환하고, 그렇지 않으면 false를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

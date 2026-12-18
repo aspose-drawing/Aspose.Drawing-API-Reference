@@ -1,49 +1,49 @@
 ---
-title: Matrix.TransformPoints
-second_title: .NET API 참조용 Aspose.Drawing
-description: Matrix 방법. 이 표시되는 기하학적 변환을 적용합니다.Matrix 포인트의 지정된 배열로.
+title: "Matrix.TransformPoints"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Matrix 메서드. 이 Matrix가 나타내는 기하 변환을 지정된 점 배열에 적용합니다."
 type: docs
 weight: 160
 url: /ko/net/system.drawing.drawing2d/matrix/transformpoints/
 ---
 ## TransformPoints(PointF[]) {#transformpoints}
 
-이 표시되는 기하학적 변환을 적용합니다.Matrix 포인트의 지정된 배열로.
+이 매트릭스가 나타내는 기하학적 변환을 지정된 점 배열에 적용합니다.
 
 ```csharp
 public void TransformPoints(PointF[] pts)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pts | PointF[] | 배열PointF 변환할 점을 나타내는 구조체입니다. |
+| pts | PointF[] | 변환할 점을 나타내는 PointF 구조체 배열. |
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../../system.drawing/pointf/)
 * class [Matrix](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../matrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## TransformPoints(Point[]) {#transformpoints_1}
 
-이 표시되는 기하학적 변환을 적용합니다.Matrix 포인트의 지정된 배열로.
+이 매트릭스가 나타내는 기하학적 변환을 지정된 점 배열에 적용합니다.
 
 ```csharp
 public void TransformPoints(Point[] pts)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pts | Point[] | 배열Point 변환할 점을 나타내는 구조체입니다. |
+| pts | Point[] | 변환할 점을 나타내는 Point 구조체 배열. |
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../../../system.drawing/point/)
 * class [Matrix](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../matrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

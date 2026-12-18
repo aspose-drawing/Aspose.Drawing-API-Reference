@@ -1,28 +1,28 @@
 ---
-title: Pens.Bisque
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 비스크를 얻습니다.Pen .
+title: "Pens.Bisque"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens property. 비스크 Pen을 가져옵니다"
 type: docs
 weight: 70
 url: /ko/net/system.drawing/pens/bisque/
 ---
 ## Pens.Bisque property
 
-비스크를 얻습니다.Pen .
+bisque Pen을 가져옵니다.
 
 ```csharp
 public static Pen Bisque { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-더 비스크Pen .
+비스크 Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

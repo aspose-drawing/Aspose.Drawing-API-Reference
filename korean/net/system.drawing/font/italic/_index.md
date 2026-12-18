@@ -1,23 +1,23 @@
 ---
-title: Font.Italic
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 재산. 이 여부를 나타내는 값을 가져옵니다.Font 기울임꼴입니다.
+title: "Font.Italic"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 속성. 이 Font이 이탤릭인지 여부를 나타내는 값을 가져옵니다"
 type: docs
 weight: 80
 url: /ko/net/system.drawing/font/italic/
 ---
 ## Font.Italic property
 
-이 여부를 나타내는 값을 가져옵니다.Font 기울임꼴입니다.
+이 Font가 이탤릭인지 여부를 나타내는 값을 가져옵니다.
 
 ```csharp
 public bool Italic { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

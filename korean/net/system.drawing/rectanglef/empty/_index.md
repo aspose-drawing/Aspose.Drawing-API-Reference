@@ -1,23 +1,23 @@
 ---
-title: RectangleF.Empty
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 필드. 의 인스턴스를 나타냅니다.RectangleF멤버가 초기화되지 않은 클래스.
+title: "RectangleF.Empty"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 필드. RectangleF 클래스의 인스턴스를 나타내며, 해당 멤버들은 초기화되지 않았습니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/rectanglef/empty/
 ---
 ## RectangleF.Empty field
 
-의 인스턴스를 나타냅니다.RectangleF멤버가 초기화되지 않은 클래스.
+멤버가 초기화되지 않은 RectangleF 클래스의 인스턴스를 나타냅니다.
 
 ```csharp
 public static readonly RectangleF Empty;
 ```
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

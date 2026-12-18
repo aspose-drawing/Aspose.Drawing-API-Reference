@@ -1,23 +1,23 @@
 ---
-title: Metafile.Width
-second_title: .NET API 참조용 Aspose.Drawing
-description: Metafile 재산. 이 너비를 픽셀 단위로 가져옵니다.Metafile .
+title: "Metafile.Width"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Metafile 속성. 이 Metafile의 너비(픽셀)를 가져옵니다."
 type: docs
 weight: 90
 url: /ko/net/system.drawing.imaging/metafile/width/
 ---
 ## Metafile.Width property
 
-이 너비를 픽셀 단위로 가져옵니다.Metafile .
+이 Metafile의 너비(픽셀)를 가져옵니다.
 
 ```csharp
 public override int Width { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Metafile](../)
-* 네임스페이스 [System.Drawing.Imaging](../../metafile/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../metafile/)
+* assembly [Aspose.Drawing](../../../)
 
 

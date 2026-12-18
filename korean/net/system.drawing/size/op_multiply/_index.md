@@ -1,109 +1,109 @@
 ---
-title: Size.op_Multiply
-second_title: .NET API 참조용 Aspose.Drawing
-description: Size 방법. 곱하기Size 의해Int32 생산Size .
+title: "Size.op_Multiply"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Size 메서드. Size를 Int32와 곱하여 Size를 생성합니다."
 type: docs
 weight: 200
 url: /ko/net/system.drawing/size/op_multiply/
 ---
 ## operator * {#op_multiply}
 
-곱하기[`Size`](../) 의해Int32 생산[`Size`](../) .
+[`Size`](../)를 Int32와 곱하여 [`Size`](../)를 생성합니다.
 
 ```csharp
 public static Size operator *(int left, Size right)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| left | Int32 | 유형의 승수Int32. |
-| right | Size | 유형의 승수[`Size`](../). |
+| 왼쪽 | Int32 | Int32 형식의 승수입니다. |
+| right | Size | [`Size`](../) 형식의 피승수입니다. |
 
-### 반환 값
+### Return Value
 
-유형의 제품[`Size`](../).
+[`Size`](../) 형식의 결과입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../)
-* 네임스페이스 [System.Drawing](../../size/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_1}
 
-곱하기[`Size`](../) 의해Int32 생산[`Size`](../) .
+[`Size`](../)를 Int32와 곱하여 [`Size`](../)를 생성합니다.
 
 ```csharp
 public static Size operator *(Size left, int right)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| left | Size | 유형의 승수[`Size`](../). |
-| right | Int32 | 유형의 승수Int32. |
+| left | Size | [`Size`](../) 형식의 피승수입니다. |
+| 오른쪽 | Int32 | Int32 형식의 승수입니다. |
 
-### 반환 값
+### Return Value
 
-유형의 제품[`Size`](../).
+[`Size`](../) 형식의 결과입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../)
-* 네임스페이스 [System.Drawing](../../size/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_2}
 
-곱하기[`Size`](../) 에 의해Single 생산[`SizeF`](../../sizef/) .
+[`Size`](../)를 Single과 곱하여 [`SizeF`](../../sizef/)를 생성합니다.
 
 ```csharp
 public static SizeF operator *(float left, Size right)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| left | Single | 유형의 승수Single. |
-| right | Size | 유형의 승수[`Size`](../). |
+| 왼쪽 | Single | Single 형식의 승수입니다. |
+| right | Size | [`Size`](../) 형식의 피승수입니다. |
 
-### 반환 값
+### Return Value
 
-유형의 제품[`SizeF`](../../sizef/).
+[`SizeF`](../../sizef/) 형식의 결과입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* 네임스페이스 [System.Drawing](../../size/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## operator * {#op_multiply_3}
 
-곱하기[`Size`](../) 에 의해Single 생산[`SizeF`](../../sizef/) .
+[`Size`](../)를 Single과 곱하여 [`SizeF`](../../sizef/)를 생성합니다.
 
 ```csharp
 public static SizeF operator *(Size left, float right)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| left | Size | 유형의 승수[`Size`](../). |
-| right | Single | 유형의 승수Single. |
+| left | Size | [`Size`](../) 형식의 피승수입니다. |
+| 오른쪽 | Single | Single 형식의 승수입니다. |
 
-### 반환 값
+### Return Value
 
-유형의 제품[`SizeF`](../../sizef/).
+[`SizeF`](../../sizef/) 형식의 결과입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../../sizef/)
 * struct [Size](../)
-* 네임스페이스 [System.Drawing](../../size/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../size/)
+* assembly [Aspose.Drawing](../../../)
 
 

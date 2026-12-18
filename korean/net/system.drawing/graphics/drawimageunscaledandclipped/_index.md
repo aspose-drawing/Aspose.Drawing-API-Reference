@@ -1,30 +1,30 @@
 ---
-title: Graphics.DrawImageUnscaledAndClipped
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 크기 조정 없이 지정된 이미지를 그리고 필요한 경우 지정된 사각형에 맞게 자릅니다.
+title: "Graphics.DrawImageUnscaledAndClipped"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 지정된 이미지를 확대/축소 없이 그리고, 필요에 따라 지정된 사각형에 맞게 클립합니다."
 type: docs
 weight: 360
 url: /ko/net/system.drawing/graphics/drawimageunscaledandclipped/
 ---
 ## Graphics.DrawImageUnscaledAndClipped method
 
-크기 조정 없이 지정된 이미지를 그리고 필요한 경우 지정된 사각형에 맞게 자릅니다.
+스케일링 없이 지정된 이미지를 그리며, 필요에 따라 지정된 사각형에 맞게 클립합니다.
 
 ```csharp
 public void DrawImageUnscaledAndClipped(Image image, Rectangle rect)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| image | Image | 그만큼Image 그릴. |
-| rect | Rectangle | 그만큼Rectangle 이미지를 그릴 곳. |
+| 이미지 | Image | 그릴 Image. |
+| rect | Rectangle | 이미지를 그릴 Rectangle. |
 
-### 또한보십시오
+### See Also
 
 * class [Image](../../image/)
 * struct [Rectangle](../../rectangle/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

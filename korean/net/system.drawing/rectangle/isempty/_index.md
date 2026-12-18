@@ -1,27 +1,27 @@
 ---
-title: Rectangle.IsEmpty
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 재산. 이 모든 숫자 속성이Rectangle 값이 0입니다.
+title: "Rectangle.IsEmpty"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 속성. 이 Rectangle의 모든 숫자 속성이 0인지 여부를 나타내는 값을 가져옵니다"
 type: docs
 weight: 120
 url: /ko/net/system.drawing/rectangle/isempty/
 ---
 ## Rectangle.IsEmpty property
 
-이 모든 숫자 속성이[`Rectangle`](../) 값이 0입니다.
+이 [`Rectangle`](../)의 모든 숫자 속성이 0인지 여부를 나타내는 값을 가져옵니다.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### 반환 값
+### Return Value
 
-이 속성은 다음을 반환합니다.`진실` 만약Width ,Height ,X , 및Y 이것의 속성[`Rectangle`](../) 모두 0의 값을 가집니다. 그렇지 않으면,`거짓` .
+이 속성은 이 [`Rectangle`](../)의 Width, Height, X 및 Y 속성이 모두 0인 경우 `true`를 반환하고, 그렇지 않으면 `false`를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

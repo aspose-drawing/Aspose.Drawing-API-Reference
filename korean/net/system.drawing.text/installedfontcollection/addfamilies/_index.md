@@ -1,7 +1,7 @@
 ---
-title: InstalledFontCollection.AddFamilies
-second_title: .NET API 참조용 Aspose.Drawing
-description: InstalledFontCollection 방법. 전역 시스템 글꼴 컬렉션에 패밀리를 추가합니다.
+title: "InstalledFontCollection.AddFamilies"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "InstalledFontCollection 메서드. 전역 시스템 폰트 컬렉션에 패밀리를 추가합니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing.text/installedfontcollection/addfamilies/
@@ -14,15 +14,15 @@ url: /ko/net/system.drawing.text/installedfontcollection/addfamilies/
 public void AddFamilies(FontFamily[] families)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| families | FontFamily[] | 새로운 가족. |
+| families | FontFamily[] | 새 패밀리들입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [FontFamily](../../../system.drawing/fontfamily/)
 * class [InstalledFontCollection](../)
-* 네임스페이스 [System.Drawing.Text](../../installedfontcollection/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../installedfontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

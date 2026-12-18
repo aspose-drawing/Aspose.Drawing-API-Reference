@@ -1,28 +1,28 @@
 ---
-title: Pens.SaddleBrown
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 안장 갈색을 얻습니다.Pen .
+title: "Pens.SaddleBrown"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 새들 브라운 Pen을 가져옵니다"
 type: docs
 weight: 1170
 url: /ko/net/system.drawing/pens/saddlebrown/
 ---
 ## Pens.SaddleBrown property
 
-안장 갈색을 얻습니다.Pen .
+새들 브라운 펜을 가져옵니다.
 
 ```csharp
 public static Pen SaddleBrown { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-새들 브라운Pen .
+그 saddle brown Pen.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

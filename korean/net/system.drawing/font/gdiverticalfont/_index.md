@@ -1,27 +1,27 @@
 ---
-title: Font.GdiVerticalFont
-second_title: .NET API 참조용 Aspose.Drawing
-description: Font 재산. 이 여부를 나타내는 값을 가져옵니다.Font GDI 세로 글꼴에서 파생됩니다..
+title: "Font.GdiVerticalFont"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Font 속성. 이 Font이 GDI 수직 폰트에서 파생되었는지 여부를 나타내는 값을 가져옵니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing/font/gdiverticalfont/
 ---
 ## Font.GdiVerticalFont property
 
-이 여부를 나타내는 값을 가져옵니다.Font GDI 세로 글꼴에서 파생됩니다..
+이 Font가 GDI 수직 글꼴에서 파생되었는지 여부를 나타내는 값을 가져옵니다..
 
 ```csharp
 public bool GdiVerticalFont { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-`진실` 이 경우Font GDI 세로 글꼴에서 파생됩니다. 그렇지 않으면,`거짓` .
+`true` 이 Font이 GDI 수직 폰트에서 파생된 경우; 그렇지 않으면 `false`.
 
-### 또한보십시오
+### See Also
 
 * class [Font](../)
-* 네임스페이스 [System.Drawing](../../font/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../font/)
+* assembly [Aspose.Drawing](../../../)
 
 

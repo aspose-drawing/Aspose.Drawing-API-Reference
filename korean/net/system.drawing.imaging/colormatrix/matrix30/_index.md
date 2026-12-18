@@ -1,23 +1,23 @@
 ---
-title: ColorMatrix.Matrix30
-second_title: .NET API 참조용 Aspose.Drawing
-description: ColorMatrix 재산. 이 항목의 세 번째 행과 0영 열에 있는 요소를 가져오거나 설정합니다.ColorMatrix .
+title: "ColorMatrix.Matrix30"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ColorMatrix 속성. 이 ColorMatrix의 세 번째 행과 0번째 열에 있는 요소를 가져오거나 설정합니다."
 type: docs
 weight: 180
 url: /ko/net/system.drawing.imaging/colormatrix/matrix30/
 ---
 ## ColorMatrix.Matrix30 property
 
-이 항목의 세 번째 행과 0(영) 열에 있는 요소를 가져오거나 설정합니다.ColorMatrix .
+이 ColorMatrix의 세 번째 행 및 0(영) 열에 있는 요소를 가져오거나 설정합니다.
 
 ```csharp
 public float Matrix30 { get; set; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ColorMatrix](../)
-* 네임스페이스 [System.Drawing.Imaging](../../colormatrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

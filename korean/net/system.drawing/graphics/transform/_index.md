@@ -1,28 +1,28 @@
 ---
-title: Graphics.Transform
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 재산. 이에 대한 기하학적 세계 변환의 복사본을 가져오거나 설정합니다.Graphics .
+title: "Graphics.Transform"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 속성. 이 Graphics에 대한 기하학적 세계 변환의 복사본을 가져오거나 설정합니다."
 type: docs
 weight: 190
 url: /ko/net/system.drawing/graphics/transform/
 ---
 ## Graphics.Transform property
 
-이에 대한 기하학적 세계 변환의 복사본을 가져오거나 설정합니다.Graphics .
+이 Graphics의 기하학적 세계 변환 복사본을 가져오거나 설정합니다.
 
 ```csharp
 public Matrix Transform { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-사본Matrix이에 대한 기하학적 세계 transformation 를 나타냅니다.Graphics.
+이 Graphics에 대한 기하학적 세계 변환을 나타내는 Matrix의 복사본입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../../../system.drawing.drawing2d/matrix/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

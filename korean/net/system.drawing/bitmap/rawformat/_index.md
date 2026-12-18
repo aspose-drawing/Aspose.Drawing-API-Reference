@@ -1,28 +1,28 @@
 ---
-title: Bitmap.RawFormat
-second_title: .NET API 참조용 Aspose.Drawing
-description: Bitmap 재산. 이 파일 형식을 가져옵니다.Image .
+title: "Bitmap.RawFormat"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Bitmap 속성. 이 Image의 파일 형식을 가져옵니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing/bitmap/rawformat/
 ---
 ## Bitmap.RawFormat property
 
-이 파일 형식을 가져옵니다.Image .
+이 Image의 파일 형식을 가져옵니다.
 
 ```csharp
 public override ImageFormat RawFormat { get; }
 ```
 
-### 반환 값
+### Return Value
 
-그만큼ImageFormat 이 파일 형식을 나타내는Image.
+이 Image의 파일 형식을 나타내는 ImageFormat입니다.
 
-### 또한보십시오
+### See Also
 
 * class [ImageFormat](../../../system.drawing.imaging/imageformat/)
 * class [Bitmap](../)
-* 네임스페이스 [System.Drawing](../../bitmap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

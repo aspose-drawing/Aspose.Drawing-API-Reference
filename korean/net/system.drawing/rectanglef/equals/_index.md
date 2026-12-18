@@ -1,55 +1,55 @@
 ---
-title: RectangleF.Equals
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 방법. 지정된Object  이 인스턴스와 같습니다.
+title: "RectangleF.Equals"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 메서드. 지정된 Object가 이 인스턴스와 같은지 여부를 판단합니다."
 type: docs
 weight: 190
 url: /ko/net/system.drawing/rectanglef/equals/
 ---
 ## Equals(object) {#equals_1}
 
-지정된Object , 이 인스턴스와 같습니다.
+지정된 Object가 이 인스턴스와 같은지 여부를 확인합니다.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| obj | Object | 그만큼Object 이 인스턴스와 비교합니다. |
+| obj | Object | 이 인스턴스와 비교할 Object. |
 
-### 반환 값
+### Return Value
 
-`진실` 지정된 경우Object 이 인스턴스와 같습니다. 그렇지 않으면,`거짓` .
+`true`는 지정된 Object가 이 인스턴스와 같을 때이며, 그렇지 않으면 `false`입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Equals(RectangleF) {#equals}
 
-다른 여부를 테스트합니다.[`RectangleF`](../) 구조는 이것과 같은 위치와 크기를 가집니다.[`RectangleF`](../) 구조.
+다른 [`RectangleF`](../) 구조가 이 [`RectangleF`](../) 구조와 동일한 위치와 크기를 가지고 있는지 테스트합니다.
 
 ```csharp
 public bool Equals(RectangleF other)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
 | other | RectangleF | 테스트할 다른 사각형 |
 
-### 반환 값
+### Return Value
 
-이 메서드는 다음을 반환합니다.`진실` 다른 경우[`RectangleF`](../) 구조와 해당 X, Y, 너비 및 높이 속성은 이것의 해당 속성과 동일합니다.[`RectangleF`](../) 구조; 그렇지 않으면,`거짓` .
+이 메서드는 다른 [`RectangleF`](../) 구조와 그 X, Y, Width, Height 속성이 이 [`RectangleF`](../) 구조의 해당 속성과 동일하면 `true`를 반환하고, 그렇지 않으면 `false`를 반환합니다.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

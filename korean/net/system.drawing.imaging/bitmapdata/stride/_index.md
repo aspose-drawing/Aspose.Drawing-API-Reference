@@ -1,27 +1,27 @@
 ---
-title: BitmapData.Stride
-second_title: .NET API 참조용 Aspose.Drawing
-description: BitmapData 재산. 보폭스캔 폭이라고도 함을 가져오거나 설정합니다.Bitmap object.
+title: "BitmapData.Stride"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "BitmapData 속성. Bitmap 객체의 스트라이드 너비(스캔 너비라고도 함)를 가져오거나 설정합니다."
 type: docs
 weight: 50
 url: /ko/net/system.drawing.imaging/bitmapdata/stride/
 ---
 ## BitmapData.Stride property
 
-보폭(스캔 폭이라고도 함)을 가져오거나 설정합니다.Bitmap object.
+Bitmap 객체의 스트라이드 너비(스캔 너비라고도 함)를 가져오거나 설정합니다.
 
 ```csharp
 public int Stride { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-스트라이드 폭(바이트)Bitmap 물체.
+Bitmap 객체의 스트라이드 너비(바이트 단위).
 
-### 또한보십시오
+### See Also
 
 * class [BitmapData](../)
-* 네임스페이스 [System.Drawing.Imaging](../../bitmapdata/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../bitmapdata/)
+* assembly [Aspose.Drawing](../../../)
 
 

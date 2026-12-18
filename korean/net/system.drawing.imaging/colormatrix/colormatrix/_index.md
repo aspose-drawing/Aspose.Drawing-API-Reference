@@ -1,43 +1,43 @@
 ---
-title: ColorMatrix.ColorMatrix
-second_title: .NET API 참조용 Aspose.Drawing
-description: ColorMatrix 건설자. 의 새 인스턴스를 초기화합니다.ColorMatrix 클래스.
+title: "ColorMatrix.ColorMatrix"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ColorMatrix 생성자. ColorMatrix 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing.imaging/colormatrix/colormatrix/
 ---
 ## ColorMatrix() {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`ColorMatrix`](../) 클래스.
+[`ColorMatrix`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public ColorMatrix()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ColorMatrix](../)
-* 네임스페이스 [System.Drawing.Imaging](../../colormatrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorMatrix(float[][]) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`ColorMatrix`](../) specified 행렬의 요소를 사용하는 클래스*newColorMatrix* .
+[`ColorMatrix`](../) 클래스의 새 인스턴스를 지정된 매트릭스 *newColorMatrix*의 요소를 사용하여 초기화합니다.
 
 ```csharp
 public ColorMatrix(float[][] newColorMatrix)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| newColorMatrix | Single[][] | 새 요소의 값ColorMatrix. |
+| newColorMatrix | Single[][] | 새 ColorMatrix의 요소 값들. |
 
-### 또한보십시오
+### See Also
 
 * class [ColorMatrix](../)
-* 네임스페이스 [System.Drawing.Imaging](../../colormatrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../colormatrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

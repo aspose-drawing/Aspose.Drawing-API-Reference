@@ -1,48 +1,48 @@
 ---
-title: Point.Offset
-second_title: .NET API 참조용 Aspose.Drawing
-description: Point 방법. 번역Point 지정된 금액만큼.
+title: "Point.Offset"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Point 메서드. 지정된 양만큼 이 Point를 이동합니다."
 type: docs
 weight: 130
 url: /ko/net/system.drawing/point/offset/
 ---
 ## Offset(int, int) {#offset}
 
-번역Point 지정된 금액만큼.
+지정된 양만큼 이 Point를 이동시킵니다.
 
 ```csharp
 public void Offset(int dx, int dy)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| dx | Int32 | x 좌표를 오프셋할 양입니다. |
-| dy | Int32 | 좌표를 오프셋할 양입니다. |
+| dx | Int32 | x좌표를 이동시킬 양. |
+| dy | Int32 | y좌표를 이동시킬 양. |
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Offset(Point) {#offset_1}
 
-번역Point 지정된Point .
+지정된 Point만큼 이 Point를 이동시킵니다.
 
 ```csharp
 public void Offset(Point p)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| p | Point | 그만큼Point 오프셋 사용Point. |
+| p | Point | 이 Point를 이동시키는 데 사용된 Point. |
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

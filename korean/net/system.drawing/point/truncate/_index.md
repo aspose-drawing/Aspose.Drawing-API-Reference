@@ -1,32 +1,32 @@
 ---
-title: Point.Truncate
-second_title: .NET API 참조용 Aspose.Drawing
-description: Point 방법. 모든 좌표에 대해 자르기 작업을 수행하여 PointF를 Point로 변환합니다.
+title: "Point.Truncate"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Point 메서드. 모든 좌표에 대해 절단 연산을 수행하여 PointF를 Point로 변환합니다."
 type: docs
 weight: 70
 url: /ko/net/system.drawing/point/truncate/
 ---
 ## Point.Truncate method
 
-모든 좌표에 대해 자르기 작업을 수행하여 PointF를 Point로 변환합니다.
+PointF를 모든 좌표에 대해 절단 연산을 수행하여 Point 로 변환합니다.
 
 ```csharp
 public static Point Truncate(PointF value)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| value | PointF | 그만큼[`PointF`](../../pointf/) 자르다. |
+| value | PointF | 절단할 [`PointF`](../../pointf/). |
 
-### 반환 값
+### Return Value
 
-그만큼[`Point`](../) 자르기 작업의 결과입니다.
+절단 연산의 결과인 [`Point`](../).
 
-### 또한보십시오
+### See Also
 
 * struct [PointF](../../pointf/)
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

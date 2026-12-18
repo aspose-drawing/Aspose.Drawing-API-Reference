@@ -1,7 +1,7 @@
 ---
-title: PageSettings.PageSettings
-second_title: .NET API 참조용 Aspose.Drawing
-description: PageSettings 건설자. 기본 생성자입니다.
+title: "PageSettings.PageSettings"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PageSettings 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.printing/pagesettings/pagesettings/
@@ -14,10 +14,10 @@ url: /ko/net/system.drawing.printing/pagesettings/pagesettings/
 public PageSettings()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [PageSettings](../)
-* 네임스페이스 [System.Drawing.Printing](../../pagesettings/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

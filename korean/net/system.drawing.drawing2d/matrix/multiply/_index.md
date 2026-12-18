@@ -1,49 +1,49 @@
 ---
-title: Matrix.Multiply
-second_title: .NET API 참조용 Aspose.Drawing
-description: Matrix 방법. 이것을 곱합니다Matrix 에 지정된 행렬에 의해matrix 매개변수 지정된Matrix .
+title: "Matrix.Multiply"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Matrix 메서드. 지정된 Matrix를 앞에 추가하여 matrix 매개변수에 지정된 행렬과 이 Matrix를 곱합니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing.drawing2d/matrix/multiply/
 ---
 ## Multiply(Matrix) {#multiply}
 
-이것을 곱합니다Matrix 에 지정된 행렬에 의해*matrix* 매개변수, 지정된Matrix .
+지정된 *matrix* 매개변수의 행렬로 이 Matrix를 곱하고, 지정된 Matrix를 앞에 추가합니다.
 
 ```csharp
 public void Multiply(Matrix matrix)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | 그만큼Matrix 이것에 의해Matrix 곱해지는 것입니다. |
+| matrix | Matrix | 이 Matrix와 곱해질 Matrix입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Matrix](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../matrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Multiply(Matrix, MatrixOrder) {#multiply_1}
 
-이것을 곱합니다Matrix 에 지정된 행렬에 의해*matrix* 매개변수, 에 지정된 순서대로*order* 매개변수.
+지정된 *matrix* 매개변수의 행렬로 이 Matrix를 곱하고, *order* 매개변수에 지정된 순서대로 수행합니다.
 
 ```csharp
 public void Multiply(Matrix matrix, MatrixOrder order)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| matrix | Matrix | 그만큼Matrix 이것에 의해Matrix 곱해지는 것입니다. |
-| order | MatrixOrder | 그만큼MatrixOrder 곱셈의 순서를 나타냅니다. |
+| matrix | Matrix | 이 Matrix와 곱해질 Matrix입니다. |
+| order | MatrixOrder | 곱셈 순서를 나타내는 MatrixOrder입니다. |
 
-### 또한보십시오
+### See Also
 
 * enum [MatrixOrder](../../matrixorder/)
 * class [Matrix](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../matrix/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../matrix/)
+* assembly [Aspose.Drawing](../../../)
 
 

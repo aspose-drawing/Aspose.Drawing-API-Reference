@@ -1,27 +1,27 @@
 ---
-title: Color.B
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 재산. 이것의 파란색 구성 요소 값을 가져옵니다.Color 구조.
+title: "Color.B"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 속성. 이 Color 구조체의 파란색 구성 요소 값을 가져옵니다"
 type: docs
 weight: 1470
 url: /ko/net/system.drawing/color/b/
 ---
 ## Color.B property
 
-이것의 파란색 구성 요소 값을 가져옵니다.Color 구조.
+이 Color 구조체의 파란색 구성 요소 값을 가져옵니다.
 
 ```csharp
 public byte B { get; }
 ```
 
-### 반환 값
+### Return Value
 
-이것의 파란색 구성 요소 값Color.
+이 Color의 파란색 구성 요소 값.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

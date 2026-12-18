@@ -1,27 +1,27 @@
 ---
-title: Color.Snow
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 재산. ARGB 값이 FFFFFAFA인 시스템 정의 색상을 가져옵니다.
+title: "Color.Snow"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 속성. 시스템 정의 색상을 가져옵니다. ARGB 값은 FFFFFAFA"
 type: docs
 weight: 1270
 url: /ko/net/system.drawing/color/snow/
 ---
 ## Color.Snow property
 
-ARGB 값이 #FFFFFAFA인 시스템 정의 색상을 가져옵니다.
+시스템 정의 색상을 가져옵니다(ARGB 값이 #FFFFFAFA인 경우).
 
 ```csharp
 public static Color Snow { get; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏColor 시스템 정의 색상을 나타냅니다.
+시스템 정의 색상을 나타내는 Color입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

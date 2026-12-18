@@ -1,23 +1,23 @@
 ---
-title: InstalledFontCollection.InstalledFontCollection
-second_title: .NET API 참조용 Aspose.Drawing
-description: InstalledFontCollection 건설자. 의 새 인스턴스를 초기화합니다.InstalledFontCollection 클래스.
+title: "InstalledFontCollection.InstalledFontCollection"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "InstalledFontCollection 생성자. InstalledFontCollection 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing.text/installedfontcollection/installedfontcollection/
 ---
 ## InstalledFontCollection constructor
 
-의 새 인스턴스를 초기화합니다.InstalledFontCollection 클래스.
+InstalledFontCollection 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public InstalledFontCollection()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [InstalledFontCollection](../)
-* 네임스페이스 [System.Drawing.Text](../../installedfontcollection/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Text](../../installedfontcollection/)
+* assembly [Aspose.Drawing](../../../)
 
 

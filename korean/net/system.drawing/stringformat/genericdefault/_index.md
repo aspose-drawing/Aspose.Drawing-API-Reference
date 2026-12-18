@@ -1,23 +1,23 @@
 ---
-title: StringFormat.GenericDefault
-second_title: .NET API 참조용 Aspose.Drawing
-description: StringFormat 재산. 일반 기본값을 가져옵니다.StringFormat object.
+title: "StringFormat.GenericDefault"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "StringFormat 속성. 일반 기본 StringFormat 객체를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/stringformat/genericdefault/
 ---
 ## StringFormat.GenericDefault property
 
-일반 기본값을 가져옵니다.StringFormat object.
+일반 기본 StringFormat 객체를 가져옵니다.
 
 ```csharp
 public static StringFormat GenericDefault { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [StringFormat](../)
-* 네임스페이스 [System.Drawing](../../stringformat/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../stringformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

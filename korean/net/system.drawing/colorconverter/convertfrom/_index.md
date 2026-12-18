@@ -1,36 +1,36 @@
 ---
-title: ColorConverter.ConvertFrom
-second_title: .NET API 참조용 Aspose.Drawing
-description: ColorConverter 방법. . 에서 변환
+title: "ColorConverter.ConvertFrom"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ColorConverter 메서드. 변환합니다"
 type: docs
 weight: 20
 url: /ko/net/system.drawing/colorconverter/convertfrom/
 ---
 ## ColorConverter.ConvertFrom method
 
-. 에서 변환
+다음으로부터 변환합니다.
 
 ```csharp
 public static object ConvertFrom(CultureInfo culture, object value)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| culture | CultureInfo | 문화. |
-| value | Object | 가치. |
+| 문화 | CultureInfo | 문화. |
+| 값 | Object | 값. |
 
-### 반환 값
+### Return Value
 
 변환된 색상을 반환합니다.
 
-### 비고
+## 비고
 
-방법은 단순화..
+메서드가 단순화되었습니다..
 
-### 또한보십시오
+### See Also
 
 * class [ColorConverter](../)
-* 네임스페이스 [System.Drawing](../../colorconverter/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../colorconverter/)
+* assembly [Aspose.Drawing](../../../)
 
 

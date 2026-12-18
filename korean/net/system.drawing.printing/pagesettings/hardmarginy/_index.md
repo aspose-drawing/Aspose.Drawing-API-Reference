@@ -1,27 +1,27 @@
 ---
-title: PageSettings.HardMarginY
-second_title: .NET API 참조용 Aspose.Drawing
-description: PageSettings 재산. 페이지 상단 하드 여백의 y 좌표1/100인치를 가져옵니다.
+title: "PageSettings.HardMarginY"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PageSettings 속성. 페이지 상단의 하드 마진 y좌표를 인치의 백분의 일 단위로 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing.printing/pagesettings/hardmarginy/
 ---
 ## PageSettings.HardMarginY property
 
-페이지 상단 하드 여백의 y 좌표(1/100인치)를 가져옵니다.
+페이지 상단 하드 마진의 y좌표를 인치의 백분의 일 단위로 가져옵니다.
 
 ```csharp
 public float HardMarginY { get; }
 ```
 
-### 반환 값
+### Return Value
 
-페이지 상단 하드 여백의 y 좌표(1/100인치)입니다.
+페이지 상단의 하드 마진 y좌표(인치의 백분의 일 단위).
 
-### 또한보십시오
+### See Also
 
 * class [PageSettings](../)
-* 네임스페이스 [System.Drawing.Printing](../../pagesettings/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../pagesettings/)
+* assembly [Aspose.Drawing](../../../)
 
 

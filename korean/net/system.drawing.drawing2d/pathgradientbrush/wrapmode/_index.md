@@ -1,24 +1,24 @@
 ---
-title: PathGradientBrush.WrapMode
-second_title: .NET API 참조용 Aspose.Drawing
-description: PathGradientBrush 재산. 가져오거나 설정합니다.WrapMode 이것에 대한 랩 mode 를 나타냅니다.PathGradientBrush .
+title: "PathGradientBrush.WrapMode"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PathGradientBrush 속성. 이 PathGradientBrush의 랩 모드를 나타내는 WrapMode를 가져오거나 설정합니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing.drawing2d/pathgradientbrush/wrapmode/
 ---
 ## PathGradientBrush.WrapMode property
 
-가져오거나 설정합니다.WrapMode 이것에 대한 랩 mode 를 나타냅니다.PathGradientBrush .
+이 PathGradientBrush에 대한 랩 모드를 나타내는 WrapMode를 가져오거나 설정합니다.
 
 ```csharp
 public WrapMode WrapMode { get; set; }
 ```
 
-### 또한보십시오
+### See Also
 
 * enum [WrapMode](../../wrapmode/)
 * class [PathGradientBrush](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../pathgradientbrush/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../pathgradientbrush/)
+* assembly [Aspose.Drawing](../../../)
 
 

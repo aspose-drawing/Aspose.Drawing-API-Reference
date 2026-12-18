@@ -1,75 +1,75 @@
 ---
-title: RectangleF.Inflate
-second_title: .NET API 참조용 Aspose.Drawing
-description: RectangleF 방법. 지정된RectangleF structure. 복사본이 지정된 양만큼 확장됩니다. 원래 직사각형은 수정되지 않은 상태로 유지됩니다.
+title: "RectangleF.Inflate"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "RectangleF 메서드. 지정된 RectangleF 구조의 확대된 복사본을 생성하고 반환합니다. 복사본은 지정된 양만큼 확대됩니다. 원본 사각형은 수정되지 않은 상태로 유지됩니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing/rectanglef/inflate/
 ---
 ## Inflate(RectangleF, float, float)
 
-지정된RectangleF structure. 복사본이 지정된 양만큼 확장됩니다. 원래 직사각형은 수정되지 않은 상태로 유지됩니다.
+지정된 RectangleF 구조체의 확대된 복사본을 생성하여 반환합니다. 복사본은 지정된 양만큼 확대됩니다. 원본 사각형은 변경되지 않습니다.
 
 ```csharp
 public static RectangleF Inflate(RectangleF rect, float x, float y)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| rect | RectangleF | 그만큼RectangleF 복사할. 이 사각형은 수정되지 않습니다. |
-| x | Single | 직사각형의 복사본을 수평으로 확장할 양입니다. |
-| y | Single | 사각형의 복사본을 수직으로 확장할 양입니다. |
+| rect | RectangleF | 복사될 RectangleF입니다. 이 사각형은 수정되지 않습니다. |
+| x | Single | 사각형 복사본을 수평으로 확대할 양. |
+| y | Single | 사각형 복사본을 수직으로 확대할 양. |
 
-### 반환 값
+### Return Value
 
-부풀려진RectangleF.
+확대된 RectangleF.
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(float, float) {#inflate}
 
-팽창RectangleF 지정된 금액으로 구조.
+지정된 양만큼 이 RectangleF 구조를 확대합니다.
 
 ```csharp
 public void Inflate(float x, float y)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| x | Single | 이것을 팽창시키는 양RectangleF 수평 구조. |
-| y | Single | 이것을 팽창시키는 양RectangleF 수직 구조. |
+| x | Single | 이 RectangleF 구조를 수평으로 확대할 양. |
+| y | Single | 이 RectangleF 구조를 수직으로 확대할 양. |
 
-### 또한보십시오
+### See Also
 
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Inflate(SizeF) {#inflate_1}
 
-팽창RectangleF 지정된 금액만큼.
+지정된 양만큼 이 RectangleF를 확대합니다.
 
 ```csharp
 public void Inflate(SizeF size)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| size | SizeF | 이 사각형을 확장할 양입니다. |
+| 크기 | SizeF | 이 사각형을 확대할 양. |
 
-### 또한보십시오
+### See Also
 
 * struct [SizeF](../../sizef/)
 * struct [RectangleF](../)
-* 네임스페이스 [System.Drawing](../../rectanglef/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectanglef/)
+* assembly [Aspose.Drawing](../../../)
 
 

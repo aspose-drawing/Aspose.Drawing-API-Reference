@@ -1,86 +1,86 @@
 ---
-title: Graphics.CopyFromScreen
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 픽셀의 사각형에 해당하는 색상 데이터를 화면에서 화면의 드로잉 표면으로 비트 블록 전송을 수행합니다.Graphics .
+title: "Graphics.CopyFromScreen"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 화면에서 Graphics의 그리기 표면으로 픽셀 사각형에 해당하는 색상 데이터를 비트블록 전송합니다."
 type: docs
 weight: 240
 url: /ko/net/system.drawing/graphics/copyfromscreen/
 ---
 ## CopyFromScreen(Point, Point, Size) {#copyfromscreen_1}
 
-픽셀의 사각형에 해당하는 색상 데이터를 화면에서 화면의 드로잉 표면으로 비트 블록 전송을 수행합니다.Graphics .
+화면에서 Graphics의 그리기 표면으로 픽셀 사각형에 해당하는 색상 데이터를 비트 블록 전송합니다.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| upperLeftSource | Point | 소스 사각형의 왼쪽 위 모서리에 있는 점입니다. |
-| upperLeftDestination | Point | 대상 사각형의 왼쪽 위 모서리에 있는 점입니다. |
-| blockRegionSize | Size | 전송할 영역의 크기입니다. |
+| upperLeftSource | Point | 소스 사각형의 왼쪽 위 모서리에 있는 점. |
+| upperLeftDestination | Point | 대상 사각형의 왼쪽 위 모서리에 있는 점. |
+| blockRegionSize | Size | 전송될 영역의 크기. |
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../../point/)
 * struct [Size](../../size/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(int, int, int, int, Size, CopyPixelOperation) {#copyfromscreen}
 
-픽셀의 사각형에 해당하는 색상 데이터를 화면에서 화면의 드로잉 표면으로 비트 블록 전송을 수행합니다.Graphics .
+화면에서 Graphics의 그리기 표면으로 픽셀 사각형에 해당하는 색상 데이터를 비트 블록 전송합니다.
 
 ```csharp
 public void CopyFromScreen(int sourceX, int sourceY, int destinationX, int destinationY, 
     Size blockRegionSize, CopyPixelOperation copyPixelOperation)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| sourceX | Int32 | 소스 사각형의 왼쪽 위 모퉁이에 있는 점의 x 좌표입니다. |
-| sourceY | Int32 | 소스 사각형의 왼쪽 위 모퉁이에 있는 점의 y 좌표입니다. |
-| destinationX | Int32 | 대상 사각형의 왼쪽 위 모퉁이에 있는 점의 x 좌표입니다. |
-| destinationY | Int32 | 대상 사각형의 왼쪽 위 모서리에 있는 점의 y 좌표입니다. |
-| blockRegionSize | Size | 전송할 영역의 크기입니다. |
-| copyPixelOperation | CopyPixelOperation | 중 하나[`CopyPixelOperation`](../../copypixeloperation/) 가치. |
+| sourceX | Int32 | 소스 사각형의 왼쪽 위 모서리 점의 x 좌표. |
+| sourceY | Int32 | 소스 사각형의 왼쪽 위 모서리 점의 y 좌표. |
+| destinationX | Int32 | 대상 사각형의 왼쪽 위 모서리 점의 x 좌표. |
+| destinationY | Int32 | 대상 사각형의 왼쪽 위 모서리 점의 y 좌표. |
+| blockRegionSize | Size | 전송될 영역의 크기. |
+| copyPixelOperation | CopyPixelOperation | 다음 중 하나인 [`CopyPixelOperation`](../../copypixeloperation/) 값. |
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * enum [CopyPixelOperation](../../copypixeloperation/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## CopyFromScreen(Point, Point, Size, CopyPixelOperation) {#copyfromscreen_2}
 
-픽셀의 사각형에 해당하는 색상 데이터를 화면에서 화면의 드로잉 표면으로 비트 블록 전송을 수행합니다.Graphics .
+화면에서 Graphics의 그리기 표면으로 픽셀 사각형에 해당하는 색상 데이터를 비트 블록 전송합니다.
 
 ```csharp
 public void CopyFromScreen(Point upperLeftSource, Point upperLeftDestination, Size blockRegionSize, 
     CopyPixelOperation copyPixelOperation)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| upperLeftSource | Point | 소스 사각형의 왼쪽 위 모서리에 있는 점입니다. |
-| upperLeftDestination | Point | 대상 사각형의 왼쪽 위 모서리에 있는 점입니다. |
-| blockRegionSize | Size | 전송할 영역의 크기.. |
-| copyPixelOperation | CopyPixelOperation | 네[`CopyPixelOperation`](../../copypixeloperation/) 가치. |
+| upperLeftSource | Point | 소스 사각형의 왼쪽 위 모서리에 있는 점. |
+| upperLeftDestination | Point | 대상 사각형의 왼쪽 위 모서리에 있는 점. |
+| blockRegionSize | Size | 전송될 영역의 크기.. |
+| copyPixelOperation | CopyPixelOperation | [`CopyPixelOperation`](../../copypixeloperation/) 값 중 하나. |
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../../point/)
 * struct [Size](../../size/)
 * enum [CopyPixelOperation](../../copypixeloperation/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

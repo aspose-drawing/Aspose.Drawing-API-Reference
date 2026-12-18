@@ -1,53 +1,53 @@
 ---
-title: Graphics.DrawLines
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 배열을 연결하는 일련의 선분을 그립니다.PointF 구조.
+title: "Graphics.DrawLines"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. PointF 구조 배열을 연결하는 일련의 선분을 그립니다."
 type: docs
 weight: 380
 url: /ko/net/system.drawing/graphics/drawlines/
 ---
 ## DrawLines(Pen, PointF[]) {#drawlines}
 
-배열을 연결하는 일련의 선분을 그립니다.PointF 구조.
+PointF 구조체 배열을 연결하는 일련의 선분을 그립니다.
 
 ```csharp
 public void DrawLines(Pen pen, PointF[] points)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pen | Pen | Pen 선분의 색상, 너비 및 스타일을 결정합니다. |
-| points | PointF[] | 의 배열PointF 연결할 점을 나타내는 구조. |
+| pen | Pen | 선분의 색상, 너비 및 스타일을 결정하는 Pen. |
+| points | PointF[] | 연결할 점을 나타내는 PointF 구조체 배열. |
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * struct [PointF](../../pointf/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## DrawLines(Pen, Point[]) {#drawlines_1}
 
-배열을 연결하는 일련의 선분을 그립니다.Point 구조.
+Point 구조체 배열을 연결하는 일련의 선분을 그립니다.
 
 ```csharp
 public void DrawLines(Pen pen, Point[] points)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pen | Pen | Pen 선분의 색상, 너비 및 스타일을 결정합니다. |
-| points | Point[] | 의 배열Point 연결할 점을 나타내는 구조. |
+| pen | Pen | 선분의 색상, 너비 및 스타일을 결정하는 Pen. |
+| points | Point[] | 연결할 점을 나타내는 Point 구조체 배열. |
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * struct [Point](../../point/)
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

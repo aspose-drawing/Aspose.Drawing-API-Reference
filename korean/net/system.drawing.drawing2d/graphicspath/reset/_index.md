@@ -1,23 +1,23 @@
 ---
-title: GraphicsPath.Reset
-second_title: .NET API 참조용 Aspose.Drawing
-description: GraphicsPath 방법. 비우기PathPoints 그리고PathTypes arrays 및 설정FillMode 에게Alternate .
+title: "GraphicsPath.Reset"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "GraphicsPath 메서드. PathPoints 및 PathTypes 배열을 비우고 FillMode를 Alternate로 설정합니다."
 type: docs
 weight: 300
 url: /ko/net/system.drawing.drawing2d/graphicspath/reset/
 ---
 ## GraphicsPath.Reset method
 
-비우기[`PathPoints`](../pathpoints/) 그리고[`PathTypes`](../pathtypes/) arrays 및 설정[`FillMode`](../../fillmode/) 에게Alternate .
+[`PathPoints`](../pathpoints/) 및 [`PathTypes`](../pathtypes/) 배열을 비우고 [`FillMode`](../../fillmode/)를 Alternate로 설정합니다.
 
 ```csharp
 public void Reset()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [GraphicsPath](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../graphicspath/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../graphicspath/)
+* assembly [Aspose.Drawing](../../../)
 
 

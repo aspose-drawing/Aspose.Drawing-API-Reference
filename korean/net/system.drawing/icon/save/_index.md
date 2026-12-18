@@ -1,27 +1,27 @@
 ---
-title: Icon.Save
-second_title: .NET API 참조용 Aspose.Drawing
-description: Icon 방법. 저장Icon 지정된 출력으로Stream .
+title: "Icon.Save"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Icon 메서드. 지정된 출력 스트림에 이 아이콘을 저장합니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing/icon/save/
 ---
 ## Icon.Save method
 
-저장Icon 지정된 출력으로Stream .
+이 Icon을 지정된 출력 스트림에 저장합니다.
 
 ```csharp
 public void Save(Stream outputStream)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| outputStream | Stream | 그만큼Stream 에 저장합니다. |
+| outputStream | Stream | 저장할 스트림. |
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

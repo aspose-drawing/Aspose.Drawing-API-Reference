@@ -1,51 +1,51 @@
 ---
-title: Bitmap.MakeTransparent
-second_title: .NET API 참조용 Aspose.Drawing
-description: Bitmap 방법. 지정된 색상을 투명하게 만듭니다.Bitmap .
+title: "Bitmap.MakeTransparent"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Bitmap 메서드. 지정된 색상을 이 Bitmap에 대해 투명하게 만듭니다."
 type: docs
 weight: 140
 url: /ko/net/system.drawing/bitmap/maketransparent/
 ---
 ## MakeTransparent() {#maketransparent}
 
-지정된 색상을 투명하게 만듭니다.Bitmap .
+이 Bitmap에 대해 지정된 색을 투명하게 만듭니다.
 
 ```csharp
 public void MakeTransparent()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Bitmap](../)
-* 네임스페이스 [System.Drawing](../../bitmap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## MakeTransparent(Color) {#maketransparent_1}
 
-지정된 색상을 투명하게 만듭니다.Bitmap .
+이 Bitmap에 대해 지정된 색을 투명하게 만듭니다.
 
 ```csharp
 public void MakeTransparent(Color transparentColor)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| transparentColor | Color | 그만큼Color 투명하게 만들 색상을 나타내는 구조체입니다. |
+| transparentColor | Color | 투명하게 만들 색상을 나타내는 Color 구조체. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| InvalidOperationException | 의 이미지 형식Bitmap 아이콘 형식입니다. |
+| InvalidOperationException | Bitmap의 이미지 형식은 아이콘 형식입니다. |
 | Exception | 작업이 실패했습니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../../color/)
 * class [Bitmap](../)
-* 네임스페이스 [System.Drawing](../../bitmap/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../bitmap/)
+* assembly [Aspose.Drawing](../../../)
 
 

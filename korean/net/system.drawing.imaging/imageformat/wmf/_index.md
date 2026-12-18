@@ -1,7 +1,7 @@
 ---
-title: ImageFormat.Wmf
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageFormat 재산. Windows 메타파일WMF 이미지 형식을 가져옵니다.
+title: "ImageFormat.Wmf"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageFormat 속성. Windows metafile WMF 이미지 형식을 가져옵니다."
 type: docs
 weight: 110
 url: /ko/net/system.drawing.imaging/imageformat/wmf/
@@ -14,10 +14,10 @@ Windows 메타파일(WMF) 이미지 형식을 가져옵니다.
 public static ImageFormat Wmf { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ImageFormat](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageformat/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageformat/)
+* assembly [Aspose.Drawing](../../../)
 
 

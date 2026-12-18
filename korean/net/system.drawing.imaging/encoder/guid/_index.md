@@ -1,23 +1,23 @@
 ---
-title: Encoder.Guid
-second_title: .NET API 참조용 Aspose.Drawing
-description: Encoder 재산. 이미지 인코더 매개변수 범주를 식별하는 GUIDGlobally Unique Identifier를 가져옵니다.
+title: "Encoder.Guid"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Encoder 속성. 이미지 인코더 매개변수 카테고리를 식별하는 전역 고유 식별자 GUID를 가져옵니다."
 type: docs
 weight: 120
 url: /ko/net/system.drawing.imaging/encoder/guid/
 ---
 ## Encoder.Guid property
 
-이미지 인코더 매개변수 범주를 식별하는 GUID(Globally Unique Identifier)를 가져옵니다.
+이미지 인코더 매개변수 카테고리를 식별하는 전역 고유 식별자(GUID)를 가져옵니다.
 
 ```csharp
 public Guid Guid { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Encoder](../)
-* 네임스페이스 [System.Drawing.Imaging](../../encoder/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../encoder/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Graphics.GetHdc
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 이와 관련된 장치 컨텍스트에 대한 핸들을 가져옵니다.Graphics .
+title: "Graphics.GetHdc"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 이 Graphics와 연결된 장치 컨텍스트의 핸들을 가져옵니다."
 type: docs
 weight: 570
 url: /ko/net/system.drawing/graphics/gethdc/
 ---
 ## Graphics.GetHdc method
 
-이와 관련된 장치 컨텍스트에 대한 핸들을 가져옵니다.Graphics .
+이 `Graphics`와 연결된 장치 컨텍스트의 핸들을 가져옵니다.
 
 ```csharp
 public IntPtr GetHdc()
 ```
 
-### 반환 값
+### Return Value
 
-이와 관련된 장치 컨텍스트에 대한 핸들Graphics.
+이 Graphics와 연결된 장치 컨텍스트의 핸들.
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

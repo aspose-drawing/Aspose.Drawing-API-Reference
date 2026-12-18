@@ -1,28 +1,28 @@
 ---
-title: Pens.LightSlateGray
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pens 재산. 밝은 슬레이트 회색을 얻습니다.Pen .
+title: "Pens.LightSlateGray"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pens 속성. 연한 슬레이트 회색 Pen을 가져옵니다."
 type: docs
 weight: 740
 url: /ko/net/system.drawing/pens/lightslategray/
 ---
 ## Pens.LightSlateGray property
 
-밝은 슬레이트 회색을 얻습니다.Pen .
+연 슬레이트 회색 펜을 가져옵니다.
 
 ```csharp
 public static Pen LightSlateGray { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-라이트 슬레이트 그레이Pen .
+연한 슬레이트 회색 Pen입니다.
 
-### 또한보십시오
+### See Also
 
 * class [Pen](../../pen/)
 * class [Pens](../)
-* 네임스페이스 [System.Drawing](../../pens/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pens/)
+* assembly [Aspose.Drawing](../../../)
 
 

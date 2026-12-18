@@ -1,32 +1,32 @@
 ---
-title: Image.GetPixelFormatSize
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 방법. 지정된 픽셀 형식의 색상 심도를 픽셀당 비트 수로 반환합니다.
+title: "Image.GetPixelFormatSize"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 메서드. 지정된 픽셀 형식의 픽셀당 비트 수로 색 깊이를 반환합니다"
 type: docs
 weight: 310
 url: /ko/net/system.drawing/image/getpixelformatsize/
 ---
 ## Image.GetPixelFormatSize method
 
-지정된 픽셀 형식의 색상 심도를 픽셀당 비트 수로 반환합니다.
+지정된 픽셀 형식의 비트당 색상 깊이(비트 수)를 반환합니다.
 
 ```csharp
 public static int GetPixelFormatSize(PixelFormat pixfmt)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| pixfmt | PixelFormat | 그만큼PixelFormat 크기를 찾을 형식을 지정하는 멤버입니다. |
+| pixfmt | PixelFormat | PixelFormat 멤버는 찾을 크기의 형식을 지정합니다. |
 
-### 반환 값
+### Return Value
 
-지정된 픽셀 형식의 색 농도입니다.
+지정된 픽셀 형식의 색 깊이입니다.
 
-### 또한보십시오
+### See Also
 
 * enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

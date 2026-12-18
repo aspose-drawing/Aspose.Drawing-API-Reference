@@ -1,200 +1,200 @@
 ---
-title: Icon.Icon
-second_title: .NET API 참조용 Aspose.Drawing
-description: Icon 건설자. 의 새 인스턴스를 초기화합니다.Icon 지정된 파일 이름의 클래스.
+title: "Icon.Icon"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Icon 생성자. 지정된 파일 이름에서 Icon 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/system.drawing/icon/icon/
 ---
 ## Icon(string) {#constructor_5}
 
-의 새 인스턴스를 초기화합니다.[`Icon`](../) 지정된 파일 이름의 클래스.
+지정된 파일 이름에서 [`Icon`](../) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public Icon(string fileName)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| fileName | String | 로드할 파일Icon 에서. |
+| fileName | String | Icon을 로드할 파일입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream) {#constructor_2}
 
-의 새 인스턴스를 초기화합니다.[`Icon`](../) 지정된 데이터 스트림의 클래스.
+지정된 데이터 스트림에서 [`Icon`](../) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public Icon(Stream stream)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| stream | Stream | 로드할 데이터 스트림Icon. |
+| stream | Stream | Icon을 로드할 데이터 스트림입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, Size) {#constructor_7}
 
-의 새 인스턴스를 초기화합니다.[`Icon`](../) 지정된 파일에서 지정된 크기의 클래스.
+지정된 파일에서 지정된 크기의 [`Icon`](../) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public Icon(string fileName, Size size)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| fileName | String | 아이콘 데이터가 포함된 파일의 이름과 경로입니다. |
-| size | Size | 아이콘의 원하는 크기. |
+| fileName | String | 아이콘 데이터를 포함하는 파일의 이름 및 경로입니다. |
+| 크기 | Size | 원하는 아이콘 크기입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, Size) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`Icon`](../) 클래스를 호출하고 요청된 크기와 일치하는 아이콘 버전을 찾으려고 시도합니다.
+새 인스턴스로 [`Icon`](../) 클래스를 초기화하고 요청된 크기에 맞는 아이콘 버전을 찾으려고 시도합니다.
 
 ```csharp
 public Icon(Icon original, Size size)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| original | Icon | 그만큼Icon 새로 크기가 조정된 아이콘을 로드할 위치입니다. |
-| size | Size | ㅏSize새 객체의 높이와 너비를 지정하는 구조Icon. |
+| 원본 | Icon | 새로 크기가 조정된 아이콘을 로드할 Icon입니다. |
+| 크기 | Size | 새 Icon의 높이와 너비를 지정하는 Size 구조체입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Type, string) {#constructor_8}
 
-의 새 인스턴스를 초기화합니다.[`Icon`](../) 지정된 assembly. 에 있는 리소스의 클래스
+지정된 어셈블리의 리소스에서 [`Icon`](../) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public Icon(Type type, string resource)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| type | Type | ㅏType 리소스를 찾을 어셈블리를 지정합니다. |
+| type | Type | 리소스를 찾을 어셈블리를 지정하는 Type입니다. |
 | resource | String | 로드할 리소스 이름입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, Size) {#constructor_4}
 
-의 새 인스턴스를 초기화합니다.[`Icon`](../) 지정된 stream. 에서 지정된 크기의 클래스
+지정된 스트림에서 지정된 크기의 [`Icon`](../) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public Icon(Stream stream, Size size)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| stream | Stream | 아이콘 데이터가 포함된 스트림입니다. |
-| size | Size | 아이콘의 원하는 크기. |
+| stream | Stream | 아이콘 데이터를 포함하는 스트림입니다. |
+| 크기 | Size | 원하는 아이콘 크기입니다. |
 
-### 또한보십시오
+### See Also
 
 * struct [Size](../../size/)
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(string, int, int) {#constructor_6}
 
-의 새 인스턴스를 초기화합니다.[`Icon`](../) 지정된 파일에서 지정된 너비와 높이의 클래스.
+지정된 파일에서 지정된 너비와 높이로 [`Icon`](../) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public Icon(string fileName, int width, int height)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| fileName | String | 포함된 파일의 이름과 경로Icon 데이터. |
-| width | Int32 | 의 원하는 폭Icon. |
-| height | Int32 | 원하는 높이의Icon. |
+| fileName | String | Icon 데이터를 포함하는 파일의 이름 및 경로. |
+| 너비 | Int32 | Icon의 원하는 너비. |
+| 높이 | Int32 | Icon의 원하는 높이. |
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Icon, int, int) {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`Icon`](../) 클래스를 호출하고 요청된 크기와 일치하는 아이콘 버전을 찾으려고 시도합니다..
+새로운 [`Icon`](../) 클래스 인스턴스를 초기화하고 요청된 크기에 맞는 아이콘 버전을 찾으려고 시도합니다..
 
 ```csharp
 public Icon(Icon original, int width, int height)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| original | Icon | 다른 크기를 로드할 아이콘입니다. |
-| width | Int32 | 새 아이콘의 너비입니다. |
-| height | Int32 | 새 아이콘의 높이입니다. |
+| 원본 | Icon | 다른 크기를 로드할 아이콘. |
+| 너비 | Int32 | 새 아이콘의 너비. |
+| 높이 | Int32 | 새 아이콘의 높이. |
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## Icon(Stream, int, int) {#constructor_3}
 
-의 새 인스턴스를 초기화합니다.[`Icon`](../) 지정된 데이터 스트림의 클래스와 지정된 너비 및 높이.
+지정된 데이터 스트림과 지정된 너비 및 높이를 사용하여 새로운 [`Icon`](../) 클래스 인스턴스를 초기화합니다.
 
 ```csharp
 public Icon(Stream stream, int width, int height)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| stream | Stream | 아이콘을 로드할 데이터 스트림입니다. |
-| width | Int32 | 아이콘의 너비(픽셀)입니다. |
-| height | Int32 | 아이콘의 높이(픽셀)입니다. |
+| stream | Stream | 아이콘을 로드할 데이터 스트림. |
+| 너비 | Int32 | 아이콘의 너비(픽셀 단위). |
+| 높이 | Int32 | 아이콘의 높이(픽셀 단위). |
 
-### 또한보십시오
+### See Also
 
 * class [Icon](../)
-* 네임스페이스 [System.Drawing](../../icon/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../icon/)
+* assembly [Aspose.Drawing](../../../)
 
 

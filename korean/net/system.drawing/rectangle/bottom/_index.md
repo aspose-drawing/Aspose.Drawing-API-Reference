@@ -1,23 +1,23 @@
 ---
-title: Rectangle.Bottom
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 재산. 이 Rectangle 구조체의 Y 및 Height 속성 값의 합계인 y 좌표를 가져옵니다.
+title: "Rectangle.Bottom"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 속성. 이 Rectangle 구조의 Y와 Height 속성 값을 합한 y좌표를 가져옵니다."
 type: docs
 weight: 100
 url: /ko/net/system.drawing/rectangle/bottom/
 ---
 ## Rectangle.Bottom property
 
-이 Rectangle 구조체의 Y 및 Height 속성 값의 합계인 y 좌표를 가져옵니다.
+이 Rectangle 구조체의 Y와 Height 속성 값을 합한 y 좌표를 가져옵니다.
 
 ```csharp
 public int Bottom { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: FontFamily.Families
-second_title: .NET API 참조용 Aspose.Drawing
-description: FontFamily 재산. 모든 것을 포함하는 배열을 가져옵니다.FontFamily 현재 그래픽 컨텍스트와 관련된 개체.
+title: "FontFamily.Families"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "FontFamily 속성. 현재 그래픽 컨텍스트와 연결된 모든 FontFamily 객체를 포함하는 배열을 가져옵니다"
 type: docs
 weight: 150
 url: /ko/net/system.drawing/fontfamily/families/
 ---
 ## FontFamily.Families property
 
-모든 것을 포함하는 배열을 가져옵니다.FontFamily 현재 그래픽 컨텍스트와 관련된 개체.
+현재 그래픽 컨텍스트와 연결된 모든 FontFamily 객체를 포함하는 배열을 가져옵니다.
 
 ```csharp
 public static FontFamily[] Families { get; }
 ```
 
-### 반환 값
+### Return Value
 
-배열FontFamily 현재 그래픽 컨텍스트와 관련된 객체.
+현재 그래픽 컨텍스트와 연결된 FontFamily 객체들의 배열입니다.
 
-### 또한보십시오
+### See Also
 
 * class [FontFamily](../)
-* 네임스페이스 [System.Drawing](../../fontfamily/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../fontfamily/)
+* assembly [Aspose.Drawing](../../../)
 
 

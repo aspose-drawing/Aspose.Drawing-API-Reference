@@ -1,27 +1,27 @@
 ---
-title: CharacterRange.First
-second_title: .NET API 참조용 Aspose.Drawing
-description: CharacterRange 재산. 이 문자열의 첫 번째 문자 위치를 가져오거나 설정합니다.CharacterRange .
+title: "CharacterRange.First"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "CharacterRange 속성. 이 CharacterRange의 첫 번째 문자의 문자열 내 위치를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/characterrange/first/
 ---
 ## CharacterRange.First property
 
-이 문자열의 첫 번째 문자 위치를 가져오거나 설정합니다.CharacterRange .
+이 CharacterRange의 첫 번째 문자의 문자열 내 위치를 가져오거나 설정합니다.
 
 ```csharp
 public int First { get; set; }
 ```
 
-### 자산 가치
+### Property Value
 
-이것의 첫 번째 위치CharacterRange .
+이 CharacterRange의 첫 번째 위치.
 
-### 또한보십시오
+### See Also
 
 * struct [CharacterRange](../)
-* 네임스페이스 [System.Drawing](../../characterrange/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../characterrange/)
+* assembly [Aspose.Drawing](../../../)
 
 

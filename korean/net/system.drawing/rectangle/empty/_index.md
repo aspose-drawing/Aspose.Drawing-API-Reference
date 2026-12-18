@@ -1,23 +1,23 @@
 ---
-title: Rectangle.Empty
-second_title: .NET API 참조용 Aspose.Drawing
-description: Rectangle 필드. 는Rectangle 속성이 초기화되지 않은 상태로 남아 있는 구조.
+title: "Rectangle.Empty"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Rectangle 필드. 속성이 초기화되지 않은 Rectangle 구조를 나타냅니다."
 type: docs
 weight: 20
 url: /ko/net/system.drawing/rectangle/empty/
 ---
 ## Rectangle.Empty field
 
-는Rectangle 속성이 초기화되지 않은 상태로 남아 있는 구조.
+속성이 초기화되지 않은 Rectangle 구조를 나타냅니다.
 
 ```csharp
 public static readonly Rectangle Empty;
 ```
 
-### 또한보십시오
+### See Also
 
 * struct [Rectangle](../)
-* 네임스페이스 [System.Drawing](../../rectangle/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../rectangle/)
+* assembly [Aspose.Drawing](../../../)
 
 

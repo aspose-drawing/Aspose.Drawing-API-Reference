@@ -1,23 +1,23 @@
 ---
-title: Image.VerticalResolution
-second_title: .NET API 참조용 Aspose.Drawing
-description: Image 재산. 수직 해상도인치당 픽셀 수를 가져옵니다.Image .
+title: "Image.VerticalResolution"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Image 속성. 이 Image의 인치당 픽셀 수로 표시된 수직 해상도를 가져옵니다."
 type: docs
 weight: 160
 url: /ko/net/system.drawing/image/verticalresolution/
 ---
 ## Image.VerticalResolution property
 
-수직 해상도(인치당 픽셀 수)를 가져옵니다.Image .
+이 Image의 수직 해상도(인치당 픽셀)를 가져옵니다.
 
 ```csharp
 public float VerticalResolution { get; }
 ```
 
-### 또한보십시오
+### See Also
 
 * class [Image](../)
-* 네임스페이스 [System.Drawing](../../image/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../image/)
+* assembly [Aspose.Drawing](../../../)
 
 

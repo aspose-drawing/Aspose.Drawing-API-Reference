@@ -1,27 +1,27 @@
 ---
-title: Color.SaddleBrown
-second_title: .NET API 참조용 Aspose.Drawing
-description: Color 재산. ARGB 값이 FF8B4513인 시스템 정의 색상을 가져옵니다.
+title: "Color.SaddleBrown"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Color 속성. 시스템 정의 색상을 가져오며 ARGB 값은 FF8B4513입니다"
 type: docs
 weight: 1170
 url: /ko/net/system.drawing/color/saddlebrown/
 ---
 ## Color.SaddleBrown property
 
-ARGB 값이 #FF8B4513인 시스템 정의 색상을 가져옵니다.
+시스템 정의 색상을 가져오며 ARGB 값은 #FF8B4513입니다.
 
 ```csharp
 public static Color SaddleBrown { get; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏColor 시스템 정의 색상을 나타냅니다.
+시스템 정의 색상을 나타내는 Color입니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../)
-* 네임스페이스 [System.Drawing](../../color/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../color/)
+* assembly [Aspose.Drawing](../../../)
 
 

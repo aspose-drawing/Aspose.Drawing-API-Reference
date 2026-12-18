@@ -1,44 +1,44 @@
 ---
-title: ImageAttributes.ClearNoOp
-second_title: .NET API 참조용 Aspose.Drawing
-description: ImageAttributes 방법. 기본 범주에 대한 NoOp 설정을 지웁니다.
+title: "ImageAttributes.ClearNoOp"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ImageAttributes 메서드. 기본 범주에 대한 NoOp 설정을 지웁니다."
 type: docs
 weight: 60
 url: /ko/net/system.drawing.imaging/imageattributes/clearnoop/
 ---
 ## ClearNoOp() {#clearnoop}
 
-기본 범주에 대한 NoOp 설정을 지웁니다.
+기본 카테고리에 대한 NoOp 설정을 지웁니다.
 
 ```csharp
 public void ClearNoOp()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ImageAttributes](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageattributes/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ClearNoOp(ColorAdjustType) {#clearnoop_1}
 
-지정된 범주에 대한 NoOp 설정을 지웁니다.
+지정된 카테고리에 대한 NoOp 설정을 지웁니다.
 
 ```csharp
 public void ClearNoOp(ColorAdjustType type)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| type | ColorAdjustType | 의 요소ColorAdjustType which NoOp 설정이 지워지는 범주를 지정합니다. |
+| type | ColorAdjustType | NoOp 설정이 해제되는 범주를 지정하는 ColorAdjustType 요소입니다. |
 
-### 또한보십시오
+### See Also
 
 * enum [ColorAdjustType](../../coloradjusttype/)
 * class [ImageAttributes](../)
-* 네임스페이스 [System.Drawing.Imaging](../../imageattributes/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Imaging](../../imageattributes/)
+* assembly [Aspose.Drawing](../../../)
 
 

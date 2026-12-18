@@ -1,7 +1,7 @@
 ---
-title: PrinterResolution.PrinterResolution
-second_title: .NET API 참조용 Aspose.Drawing
-description: PrinterResolution 건설자. 기본 생성자입니다.
+title: "PrinterResolution.PrinterResolution"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "PrinterResolution 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.printing/printerresolution/printerresolution/
@@ -14,10 +14,10 @@ url: /ko/net/system.drawing.printing/printerresolution/printerresolution/
 public PrinterResolution()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [PrinterResolution](../)
-* 네임스페이스 [System.Drawing.Printing](../../printerresolution/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Printing](../../printerresolution/)
+* assembly [Aspose.Drawing](../../../)
 
 

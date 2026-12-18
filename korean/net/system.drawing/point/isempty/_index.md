@@ -1,27 +1,27 @@
 ---
-title: Point.IsEmpty
-second_title: .NET API 참조용 Aspose.Drawing
-description: Point 재산. 이 여부를 나타내는 값을 가져옵니다.Point 비어 있습니다.
+title: "Point.IsEmpty"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Point 속성. 이 Point가 비어 있는지 여부를 나타내는 값을 가져옵니다."
 type: docs
 weight: 80
 url: /ko/net/system.drawing/point/isempty/
 ---
 ## Point.IsEmpty property
 
-이 여부를 나타내는 값을 가져옵니다.Point 비어 있습니다.
+이 Point가 비어 있는지 여부를 나타내는 값을 가져옵니다.
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-`진실` X와 Y가 모두 0이면; 그렇지 않으면,`거짓` .
+`true`는 X와 Y가 모두 0인 경우; 그렇지 않으면 `false`.
 
-### 또한보십시오
+### See Also
 
 * struct [Point](../)
-* 네임스페이스 [System.Drawing](../../point/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../point/)
+* assembly [Aspose.Drawing](../../../)
 
 

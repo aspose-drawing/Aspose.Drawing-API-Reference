@@ -1,28 +1,28 @@
 ---
-title: Pen.Color
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pen 재산. 이 색상을 가져오거나 설정합니다.Pen .
+title: "Pen.Color"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pen 속성. 이 Pen의 색상을 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/system.drawing/pen/color/
 ---
 ## Pen.Color property
 
-이 색상을 가져오거나 설정합니다.Pen .
+이 펜의 색상을 가져오거나 설정합니다.
 
 ```csharp
 public Color Color { get; set; }
 ```
 
-### 자산 가치
+### Property Value
 
-A`Color` 색상을 나타내는 구조체Pen .
+`Color` 구조체로, 이 Pen의 색상을 나타냅니다.
 
-### 또한보십시오
+### See Also
 
 * struct [Color](../../color/)
 * class [Pen](../)
-* 네임스페이스 [System.Drawing](../../pen/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

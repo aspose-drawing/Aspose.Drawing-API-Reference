@@ -1,27 +1,27 @@
 ---
-title: Graphics.AddMetafileComment
-second_title: .NET API 참조용 Aspose.Drawing
-description: Graphics 방법. 현재에 설명을 추가합니다.Metafile .
+title: "Graphics.AddMetafileComment"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Graphics 메서드. 현재 Metafile에 주석을 추가합니다."
 type: docs
 weight: 210
 url: /ko/net/system.drawing/graphics/addmetafilecomment/
 ---
 ## Graphics.AddMetafileComment method
 
-현재에 설명을 추가합니다.Metafile .
+현재 Metafile에 주석을 추가합니다.
 
 ```csharp
 public void AddMetafileComment(byte[] data)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| data | Byte[] | 주석이 포함된 바이트 배열입니다. |
+| data | Byte[] | 주석을 포함하는 바이트 배열. |
 
-### 또한보십시오
+### See Also
 
 * class [Graphics](../)
-* 네임스페이스 [System.Drawing](../../graphics/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../graphics/)
+* assembly [Aspose.Drawing](../../../)
 
 

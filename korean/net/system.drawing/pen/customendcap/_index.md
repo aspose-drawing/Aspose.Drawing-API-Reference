@@ -1,28 +1,28 @@
 ---
-title: Pen.CustomEndCap
-second_title: .NET API 참조용 Aspose.Drawing
-description: Pen 재산. 이 항목으로 그린 줄의 끝에서 사용할 사용자 지정 캡을 가져오거나 설정합니다.Pen .
+title: "Pen.CustomEndCap"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "Pen 속성. 이 Pen으로 그린 선의 끝에 사용할 사용자 정의 캡을 가져오거나 설정합니다."
 type: docs
 weight: 60
 url: /ko/net/system.drawing/pen/customendcap/
 ---
 ## Pen.CustomEndCap property
 
-이 항목으로 그린 줄의 끝에서 사용할 사용자 지정 캡을 가져오거나 설정합니다.Pen .
+이 펜으로 그린 선의 끝에 사용할 사용자 지정 캡을 가져오거나 설정합니다.
 
 ```csharp
 public CustomLineCap CustomEndCap { get; set; }
 ```
 
-### 반환 값
+### Return Value
 
-ㅏCustomLineCap 이것으로 그려진 lines 의 끝에서 사용되는 캡을 나타냅니다.Pen.
+이 Pen으로 그린 선의 끝에 사용되는 캡을 나타내는 CustomLineCap.
 
-### 또한보십시오
+### See Also
 
 * class [CustomLineCap](../../../system.drawing.drawing2d/customlinecap/)
 * class [Pen](../)
-* 네임스페이스 [System.Drawing](../../pen/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing](../../pen/)
+* assembly [Aspose.Drawing](../../../)
 
 

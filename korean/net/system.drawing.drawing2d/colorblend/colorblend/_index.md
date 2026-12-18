@@ -1,43 +1,43 @@
 ---
-title: ColorBlend.ColorBlend
-second_title: .NET API 참조용 Aspose.Drawing
-description: ColorBlend 건설자. 의 새 인스턴스를 초기화합니다.ColorBlend 클래스.
+title: "ColorBlend.ColorBlend"
+second_title: "Aspose.Drawing for .NET API 참조"
+description: "ColorBlend 생성자. ColorBlend 클래스의 새 인스턴스를 초기화합니다"
 type: docs
 weight: 10
 url: /ko/net/system.drawing.drawing2d/colorblend/colorblend/
 ---
 ## ColorBlend() {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`ColorBlend`](../) 클래스.
+`[`ColorBlend`](../)` 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public ColorBlend()
 ```
 
-### 또한보십시오
+### See Also
 
 * class [ColorBlend](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../colorblend/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 ---
 
 ## ColorBlend(int) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`ColorBlend`](../)지정된 수의 색상 및 위치가 있는 클래스.
+`[`ColorBlend`](../)` 클래스의 새 인스턴스를 지정된 색상 및 위치 수와 함께 초기화합니다.
 
 ```csharp
 public ColorBlend(int count)
 ```
 
-| 모수 | 유형 | 설명 |
+| Parameter | Type | 설명 |
 | --- | --- | --- |
-| count | Int32 | 이 색상의 수와 위치ColorBlend. |
+| count | Int32 | 이 ColorBlend의 색상 및 위치 수입니다. |
 
-### 또한보십시오
+### See Also
 
 * class [ColorBlend](../)
-* 네임스페이스 [System.Drawing.Drawing2D](../../colorblend/)
-* 집회 [Aspose.Drawing](../../../)
+* namespace [System.Drawing.Drawing2D](../../colorblend/)
+* assembly [Aspose.Drawing](../../../)
 
 
